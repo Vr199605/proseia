@@ -1,0 +1,831 @@
+{
+  "id": "es-a1-p8",
+  "lang": "es",
+  "level": "a1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "es-a1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Voy a llegar tarde. No vais a creer por qué. Yo tampoco.",
+      "question": "O que o bilhete avisa?",
+      "answer": "Um atraso",
+      "wrong": [
+        {
+          "text": "Uma viagem cancelada",
+          "note": "Só chega tarde."
+        },
+        {
+          "text": "Que já chegou",
+          "note": "Voy a llegar."
+        }
+      ],
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "Voy a estudiar.",
+          "native": "Vou estudar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pronóstico",
+      "text": "Lunes: sol. Martes: sol. Miércoles: mis vacaciones; por tanto, lluvia.",
+      "question": "Por que vai chover na quarta, segundo a piada?",
+      "answer": "Porque começam as férias",
+      "wrong": [
+        {
+          "text": "Porque é outono",
+          "note": "Não se cita."
+        },
+        {
+          "text": "Porque é janeiro",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: hace calor, hace frío, hace sol; llueve, nieva; está nublado.",
+        "example": {
+          "target": "Está nublado.",
+          "native": "Está nublado."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Uniforme",
+      "text": "En la oficina se puede llevar cualquier cosa, menos pantalón corto, chanclas y la camiseta de Ramón.",
+      "question": "O que é proibido?",
+      "answer": "Bermuda, chinelos e a camiseta do Ramón",
+      "wrong": [
+        {
+          "text": "Calça comprida",
+          "note": "Proíbem a curta."
+        },
+        {
+          "text": "Qualquer camiseta",
+          "note": "Só a do Ramón."
+        }
+      ],
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "Te queda muy bien.",
+          "native": "Fica muito bem em você."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ticket",
+      "text": "No se admiten cambios sin ticket. Con ticket, tampoco, pero sonreímos más.",
+      "question": "É possível trocar?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, com o cupom",
+          "note": "Con ticket, tampoco."
+        },
+        {
+          "text": "Sim, sorrindo",
+          "note": "O sorriso é da loja."
+        }
+      ],
+      "why": {
+        "rule": "Na loja: busco, me llevo (vou levar), la talla (o tamanho), rebajas (liquidação), el probador.",
+        "example": {
+          "target": "¿Qué talla usa?",
+          "native": "Que tamanho usa?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua mãe pergunta pelo tempo.",
+      "lines": [
+        {
+          "who": "Mamá",
+          "text": "¿Qué tal el tiempo?"
+        }
+      ],
+      "answer": "Hace bastante frío.",
+      "wrong": [
+        {
+          "text": "Es bastante frío.",
+          "note": "Clima: hace."
+        },
+        {
+          "text": "Hace bastante fría.",
+          "note": "Frío é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Mamá",
+        "text": "¿Llevas bufanda?"
+      },
+      "why": {
+        "rule": "Tempo: hace calor, hace frío, hace sol; llueve, nieva; está nublado.",
+        "example": {
+          "target": "Hoy hace mucho frío.",
+          "native": "Hoje faz muito frio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo pergunta se a camisa serve.",
+      "lines": [
+        {
+          "who": "Amigo",
+          "text": "¿Me queda bien?"
+        }
+      ],
+      "answer": "Te queda un poco estrecha.",
+      "wrong": [
+        {
+          "text": "Te fica un poco estrecha.",
+          "note": "Quedar."
+        },
+        {
+          "text": "Te queda un poco estrecho.",
+          "note": "Camisa é feminino."
+        }
+      ],
+      "followUp": {
+        "who": "Amigo",
+        "text": "He comido bien."
+      },
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "Llevo un abrigo.",
+          "native": "Estou de casaco."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Me quedo con este.",
+      "accepted": [
+        "{Vou ficar|Fico} com este"
+      ],
+      "traps": [
+        {
+          "match": "Me quero com este",
+          "note": "Quedarse con é “ficar com”."
+        }
+      ],
+      "why": {
+        "rule": "Na loja: busco, me llevo (vou levar), la talla (o tamanho), rebajas (liquidação), el probador.",
+        "example": {
+          "target": "Hay rebajas.",
+          "native": "Há liquidação."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "En primavera todo florece.",
+      "accepted": [
+        "Na primavera tudo floresce"
+      ],
+      "traps": [
+        {
+          "match": "Na primeira vez tudo floresce",
+          "note": "Primavera é “primavera”."
+        }
+      ],
+      "why": {
+        "rule": "Meses e estações: enero, febrero, mayo, junio, julio; primavera, verano, otoño, invierno. Com en: en mayo.",
+        "example": {
+          "target": "Mi cumpleaños es en junio.",
+          "native": "Meu aniversário é em junho."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No es hoy ni mañana: es dentro de una semana.",
+      "question": "Quando é?",
+      "answer": "Daqui a uma semana",
+      "wrong": [
+        {
+          "text": "Amanhã",
+          "note": "Ni mañana."
+        },
+        {
+          "text": "Há uma semana",
+          "note": "Dentro de é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Tempo futuro: mañana, pasado mañana, la semana que viene, el año que viene, dentro de dos días.",
+        "example": {
+          "target": "Dentro de un mes.",
+          "native": "Daqui a um mês."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nací en julio, pero celebro en enero, porque en julio no viene nadie.",
+      "question": "Quando é o aniversário de verdade?",
+      "answer": "Em julho",
+      "wrong": [
+        {
+          "text": "Em janeiro",
+          "note": "É quando comemora."
+        },
+        {
+          "text": "Em junho",
+          "note": "Julio é julho."
+        }
+      ],
+      "why": {
+        "rule": "Meses e estações: enero, febrero, mayo, junio, julio; primavera, verano, otoño, invierno. Com en: en mayo.",
+        "example": {
+          "target": "En otoño llueve.",
+          "native": "No outono chove."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No quiero esos, quiero aquellos del fondo.",
+      "question": "Quais quer?",
+      "answer": "Os do fundo",
+      "wrong": [
+        {
+          "text": "Os que estão perto de quem ouve",
+          "note": "Esos são recusados."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Quer aqueles."
+        }
+      ],
+      "why": {
+        "rule": "Este, esta está perto de mim; ese, esa, perto de você; aquel, aquella, longe dos dois.",
+        "example": {
+          "target": "Esta camisa me gusta.",
+          "native": "Gosto desta camisa."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No vamos a salir hoy.",
+      "native": "Não vamos sair hoje.",
+      "accepted": [
+        "No vamos a salir hoy."
+      ],
+      "traps": [
+        {
+          "match": "No vamos a salir voy",
+          "note": "Hoy é hoje."
+        }
+      ],
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "¿Qué vas a hacer?",
+          "native": "O que você vai fazer?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "En las montañas ya está nevando.",
+      "native": "Nas montanhas já está nevando.",
+      "accepted": [
+        "En las montañas ya está nevando."
+      ],
+      "traps": [
+        {
+          "match": "En las montañas ya está llevando",
+          "note": "Nevando."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: hace calor, hace frío, hace sol; llueve, nieva; está nublado.",
+        "example": {
+          "target": "Llueve en abril.",
+          "native": "Chove em abril."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me voy a probar los vaqueros.",
+      "native": "Vou experimentar a calça jeans.",
+      "accepted": [
+        "Me voy a probar los vaqueros."
+      ],
+      "traps": [
+        {
+          "match": "Me voy probar los vaqueros",
+          "note": "Voy a."
+        }
+      ],
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "¿Puedo probármelo?",
+          "native": "Posso experimentar?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Tú ___ a venir a la fiesta?",
+      "native": "Você vai vir à festa?",
+      "options": [
+        "vas",
+        "va",
+        "vais"
+      ],
+      "accepted": [
+        "vas"
+      ],
+      "traps": [
+        {
+          "match": "va",
+          "note": "Com tú: vas."
+        },
+        {
+          "match": "vais",
+          "note": "Vosotros."
+        }
+      ],
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "Van a venir.",
+          "native": "Eles vão vir."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ montañas del fondo son preciosas.",
+      "native": "Aquelas montanhas ao fundo são lindas.",
+      "options": [
+        "Aquellas",
+        "Aquellos",
+        "Estas"
+      ],
+      "accepted": [
+        "Aquellas"
+      ],
+      "traps": [
+        {
+          "match": "Aquellos",
+          "note": "Montañas é feminino."
+        },
+        {
+          "match": "Estas",
+          "note": "Ao fundo pede aquellas."
+        }
+      ],
+      "why": {
+        "rule": "Este, esta está perto de mim; ese, esa, perto de você; aquel, aquella, longe dos dois.",
+        "example": {
+          "target": "Ese bolso es caro.",
+          "native": "Essa bolsa é cara."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Hoy ___ mucho viento.",
+      "native": "Hoje está ventando muito.",
+      "options": [
+        "hace",
+        "es",
+        "tiene"
+      ],
+      "accepted": [
+        "hace"
+      ],
+      "traps": [
+        {
+          "match": "es",
+          "note": "Vento usa hacer."
+        },
+        {
+          "match": "tiene",
+          "note": "Hace viento."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: hace calor, hace frío, hace sol; llueve, nieva; está nublado.",
+        "example": {
+          "target": "Está nublado.",
+          "native": "Está nublado."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Los zapatos me ___ pequeños.",
+      "native": "Os sapatos ficam pequenos em mim.",
+      "options": [
+        "quedan",
+        "queda",
+        "ficam"
+      ],
+      "accepted": [
+        "quedan"
+      ],
+      "traps": [
+        {
+          "match": "queda",
+          "note": "Plural: quedan."
+        },
+        {
+          "match": "ficam",
+          "note": "É português."
+        }
+      ],
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "Te queda muy bien.",
+          "native": "Fica muito bem em você."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Vamos a cenar fuera.",
+      "wrong": [
+        {
+          "text": "Vamos cenar fuera.",
+          "note": "Falta o a."
+        },
+        {
+          "text": "Vamos de cenar fuera.",
+          "note": "A preposição é a."
+        }
+      ],
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "Voy a estudiar.",
+          "native": "Vou estudar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual vem sem substantivo depois?",
+      "answer": "esto",
+      "wrong": [
+        {
+          "text": "este",
+          "note": "Pode vir antes do nome."
+        },
+        {
+          "text": "esta",
+          "note": "Também."
+        }
+      ],
+      "why": {
+        "rule": "Este, esta está perto de mim; ese, esa, perto de você; aquel, aquella, longe dos dois.",
+        "example": {
+          "target": "Aquel señor.",
+          "native": "Aquele senhor."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Otoño” é:",
+      "answer": "outono",
+      "wrong": [
+        {
+          "text": "outubro",
+          "note": "Outubro é octubre."
+        },
+        {
+          "text": "inverno",
+          "note": "Invierno."
+        }
+      ],
+      "why": {
+        "rule": "Meses e estações: enero, febrero, mayo, junio, julio; primavera, verano, otoño, invierno. Com en: en mayo.",
+        "example": {
+          "target": "En enero hace calor allí.",
+          "native": "Em janeiro faz calor lá."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ella va estudiar medicina.",
+      "native": "Ela vai estudar medicina.",
+      "accepted": [
+        "{Ella |}va a estudiar medicina"
+      ],
+      "traps": [
+        {
+          "match": "Ella va de estudiar medicina",
+          "note": "Va a."
+        }
+      ],
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "¿Qué vas a hacer?",
+          "native": "O que você vai fazer?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Busco por unos zapatos negros.",
+      "native": "Procuro uns sapatos pretos.",
+      "accepted": [
+        "Busco unos zapatos negros"
+      ],
+      "traps": [
+        {
+          "match": "Busco a unos zapatos negros",
+          "note": "Coisas sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "Na loja: busco, me llevo (vou levar), la talla (o tamanho), rebajas (liquidação), el probador.",
+        "example": {
+          "target": "Me lo llevo.",
+          "native": "Vou levar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ese chaqueta me gusta.",
+      "native": "Gosto dessa jaqueta.",
+      "accepted": [
+        "Esa chaqueta me gusta",
+        "Me gusta esa chaqueta"
+      ],
+      "traps": [
+        {
+          "match": "Eso chaqueta me gusta",
+          "note": "Antes do nome feminino: esa."
+        }
+      ],
+      "why": {
+        "rule": "Este, esta está perto de mim; ese, esa, perto de você; aquel, aquella, longe dos dois.",
+        "example": {
+          "target": "Esta camisa me gusta.",
+          "native": "Gosto desta camisa."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Amanhã vai fazer sol.",
+      "tokens": [
+        "Mañana",
+        "va",
+        "a",
+        "hacer",
+        "sol",
+        "vai",
+        "fazer",
+        "de"
+      ],
+      "accepted": [
+        "Mañana va a hacer sol"
+      ],
+      "traps": [
+        {
+          "match": "Mañana va hacer sol",
+          "note": "Va a."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: hace calor, hace frío, hace sol; llueve, nieva; está nublado.",
+        "example": {
+          "target": "Hoy hace mucho frío.",
+          "native": "Hoje faz muito frio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Posso experimentar?",
+      "tokens": [
+        "Puedo",
+        "probármelo",
+        "experimentar",
+        "de",
+        "posso"
+      ],
+      "accepted": [
+        "¿Puedo probármelo?"
+      ],
+      "traps": [
+        {
+          "match": "¿Puedo de probármelo?",
+          "note": "Poder sem de."
+        }
+      ],
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "Llevo un abrigo.",
+          "native": "Estou de casaco."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu aniversário é em março.",
+      "tokens": [
+        "Mi",
+        "cumpleaños",
+        "es",
+        "en",
+        "marzo",
+        "março",
+        "al",
+        "está"
+      ],
+      "accepted": [
+        "Mi cumpleaños es en marzo"
+      ],
+      "traps": [
+        {
+          "match": "Mi cumpleaños es al marzo",
+          "note": "En + mês."
+        }
+      ],
+      "why": {
+        "rule": "Meses e estações: enero, febrero, mayo, junio, julio; primavera, verano, otoño, invierno. Com en: en mayo.",
+        "example": {
+          "target": "Mi cumpleaños es en junio.",
+          "native": "Meu aniversário é em junho."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele usa óculos de sol.",
+      "accepted": [
+        "{Él |}lleva gafas de sol"
+      ],
+      "traps": [
+        {
+          "match": "Él usa óculos de sol",
+          "note": "Óculos é gafas."
+        }
+      ],
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "¿Puedo probármelo?",
+          "native": "Posso experimentar?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Até amanhã.",
+      "accepted": [
+        "Hasta mañana"
+      ],
+      "traps": [
+        {
+          "match": "Hasta la manhana",
+          "note": "Hasta mañana."
+        }
+      ],
+      "why": {
+        "rule": "Tempo futuro: mañana, pasado mañana, la semana que viene, el año que viene, dentro de dos días.",
+        "example": {
+          "target": "Mañana salgo.",
+          "native": "Amanhã eu saio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estou só olhando, obrigado.",
+      "accepted": [
+        "{Solo|Sólo} estoy mirando{ gracias|}",
+        "Estoy {solo|sólo} mirando{ gracias|}"
+      ],
+      "traps": [
+        {
+          "match": "Solo estoy olhando gracias",
+          "note": "“Olhar” é mirar."
+        }
+      ],
+      "why": {
+        "rule": "Na loja: busco, me llevo (vou levar), la talla (o tamanho), rebajas (liquidação), el probador.",
+        "example": {
+          "target": "¿Qué talla usa?",
+          "native": "Que tamanho usa?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Este verano vamos a viajar por el norte.",
+      "native": "Neste verão vamos viajar pelo norte.",
+      "why": {
+        "rule": "Plano ou futuro próximo: ir a + infinitivo. Voy a viajar.",
+        "example": {
+          "target": "Van a venir.",
+          "native": "Eles vão vir."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ese color te queda genial.",
+      "native": "Essa cor fica ótima em você.",
+      "why": {
+        "rule": "Roupa: llevar é “usar, vestir”; probarse é “experimentar”; quedar é como a peça fica.",
+        "example": {
+          "target": "Te queda muy bien.",
+          "native": "Fica muito bem em você."
+        }
+      }
+    }
+  ]
+}

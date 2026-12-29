@@ -1,0 +1,825 @@
+{
+  "id": "es-b1-p6",
+  "lang": "es",
+  "level": "b1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "es-b1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartel",
+      "text": "Cuando el semáforo esté en verde, cruce. Cuando esté en rojo, piense en lo que iba a hacer.",
+      "question": "O que fazer no vermelho?",
+      "answer": "Esperar",
+      "wrong": [
+        {
+          "text": "Atravessar correndo",
+          "note": "Só no verde."
+        },
+        {
+          "text": "Voltar para casa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando termines, avisa.",
+          "native": "Quando terminar, avise."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "No subas hasta que te avise. Estoy envolviendo tu regalo, que no es una bicicleta, así que no preguntes.",
+      "question": "O que se suspeita que seja o presente?",
+      "answer": "Uma bicicleta",
+      "wrong": [
+        {
+          "text": "Um livro",
+          "note": "A negação entrega."
+        },
+        {
+          "text": "Nada ainda",
+          "note": "Está embrulhando."
+        }
+      ],
+      "why": {
+        "rule": "En cuanto, hasta que, antes de que, después de que e mientras (condição) levam subjuntivo para o futuro.",
+        "example": {
+          "target": "Antes de que sea tarde.",
+          "native": "Antes que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Campaña",
+      "text": "Apague las luces para que sus nietos tengan planeta, y para que la factura no le apague a usted.",
+      "question": "Que dois motivos aparecem?",
+      "answer": "O planeta e a conta de luz",
+      "wrong": [
+        {
+          "text": "A saúde e o sono",
+          "note": "Não se citam."
+        },
+        {
+          "text": "Os netos dormirem",
+          "note": "É sobre o planeta."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Estudio para aprender.",
+          "native": "Estudo para aprender."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Oferta",
+      "text": "Si compra dos, le regalamos el tercero. Si compra tres, le preguntaremos dónde piensa ponerlos.",
+      "question": "Que vantagem há em comprar dois?",
+      "answer": "Ganha-se o terceiro",
+      "wrong": [
+        {
+          "text": "Há desconto na entrega",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ganha-se um armário",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, futuro. Nunca futuro nem presente do subjuntivo depois de si.",
+        "example": {
+          "target": "Si no vienes, te llamo.",
+          "native": "Se não vier, ligo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam quando você vai arrumar o quarto.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "¿Cuándo vas a ordenar esto?"
+        }
+      ],
+      "answer": "Cuando encuentre el momento.",
+      "wrong": [
+        {
+          "text": "Cuando encontraré el momento.",
+          "note": "Sem futuro."
+        },
+        {
+          "text": "Cuando encuentro ayer.",
+          "note": "Tempo errado."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "Está debajo de la ropa."
+      },
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando llegues, cenaremos.",
+          "native": "Quando você chegar, jantaremos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Presente de um livro.",
+      "lines": [
+        {
+          "who": "Abuelo",
+          "text": "Toma este diccionario."
+        }
+      ],
+      "answer": "Gracias, ¿es para que mejore mi español?",
+      "wrong": [
+        {
+          "text": "Gracias, ¿es para que mejora mi español?",
+          "note": "Mejore."
+        },
+        {
+          "text": "Gracias, ¿es para mejorar tú mi yo?",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Abuelo",
+        "text": "Es para que calces la mesa."
+      },
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Te lo explico para que lo entiendas.",
+          "native": "Explico para você entender."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Como sigas así, te vas a cansar.",
+      "accepted": [
+        "Se {você |}continuar assim, {você |}{vai se cansar|se cansará|vai ficar cansado}"
+      ],
+      "traps": [
+        {
+          "match": "Como segues assim, cansaste",
+          "note": "Como + subjuntivo é “se”."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, futuro. Nunca futuro nem presente do subjuntivo depois de si.",
+        "example": {
+          "target": "Si llueve, no iré.",
+          "native": "Se chover, não irei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "No sé si podré.",
+      "accepted": [
+        "Não sei se {eu |}{vou conseguir|conseguirei|vou poder|poderei}"
+      ],
+      "traps": [
+        {
+          "match": "Não sei se apodreço",
+          "note": "Podré é “poderei”."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Mañana lo haré.",
+          "native": "Amanhã farei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Cuando aprenda a conducir, mi ciudad tendrá que prepararse.",
+      "question": "O que a frase sugere sobre quem fala?",
+      "answer": "Que será um motorista perigoso",
+      "wrong": [
+        {
+          "text": "Que já dirige bem",
+          "note": "Ainda não sabe."
+        },
+        {
+          "text": "Que vai se mudar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando pueda, iré.",
+          "native": "Quando puder, irei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No pienso hablar hasta que me traigan café. Y esto no cuenta como hablar.",
+      "question": "Qual é a exigência?",
+      "answer": "Que tragam café",
+      "wrong": [
+        {
+          "text": "Que façam silêncio",
+          "note": "Quer café."
+        },
+        {
+          "text": "Que o deixem sair",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "En cuanto, hasta que, antes de que, después de que e mientras (condição) levam subjuntivo para o futuro.",
+        "example": {
+          "target": "En cuanto sepa algo, llamo.",
+          "native": "Assim que souber algo, ligo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "He escondido el chocolate para que no lo encuentres. Lo malo es que tampoco lo encuentro yo.",
+      "question": "Qual foi o efeito inesperado?",
+      "answer": "Quem escondeu também não acha",
+      "wrong": [
+        {
+          "text": "O chocolate derreteu",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A outra pessoa comeu",
+          "note": "Ninguém achou."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Sin que nadie lo sepa.",
+          "native": "Sem que ninguém saiba."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vendrán cuando terminen de cenar.",
+      "native": "Virão quando terminarem de jantar.",
+      "accepted": [
+        "Vendrán cuando terminen de cenar."
+      ],
+      "traps": [
+        {
+          "match": "Venirán cuando terminen de cenar",
+          "note": "Vendrán."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Saldremos pronto.",
+          "native": "Sairemos cedo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si te aburres, nos vamos.",
+      "native": "Se você se entediar, vamos embora.",
+      "accepted": [
+        "Si te aburres, nos vamos."
+      ],
+      "traps": [
+        {
+          "match": "Si te aburras, nos vamos",
+          "note": "Aburres."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, futuro. Nunca futuro nem presente do subjuntivo depois de si.",
+        "example": {
+          "target": "Si tengo tiempo, pasaré.",
+          "native": "Se tiver tempo, passo aí."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mañana saldremos muy temprano.",
+      "native": "Amanhã sairemos muito cedo.",
+      "accepted": [
+        "Mañana saldremos muy temprano."
+      ],
+      "traps": [
+        {
+          "match": "Mañana saliremos muy temprano",
+          "note": "Saldremos."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Habrá tiempo.",
+          "native": "Haverá tempo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cuando ___ a Madrid, avísame. (tú, ir)",
+      "native": "Quando for a Madri, me avise.",
+      "options": [
+        "vayas",
+        "vas a",
+        "irás"
+      ],
+      "accepted": [
+        "vayas"
+      ],
+      "traps": [
+        {
+          "match": "vas a",
+          "note": "Com sentido futuro: vayas."
+        },
+        {
+          "match": "irás",
+          "note": "Sem futuro."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando termines, avisa.",
+          "native": "Quando terminar, avise."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cenaremos en cuanto ___ papá. (volver)",
+      "native": "Jantaremos assim que o papai voltar.",
+      "options": [
+        "vuelva",
+        "vuelve",
+        "volverá"
+      ],
+      "accepted": [
+        "vuelva"
+      ],
+      "traps": [
+        {
+          "match": "vuelve",
+          "note": "Futuro: subjuntivo."
+        },
+        {
+          "match": "volverá",
+          "note": "Sem futuro depois de en cuanto."
+        }
+      ],
+      "why": {
+        "rule": "En cuanto, hasta que, antes de que, después de que e mientras (condição) levam subjuntivo para o futuro.",
+        "example": {
+          "target": "Espera hasta que vuelva.",
+          "native": "Espere até que eu volte."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Habla más alto para que te ___. (nosotros, oír)",
+      "native": "Fale mais alto para a gente te ouvir.",
+      "options": [
+        "oigamos",
+        "oímos",
+        "oír"
+      ],
+      "accepted": [
+        "oigamos"
+      ],
+      "traps": [
+        {
+          "match": "oímos",
+          "note": "Para que pede subjuntivo."
+        },
+        {
+          "match": "oír",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Estudio para aprender.",
+          "native": "Estudo para aprender."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El año que viene ___ más tiempo. (nosotros, tener)",
+      "native": "No ano que vem teremos mais tempo.",
+      "options": [
+        "tendremos",
+        "teneremos",
+        "tengamos"
+      ],
+      "accepted": [
+        "tendremos"
+      ],
+      "traps": [
+        {
+          "match": "teneremos",
+          "note": "Irregular: tendremos."
+        },
+        {
+          "match": "tengamos",
+          "note": "Aqui é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Mañana lo haré.",
+          "native": "Amanhã farei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na pergunta “Quando você vem?”:",
+      "answer": "¿Cuándo vendrás?",
+      "wrong": [
+        {
+          "text": "¿Cuándo vengas?",
+          "note": "Pergunta direta não usa subjuntivo."
+        },
+        {
+          "text": "¿Cuando vinieres?",
+          "note": "Forma em desuso."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando llegues, cenaremos.",
+          "native": "Quando você chegar, jantaremos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sin que” é seguido de:",
+      "answer": "subjuntivo",
+      "wrong": [
+        {
+          "text": "indicativo",
+          "note": "Não."
+        },
+        {
+          "text": "futuro",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Te lo explico para que lo entiendas.",
+          "native": "Explico para você entender."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“En cuanto a los precios” quer dizer:",
+      "answer": "quanto aos preços",
+      "wrong": [
+        {
+          "text": "assim que houver preços",
+          "note": "Com a, é “quanto a”."
+        },
+        {
+          "text": "enquanto os preços",
+          "note": "Seria mientras."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: en cuanto é “assim que”; en cuanto a é “quanto a”; todavía é “ainda”; luego é “depois”; cena é “jantar”; éxito é “sucesso”.",
+        "example": {
+          "target": "En cuanto a mí, no voy.",
+          "native": "Quanto a mim, não vou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Cuando podrás, pásate por casa.",
+      "native": "Quando puder, passe lá em casa.",
+      "accepted": [
+        "Cuando puedas, pásate por casa"
+      ],
+      "traps": [
+        {
+          "match": "Cuando puedes, pásate por casa",
+          "note": "Puedas."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando pueda, iré.",
+          "native": "Quando puder, irei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El lunes venirá el técnico.",
+      "native": "Na segunda virá o técnico.",
+      "accepted": [
+        "El lunes vendrá el técnico"
+      ],
+      "traps": [
+        {
+          "match": "El lunes viene a venir el técnico",
+          "note": "Vendrá."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Saldremos pronto.",
+          "native": "Sairemos cedo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Lo repito para que todos entienden.",
+      "native": "Repito para todos entenderem.",
+      "accepted": [
+        "Lo repito para que todos entiendan"
+      ],
+      "traps": [
+        {
+          "match": "Lo repito para que todos entender",
+          "note": "Entiendan."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Sin que nadie lo sepa.",
+          "native": "Sem que ninguém saiba."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Avise quando chegar. (tú)",
+      "tokens": [
+        "Avisa",
+        "cuando",
+        "llegues",
+        "llegarás",
+        "avises"
+      ],
+      "accepted": [
+        "Avisa cuando llegues"
+      ],
+      "traps": [
+        {
+          "match": "Avisa cuando llegarás",
+          "note": "Llegues."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando termines, avisa.",
+          "native": "Quando terminar, avise."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se tiver dúvidas, pergunte. (tú)",
+      "tokens": [
+        "Si",
+        "tienes",
+        "dudas",
+        "pregunta",
+        "tengas",
+        "preguntes"
+      ],
+      "accepted": [
+        "Si tienes dudas pregunta"
+      ],
+      "traps": [
+        {
+          "match": "Si tengas dudas pregunta",
+          "note": "Tienes."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, futuro. Nunca futuro nem presente do subjuntivo depois de si.",
+        "example": {
+          "target": "Si no vienes, te llamo.",
+          "native": "Se não vier, ligo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espere até eu terminar. (tú)",
+      "tokens": [
+        "Espera",
+        "hasta",
+        "que",
+        "termine",
+        "termino",
+        "de"
+      ],
+      "accepted": [
+        "Espera hasta que termine"
+      ],
+      "traps": [
+        {
+          "match": "Espera hasta que termino",
+          "note": "Termine."
+        }
+      ],
+      "why": {
+        "rule": "En cuanto, hasta que, antes de que, después de que e mientras (condição) levam subjuntivo para o futuro.",
+        "example": {
+          "target": "Antes de que sea tarde.",
+          "native": "Antes que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quando eu puder, vou te visitar.",
+      "accepted": [
+        "Cuando pueda, {iré a verte|te visitaré|te iré a ver|voy a verte}"
+      ],
+      "traps": [
+        {
+          "match": "Cuando puedo, iré a verte mañana",
+          "note": "Pueda."
+        }
+      ],
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando llegues, cenaremos.",
+          "native": "Quando você chegar, jantaremos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Liguei para você saber.",
+      "accepted": [
+        "{Te llamé|Te he llamado} para que {lo |}{supieras|sepas}"
+      ],
+      "traps": [
+        {
+          "match": "Te llamé para tú saber",
+          "note": "Para que + subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Para que + subjuntivo quando muda o sujeito; para + infinitivo quando é o mesmo.",
+        "example": {
+          "target": "Estudio para aprender.",
+          "native": "Estudo para aprender."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Farei o possível.",
+      "accepted": [
+        "Haré {lo posible|todo lo posible}"
+      ],
+      "traps": [
+        {
+          "match": "Faré lo posible",
+          "note": "Haré."
+        }
+      ],
+      "why": {
+        "rule": "Futuro: infinitivo + é, ás, á, emos, án. Irregulares: tendré, haré, diré, podré, saldré, vendré.",
+        "example": {
+          "target": "Habrá tiempo.",
+          "native": "Haverá tempo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Cuando tengas un rato, escríbeme.",
+      "native": "Quando tiver um tempinho, me escreva.",
+      "why": {
+        "rule": "Cuando com sentido futuro pede subjuntivo; o outro verbo vai no futuro ou imperativo.",
+        "example": {
+          "target": "Cuando pueda, iré.",
+          "native": "Quando puder, irei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "En cuanto sepa algo, os aviso.",
+      "native": "Assim que souber de algo, aviso vocês.",
+      "why": {
+        "rule": "En cuanto, hasta que, antes de que, después de que e mientras (condição) levam subjuntivo para o futuro.",
+        "example": {
+          "target": "En cuanto sepa algo, llamo.",
+          "native": "Assim que souber algo, ligo."
+        }
+      }
+    }
+  ]
+}

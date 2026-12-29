@@ -1,0 +1,837 @@
+{
+  "id": "en-a1-p5",
+  "lang": "en",
+  "level": "a1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "en-a1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Site do hotel",
+      "text": "There are forty rooms, a restaurant, and a small gym. There isn't a pool, but the beach is across the street.",
+      "question": "O que o hotel não tem?",
+      "answer": "Piscina",
+      "wrong": [
+        {
+          "text": "Academia",
+          "note": "A small gym: tem academia."
+        },
+        {
+          "text": "Restaurante",
+          "note": "O texto diz que há um restaurante."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There aren't any taxis.",
+          "native": "Não tem nenhum táxi."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "E-mail do escritório",
+      "text": "Take the elevator to the third floor. Turn left. My office is the last door, across from the kitchen.",
+      "question": "Onde fica a sala?",
+      "answer": "Em frente à cozinha",
+      "wrong": [
+        {
+          "text": "Ao lado do elevador",
+          "note": "Do elevador você vira à esquerda e vai até a última porta."
+        },
+        {
+          "text": "Dentro da cozinha",
+          "note": "Across from é “em frente a”."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Take the second left.",
+          "native": "Entre na segunda à esquerda."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dicas para turistas",
+      "text": "The city is small, so you can walk everywhere. Buses stop at 11 p.m. Taxis are expensive at night.",
+      "question": "Como é melhor andar pela cidade?",
+      "answer": "A pé",
+      "wrong": [
+        {
+          "text": "De táxi",
+          "note": "Táxi é caro à noite: expensive."
+        },
+        {
+          "text": "De ônibus à meia-noite",
+          "note": "Os ônibus param às 23h."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte usa by, sem the: by bus, by car, by train. A exceção é on foot, “a pé”.",
+        "example": {
+          "target": "We came by plane.",
+          "native": "Nós viemos de avião."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Legenda no mapa",
+      "text": "You are here: Central Park. The library is behind the park. The police station is between the library and the bank.",
+      "question": "O que fica atrás do parque?",
+      "answer": "A biblioteca",
+      "wrong": [
+        {
+          "text": "A delegacia",
+          "note": "A delegacia fica entre a biblioteca e o banco."
+        },
+        {
+          "text": "O banco",
+          "note": "O banco fica ao lado da delegacia."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "The café is next to the bank.",
+          "native": "O café fica ao lado do banco."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você está no ônibus e quer descer no museu.",
+      "lines": [
+        {
+          "who": "Você",
+          "text": "Is this the stop for the museum?"
+        },
+        {
+          "who": "Passageiro",
+          "text": "No, it's the next one."
+        }
+      ],
+      "answer": "Thanks. I get off there.",
+      "wrong": [
+        {
+          "text": "Thanks. I get on there.",
+          "note": "Get on é “subir”. Descer é get off."
+        },
+        {
+          "text": "Thanks. I live there.",
+          "note": "Você só quer descer na parada certa."
+        }
+      ],
+      "why": {
+        "rule": "Get to é “chegar a”, e get on e get off são “subir” e “descer” do ônibus ou trem.",
+        "example": {
+          "target": "How do I get to the airport?",
+          "native": "Como eu chego ao aeroporto?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém procura um banheiro, e há um no segundo andar.",
+      "lines": [
+        {
+          "who": "Moça",
+          "text": "Excuse me, is there a bathroom here?"
+        }
+      ],
+      "answer": "Yes, there is. It's on the second floor.",
+      "wrong": [
+        {
+          "text": "Yes, it has. It's on the second floor.",
+          "note": "A pergunta com is there se responde com there is."
+        },
+        {
+          "text": "No, there isn't. It's on the second floor.",
+          "note": "O no contradiz a segunda frase."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There is a park near here.",
+          "native": "Tem um parque perto daqui."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Turn right after the bridge.",
+      "accepted": [
+        "{Vire|Vira} à direita depois da ponte",
+        "{Vire|Vira} à direita após a ponte"
+      ],
+      "traps": [
+        {
+          "match": "{Vire|Vira} à esquerda depois da ponte",
+          "note": "Right é “direita”. Esquerda é left."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Turn right at the corner.",
+          "native": "Vire à direita na esquina."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "There are five people in the car.",
+      "accepted": [
+        "{Há|Tem} cinco pessoas no carro"
+      ],
+      "traps": [
+        {
+          "match": "{Eles|Elas} são cinco pessoas no carro",
+          "note": "There are é “tem, há”. “Eles são” é they are."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There are two hotels on this street.",
+          "native": "Tem dois hotéis nesta rua."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Turn left at the corner, not right. The pharmacy is behind the church.",
+      "question": "Para onde virar?",
+      "answer": "Esquerda",
+      "wrong": [
+        {
+          "text": "Direita",
+          "note": "Not right: não é para a direita."
+        },
+        {
+          "text": "Atrás da igreja",
+          "note": "Atrás da igreja é onde fica a farmácia, não a direção."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Go past the church.",
+          "native": "Passe pela igreja."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I usually go by train, but today I'm going by car because of the rain.",
+      "question": "Como a pessoa vai hoje?",
+      "answer": "De carro",
+      "wrong": [
+        {
+          "text": "De trem",
+          "note": "De trem é o normal: usually."
+        },
+        {
+          "text": "De ônibus",
+          "note": "Ônibus (bus) não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte usa by, sem the: by bus, by car, by train. A exceção é on foot, “a pé”.",
+        "example": {
+          "target": "It's ten minutes on foot.",
+          "native": "São dez minutos a pé."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "There are three banks on this street, and there's one supermarket.",
+      "question": "Quantos bancos há na rua?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Um",
+          "note": "Um é o supermercado: one supermarket."
+        },
+        {
+          "text": "Quatro",
+          "note": "Quatro seria a soma dos bancos com o supermercado."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "Is there a bank here?",
+          "native": "Tem um banco aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The park is between the river and the school.",
+      "native": "O parque fica entre o rio e a escola.",
+      "accepted": [
+        "The park is between the river and the school."
+      ],
+      "traps": [
+        {
+          "match": "The park is between the river in the school",
+          "note": "Between pede and: between X and Y."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "The school is across from the park.",
+          "native": "A escola fica em frente ao parque."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Is there a bakery on this street?",
+      "native": "Tem uma padaria nesta rua?",
+      "accepted": [
+        "Is there a bakery on this street?"
+      ],
+      "traps": [
+        {
+          "match": "Is their a bakery on this street",
+          "note": "Their é “deles”. “Tem” é there."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There aren't any taxis.",
+          "native": "Não tem nenhum táxi."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Go straight for three blocks.",
+      "native": "Siga em frente por três quarteirões.",
+      "accepted": [
+        "Go straight for three blocks."
+      ],
+      "traps": [
+        {
+          "match": "Go straight for tree blocks",
+          "note": "Tree é “árvore”. “Três” é three."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Don't cross here.",
+          "native": "Não atravesse aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "There ___ any chairs in the room.",
+      "native": "Não tem nenhuma cadeira na sala.",
+      "options": [
+        "aren't",
+        "isn't",
+        "don't"
+      ],
+      "accepted": [
+        "aren't"
+      ],
+      "traps": [
+        {
+          "match": "isn't",
+          "note": "Chairs é plural: aren't."
+        },
+        {
+          "match": "don't",
+          "note": "There se nega com be: there aren't."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There is a park near here.",
+          "native": "Tem um parque perto daqui."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The cat is ___ the box. Close it!",
+      "native": "O gato está dentro da caixa. Feche!",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "accepted": [
+        "in"
+      ],
+      "traps": [
+        {
+          "match": "on",
+          "note": "On é em cima. Dentro é in."
+        },
+        {
+          "match": "at",
+          "note": "At indica um ponto. Dentro é in."
+        }
+      ],
+      "why": {
+        "rule": "In é dentro, on é sobre uma superfície ou numa rua, e at é um ponto: in the bag, on Main Street, at the station.",
+        "example": {
+          "target": "The keys are on the table.",
+          "native": "As chaves estão na mesa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It's twenty minutes ___ foot.",
+      "native": "São vinte minutos a pé.",
+      "options": [
+        "on",
+        "by",
+        "at"
+      ],
+      "accepted": [
+        "on"
+      ],
+      "traps": [
+        {
+          "match": "by",
+          "note": "By é para veículos. A pé é on foot."
+        },
+        {
+          "match": "at",
+          "note": "A expressão é on foot."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte usa by, sem the: by bus, by car, by train. A exceção é on foot, “a pé”.",
+        "example": {
+          "target": "She travels by train.",
+          "native": "Ela viaja de trem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The bus stop is ___ from the hotel.",
+      "native": "O ponto fica do outro lado da rua, em frente ao hotel.",
+      "options": [
+        "across",
+        "next",
+        "behind"
+      ],
+      "accepted": [
+        "across"
+      ],
+      "traps": [
+        {
+          "match": "next",
+          "note": "Next combina com to: next to."
+        },
+        {
+          "match": "behind",
+          "note": "Behind não leva from."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "The car is behind the house.",
+          "native": "O carro está atrás da casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Não pare aqui”?",
+      "answer": "Don't stop here.",
+      "wrong": [
+        {
+          "text": "No stop here.",
+          "note": "Para proibir com verbo, use don't."
+        },
+        {
+          "text": "You not stop here.",
+          "note": "Instrução não leva you, e a negação é don't."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Take the second left.",
+          "native": "Entre na segunda à esquerda."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Tem duas escolas aqui”?",
+      "answer": "There are two schools here.",
+      "wrong": [
+        {
+          "text": "Have two schools here.",
+          "note": "“Tem” no sentido de existir é there are."
+        },
+        {
+          "text": "There is two schools here.",
+          "note": "São duas: there are."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There are two hotels on this street.",
+          "native": "Tem dois hotéis nesta rua."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Meu escritório fica na Hill Street”?",
+      "answer": "My office is on Hill Street.",
+      "wrong": [
+        {
+          "text": "My office is at Hill Street.",
+          "note": "At precisa do número: at 20 Hill Street. Só a rua usa on."
+        },
+        {
+          "text": "My office is into Hill Street.",
+          "note": "Into é movimento para dentro."
+        }
+      ],
+      "why": {
+        "rule": "In é dentro, on é sobre uma superfície ou numa rua, e at é um ponto: in the bag, on Main Street, at the station.",
+        "example": {
+          "target": "The hotel is on King Street.",
+          "native": "O hotel fica na King Street."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The hotel is behind of the station.",
+      "native": "O hotel fica atrás da estação.",
+      "accepted": [
+        "The hotel is behind the station"
+      ],
+      "traps": [
+        {
+          "match": "The hotel is in behind the station",
+          "note": "Behind já basta, sem in e sem of."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "It's between the bank and the hotel.",
+          "native": "Fica entre o banco e o hotel."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "There is many cars here.",
+      "native": "Tem muitos carros aqui.",
+      "accepted": [
+        "There are {many|a lot of|lots of} cars here"
+      ],
+      "traps": [
+        {
+          "match": "They are many cars here",
+          "note": "They are é “eles são”. “Tem” é there are."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "Is there a bank here?",
+          "native": "Tem um banco aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "How I get to the hotel?",
+      "native": "Como eu chego ao hotel?",
+      "accepted": [
+        "How {do|can} I get to the hotel?"
+      ],
+      "traps": [
+        {
+          "match": "How do I get at the hotel",
+          "note": "“Chegar a” é get to."
+        }
+      ],
+      "why": {
+        "rule": "Get to é “chegar a”, e get on e get off são “subir” e “descer” do ônibus ou trem.",
+        "example": {
+          "target": "Get off at the next stop.",
+          "native": "Desça na próxima parada."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Entre na segunda rua à direita.",
+      "tokens": [
+        "Take",
+        "the",
+        "second",
+        "street",
+        "on",
+        "the",
+        "right",
+        "two",
+        "at",
+        "turn"
+      ],
+      "accepted": [
+        "Take the second street on the right."
+      ],
+      "traps": [
+        {
+          "match": "Take the two street on the right",
+          "note": "Ordem usa second, não two."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Turn right at the corner.",
+          "native": "Vire à direita na esquina."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Tem uma escola ao lado do hospital.",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "school",
+        "next",
+        "to",
+        "the",
+        "hospital",
+        "are",
+        "of",
+        "have"
+      ],
+      "accepted": [
+        "There is a school next to the hospital."
+      ],
+      "traps": [
+        {
+          "match": "There is a school next of the hospital",
+          "note": "A expressão é next to."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "The café is next to the bank.",
+          "native": "O café fica ao lado do banco."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meus filhos vão à escola a pé.",
+      "tokens": [
+        "My",
+        "children",
+        "go",
+        "to",
+        "school",
+        "on",
+        "foot",
+        "by",
+        "goes",
+        "feet"
+      ],
+      "accepted": [
+        "My children go to school on foot."
+      ],
+      "traps": [
+        {
+          "match": "My children goes to school on foot",
+          "note": "Children é plural: go."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte usa by, sem the: by bus, by car, by train. A exceção é on foot, “a pé”.",
+        "example": {
+          "target": "I go to school by bike.",
+          "native": "Eu vou à escola de bicicleta."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não tem um banco aqui.",
+      "accepted": [
+        "There {isn't|is not} {a|any} bank here",
+        "{There's|There is} no bank here"
+      ],
+      "traps": [
+        {
+          "match": "Doesn't have a bank here",
+          "note": "“Não tem” no sentido de existir é there isn't."
+        }
+      ],
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There aren't any taxis.",
+          "native": "Não tem nenhum táxi."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O restaurante fica atrás do hotel.",
+      "accepted": [
+        "The restaurant is behind the hotel"
+      ],
+      "traps": [
+        {
+          "match": "The restaurant is behind of the hotel",
+          "note": "Behind não leva of."
+        }
+      ],
+      "why": {
+        "rule": "Next to é “ao lado de”, across from é “em frente a, do outro lado”, between é “entre” e behind é “atrás de”.",
+        "example": {
+          "target": "The school is across from the park.",
+          "native": "A escola fica em frente ao parque."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vire à esquerda e siga em frente.",
+      "accepted": [
+        "Turn left{,|} and go straight{| ahead|on| on}"
+      ],
+      "traps": [
+        {
+          "match": "Turn right and go straight",
+          "note": "Right é “direita”. Esquerda é left."
+        }
+      ],
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Go past the church.",
+          "native": "Passe pela igreja."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Turn right at the corner and cross the street.",
+      "native": "Vire à direita na esquina e atravesse a rua.",
+      "why": {
+        "rule": "Para dar direções, use o verbo sozinho, sem you: go straight, turn left. Para negar, comece com don't.",
+        "example": {
+          "target": "Don't cross here.",
+          "native": "Não atravesse aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "There are two restaurants near the station.",
+      "native": "Tem dois restaurantes perto da estação.",
+      "why": {
+        "rule": "“Tem” ou “há” em inglês é there is para um e there are para mais de um. Não use have.",
+        "example": {
+          "target": "There is a park near here.",
+          "native": "Tem um parque perto daqui."
+        }
+      }
+    }
+  ]
+}

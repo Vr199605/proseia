@@ -1,0 +1,836 @@
+{
+  "id": "en-c1-p2",
+  "lang": "en",
+  "level": "c1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "en-c1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota de um curador",
+      "text": "What visitors notice first is the frame. What they notice second is the price. It is only on the third visit, usually on a wet afternoon, that they begin to see the painting. We have therefore decided to remove the frame, hide the price and pray for rain.",
+      "question": "O que o curador deseja?",
+      "answer": "Que olhem de verdade para o quadro",
+      "wrong": [
+        {
+          "text": "Vender a moldura",
+          "note": "A moldura será retirada porque distrai."
+        },
+        {
+          "text": "Que venham menos visitantes",
+          "note": "Ele pede chuva porque é quando as pessoas voltam e olham."
+        }
+      ],
+      "why": {
+        "rule": "What + frase + is destaca o que vem depois: What I need is time. Dá mais peso que I need time.",
+        "example": {
+          "target": "What happened was that we forgot.",
+          "native": "O que aconteceu foi que esquecemos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Trecho de coletiva",
+      "text": "“Minister, did you or did you not receive the watch?” “What I received was a small box.” “And what was in the box?” “I'd rather not speculate.” “Sir, you're wearing it.” “I think what the public really wants to talk about is the economy.”",
+      "question": "Como o ministro reage às perguntas?",
+      "answer": "Foge delas",
+      "wrong": [
+        {
+          "text": "Confessa com calma",
+          "note": "Ele troca o assunto e não admite nada."
+        },
+        {
+          "text": "Responde com dados",
+          "note": "Ele não dá dado nenhum: speculate, economy."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo ou contornar: That's a great question, If I understand you correctly…, I don't have that figure to hand, but…",
+        "example": {
+          "target": "Could you elaborate on that?",
+          "native": "Você poderia desenvolver isso?"
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete de um professor de oratória",
+      "text": "Your speech had three jokes, two statistics and one idea. Next time, bring one joke, one statistic and the same idea, but let us see it from three sides. An audience is like a guest: it doesn't want to be shown the whole house. It wants a chair, a window and something to drink.",
+      "question": "Qual é o conselho principal?",
+      "answer": "Menos coisas, mais profundidade",
+      "wrong": [
+        {
+          "text": "Mais piadas e números",
+          "note": "Ele pede para cortar os dois."
+        },
+        {
+          "text": "Oferecer bebida à plateia",
+          "note": "O convidado é uma comparação."
+        }
+      ],
+      "why": {
+        "rule": "Recursos de fala: grupos de três, repetição, perguntas retóricas e contraste (not X, but Y).",
+        "example": {
+          "target": "It's not a cost; it's an investment.",
+          "native": "Não é um custo, é um investimento."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Legenda de um infográfico",
+      "text": "Roughly one in eight of the world's species is threatened with extinction, by far the highest figure in human history. That number is hard to feel. So try this: look at the eight buttons on your shirt. Now undo one. Do the same tomorrow.",
+      "question": "Para que servem os botões?",
+      "answer": "Para tornar o número concreto",
+      "wrong": [
+        {
+          "text": "Para medir o tempo",
+          "note": "O tomorrow reforça a perda contínua, mas a função é dar corpo ao one in eight."
+        },
+        {
+          "text": "Para pedir roupas mais simples",
+          "note": "A camisa é só um exemplo visual."
+        }
+      ],
+      "why": {
+        "rule": "Para dados: the vast majority, roughly one in five, a tenfold increase, by far. Arredonde: ninguém lembra 19,7%.",
+        "example": {
+          "target": "It's by far the largest.",
+          "native": "É de longe o maior."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega acha que você quer o cargo dele.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "So you're after my job?"
+        }
+      ],
+      "answer": "Not at all. All I'm suggesting is that we share the work.",
+      "wrong": [
+        {
+          "text": "Not at all. All I'm suggesting is to that we share the work.",
+          "note": "Depois de is, só that: sem to."
+        },
+        {
+          "text": "Not at all. All I'm suggesting are that we share the work.",
+          "note": "All I'm suggesting pede singular: is."
+        }
+      ],
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "The thing is, I'm broke.",
+          "native": "A questão é que estou sem dinheiro."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua palestra vai começar, e o público ainda conversa.",
+      "lines": [
+        {
+          "who": "Organizador",
+          "text": "They won't stop talking!"
+        }
+      ],
+      "answer": "Don't worry. I'll open with a question. That usually does it.",
+      "wrong": [
+        {
+          "text": "Don't worry. I'll open by a question. That usually does it.",
+          "note": "Abrir com algo é open with."
+        },
+        {
+          "text": "Don't worry. I'll open with a question. That usually make it.",
+          "note": "That pede singular, e a expressão é that does it."
+        }
+      ],
+      "why": {
+        "rule": "Guie a plateia: This brings me to…, Let's turn to…, As you can see from…, I'll come back to this later.",
+        "example": {
+          "target": "Let's turn to the numbers.",
+          "native": "Vamos aos números."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "The thing is, I'm not sure we can trust him.",
+      "accepted": [
+        "{A questão é|O problema é|O negócio é|A verdade é|É} que {eu |}não {sei|tenho certeza|estou certo de|tenho certeza de} {se|que} {podemos|dá para|a gente pode} {confiar nele}"
+      ],
+      "traps": [
+        {
+          "match": "A coisa não {pode|vai} confiar {nele}",
+          "note": "The thing is é uma fórmula: “a questão é que”."
+        }
+      ],
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "All I did was ask.",
+          "native": "Tudo o que fiz foi perguntar."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Easier said than done.",
+      "accepted": [
+        "{É mais fácil|Mais fácil} {falar|dizer} {do |}que fazer",
+        "Falar é fácil{, difícil é fazer|}",
+        "Falar é fácil, fazer é que é difícil"
+      ],
+      "traps": [
+        {
+          "match": "{É mais fácil|Mais fácil} fazer {do |}que {falar|dizer}",
+          "note": "Easier said: o fácil é dizer."
+        }
+      ],
+      "why": {
+        "rule": "Recursos de fala: grupos de três, repetição, perguntas retóricas e contraste (not X, but Y).",
+        "example": {
+          "target": "So what does this mean?",
+          "native": "Então, o que isso significa?"
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "What I love about public speaking is the silence. Not the silence before. That one's horrible. The other one, when they forget to cough.",
+      "question": "De que silêncio a pessoa gosta?",
+      "answer": "O da plateia atenta",
+      "wrong": [
+        {
+          "text": "O de antes de começar",
+          "note": "That one's horrible."
+        },
+        {
+          "text": "O da sala vazia",
+          "note": "They forget to cough: há gente ali, presa à fala."
+        }
+      ],
+      "why": {
+        "rule": "What + frase + is destaca o que vem depois: What I need is time. Dá mais peso que I need time.",
+        "example": {
+          "target": "What worries me is the cost.",
+          "native": "O que me preocupa é o custo."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nine out of ten people in this room will forget what I say. I'm here for the tenth. If you're the tenth, please don't tell the others.",
+      "question": "Para quem a pessoa diz falar?",
+      "answer": "Para quem vai se lembrar",
+      "wrong": [
+        {
+          "text": "Para a maioria",
+          "note": "Nove em dez vão esquecer: a maioria não é o alvo."
+        },
+        {
+          "text": "Para ninguém",
+          "note": "I'm here for the tenth."
+        }
+      ],
+      "why": {
+        "rule": "Para dados: the vast majority, roughly one in five, a tenfold increase, by far. Arredonde: ninguém lembra 19,7%.",
+        "example": {
+          "target": "One in three children is affected.",
+          "native": "Uma em cada três crianças é afetada."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "If I may answer your second question first: no. As for your first question, I'm afraid the answer to the second one makes it unnecessary.",
+      "question": "O que aconteceu com a primeira pergunta?",
+      "answer": "Ficou sem resposta direta",
+      "wrong": [
+        {
+          "text": "Foi respondida com “não”",
+          "note": "O “não” foi para a segunda pergunta."
+        },
+        {
+          "text": "Foi elogiada",
+          "note": "Não houve elogio: ele a tratou como desnecessária."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo ou contornar: That's a great question, If I understand you correctly…, I don't have that figure to hand, but…",
+        "example": {
+          "target": "If I've understood correctly, you're asking about safety.",
+          "native": "Se entendi bem, você pergunta sobre segurança."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "It's precisely this that makes it valuable.",
+      "native": "É exatamente isto que o torna valioso.",
+      "accepted": [
+        "It's precisely this that makes it valuable."
+      ],
+      "traps": [
+        {
+          "match": "It's precisely these that makes it valuable",
+          "note": "These é plural. O áudio diz this."
+        }
+      ],
+      "why": {
+        "rule": "It is/was + destaque + that ou who isola uma informação: It was Ana who found it (e não outra pessoa).",
+        "example": {
+          "target": "It was the cat that broke it.",
+          "native": "Foi o gato que quebrou."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I'd like you all to close your eyes for a moment.",
+      "native": "Gostaria que todos fechassem os olhos por um momento.",
+      "accepted": [
+        "I'd like you all to close your eyes for a moment."
+      ],
+      "traps": [
+        {
+          "match": "I'd like you all to clothes your eyes for a moment",
+          "note": "Clothes é “roupas”. O verbo é close."
+        }
+      ],
+      "why": {
+        "rule": "Abra com algo concreto: uma pergunta, um número, uma história. Evite pedir desculpas. Depois, dê o mapa: I'll start by…, then…, and finally…",
+        "example": {
+          "target": "By the end, you'll know why.",
+          "native": "No fim, vocês vão saber por quê."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "So where does that leave us?",
+      "native": "Então, em que pé ficamos?",
+      "accepted": [
+        "So where does that leave us?"
+      ],
+      "traps": [
+        {
+          "match": "So where does that live us",
+          "note": "Live é “viver”. O áudio diz leave."
+        }
+      ],
+      "why": {
+        "rule": "Recursos de fala: grupos de três, repetição, perguntas retóricas e contraste (not X, but Y).",
+        "example": {
+          "target": "We came, we saw, we complained.",
+          "native": "Viemos, vimos, reclamamos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "What the city needs ___ more parks.",
+      "native": "O que a cidade precisa é de mais parques.",
+      "options": [
+        "is",
+        "it is",
+        "needs"
+      ],
+      "accepted": [
+        "is"
+      ],
+      "traps": [
+        {
+          "match": "it is",
+          "note": "O it sobra: what the city needs is."
+        },
+        {
+          "match": "needs",
+          "note": "Depois da frase com what, o verbo be."
+        }
+      ],
+      "why": {
+        "rule": "What + frase + is destaca o que vem depois: What I need is time. Dá mais peso que I need time.",
+        "example": {
+          "target": "What we want is respect.",
+          "native": "O que queremos é respeito."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ was in this very room that the treaty was signed.",
+      "native": "Foi exatamente nesta sala que o tratado foi assinado.",
+      "options": [
+        "It",
+        "There",
+        "That"
+      ],
+      "accepted": [
+        "It"
+      ],
+      "traps": [
+        {
+          "match": "There",
+          "note": "There was é “havia”. Para destacar, it was."
+        },
+        {
+          "match": "That",
+          "note": "Para destacar, a fórmula é it was… that."
+        }
+      ],
+      "why": {
+        "rule": "It is/was + destaque + that ou who isola uma informação: It was Ana who found it (e não outra pessoa).",
+        "example": {
+          "target": "It was in 2010 that we met.",
+          "native": "Foi em 2010 que nos conhecemos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I'll begin with the causes and then move ___ to the solutions.",
+      "native": "Vou começar pelas causas e depois passar às soluções.",
+      "options": [
+        "on",
+        "out",
+        "up"
+      ],
+      "accepted": [
+        "on"
+      ],
+      "traps": [
+        {
+          "match": "out",
+          "note": "Move out é “mudar-se”. “Passar a” é move on to."
+        },
+        {
+          "match": "up",
+          "note": "“Passar a” é move on to."
+        }
+      ],
+      "why": {
+        "rule": "Guie a plateia: This brings me to…, Let's turn to…, As you can see from…, I'll come back to this later.",
+        "example": {
+          "target": "I'll come back to that.",
+          "native": "Volto a isso depois."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "There has been a ___ increase in demand: from 10 to 100 orders a day.",
+      "native": "A demanda aumentou dez vezes: de 10 para 100 pedidos por dia.",
+      "options": [
+        "tenfold",
+        "ten",
+        "tenth"
+      ],
+      "accepted": [
+        "tenfold"
+      ],
+      "traps": [
+        {
+          "match": "ten",
+          "note": "“De dez vezes”, antes de increase, é tenfold."
+        },
+        {
+          "match": "tenth",
+          "note": "Tenth é “décimo”."
+        }
+      ],
+      "why": {
+        "rule": "Para dados: the vast majority, roughly one in five, a tenfold increase, by far. Arredonde: ninguém lembra 19,7%.",
+        "example": {
+          "target": "That's a tenfold increase.",
+          "native": "É um aumento de dez vezes."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está bem construída?",
+      "answer": "What I remember most is her laugh.",
+      "wrong": [
+        {
+          "text": "The what I remember most is her laugh.",
+          "note": "What não leva the."
+        },
+        {
+          "text": "What I remember most it is her laugh.",
+          "note": "O it sobra."
+        }
+      ],
+      "why": {
+        "rule": "What + frase + is destaca o que vem depois: What I need is time. Dá mais peso que I need time.",
+        "example": {
+          "target": "What happened was that we forgot.",
+          "native": "O que aconteceu foi que esquecemos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em qual lista as partes têm a mesma forma?",
+      "answer": "to listen, to learn and to act",
+      "wrong": [
+        {
+          "text": "listening, to learn and action",
+          "note": "São três formas diferentes."
+        },
+        {
+          "text": "to listen, learning and that we act",
+          "note": "São três formas diferentes."
+        }
+      ],
+      "why": {
+        "rule": "Recursos de fala: grupos de três, repetição, perguntas retóricas e contraste (not X, but Y).",
+        "example": {
+          "target": "It's not a cost; it's an investment.",
+          "native": "Não é um custo, é um investimento."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Before I move on, are there any questions so far?” O que vem depois?",
+      "answer": "Outra parte da palestra",
+      "wrong": [
+        {
+          "text": "O fim da palestra",
+          "note": "Move on é passar adiante, não terminar."
+        },
+        {
+          "text": "Um intervalo longo",
+          "note": "A frase não anuncia pausa."
+        }
+      ],
+      "why": {
+        "rule": "Guie a plateia: This brings me to…, Let's turn to…, As you can see from…, I'll come back to this later.",
+        "example": {
+          "target": "This brings me to my second point.",
+          "native": "Isso me leva ao segundo ponto."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Is the price that worries me, not the quality.",
+      "native": "É o preço que me preocupa, não a qualidade.",
+      "accepted": [
+        "{It's|It is} the price that worries me, not the quality",
+        "What worries me is the price, not the quality"
+      ],
+      "traps": [
+        {
+          "match": "It's the price what worries me, not the quality",
+          "note": "Depois do destaque, that."
+        }
+      ],
+      "why": {
+        "rule": "It is/was + destaque + that ou who isola uma informação: It was Ana who found it (e não outra pessoa).",
+        "example": {
+          "target": "It's not the money that matters.",
+          "native": "Não é o dinheiro que importa."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "All what I know is that she left early.",
+      "native": "Tudo o que sei é que ela saiu cedo.",
+      "accepted": [
+        "All {that |}I know is that she left early",
+        "All I know is she left early"
+      ],
+      "traps": [
+        {
+          "match": "All which I know is that she left early",
+          "note": "Depois de all, that ou nada."
+        }
+      ],
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "The reason we came is that we care.",
+          "native": "O motivo de termos vindo é que nos importamos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I'd like to start by to thank the organizers.",
+      "native": "Gostaria de começar agradecendo aos organizadores.",
+      "accepted": [
+        "{I'd|I would} like to start by thanking the organizers"
+      ],
+      "traps": [
+        {
+          "match": "{I'd|I would} like to start by thank the organizers",
+          "note": "Depois de by, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "Abra com algo concreto: uma pergunta, um número, uma história. Evite pedir desculpas. Depois, dê o mapa: I'll start by…, then…, and finally…",
+        "example": {
+          "target": "Let me start with a question.",
+          "native": "Vou começar com uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Só o que ele fez foi reclamar.",
+      "tokens": [
+        "All",
+        "he",
+        "did",
+        "was",
+        "complain",
+        "only",
+        "what",
+        "complained"
+      ],
+      "accepted": [
+        "All he did was complain."
+      ],
+      "traps": [
+        {
+          "match": "All he did was complained",
+          "note": "Depois de was, a forma simples: complain."
+        }
+      ],
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "The thing is, I'm broke.",
+          "native": "A questão é que estou sem dinheiro."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Infelizmente, não tenho liberdade para falar disso.",
+      "tokens": [
+        "I'm",
+        "afraid",
+        "I'm",
+        "not",
+        "free",
+        "to",
+        "discuss",
+        "that",
+        "liberty",
+        "about",
+        "discussing"
+      ],
+      "accepted": [
+        "I'm afraid I'm not free to discuss that."
+      ],
+      "traps": [
+        {
+          "match": "I'm afraid I'm not free to discuss about that",
+          "note": "Discuss vem direto com o objeto, sem about."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo ou contornar: That's a great question, If I understand you correctly…, I don't have that figure to hand, but…",
+        "example": {
+          "target": "I'd rather not speculate.",
+          "native": "Prefiro não especular."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não foi por acaso que nos encontramos.",
+      "tokens": [
+        "It",
+        "was",
+        "no",
+        "accident",
+        "that",
+        "we",
+        "met",
+        "not",
+        "by",
+        "wasn't"
+      ],
+      "accepted": [
+        "It was no accident that we met."
+      ],
+      "traps": [
+        {
+          "match": "It was not accident that we met",
+          "note": "A expressão é it was no accident."
+        }
+      ],
+      "why": {
+        "rule": "It is/was + destaque + that ou who isola uma informação: It was Ana who found it (e não outra pessoa).",
+        "example": {
+          "target": "It was the cat that broke it.",
+          "native": "Foi o gato que quebrou."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que me preocupa é o tempo. (o clima)",
+      "accepted": [
+        "What {worries|concerns} me is the weather"
+      ],
+      "traps": [
+        {
+          "match": "What worries me is the time",
+          "note": "Time é o tempo do relógio. O clima é weather."
+        }
+      ],
+      "why": {
+        "rule": "What + frase + is destaca o que vem depois: What I need is time. Dá mais peso que I need time.",
+        "example": {
+          "target": "What worries me is the cost.",
+          "native": "O que me preocupa é o custo."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tudo o que eu quero é dormir.",
+      "accepted": [
+        "All I want is {to sleep|sleep|some sleep}",
+        "All I want to do is sleep"
+      ],
+      "traps": [
+        {
+          "match": "All what I want is to sleep",
+          "note": "Depois de all, that ou nada."
+        }
+      ],
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "All I did was ask.",
+          "native": "Tudo o que fiz foi perguntar."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Uma em cada dez pessoas é canhota.",
+      "accepted": [
+        "One in ten people is left-handed",
+        "One in ten people are left-handed",
+        "One out of {every |}ten people is left-handed"
+      ],
+      "traps": [
+        {
+          "match": "One of ten people is left-handed",
+          "note": "A expressão é one in ten."
+        }
+      ],
+      "why": {
+        "rule": "Para dados: the vast majority, roughly one in five, a tenfold increase, by far. Arredonde: ninguém lembra 19,7%.",
+        "example": {
+          "target": "It's by far the largest.",
+          "native": "É de longe o maior."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "All I'm asking for is a chance.",
+      "native": "Tudo o que peço é uma chance.",
+      "why": {
+        "rule": "All I want is…, The thing is…, The reason why… is that… também destacam. Depois de is, that, não because.",
+        "example": {
+          "target": "The reason we came is that we care.",
+          "native": "O motivo de termos vindo é que nos importamos."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "This brings me to my final point.",
+      "native": "Isso me leva ao meu último ponto.",
+      "why": {
+        "rule": "Guie a plateia: This brings me to…, Let's turn to…, As you can see from…, I'll come back to this later.",
+        "example": {
+          "target": "Let's turn to the numbers.",
+          "native": "Vamos aos números."
+        }
+      }
+    }
+  ]
+}

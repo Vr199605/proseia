@@ -1,0 +1,831 @@
+{
+  "id": "es-a2-p1",
+  "lang": "es",
+  "level": "a2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "es-a2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Hemos cambiado de local. Hemos llevado las mesas, las sillas y casi todos los clientes.",
+      "question": "O que o aviso informa?",
+      "answer": "Uma mudança de endereço",
+      "wrong": [
+        {
+          "text": "O fechamento definitivo",
+          "note": "Só mudaram de local."
+        },
+        {
+          "text": "Uma liquidação",
+          "note": "Não se fala de preços."
+        }
+      ],
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "Han salido.",
+          "native": "Saíram."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Quien ha puesto sal en el azucarero, que sepa que he hecho tres cafés antes de entender nada.",
+      "question": "O que aconteceu?",
+      "answer": "Puseram sal no açucareiro",
+      "wrong": [
+        {
+          "text": "Acabou o café",
+          "note": "Fez três."
+        },
+        {
+          "text": "Quebraram o açucareiro",
+          "note": "Puseram sal nele."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "Ha vuelto.",
+          "native": "Voltou."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Correo",
+      "text": "Ya hemos recibido su paquete. Todavía no hemos encontrado dónde lo hemos puesto.",
+      "question": "Qual é a situação do pacote?",
+      "answer": "Chegou, mas não sabem onde está",
+      "wrong": [
+        {
+          "text": "Ainda não chegou",
+          "note": "Ya hemos recibido."
+        },
+        {
+          "text": "Foi devolvido",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ya é “já”; todavía no é “ainda não”.",
+        "example": {
+          "target": "Ya he terminado.",
+          "native": "Já terminei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "¿Has soñado alguna vez con hablar español? Nosotros también hemos soñado con tener alumnos.",
+      "question": "O que a escola procura, com humor?",
+      "answer": "Alunos",
+      "wrong": [
+        {
+          "text": "Professores",
+          "note": "Sonham ter alunos."
+        },
+        {
+          "text": "Sonhos",
+          "note": "É o gancho do anúncio."
+        }
+      ],
+      "why": {
+        "rule": "Experiências: alguna vez (alguma vez), nunca, una vez, muchas veces.",
+        "example": {
+          "target": "¿Has estado alguna vez en Chile?",
+          "native": "Você já esteve no Chile?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O médico pergunta pelo sono.",
+      "lines": [
+        {
+          "who": "Médico",
+          "text": "¿Ha dormido bien esta semana?"
+        }
+      ],
+      "answer": "No, he dormido muy poco.",
+      "wrong": [
+        {
+          "text": "No, he dormir muy poco.",
+          "note": "Particípio: dormido."
+        },
+        {
+          "text": "No, tengo dormido muy poco.",
+          "note": "He dormido."
+        }
+      ],
+      "followUp": {
+        "who": "Médico",
+        "text": "Vamos a ver por qué."
+      },
+      "why": {
+        "rule": "Com hoy, esta semana, este año e últimamente, o espanhol da Espanha usa o perfecto.",
+        "example": {
+          "target": "Últimamente no he salido.",
+          "native": "Ultimamente não tenho saído."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam pela sua irmã.",
+      "lines": [
+        {
+          "who": "Vecino",
+          "text": "¿Has visto a tu hermana?"
+        }
+      ],
+      "answer": "No, hoy no la he visto.",
+      "wrong": [
+        {
+          "text": "No, hoy no he la visto.",
+          "note": "La antes de he."
+        },
+        {
+          "text": "No, hoy no lo he visto.",
+          "note": "Hermana: la."
+        }
+      ],
+      "followUp": {
+        "who": "Vecino",
+        "text": "Te busca."
+      },
+      "why": {
+        "rule": "O auxiliar e o particípio ficam juntos, e o pronome vem antes do auxiliar.",
+        "example": {
+          "target": "Ya te lo he dicho.",
+          "native": "Já te disse."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¿Habéis terminado el trabajo?",
+      "accepted": [
+        "{Vocês |}{terminaram|acabaram} o trabalho"
+      ],
+      "traps": [
+        {
+          "match": "Vocês determinaram o trabalho",
+          "note": "Terminado é “terminado”."
+        }
+      ],
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "Hoy he comido tarde.",
+          "native": "Hoje comi tarde."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mi abuelo me ha contado algo raro.",
+      "accepted": [
+        "Meu avô me contou {algo|uma coisa} {estranho|estranha}"
+      ],
+      "traps": [
+        {
+          "match": "Meu avô me contou algo raro e valioso de coleção",
+          "note": "Raro é “estranho”."
+        }
+      ],
+      "why": {
+        "rule": "Exquisito é delicioso; raro é estranho; un rato é um momento; apellido é sobrenome.",
+        "example": {
+          "target": "La cena ha estado exquisita.",
+          "native": "O jantar estava delicioso."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "He vuelto a casa porque no he visto la puerta de la oficina abierta. Es domingo.",
+      "question": "Por que voltou?",
+      "answer": "O escritório estava fechado, era domingo",
+      "wrong": [
+        {
+          "text": "Esqueceu as chaves",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Está doente",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "¿Qué has hecho?",
+          "native": "O que você fez?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ya han salido todos. Yo todavía no he encontrado el segundo zapato.",
+      "question": "Por que a pessoa não saiu?",
+      "answer": "Falta um sapato",
+      "wrong": [
+        {
+          "text": "Está esperando os outros",
+          "note": "Já saíram."
+        },
+        {
+          "text": "Ainda é cedo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ya é “já”; todavía no é “ainda não”.",
+        "example": {
+          "target": "Todavía no he comido.",
+          "native": "Ainda não comi."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Solo he cantado en público una vez. Han pedido silencio dos veces.",
+      "question": "Como foi a experiência?",
+      "answer": "Mal recebida",
+      "wrong": [
+        {
+          "text": "Um grande sucesso",
+          "note": "Pediram silêncio."
+        },
+        {
+          "text": "Nunca aconteceu",
+          "note": "Una vez."
+        }
+      ],
+      "why": {
+        "rule": "Experiências: alguna vez (alguma vez), nunca, una vez, muchas veces.",
+        "example": {
+          "target": "Nunca he probado eso.",
+          "native": "Nunca provei isso."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Este verano ha hecho mucho calor.",
+      "native": "Este verão fez muito calor.",
+      "accepted": [
+        "Este verano ha hecho mucho calor."
+      ],
+      "traps": [
+        {
+          "match": "Este verano ha hacido mucho calor",
+          "note": "Hecho."
+        }
+      ],
+      "why": {
+        "rule": "Com hoy, esta semana, este año e últimamente, o espanhol da Espanha usa o perfecto.",
+        "example": {
+          "target": "Esta semana he dormido poco.",
+          "native": "Nesta semana dormi pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No me lo ha contado nadie.",
+      "native": "Ninguém me contou isso.",
+      "accepted": [
+        "No me lo ha contado nadie."
+      ],
+      "traps": [
+        {
+          "match": "No me lo han contado nadie",
+          "note": "Nadie pede singular."
+        }
+      ],
+      "why": {
+        "rule": "O auxiliar e o particípio ficam juntos, e o pronome vem antes do auxiliar.",
+        "example": {
+          "target": "No lo he visto.",
+          "native": "Não o vi."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Hemos comido demasiado.",
+      "native": "Comemos demais.",
+      "accepted": [
+        "Hemos comido demasiado."
+      ],
+      "traps": [
+        {
+          "match": "Hemos comido demasiados",
+          "note": "Demasiado, sem plural."
+        }
+      ],
+      "why": {
+        "rule": "Particípio regular: -ar vira -ado; -er e -ir viram -ido.",
+        "example": {
+          "target": "No he bebido nada.",
+          "native": "Não bebi nada."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mis hijos ___ salido al parque.",
+      "native": "Meus filhos saíram para o parque.",
+      "options": [
+        "han",
+        "ha",
+        "son"
+      ],
+      "accepted": [
+        "han"
+      ],
+      "traps": [
+        {
+          "match": "ha",
+          "note": "Plural: han."
+        },
+        {
+          "match": "son",
+          "note": "Auxiliar é haber."
+        }
+      ],
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "¿Has visto mi móvil?",
+          "native": "Você viu meu celular?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nadie me ha ___ la verdad.",
+      "native": "Ninguém me disse a verdade.",
+      "options": [
+        "dicho",
+        "decido",
+        "diciendo"
+      ],
+      "accepted": [
+        "dicho"
+      ],
+      "traps": [
+        {
+          "match": "decido",
+          "note": "Decir: dicho."
+        },
+        {
+          "match": "diciendo",
+          "note": "Depois de haber, particípio."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "He puesto la mesa.",
+          "native": "Pus a mesa."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Has ___ con la directora?",
+      "native": "Você falou com a diretora?",
+      "options": [
+        "hablado",
+        "hablando",
+        "hablada"
+      ],
+      "accepted": [
+        "hablado"
+      ],
+      "traps": [
+        {
+          "match": "hablando",
+          "note": "Depois de haber, particípio."
+        },
+        {
+          "match": "hablada",
+          "note": "O particípio não muda."
+        }
+      ],
+      "why": {
+        "rule": "Particípio regular: -ar vira -ado; -er e -ir viram -ido.",
+        "example": {
+          "target": "Hemos vivido allí.",
+          "native": "Moramos lá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Son las once y ___ no ha llegado.",
+      "native": "São onze horas e ele ainda não chegou.",
+      "options": [
+        "todavía",
+        "ya",
+        "siempre"
+      ],
+      "accepted": [
+        "todavía"
+      ],
+      "traps": [
+        {
+          "match": "ya",
+          "note": "Ya no é “não mais”."
+        },
+        {
+          "match": "siempre",
+          "note": "Mudaria o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Ya é “já”; todavía no é “ainda não”.",
+        "example": {
+          "target": "¿Ya has llegado?",
+          "native": "Você já chegou?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O particípio de “romper” é:",
+      "answer": "roto",
+      "wrong": [
+        {
+          "text": "rompido",
+          "note": "Irregular."
+        },
+        {
+          "text": "rompe",
+          "note": "É o presente."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "Ha vuelto.",
+          "native": "Voltou."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual coloca o pronome no lugar certo?",
+      "answer": "Te he llamado.",
+      "wrong": [
+        {
+          "text": "He te llamado.",
+          "note": "Te antes de he."
+        },
+        {
+          "text": "He llamado te.",
+          "note": "Te antes de he."
+        }
+      ],
+      "why": {
+        "rule": "O auxiliar e o particípio ficam juntos, e o pronome vem antes do auxiliar.",
+        "example": {
+          "target": "Me he levantado pronto.",
+          "native": "Levantei cedo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Apodo” é:",
+      "answer": "apelido",
+      "wrong": [
+        {
+          "text": "sobrenome",
+          "note": "Sobrenome é apellido."
+        },
+        {
+          "text": "poda de árvore",
+          "note": "Não tem relação."
+        }
+      ],
+      "why": {
+        "rule": "Exquisito é delicioso; raro é estranho; un rato é um momento; apellido é sobrenome.",
+        "example": {
+          "target": "He esperado un rato.",
+          "native": "Esperei um pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ellos ha comido aquí.",
+      "native": "Eles comeram aqui.",
+      "accepted": [
+        "{Ellos |}han comido aquí"
+      ],
+      "traps": [
+        {
+          "match": "Ellos he comido aquí",
+          "note": "Com ellos: han."
+        }
+      ],
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "Han salido.",
+          "native": "Saíram."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He escribido una carta.",
+      "native": "Escrevi uma carta.",
+      "accepted": [
+        "He escrito una carta"
+      ],
+      "traps": [
+        {
+          "match": "He escrita una carta",
+          "note": "Depois de haber não muda."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "¿Qué has hecho?",
+          "native": "O que você fez?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Este año tengo viajado mucho.",
+      "native": "Este ano viajei muito.",
+      "accepted": [
+        "Este año he viajado mucho"
+      ],
+      "traps": [
+        {
+          "match": "Este año ha viajado mucho",
+          "note": "Com yo: he."
+        }
+      ],
+      "why": {
+        "rule": "Com hoy, esta semana, este año e últimamente, o espanhol da Espanha usa o perfecto.",
+        "example": {
+          "target": "Últimamente no he salido.",
+          "native": "Ultimamente não tenho saído."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você limpou a cozinha?",
+      "tokens": [
+        "Has",
+        "limpiado",
+        "la",
+        "cocina",
+        "tienes",
+        "limpio"
+      ],
+      "accepted": [
+        "¿Has limpiado la cocina?"
+      ],
+      "traps": [
+        {
+          "match": "¿Tienes limpiado la cocina?",
+          "note": "Has limpiado."
+        }
+      ],
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "Hoy he comido tarde.",
+          "native": "Hoje comi tarde."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fui a Cuba duas vezes.",
+      "tokens": [
+        "He",
+        "ido",
+        "a",
+        "Cuba",
+        "dos",
+        "veces",
+        "horas",
+        "soy",
+        "en"
+      ],
+      "accepted": [
+        "He ido a Cuba dos veces"
+      ],
+      "traps": [
+        {
+          "match": "He ido en Cuba dos veces",
+          "note": "Ir a."
+        }
+      ],
+      "why": {
+        "rule": "Experiências: alguna vez (alguma vez), nunca, una vez, muchas veces.",
+        "example": {
+          "target": "He ido dos veces.",
+          "native": "Fui duas vezes."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não disseram nada.",
+      "tokens": [
+        "No",
+        "han",
+        "dicho",
+        "nada",
+        "decido",
+        "ha",
+        "nunca"
+      ],
+      "accepted": [
+        "No han dicho nada"
+      ],
+      "traps": [
+        {
+          "match": "No han decido nada",
+          "note": "Dicho."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: hecho, visto, dicho, escrito, puesto, vuelto, abierto, roto.",
+        "example": {
+          "target": "He puesto la mesa.",
+          "native": "Pus a mesa."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Já paguei a conta.",
+      "accepted": [
+        "Ya he pagado la cuenta"
+      ],
+      "traps": [
+        {
+          "match": "Ya tengo pagado la cuenta",
+          "note": "He pagado."
+        }
+      ],
+      "why": {
+        "rule": "Ya é “já”; todavía no é “ainda não”.",
+        "example": {
+          "target": "Ya he terminado.",
+          "native": "Já terminei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ainda não me ligaram.",
+      "accepted": [
+        "{Todavía|Aún} no me han llamado",
+        "No me han llamado {todavía|aún}"
+      ],
+      "traps": [
+        {
+          "match": "Todavía no han me llamado",
+          "note": "Me antes de han."
+        }
+      ],
+      "why": {
+        "rule": "O auxiliar e o particípio ficam juntos, e o pronome vem antes do auxiliar.",
+        "example": {
+          "target": "Ya te lo he dicho.",
+          "native": "Já te disse."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Qual é o seu sobrenome? (usted)",
+      "accepted": [
+        "¿Cuál es su apellido"
+      ],
+      "traps": [
+        {
+          "match": "¿Cuál es su sobrenombre",
+          "note": "Sobrenombre é “apelido”."
+        }
+      ],
+      "why": {
+        "rule": "Exquisito é delicioso; raro é estranho; un rato é um momento; apellido é sobrenome.",
+        "example": {
+          "target": "Ha pasado algo raro.",
+          "native": "Aconteceu algo estranho."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Hoy he tenido mucho trabajo.",
+      "native": "Hoje tive muito trabalho.",
+      "why": {
+        "rule": "Pretérito perfecto: he, has, ha, hemos, han + particípio. Liga o passado ao agora.",
+        "example": {
+          "target": "¿Has visto mi móvil?",
+          "native": "Você viu meu celular?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Has esquiado alguna vez?",
+      "native": "Você já esquiou alguma vez?",
+      "why": {
+        "rule": "Experiências: alguna vez (alguma vez), nunca, una vez, muchas veces.",
+        "example": {
+          "target": "¿Has estado alguna vez en Chile?",
+          "native": "Você já esteve no Chile?"
+        }
+      }
+    }
+  ]
+}

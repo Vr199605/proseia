@@ -1,0 +1,830 @@
+{
+  "id": "en-a2-p7",
+  "lang": "en",
+  "level": "a2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "en-a2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lista de convidados",
+      "text": "We invited forty people, but only a few came because of the storm. There was a lot of cake left, so we took some to the neighbors.",
+      "question": "O que aconteceu na festa?",
+      "answer": "Vieram poucas pessoas",
+      "wrong": [
+        {
+          "text": "Faltou bolo",
+          "note": "A lot of cake left: sobrou muito bolo."
+        },
+        {
+          "text": "Vieram quarenta pessoas",
+          "note": "Quarenta foram convidadas, mas only a few came."
+        }
+      ],
+      "why": {
+        "rule": "A few vai com o que se conta: a few eggs. A little vai com o que não se conta: a little milk. Sem o a, few e little querem dizer “quase nada”.",
+        "example": {
+          "target": "I need a few minutes.",
+          "native": "Preciso de alguns minutos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crítica de teatro",
+      "text": "The young actor spoke clearly and moved well, but the famous one forgot his words twice. The audience laughed kindly.",
+      "question": "Quem foi melhor no palco?",
+      "answer": "O ator jovem",
+      "wrong": [
+        {
+          "text": "O ator famoso",
+          "note": "O famoso esqueceu as falas duas vezes."
+        },
+        {
+          "text": "Os dois foram iguais",
+          "note": "Só o jovem falou com clareza e se moveu bem."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "He works hard.",
+          "native": "Ele trabalha duro."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartaz",
+      "text": "Free swimming classes for adults! Come to learn, not to compete. Classes are twice a week, in the evening. Bring a towel and a few friends.",
+      "question": "Para quem são as aulas?",
+      "answer": "Adultos que querem aprender",
+      "wrong": [
+        {
+          "text": "Atletas que querem competir",
+          "note": "Not to compete: não é para competir."
+        },
+        {
+          "text": "Crianças",
+          "note": "For adults: para adultos."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "He's learning to swim.",
+          "native": "Ele está aprendendo a nadar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem de um filho",
+      "text": "Mom, the apartment is great, but I brought too many clothes and not enough blankets. It's so cold! Can you send me the green one?",
+      "question": "Do que o filho precisa?",
+      "answer": "De um cobertor",
+      "wrong": [
+        {
+          "text": "De roupas",
+          "note": "Too many clothes: roupa ele tem demais."
+        },
+        {
+          "text": "De um apartamento novo",
+          "note": "The apartment is great: ele gostou."
+        }
+      ],
+      "why": {
+        "rule": "Too many e too much são “demais”: too many cars, too much sugar. Not enough é “insuficiente”.",
+        "example": {
+          "target": "You don't get enough sleep.",
+          "native": "Você não dorme o suficiente."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua vizinha pede um favor antes de viajar.",
+      "lines": [
+        {
+          "who": "Vizinha",
+          "text": "Would you mind feeding my cat?"
+        }
+      ],
+      "answer": "Not at all! I love cats.",
+      "wrong": [
+        {
+          "text": "Yes, I'd mind! I love cats.",
+          "note": "Yes, I'd mind quer dizer que você se importaria."
+        },
+        {
+          "text": "Not at all! I love feed cats.",
+          "note": "Depois de love, feeding ou to feed."
+        }
+      ],
+      "why": {
+        "rule": "Depois de enjoy, finish, stop, mind e keep, o próximo verbo leva -ing: I enjoy cooking. Depois de preposição também: good at drawing.",
+        "example": {
+          "target": "I enjoy reading.",
+          "native": "Eu gosto de ler."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O dentista examina seus dentes.",
+      "lines": [
+        {
+          "who": "Dentist",
+          "text": "How often do you brush your teeth?"
+        }
+      ],
+      "answer": "Three times a day.",
+      "wrong": [
+        {
+          "text": "Three times in the day long.",
+          "note": "A expressão é three times a day."
+        },
+        {
+          "text": "For three minutes.",
+          "note": "Isso responde how long."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer a frequência: once a week, twice a month, three times a year. A pergunta é how often?",
+        "example": {
+          "target": "How often do you eat out?",
+          "native": "Com que frequência você come fora?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "He answered the question politely.",
+      "accepted": [
+        "Ele respondeu {à|a} pergunta {educadamente|com educação|de forma educada}"
+      ],
+      "traps": [
+        {
+          "match": "Ele fez a pergunta {educadamente|com educação}",
+          "note": "Answered é “respondeu”. “Fez” a pergunta seria asked."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "You dance well!",
+          "native": "Você dança bem!"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "She's too young to understand.",
+      "accepted": [
+        "Ela é {jovem|nova} demais para {entender|compreender}",
+        "Ela é muito {jovem|nova} para {entender|compreender}"
+      ],
+      "traps": [
+        {
+          "match": "Ela é jovem e entende",
+          "note": "Too young to indica que ela não entende."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "I'm saving money to travel.",
+          "native": "Estou juntando dinheiro para viajar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I love this apartment, but there isn't enough light, and I have too many plants.",
+      "question": "Qual é o problema do apartamento?",
+      "answer": "É escuro",
+      "wrong": [
+        {
+          "text": "É pequeno",
+          "note": "O tamanho não aparece no áudio."
+        },
+        {
+          "text": "Não tem plantas",
+          "note": "I have too many plants: tem plantas demais."
+        }
+      ],
+      "why": {
+        "rule": "Too many e too much são “demais”: too many cars, too much sugar. Not enough é “insuficiente”.",
+        "example": {
+          "target": "I ate too much pizza.",
+          "native": "Comi pizza demais."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My grandmother is ninety, and she's getting stronger every day. She walks to the market and back!",
+      "question": "Como está a avó?",
+      "answer": "Cada vez mais forte",
+      "wrong": [
+        {
+          "text": "Cada vez mais fraca",
+          "note": "Getting stronger: ficando mais forte."
+        },
+        {
+          "text": "Doente",
+          "note": "Ela anda até o mercado e volta."
+        }
+      ],
+      "why": {
+        "rule": "Get + adjetivo é “ficar”: get tired, get sick, get better.",
+        "example": {
+          "target": "I'm getting hungry.",
+          "native": "Estou ficando com fome."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I didn't go to Paris to see museums. I went there to eat!",
+      "question": "Por que a pessoa foi a Paris?",
+      "answer": "Para comer",
+      "wrong": [
+        {
+          "text": "Para ver museus",
+          "note": "I didn't go to see museums."
+        },
+        {
+          "text": "Para trabalhar",
+          "note": "Trabalho não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "We decided to stay.",
+          "native": "Decidimos ficar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "How many times have you seen this show?",
+      "native": "Quantas vezes você viu este programa?",
+      "accepted": [
+        "How many times have you seen this show?"
+      ],
+      "traps": [
+        {
+          "match": "How much times have you seen this show",
+          "note": "Times se contam: how many."
+        }
+      ],
+      "why": {
+        "rule": "A lot of serve para tudo. Em perguntas e negativas, use many (o que se conta) e much (o que não se conta).",
+        "example": {
+          "target": "There aren't many people here.",
+          "native": "Não tem muita gente aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I'm tired of eating the same thing.",
+      "native": "Estou cansado de comer a mesma coisa.",
+      "accepted": [
+        "I'm tired of eating the same thing."
+      ],
+      "traps": [
+        {
+          "match": "I'm tired of eat the same thing",
+          "note": "Depois de preposição, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "Depois de enjoy, finish, stop, mind e keep, o próximo verbo leva -ing: I enjoy cooking. Depois de preposição também: good at drawing.",
+        "example": {
+          "target": "Stop talking, please.",
+          "native": "Parem de falar, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We go camping once a year.",
+      "native": "Nós acampamos uma vez por ano.",
+      "accepted": [
+        "We go camping once a year."
+      ],
+      "traps": [
+        {
+          "match": "We go camping ones a year",
+          "note": "Ones não é “uma vez”. O certo é once."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer a frequência: once a week, twice a month, three times a year. A pergunta é how often?",
+        "example": {
+          "target": "She calls me once a day.",
+          "native": "Ela me liga uma vez por dia."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Hurry! We only have ___ minutes.",
+      "native": "Rápido! Só temos alguns minutos.",
+      "options": [
+        "a few",
+        "a little",
+        "much"
+      ],
+      "accepted": [
+        "a few"
+      ],
+      "traps": [
+        {
+          "match": "a little",
+          "note": "Minutes se contam: a few."
+        },
+        {
+          "match": "much",
+          "note": "Much é para o que não se conta."
+        }
+      ],
+      "why": {
+        "rule": "A few vai com o que se conta: a few eggs. A little vai com o que não se conta: a little milk. Sem o a, few e little querem dizer “quase nada”.",
+        "example": {
+          "target": "Add a little salt.",
+          "native": "Acrescente um pouco de sal."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My father cooks ___, but he never washes the dishes.",
+      "native": "Meu pai cozinha bem, mas nunca lava a louça.",
+      "options": [
+        "well",
+        "good",
+        "nice"
+      ],
+      "accepted": [
+        "well"
+      ],
+      "traps": [
+        {
+          "match": "good",
+          "note": "Good descreve coisas. Para a ação, well."
+        },
+        {
+          "match": "nice",
+          "note": "Nice é adjetivo. Para a ação, well."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "She speaks very quietly.",
+          "native": "Ela fala muito baixinho."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Have you finished ___ your homework?",
+      "native": "Você terminou de fazer a lição?",
+      "options": [
+        "doing",
+        "to do",
+        "do"
+      ],
+      "accepted": [
+        "doing"
+      ],
+      "traps": [
+        {
+          "match": "to do",
+          "note": "Depois de finish, o verbo leva -ing."
+        },
+        {
+          "match": "do",
+          "note": "Depois de finish, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "Depois de enjoy, finish, stop, mind e keep, o próximo verbo leva -ing: I enjoy cooking. Depois de preposição também: good at drawing.",
+        "example": {
+          "target": "She's good at singing.",
+          "native": "Ela é boa em cantar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I can't sleep. There's too ___ noise.",
+      "native": "Não consigo dormir. Tem barulho demais.",
+      "options": [
+        "much",
+        "many",
+        "loud"
+      ],
+      "accepted": [
+        "much"
+      ],
+      "traps": [
+        {
+          "match": "many",
+          "note": "Noise, aqui, não se conta: too much."
+        },
+        {
+          "match": "loud",
+          "note": "Loud é adjetivo. Antes de noise, too much."
+        }
+      ],
+      "why": {
+        "rule": "Too many e too much são “demais”: too many cars, too much sugar. Not enough é “insuficiente”.",
+        "example": {
+          "target": "There are too many people.",
+          "native": "Tem gente demais."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase responde “Why did you go out?”?",
+      "answer": "To get some fresh air.",
+      "wrong": [
+        {
+          "text": "For getting some fresh air I went.",
+          "note": "Para o motivo, use to + verbo."
+        },
+        {
+          "text": "Because of get some fresh air.",
+          "note": "Because of pede substantivo."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "He's learning to swim.",
+          "native": "Ele está aprendendo a nadar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eu fico nervoso antes das provas”?",
+      "answer": "I get nervous before tests.",
+      "wrong": [
+        {
+          "text": "I stay nervous before tests.",
+          "note": "Stay é “permanecer”. A mudança é get."
+        },
+        {
+          "text": "I become nervously before tests.",
+          "note": "Nervously descreve uma ação. Aqui é o adjetivo nervous."
+        }
+      ],
+      "why": {
+        "rule": "Get + adjetivo é “ficar”: get tired, get sick, get better.",
+        "example": {
+          "target": "He got sick on the trip.",
+          "native": "Ele ficou doente na viagem."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual combinação está certa?",
+      "answer": "too many problems",
+      "wrong": [
+        {
+          "text": "too much problems",
+          "note": "Problems se contam: too many."
+        },
+        {
+          "text": "too many homework",
+          "note": "Homework não se conta: too much."
+        }
+      ],
+      "why": {
+        "rule": "A lot of serve para tudo. Em perguntas e negativas, use many (o que se conta) e much (o que não se conta).",
+        "example": {
+          "target": "Do you drink much water?",
+          "native": "Você bebe muita água?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "She speaks very soft.",
+      "native": "Ela fala muito suavemente.",
+      "accepted": [
+        "She speaks very softly"
+      ],
+      "traps": [
+        {
+          "match": "She speak very softly",
+          "note": "Softly está certo, mas com she o verbo é speaks."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "He works hard.",
+          "native": "Ele trabalha duro."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I need buying new shoes.",
+      "native": "Preciso comprar sapatos novos.",
+      "accepted": [
+        "I need to {buy|get} new shoes"
+      ],
+      "traps": [
+        {
+          "match": "I need buy new shoes",
+          "note": "Depois de need vem to + verbo."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "I'm saving money to travel.",
+          "native": "Estou juntando dinheiro para viajar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "How many often do you call your mother?",
+      "native": "Com que frequência você liga para sua mãe?",
+      "accepted": [
+        "How often do you call your mother?"
+      ],
+      "traps": [
+        {
+          "match": "How often you call your mother",
+          "note": "Faltou do para formar a pergunta."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer a frequência: once a week, twice a month, three times a year. A pergunta é how often?",
+        "example": {
+          "target": "I go to the gym twice a week.",
+          "native": "Vou à academia duas vezes por semana."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você gasta dinheiro demais com roupas.",
+      "tokens": [
+        "You",
+        "spend",
+        "too",
+        "much",
+        "money",
+        "on",
+        "clothes",
+        "many",
+        "in",
+        "with"
+      ],
+      "accepted": [
+        "You spend too much money on clothes."
+      ],
+      "traps": [
+        {
+          "match": "You spend too much money with clothes",
+          "note": "Spend money pede on."
+        }
+      ],
+      "why": {
+        "rule": "Too many e too much são “demais”: too many cars, too much sugar. Not enough é “insuficiente”.",
+        "example": {
+          "target": "You don't get enough sleep.",
+          "native": "Você não dorme o suficiente."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles continuaram falando durante o filme.",
+      "tokens": [
+        "They",
+        "kept",
+        "talking",
+        "during",
+        "the",
+        "movie",
+        "to",
+        "talk",
+        "while"
+      ],
+      "accepted": [
+        "They kept talking during the movie."
+      ],
+      "traps": [
+        {
+          "match": "They kept to talk during the movie",
+          "note": "Depois de keep, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "Depois de enjoy, finish, stop, mind e keep, o próximo verbo leva -ing: I enjoy cooking. Depois de preposição também: good at drawing.",
+        "example": {
+          "target": "I enjoy reading.",
+          "native": "Eu gosto de ler."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você consegue aprender isso facilmente.",
+      "tokens": [
+        "You",
+        "can",
+        "learn",
+        "this",
+        "easily",
+        "easy",
+        "to",
+        "learns"
+      ],
+      "accepted": [
+        "You can learn this easily."
+      ],
+      "traps": [
+        {
+          "match": "You can learn this easy",
+          "note": "Para a ação, easily."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "You dance well!",
+          "native": "Você dança bem!"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu estou ficando com sono.",
+      "accepted": [
+        "{I'm|I am} getting {sleepy|tired}"
+      ],
+      "traps": [
+        {
+          "match": "{I'm|I am} staying sleepy",
+          "note": "Stay é “permanecer”. “Ficar”, mudando, é get."
+        }
+      ],
+      "why": {
+        "rule": "Get + adjetivo é “ficar”: get tired, get sick, get better.",
+        "example": {
+          "target": "It gets cold at night.",
+          "native": "Fica frio à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu gosto de aprender coisas novas.",
+      "accepted": [
+        "I {like|love|enjoy} learning new things",
+        "I like to learn new things"
+      ],
+      "traps": [
+        {
+          "match": "I enjoy to learn new things",
+          "note": "Depois de enjoy, learning."
+        }
+      ],
+      "why": {
+        "rule": "Depois de enjoy, finish, stop, mind e keep, o próximo verbo leva -ing: I enjoy cooking. Depois de preposição também: good at drawing.",
+        "example": {
+          "target": "Stop talking, please.",
+          "native": "Parem de falar, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não tem muita água na garrafa.",
+      "accepted": [
+        "There {isn't|is not} {much|a lot of} water in the bottle",
+        "{There's|There is} not {much|a lot of} water in the bottle"
+      ],
+      "traps": [
+        {
+          "match": "There isn't many water in the bottle",
+          "note": "Water não se conta: much."
+        }
+      ],
+      "why": {
+        "rule": "A lot of serve para tudo. Em perguntas e negativas, use many (o que se conta) e much (o que não se conta).",
+        "example": {
+          "target": "We have a lot of work.",
+          "native": "Temos muito trabalho."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "He always listens carefully.",
+      "native": "Ele sempre ouve com atenção.",
+      "why": {
+        "rule": "Para dizer como alguém faz algo, o adjetivo ganha -ly: slow, slowly. Exceções: good vira well, e fast e hard não mudam.",
+        "example": {
+          "target": "She speaks very quietly.",
+          "native": "Ela fala muito baixinho."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I'm here to help you.",
+      "native": "Estou aqui para ajudar você.",
+      "why": {
+        "rule": "Para dizer “para quê”, use to + verbo, não for: I went out to buy bread. Depois de want, need, decide, hope e learn também vem to.",
+        "example": {
+          "target": "We decided to stay.",
+          "native": "Decidimos ficar."
+        }
+      }
+    }
+  ]
+}

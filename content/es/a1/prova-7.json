@@ -1,0 +1,832 @@
+{
+  "id": "es-a1-p7",
+  "lang": "es",
+  "level": "a1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-a1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Hoy no hay metro. Hay autobuses gratis, muy llenos, y bicicletas, muy vacías.",
+      "question": "Qual opção está sobrando?",
+      "answer": "Bicicletas",
+      "wrong": [
+        {
+          "text": "Ônibus",
+          "note": "Estão cheios."
+        },
+        {
+          "text": "Metrô",
+          "note": "Não há."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte com en: en metro, en tren, en coche. A pé é a pie; a cavalo, a caballo.",
+        "example": {
+          "target": "Voy en metro.",
+          "native": "Vou de metrô."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Receta del paseo",
+      "text": "Salga sin mapa, gire donde huela a pan y siéntese en el primer banco con sombra.",
+      "question": "O que guia as viradas?",
+      "answer": "O cheiro de pão",
+      "wrong": [
+        {
+          "text": "O mapa",
+          "note": "Sai sem mapa."
+        },
+        {
+          "text": "As placas",
+          "note": "Não se citam."
+        }
+      ],
+      "why": {
+        "rule": "Indicar o caminho. Tú: gira, sigue, cruza, toma. Usted: gire, siga, cruce, tome.",
+        "example": {
+          "target": "Cruza la calle.",
+          "native": "Atravesse a rua."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cuidado",
+      "text": "En esta ciudad la calzada es para los coches y la acera para las personas. Los patinetes todavía no se han enterado.",
+      "question": "Onde as pessoas devem andar?",
+      "answer": "Na calçada",
+      "wrong": [
+        {
+          "text": "Na pista",
+          "note": "A calzada é dos carros."
+        },
+        {
+          "text": "Em qualquer lugar",
+          "note": "A frase separa."
+        }
+      ],
+      "why": {
+        "rule": "Na rua: calle é rua, acera é calçada, esquina é esquina, cuadra é quarteirão na América, ayuntamiento é prefeitura, carretera é estrada.",
+        "example": {
+          "target": "La acera es estrecha.",
+          "native": "A calçada é estreita."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Piso tranquilo, lejos del ruido, lejos del metro, lejos de todo. Ideal para quien no quiere visitas.",
+      "question": "Qual é a principal característica?",
+      "answer": "Fica longe de tudo",
+      "wrong": [
+        {
+          "text": "É bem servido",
+          "note": "Lejos de todo."
+        },
+        {
+          "text": "É no centro",
+          "note": "O contrário."
+        }
+      ],
+      "why": {
+        "rule": "Distância: cerca de é perto de, lejos de é longe de, a cinco minutos é a cinco minutos.",
+        "example": {
+          "target": "Vivo lejos.",
+          "native": "Moro longe."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua mãe pergunta se você já saiu.",
+      "lines": [
+        {
+          "who": "Mamá",
+          "text": "¿Vienes ya?"
+        }
+      ],
+      "answer": "Sí, voy en el autobús.",
+      "wrong": [
+        {
+          "text": "Sí, vou en el autobús.",
+          "note": "Voy."
+        },
+        {
+          "text": "Sí, voy de autobús.",
+          "note": "En."
+        }
+      ],
+      "followUp": {
+        "who": "Mamá",
+        "text": "La sopa se enfría."
+      },
+      "why": {
+        "rule": "Ir: voy, vas, va, vamos, vais, van. Para o destino, a: voy a la playa, voy al banco.",
+        "example": {
+          "target": "¿Adónde vas?",
+          "native": "Aonde você vai?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega quer entrar sem pagar.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "¿Pasamos sin billete?"
+        }
+      ],
+      "answer": "No, hay que pagar.",
+      "wrong": [
+        {
+          "text": "No, hay de pagar.",
+          "note": "Hay que."
+        },
+        {
+          "text": "No, hay que pagamos.",
+          "note": "Infinitivo."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Era broma."
+      },
+      "why": {
+        "rule": "Obrigação pessoal: tener que + infinitivo. Geral: hay que + infinitivo.",
+        "example": {
+          "target": "Tengo que irme.",
+          "native": "Tenho que ir embora."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Hay obras en la acera.",
+      "accepted": [
+        "{Há|Tem} obras na calçada"
+      ],
+      "traps": [
+        {
+          "match": "Há obras na cera",
+          "note": "Acera é “calçada”."
+        }
+      ],
+      "why": {
+        "rule": "Na rua: calle é rua, acera é calçada, esquina é esquina, cuadra é quarteirão na América, ayuntamiento é prefeitura, carretera é estrada.",
+        "example": {
+          "target": "El ayuntamiento está cerrado.",
+          "native": "A prefeitura está fechada."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Es la tercera parada.",
+      "accepted": [
+        "É {a|o} {terceira parada|terceiro ponto}"
+      ],
+      "traps": [
+        {
+          "match": "É a terça parada",
+          "note": "Tercera é “terceira”."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primero, segundo, tercero. Antes de masculino, primer e tercer.",
+        "example": {
+          "target": "Es la segunda parada.",
+          "native": "É a segunda parada."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La segunda a la derecha, no la primera.",
+      "question": "Qual rua pegar?",
+      "answer": "A segunda à direita",
+      "wrong": [
+        {
+          "text": "A primeira à direita",
+          "note": "No la primera."
+        },
+        {
+          "text": "A segunda à esquerda",
+          "note": "Derecha é direita."
+        }
+      ],
+      "why": {
+        "rule": "Direções: a la derecha, a la izquierda, todo recto, al final, en la esquina.",
+        "example": {
+          "target": "Siga todo recto.",
+          "native": "Siga sempre em frente."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El cine está a veinte minutos andando y a cuarenta en coche, por el tráfico.",
+      "question": "O que é mais rápido?",
+      "answer": "Ir a pé",
+      "wrong": [
+        {
+          "text": "Ir de carro",
+          "note": "Quarenta é mais que vinte."
+        },
+        {
+          "text": "É igual",
+          "note": "20 e 40."
+        }
+      ],
+      "why": {
+        "rule": "Distância: cerca de é perto de, lejos de é longe de, a cinco minutos é a cinco minutos.",
+        "example": {
+          "target": "Está a dos calles.",
+          "native": "Fica a duas ruas."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Hoy vengo en bici; mañana, en silla de ruedas, si sigo así.",
+      "question": "Como a pessoa veio hoje?",
+      "answer": "De bicicleta",
+      "wrong": [
+        {
+          "text": "De cadeira de rodas",
+          "note": "É a piada sobre amanhã."
+        },
+        {
+          "text": "A pé",
+          "note": "En bici."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte com en: en metro, en tren, en coche. A pé é a pie; a cavalo, a caballo.",
+        "example": {
+          "target": "Vamos a pie.",
+          "native": "Vamos a pé."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cierre la puerta al salir.",
+      "native": "Feche a porta ao sair.",
+      "accepted": [
+        "Cierre la puerta al salir."
+      ],
+      "traps": [
+        {
+          "match": "Cierre la puerta a salir",
+          "note": "Al salir."
+        }
+      ],
+      "why": {
+        "rule": "Indicar o caminho. Tú: gira, sigue, cruza, toma. Usted: gire, siga, cruce, tome.",
+        "example": {
+          "target": "Tome el autobús.",
+          "native": "Pegue o ônibus."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Hay que hacer cola.",
+      "native": "É preciso fazer fila.",
+      "accepted": [
+        "Hay que hacer cola."
+      ],
+      "traps": [
+        {
+          "match": "Hay que hacer cala",
+          "note": "Cola é fila."
+        }
+      ],
+      "why": {
+        "rule": "Obrigação pessoal: tener que + infinitivo. Geral: hay que + infinitivo.",
+        "example": {
+          "target": "Hay que pagar aquí.",
+          "native": "É preciso pagar aqui."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vivimos en el cuarto piso.",
+      "native": "Moramos no quarto andar.",
+      "accepted": [
+        "Vivimos en el cuarto piso."
+      ],
+      "traps": [
+        {
+          "match": "Vivimos en el cuatro piso",
+          "note": "Ordinal: cuarto."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primero, segundo, tercero. Antes de masculino, primer e tercer.",
+        "example": {
+          "target": "La primera calle.",
+          "native": "A primeira rua."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Ustedes ___ en tren?",
+      "native": "Vocês vão de trem?",
+      "options": [
+        "van",
+        "vais",
+        "va"
+      ],
+      "accepted": [
+        "van"
+      ],
+      "traps": [
+        {
+          "match": "vais",
+          "note": "Vais é vosotros."
+        },
+        {
+          "match": "va",
+          "note": "Plural: van."
+        }
+      ],
+      "why": {
+        "rule": "Ir: voy, vas, va, vamos, vais, van. Para o destino, a: voy a la playa, voy al banco.",
+        "example": {
+          "target": "Vamos a la plaza.",
+          "native": "Vamos à praça."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Siempre viajo ___ avión.",
+      "native": "Sempre viajo de avião.",
+      "options": [
+        "en",
+        "de",
+        "con"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Em espanhol, en."
+        },
+        {
+          "match": "con",
+          "note": "En avión."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte com en: en metro, en tren, en coche. A pé é a pie; a cavalo, a caballo.",
+        "example": {
+          "target": "Viajan en avión.",
+          "native": "Viajam de avião."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ que mirar antes de cruzar.",
+      "native": "É preciso olhar antes de atravessar.",
+      "options": [
+        "Hay",
+        "Es",
+        "Tiene de"
+      ],
+      "accepted": [
+        "Hay"
+      ],
+      "traps": [
+        {
+          "match": "Es",
+          "note": "A fórmula é hay que."
+        },
+        {
+          "match": "Tiene de",
+          "note": "Hay que."
+        }
+      ],
+      "why": {
+        "rule": "Obrigação pessoal: tener que + infinitivo. Geral: hay que + infinitivo.",
+        "example": {
+          "target": "Tienes que bajar ahora.",
+          "native": "Você tem que descer agora."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El baño está al fondo, ___ la derecha.",
+      "native": "O banheiro é no fundo, à direita.",
+      "options": [
+        "a",
+        "en",
+        "para"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "en",
+          "note": "A la derecha."
+        },
+        {
+          "match": "para",
+          "note": "A la derecha."
+        }
+      ],
+      "why": {
+        "rule": "Direções: a la derecha, a la izquierda, todo recto, al final, en la esquina.",
+        "example": {
+          "target": "Está en la esquina.",
+          "native": "Fica na esquina."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Tú” + ir:",
+      "answer": "vas",
+      "wrong": [
+        {
+          "text": "vais",
+          "note": "Vais é vosotros."
+        },
+        {
+          "text": "va",
+          "note": "Va é él ou usted."
+        }
+      ],
+      "why": {
+        "rule": "Ir: voy, vas, va, vamos, vais, van. Para o destino, a: voy a la playa, voy al banco.",
+        "example": {
+          "target": "Voy al trabajo.",
+          "native": "Vou para o trabalho."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para um amigo:",
+      "answer": "Sigue todo recto.",
+      "wrong": [
+        {
+          "text": "Siga todo recto.",
+          "note": "Siga é usted."
+        },
+        {
+          "text": "Seguir todo recto.",
+          "note": "Infinitivo não orienta um amigo."
+        }
+      ],
+      "why": {
+        "rule": "Indicar o caminho. Tú: gira, sigue, cruza, toma. Usted: gire, siga, cruce, tome.",
+        "example": {
+          "target": "Siga por aquí.",
+          "native": "Siga por aqui."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“La ___ puerta” (1ª)",
+      "answer": "primera",
+      "wrong": [
+        {
+          "text": "primer",
+          "note": "Puerta é feminino."
+        },
+        {
+          "text": "primero",
+          "note": "Feminino: primera."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primero, segundo, tercero. Antes de masculino, primer e tercer.",
+        "example": {
+          "target": "El tercer piso.",
+          "native": "O terceiro andar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Hay que de esperar.",
+      "native": "É preciso esperar.",
+      "accepted": [
+        "Hay que esperar"
+      ],
+      "traps": [
+        {
+          "match": "Hay de esperar",
+          "note": "Falta o que."
+        }
+      ],
+      "why": {
+        "rule": "Obrigação pessoal: tener que + infinitivo. Geral: hay que + infinitivo.",
+        "example": {
+          "target": "Tengo que irme.",
+          "native": "Tenho que ir embora."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El banco está cerca la plaza.",
+      "native": "O banco fica perto da praça.",
+      "accepted": [
+        "El banco está cerca de la plaza"
+      ],
+      "traps": [
+        {
+          "match": "El banco está cerca da la plaza",
+          "note": "Cerca de."
+        }
+      ],
+      "why": {
+        "rule": "Distância: cerca de é perto de, lejos de é longe de, a cinco minutos é a cinco minutos.",
+        "example": {
+          "target": "Está cerca del río.",
+          "native": "Fica perto do rio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vamos en pie al centro.",
+      "native": "Vamos a pé ao centro.",
+      "accepted": [
+        "Vamos a pie al centro"
+      ],
+      "traps": [
+        {
+          "match": "Vamos a pie a el centro",
+          "note": "Al."
+        }
+      ],
+      "why": {
+        "rule": "Meio de transporte com en: en metro, en tren, en coche. A pé é a pie; a cavalo, a caballo.",
+        "example": {
+          "target": "Voy en metro.",
+          "native": "Vou de metrô."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vire à esquerda no semáforo.",
+      "tokens": [
+        "Gira",
+        "a",
+        "la",
+        "izquierda",
+        "en",
+        "el",
+        "semáforo",
+        "esquerda",
+        "al",
+        "lo"
+      ],
+      "accepted": [
+        "Gira a la izquierda en el semáforo"
+      ],
+      "traps": [
+        {
+          "match": "Gira a la izquierda al semáforo",
+          "note": "No semáforo: en el."
+        }
+      ],
+      "why": {
+        "rule": "Indicar o caminho. Tú: gira, sigue, cruza, toma. Usted: gire, siga, cruce, tome.",
+        "example": {
+          "target": "Cruza la calle.",
+          "native": "Atravesse a rua."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não vou ao cinema.",
+      "tokens": [
+        "No",
+        "voy",
+        "al",
+        "cine",
+        "vou",
+        "a_el",
+        "en"
+      ],
+      "accepted": [
+        "No voy al cine"
+      ],
+      "traps": [
+        {
+          "match": "No voy en el cine",
+          "note": "Destino: a."
+        }
+      ],
+      "why": {
+        "rule": "Ir: voy, vas, va, vamos, vais, van. Para o destino, a: voy a la playa, voy al banco.",
+        "example": {
+          "target": "¿Adónde vas?",
+          "native": "Aonde você vai?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Moramos perto do parque.",
+      "tokens": [
+        "Vivimos",
+        "cerca",
+        "del",
+        "parque",
+        "lejos",
+        "de_el",
+        "perto"
+      ],
+      "accepted": [
+        "Vivimos cerca del parque"
+      ],
+      "traps": [
+        {
+          "match": "Vivimos cerca el parque",
+          "note": "Cerca de + el = del."
+        }
+      ],
+      "why": {
+        "rule": "Distância: cerca de é perto de, lejos de é longe de, a cinco minutos é a cinco minutos.",
+        "example": {
+          "target": "Vivo lejos.",
+          "native": "Moro longe."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "(formal) Siga em frente.",
+      "accepted": [
+        "Siga {usted |}todo recto"
+      ],
+      "traps": [
+        {
+          "match": "Sigue todo recto",
+          "note": "Formal: siga."
+        }
+      ],
+      "why": {
+        "rule": "Indicar o caminho. Tú: gira, sigue, cruza, toma. Usted: gire, siga, cruce, tome.",
+        "example": {
+          "target": "Tome el autobús.",
+          "native": "Pegue o ônibus."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vamos de trem.",
+      "accepted": [
+        "{Nosotros |}vamos en tren"
+      ],
+      "traps": [
+        {
+          "match": "Vamos de tren",
+          "note": "En tren."
+        }
+      ],
+      "why": {
+        "rule": "Ir: voy, vas, va, vamos, vais, van. Para o destino, a: voy a la playa, voy al banco.",
+        "example": {
+          "target": "Vamos a la plaza.",
+          "native": "Vamos à praça."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Fica longe daqui?",
+      "accepted": [
+        "¿Está lejos{ de aquí|}"
+      ],
+      "traps": [
+        {
+          "match": "¿Está lejos daqui",
+          "note": "De aquí."
+        }
+      ],
+      "why": {
+        "rule": "Distância: cerca de é perto de, lejos de é longe de, a cinco minutos é a cinco minutos.",
+        "example": {
+          "target": "Está a dos calles.",
+          "native": "Fica a duas ruas."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Prefiero ir andando.",
+      "native": "Prefiro ir a pé.",
+      "why": {
+        "rule": "Meio de transporte com en: en metro, en tren, en coche. A pé é a pie; a cavalo, a caballo.",
+        "example": {
+          "target": "Vamos a pie.",
+          "native": "Vamos a pé."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Al final de la calle, a mano derecha.",
+      "native": "No fim da rua, à direita.",
+      "why": {
+        "rule": "Direções: a la derecha, a la izquierda, todo recto, al final, en la esquina.",
+        "example": {
+          "target": "Gira a la derecha.",
+          "native": "Vire à direita."
+        }
+      }
+    }
+  ]
+}

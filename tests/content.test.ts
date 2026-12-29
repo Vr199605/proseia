@@ -1,0 +1,79 @@
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { resolveExplanations } from '../src/content'
+import { bankSchema, unitSchema, type Exercise } from '../src/content/schema'
+import { expand } from '../src/engine/patterns'
+import { gradeExercise } from '../src/engine/grade'
+
+const root = join(process.cwd(), 'content')
+const files = readdirSync(root, { recursive: true, encoding: 'utf8' }).filter((f) => f.includes('unidade-'))
+
+/** O curso de português é conferido duas vezes: com as explicações em inglês e em espanhol. */
+const variants = (list: string[]) => list.flatMap((f) => (f.startsWith('pt') ? (['en', 'es'] as const) : (['pt'] as const)).map((native) => ({ file: f, native })))
+const read = (file: string, native: 'pt' | 'en' | 'es') => resolveExplanations(JSON.parse(readFileSync(join(root, file), 'utf8')), native)
+
+describe.each(variants(files))('conteúdo $file ($native)', ({ file, native }) => {
+  const parsed = unitSchema.safeParse(read(file, native))
+
+  it('segue o formato e não tem exercício impossível', () => {
+    expect(parsed.error?.issues.map((i) => i.message) ?? []).toEqual([])
+  })
+  it('aceita toda resposta cadastrada e reconhece toda armadilha', () => {
+    if (!parsed.success) throw new Error('conteúdo inválido')
+    for (const ex of parsed.data.lessons.flatMap((l) => l.exercises)) {
+      const grade = (text: string) => gradeExercise(ex, { kind: 'text', text }, parsed.data.lang, native)
+      if ('accepted' in ex) {
+        for (const a of ex.accepted.flatMap(expand)) expect(a, `${ex.id}: espaço antes do apóstrofo`).not.toMatch(/\s['’]\w/)
+        for (const a of ex.accepted.flatMap(expand)) expect(grade(a).correct, `${ex.id}: ${a}`).toBe(true)
+        for (const t of ex.traps) for (const m of expand(t.match)) expect(grade(m).note, `${ex.id}: ${m}`).toBe(t.note)
+      }
+      if (ex.type === 'speak') expect(gradeExercise(ex, { kind: 'speech', transcript: ex.text }, parsed.data.lang, native).correct).toBe(true)
+    }
+  })
+  it('cada lição mistura pelo menos 8 tipos de exercício', () => {
+    if (!parsed.success) throw new Error('conteúdo inválido')
+    for (const l of parsed.data.lessons) expect(new Set(l.exercises.map((e) => e.type)).size).toBeGreaterThanOrEqual(8)
+  })
+})
+
+describe('validação do formato', () => {
+  const load = () => JSON.parse(readFileSync(join(root, 'en/a1/unidade-1.json'), 'utf8'))
+  const breakIt = (type: Exercise['type'], change: (ex: any) => void) => {
+    const u = load()
+    change(u.lessons.flatMap((l: any) => l.exercises).find((e: any) => e.type === type))
+    return unitSchema.safeParse(u).success
+  }
+  it('recusa peças que não montam a frase', () => expect(breakIt('build', (e) => { e.tokens = ['My', 'is'] })).toBe(false))
+  it('recusa lacuna sem opção certa', () => expect(breakIt('gap', (e) => { e.options = ['x', 'y'] })).toBe(false))
+  it('recusa opção repetida', () => expect(breakIt('choice', (e) => { e.wrong[0].text = e.answer })).toBe(false))
+  it('recusa armadilha que já é resposta certa', () => expect(breakIt('translate', (e) => { e.traps = [{ match: e.accepted[0], note: 'x' }] })).toBe(false))
+  it('recusa erro sem explicação', () => expect(breakIt('fix', (e) => { delete e.why })).toBe(false))
+  it('recusa lição com menos de 12 exercícios', () => {
+    const u = load(); u.lessons[0].exercises.pop()
+    expect(unitSchema.safeParse(u).success).toBe(false)
+  })
+})
+
+it('no curso de português, usa a explicação no idioma escolhido', () => {
+  const raw = { rule: { en: 'Use "a"', es: 'Usa "a"' }, list: [{ en: 'x', es: 'y' }], n: 1 }
+  expect(resolveExplanations(raw, 'es')).toEqual({ rule: 'Usa "a"', list: ['y'], n: 1 })
+})
+
+describe.each(variants(readdirSync(root, { recursive: true, encoding: 'utf8' }).filter((f) => f.includes('prova-'))))('banco $file ($native)', ({ file, native }) => {
+  const parsed = bankSchema.safeParse(read(file, native))
+  const unit = unitSchema.parse(read(file.replace('prova-', 'unidade-'), native))
+  it('segue o formato e tem o mínimo por habilidade', () => expect(parsed.error?.issues.map((i) => i.message) ?? []).toEqual([]))
+  it('aceita as respostas, reconhece as armadilhas e não repete exercício de lição', () => {
+    if (!parsed.success) throw new Error('banco inválido')
+    const key = (e: Exercise) => JSON.stringify('accepted' in e ? [e.type, e.accepted, 'sentence' in e ? e.sentence : ''] : e.type === 'speak' ? e.text : [e.type, 'text' in e ? e.text : 'audio' in e ? e.audio : 'question' in e ? e.question : 'lines' in e ? e.lines : e.id])
+    const taught = new Set(unit.lessons.flatMap((l) => l.exercises).map(key))
+    for (const ex of parsed.data.questions) {
+      expect(taught.has(key(ex)), ex.id).toBe(false)
+      if (!('accepted' in ex)) continue
+      const grade = (text: string) => gradeExercise(ex, { kind: 'text', text }, parsed.data.lang, native)
+      for (const a of ex.accepted.flatMap(expand)) expect(grade(a).correct, `${ex.id}: ${a}`).toBe(true)
+      for (const t of ex.traps) for (const m of expand(t.match)) expect(grade(m).note, `${ex.id}: ${m}`).toBe(t.note)
+    }
+  })
+})

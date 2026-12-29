@@ -1,0 +1,834 @@
+{
+  "id": "en-b2-p1",
+  "lang": "en",
+  "level": "b2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "en-b2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem a um fornecedor",
+      "text": "Hello, I was wondering if you could tell me whether my order has been shipped. Your website says “on its way”, your app says “preparing”, and the man at my door says he is delivering a sofa to number 14. I ordered a lamp, and I live at number 40.",
+      "question": "Qual é o problema?",
+      "answer": "As informações não batem",
+      "wrong": [
+        {
+          "text": "O sofá veio quebrado",
+          "note": "O sofá é de outra casa. Do estado dele nada se diz."
+        },
+        {
+          "text": "A lâmpada chegou trocada",
+          "note": "A lâmpada ainda não chegou."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas indiretas soam mais gentis: Could you tell me when it starts? Depois da abertura, a ordem é a de uma frase comum.",
+        "example": {
+          "target": "Do you happen to know who's in charge?",
+          "native": "Você por acaso sabe quem é o responsável?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avaliação de desempenho",
+      "text": "Colin's reports are detailed, and he is always the first to arrive. It might be helpful for him to let others finish their sentences from time to time. Several colleagues have mentioned this. Or rather, they began to.",
+      "question": "Qual é a crítica a Colin?",
+      "answer": "Interrompe os outros",
+      "wrong": [
+        {
+          "text": "Escreve relatórios longos",
+          "note": "Detailed, aqui, é um elogio."
+        },
+        {
+          "text": "Chega atrasado",
+          "note": "He is always the first to arrive."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar sem atacar, amorteça: I'm afraid I don't agree, It might be better to…, That's not quite how I see it.",
+        "example": {
+          "target": "It might be better to wait.",
+          "native": "Talvez seja melhor esperar."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Quadro de avisos",
+      "text": "The kitchen will be closed until Thursday. All personal food must be removed by 5 p.m. today. Anything left in the fridge will be thrown away, including the cheese labelled “1997”, whose owner we would very much like to meet.",
+      "question": "Até quando se pode tirar a comida?",
+      "answer": "Hoje às cinco",
+      "wrong": [
+        {
+          "text": "Quinta-feira",
+          "note": "Until Thursday é o tempo que a cozinha fica fechada."
+        },
+        {
+          "text": "Quando o dono do queijo aparecer",
+          "note": "O prazo é o mesmo para todos: by 5 p.m. today."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar decisões, diga quem faz o quê e até quando: by marca o prazo final, until marca a duração.",
+        "example": {
+          "target": "We'll be here until six.",
+          "native": "Estaremos aqui até as seis."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Trecho de palestra",
+      "text": "To begin with, let me tell you what this talk is not about. It's not about working harder. As for working smarter, I've never met anyone who planned to work more stupidly. What I'd like to discuss is working less, and why your boss should pay you the same for it.",
+      "question": "Qual é o tema da palestra?",
+      "answer": "Trabalhar menos ganhando o mesmo",
+      "wrong": [
+        {
+          "text": "Trabalhar com mais esforço",
+          "note": "It's not about working harder."
+        },
+        {
+          "text": "Trabalhar de forma mais inteligente",
+          "note": "Ele faz piada com essa ideia e a descarta."
+        }
+      ],
+      "why": {
+        "rule": "Sinais de discurso guiam quem ouve: First of all, Moving on to…, As I was saying, To sum up, By the way.",
+        "example": {
+          "target": "To sum up, we agree on the price.",
+          "native": "Resumindo, concordamos quanto ao preço."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa reunião, você perdeu o fio porque a ligação caiu.",
+      "lines": [
+        {
+          "who": "Chefe",
+          "text": "…so that's the plan. Is everyone happy?"
+        }
+      ],
+      "answer": "Sorry, you broke up for a moment. Could you go over the last part again?",
+      "wrong": [
+        {
+          "text": "Sorry, you broke down for a moment. Could you go over the last part again?",
+          "note": "Break down é “quebrar” ou “chorar”. A ligação que falha é break up."
+        },
+        {
+          "text": "Sorry, you broke up for a moment. Could you going over the last part again?",
+          "note": "Depois de could you, a forma simples: go over."
+        }
+      ],
+      "why": {
+        "rule": "Para interromper com educação: Sorry to interrupt, but…, If I could just add something…, Can I come in here?",
+        "example": {
+          "target": "If I could just add one thing, we need more staff.",
+          "native": "Se eu puder acrescentar uma coisa, precisamos de mais gente."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O colega ao lado ouve música alta.",
+      "lines": [
+        {
+          "who": "Você",
+          "text": "Excuse me, would you mind turning that down a bit?"
+        },
+        {
+          "who": "Colega",
+          "text": "Oh, I'm so sorry! I didn't realize."
+        }
+      ],
+      "answer": "No problem. Thanks!",
+      "wrong": [
+        {
+          "text": "Yes, I do mind. Thanks!",
+          "note": "Ele já se desculpou e vai abaixar. Essa resposta não combina."
+        },
+        {
+          "text": "No problem. Turn it up!",
+          "note": "Turn up é “aumentar”."
+        }
+      ],
+      "why": {
+        "rule": "Would you mind pede verbo com -ing. Se o outro é quem faz a ação de você, use if: Would you mind if I left early? (com passado).",
+        "example": {
+          "target": "Would you mind repeating that?",
+          "native": "Você se importaria de repetir?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I'd rather not discuss it now.",
+      "accepted": [
+        "{Eu |}{prefiro|preferiria|preferia} não {discutir|falar sobre|conversar sobre|tratar de|falar de} {isso|isto|o assunto} {agora|neste momento}"
+      ],
+      "traps": [
+        {
+          "match": "{Eu |}{prefiro|preferiria} {discutir|falar sobre} {isso|isto} agora",
+          "note": "I'd rather not é “prefiro não”."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar sem atacar, amorteça: I'm afraid I don't agree, It might be better to…, That's not quite how I see it.",
+        "example": {
+          "target": "I have a few concerns about this.",
+          "native": "Tenho algumas preocupações quanto a isso."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Getting back to the point, who's going to pay for it?",
+      "accepted": [
+        "Voltando ao {assunto|ponto|tema|que interessa}{,|} quem {vai|irá} pagar {por isso|isso|por isto|isto}"
+      ],
+      "traps": [
+        {
+          "match": "{Chegando|Voltando} ao ponto de ônibus{,|} quem {vai|irá} pagar",
+          "note": "The point é o assunto principal."
+        }
+      ],
+      "why": {
+        "rule": "Sinais de discurso guiam quem ouve: First of all, Moving on to…, As I was saying, To sum up, By the way.",
+        "example": {
+          "target": "As I was saying, it's risky.",
+          "native": "Como eu dizia, é arriscado."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I didn't want to bother you, but there's a tiny problem with the car. When I say tiny… would you mind coming to the river?",
+      "question": "O que deve ter acontecido?",
+      "answer": "O carro caiu no rio",
+      "wrong": [
+        {
+          "text": "O carro ficou sem gasolina",
+          "note": "O convite para ir ao rio dá a pista."
+        },
+        {
+          "text": "O problema é pequeno mesmo",
+          "note": "A pessoa hesita ao dizer tiny: é bem pior."
+        }
+      ],
+      "why": {
+        "rule": "Para suavizar um pedido, use formas no passado: I was wondering, I wanted to ask, would it be possible to. O sentido continua sendo de agora.",
+        "example": {
+          "target": "I wanted to ask about the budget.",
+          "native": "Eu queria perguntar sobre o orçamento."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Do you happen to know if this train goes to Leeds? You do? Oh, good. And does it?",
+      "question": "Por que a pessoa pergunta de novo?",
+      "answer": "O outro só disse que sabia",
+      "wrong": [
+        {
+          "text": "Ela não ouviu a resposta",
+          "note": "Ela ouviu. É que ele só respondeu à primeira parte: do you know?"
+        },
+        {
+          "text": "O trem mudou de destino",
+          "note": "Nada no áudio fala de mudança."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas indiretas soam mais gentis: Could you tell me when it starts? Depois da abertura, a ordem é a de uma frase comum.",
+        "example": {
+          "target": "I'd like to know what went wrong.",
+          "native": "Eu gostaria de saber o que deu errado."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "You have until noon to change my mind. It's five to twelve, so I'd skip the introduction if I were you.",
+      "question": "Quanto tempo resta à outra pessoa?",
+      "answer": "Cinco minutos",
+      "wrong": [
+        {
+          "text": "Meio dia inteiro",
+          "note": "Noon é “meio-dia”, a hora, e são cinco para o meio-dia."
+        },
+        {
+          "text": "Até meia-noite",
+          "note": "Meia-noite é midnight."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar decisões, diga quem faz o quê e até quando: by marca o prazo final, until marca a duração.",
+        "example": {
+          "target": "Let's follow up on this next week.",
+          "native": "Vamos retomar isso na semana que vem."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "In other words, we can't afford it.",
+      "native": "Em outras palavras, não temos como pagar.",
+      "accepted": [
+        "In other words, we can't afford it."
+      ],
+      "traps": [
+        {
+          "match": "In other worlds, we can't afford it",
+          "note": "Worlds é “mundos”. “Palavras” é words."
+        }
+      ],
+      "why": {
+        "rule": "Sinais de discurso guiam quem ouve: First of all, Moving on to…, As I was saying, To sum up, By the way.",
+        "example": {
+          "target": "Moving on to the next item, let's talk about sales.",
+          "native": "Passando ao próximo item, vamos falar de vendas."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Would you mind if I sat here?",
+      "native": "Você se importaria se eu me sentasse aqui?",
+      "accepted": [
+        "Would you mind if I sat here?"
+      ],
+      "traps": [
+        {
+          "match": "Would you mind if I sad here",
+          "note": "Sad é “triste”. O passado de sit é sat."
+        }
+      ],
+      "why": {
+        "rule": "Would you mind pede verbo com -ing. Se o outro é quem faz a ação de você, use if: Would you mind if I left early? (com passado).",
+        "example": {
+          "target": "Would you mind if I opened the window?",
+          "native": "Você se importaria se eu abrisse a janela?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I'm not entirely sure that's a good idea.",
+      "native": "Não tenho total certeza de que seja uma boa ideia.",
+      "accepted": [
+        "I'm not entirely sure that's a good idea."
+      ],
+      "traps": [
+        {
+          "match": "I'm not entire sure that's a good idea",
+          "note": "Antes de adjetivo, entirely."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar sem atacar, amorteça: I'm afraid I don't agree, It might be better to…, That's not quite how I see it.",
+        "example": {
+          "target": "I'm not entirely convinced.",
+          "native": "Não estou totalmente convencido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We were ___ you might consider a discount.",
+      "native": "Esperávamos que vocês pudessem considerar um desconto.",
+      "options": [
+        "hoping",
+        "hoped",
+        "hope"
+      ],
+      "accepted": [
+        "hoping"
+      ],
+      "traps": [
+        {
+          "match": "hoped",
+          "note": "Com were, a forma com -ing: were hoping."
+        },
+        {
+          "match": "hope",
+          "note": "Com were, a forma com -ing: were hoping."
+        }
+      ],
+      "why": {
+        "rule": "Para suavizar um pedido, use formas no passado: I was wondering, I wanted to ask, would it be possible to. O sentido continua sendo de agora.",
+        "example": {
+          "target": "We were hoping you could join us.",
+          "native": "Esperávamos que você pudesse participar."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I can't leave ___ my replacement arrives.",
+      "native": "Não posso sair até meu substituto chegar.",
+      "options": [
+        "until",
+        "by",
+        "during"
+      ],
+      "accepted": [
+        "until"
+      ],
+      "traps": [
+        {
+          "match": "by",
+          "note": "By não vai antes de uma frase assim. Para algo que continua até lá, until."
+        },
+        {
+          "match": "during",
+          "note": "During pede substantivo."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar decisões, diga quem faz o quê e até quando: by marca o prazo final, until marca a duração.",
+        "example": {
+          "target": "I'll send it by Friday.",
+          "native": "Mando até sexta, no máximo."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "As ___ the hotel, we've booked twelve rooms.",
+      "native": "Quanto ao hotel, reservamos doze quartos.",
+      "options": [
+        "for",
+        "to",
+        "about"
+      ],
+      "accepted": [
+        "for"
+      ],
+      "traps": [
+        {
+          "match": "to",
+          "note": "A expressão para “quanto a” é as for."
+        },
+        {
+          "match": "about",
+          "note": "As about não existe. “Quanto a” é as for."
+        }
+      ],
+      "why": {
+        "rule": "Sinais de discurso guiam quem ouve: First of all, Moving on to…, As I was saying, To sum up, By the way.",
+        "example": {
+          "target": "To sum up, we agree on the price.",
+          "native": "Resumindo, concordamos quanto ao preço."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I'm not sure ___ we should accept or not.",
+      "native": "Não sei se devemos aceitar ou não.",
+      "options": [
+        "whether",
+        "that",
+        "what"
+      ],
+      "accepted": [
+        "whether"
+      ],
+      "traps": [
+        {
+          "match": "that",
+          "note": "Com “ou não”, a dúvida pede whether."
+        },
+        {
+          "match": "what",
+          "note": "What é “o que”. “Se” é whether."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas indiretas soam mais gentis: Could you tell me when it starts? Depois da abertura, a ordem é a de uma frase comum.",
+        "example": {
+          "target": "I was wondering if you had a minute.",
+          "native": "Eu queria saber se você tem um minuto."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Isso não está na pauta de hoje”?",
+      "answer": "That's not on today's agenda.",
+      "wrong": [
+        {
+          "text": "That's not in today's calendar.",
+          "note": "Calendar é a agenda de compromissos. A pauta é agenda, com on."
+        },
+        {
+          "text": "That's not on today's minutes.",
+          "note": "Minutes é a ata, escrita durante a reunião."
+        }
+      ],
+      "why": {
+        "rule": "Palavras de reunião: agenda é a pauta, minutes é a ata, deadline é o prazo, e “agenda” de compromissos é calendar ou schedule.",
+        "example": {
+          "target": "We met the deadline.",
+          "native": "Cumprimos o prazo."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual pergunta está bem formada?",
+      "answer": "Would you mind if I borrowed your pen?",
+      "wrong": [
+        {
+          "text": "Would you mind if I borrowing your pen?",
+          "note": "Com if, o verbo é conjugado: borrowed."
+        },
+        {
+          "text": "Would you mind to lend me your pen?",
+          "note": "Sem if, would you mind pede -ing: lending."
+        }
+      ],
+      "why": {
+        "rule": "Would you mind pede verbo com -ing. Se o outro é quem faz a ação de você, use if: Would you mind if I left early? (com passado).",
+        "example": {
+          "target": "Would you mind not smoking?",
+          "native": "Você se importaria de não fumar?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Let me play devil's advocate.” O que a pessoa vai fazer?",
+      "answer": "Defender o lado contrário para testar a ideia",
+      "wrong": [
+        {
+          "text": "Contratar um advogado",
+          "note": "É uma expressão. Advocate, aqui, é “defensor”."
+        },
+        {
+          "text": "Encerrar a discussão",
+          "note": "Ao contrário: ela vai levantar objeções."
+        }
+      ],
+      "why": {
+        "rule": "Para interromper com educação: Sorry to interrupt, but…, If I could just add something…, Can I come in here?",
+        "example": {
+          "target": "Sorry to interrupt, but we're out of time.",
+          "native": "Desculpe interromper, mas nosso tempo acabou."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I was wondering could you give me a hand.",
+      "native": "Eu queria saber se você poderia me dar uma mão.",
+      "accepted": [
+        "I was wondering {if|whether} you could give me a hand"
+      ],
+      "traps": [
+        {
+          "match": "I was wondering that you could give me a hand",
+          "note": "A dúvida é “se”: if ou whether."
+        }
+      ],
+      "why": {
+        "rule": "Para suavizar um pedido, use formas no passado: I was wondering, I wanted to ask, would it be possible to. O sentido continua sendo de agora.",
+        "example": {
+          "target": "Would it be possible to start at ten?",
+          "native": "Seria possível começar às dez?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The report has to be ready until Monday morning.",
+      "native": "O relatório tem que estar pronto até segunda de manhã.",
+      "accepted": [
+        "The report {has to|must|needs to} be ready by Monday morning"
+      ],
+      "traps": [
+        {
+          "match": "The report has to be ready in Monday morning",
+          "note": "Dia da semana não vai com in, e o prazo é by."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar decisões, diga quem faz o quê e até quando: by marca o prazo final, until marca a duração.",
+        "example": {
+          "target": "We'll be here until six.",
+          "native": "Estaremos aqui até as seis."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Can I to say something about that?",
+      "native": "Posso dizer algo sobre isso?",
+      "accepted": [
+        "{Can|Could|May} I say something about that"
+      ],
+      "traps": [
+        {
+          "match": "Can I saying something about that",
+          "note": "Depois de can, a forma simples: say."
+        }
+      ],
+      "why": {
+        "rule": "Para interromper com educação: Sorry to interrupt, but…, If I could just add something…, Can I come in here?",
+        "example": {
+          "target": "Could I finish my point?",
+          "native": "Posso concluir meu raciocínio?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Seria possível mudar o horário?",
+      "tokens": [
+        "Would",
+        "it",
+        "be",
+        "possible",
+        "to",
+        "change",
+        "the",
+        "time",
+        "changing",
+        "that",
+        "is"
+      ],
+      "accepted": [
+        "Would it be possible to change the time?"
+      ],
+      "traps": [
+        {
+          "match": "Would be possible to change the time",
+          "note": "Falta o sujeito it."
+        }
+      ],
+      "why": {
+        "rule": "Para suavizar um pedido, use formas no passado: I was wondering, I wanted to ask, would it be possible to. O sentido continua sendo de agora.",
+        "example": {
+          "target": "I wanted to ask about the budget.",
+          "native": "Eu queria perguntar sobre o orçamento."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Receio que não seja tão simples assim.",
+      "tokens": [
+        "I'm",
+        "afraid",
+        "it's",
+        "not",
+        "that",
+        "simple",
+        "fear",
+        "so",
+        "isn't"
+      ],
+      "accepted": [
+        "I'm afraid it's not that simple."
+      ],
+      "traps": [
+        {
+          "match": "I'm afraid it's not so that simple",
+          "note": "Escolha um: so simple ou that simple."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar sem atacar, amorteça: I'm afraid I don't agree, It might be better to…, That's not quite how I see it.",
+        "example": {
+          "target": "It might be better to wait.",
+          "native": "Talvez seja melhor esperar."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Alguém sabe onde o carregador está?",
+      "tokens": [
+        "Does",
+        "anyone",
+        "know",
+        "where",
+        "the",
+        "charger",
+        "is",
+        "do",
+        "knows",
+        "it"
+      ],
+      "accepted": [
+        "Does anyone know where the charger is?"
+      ],
+      "traps": [
+        {
+          "match": "Does anyone know where is the charger",
+          "note": "Dentro de outra pergunta, a ordem é normal."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas indiretas soam mais gentis: Could you tell me when it starts? Depois da abertura, a ordem é a de uma frase comum.",
+        "example": {
+          "target": "Do you happen to know who's in charge?",
+          "native": "Você por acaso sabe quem é o responsável?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você poderia me dizer onde fica a sala de reuniões?",
+      "accepted": [
+        "{Could|Can|Would} you tell me where the {meeting|conference} room is"
+      ],
+      "traps": [
+        {
+          "match": "Could you tell me where is the meeting room",
+          "note": "Dentro de outra pergunta, a ordem é normal: where the room is."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas indiretas soam mais gentis: Could you tell me when it starts? Depois da abertura, a ordem é a de uma frase comum.",
+        "example": {
+          "target": "I'd like to know what went wrong.",
+          "native": "Eu gostaria de saber o que deu errado."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu preciso de uma resposta até quarta.",
+      "accepted": [
+        "I need {an answer|a reply|a response} by Wednesday"
+      ],
+      "traps": [
+        {
+          "match": "I need an answer until Wednesday",
+          "note": "É um prazo final: by."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar decisões, diga quem faz o quê e até quando: by marca o prazo final, until marca a duração.",
+        "example": {
+          "target": "Let's follow up on this next week.",
+          "native": "Vamos retomar isso na semana que vem."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Desculpe, posso terminar?",
+      "accepted": [
+        "{Sorry|I'm sorry|Excuse me}{,|} {can|could|may} I finish"
+      ],
+      "traps": [
+        {
+          "match": "Sorry, can I to finish",
+          "note": "Depois de can, sem to."
+        }
+      ],
+      "why": {
+        "rule": "Para interromper com educação: Sorry to interrupt, but…, If I could just add something…, Can I come in here?",
+        "example": {
+          "target": "If I could just add one thing, we need more staff.",
+          "native": "Se eu puder acrescentar uma coisa, precisamos de mais gente."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Would you mind if I joined you?",
+      "native": "Você se importaria se eu me juntasse a vocês?",
+      "why": {
+        "rule": "Would you mind pede verbo com -ing. Se o outro é quem faz a ação de você, use if: Would you mind if I left early? (com passado).",
+        "example": {
+          "target": "Would you mind repeating that?",
+          "native": "Você se importaria de repetir?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "To sum up, we need more time and more money.",
+      "native": "Resumindo, precisamos de mais tempo e mais dinheiro.",
+      "why": {
+        "rule": "Sinais de discurso guiam quem ouve: First of all, Moving on to…, As I was saying, To sum up, By the way.",
+        "example": {
+          "target": "As I was saying, it's risky.",
+          "native": "Como eu dizia, é arriscado."
+        }
+      }
+    }
+  ]
+}

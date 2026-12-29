@@ -1,0 +1,828 @@
+{
+  "id": "es-a2-p3",
+  "lang": "es",
+  "level": "a2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "es-a2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Tuve que salir. Puse tu cena en la nevera y el gato en el balcón. Espero no haber confundido el orden.",
+      "question": "O que foi para a geladeira, em princípio?",
+      "answer": "O jantar",
+      "wrong": [
+        {
+          "text": "O gato",
+          "note": "Foi para a sacada."
+        },
+        {
+          "text": "As chaves",
+          "note": "Não se citam."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido irregular com raiz em u: estar (estuve), tener (tuve), poder (pude), poner (puse), saber (supe).",
+        "example": {
+          "target": "Tuve un problema.",
+          "native": "Tive um problema."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "No vine porque no quise despertar al bebé. Luego recordé que el bebé es vuestro, no mío.",
+      "question": "Por que a pessoa não veio?",
+      "answer": "Para não acordar o bebê",
+      "wrong": [
+        {
+          "text": "Porque estava doente",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Porque não foi convidada",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Raiz em i: hacer (hice, hizo), venir (vine), querer (quise).",
+        "example": {
+          "target": "¿Cuándo viniste?",
+          "native": "Quando você veio?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pantalla del aeropuerto",
+      "text": "Vuelo 204: retrasado. Vuelo 305: retrasado. Cafetería: abierta, y encantada.",
+      "question": "Quem está satisfeito com os atrasos?",
+      "answer": "A lanchonete",
+      "wrong": [
+        {
+          "text": "Os passageiros",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O voo 204",
+          "note": "Está atrasado."
+        }
+      ],
+      "why": {
+        "rule": "Coger (Espanha) ou tomar (América) um transporte; bajar de, subir a; ir en tren, en avión; a pie.",
+        "example": {
+          "target": "Vamos en avión.",
+          "native": "Vamos de avião."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dedicatoria",
+      "text": "Para mi padre, que condujo mil kilómetros por una tortilla.",
+      "question": "Por que o pai dirigiu tanto?",
+      "answer": "Por causa de uma tortilha",
+      "wrong": [
+        {
+          "text": "Para entregar uma tortilha",
+          "note": "Por indica o motivo."
+        },
+        {
+          "text": "Para visitar a filha",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para indica destino, prazo e finalidade; por indica causa, meio, lugar de passagem e troca.",
+        "example": {
+          "target": "Pasamos por Toledo.",
+          "native": "Passamos por Toledo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falta toalha no quarto.",
+      "lines": [
+        {
+          "who": "Huésped",
+          "text": "Perdone, no hay toallas."
+        }
+      ],
+      "answer": "Ahora mismo le subo dos.",
+      "wrong": [
+        {
+          "text": "Ahora mismo le subí ayer dos.",
+          "note": "Tempos misturados."
+        },
+        {
+          "text": "Ahora mismo le subo dos toalla.",
+          "note": "Plural: toallas."
+        }
+      ],
+      "followUp": {
+        "who": "Huésped",
+        "text": "Muchas gracias."
+      },
+      "why": {
+        "rule": "No hotel: una reserva, una habitación doble, la llave, el ascensor, la recepción, quejarse.",
+        "example": {
+          "target": "La habitación está lista.",
+          "native": "O quarto está pronto."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No ponto, perguntam pelo ônibus.",
+      "lines": [
+        {
+          "who": "Señora",
+          "text": "¿Ha pasado el cinco?"
+        }
+      ],
+      "answer": "Sí, pasó hace un momento.",
+      "wrong": [
+        {
+          "text": "Sí, pasa hace un momento.",
+          "note": "Passado: pasó."
+        },
+        {
+          "text": "Sí, pasó hay un momento.",
+          "note": "Hace."
+        }
+      ],
+      "followUp": {
+        "who": "Señora",
+        "text": "¡Vaya!"
+      },
+      "why": {
+        "rule": "Coger (Espanha) ou tomar (América) um transporte; bajar de, subir a; ir en tren, en avión; a pie.",
+        "example": {
+          "target": "Cogí el tren.",
+          "native": "Peguei o trem."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "El desayuno no está incluido.",
+      "accepted": [
+        "O café da manhã não está incluído"
+      ],
+      "traps": [
+        {
+          "match": "O desjejum não está excluído",
+          "note": "Incluido é “incluído”."
+        }
+      ],
+      "why": {
+        "rule": "No hotel: una reserva, una habitación doble, la llave, el ascensor, la recepción, quejarse.",
+        "example": {
+          "target": "El ascensor no funciona.",
+          "native": "O elevador não funciona."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Me dijeron que el museo cierra los lunes.",
+      "accepted": [
+        "{Me disseram|Disseram-me} que o museu {fecha|não abre} {às segundas|segunda-feira|às segundas-feiras|na segunda}"
+      ],
+      "traps": [
+        {
+          "match": "Me disseram que o museu abre às segundas",
+          "note": "Cierra é “fecha”."
+        }
+      ],
+      "why": {
+        "rule": "Decir e traer usam raiz com j: dije, dijo, dijeron; traje, trajo, trajeron.",
+        "example": {
+          "target": "Me dijo que no.",
+          "native": "Me disse que não."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No pude dormir porque mi vecino de asiento sí pudo, y muy fuerte.",
+      "question": "Por que não dormiu?",
+      "answer": "O vizinho de poltrona roncava",
+      "wrong": [
+        {
+          "text": "Estava com fome",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O assento quebrou",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido irregular com raiz em u: estar (estuve), tener (tuve), poder (pude), poner (puse), saber (supe).",
+        "example": {
+          "target": "No pudimos entrar.",
+          "native": "Não conseguimos entrar."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La habitación tiene vistas al mar, si uno se sube a la cama y cree mucho.",
+      "question": "Como é a vista?",
+      "answer": "Quase não dá para ver o mar",
+      "wrong": [
+        {
+          "text": "Excelente da varanda",
+          "note": "Precisa subir na cama."
+        },
+        {
+          "text": "O quarto não tem janela",
+          "note": "Há uma vista mínima."
+        }
+      ],
+      "why": {
+        "rule": "No hotel: una reserva, una habitación doble, la llave, el ascensor, la recepción, quejarse.",
+        "example": {
+          "target": "Tengo una reserva.",
+          "native": "Tenho uma reserva."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se ha roto el aire acondicionado. Se ha roto el ventilador. Me queda el menú para abanicarme.",
+      "question": "Com o que a pessoa se abana?",
+      "answer": "Com o cardápio",
+      "wrong": [
+        {
+          "text": "Com o ventilador",
+          "note": "Quebrou."
+        },
+        {
+          "text": "Com uma toalha",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Para resolver: se me ha perdido, se ha roto, no funciona, ¿podría ayudarme?",
+        "example": {
+          "target": "¿Podría ayudarme?",
+          "native": "Poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Hizo un tiempo estupendo toda la semana.",
+      "native": "Fez um tempo ótimo a semana toda.",
+      "accepted": [
+        "Hizo un tiempo estupendo toda la semana."
+      ],
+      "traps": [
+        {
+          "match": "Hice un tiempo estupendo toda la semana",
+          "note": "Hizo, para o clima."
+        }
+      ],
+      "why": {
+        "rule": "Raiz em i: hacer (hice, hizo), venir (vine), querer (quise).",
+        "example": {
+          "target": "Él no quiso ir.",
+          "native": "Ele não quis ir."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Trajimos queso de la montaña.",
+      "native": "Trouxemos queijo da montanha.",
+      "accepted": [
+        "Trajimos queso de la montaña."
+      ],
+      "traps": [
+        {
+          "match": "Trajemos queso de la montaña",
+          "note": "Trajimos."
+        }
+      ],
+      "why": {
+        "rule": "Decir e traer usam raiz com j: dije, dijo, dijeron; traje, trajo, trajeron.",
+        "example": {
+          "target": "Traje un regalo.",
+          "native": "Trouxe um presente."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Necesito los billetes para el viernes.",
+      "native": "Preciso das passagens para sexta.",
+      "accepted": [
+        "Necesito los billetes para el viernes."
+      ],
+      "traps": [
+        {
+          "match": "Necesito los billetes por el viernes",
+          "note": "Prazo: para."
+        }
+      ],
+      "why": {
+        "rule": "Para indica destino, prazo e finalidade; por indica causa, meio, lugar de passagem e troca.",
+        "example": {
+          "target": "Gracias por todo.",
+          "native": "Obrigado por tudo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mis hijos no ___ venir.",
+      "native": "Meus filhos não puderam vir.",
+      "options": [
+        "pudieron",
+        "pudimos",
+        "pueden"
+      ],
+      "accepted": [
+        "pudieron"
+      ],
+      "traps": [
+        {
+          "match": "pudimos",
+          "note": "Com mis hijos: pudieron."
+        },
+        {
+          "match": "pueden",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido irregular com raiz em u: estar (estuve), tener (tuve), poder (pude), poner (puse), saber (supe).",
+        "example": {
+          "target": "Estuve en Lima.",
+          "native": "Estive em Lima."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Yo ___ todo el viaje de pie.",
+      "native": "Fiz a viagem toda em pé.",
+      "options": [
+        "hice",
+        "hizo",
+        "hago"
+      ],
+      "accepted": [
+        "hice"
+      ],
+      "traps": [
+        {
+          "match": "hizo",
+          "note": "Com yo: hice."
+        },
+        {
+          "match": "hago",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Raiz em i: hacer (hice, hizo), venir (vine), querer (quise).",
+        "example": {
+          "target": "Hice la maleta.",
+          "native": "Fiz a mala."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pagué cien euros ___ la habitación.",
+      "native": "Paguei cem euros pelo quarto.",
+      "options": [
+        "por",
+        "para",
+        "en"
+      ],
+      "accepted": [
+        "por"
+      ],
+      "traps": [
+        {
+          "match": "para",
+          "note": "Troca: por."
+        },
+        {
+          "match": "en",
+          "note": "Não indica troca."
+        }
+      ],
+      "why": {
+        "rule": "Para indica destino, prazo e finalidade; por indica causa, meio, lugar de passagem e troca.",
+        "example": {
+          "target": "Salgo para Madrid.",
+          "native": "Saio para Madri."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Escribí la carta en el ___ de mi cuarto.",
+      "native": "Escrevi a carta na escrivaninha do meu quarto.",
+      "options": [
+        "escritorio",
+        "oficina",
+        "taller"
+      ],
+      "accepted": [
+        "escritorio"
+      ],
+      "traps": [
+        {
+          "match": "oficina",
+          "note": "É o local de trabalho."
+        },
+        {
+          "match": "taller",
+          "note": "É oficina mecânica."
+        }
+      ],
+      "why": {
+        "rule": "Embarazada é grávida; oficina é escritório; taller é oficina; borracha é bêbada; coger é pegar na Espanha, mas é vulgar em parte da América.",
+        "example": {
+          "target": "Ella está embarazada.",
+          "native": "Ela está grávida."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O plural de “dijo” é:",
+      "answer": "dijeron",
+      "wrong": [
+        {
+          "text": "dijieron",
+          "note": "Depois de j, -eron."
+        },
+        {
+          "text": "decieron",
+          "note": "A raiz é dij."
+        }
+      ],
+      "why": {
+        "rule": "Decir e traer usam raiz com j: dije, dijo, dijeron; traje, trajo, trajeron.",
+        "example": {
+          "target": "Lo dijeron ayer.",
+          "native": "Disseram ontem."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Él hizo la reserva.",
+      "wrong": [
+        {
+          "text": "Él hice la reserva.",
+          "note": "Hice é de yo."
+        },
+        {
+          "text": "Él hació la reserva.",
+          "note": "Irregular."
+        }
+      ],
+      "why": {
+        "rule": "Raiz em i: hacer (hice, hizo), venir (vine), querer (quise).",
+        "example": {
+          "target": "¿Cuándo viniste?",
+          "native": "Quando você veio?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“El ascensor” é:",
+      "answer": "o elevador",
+      "wrong": [
+        {
+          "text": "o acendedor",
+          "note": "Não é."
+        },
+        {
+          "text": "a escada",
+          "note": "Escada é escalera."
+        }
+      ],
+      "why": {
+        "rule": "No hotel: una reserva, una habitación doble, la llave, el ascensor, la recepción, quejarse.",
+        "example": {
+          "target": "La habitación está lista.",
+          "native": "O quarto está pronto."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nosotros tuvemos suerte.",
+      "native": "Nós tivemos sorte.",
+      "accepted": [
+        "{Nosotros |}tuvimos suerte"
+      ],
+      "traps": [
+        {
+          "match": "Nosotros tuvieron suerte",
+          "note": "Com nosotros: tuvimos."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido irregular com raiz em u: estar (estuve), tener (tuve), poder (pude), poner (puse), saber (supe).",
+        "example": {
+          "target": "Tuve un problema.",
+          "native": "Tive um problema."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Fuimos de avión a Santiago.",
+      "native": "Fomos de avião a Santiago.",
+      "accepted": [
+        "Fuimos en avión a Santiago"
+      ],
+      "traps": [
+        {
+          "match": "Fuimos por avión de Santiago",
+          "note": "En avión."
+        }
+      ],
+      "why": {
+        "rule": "Coger (Espanha) ou tomar (América) um transporte; bajar de, subir a; ir en tren, en avión; a pie.",
+        "example": {
+          "target": "Bajamos del autobús.",
+          "native": "Descemos do ônibus."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mi hermana es embarazada de cinco meses.",
+      "native": "Minha irmã está grávida de cinco meses.",
+      "accepted": [
+        "Mi hermana está embarazada de cinco meses"
+      ],
+      "traps": [
+        {
+          "match": "Mi hermana está embarazado de cinco meses",
+          "note": "Feminino."
+        }
+      ],
+      "why": {
+        "rule": "Embarazada é grávida; oficina é escritório; taller é oficina; borracha é bêbada; coger é pegar na Espanha, mas é vulgar em parte da América.",
+        "example": {
+          "target": "Llevé el coche al taller.",
+          "native": "Levei o carro à oficina."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Trouxeram a conta.",
+      "tokens": [
+        "Trajeron",
+        "la",
+        "cuenta",
+        "trajieron",
+        "el"
+      ],
+      "accepted": [
+        "Trajeron la cuenta"
+      ],
+      "traps": [
+        {
+          "match": "Trajo la cuenta",
+          "note": "Plural: trajeron."
+        }
+      ],
+      "why": {
+        "rule": "Decir e traer usam raiz com j: dije, dijo, dijeron; traje, trajo, trajeron.",
+        "example": {
+          "target": "Me dijo que no.",
+          "native": "Me disse que não."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Poderia me ajudar com a mala?",
+      "tokens": [
+        "Podría",
+        "ayudarme",
+        "con",
+        "la",
+        "maleta",
+        "puedo",
+        "de"
+      ],
+      "accepted": [
+        "¿Podría ayudarme con la maleta?"
+      ],
+      "traps": [
+        {
+          "match": "¿Podría de ayudarme con la maleta?",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Para resolver: se me ha perdido, se ha roto, no funciona, ¿podría ayudarme?",
+        "example": {
+          "target": "Se me ha perdido la maleta.",
+          "native": "Perdi a mala."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "O presente é para minha mãe.",
+      "tokens": [
+        "El",
+        "regalo",
+        "es",
+        "para",
+        "mi",
+        "madre",
+        "por",
+        "está"
+      ],
+      "accepted": [
+        "El regalo es para mi madre"
+      ],
+      "traps": [
+        {
+          "match": "El regalo es por mi madre",
+          "note": "Destinatário: para."
+        }
+      ],
+      "why": {
+        "rule": "Para indica destino, prazo e finalidade; por indica causa, meio, lugar de passagem e troca.",
+        "example": {
+          "target": "Pasamos por Toledo.",
+          "native": "Passamos por Toledo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Onde você esteve ontem?",
+      "accepted": [
+        "¿Dónde estuviste ayer"
+      ],
+      "traps": [
+        {
+          "match": "¿Dónde estaste ayer",
+          "note": "Estuviste."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido irregular com raiz em u: estar (estuve), tener (tuve), poder (pude), poner (puse), saber (supe).",
+        "example": {
+          "target": "No pudimos entrar.",
+          "native": "Não conseguimos entrar."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O elevador não funciona.",
+      "accepted": [
+        "El ascensor no funciona"
+      ],
+      "traps": [
+        {
+          "match": "El ascensor no trabaja",
+          "note": "Funciona."
+        }
+      ],
+      "why": {
+        "rule": "No hotel: una reserva, una habitación doble, la llave, el ascensor, la recepción, quejarse.",
+        "example": {
+          "target": "Tengo una reserva.",
+          "native": "Tenho uma reserva."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Descemos na próxima parada.",
+      "accepted": [
+        "{Nosotros |}bajamos en la próxima parada"
+      ],
+      "traps": [
+        {
+          "match": "Descemos en la próxima parada",
+          "note": "Bajar."
+        }
+      ],
+      "why": {
+        "rule": "Coger (Espanha) ou tomar (América) um transporte; bajar de, subir a; ir en tren, en avión; a pie.",
+        "example": {
+          "target": "Vamos en avión.",
+          "native": "Vamos de avião."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Cuándo hiciste la reserva?",
+      "native": "Quando você fez a reserva?",
+      "why": {
+        "rule": "Raiz em i: hacer (hice, hizo), venir (vine), querer (quise).",
+        "example": {
+          "target": "Él no quiso ir.",
+          "native": "Ele não quis ir."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Creo que me he equivocado de puerta.",
+      "native": "Acho que errei de portão.",
+      "why": {
+        "rule": "Para resolver: se me ha perdido, se ha roto, no funciona, ¿podría ayudarme?",
+        "example": {
+          "target": "No funciona la ducha.",
+          "native": "O chuveiro não funciona."
+        }
+      }
+    }
+  ]
+}

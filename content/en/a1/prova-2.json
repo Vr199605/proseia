@@ -1,0 +1,834 @@
+{
+  "id": "en-a1-p2",
+  "lang": "en",
+  "level": "a1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "en-a1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Convite",
+      "text": "Come to our house on Sunday! My husband is a good cook, and his parents have a big table.",
+      "question": "Quem cozinha bem?",
+      "answer": "O marido",
+      "wrong": [
+        {
+          "text": "O sogro",
+          "note": "O texto fala da mesa dos pais dele, não de quem cozinha."
+        },
+        {
+          "text": "Quem escreve",
+          "note": "É my husband, “meu marido”."
+        }
+      ],
+      "why": {
+        "rule": "Os nomes da família mudam com o gênero: brother e sister, son e daughter. Parents quer dizer “pais”, não “parentes”.",
+        "example": {
+          "target": "Her son is five.",
+          "native": "O filho dela tem cinco anos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta de armário",
+      "text": "Locker 4: Kate's bag, her keys, and her brother's phone.",
+      "question": "De quem é o celular?",
+      "answer": "Do irmão de Kate",
+      "wrong": [
+        {
+          "text": "De Kate",
+          "note": "De Kate são a bolsa e as chaves."
+        },
+        {
+          "text": "Do pai de Kate",
+          "note": "Brother é “irmão”."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "His mother is from Chile.",
+          "native": "A mãe dele é do Chile."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Apresentação",
+      "text": "I'm Otto. I have two sisters and no brothers. My sisters are tall, but I'm short.",
+      "question": "Como são as irmãs de Otto?",
+      "answer": "Altas",
+      "wrong": [
+        {
+          "text": "Baixas",
+          "note": "Baixo é Otto: I'm short."
+        },
+        {
+          "text": "Jovens",
+          "note": "O texto não fala da idade."
+        }
+      ],
+      "why": {
+        "rule": "Have é “ter”. Com he, she e it, vira has.",
+        "example": {
+          "target": "He has a new job.",
+          "native": "Ele tem um emprego novo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ficha da creche",
+      "text": "Name: Theo. Age: four. Eyes: green. Hair: short and brown. Mother's name: Lena.",
+      "question": "Qual destas informações está certa?",
+      "answer": "Theo tem quatro anos.",
+      "wrong": [
+        {
+          "text": "Theo tem olhos castanhos.",
+          "note": "Castanho é o cabelo. Os olhos são verdes."
+        },
+        {
+          "text": "Lena é irmã de Theo.",
+          "note": "Mother's name é o nome da mãe."
+        }
+      ],
+      "why": {
+        "rule": "Idade se diz com o verbo be, não com have: I am ten years old é “eu tenho dez anos”.",
+        "example": {
+          "target": "How old are you?",
+          "native": "Quantos anos você tem?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você acha um molho de chaves ao lado da sua mesa e mostra ao colega.",
+      "lines": [
+        {
+          "who": "Você",
+          "text": "Excuse me, are these your keys?"
+        }
+      ],
+      "answer": "Yes, they are. Thank you!",
+      "wrong": [
+        {
+          "text": "Yes, it is. Thank you!",
+          "note": "Keys é plural: they are."
+        },
+        {
+          "text": "Yes, I am. Thank you!",
+          "note": "A pergunta é sobre as chaves, não sobre a pessoa."
+        }
+      ],
+      "why": {
+        "rule": "This e these são para o que está perto. That e those são para o que está longe. These e those são plurais.",
+        "example": {
+          "target": "Those are my friends.",
+          "native": "Aqueles são meus amigos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa festa, alguém pergunta sobre a mulher ao seu lado. Ela é sua irmã.",
+      "lines": [
+        {
+          "who": "Phil",
+          "text": "Is she your wife?"
+        }
+      ],
+      "answer": "No, she's my sister.",
+      "wrong": [
+        {
+          "text": "No, she's my daughter.",
+          "note": "Daughter é “filha”."
+        },
+        {
+          "text": "No, she isn't my sister.",
+          "note": "Assim você nega que ela é sua irmã."
+        }
+      ],
+      "why": {
+        "rule": "Os nomes da família mudam com o gênero: brother e sister, son e daughter. Parents quer dizer “pais”, não “parentes”.",
+        "example": {
+          "target": "This is my wife.",
+          "native": "Esta é minha esposa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Our daughter has his eyes.",
+      "accepted": [
+        "{A |}nossa filha tem os olhos dele"
+      ],
+      "traps": [
+        {
+          "match": "{A |}nossa filha tem os olhos dela",
+          "note": "His é “dele”. “Dela” é her."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "Our house is old.",
+          "native": "Nossa casa é antiga."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Those are my grandmother's books.",
+      "accepted": [
+        "{Aqueles|Esses} são os livros da minha {avó|vó}"
+      ],
+      "traps": [
+        {
+          "match": "{Estes|Aqueles} são os livros da minha mãe",
+          "note": "Grandmother é “avó”."
+        }
+      ],
+      "why": {
+        "rule": "This e these são para o que está perto. That e those são para o que está longe. These e those são plurais.",
+        "example": {
+          "target": "These are my keys.",
+          "native": "Estas são minhas chaves."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "His name is Paul, and her name is Kim. Their son is Ian.",
+      "question": "Quem é o filho?",
+      "answer": "Ian",
+      "wrong": [
+        {
+          "text": "Paul",
+          "note": "Paul é o pai: his name."
+        },
+        {
+          "text": "Kim",
+          "note": "Kim é a mãe: her name."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "Their car is new.",
+          "native": "O carro deles é novo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My son is ten, and my daughter is seven.",
+      "question": "Quantos anos tem a filha?",
+      "answer": "7",
+      "wrong": [
+        {
+          "text": "10",
+          "note": "Dez é o filho: my son."
+        },
+        {
+          "text": "17",
+          "note": "Dezessete é seventeen."
+        }
+      ],
+      "why": {
+        "rule": "Idade se diz com o verbo be, não com have: I am ten years old é “eu tenho dez anos”.",
+        "example": {
+          "target": "She is eight years old.",
+          "native": "Ela tem oito anos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My teacher is an old man with gray hair and blue eyes.",
+      "question": "Como é o professor?",
+      "answer": "Idoso, de olhos azuis",
+      "wrong": [
+        {
+          "text": "Jovem, de olhos azuis",
+          "note": "Old é “velho, idoso”."
+        },
+        {
+          "text": "Idoso, de olhos verdes",
+          "note": "Verde é green. O áudio diz blue."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo vem antes do substantivo e nunca vai para o plural: big houses, não bigs houses.",
+        "example": {
+          "target": "I have a small dog.",
+          "native": "Eu tenho um cachorro pequeno."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "My brother has a new car.",
+      "native": "Meu irmão tem um carro novo.",
+      "accepted": [
+        "My brother has a new car."
+      ],
+      "traps": [
+        {
+          "match": "My brother have a new car",
+          "note": "Com he, use has."
+        }
+      ],
+      "why": {
+        "rule": "Have é “ter”. Com he, she e it, vira has.",
+        "example": {
+          "target": "I have one brother.",
+          "native": "Eu tenho um irmão."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "This is my sister's bag.",
+      "native": "Esta é a bolsa da minha irmã.",
+      "accepted": [
+        "This is my sister's bag."
+      ],
+      "traps": [
+        {
+          "match": "This is my sister bag",
+          "note": "Faltou o 's, que indica posse."
+        },
+        {
+          "match": "This is my sister's back",
+          "note": "Back é “costas”. Bolsa é bag."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer de quem é, ponha 's depois do dono: Ana's bag é “a bolsa da Ana”.",
+        "example": {
+          "target": "This is Tom's phone.",
+          "native": "Este é o celular do Tom."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The children have two dogs.",
+      "native": "As crianças têm dois cachorros.",
+      "accepted": [
+        "The children have two dogs."
+      ],
+      "traps": [
+        {
+          "match": "The child have two dogs",
+          "note": "Child é uma só. O áudio diz children."
+        }
+      ],
+      "why": {
+        "rule": "O plural quase sempre leva -s: book, books. Alguns são irregulares: child vira children, man vira men e woman vira women.",
+        "example": {
+          "target": "The children are here.",
+          "native": "As crianças estão aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Lucy is with ___ husband.",
+      "native": "Lucy está com o marido dela.",
+      "options": [
+        "her",
+        "his",
+        "she"
+      ],
+      "accepted": [
+        "her"
+      ],
+      "traps": [
+        {
+          "match": "his",
+          "note": "A dona é Lucy: her."
+        },
+        {
+          "match": "she",
+          "note": "She é “ela”. Posse é her."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "Her brother is a cook.",
+          "native": "O irmão dela é cozinheiro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ man over there is my father.",
+      "native": "Aquele homem ali é meu pai.",
+      "options": [
+        "That",
+        "Those",
+        "These"
+      ],
+      "accepted": [
+        "That"
+      ],
+      "traps": [
+        {
+          "match": "Those",
+          "note": "Those é plural."
+        },
+        {
+          "match": "These",
+          "note": "These é plural e indica perto."
+        }
+      ],
+      "why": {
+        "rule": "This e these são para o que está perto. That e those são para o que está longe. These e those são plurais.",
+        "example": {
+          "target": "That is my house.",
+          "native": "Aquela é minha casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My parents ___ a small house.",
+      "native": "Meus pais têm uma casa pequena.",
+      "options": [
+        "have",
+        "has",
+        "are"
+      ],
+      "accepted": [
+        "have"
+      ],
+      "traps": [
+        {
+          "match": "has",
+          "note": "Parents é “eles”: have."
+        },
+        {
+          "match": "are",
+          "note": "Are é “são”. “Ter” é have."
+        }
+      ],
+      "why": {
+        "rule": "Have é “ter”. Com he, she e it, vira has.",
+        "example": {
+          "target": "She has two cats.",
+          "native": "Ela tem dois gatos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Three ___ are in the photo.",
+      "native": "Três mulheres estão na foto.",
+      "options": [
+        "women",
+        "woman",
+        "womans"
+      ],
+      "accepted": [
+        "women"
+      ],
+      "traps": [
+        {
+          "match": "woman",
+          "note": "Woman é uma só."
+        },
+        {
+          "match": "womans",
+          "note": "O plural é irregular: women."
+        }
+      ],
+      "why": {
+        "rule": "O plural quase sempre leva -s: book, books. Alguns são irregulares: child vira children, man vira men e woman vira women.",
+        "example": {
+          "target": "I have four books.",
+          "native": "Eu tenho quatro livros."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “o irmão da Ana”?",
+      "answer": "Ana's brother",
+      "wrong": [
+        {
+          "text": "brother's Ana",
+          "note": "O 's vai no dono: Ana's."
+        },
+        {
+          "text": "Ana brother",
+          "note": "Faltou o 's."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer de quem é, ponha 's depois do dono: Ana's bag é “a bolsa da Ana”.",
+        "example": {
+          "target": "My sister's name is Lia.",
+          "native": "O nome da minha irmã é Lia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como perguntar a idade de alguém?",
+      "answer": "How old are you?",
+      "wrong": [
+        {
+          "text": "How many years do you have?",
+          "note": "É a tradução ao pé da letra. Em inglês, é how old are you?"
+        },
+        {
+          "text": "How are you?",
+          "note": "Essa é “como você está?”."
+        }
+      ],
+      "why": {
+        "rule": "Idade se diz com o verbo be, não com have: I am ten years old é “eu tenho dez anos”.",
+        "example": {
+          "target": "My son is three.",
+          "native": "Meu filho tem três anos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “carros novos”?",
+      "answer": "new cars",
+      "wrong": [
+        {
+          "text": "news cars",
+          "note": "Adjetivo não tem plural. News é “notícias”."
+        },
+        {
+          "text": "cars news",
+          "note": "O adjetivo vem antes do substantivo."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo vem antes do substantivo e nunca vai para o plural: big houses, não bigs houses.",
+        "example": {
+          "target": "She has brown eyes.",
+          "native": "Ela tem olhos castanhos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He is with he wife.",
+      "native": "Ele está com a esposa dele.",
+      "accepted": [
+        "{He is|He's} with his wife"
+      ],
+      "traps": [
+        {
+          "match": "{He is|He's} with her wife",
+          "note": "Her é “dela”. O dono é ele: his."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "His mother is from Chile.",
+          "native": "A mãe dele é do Chile."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I have three childs.",
+      "native": "Eu tenho três filhos.",
+      "accepted": [
+        "I have three {children|kids}"
+      ],
+      "traps": [
+        {
+          "match": "I have three childrens",
+          "note": "Children já é plural, sem -s."
+        }
+      ],
+      "why": {
+        "rule": "O plural quase sempre leva -s: book, books. Alguns são irregulares: child vira children, man vira men e woman vira women.",
+        "example": {
+          "target": "My keys are in the bag.",
+          "native": "Minhas chaves estão na bolsa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "My mother have long hair.",
+      "native": "Minha mãe tem cabelo comprido.",
+      "accepted": [
+        "My mother has long hair"
+      ],
+      "traps": [
+        {
+          "match": "My mother has hair long",
+          "note": "O verbo está certo, mas o adjetivo vem antes: long hair."
+        }
+      ],
+      "why": {
+        "rule": "Have é “ter”. Com he, she e it, vira has.",
+        "example": {
+          "target": "We have a big family.",
+          "native": "Nós temos uma família grande."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estes são os filhos da minha irmã.",
+      "tokens": [
+        "These",
+        "are",
+        "my",
+        "sister's",
+        "children",
+        "This",
+        "is",
+        "sister"
+      ],
+      "accepted": [
+        "These are my sister's children."
+      ],
+      "traps": [
+        {
+          "match": "These are my sister children",
+          "note": "Faltou o 's: my sister's children."
+        }
+      ],
+      "why": {
+        "rule": "This e these são para o que está perto. That e those são para o que está longe. These e those são plurais.",
+        "example": {
+          "target": "This is my bag.",
+          "native": "Esta é minha bolsa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nós temos um cachorro preto e pequeno.",
+      "tokens": [
+        "We",
+        "have",
+        "a",
+        "small",
+        "black",
+        "dog",
+        "has",
+        "blacks",
+        "an"
+      ],
+      "accepted": [
+        "We have a small black dog."
+      ],
+      "traps": [
+        {
+          "match": "We have a dog small black",
+          "note": "Os adjetivos vêm antes de dog."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo vem antes do substantivo e nunca vai para o plural: big houses, não bigs houses.",
+        "example": {
+          "target": "He has short hair.",
+          "native": "Ele tem cabelo curto."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu avô tem oitenta anos.",
+      "tokens": [
+        "My",
+        "grandfather",
+        "is",
+        "eighty",
+        "years",
+        "old",
+        "has",
+        "year",
+        "have"
+      ],
+      "accepted": [
+        "My grandfather is eighty years old."
+      ],
+      "traps": [
+        {
+          "match": "My grandfather has eighty years",
+          "note": "Idade usa be: is eighty years old."
+        }
+      ],
+      "why": {
+        "rule": "Idade se diz com o verbo be, não com have: I am ten years old é “eu tenho dez anos”.",
+        "example": {
+          "target": "How old are you?",
+          "native": "Quantos anos você tem?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O nosso carro é velho.",
+      "accepted": [
+        "Our car is old"
+      ],
+      "traps": [
+        {
+          "match": "Hour car is old",
+          "note": "Hour é “hora”. “Nosso” é our."
+        }
+      ],
+      "why": {
+        "rule": "O possessivo combina com o dono, não com a coisa: his é “dele”, her é “dela”, our é “nosso” e their é “deles”.",
+        "example": {
+          "target": "Our house is old.",
+          "native": "Nossa casa é antiga."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela tem um filho e uma filha.",
+      "accepted": [
+        "She has {a|one} son and {a|one} daughter"
+      ],
+      "traps": [
+        {
+          "match": "She have a son and a daughter",
+          "note": "Com she, use has."
+        }
+      ],
+      "why": {
+        "rule": "Have é “ter”. Com he, she e it, vira has.",
+        "example": {
+          "target": "He has a new job.",
+          "native": "Ele tem um emprego novo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O marido da Laura é alto.",
+      "accepted": [
+        "Laura's husband is tall"
+      ],
+      "traps": [
+        {
+          "match": "Laura husband is tall",
+          "note": "Faltou o 's."
+        },
+        {
+          "match": "Laura's wife is tall",
+          "note": "Wife é “esposa”. Marido é husband."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer de quem é, ponha 's depois do dono: Ana's bag é “a bolsa da Ana”.",
+        "example": {
+          "target": "It's my father's car.",
+          "native": "É o carro do meu pai."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My wife and I have two daughters.",
+      "native": "Minha esposa e eu temos duas filhas.",
+      "why": {
+        "rule": "Os nomes da família mudam com o gênero: brother e sister, son e daughter. Parents quer dizer “pais”, não “parentes”.",
+        "example": {
+          "target": "His daughter is a student.",
+          "native": "A filha dele é estudante."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My father has short gray hair.",
+      "native": "Meu pai tem cabelo curto e grisalho.",
+      "why": {
+        "rule": "O adjetivo vem antes do substantivo e nunca vai para o plural: big houses, não bigs houses.",
+        "example": {
+          "target": "They are tall women.",
+          "native": "Elas são mulheres altas."
+        }
+      }
+    }
+  ]
+}

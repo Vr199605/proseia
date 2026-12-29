@@ -1,0 +1,840 @@
+{
+  "id": "en-b1-p2",
+  "lang": "en",
+  "level": "b1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "en-b1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem do síndico",
+      "text": "Dear neighbors, the elevator has been making a strange noise since Thursday. The technicians have been working on it, but they haven't found the problem yet. Until then, please use the stairs, especially if you're carrying a piano, Mr. Dobbs.",
+      "question": "Qual é a situação do elevador?",
+      "answer": "Ainda em conserto",
+      "wrong": [
+        {
+          "text": "Já consertado",
+          "note": "They haven't found the problem yet."
+        },
+        {
+          "text": "Quebrado pelo Sr. Dobbs",
+          "note": "O aviso só pede que ele não leve um piano no elevador."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "We've been living here for years.",
+          "native": "Moramos aqui há anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fórum de idiomas",
+      "text": "I've been learning Polish for a year with an app, and I can order soup. My cousin moved to Warsaw in June, and she already dreams in Polish. How long did it take you to feel comfortable?",
+      "question": "Quem aprendeu mais rápido?",
+      "answer": "A prima",
+      "wrong": [
+        {
+          "text": "Quem escreveu",
+          "note": "Quem escreveu, em um ano, só consegue pedir sopa."
+        },
+        {
+          "text": "Os dois igualmente",
+          "note": "A prima já até sonha em polonês."
+        }
+      ],
+      "why": {
+        "rule": "How long + have you been + -ing pergunta “há quanto tempo”. A resposta usa for (duração) ou since (começo).",
+        "example": {
+          "target": "For two years.",
+          "native": "Há dois anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Relatório de bairro",
+      "text": "Since the new bridge opened in 2023, rents have gone up by 30%, but the number of small shops has doubled. Traffic has moved to the north side, and residents there have been complaining about the noise.",
+      "question": "O que piorou para quem mora no lado norte?",
+      "answer": "O barulho",
+      "wrong": [
+        {
+          "text": "O número de lojas",
+          "note": "As lojas pequenas dobraram no bairro, e isso não é queixa deles."
+        },
+        {
+          "text": "O tamanho da ponte",
+          "note": "A ponte só mudou o caminho do trânsito."
+        }
+      ],
+      "why": {
+        "rule": "Para mudanças, use get + comparativo, become + adjetivo ou grow, no present perfect: it has become more expensive.",
+        "example": {
+          "target": "My English has gotten better.",
+          "native": "Meu inglês melhorou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ficha de voluntário",
+      "text": "Name: Hugo. Languages: French, some Arabic. Have you ever worked with animals? Yes. I looked after horses for two summers. Have you ever traveled alone? No, but I've been wanting to.",
+      "question": "O que Hugo nunca fez?",
+      "answer": "Viajar sozinho",
+      "wrong": [
+        {
+          "text": "Cuidar de cavalos",
+          "note": "Ele cuidou de cavalos por dois verões."
+        },
+        {
+          "text": "Falar árabe",
+          "note": "Some Arabic: ele fala um pouco."
+        }
+      ],
+      "why": {
+        "rule": "Conte a experiência no present perfect e os detalhes no passado simples: I've been to Peru. I went there in 2022.",
+        "example": {
+          "target": "He's met a famous actor. They talked for an hour.",
+          "native": "Ele já conheceu um ator famoso. Eles conversaram por uma hora."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua vizinha está toda suja de farinha.",
+      "lines": [
+        {
+          "who": "Você",
+          "text": "Hi! Have you been baking?"
+        },
+        {
+          "who": "Vizinha",
+          "text": "Yes, since six this morning. It's my son's birthday."
+        }
+      ],
+      "answer": "How many cakes have you made?",
+      "wrong": [
+        {
+          "text": "How many cakes have you been making of?",
+          "note": "Para o total de bolos prontos, have you made."
+        },
+        {
+          "text": "How long cakes did you make?",
+          "note": "How long pergunta o tempo. Quantidade é how many."
+        }
+      ],
+      "followUp": {
+        "who": "Vizinha",
+        "text": "Four. Two were for practice!"
+      },
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "She's been studying all day.",
+          "native": "Ela está estudando o dia todo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega comenta que você parece mais tranquilo.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "You seem really relaxed these days."
+        }
+      ],
+      "answer": "I've been sleeping with my phone off.",
+      "wrong": [
+        {
+          "text": "I'm sleeping with my phone off since a month.",
+          "note": "O hábito vem de antes: I've been sleeping, e a duração é for a month."
+        },
+        {
+          "text": "I had slept with my phone offing.",
+          "note": "Para o hábito recente que continua, I've been sleeping."
+        }
+      ],
+      "why": {
+        "rule": "Lately e recently falam dos últimos tempos. Lately pede present perfect e costuma ir no fim da frase.",
+        "example": {
+          "target": "He's been working too much lately.",
+          "native": "Ele tem trabalhado demais ultimamente."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "What have you been doing with my shampoo?",
+      "accepted": [
+        "O que você {anda|andou|tem|esteve} {fazendo|feito} com {o |}meu {xampu|shampoo}"
+      ],
+      "traps": [
+        {
+          "match": "O que você vai fazer com {o |}meu {xampu|shampoo}",
+          "note": "Have been doing fala do que vem acontecendo, não do futuro."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "It's been raining since Monday.",
+          "native": "Está chovendo desde segunda."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Nobody has lived there since the fire.",
+      "accepted": [
+        "Ninguém {mora|morou|vive|viveu} {lá|ali} desde o incêndio"
+      ],
+      "traps": [
+        {
+          "match": "Ninguém {morava|vivia} {lá|ali} antes do incêndio",
+          "note": "Since é “desde”."
+        }
+      ],
+      "why": {
+        "rule": "Depois de since pode vir uma frase no passado simples: since I moved here. A outra parte fica no present perfect.",
+        "example": {
+          "target": "It's been years since we met.",
+          "native": "Faz anos que nos conhecemos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "We've been together for eight years, but we've only been married since last spring. The wedding was his idea, the honeymoon was mine.",
+      "question": "Há quanto tempo eles são casados?",
+      "answer": "Desde a última primavera",
+      "wrong": [
+        {
+          "text": "Há oito anos",
+          "note": "Oito anos é o tempo de namoro e casamento juntos."
+        },
+        {
+          "text": "Vão se casar na primavera",
+          "note": "We've been married: já se casaram."
+        }
+      ],
+      "why": {
+        "rule": "How long + have you been + -ing pergunta “há quanto tempo”. A resposta usa for (duração) ou since (começo).",
+        "example": {
+          "target": "Since I was a child.",
+          "native": "Desde criança."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "OK, I've called the plumber, I've turned off the water, and I've moved the carpet. You've been sitting there the whole time. Could you at least hold the bucket?",
+      "question": "O que a pessoa pede?",
+      "answer": "Ajuda com o balde",
+      "wrong": [
+        {
+          "text": "Que chamem o encanador",
+          "note": "I've called the plumber: já chamou."
+        },
+        {
+          "text": "Que fechem a água",
+          "note": "I've turned off the water: já fechou."
+        }
+      ],
+      "why": {
+        "rule": "O contínuo destaca a atividade: I've been painting. O simples destaca o resultado ou a quantidade: I've painted three walls.",
+        "example": {
+          "target": "He's been cooking, and he's made two cakes.",
+          "native": "Ele está cozinhando e já fez dois bolos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Have you noticed how quiet the office has been lately? Half the team has been working from home, and the other half has been hiding from the boss.",
+      "question": "Por que o escritório está quieto?",
+      "answer": "Pouca gente aparece",
+      "wrong": [
+        {
+          "text": "O chefe viajou",
+          "note": "Parte da equipe se esconde do chefe, então ele está lá."
+        },
+        {
+          "text": "A equipe foi demitida",
+          "note": "Metade da equipe trabalha de casa."
+        }
+      ],
+      "why": {
+        "rule": "Lately e recently falam dos últimos tempos. Lately pede present perfect e costuma ir no fim da frase.",
+        "example": {
+          "target": "I haven't slept well lately.",
+          "native": "Não tenho dormido bem ultimamente."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The kids have been waiting for this day for months.",
+      "native": "As crianças esperam por este dia há meses.",
+      "accepted": [
+        "The kids have been waiting for this day for months."
+      ],
+      "traps": [
+        {
+          "match": "The kids has been waiting for this day for months",
+          "note": "Kids é plural: have."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "We've been living here for years.",
+          "native": "Moramos aqui há anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I've had the same phone number since high school.",
+      "native": "Tenho o mesmo número de telefone desde o ensino médio.",
+      "accepted": [
+        "I've had the same phone number since high school."
+      ],
+      "traps": [
+        {
+          "match": "I've had the same phone number for high school",
+          "note": "High school é o começo: since."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de estado não vão para -ing, nem com since e for: I've known him for years, não I've been knowing.",
+        "example": {
+          "target": "I've always wanted a dog.",
+          "native": "Eu sempre quis um cachorro."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The weather has become really strange.",
+      "native": "O tempo ficou bem estranho.",
+      "accepted": [
+        "The weather has become really strange."
+      ],
+      "traps": [
+        {
+          "match": "The whether has become really strange",
+          "note": "Whether é “se”. “Tempo” é weather."
+        }
+      ],
+      "why": {
+        "rule": "Para mudanças, use get + comparativo, become + adjetivo ou grow, no present perfect: it has become more expensive.",
+        "example": {
+          "target": "The city has become noisier.",
+          "native": "A cidade ficou mais barulhenta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Why is he so red? — He ___ in the sun all day.",
+      "native": "Por que ele está tão vermelho? — Ele ficou deitado no sol o dia todo.",
+      "options": [
+        "has been lying",
+        "lies",
+        "is lying been"
+      ],
+      "accepted": [
+        "has been lying"
+      ],
+      "traps": [
+        {
+          "match": "lies",
+          "note": "O sinal na pele mostra uma atividade recente: has been lying."
+        },
+        {
+          "match": "is lying been",
+          "note": "A ordem é has been lying."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "She's been studying all day.",
+          "native": "Ela está estudando o dia todo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ have you been so interested in birds?",
+      "native": "Desde quando você se interessa tanto por pássaros?",
+      "options": [
+        "Since when",
+        "For when",
+        "How much"
+      ],
+      "accepted": [
+        "Since when"
+      ],
+      "traps": [
+        {
+          "match": "For when",
+          "note": "“Desde quando” é since when."
+        },
+        {
+          "match": "How much",
+          "note": "How much pergunta quantidade, não tempo."
+        }
+      ],
+      "why": {
+        "rule": "How long + have you been + -ing pergunta “há quanto tempo”. A resposta usa for (duração) ou since (começo).",
+        "example": {
+          "target": "How long have you been learning English?",
+          "native": "Há quanto tempo você aprende inglês?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I ___ this song since I was a teenager.",
+      "native": "Eu amo esta música desde adolescente.",
+      "options": [
+        "have loved",
+        "love",
+        "am loving"
+      ],
+      "accepted": [
+        "have loved"
+      ],
+      "traps": [
+        {
+          "match": "love",
+          "note": "Com since, have loved."
+        },
+        {
+          "match": "am loving",
+          "note": "Love é verbo de estado e, com since, pede have loved."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de estado não vão para -ing, nem com since e for: I've known him for years, não I've been knowing.",
+        "example": {
+          "target": "She's been a nurse for ten years.",
+          "native": "Ela é enfermeira há dez anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "She's been much calmer since she ___ smoking.",
+      "native": "Ela está muito mais calma desde que parou de fumar.",
+      "options": [
+        "stopped",
+        "stops",
+        "has been stopping"
+      ],
+      "accepted": [
+        "stopped"
+      ],
+      "traps": [
+        {
+          "match": "stops",
+          "note": "Parar foi um momento no passado: stopped."
+        },
+        {
+          "match": "has been stopping",
+          "note": "Depois de since, o momento da mudança vai no passado simples."
+        }
+      ],
+      "why": {
+        "rule": "Depois de since pode vir uma frase no passado simples: since I moved here. A outra parte fica no present perfect.",
+        "example": {
+          "target": "She hasn't called since she left.",
+          "native": "Ela não ligou desde que foi embora."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual pergunta combina com “Six, and I'm still hungry!”?",
+      "answer": "How many cookies have you eaten?",
+      "wrong": [
+        {
+          "text": "How long have you been eating cookies?",
+          "note": "Isso pergunta duração. Six é uma quantidade."
+        },
+        {
+          "text": "Have you been eating cookies?",
+          "note": "Essa pergunta pede yes ou no."
+        }
+      ],
+      "why": {
+        "rule": "O contínuo destaca a atividade: I've been painting. O simples destaca o resultado ou a quantidade: I've painted three walls.",
+        "example": {
+          "target": "I've been reading a lot.",
+          "native": "Tenho lido bastante."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Um amigo diz: “I've met the mayor.” Como pedir o detalhe?",
+      "answer": "Where did you meet him?",
+      "wrong": [
+        {
+          "text": "Where have you met him?",
+          "note": "O detalhe daquele momento pede passado simples."
+        },
+        {
+          "text": "Where did you met him?",
+          "note": "Depois de did, meet."
+        }
+      ],
+      "why": {
+        "rule": "Conte a experiência no present perfect e os detalhes no passado simples: I've been to Peru. I went there in 2022.",
+        "example": {
+          "target": "I've tried sushi, but I didn't like it.",
+          "native": "Já provei sushi, mas não gostei."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eu odeio leite desde pequeno”?",
+      "answer": "I've hated milk since I was little.",
+      "wrong": [
+        {
+          "text": "I've been hating milk since I was little.",
+          "note": "Hate é verbo de estado: have hated."
+        },
+        {
+          "text": "I hate milk since I was little.",
+          "note": "Com since, have hated."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de estado não vão para -ing, nem com since e for: I've known him for years, não I've been knowing.",
+        "example": {
+          "target": "We've had this car since 2019.",
+          "native": "Temos este carro desde 2019."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "How long are you studying German?",
+      "native": "Há quanto tempo você estuda alemão?",
+      "accepted": [
+        "How long have you {been studying|studied} German?"
+      ],
+      "traps": [
+        {
+          "match": "How long have you been study German",
+          "note": "Depois de have been, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "How long + have you been + -ing pergunta “há quanto tempo”. A resposta usa for (duração) ou since (começo).",
+        "example": {
+          "target": "For two years.",
+          "native": "Há dois anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I didn't have much time lately.",
+      "native": "Não tenho tido muito tempo ultimamente.",
+      "accepted": [
+        "I {haven't|have not} had much time lately"
+      ],
+      "traps": [
+        {
+          "match": "I haven't have much time lately",
+          "note": "O particípio de have é had."
+        }
+      ],
+      "why": {
+        "rule": "Lately e recently falam dos últimos tempos. Lately pede present perfect e costuma ir no fim da frase.",
+        "example": {
+          "target": "Have you seen her recently?",
+          "native": "Você a viu recentemente?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "My eyes have became weaker.",
+      "native": "Meus olhos ficaram mais fracos.",
+      "accepted": [
+        "My eyes have {become|gotten|got} weaker"
+      ],
+      "traps": [
+        {
+          "match": "My eyes has become weaker",
+          "note": "Eyes é plural: have."
+        }
+      ],
+      "why": {
+        "rule": "Para mudanças, use get + comparativo, become + adjetivo ou grow, no present perfect: it has become more expensive.",
+        "example": {
+          "target": "Prices have gone up again.",
+          "native": "Os preços subiram de novo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles estão construindo aquele metrô há dez anos!",
+      "tokens": [
+        "They",
+        "have",
+        "been",
+        "building",
+        "that",
+        "subway",
+        "for",
+        "ten",
+        "years",
+        "are",
+        "since",
+        "built"
+      ],
+      "accepted": [
+        "They have been building that subway for ten years!"
+      ],
+      "traps": [
+        {
+          "match": "They are building that subway for ten years",
+          "note": "Com uma ação que vem de antes, have been building."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "It's been raining since Monday.",
+          "native": "Está chovendo desde segunda."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Muita coisa mudou desde que você foi embora.",
+      "tokens": [
+        "A",
+        "lot",
+        "has",
+        "changed",
+        "since",
+        "you",
+        "left",
+        "have",
+        "leave",
+        "for"
+      ],
+      "accepted": [
+        "A lot has changed since you left."
+      ],
+      "traps": [
+        {
+          "match": "A lot have changed since you left",
+          "note": "A lot, aqui, pede singular: has."
+        }
+      ],
+      "why": {
+        "rule": "Depois de since pode vir uma frase no passado simples: since I moved here. A outra parte fica no present perfect.",
+        "example": {
+          "target": "I've been happier since I changed jobs.",
+          "native": "Estou mais feliz desde que mudei de emprego."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você já perdeu um voo?",
+      "tokens": [
+        "Have",
+        "you",
+        "ever",
+        "missed",
+        "a",
+        "flight",
+        "did",
+        "lost",
+        "never"
+      ],
+      "accepted": [
+        "Have you ever missed a flight?"
+      ],
+      "traps": [
+        {
+          "match": "Have you ever lost a flight",
+          "note": "Perder um voo é miss."
+        }
+      ],
+      "why": {
+        "rule": "Conte a experiência no present perfect e os detalhes no passado simples: I've been to Peru. I went there in 2022.",
+        "example": {
+          "target": "Have you ever broken a bone? How did it happen?",
+          "native": "Você já quebrou um osso? Como aconteceu?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu estou estudando para esta prova há semanas.",
+      "accepted": [
+        "{I've|I have} been studying for this {test|exam} for weeks"
+      ],
+      "traps": [
+        {
+          "match": "I am studying for this test for weeks",
+          "note": "Com for e a ação que vem de antes, have been studying."
+        }
+      ],
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "We've been living here for years.",
+          "native": "Moramos aqui há anos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nós nos conhecemos há muito tempo.",
+      "accepted": [
+        "{We've|We have} known each other for a long time",
+        "{We've|We have} known each other for {ages|years}"
+      ],
+      "traps": [
+        {
+          "match": "We know each other for a long time",
+          "note": "Com for, have known."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de estado não vão para -ing, nem com since e for: I've known him for years, não I've been knowing.",
+        "example": {
+          "target": "I've always wanted a dog.",
+          "native": "Eu sempre quis um cachorro."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você tem falado com seu irmão ultimamente?",
+      "accepted": [
+        "Have you {talked|spoken|been talking|been speaking} {to|with} your brother {lately|recently}"
+      ],
+      "traps": [
+        {
+          "match": "Do you talk to your brother lately",
+          "note": "Lately pede present perfect: have you talked."
+        }
+      ],
+      "why": {
+        "rule": "Lately e recently falam dos últimos tempos. Lately pede present perfect e costuma ir no fim da frase.",
+        "example": {
+          "target": "He's been working too much lately.",
+          "native": "Ele tem trabalhado demais ultimamente."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I've been looking for you everywhere!",
+      "native": "Procurei você por toda parte!",
+      "why": {
+        "rule": "Have ou has + been + -ing fala de algo que começou no passado e continua, ou acabou de parar: I've been waiting for an hour.",
+        "example": {
+          "target": "She's been studying all day.",
+          "native": "Ela está estudando o dia todo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "What have you been up to lately?",
+      "native": "O que você anda fazendo ultimamente?",
+      "why": {
+        "rule": "Lately e recently falam dos últimos tempos. Lately pede present perfect e costuma ir no fim da frase.",
+        "example": {
+          "target": "I haven't slept well lately.",
+          "native": "Não tenho dormido bem ultimamente."
+        }
+      }
+    }
+  ]
+}

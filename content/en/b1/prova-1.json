@@ -1,0 +1,838 @@
+{
+  "id": "en-b1-p1",
+  "lang": "en",
+  "level": "b1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "en-b1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Boletim de ocorrência",
+      "text": "The couple were having breakfast when they heard glass breaking. A deer was standing in their living room, looking at the TV. Mr. Hale opened the back door, and the animal walked out calmly.",
+      "question": "Como o animal saiu?",
+      "answer": "Pela porta dos fundos",
+      "wrong": [
+        {
+          "text": "Pela janela quebrada",
+          "note": "O vidro quebrou na entrada. Ele saiu pela porta que o Sr. Hale abriu."
+        },
+        {
+          "text": "Com a polícia",
+          "note": "O texto não fala de ajuda da polícia para tirá-lo."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "She was driving when she saw the smoke.",
+          "native": "Ela estava dirigindo quando viu a fumaça."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Diário de intercâmbio",
+      "text": "My first week was hard. I was missing home, and I couldn't understand anyone. Then, on Friday, my roommate knocked on my door with two cups of tea. We talked until two in the morning. Actually, I talked, and she corrected me!",
+      "question": "O que mudou na sexta?",
+      "answer": "Fez uma amizade",
+      "wrong": [
+        {
+          "text": "Voltou para casa",
+          "note": "Ela só estava com saudade: missing home."
+        },
+        {
+          "text": "Começou um curso",
+          "note": "Quem a corrigia era a colega de quarto, na conversa."
+        }
+      ],
+      "why": {
+        "rule": "Suddenly, luckily e unfortunately dão o tom da história. Vêm muito no começo da frase, com vírgula.",
+        "example": {
+          "target": "Suddenly, everything went dark.",
+          "native": "De repente, tudo ficou escuro."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Memória de infância",
+      "text": "My aunt had a rule: nobody touched the blue vase. One day I was playing ball inside, and you can guess the rest. I hid the pieces under my bed. The next morning, there was a new blue vase on the table. She never said a word.",
+      "question": "O que a tia fez?",
+      "answer": "Substituiu o vaso em silêncio",
+      "wrong": [
+        {
+          "text": "Ralhou com a criança",
+          "note": "She never said a word: ela não disse nada."
+        },
+        {
+          "text": "Escondeu os pedaços",
+          "note": "Quem escondeu os pedaços foi a criança."
+        }
+      ],
+      "why": {
+        "rule": "Fatos em sequência ficam todos no passado simples: He opened the door, looked around and left.",
+        "example": {
+          "target": "She read the note and laughed.",
+          "native": "Ela leu o bilhete e riu."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comentários numa publicação",
+      "text": "“My son was three when he cut his own hair the night before the school photo.” Reply 1: “How adorable!” Reply 2: “Mine did that to the cat.” Reply 3: “What a disaster! Did you cancel?” The mother: “Cancel? It's my favorite picture.”",
+      "question": "O que a mãe acha da foto?",
+      "answer": "É a preferida dela",
+      "wrong": [
+        {
+          "text": "Foi um desastre",
+          "note": "Quem disse isso foi outra pessoa."
+        },
+        {
+          "text": "Preferiu cancelar",
+          "note": "Cancel? It's my favorite picture: ela não cancelou."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir, use What a + substantivo (What a mess!), How + adjetivo (How awful!) ou uma pergunta curta.",
+        "example": {
+          "target": "How strange!",
+          "native": "Que estranho!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você liga para um amigo, e ele atende sem fôlego.",
+      "lines": [
+        {
+          "who": "Leo",
+          "text": "Hello? Sorry, I couldn't find my phone."
+        }
+      ],
+      "answer": "Were you doing something important?",
+      "wrong": [
+        {
+          "text": "Did you doing something important?",
+          "note": "Com -ing, o auxiliar é were."
+        },
+        {
+          "text": "Was you doing something important?",
+          "note": "You pede were."
+        }
+      ],
+      "followUp": {
+        "who": "Leo",
+        "text": "No, I was just chasing the dog."
+      },
+      "why": {
+        "rule": "O past continuous (was ou were + -ing) mostra o que estava em andamento. Ele monta o cenário da história.",
+        "example": {
+          "target": "I was sleeping at midnight.",
+          "native": "Eu estava dormindo à meia-noite."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua chefe quer saber como foi o jantar com o cliente.",
+      "lines": [
+        {
+          "who": "Chefe",
+          "text": "Did you go to the Thai place?"
+        }
+      ],
+      "answer": "It was full, so we ended up eating pizza.",
+      "wrong": [
+        {
+          "text": "It was full, so we ended up eat pizza.",
+          "note": "Depois de end up, o verbo leva -ing."
+        },
+        {
+          "text": "It was full, so we turned out eating pizza.",
+          "note": "Turn out é “revelar-se”. “Acabar fazendo” é end up."
+        }
+      ],
+      "why": {
+        "rule": "End up + verbo com -ing quer dizer “acabar fazendo”. Turn out quer dizer “revelar-se”.",
+        "example": {
+          "target": "It turned out to be a cat.",
+          "native": "No fim, era um gato."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "He was about to pay when he realized his wallet was gone.",
+      "accepted": [
+        "Ele estava {prestes a|para} pagar quando {percebeu|notou|se deu conta de} que {sua|a|a sua} carteira {tinha sumido|havia sumido|sumiu|não estava lá}"
+      ],
+      "traps": [
+        {
+          "match": "Ele pagou quando {percebeu|notou} que a carteira tinha sumido",
+          "note": "Was about to é “estava prestes a”: ele não chegou a pagar."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "We were eating when the phone rang.",
+          "native": "Estávamos comendo quando o telefone tocou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I didn't recognize you with short hair!",
+      "accepted": [
+        "{Eu |}não {te reconheci|reconheci você} de cabelo curto",
+        "{Eu |}não {te reconheci|reconheci você} com {o |}cabelo curto"
+      ],
+      "traps": [
+        {
+          "match": "{Eu |}não {te conheço|conheço você} de cabelo curto",
+          "note": "Recognize é “reconhecer”, e didn't é passado."
+        }
+      ],
+      "why": {
+        "rule": "Know, want, believe, need e outros verbos de estado quase nunca vão para a forma com -ing: I knew, não I was knowing.",
+        "example": {
+          "target": "I didn't know what to do.",
+          "native": "Eu não sabia o que fazer."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I was backing out of the garage when I heard my wife shouting. I stopped just in time. The baby's stroller was right behind the car. It was empty, thank goodness!",
+      "question": "O que havia atrás do carro?",
+      "answer": "Um carrinho vazio",
+      "wrong": [
+        {
+          "text": "O bebê",
+          "note": "It was empty: o bebê não estava lá."
+        },
+        {
+          "text": "A esposa",
+          "note": "A esposa gritou para avisar."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "He fell while he was dancing.",
+          "native": "Ele caiu enquanto dançava."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "We were winning two to zero, and the fans were already celebrating. Then they scored three goals in ten minutes. Nobody spoke on the bus home.",
+      "question": "Qual foi o resultado do jogo?",
+      "answer": "O time perdeu de virada",
+      "wrong": [
+        {
+          "text": "O time ganhou de dois a zero",
+          "note": "Were winning: estavam ganhando, até levarem três gols."
+        },
+        {
+          "text": "O jogo empatou",
+          "note": "Três a dois não é empate."
+        }
+      ],
+      "why": {
+        "rule": "Fatos em sequência ficam todos no passado simples: He opened the door, looked around and left.",
+        "example": {
+          "target": "First we ate, and then we talked.",
+          "native": "Primeiro comemos e depois conversamos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I wanted to surprise my boyfriend, so I took an earlier train. Unfortunately, he had the same idea. I was in his city, and he was in mine!",
+      "question": "O que deu errado?",
+      "answer": "Os dois viajaram ao mesmo tempo",
+      "wrong": [
+        {
+          "text": "Ela perdeu o trem",
+          "note": "I took an earlier train: ela pegou o trem."
+        },
+        {
+          "text": "Ele não gostou da surpresa",
+          "note": "He had the same idea: ele também quis surpreendê-la."
+        }
+      ],
+      "why": {
+        "rule": "Suddenly, luckily e unfortunately dão o tom da história. Vêm muito no começo da frase, com vírgula.",
+        "example": {
+          "target": "Luckily, nobody was hurt.",
+          "native": "Por sorte, ninguém se feriu."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Who were you talking to?",
+      "native": "Com quem você estava falando?",
+      "accepted": [
+        "Who were you talking to?"
+      ],
+      "traps": [
+        {
+          "match": "Who was you talking to",
+          "note": "You pede were."
+        }
+      ],
+      "why": {
+        "rule": "O past continuous (was ou were + -ing) mostra o que estava em andamento. Ele monta o cenário da história.",
+        "example": {
+          "target": "They weren't listening.",
+          "native": "Eles não estavam prestando atenção."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "She fell asleep while she was doing her homework.",
+      "native": "Ela dormiu enquanto fazia a lição de casa.",
+      "accepted": [
+        "She fell asleep while she was doing her homework."
+      ],
+      "traps": [
+        {
+          "match": "She felt asleep while she was doing her homework",
+          "note": "Felt é o passado de feel. O de fall é fell."
+        }
+      ],
+      "why": {
+        "rule": "While e as pedem uma ação que dura. When costuma vir antes do fato curto que interrompe.",
+        "example": {
+          "target": "While I was waiting, I read a magazine.",
+          "native": "Enquanto esperava, li uma revista."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "What a coincidence! I was just thinking about you.",
+      "native": "Que coincidência! Eu estava pensando em você agora mesmo.",
+      "accepted": [
+        "What a coincidence! I was just thinking about you."
+      ],
+      "traps": [
+        {
+          "match": "What coincidence! I was just thinking about you",
+          "note": "Com substantivo contável no singular, what a."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir, use What a + substantivo (What a mess!), How + adjetivo (How awful!) ou uma pergunta curta.",
+        "example": {
+          "target": "You're kidding!",
+          "native": "Você está brincando!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "When we got to the theater, people ___ already leaving.",
+      "native": "Quando chegamos ao teatro, as pessoas já estavam saindo.",
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "accepted": [
+        "were"
+      ],
+      "traps": [
+        {
+          "match": "was",
+          "note": "People é plural: were."
+        },
+        {
+          "match": "did",
+          "note": "Com leaving, o auxiliar é were."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "She was driving when she saw the smoke.",
+          "native": "Ela estava dirigindo quando viu a fumaça."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My sister took this photo ___ I was sleeping.",
+      "native": "Minha irmã tirou esta foto enquanto eu dormia.",
+      "options": [
+        "while",
+        "during",
+        "until"
+      ],
+      "accepted": [
+        "while"
+      ],
+      "traps": [
+        {
+          "match": "during",
+          "note": "During pede substantivo: during the night. Com verbo, while."
+        },
+        {
+          "match": "until",
+          "note": "Until é “até”."
+        }
+      ],
+      "why": {
+        "rule": "While e as pedem uma ação que dura. When costuma vir antes do fato curto que interrompe.",
+        "example": {
+          "target": "As we were leaving, it started to snow.",
+          "native": "Quando estávamos saindo, começou a nevar."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I ___ the man, but I couldn't remember his name.",
+      "native": "Eu conhecia o homem, mas não lembrava o nome dele.",
+      "options": [
+        "knew",
+        "was knowing",
+        "known"
+      ],
+      "accepted": [
+        "knew"
+      ],
+      "traps": [
+        {
+          "match": "was knowing",
+          "note": "Know é verbo de estado e não leva -ing."
+        },
+        {
+          "match": "known",
+          "note": "Known é o particípio. O passado é knew."
+        }
+      ],
+      "why": {
+        "rule": "Know, want, believe, need e outros verbos de estado quase nunca vão para a forma com -ing: I knew, não I was knowing.",
+        "example": {
+          "target": "He wanted to go home.",
+          "native": "Ele queria ir para casa."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ rude! He didn't even say thank you.",
+      "native": "Que grosseiro! Ele nem agradeceu.",
+      "options": [
+        "How",
+        "What a",
+        "So much"
+      ],
+      "accepted": [
+        "How"
+      ],
+      "traps": [
+        {
+          "match": "What a",
+          "note": "What a pede substantivo: what a rude man. Com adjetivo sozinho, how."
+        },
+        {
+          "match": "So much",
+          "note": "So much não vai antes de adjetivo."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir, use What a + substantivo (What a mess!), How + adjetivo (How awful!) ou uma pergunta curta.",
+        "example": {
+          "target": "What a surprise!",
+          "native": "Que surpresa!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“When I arrived, they ate dinner.” Qual é a ordem?",
+      "answer": "Eu cheguei, e depois eles jantaram",
+      "wrong": [
+        {
+          "text": "Eles já estavam jantando quando cheguei",
+          "note": "Isso seria they were eating dinner."
+        },
+        {
+          "text": "Eles já tinham terminado de jantar",
+          "note": "O passado simples aqui mostra a sequência: cheguei, jantaram."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "We were eating when the phone rang.",
+          "native": "Estávamos comendo quando o telefone tocou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "I was actually born in Chile.",
+      "wrong": [
+        {
+          "text": "I was actually bear in Chile.",
+          "note": "Nascer é be born."
+        },
+        {
+          "text": "I was currently born in Chile.",
+          "note": "Currently é “atualmente”. “Na verdade” é actually."
+        }
+      ],
+      "why": {
+        "rule": "Suddenly, luckily e unfortunately dão o tom da história. Vêm muito no começo da frase, com vírgula.",
+        "example": {
+          "target": "Unfortunately, the shop was closed.",
+          "native": "Infelizmente, a loja estava fechada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “No fim das contas, deu tudo certo”?",
+      "answer": "In the end, everything worked out.",
+      "wrong": [
+        {
+          "text": "At end, everything worked out.",
+          "note": "A expressão é in the end."
+        },
+        {
+          "text": "In the end, everything was working out.",
+          "note": "É o resultado final, um fato: worked out."
+        }
+      ],
+      "why": {
+        "rule": "Fatos em sequência ficam todos no passado simples: He opened the door, looked around and left.",
+        "example": {
+          "target": "I got up, had a shower and went out.",
+          "native": "Levantei, tomei banho e saí."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I was cutting my finger while I cooked.",
+      "native": "Eu cortei o dedo enquanto cozinhava.",
+      "accepted": [
+        "I cut my finger while {I was |}cooking",
+        "I cut my finger while I cooked"
+      ],
+      "traps": [
+        {
+          "match": "I was cutting my finger while I was cooking",
+          "note": "Cortar o dedo foi o fato rápido: I cut."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "He fell while he was dancing.",
+          "native": "Ele caiu enquanto dançava."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "They was arguing about money.",
+      "native": "Eles estavam discutindo por dinheiro.",
+      "accepted": [
+        "They were arguing about money"
+      ],
+      "traps": [
+        {
+          "match": "They were argue about money",
+          "note": "Were está certo, mas falta -ing: arguing."
+        }
+      ],
+      "why": {
+        "rule": "O past continuous (was ou were + -ing) mostra o que estava em andamento. Ele monta o cenário da história.",
+        "example": {
+          "target": "It was raining, and people were running.",
+          "native": "Chovia, e as pessoas corriam."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "We ended up to buy both.",
+      "native": "Acabamos comprando os dois.",
+      "accepted": [
+        "We ended up buying both{| of them}"
+      ],
+      "traps": [
+        {
+          "match": "We ended up bought both",
+          "note": "Depois de end up, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "End up + verbo com -ing quer dizer “acabar fazendo”. Turn out quer dizer “revelar-se”.",
+        "example": {
+          "target": "I ended up paying for everyone.",
+          "native": "Acabei pagando para todo mundo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela não acreditou na minha história.",
+      "tokens": [
+        "She",
+        "didn't",
+        "believe",
+        "my",
+        "story",
+        "wasn't",
+        "believing",
+        "believed"
+      ],
+      "accepted": [
+        "She didn't believe my story."
+      ],
+      "traps": [
+        {
+          "match": "She wasn't believing my story",
+          "note": "Believe é verbo de estado: didn't believe."
+        }
+      ],
+      "why": {
+        "rule": "Know, want, believe, need e outros verbos de estado quase nunca vão para a forma com -ing: I knew, não I was knowing.",
+        "example": {
+          "target": "We needed help.",
+          "native": "Precisávamos de ajuda."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "O que ele estava vestindo quando você o viu?",
+      "tokens": [
+        "What",
+        "was",
+        "he",
+        "wearing",
+        "when",
+        "you",
+        "saw",
+        "him",
+        "did",
+        "were",
+        "seeing"
+      ],
+      "accepted": [
+        "What was he wearing when you saw him?"
+      ],
+      "traps": [
+        {
+          "match": "What did he wearing when you saw him",
+          "note": "Com -ing, o auxiliar é was."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "She was driving when she saw the smoke.",
+          "native": "Ela estava dirigindo quando viu a fumaça."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Que dia longo nós tivemos!",
+      "tokens": [
+        "What",
+        "a",
+        "long",
+        "day",
+        "we",
+        "had",
+        "How",
+        "did",
+        "very"
+      ],
+      "accepted": [
+        "What a long day we had!"
+      ],
+      "traps": [
+        {
+          "match": "How a long day we had",
+          "note": "Com substantivo, what a."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir, use What a + substantivo (What a mess!), How + adjetivo (How awful!) ou uma pergunta curta.",
+        "example": {
+          "target": "How strange!",
+          "native": "Que estranho!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela ligou enquanto eu estava no banho.",
+      "accepted": [
+        "She called while I was {in the shower|taking a shower|having a shower|showering|taking a bath|having a bath|in the bath}"
+      ],
+      "traps": [
+        {
+          "match": "She was calling while I took a shower",
+          "note": "A ligação foi o fato curto: she called."
+        }
+      ],
+      "why": {
+        "rule": "While e as pedem uma ação que dura. When costuma vir antes do fato curto que interrompe.",
+        "example": {
+          "target": "I was reading when he called.",
+          "native": "Eu estava lendo quando ele ligou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por que você estava rindo?",
+      "accepted": [
+        "Why were you laughing"
+      ],
+      "traps": [
+        {
+          "match": "Why was you laughing",
+          "note": "You pede were."
+        },
+        {
+          "match": "Why you were laughing",
+          "note": "Na pergunta, were vem antes de you."
+        }
+      ],
+      "why": {
+        "rule": "O past continuous (was ou were + -ing) mostra o que estava em andamento. Ele monta o cenário da história.",
+        "example": {
+          "target": "I was sleeping at midnight.",
+          "native": "Eu estava dormindo à meia-noite."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por sorte, o trem estava atrasado.",
+      "accepted": [
+        "{Luckily|Fortunately}{,|} the train was {late|delayed|running late}"
+      ],
+      "traps": [
+        {
+          "match": "Lucky, the train was late",
+          "note": "No começo da frase, luckily."
+        }
+      ],
+      "why": {
+        "rule": "Suddenly, luckily e unfortunately dão o tom da história. Vêm muito no começo da frase, com vírgula.",
+        "example": {
+          "target": "Suddenly, everything went dark.",
+          "native": "De repente, tudo ficou escuro."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We were having lunch when the lights went out.",
+      "native": "Estávamos almoçando quando a luz acabou.",
+      "why": {
+        "rule": "A ação longa fica no past continuous, e a que interrompe fica no passado simples: I was cooking when the lights went out.",
+        "example": {
+          "target": "We were eating when the phone rang.",
+          "native": "Estávamos comendo quando o telefone tocou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "What a lovely surprise! I wasn't expecting you.",
+      "native": "Que surpresa boa! Eu não esperava você.",
+      "why": {
+        "rule": "Para reagir, use What a + substantivo (What a mess!), How + adjetivo (How awful!) ou uma pergunta curta.",
+        "example": {
+          "target": "You're kidding!",
+          "native": "Você está brincando!"
+        }
+      }
+    }
+  ]
+}

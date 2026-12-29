@@ -1,0 +1,828 @@
+{
+  "id": "es-c2-p8",
+  "lang": "es",
+  "level": "c2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "es-c2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Programa",
+      "text": "Habrá conferencias, habrá coloquio y, si sobra tiempo, habrá también el descanso anunciado al principio.",
+      "question": "O que pode não acontecer?",
+      "answer": "O intervalo",
+      "wrong": [
+        {
+          "text": "As palestras",
+          "note": "São certas."
+        },
+        {
+          "text": "O debate",
+          "note": "Está anunciado."
+        }
+      ],
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Puede haber problemas.",
+          "native": "Pode haver problemas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pancarta",
+      "text": "No pensamos de que nos escuchen. La pancarta tampoco se pensó.",
+      "question": "O que o texto ridiculariza?",
+      "answer": "O erro escrito sem revisão",
+      "wrong": [
+        {
+          "text": "A falta de ouvintes apenas",
+          "note": "Ataca o “de”."
+        },
+        {
+          "text": "O tamanho do cartaz",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Pienso que sí.",
+          "native": "Penso que sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recado",
+      "text": "El paquete lo tienes en portería. A la portera le debes las gracias y cuatro euros.",
+      "question": "O que se deve à porteira?",
+      "answer": "Agradecimento e quatro euros",
+      "wrong": [
+        {
+          "text": "O pacote",
+          "note": "Está com ela."
+        },
+        {
+          "text": "Uma visita",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "A Ana la vi ayer.",
+          "native": "Vi a Ana ontem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartel",
+      "text": "Se vende te. El dueño no ha precisado si la bebida o a usted.",
+      "question": "O que provoca a dúvida?",
+      "answer": "A falta do acento em “té”",
+      "wrong": [
+        {
+          "text": "O preço",
+          "note": "Não se cita."
+        },
+        {
+          "text": "A grafia de “vende”",
+          "note": "Está certa."
+        }
+      ],
+      "why": {
+        "rule": "O acento diferencia: aún e aun; té e te; más e mas; sí e si. Solo e este dispensam acento.",
+        "example": {
+          "target": "Tú quieres tu té.",
+          "native": "Você quer o seu chá."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre ingressos.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "¿Quedan entradas?"
+        }
+      ],
+      "answer": "Las hubo; a estas horas, ya no.",
+      "wrong": [
+        {
+          "text": "Las hubieron, hora ya no.",
+          "note": "Las hubo."
+        },
+        {
+          "text": "Habían las de entradas hora.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "¿Y las habrá?"
+      },
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Había muchas dudas.",
+          "native": "Havia muitas dúvidas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Antes de enviar.",
+      "lines": [
+        {
+          "who": "Becaria",
+          "text": "¿Lo reviso otra vez?"
+        }
+      ],
+      "answer": "Sí, asegúrate de que no falte nada.",
+      "wrong": [
+        {
+          "text": "Sí, asegúrate que no falta de.",
+          "note": "Asegurarse de que."
+        },
+        {
+          "text": "Sí, asegura de que tú no.",
+          "note": "Asegúrate."
+        }
+      ],
+      "followUp": {
+        "who": "Becaria",
+        "text": "Falta el archivo."
+      },
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Me alegro de que vengas.",
+          "native": "Fico feliz que venha."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "No se admiten devoluciones.",
+      "accepted": [
+        "{Não se aceitam|Não aceitamos} {devoluções|trocas}",
+        "Não são aceitas devoluções"
+      ],
+      "traps": [
+        {
+          "match": "Não se admite as devoluções de",
+          "note": "Plural: “não se aceitam”."
+        }
+      ],
+      "why": {
+        "rule": "Com se passivo o verbo concorda com o sujeito: se buscan camareros; se busca a los culpables.",
+        "example": {
+          "target": "Se busca a los dueños.",
+          "native": "Procuram-se os donos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "A ver, explícame lo que ha pasado.",
+      "accepted": [
+        "{Vamos ver|Então|Bom|Deixa ver}, {me |}{explique|explica|conta|conte}{-me|} o que {aconteceu|houve}"
+      ],
+      "traps": [
+        {
+          "match": "Haver, me explica o passado",
+          "note": "A ver é “vamos ver”."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: a ver x haber; porqué x porque x por qué; sino x si no; con qué x conque.",
+        "example": {
+          "target": "Explícame el porqué.",
+          "native": "Explique-me o porquê."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se ha perdido la paciencia. Si la encuentran, no la devuelvan: ya no hace falta.",
+      "question": "Qual é o tom do aviso?",
+      "answer": "Irônico e irritado",
+      "wrong": [
+        {
+          "text": "Um pedido sério de objeto",
+          "note": "É paciência."
+        },
+        {
+          "text": "Alegre",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Com se passivo o verbo concorda com o sujeito: se buscan camareros; se busca a los culpables.",
+        "example": {
+          "target": "Se venden bicicletas.",
+          "native": "Vendem-se bicicletas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le regalé un diccionario. Lo usa para calzar la mesa.",
+      "question": "Para que serve o dicionário?",
+      "answer": "Para firmar a mesa",
+      "wrong": [
+        {
+          "text": "Para estudar",
+          "note": "Calça a mesa."
+        },
+        {
+          "text": "Para presentear outro",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "A Ana le di el libro.",
+          "native": "Dei o livro à Ana."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No quiero más, mas lo acepto por educación, dijo, y se sirvió por tercera vez.",
+      "question": "O que as ações mostram?",
+      "answer": "Que ele queria repetir",
+      "wrong": [
+        {
+          "text": "Que recusou",
+          "note": "Serviu-se de novo."
+        },
+        {
+          "text": "Que não gostou",
+          "note": "Três vezes."
+        }
+      ],
+      "why": {
+        "rule": "O acento diferencia: aún e aun; té e te; más e mas; sí e si. Solo e este dispensam acento.",
+        "example": {
+          "target": "Aún no ha llegado.",
+          "native": "Ainda não chegou."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me temo que hemos acabado.",
+      "native": "Acho que terminamos.",
+      "accepted": [
+        "Me temo que hemos acabado."
+      ],
+      "traps": [
+        {
+          "match": "Me temo que emos acabado",
+          "note": "Hemos."
+        }
+      ],
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Estoy seguro de que sí.",
+          "native": "Tenho certeza de que sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A ti te lo digo, vecino.",
+      "native": "É com você mesmo, vizinho.",
+      "accepted": [
+        "A ti te lo digo, vecino."
+      ],
+      "traps": [
+        {
+          "match": "A ti te lo digo, becino",
+          "note": "Vecino."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "El libro lo dejé allí.",
+          "native": "Deixei o livro ali."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se ruega cerrar la puerta al salir.",
+      "native": "Pede-se fechar a porta ao sair.",
+      "accepted": [
+        "Se ruega cerrar la puerta al salir."
+      ],
+      "traps": [
+        {
+          "match": "Se ruega serrar la puerta al salir",
+          "note": "Cerrar."
+        }
+      ],
+      "why": {
+        "rule": "Com se passivo o verbo concorda com o sujeito: se buscan camareros; se busca a los culpables.",
+        "example": {
+          "target": "Se alquilan habitaciones.",
+          "native": "Alugam-se quartos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Va a ___ sorpresas.",
+      "native": "Vai haver surpresas.",
+      "options": [
+        "haber",
+        "haberse",
+        "haver"
+      ],
+      "accepted": [
+        "haber"
+      ],
+      "traps": [
+        {
+          "match": "haberse",
+          "note": "Haber impessoal, sem se."
+        },
+        {
+          "match": "haver",
+          "note": "Em espanhol: haber."
+        }
+      ],
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Hubo dos accidentes.",
+          "native": "Houve dois acidentes."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No cabe duda ___ que es suyo.",
+      "native": "Não há dúvida de que é dele.",
+      "options": [
+        "de",
+        "en",
+        "a"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "en",
+          "note": "No cabe duda de que."
+        },
+        {
+          "match": "a",
+          "note": "De que."
+        }
+      ],
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Pienso que sí.",
+          "native": "Penso que sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A tu hermana ___ envié las fotos.",
+      "native": "Mandei as fotos à sua irmã.",
+      "options": [
+        "le",
+        "la",
+        "lo"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "traps": [
+        {
+          "match": "la",
+          "note": "Indireto: le."
+        },
+        {
+          "match": "lo",
+          "note": "Indireto: le."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "A Ana la vi ayer.",
+          "native": "Vi a Ana ontem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Está lloviendo, ___ coge el paraguas.",
+      "native": "Está chovendo, então pegue o guarda-chuva.",
+      "options": [
+        "conque",
+        "con que",
+        "porque"
+      ],
+      "accepted": [
+        "conque"
+      ],
+      "traps": [
+        {
+          "match": "con que",
+          "note": "Junto: conque."
+        },
+        {
+          "match": "porque",
+          "note": "Indica causa, não consequência."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: a ver x haber; porqué x porque x por qué; sino x si no; con qué x conque.",
+        "example": {
+          "target": "¿Por qué te vas?",
+          "native": "Por que você vai?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Hay que” exprime:",
+      "answer": "obrigação impessoal",
+      "wrong": [
+        {
+          "text": "existência de pessoas",
+          "note": "Com que é obrigação."
+        },
+        {
+          "text": "desejo",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Puede haber problemas.",
+          "native": "Pode haver problemas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Laísmo” é:",
+      "answer": "usar la no lugar de le",
+      "wrong": [
+        {
+          "text": "usar le no lugar de lo",
+          "note": "Isso é leísmo."
+        },
+        {
+          "text": "omitir o pronome",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "A Ana le di el libro.",
+          "native": "Dei o livro à Ana."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual leva acento?",
+      "answer": "O “dé” do verbo dar",
+      "wrong": [
+        {
+          "text": "A preposição “de”",
+          "note": "Sem acento."
+        },
+        {
+          "text": "O artigo “el”",
+          "note": "Sem acento."
+        }
+      ],
+      "why": {
+        "rule": "O acento diferencia: aún e aun; té e te; más e mas; sí e si. Solo e este dispensam acento.",
+        "example": {
+          "target": "Aun así, vino.",
+          "native": "Mesmo assim, veio."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se vende bicicletas usadas.",
+      "native": "Vendem-se bicicletas usadas.",
+      "accepted": [
+        "Se venden bicicletas usadas"
+      ],
+      "traps": [
+        {
+          "match": "Se venden bicicleta usadas",
+          "note": "Se venden bicicletas."
+        }
+      ],
+      "why": {
+        "rule": "Com se passivo o verbo concorda com o sujeito: se buscan camareros; se busca a los culpables.",
+        "example": {
+          "target": "Se busca a los dueños.",
+          "native": "Procuram-se os donos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pienso de que mañana lloverá.",
+      "native": "Penso que amanhã vai chover.",
+      "accepted": [
+        "Pienso que mañana lloverá"
+      ],
+      "traps": [
+        {
+          "match": "Pienso en que mañana lloverá",
+          "note": "Pensar que."
+        }
+      ],
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Me alegro de que vengas.",
+          "native": "Fico feliz que venha."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La regalé un libro a mi madre.",
+      "native": "Dei um livro à minha mãe.",
+      "accepted": [
+        "Le regalé un libro a mi madre"
+      ],
+      "traps": [
+        {
+          "match": "Lo regalé un libro a mi madre",
+          "note": "Indireto: le."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto pede lo e la; indireto, le. Le por lo masculino de pessoa é tolerado.",
+        "example": {
+          "target": "El libro lo dejé allí.",
+          "native": "Deixei o livro ali."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Deve haver um engano.",
+      "tokens": [
+        "Debe",
+        "haber",
+        "un",
+        "error",
+        "deben",
+        "hay"
+      ],
+      "accepted": [
+        "Debe haber un error"
+      ],
+      "traps": [
+        {
+          "match": "Deben haber un error",
+          "note": "Debe haber."
+        }
+      ],
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Había muchas dudas.",
+          "native": "Havia muitas dúvidas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Confio que tudo saia bem.",
+      "tokens": [
+        "Confío",
+        "en",
+        "que",
+        "todo",
+        "salga",
+        "bien",
+        "de",
+        "sale"
+      ],
+      "accepted": [
+        "Confío en que todo salga bien"
+      ],
+      "traps": [
+        {
+          "match": "Confío de que todo salga bien",
+          "note": "Confiar en que."
+        }
+      ],
+      "why": {
+        "rule": "Não se diz pienso de que; diz-se me acuerdo de que. Teste: pensar algo, acordarse de algo.",
+        "example": {
+          "target": "Estoy seguro de que sí.",
+          "native": "Tenho certeza de que sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aceitam-se cartões.",
+      "tokens": [
+        "Se",
+        "aceptan",
+        "tarjetas",
+        "acepta",
+        "la"
+      ],
+      "accepted": [
+        "Se aceptan tarjetas"
+      ],
+      "traps": [
+        {
+          "match": "Se acepta tarjetas",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Com se passivo o verbo concorda com o sujeito: se buscan camareros; se busca a los culpables.",
+        "example": {
+          "target": "Se venden bicicletas.",
+          "native": "Vendem-se bicicletas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Houve muitos problemas.",
+      "accepted": [
+        "{Hubo|Ha habido} muchos problemas"
+      ],
+      "traps": [
+        {
+          "match": "Hubieron muchos problemas",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Hubo dos accidentes.",
+          "native": "Houve dois acidentes."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ainda que você não acredite, é verdade.",
+      "accepted": [
+        "Aunque no {lo |}{creas|crea}, es {verdad|cierto}"
+      ],
+      "traps": [
+        {
+          "match": "Aún que no lo creas es verdad",
+          "note": "Aunque, junto."
+        }
+      ],
+      "why": {
+        "rule": "O acento diferencia: aún e aun; té e te; más e mas; sí e si. Solo e este dispensam acento.",
+        "example": {
+          "target": "Tú quieres tu té.",
+          "native": "Você quer o seu chá."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se não chover, vamos.",
+      "accepted": [
+        "Si no llueve, {vamos|iremos}"
+      ],
+      "traps": [
+        {
+          "match": "Sino llueve vamos",
+          "note": "Si no, separado."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: a ver x haber; porqué x porque x por qué; sino x si no; con qué x conque.",
+        "example": {
+          "target": "Porque es tarde.",
+          "native": "Porque é tarde."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No hay mal que cien años dure.",
+      "native": "Não há mal que sempre dure.",
+      "why": {
+        "rule": "Haber impessoal fica no singular em qualquer tempo: hubo quejas, habrá cambios.",
+        "example": {
+          "target": "Puede haber problemas.",
+          "native": "Pode haver problemas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ha sido un placer acompañarte.",
+      "native": "Foi um prazer acompanhar você.",
+      "why": {
+        "rule": "Cuidado: a ver x haber; porqué x porque x por qué; sino x si no; con qué x conque.",
+        "example": {
+          "target": "Explícame el porqué.",
+          "native": "Explique-me o porquê."
+        }
+      }
+    }
+  ]
+}

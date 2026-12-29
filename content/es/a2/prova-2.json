@@ -1,0 +1,827 @@
+{
+  "id": "es-a2-p2",
+  "lang": "es",
+  "level": "a2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "es-a2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Anoche alguien aparcó delante del garaje, cenó tranquilo y volvió a las tres. Ya lo conocemos.",
+      "question": "Do que o aviso reclama?",
+      "answer": "De um carro na frente da garagem",
+      "wrong": [
+        {
+          "text": "De barulho de festa",
+          "note": "Não se cita."
+        },
+        {
+          "text": "De um jantar na garagem",
+          "note": "Só estacionou ali."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "Ayer trabajé.",
+          "native": "Ontem trabalhei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Postal",
+      "text": "Fuimos tres y volvimos cuatro: mi hermana adoptó un perro en el pueblo.",
+      "question": "Quem é o quarto?",
+      "answer": "Um cachorro",
+      "wrong": [
+        {
+          "text": "Um primo",
+          "note": "Adoptó un perro."
+        },
+        {
+          "text": "Um bebê",
+          "note": "É um cachorro."
+        }
+      ],
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "Fui al cine.",
+          "native": "Fui ao cinema."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Regué las plantas hace un mes. Ellas y yo tenemos opiniones distintas sobre si fue suficiente.",
+      "question": "Quando as plantas foram regadas?",
+      "answer": "Há um mês",
+      "wrong": [
+        {
+          "text": "Ontem",
+          "note": "Hace un mes."
+        },
+        {
+          "text": "Há uma semana",
+          "note": "Há um mês."
+        }
+      ],
+      "why": {
+        "rule": "Hace + tempo = “há” ou “faz” tanto tempo: hace dos días.",
+        "example": {
+          "target": "Llegué hace una hora.",
+          "native": "Cheguei há uma hora."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Instrucciones de ayer",
+      "text": "Primero entró el gato, luego el perro detrás y al final la lámpara salió del salón en pedazos.",
+      "question": "O que aconteceu por último?",
+      "answer": "A luminária quebrou",
+      "wrong": [
+        {
+          "text": "O gato entrou",
+          "note": "Foi o primeiro."
+        },
+        {
+          "text": "O cachorro saiu",
+          "note": "Entrou atrás."
+        }
+      ],
+      "why": {
+        "rule": "Para narrar: primero, luego, después, entonces, al final.",
+        "example": {
+          "target": "Primero cené.",
+          "native": "Primeiro jantei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se recebeu o e-mail.",
+      "lines": [
+        {
+          "who": "Jefa",
+          "text": "¿Recibiste mi correo?"
+        }
+      ],
+      "answer": "Sí, lo leí anoche.",
+      "wrong": [
+        {
+          "text": "Sí, lo leo anoche.",
+          "note": "Passado: leí."
+        },
+        {
+          "text": "Sí, lo leyó anoche.",
+          "note": "Com yo: leí."
+        }
+      ],
+      "followUp": {
+        "who": "Jefa",
+        "text": "Gracias."
+      },
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "Comí en casa.",
+          "native": "Comi em casa."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A mãe pergunta do jantar.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "¿Cómo fue la cena?"
+        }
+      ],
+      "answer": "Muy bien, y la sobremesa fue larga.",
+      "wrong": [
+        {
+          "text": "Muy bien, y la sobremesa estuvo demasiado dulce.",
+          "note": "Sobremesa não é doce."
+        },
+        {
+          "text": "Muy bueno, y la sobremesa fue largo.",
+          "note": "Femininos."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "Me alegro."
+      },
+      "why": {
+        "rule": "Cena é jantar; sobremesa é a conversa depois da refeição; postre é sobremesa; salsa é molho; polvo é pó.",
+        "example": {
+          "target": "El postre fue un flan.",
+          "native": "A sobremesa foi um pudim."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Anoche no pegué ojo.",
+      "accepted": [
+        "Ontem à noite {eu |}não {preguei o olho|consegui dormir|dormi nada}"
+      ],
+      "traps": [
+        {
+          "match": "Anoitecer não peguei o olho",
+          "note": "Anoche é “ontem à noite”."
+        }
+      ],
+      "why": {
+        "rule": "Ayer, anoche, anteayer, el lunes pasado e el año pasado pedem o indefinido.",
+        "example": {
+          "target": "Anoche dormí mal.",
+          "native": "Ontem à noite dormi mal."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La semana pasada estudié más.",
+      "accepted": [
+        "{Na |}semana passada {eu |}estudei mais"
+      ],
+      "traps": [
+        {
+          "match": "Na próxima semana estudei mais",
+          "note": "Pasada é “passada”."
+        }
+      ],
+      "why": {
+        "rule": "Hoy e esta semana: perfecto. Ayer e o ano passado: indefinido.",
+        "example": {
+          "target": "Hoy he comido bien.",
+          "native": "Hoje comi bem."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Compré un despertador nuevo y llegué tarde igual.",
+      "question": "O que mudou?",
+      "answer": "Nada, continuou atrasado",
+      "wrong": [
+        {
+          "text": "Passou a chegar cedo",
+          "note": "Llegó tarde igual."
+        },
+        {
+          "text": "Perdeu o despertador",
+          "note": "Comprou um."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "Ella llegó tarde.",
+          "native": "Ela chegou tarde."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Salimos a las ocho y volvimos a las ocho y cinco: llovió.",
+      "question": "Quanto durou o passeio?",
+      "answer": "Cinco minutos",
+      "wrong": [
+        {
+          "text": "Oito horas",
+          "note": "Saíram às oito."
+        },
+        {
+          "text": "Um dia",
+          "note": "Só cinco minutos."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "Él salió pronto.",
+          "native": "Ele saiu cedo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ayer no fue mi día. Anteayer tampoco. Tengo dudas sobre el año.",
+      "question": "O que a pessoa sugere?",
+      "answer": "O ano não vai bem",
+      "wrong": [
+        {
+          "text": "Ontem foi ótimo",
+          "note": "No fue mi día."
+        },
+        {
+          "text": "Faz aniversário",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ayer, anoche, anteayer, el lunes pasado e el año pasado pedem o indefinido.",
+        "example": {
+          "target": "El año pasado viajé.",
+          "native": "No ano passado viajei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mi hermana escribió un cuento precioso.",
+      "native": "Minha irmã escreveu um conto lindo.",
+      "accepted": [
+        "Mi hermana escribió un cuento precioso."
+      ],
+      "traps": [
+        {
+          "match": "Mi hermana escrivió un cuento precioso",
+          "note": "Escribió, com b."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "¿Bebiste algo?",
+          "native": "Você bebeu alguma coisa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Fuisteis muy amables con nosotros.",
+      "native": "Vocês foram muito gentis conosco.",
+      "accepted": [
+        "Fuisteis muy amables con nosotros."
+      ],
+      "traps": [
+        {
+          "match": "Fueste muy amables con nosotros",
+          "note": "Fuisteis."
+        }
+      ],
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "Fue un día genial.",
+          "native": "Foi um dia ótimo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me mudé hace seis meses.",
+      "native": "Mudei de casa há seis meses.",
+      "accepted": [
+        "Me mudé hace seis meses."
+      ],
+      "traps": [
+        {
+          "match": "Me mudé hace seis mes",
+          "note": "Plural: meses."
+        }
+      ],
+      "why": {
+        "rule": "Hace + tempo = “há” ou “faz” tanto tempo: hace dos días.",
+        "example": {
+          "target": "Fue hace mucho.",
+          "native": "Foi há muito tempo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ellos ___ toda la noche.",
+      "native": "Eles dançaram a noite toda.",
+      "options": [
+        "bailaron",
+        "bailamos",
+        "bailan"
+      ],
+      "accepted": [
+        "bailaron"
+      ],
+      "traps": [
+        {
+          "match": "bailamos",
+          "note": "Com ellos: bailaron."
+        },
+        {
+          "match": "bailan",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "¿Compraste pan?",
+          "native": "Você comprou pão?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿A qué hora ___ tú ayer?",
+      "native": "A que horas você saiu ontem?",
+      "options": [
+        "saliste",
+        "salió",
+        "sales"
+      ],
+      "accepted": [
+        "saliste"
+      ],
+      "traps": [
+        {
+          "match": "salió",
+          "note": "Com tú: saliste."
+        },
+        {
+          "match": "sales",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "Comí en casa.",
+          "native": "Comi em casa."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La fiesta ___ muy divertida.",
+      "native": "A festa foi muito divertida.",
+      "options": [
+        "fue",
+        "fui",
+        "fueron"
+      ],
+      "accepted": [
+        "fue"
+      ],
+      "traps": [
+        {
+          "match": "fui",
+          "note": "A festa: fue."
+        },
+        {
+          "match": "fueron",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "¿Adónde fuiste?",
+          "native": "Aonde você foi?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ tres días que llegó.",
+      "native": "Faz três dias que chegou.",
+      "options": [
+        "Hace",
+        "Hay",
+        "Desde"
+      ],
+      "accepted": [
+        "Hace"
+      ],
+      "traps": [
+        {
+          "match": "Hay",
+          "note": "Hace."
+        },
+        {
+          "match": "Desde",
+          "note": "Seria desde hace."
+        }
+      ],
+      "why": {
+        "rule": "Hace + tempo = “há” ou “faz” tanto tempo: hace dos días.",
+        "example": {
+          "target": "¿Hace cuánto?",
+          "native": "Há quanto tempo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está no passado?",
+      "answer": "Él habló.",
+      "wrong": [
+        {
+          "text": "Yo hablo.",
+          "note": "Presente."
+        },
+        {
+          "text": "Él habla.",
+          "note": "Presente."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "Ayer trabajé.",
+          "native": "Ontem trabalhei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com nosotros, o passado de “comer” é:",
+      "answer": "comimos",
+      "wrong": [
+        {
+          "text": "comemos",
+          "note": "É presente."
+        },
+        {
+          "text": "comieron",
+          "note": "De ellos."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "Él salió pronto.",
+          "native": "Ele saiu cedo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para fechar uma história:",
+      "answer": "al final",
+      "wrong": [
+        {
+          "text": "al principio",
+          "note": "É o começo."
+        },
+        {
+          "text": "primero",
+          "note": "Abre a sequência."
+        }
+      ],
+      "why": {
+        "rule": "Para narrar: primero, luego, después, entonces, al final.",
+        "example": {
+          "target": "Luego salimos.",
+          "native": "Depois saímos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ayer ella llamaste dos veces.",
+      "native": "Ontem ela ligou duas vezes.",
+      "accepted": [
+        "Ayer {ella |}llamó dos veces"
+      ],
+      "traps": [
+        {
+          "match": "Ayer ella llamé dos veces",
+          "note": "Com ella: llamó."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "Ella llegó tarde.",
+          "native": "Ela chegou tarde."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nosotros bebieron café.",
+      "native": "Nós bebemos café.",
+      "accepted": [
+        "{Nosotros |}bebimos café"
+      ],
+      "traps": [
+        {
+          "match": "Nosotros bebiste café",
+          "note": "Com nosotros: bebimos."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "¿Bebiste algo?",
+          "native": "Você bebeu alguma coisa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mis amigos fue al concierto.",
+      "native": "Meus amigos foram ao show.",
+      "accepted": [
+        "Mis amigos fueron al concierto"
+      ],
+      "traps": [
+        {
+          "match": "Mis amigos fuimos al concierto",
+          "note": "Fueron."
+        }
+      ],
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "Fui al cine.",
+          "native": "Fui ao cinema."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Abri a porta e saí.",
+      "tokens": [
+        "Abrí",
+        "la",
+        "puerta",
+        "y",
+        "salí",
+        "abrió",
+        "salió"
+      ],
+      "accepted": [
+        "Abrí la puerta y salí"
+      ],
+      "traps": [
+        {
+          "match": "Abrió la puerta y salió",
+          "note": "Com yo: abrí, salí."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido em -er e -ir: -í, -iste, -ió, -imos, -ieron.",
+        "example": {
+          "target": "Comí en casa.",
+          "native": "Comi em casa."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Jantamos cedo.",
+      "tokens": [
+        "Cenamos",
+        "pronto",
+        "cenan",
+        "temprana"
+      ],
+      "accepted": [
+        "Cenamos pronto"
+      ],
+      "traps": [
+        {
+          "match": "Cenan pronto",
+          "note": "Com nosotros: cenamos."
+        }
+      ],
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "¿Compraste pan?",
+          "native": "Você comprou pão?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Cheguei há cinco minutos.",
+      "tokens": [
+        "Llegué",
+        "hace",
+        "cinco",
+        "minutos",
+        "hay",
+        "llego"
+      ],
+      "accepted": [
+        "Llegué hace cinco minutos"
+      ],
+      "traps": [
+        {
+          "match": "Llego hace cinco minutos",
+          "note": "Passado: llegué."
+        }
+      ],
+      "why": {
+        "rule": "Hace + tempo = “há” ou “faz” tanto tempo: hace dos días.",
+        "example": {
+          "target": "Llegué hace una hora.",
+          "native": "Cheguei há uma hora."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ontem fui ao dentista.",
+      "accepted": [
+        "Ayer fui al dentista",
+        "Fui al dentista ayer"
+      ],
+      "traps": [
+        {
+          "match": "Ayer fue al dentista",
+          "note": "Com yo: fui."
+        }
+      ],
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "Fue un día genial.",
+          "native": "Foi um dia ótimo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Então ligamos para a polícia.",
+      "accepted": [
+        "Entonces llamamos a la policía"
+      ],
+      "traps": [
+        {
+          "match": "Então llamamos a la policía",
+          "note": "Entonces."
+        }
+      ],
+      "why": {
+        "rule": "Para narrar: primero, luego, después, entonces, al final.",
+        "example": {
+          "target": "Al final volví.",
+          "native": "No final voltei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que tem de sobremesa?",
+      "accepted": [
+        "¿Qué hay de postre",
+        "¿Qué tienen de postre"
+      ],
+      "traps": [
+        {
+          "match": "¿Qué hay de sobremesa",
+          "note": "Sobremesa é a conversa."
+        }
+      ],
+      "why": {
+        "rule": "Cena é jantar; sobremesa é a conversa depois da refeição; postre é sobremesa; salsa é molho; polvo é pó.",
+        "example": {
+          "target": "La sobremesa duró horas.",
+          "native": "A conversa depois do almoço durou horas."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ayer no desayuné.",
+      "native": "Ontem não tomei café da manhã.",
+      "why": {
+        "rule": "Indefinido dos verbos em -ar: -é, -aste, -ó, -amos, -aron. É passado terminado.",
+        "example": {
+          "target": "Ayer trabajé.",
+          "native": "Ontem trabalhei."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "El concierto fue increíble.",
+      "native": "O show foi incrível.",
+      "why": {
+        "rule": "Ir e ser têm o mesmo passado: fui, fuiste, fue, fuimos, fueron. O contexto decide.",
+        "example": {
+          "target": "¿Adónde fuiste?",
+          "native": "Aonde você foi?"
+        }
+      }
+    }
+  ]
+}

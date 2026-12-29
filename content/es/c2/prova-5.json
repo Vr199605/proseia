@@ -1,0 +1,829 @@
+{
+  "id": "es-c2-p5",
+  "lang": "es",
+  "level": "c2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "es-c2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lema",
+      "text": "Menos obras en los carteles, más carteles en las obras.",
+      "question": "O que o lema exige?",
+      "answer": "Obras reais em vez de só anúncios",
+      "wrong": [
+        {
+          "text": "Mais propaganda",
+          "note": "Critica isso."
+        },
+        {
+          "text": "Menos obras",
+          "note": "Menos promessas em cartaz."
+        }
+      ],
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Queremos escuelas, queremos hospitales.",
+          "native": "Queremos escolas, queremos hospitais."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pancarta",
+      "text": "¿Ascensor para cuándo? Firmado: la vecina del sexto, que escribe desde el portal porque no piensa volver a subir.",
+      "question": "Por que ela escreve da entrada?",
+      "answer": "Não quer subir os seis andares",
+      "wrong": [
+        {
+          "text": "Mudou-se do prédio",
+          "note": "É vizinha."
+        },
+        {
+          "text": "Perdeu a chave",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma sem perguntar: ¿acaso no merecemos más?",
+        "example": {
+          "target": "¿Acaso somos menos?",
+          "native": "Por acaso somos menos?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartel",
+      "text": "Sea usted solidario: devuelva el carro del supermercado. El carro no sabe volver solo, aunque algunos lo intentan cuesta abajo.",
+      "question": "O que se pede?",
+      "answer": "Devolver o carrinho",
+      "wrong": [
+        {
+          "text": "Empurrar o carro ladeira abaixo",
+          "note": "É a piada."
+        },
+        {
+          "text": "Fazer uma doação",
+          "note": "Solidário aqui é devolver."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "No nos engañemos.",
+          "native": "Não nos enganemos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Publicidad",
+      "text": "Nueve de cada diez personas nos prefieren. A la décima no le hemos vuelto a preguntar.",
+      "question": "O que torna o dado suspeito?",
+      "answer": "Quem discorda foi ignorado",
+      "wrong": [
+        {
+          "text": "A amostra é enorme",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Todos preferem",
+          "note": "Há um que não."
+        }
+      ],
+      "why": {
+        "rule": "Reconhecer manobras: ad hominem, falso dilema, generalização apressada.",
+        "example": {
+          "target": "Conozco a uno, así que todos.",
+          "native": "Conheço um, logo todos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ajustando um lema.",
+      "lines": [
+        {
+          "who": "Publicista",
+          "text": "¿«Más trabajo, más futuro»?"
+        }
+      ],
+      "answer": "Añada «más tiempo», que de tres en tres suena mejor.",
+      "wrong": [
+        {
+          "text": "Añade usted tú más tiempo de.",
+          "note": "Mistura tratamentos."
+        },
+        {
+          "text": "Añada tres suena mejores.",
+          "note": "Mejor."
+        }
+      ],
+      "followUp": {
+        "who": "Publicista",
+        "text": "El tiempo no lo puedo prometer."
+      },
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Ni un paso atrás, ni una duda.",
+          "native": "Nem um passo atrás, nem uma dúvida."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No púlpito.",
+      "lines": [
+        {
+          "who": "Presentadora",
+          "text": "Tiene usted la palabra."
+        }
+      ],
+      "answer": "Muchas gracias; procuraré ser breve.",
+      "wrong": [
+        {
+          "text": "Muchas gracias, procuro brevemente de.",
+          "note": "Procuraré ser breve."
+        },
+        {
+          "text": "Gracias, tengo palabra tuya.",
+          "note": "Trata por usted."
+        }
+      ],
+      "followUp": {
+        "who": "Presentadora",
+        "text": "Todos dicen lo mismo."
+      },
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Permítanme una pregunta.",
+          "native": "Permitam-me uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Es así como se pierden las elecciones.",
+      "accepted": [
+        "É assim que se {perdem|perde} {as |}eleições"
+      ],
+      "traps": [
+        {
+          "match": "É assim como se perdem as eleições de como",
+          "note": "Em português: “é assim que”."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Lo que importa es actuar.",
+          "native": "O que importa é agir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Una cosa no quita la otra.",
+      "accepted": [
+        "Uma coisa não {exclui|impede|anula|tira} a outra"
+      ],
+      "traps": [
+        {
+          "match": "Uma coisa não quita a outra",
+          "note": "Quitar aqui é “excluir”."
+        }
+      ],
+      "why": {
+        "rule": "Reconhecer manobras: ad hominem, falso dilema, generalização apressada.",
+        "example": {
+          "target": "O conmigo o contra mí.",
+          "native": "Ou comigo ou contra mim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Fue el perro quien se comió el discurso, y es al perro a quien deben ustedes agradecer la brevedad.",
+      "question": "Por que o discurso é curto?",
+      "answer": "O cão comeu o texto",
+      "wrong": [
+        {
+          "text": "O orador é conciso",
+          "note": "Foi o cão."
+        },
+        {
+          "text": "O público pediu",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Es ahora cuando hay que decidir.",
+          "native": "É agora que é preciso decidir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "¿Que si voy a dimitir? ¿Yo? ¿Ahora? ¿Con el sueldo de julio sin cobrar?",
+      "question": "Qual é a resposta implícita?",
+      "answer": "Não, pelo menos até receber",
+      "wrong": [
+        {
+          "text": "Sim, imediatamente",
+          "note": "As perguntas negam."
+        },
+        {
+          "text": "Já dimitiu",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma sem perguntar: ¿acaso no merecemos más?",
+        "example": {
+          "target": "¿Quién no ha dudado alguna vez?",
+          "native": "Quem nunca duvidou?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pónganse en pie. Siéntense. Era solo para comprobar quién seguía despierto.",
+      "question": "Para que servem as ordens?",
+      "answer": "Verificar quem está acordado",
+      "wrong": [
+        {
+          "text": "Cantar o hino",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Encerrar o ato",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Miremos a nuestro alrededor.",
+          "native": "Olhemos ao redor."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Eso es matar al mensajero.",
+      "native": "Isso é matar o mensageiro.",
+      "accepted": [
+        "Eso es matar al mensajero."
+      ],
+      "traps": [
+        {
+          "match": "Eso es matar al mensagero",
+          "note": "Mensajero."
+        }
+      ],
+      "why": {
+        "rule": "Reconhecer manobras: ad hominem, falso dilema, generalização apressada.",
+        "example": {
+          "target": "Eso lo dirá usted, que perdió.",
+          "native": "Isso diz você, que perdeu."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ayer dijeron que sí, hoy dicen que ya veremos.",
+      "native": "Ontem disseram que sim, hoje dizem que vamos ver.",
+      "accepted": [
+        "Ayer dijeron que sí, hoy dicen que ya veremos."
+      ],
+      "traps": [
+        {
+          "match": "Ayer dijieron que sí hoy dicen que ya veremos",
+          "note": "Dijeron."
+        }
+      ],
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Hoy decimos basta, hoy decimos sí.",
+          "native": "Hoje dizemos basta, hoje dizemos sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sigamos, que se hace tarde.",
+      "native": "Continuemos, que está ficando tarde.",
+      "accepted": [
+        "Sigamos, que se hace tarde."
+      ],
+      "traps": [
+        {
+          "match": "Siguemos que se hace tarde",
+          "note": "Sigamos."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "No nos engañemos.",
+          "native": "Não nos enganemos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cuanto más prometen, ___ creo.",
+      "native": "Quanto mais prometem, menos acredito.",
+      "options": [
+        "menos",
+        "menor",
+        "poco más de"
+      ],
+      "accepted": [
+        "menos"
+      ],
+      "traps": [
+        {
+          "match": "menor",
+          "note": "Modifica o verbo: menos."
+        },
+        {
+          "match": "poco más de",
+          "note": "A correlação é cuanto más… menos."
+        }
+      ],
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Queremos escuelas, queremos hospitales.",
+          "native": "Queremos escolas, queremos hospitais."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Fueron ellos ___ pidieron la palabra.",
+      "native": "Foram eles que pediram a palavra.",
+      "options": [
+        "quienes",
+        "quien",
+        "lo que"
+      ],
+      "accepted": [
+        "quienes"
+      ],
+      "traps": [
+        {
+          "match": "quien",
+          "note": "Plural: quienes."
+        },
+        {
+          "match": "lo que",
+          "note": "São pessoas."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Eso sí que es valor.",
+          "native": "Isso sim é coragem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No ___ por vencidos. (darse, nosotros)",
+      "native": "Não nos demos por vencidos.",
+      "options": [
+        "nos demos",
+        "nos damos",
+        "démonos"
+      ],
+      "accepted": [
+        "nos demos"
+      ],
+      "traps": [
+        {
+          "match": "nos damos",
+          "note": "Exortação: subjuntivo."
+        },
+        {
+          "match": "démonos",
+          "note": "Na negativa o pronome vem antes."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Permítanme una pregunta.",
+          "native": "Permitam-me uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Una cosa no ___ la otra. (quitar)",
+      "native": "Uma coisa não exclui a outra.",
+      "options": [
+        "quita",
+        "quite",
+        "quitan"
+      ],
+      "accepted": [
+        "quita"
+      ],
+      "traps": [
+        {
+          "match": "quite",
+          "note": "Afirmação: indicativo."
+        },
+        {
+          "match": "quitan",
+          "note": "Sujeito singular."
+        }
+      ],
+      "why": {
+        "rule": "Reconhecer manobras: ad hominem, falso dilema, generalização apressada.",
+        "example": {
+          "target": "Conozco a uno, así que todos.",
+          "native": "Conheço um, logo todos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Es por eso por lo que vine.",
+      "wrong": [
+        {
+          "text": "Es por eso que yo de vine.",
+          "note": "Construção errada."
+        },
+        {
+          "text": "Es por eso cual vine.",
+          "note": "Relativo inadequado."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Lo que importa es actuar.",
+          "native": "O que importa é agir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Vámonos” perde que letra em relação a “vamos + nos”?",
+      "answer": "o s final de vamos",
+      "wrong": [
+        {
+          "text": "o n de nos",
+          "note": "Fica “nos”."
+        },
+        {
+          "text": "nenhuma",
+          "note": "Há perda do s."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Miremos a nuestro alrededor.",
+          "native": "Olhemos ao redor."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Matar al mensajero” é:",
+      "answer": "culpar quem traz a má notícia",
+      "wrong": [
+        {
+          "text": "atacar o carteiro",
+          "note": "É figurado."
+        },
+        {
+          "text": "apagar uma mensagem",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Reconhecer manobras: ad hominem, falso dilema, generalização apressada.",
+        "example": {
+          "target": "O conmigo o contra mí.",
+          "native": "Ou comigo ou contra mim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Es aquí que todo empezó.",
+      "native": "Foi aqui que tudo começou.",
+      "accepted": [
+        "Es aquí donde empezó todo",
+        "Fue aquí donde empezó todo",
+        "Es aquí donde todo empezó"
+      ],
+      "traps": [
+        {
+          "match": "Es aquí cual todo empezó",
+          "note": "Lugar: donde."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Es ahora cuando hay que decidir.",
+          "native": "É agora que é preciso decidir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "¿A santo que viene esto?",
+      "native": "A troco de que vem isso?",
+      "accepted": [
+        "¿A santo de qué viene esto"
+      ],
+      "traps": [
+        {
+          "match": "¿Al santo que viene esto",
+          "note": "A santo de qué."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma sem perguntar: ¿acaso no merecemos más?",
+        "example": {
+          "target": "¿Cómo vamos a callar?",
+          "native": "Como vamos nos calar?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Cuanto más hablan, menos se entiende menos.",
+      "native": "Quanto mais falam, menos se entende.",
+      "accepted": [
+        "Cuanto más hablan, menos se entiende"
+      ],
+      "traps": [
+        {
+          "match": "Cuanto más hablan, menor se entiende",
+          "note": "Menos."
+        }
+      ],
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Ni un paso atrás, ni una duda.",
+          "native": "Nem um passo atrás, nem uma dúvida."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Isso sim é coragem.",
+      "tokens": [
+        "Eso",
+        "sí",
+        "que",
+        "es",
+        "valor",
+        "si",
+        "cual"
+      ],
+      "accepted": [
+        "Eso sí que es valor"
+      ],
+      "traps": [
+        {
+          "match": "Eso si que es valor",
+          "note": "Sí com acento."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Lo que importa es actuar.",
+          "native": "O que importa é agir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sejamos sinceros: falta dinheiro.",
+      "tokens": [
+        "Seamos",
+        "sinceros",
+        "falta",
+        "dinero",
+        "somos",
+        "faltan"
+      ],
+      "accepted": [
+        "Seamos sinceros falta dinero"
+      ],
+      "traps": [
+        {
+          "match": "Somos sinceros falta dinero",
+          "note": "Exortação: seamos."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "No nos engañemos.",
+          "native": "Não nos enganemos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "E quem não duvidaria?",
+      "tokens": [
+        "Y",
+        "quién",
+        "no",
+        "dudaría",
+        "dudará",
+        "quien"
+      ],
+      "accepted": [
+        "Y quién no dudaría"
+      ],
+      "traps": [
+        {
+          "match": "Y quién no dudará",
+          "note": "Condicional: dudaría."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma sem perguntar: ¿acaso no merecemos más?",
+        "example": {
+          "target": "¿Acaso somos menos?",
+          "native": "Por acaso somos menos?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mais fatos e menos palavras.",
+      "accepted": [
+        "Más hechos y menos palabras"
+      ],
+      "traps": [
+        {
+          "match": "Más echos y menos palabras",
+          "note": "Hechos."
+        }
+      ],
+      "why": {
+        "rule": "Repetir o começo das frases dá ritmo e força: queremos paz, queremos pan.",
+        "example": {
+          "target": "Hoy decimos basta, hoy decimos sí.",
+          "native": "Hoje dizemos basta, hoje dizemos sim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não esqueçamos de onde viemos.",
+      "accepted": [
+        "No olvidemos de dónde venimos"
+      ],
+      "traps": [
+        {
+          "match": "No olvidamos de dónde venimos",
+          "note": "Exortação: olvidemos."
+        }
+      ],
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Permítanme una pregunta.",
+          "native": "Permitam-me uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Foi ela quem ganhou o debate.",
+      "accepted": [
+        "Fue ella {quien|la que} ganó el debate"
+      ],
+      "traps": [
+        {
+          "match": "Fue ella que ganó el debate",
+          "note": "Quien ou la que."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: lo que… es…, es… lo que…, sí que.",
+        "example": {
+          "target": "Es ahora cuando hay que decidir.",
+          "native": "É agora que é preciso decidir."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Cuánto más vamos a esperar?",
+      "native": "Quanto mais vamos esperar?",
+      "why": {
+        "rule": "A pergunta retórica afirma sem perguntar: ¿acaso no merecemos más?",
+        "example": {
+          "target": "¿Quién no ha dudado alguna vez?",
+          "native": "Quem nunca duvidou?"
+        }
+      }
+    },
+    {
+      "id": "es-c2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Alcemos las copas.",
+      "native": "Levantemos as taças.",
+      "why": {
+        "rule": "Para envolver o público usa-se o imperativo e o nós: miremos, no nos engañemos.",
+        "example": {
+          "target": "Miremos a nuestro alrededor.",
+          "native": "Olhemos ao redor."
+        }
+      }
+    }
+  ]
+}

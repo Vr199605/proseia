@@ -1,0 +1,829 @@
+{
+  "id": "es-b1-p2",
+  "lang": "es",
+  "level": "b1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "es-b1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Rogamos a los pasajeros que no canten. Sabemos que el viaje es largo, pero precisamente por eso.",
+      "question": "O que se pede aos passageiros?",
+      "answer": "Que não cantem",
+      "wrong": [
+        {
+          "text": "Que cantem para passar o tempo",
+          "note": "No canten."
+        },
+        {
+          "text": "Que desçam antes",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Presente do subjuntivo em -ar leva e: hable, hables, hable, hablemos, hablen.",
+        "example": {
+          "target": "No quiero que trabaje tanto.",
+          "native": "Não quero que ele trabalhe tanto."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "Me molesta que no contestes. Me molesta más que aparezcas en las fotos de otra fiesta.",
+      "question": "O que incomoda mais?",
+      "answer": "Ver a pessoa em outra festa",
+      "wrong": [
+        {
+          "text": "A falta de resposta",
+          "note": "Incomoda, mas menos."
+        },
+        {
+          "text": "A foto estar tremida",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Siento que no puedas.",
+          "native": "Sinto muito que você não possa."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota del profesor",
+      "text": "Os pido que entreguéis el trabajo a tiempo y que no lo haga vuestro primo.",
+      "question": "O que o professor quer evitar?",
+      "answer": "Que um parente faça o trabalho",
+      "wrong": [
+        {
+          "text": "Que entreguem cedo",
+          "note": "Pede pontualidade."
+        },
+        {
+          "text": "Que trabalhem em grupo",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Pedir que e decir que (ordem) levam subjuntivo.",
+        "example": {
+          "target": "Dile que venga.",
+          "native": "Diga a ele que venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Deseo de año nuevo",
+      "text": "Ojalá haya salud, que sea un año tranquilo y que mi equipo, al menos, marque un gol.",
+      "question": "O que se deduz sobre o time?",
+      "answer": "Anda muito mal",
+      "wrong": [
+        {
+          "text": "É campeão",
+          "note": "Só pede um gol."
+        },
+        {
+          "text": "Não joga mais",
+          "note": "Ainda joga."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Ojalá sea verdad.",
+          "native": "Tomara que seja verdade."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega vai tirar férias.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "Me voy de vacaciones."
+        }
+      ],
+      "answer": "Que disfrutes mucho.",
+      "wrong": [
+        {
+          "text": "Que disfrutas mucho.",
+          "note": "Desejo: subjuntivo."
+        },
+        {
+          "text": "Que disfrutar mucho.",
+          "note": "Conjugue."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Eso haré."
+      },
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Quiero que viajes.",
+          "native": "Quero que você viaje."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém perdeu o emprego.",
+      "lines": [
+        {
+          "who": "Primo",
+          "text": "Me han despedido."
+        }
+      ],
+      "answer": "Siento mucho que estés pasando por esto.",
+      "wrong": [
+        {
+          "text": "Me alegra que te hayan despedido.",
+          "note": "Reação errada."
+        },
+        {
+          "text": "Siento que estás pasando por esto.",
+          "note": "Com indicativo soa “acho que”."
+        }
+      ],
+      "followUp": {
+        "who": "Primo",
+        "text": "Gracias."
+      },
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Qué pena que llueva.",
+          "native": "Que pena que chova."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Que aproveche.",
+      "accepted": [
+        "Bom apetite"
+      ],
+      "traps": [
+        {
+          "match": "Que aproveite a chance",
+          "note": "É a fórmula antes de comer."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Espero que estés bien.",
+          "native": "Espero que você esteja bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Espero que os haya gustado la visita.",
+      "accepted": [
+        "Espero que {vocês tenham gostado|tenham gostado} da visita"
+      ],
+      "traps": [
+        {
+          "match": "Espero que os hajam gostado",
+          "note": "Os é “vocês”."
+        }
+      ],
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Ojalá haga sol.",
+          "native": "Tomara que faça sol."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quiero que me despiertes a las siete. Y a las siete y diez. Y que no me creas cuando diga que ya voy.",
+      "question": "O que a pessoa conhece sobre si?",
+      "answer": "Que não levanta de primeira",
+      "wrong": [
+        {
+          "text": "Que acorda sozinha",
+          "note": "Pede para ser acordada."
+        },
+        {
+          "text": "Que dorme pouco",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Presente do subjuntivo em -ar leva e: hable, hables, hable, hablemos, hablen.",
+        "example": {
+          "target": "Quiero que descanses.",
+          "native": "Quero que você descanse."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El médico me ha pedido que deje el café. Yo le he pedido que deje de pedir cosas raras.",
+      "question": "Como o paciente recebeu o conselho?",
+      "answer": "Não gostou",
+      "wrong": [
+        {
+          "text": "Obedeceu na hora",
+          "note": "Devolveu um pedido."
+        },
+        {
+          "text": "Trocou o café por chá",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Pedir que e decir que (ordem) levam subjuntivo.",
+        "example": {
+          "target": "Me pidió paciencia.",
+          "native": "Ele me pediu paciência."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Me encanta que mi vecino aprenda violín. Me encantaría más que aprendiera en otra ciudad.",
+      "question": "O vizinho agrada tocando em casa?",
+      "answer": "Não, é ironia",
+      "wrong": [
+        {
+          "text": "Sim, muito",
+          "note": "Preferia outra cidade."
+        },
+        {
+          "text": "Ele toca em outra cidade",
+          "note": "Toca ali."
+        }
+      ],
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Me alegra que estés aquí.",
+          "native": "Fico feliz que você esteja aqui."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No quiero que sepan nada todavía.",
+      "native": "Não quero que saibam nada ainda.",
+      "accepted": [
+        "No quiero que sepan nada todavía."
+      ],
+      "traps": [
+        {
+          "match": "No quiero que saben nada todavía",
+          "note": "Sepan."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Quiero que vengas.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ojalá no se cancele el concierto.",
+      "native": "Tomara que o show não seja cancelado.",
+      "accepted": [
+        "Ojalá no se cancele el concierto."
+      ],
+      "traps": [
+        {
+          "match": "Ojalá no se cancela el concierto",
+          "note": "Cancele."
+        }
+      ],
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Quiero viajar.",
+          "native": "Quero viajar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Espero que comprendáis la situación.",
+      "native": "Espero que vocês compreendam a situação.",
+      "accepted": [
+        "Espero que comprendáis la situación."
+      ],
+      "traps": [
+        {
+          "match": "Espero que comprendéis la situación",
+          "note": "Comprendáis."
+        }
+      ],
+      "why": {
+        "rule": "Em -er e -ir leva a: coma, comas, coma, comamos, coman.",
+        "example": {
+          "target": "Quiero que comas algo.",
+          "native": "Quero que você coma algo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Espero que el autobús no ___ tarde. (llegar)",
+      "native": "Espero que o ônibus não chegue tarde.",
+      "options": [
+        "llegue",
+        "llega",
+        "llegará"
+      ],
+      "accepted": [
+        "llegue"
+      ],
+      "traps": [
+        {
+          "match": "llega",
+          "note": "Subjuntivo."
+        },
+        {
+          "match": "llegará",
+          "note": "Sem futuro depois de espero que."
+        }
+      ],
+      "why": {
+        "rule": "Presente do subjuntivo em -ar leva e: hable, hables, hable, hablemos, hablen.",
+        "example": {
+          "target": "Espero que llamen.",
+          "native": "Espero que liguem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quiero que ___ este libro. (tú, leer)",
+      "native": "Quero que você leia este livro.",
+      "options": [
+        "leas",
+        "lees",
+        "leer"
+      ],
+      "accepted": [
+        "leas"
+      ],
+      "traps": [
+        {
+          "match": "lees",
+          "note": "Subjuntivo: leas."
+        },
+        {
+          "match": "leer",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Em -er e -ir leva a: coma, comas, coma, comamos, coman.",
+        "example": {
+          "target": "Ojalá vivamos cerca.",
+          "native": "Tomara que moremos perto."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ojalá no ___ mucha gente. (haber)",
+      "native": "Tomara que não haja muita gente.",
+      "options": [
+        "haya",
+        "hay",
+        "tenga"
+      ],
+      "accepted": [
+        "haya"
+      ],
+      "traps": [
+        {
+          "match": "hay",
+          "note": "Depois de ojalá: haya."
+        },
+        {
+          "match": "tenga",
+          "note": "Existir é haber."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Ojalá sea verdad.",
+          "native": "Tomara que seja verdade."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cuando ___ a casa, te llamo. (yo, llegar)",
+      "native": "Quando eu chegar em casa, ligo para você.",
+      "options": [
+        "llegue",
+        "llegaré",
+        "llegar"
+      ],
+      "accepted": [
+        "llegue"
+      ],
+      "traps": [
+        {
+          "match": "llegaré",
+          "note": "Sem futuro depois de cuando."
+        },
+        {
+          "match": "llegar",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: depois de cuando, si ou quando o espanhol não usa futuro do subjuntivo. Si puedo; cuando pueda.",
+        "example": {
+          "target": "Cuando puedas, llama.",
+          "native": "Quando puder, ligue."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Quiero que descanses.",
+      "wrong": [
+        {
+          "text": "Quiero que tú descansar.",
+          "note": "Conjugue."
+        },
+        {
+          "text": "Quiero descanses tú.",
+          "note": "Falta o que."
+        }
+      ],
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Quiero que viajes.",
+          "native": "Quero que você viaje."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “dile que” (pedido), usa-se:",
+      "answer": "subjuntivo",
+      "wrong": [
+        {
+          "text": "futuro",
+          "note": "Não."
+        },
+        {
+          "text": "infinitivo",
+          "note": "Seria dile de… em outra estrutura."
+        }
+      ],
+      "why": {
+        "rule": "Pedir que e decir que (ordem) levam subjuntivo.",
+        "example": {
+          "target": "Te pido que escuches.",
+          "native": "Peço que você escute."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Me molesta que grites” quer dizer:",
+      "answer": "Me incomoda que você grite",
+      "wrong": [
+        {
+          "text": "Me machuca gritar",
+          "note": "Quem grita é o outro."
+        },
+        {
+          "text": "Molho você ao gritar",
+          "note": "Molestar é incomodar."
+        }
+      ],
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Siento que no puedas.",
+          "native": "Sinto muito que você não possa."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ojalá que hace buen tiempo.",
+      "native": "Tomara que faça tempo bom.",
+      "accepted": [
+        "Ojalá {que |}haga buen tiempo"
+      ],
+      "traps": [
+        {
+          "match": "Ojalá que hará buen tiempo",
+          "note": "Haga."
+        }
+      ],
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Ojalá haga sol.",
+          "native": "Tomara que faça sol."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Espero que vas bien en el nuevo trabajo.",
+      "native": "Espero que você vá bem no novo emprego.",
+      "accepted": [
+        "Espero que te vaya bien en el nuevo trabajo"
+      ],
+      "traps": [
+        {
+          "match": "Espero que te va bien en el nuevo trabajo",
+          "note": "Vaya."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Espero que estés bien.",
+          "native": "Espero que você esteja bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Qué bien que puedes venir, ojalá siempre puedes.",
+      "native": "Tomara que você sempre possa.",
+      "accepted": [
+        "Ojalá siempre puedas"
+      ],
+      "traps": [
+        {
+          "match": "Ojalá siempre puedes",
+          "note": "Puedas."
+        }
+      ],
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Qué pena que llueva.",
+          "native": "Que pena que chova."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Querem que comamos com eles.",
+      "tokens": [
+        "Quieren",
+        "que",
+        "comamos",
+        "con",
+        "ellos",
+        "comemos",
+        "de"
+      ],
+      "accepted": [
+        "Quieren que comamos con ellos"
+      ],
+      "traps": [
+        {
+          "match": "Quieren que comemos con ellos",
+          "note": "Comamos."
+        }
+      ],
+      "why": {
+        "rule": "Em -er e -ir leva a: coma, comas, coma, comamos, coman.",
+        "example": {
+          "target": "Espero que escribas.",
+          "native": "Espero que você escreva."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fico feliz que você esteja melhor.",
+      "tokens": [
+        "Me",
+        "alegra",
+        "que",
+        "estés",
+        "mejor",
+        "estás",
+        "seas"
+      ],
+      "accepted": [
+        "Me alegra que estés mejor"
+      ],
+      "traps": [
+        {
+          "match": "Me alegra que estás mejor",
+          "note": "Estés."
+        }
+      ],
+      "why": {
+        "rule": "Emoção + que + subjuntivo: me alegra que, me molesta que, siento que (lamento), qué pena que.",
+        "example": {
+          "target": "Me alegra que estés aquí.",
+          "native": "Fico feliz que você esteja aqui."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Peça a ele que traga pão.",
+      "tokens": [
+        "Pídele",
+        "que",
+        "traiga",
+        "pan",
+        "trae",
+        "traer"
+      ],
+      "accepted": [
+        "Pídele que traiga pan"
+      ],
+      "traps": [
+        {
+          "match": "Pídele que trae pan",
+          "note": "Traiga."
+        }
+      ],
+      "why": {
+        "rule": "Pedir que e decir que (ordem) levam subjuntivo.",
+        "example": {
+          "target": "Dile que venga.",
+          "native": "Diga a ele que venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Espero que você saiba o que está fazendo.",
+      "accepted": [
+        "Espero que sepas lo que {haces|estás haciendo}"
+      ],
+      "traps": [
+        {
+          "match": "Espero que sabes lo que haces",
+          "note": "Sepas."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Quiero que vengas.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quero ir com vocês.",
+      "accepted": [
+        "Quiero ir con vosotros",
+        "Quiero ir con ustedes"
+      ],
+      "traps": [
+        {
+          "match": "Quiero que ir con vosotros",
+          "note": "Mesmo sujeito: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Quiero viajar.",
+          "native": "Quero viajar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quando puder, me responda. (tú)",
+      "accepted": [
+        "Cuando puedas, {contéstame|respóndeme}"
+      ],
+      "traps": [
+        {
+          "match": "Cuando puedes, contéstame",
+          "note": "Puedas."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: depois de cuando, si ou quando o espanhol não usa futuro do subjuntivo. Si puedo; cuando pueda.",
+        "example": {
+          "target": "Si quieres, voy.",
+          "native": "Se quiser, eu vou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ojalá nos toque la lotería.",
+      "native": "Tomara que a gente ganhe na loteria.",
+      "why": {
+        "rule": "Desejos: quiero que, espero que, ojalá + subjuntivo. Mesmo sujeito: quiero + infinitivo.",
+        "example": {
+          "target": "Quiero que viajes.",
+          "native": "Quero que você viaje."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Espero que estéis todos bien.",
+      "native": "Espero que vocês estejam todos bem.",
+      "why": {
+        "rule": "Irregulares: sea, vaya, esté, dé, sepa, haya; e os da 1ª pessoa: tenga, haga, venga, pueda.",
+        "example": {
+          "target": "Ojalá sea verdad.",
+          "native": "Tomara que seja verdade."
+        }
+      }
+    }
+  ]
+}

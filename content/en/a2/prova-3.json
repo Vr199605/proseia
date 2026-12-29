@@ -1,0 +1,832 @@
+{
+  "id": "en-a2-p3",
+  "lang": "en",
+  "level": "a2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "en-a2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartão-postal",
+      "text": "Hi, Grandpa! We've been in Egypt for four days. We've seen the pyramids, and I've ridden a camel! We haven't visited Alexandria yet. Love, Theo",
+      "question": "O que Theo ainda vai conhecer?",
+      "answer": "Alexandria",
+      "wrong": [
+        {
+          "text": "As pirâmides",
+          "note": "We've seen the pyramids: já viram."
+        },
+        {
+          "text": "O Egito",
+          "note": "Eles estão no Egito há quatro dias."
+        }
+      ],
+      "why": {
+        "rule": "O present perfect é have ou has + particípio: I have seen, she has worked. Ele liga o passado ao agora, sem dizer quando foi.",
+        "example": {
+          "target": "He has broken his arm.",
+          "native": "Ele quebrou o braço."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biografia",
+      "text": "Ada has won three awards for her photos. She took her first picture at the age of seven, with her uncle's camera. She has never studied photography.",
+      "question": "O que é verdade sobre Ada?",
+      "answer": "Aprendeu sem fazer curso",
+      "wrong": [
+        {
+          "text": "Ganhou um prêmio aos sete anos",
+          "note": "Aos sete ela tirou a primeira foto."
+        },
+        {
+          "text": "Usa a câmera do tio até hoje",
+          "note": "A câmera do tio foi só na primeira foto."
+        }
+      ],
+      "why": {
+        "rule": "Se a frase diz quando foi, use o passado simples, não o present perfect: I saw him yesterday.",
+        "example": {
+          "target": "I went to Rome in 2019.",
+          "native": "Eu fui a Roma em 2019."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Status do pedido",
+      "text": "Order 551: We have received your payment. Your package has not left our store yet. You can still change your address until 5 p.m. today.",
+      "question": "Qual é a situação do pedido?",
+      "answer": "Pago, mas não enviado",
+      "wrong": [
+        {
+          "text": "Enviado, mas não pago",
+          "note": "We have received your payment: já está pago."
+        },
+        {
+          "text": "Entregue",
+          "note": "O pacote ainda não saiu da loja."
+        }
+      ],
+      "why": {
+        "rule": "Yet vem no fim. Na pergunta é “já”, e na negativa é “ainda não”: Are you ready yet? Not yet.",
+        "example": {
+          "target": "Has the mail come yet?",
+          "native": "O correio já chegou?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Placa histórica",
+      "text": "This bakery has been open since 1924. The same family has owned it for four generations, and the bread recipe has never changed.",
+      "question": "O que nunca mudou?",
+      "answer": "A receita do pão",
+      "wrong": [
+        {
+          "text": "O endereço",
+          "note": "O endereço não aparece na placa."
+        },
+        {
+          "text": "O preço",
+          "note": "O preço não aparece na placa."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "He has worked here since May.",
+          "native": "Ele trabalha aqui desde maio."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua mãe liga no meio da tarde.",
+      "lines": [
+        {
+          "who": "Mãe",
+          "text": "Have you cleaned your room yet?"
+        }
+      ],
+      "answer": "Yes, I've just finished.",
+      "wrong": [
+        {
+          "text": "Yes, I've finished yet.",
+          "note": "Yet não vai em afirmativas. Use just ou already."
+        },
+        {
+          "text": "Yes, I haven't started.",
+          "note": "Yes contradiz haven't started."
+        }
+      ],
+      "why": {
+        "rule": "Yet vem no fim. Na pergunta é “já”, e na negativa é “ainda não”: Are you ready yet? Not yet.",
+        "example": {
+          "target": "Have they arrived yet?",
+          "native": "Eles já chegaram?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Num restaurante peruano, a amiga abre o cardápio.",
+      "lines": [
+        {
+          "who": "Ivy",
+          "text": "Have you ever tried ceviche?"
+        }
+      ],
+      "answer": "No, never. Is it good?",
+      "wrong": [
+        {
+          "text": "No, ever. Is it good?",
+          "note": "“Nunca” é never. Ever é “alguma vez”."
+        },
+        {
+          "text": "No, I didn't yet. Is it good?",
+          "note": "À pergunta com have, responda I haven't."
+        }
+      ],
+      "why": {
+        "rule": "Ever pergunta “alguma vez”, e never nega “nunca”: Have you ever…? I've never…. Os dois ficam antes do particípio.",
+        "example": {
+          "target": "Has she ever been late?",
+          "native": "Ela já se atrasou alguma vez?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "They've gone on vacation.",
+      "accepted": [
+        "{Eles|Elas} {saíram|foram} de férias",
+        "{Eles|Elas} {estão|foram viajar} de férias"
+      ],
+      "traps": [
+        {
+          "match": "{Eles|Elas} voltaram {de|das} férias",
+          "note": "Gone indica que ainda estão lá."
+        }
+      ],
+      "why": {
+        "rule": "Been to quer dizer que a pessoa foi e voltou. Gone to quer dizer que ela foi e ainda está lá.",
+        "example": {
+          "target": "I've been to Chile twice.",
+          "native": "Eu já fui ao Chile duas vezes."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "We've been here since eight.",
+      "accepted": [
+        "{Nós |}estamos aqui desde as oito",
+        "A gente está aqui desde as oito"
+      ],
+      "traps": [
+        {
+          "match": "{Nós |}estamos aqui há oito horas",
+          "note": "Since eight é “desde as oito”. Há oito horas seria for eight hours."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "They've been married for a year.",
+          "native": "Eles estão casados há um ano."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I've cleaned the bathroom and washed the clothes, but I haven't had time to cook yet. Sandwiches tonight?",
+      "question": "O que falta fazer?",
+      "answer": "Cozinhar",
+      "wrong": [
+        {
+          "text": "Lavar a roupa",
+          "note": "Washed the clothes: já lavou."
+        },
+        {
+          "text": "Limpar o banheiro",
+          "note": "I've cleaned the bathroom: já limpou."
+        }
+      ],
+      "why": {
+        "rule": "Yet vem no fim. Na pergunta é “já”, e na negativa é “ainda não”: Are you ready yet? Not yet.",
+        "example": {
+          "target": "I haven't finished yet.",
+          "native": "Ainda não terminei."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dr. Reis has been a doctor since 2009, but she's only worked at this hospital for two years.",
+      "question": "Há quanto tempo ela trabalha neste hospital?",
+      "answer": "Dois anos",
+      "wrong": [
+        {
+          "text": "Desde 2009",
+          "note": "Em 2009 ela virou médica."
+        },
+        {
+          "text": "Nove anos",
+          "note": "Nine só aparece dentro de 2009."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "I've known her for ten years.",
+          "native": "Eu a conheço há dez anos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Is Paul home? No, he's gone to the gym, but he's left his phone here.",
+      "question": "Onde está Paul?",
+      "answer": "Na academia",
+      "wrong": [
+        {
+          "text": "Em casa",
+          "note": "He's gone to the gym: ele não está em casa."
+        },
+        {
+          "text": "Procurando o celular",
+          "note": "O celular ficou em casa, e Paul está na academia."
+        }
+      ],
+      "why": {
+        "rule": "Been to quer dizer que a pessoa foi e voltou. Gone to quer dizer que ela foi e ainda está lá.",
+        "example": {
+          "target": "He has gone to the bank.",
+          "native": "Ele foi ao banco e ainda não voltou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Have you ever lost your passport?",
+      "native": "Você já perdeu o passaporte?",
+      "accepted": [
+        "Have you ever lost your passport?"
+      ],
+      "traps": [
+        {
+          "match": "Have you ever loss your passport",
+          "note": "Loss é o substantivo “perda”. O particípio é lost."
+        }
+      ],
+      "why": {
+        "rule": "Ever pergunta “alguma vez”, e never nega “nunca”: Have you ever…? I've never…. Os dois ficam antes do particípio.",
+        "example": {
+          "target": "Have you ever eaten sushi?",
+          "native": "Você já comeu sushi?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We've lived on this street since we got married.",
+      "native": "Moramos nesta rua desde que nos casamos.",
+      "accepted": [
+        "We've lived on this street since we got married."
+      ],
+      "traps": [
+        {
+          "match": "We've lived on this street for we got married",
+          "note": "O momento em que começou pede since."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "He has worked here since May.",
+          "native": "Ele trabalha aqui desde maio."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The plane has just landed.",
+      "native": "O avião acabou de pousar.",
+      "accepted": [
+        "The plane has just landed."
+      ],
+      "traps": [
+        {
+          "match": "The plane has just land",
+          "note": "Depois de has, o particípio: landed."
+        }
+      ],
+      "why": {
+        "rule": "Just é “acabar de”, e already é “já”. Os dois ficam entre have e o particípio: I've just arrived.",
+        "example": {
+          "target": "I've already paid.",
+          "native": "Eu já paguei."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Who has ___ my cake?",
+      "native": "Quem comeu meu bolo?",
+      "options": [
+        "eaten",
+        "ate",
+        "eat"
+      ],
+      "accepted": [
+        "eaten"
+      ],
+      "traps": [
+        {
+          "match": "ate",
+          "note": "Ate é o passado simples. Depois de has, eaten."
+        },
+        {
+          "match": "eat",
+          "note": "Depois de has, o particípio: eaten."
+        }
+      ],
+      "why": {
+        "rule": "Muitos particípios são irregulares: see, seen. Eat, eaten. Do, done. Go, gone. Write, written. Os regulares terminam em -ed.",
+        "example": {
+          "target": "I've done my homework.",
+          "native": "Eu fiz minha tarefa."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "He's been in the shower ___ forty minutes!",
+      "native": "Ele está no banho há quarenta minutos!",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "accepted": [
+        "for"
+      ],
+      "traps": [
+        {
+          "match": "since",
+          "note": "Forty minutes é duração: for."
+        },
+        {
+          "match": "ago",
+          "note": "Ago pede passado simples e vem no fim."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "They've been married for a year.",
+          "native": "Eles estão casados há um ano."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "When ___ they arrive?",
+      "native": "Quando eles chegaram?",
+      "options": [
+        "did",
+        "have",
+        "has"
+      ],
+      "accepted": [
+        "did"
+      ],
+      "traps": [
+        {
+          "match": "have",
+          "note": "When pergunta o momento: passado simples."
+        },
+        {
+          "match": "has",
+          "note": "They não combina com has, e when pede passado simples."
+        }
+      ],
+      "why": {
+        "rule": "Se a frase diz quando foi, use o passado simples, não o present perfect: I saw him yesterday.",
+        "example": {
+          "target": "We met last week.",
+          "native": "Nós nos conhecemos semana passada."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It's ten o'clock, and the kids haven't gone to bed ___.",
+      "native": "São dez horas, e as crianças ainda não foram dormir.",
+      "options": [
+        "yet",
+        "already",
+        "just"
+      ],
+      "accepted": [
+        "yet"
+      ],
+      "traps": [
+        {
+          "match": "already",
+          "note": "Already não vai em negativas."
+        },
+        {
+          "match": "just",
+          "note": "Just fica antes do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Yet vem no fim. Na pergunta é “já”, e na negativa é “ainda não”: Are you ready yet? Not yet.",
+        "example": {
+          "target": "Has the mail come yet?",
+          "native": "O correio já chegou?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Sua irmã está em Portugal agora. O que você diz?",
+      "answer": "She has gone to Portugal.",
+      "wrong": [
+        {
+          "text": "She has been to Portugal.",
+          "note": "Been to indica que ela já voltou."
+        },
+        {
+          "text": "She has went to Portugal.",
+          "note": "O particípio de go é gone."
+        }
+      ],
+      "why": {
+        "rule": "Been to quer dizer que a pessoa foi e voltou. Gone to quer dizer que ela foi e ainda está lá.",
+        "example": {
+          "target": "Have you been to the new mall?",
+          "native": "Você já foi ao shopping novo?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer que o resfriado começou na sexta e continua?",
+      "answer": "I've had a cold since Friday.",
+      "wrong": [
+        {
+          "text": "I've had a cold for Friday.",
+          "note": "Friday é o começo: since."
+        },
+        {
+          "text": "I have a cold since Friday.",
+          "note": "A situação começou no passado e continua: I've had."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "I've known her for ten years.",
+          "native": "Eu a conheço há dez anos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Onde vai o already?",
+      "answer": "They have already eaten.",
+      "wrong": [
+        {
+          "text": "They already have eaten yet.",
+          "note": "Yet não combina com a afirmativa."
+        },
+        {
+          "text": "They have eaten already the cake.",
+          "note": "Already não separa o verbo do objeto."
+        }
+      ],
+      "why": {
+        "rule": "Just é “acabar de”, e already é “já”. Os dois ficam entre have e o particípio: I've just arrived.",
+        "example": {
+          "target": "We've just had lunch.",
+          "native": "Acabamos de almoçar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "My brother has buy a boat.",
+      "native": "Meu irmão comprou um barco.",
+      "accepted": [
+        "My brother{ has|'s|} bought a boat"
+      ],
+      "traps": [
+        {
+          "match": "My brother has buyed a boat",
+          "note": "Buy é irregular: bought."
+        }
+      ],
+      "why": {
+        "rule": "O present perfect é have ou has + particípio: I have seen, she has worked. Ele liga o passado ao agora, sem dizer quando foi.",
+        "example": {
+          "target": "I've visited Peru.",
+          "native": "Eu já visitei o Peru."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I know Lucas for five years.",
+      "native": "Eu conheço o Lucas há cinco anos.",
+      "accepted": [
+        "{I've|I have} known Lucas for five years"
+      ],
+      "traps": [
+        {
+          "match": "{I've|I have} known Lucas since five years",
+          "note": "Five years é duração: for."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "He has worked here since May.",
+          "native": "Ele trabalha aqui desde maio."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I've talked to her two days ago.",
+      "native": "Eu falei com ela há dois dias.",
+      "accepted": [
+        "I {talked|spoke} {to|with} her two days ago"
+      ],
+      "traps": [
+        {
+          "match": "I talk to her two days ago",
+          "note": "Ago pede passado: talked."
+        }
+      ],
+      "why": {
+        "rule": "Se a frase diz quando foi, use o passado simples, não o present perfect: I saw him yesterday.",
+        "example": {
+          "target": "She called an hour ago.",
+          "native": "Ela ligou há uma hora."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você já dormiu numa barraca?",
+      "tokens": [
+        "Have",
+        "you",
+        "ever",
+        "slept",
+        "in",
+        "a",
+        "tent",
+        "sleep",
+        "did",
+        "never"
+      ],
+      "accepted": [
+        "Have you ever slept in a tent?"
+      ],
+      "traps": [
+        {
+          "match": "Have you ever sleep in a tent",
+          "note": "Depois de have, o particípio: slept."
+        }
+      ],
+      "why": {
+        "rule": "Ever pergunta “alguma vez”, e never nega “nunca”: Have you ever…? I've never…. Os dois ficam antes do particípio.",
+        "example": {
+          "target": "I've never seen snow.",
+          "native": "Eu nunca vi neve."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu acabei de encontrar suas chaves.",
+      "tokens": [
+        "I",
+        "have",
+        "just",
+        "found",
+        "your",
+        "keys",
+        "find",
+        "yet",
+        "founded"
+      ],
+      "accepted": [
+        "I have just found your keys."
+      ],
+      "traps": [
+        {
+          "match": "I have just find your keys",
+          "note": "O particípio de find é found."
+        }
+      ],
+      "why": {
+        "rule": "Just é “acabar de”, e already é “já”. Os dois ficam entre have e o particípio: I've just arrived.",
+        "example": {
+          "target": "She has already left.",
+          "native": "Ela já saiu."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há quanto tempo eles são amigos?",
+      "tokens": [
+        "How",
+        "long",
+        "have",
+        "they",
+        "been",
+        "friends",
+        "are",
+        "time",
+        "do"
+      ],
+      "accepted": [
+        "How long have they been friends?"
+      ],
+      "traps": [
+        {
+          "match": "How long are they friends",
+          "note": "A situação começou no passado e continua: have they been."
+        }
+      ],
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "They've been married for a year.",
+          "native": "Eles estão casados há um ano."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu nunca voei de avião.",
+      "accepted": [
+        "{I have|I've} never {flown|been on a plane|flown on a plane|traveled by plane|flown in a plane}"
+      ],
+      "traps": [
+        {
+          "match": "{I have|I've} never flew",
+          "note": "O particípio de fly é flown."
+        }
+      ],
+      "why": {
+        "rule": "Ever pergunta “alguma vez”, e never nega “nunca”: Have you ever…? I've never…. Os dois ficam antes do particípio.",
+        "example": {
+          "target": "Has she ever been late?",
+          "native": "Ela já se atrasou alguma vez?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O ônibus ainda não chegou.",
+      "accepted": [
+        "The bus {hasn't|has not} {arrived|come|gotten here} yet",
+        "The bus still {hasn't|has not} {arrived|come}"
+      ],
+      "traps": [
+        {
+          "match": "The bus hasn't arrived already",
+          "note": "“Ainda não” é not… yet."
+        }
+      ],
+      "why": {
+        "rule": "Yet vem no fim. Na pergunta é “já”, e na negativa é “ainda não”: Are you ready yet? Not yet.",
+        "example": {
+          "target": "Have they arrived yet?",
+          "native": "Eles já chegaram?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nós nos mudamos para cá em 2020.",
+      "accepted": [
+        "We moved here in 2020",
+        "In 2020{,|} we moved here"
+      ],
+      "traps": [
+        {
+          "match": "We have moved here in 2020",
+          "note": "In 2020 diz quando foi: we moved."
+        }
+      ],
+      "why": {
+        "rule": "Se a frase diz quando foi, use o passado simples, não o present perfect: I saw him yesterday.",
+        "example": {
+          "target": "I went to Rome in 2019.",
+          "native": "Eu fui a Roma em 2019."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I've just finished my English lesson.",
+      "native": "Acabei de terminar minha lição de inglês.",
+      "why": {
+        "rule": "O present perfect é have ou has + particípio: I have seen, she has worked. Ele liga o passado ao agora, sem dizer quando foi.",
+        "example": {
+          "target": "She has lost her keys.",
+          "native": "Ela perdeu as chaves."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We've been friends since we were children.",
+      "native": "Somos amigos desde crianças.",
+      "why": {
+        "rule": "For traz a duração: for two years. Since traz o começo: since 2020. Em português usamos o presente: “moro aqui há dois anos”.",
+        "example": {
+          "target": "I've known her for ten years.",
+          "native": "Eu a conheço há dez anos."
+        }
+      }
+    }
+  ]
+}

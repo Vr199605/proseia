@@ -1,0 +1,832 @@
+{
+  "id": "fr-a1-p1",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-a1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crachás",
+      "text": "Ingrid Holm, suédoise, médecin. Paco Ruiz, espagnol, cuisinier. Lea Conti, italienne, étudiante.",
+      "question": "O que Paco faz?",
+      "answer": "É cozinheiro",
+      "wrong": [
+        {
+          "text": "É médico",
+          "note": "Médica é Ingrid."
+        },
+        {
+          "text": "É estudante",
+          "note": "Estudante é Lea."
+        }
+      ],
+      "why": {
+        "rule": "Profissão vai sem artigo depois de être: je suis médecin. A pergunta é qu'est-ce que vous faites dans la vie ?",
+        "example": {
+          "target": "Elle est avocate.",
+          "native": "Ela é advogada."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete na porta",
+      "text": "Salut Théo ! Je ne suis pas à la maison. Je suis chez ma grand-mère. La clé est chez la voisine. Léa",
+      "question": "Onde está Léa?",
+      "answer": "Na casa da avó",
+      "wrong": [
+        {
+          "text": "Em casa",
+          "note": "Je ne suis pas à la maison: ela não está em casa."
+        },
+        {
+          "text": "Na casa da vizinha",
+          "note": "Na vizinha está a chave: la clé."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Je suis Marc.",
+          "native": "Eu sou o Marc."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Ma mère vient d'Algérie, mon père vient de Suisse, et moi, je viens de Marseille. Je m'appelle Nadia.",
+      "question": "De onde é Nadia?",
+      "answer": "De Marselha",
+      "wrong": [
+        {
+          "text": "Da Argélia",
+          "note": "Da Argélia é a mãe."
+        },
+        {
+          "text": "Da Suíça",
+          "note": "Da Suíça é o pai."
+        }
+      ],
+      "why": {
+        "rule": "Origem usa venir de: je viens de Lyon. Com país masculino, de + le vira du: du Brésil. Com feminino, de: de France.",
+        "example": {
+          "target": "Je viens du Canada.",
+          "native": "Eu venho do Canadá."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Chambre dix. Madame Girard. Trois valises et un chien.",
+      "question": "Quantas malas há?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Dez",
+          "note": "Dez é o quarto: chambre dix."
+        },
+        {
+          "text": "Uma",
+          "note": "Um é o cachorro: un chien."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Em sept, o p não soa: “sét”.",
+        "example": {
+          "target": "Il est neuf heures.",
+          "native": "São nove horas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você sai de uma padaria em Paris.",
+      "lines": [
+        {
+          "who": "Boulangère",
+          "text": "Merci, au revoir !"
+        }
+      ],
+      "answer": "Au revoir, bonne journée !",
+      "wrong": [
+        {
+          "text": "Enchanté, bonne journée !",
+          "note": "Enchanté é para quem você acabou de conhecer."
+        },
+        {
+          "text": "Bonjour, bienvenue !",
+          "note": "Isso é para receber alguém. Você está saindo."
+        }
+      ],
+      "why": {
+        "rule": "Bonjour serve para o dia todo, e bonsoir para o começo da noite. Bonne nuit é só para ir dormir. Salut é informal, para “oi” e “tchau”.",
+        "example": {
+          "target": "Bonjour, madame Petit.",
+          "native": "Bom dia, senhora Petit."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma senhora no parque pergunta seu nome.",
+      "lines": [
+        {
+          "who": "Dame",
+          "text": "Comment vous appelez-vous ?"
+        }
+      ],
+      "answer": "Je m'appelle Vera, et vous ?",
+      "wrong": [
+        {
+          "text": "Elle s'appelle Vera, et vous ?",
+          "note": "Elle s'appelle é “ela se chama”."
+        },
+        {
+          "text": "Je m'appelle Vera, et toi ?",
+          "note": "Ela usou vous. Responda também com vous."
+        }
+      ],
+      "why": {
+        "rule": "Je m'appelle é “eu me chamo”. Diante de vogal, me vira m' e te vira t'.",
+        "example": {
+          "target": "Tu t'appelles comment ?",
+          "native": "Como você se chama?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mon mari est anglais.",
+      "accepted": [
+        "{O |}meu marido é inglês"
+      ],
+      "traps": [
+        {
+          "match": "{A |}minha {esposa|mulher} é inglesa",
+          "note": "Mari é “marido”. Esposa é femme."
+        }
+      ],
+      "why": {
+        "rule": "O feminino quase sempre ganha -e: français, française. Em -ien, dobra: brésilien, brésilienne. O som final muda.",
+        "example": {
+          "target": "Il est italien.",
+          "native": "Ele é italiano."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Merci beaucoup et bonne nuit.",
+      "accepted": [
+        "{Muito obrigado|Muito obrigada} e boa noite"
+      ],
+      "traps": [
+        {
+          "match": "{Muito obrigado|Muito obrigada} e bom dia",
+          "note": "Nuit é “noite”. Bom dia é bonjour."
+        }
+      ],
+      "why": {
+        "rule": "Bonjour serve para o dia todo, e bonsoir para o começo da noite. Bonne nuit é só para ir dormir. Salut é informal, para “oi” e “tchau”.",
+        "example": {
+          "target": "Bonsoir à tous.",
+          "native": "Boa noite a todos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon frère est serveur, et moi, je suis étudiante.",
+      "question": "O que o irmão faz?",
+      "answer": "É garçom",
+      "wrong": [
+        {
+          "text": "É estudante",
+          "note": "Estudante é quem fala."
+        },
+        {
+          "text": "É cozinheiro",
+          "note": "Cozinheiro seria cuisinier."
+        }
+      ],
+      "why": {
+        "rule": "Profissão vai sem artigo depois de être: je suis médecin. A pergunta é qu'est-ce que vous faites dans la vie ?",
+        "example": {
+          "target": "Mon père est cuisinier.",
+          "native": "Meu pai é cozinheiro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le numéro est le sept, un, quatre, neuf.",
+      "question": "Qual é o número?",
+      "answer": "7149",
+      "wrong": [
+        {
+          "text": "5149",
+          "note": "Cinco é cinq. O áudio diz sept."
+        },
+        {
+          "text": "7194",
+          "note": "A ordem do fim é quatre, neuf: 4 e 9."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Em sept, o p não soa: “sét”.",
+        "example": {
+          "target": "Chambre huit, s'il vous plaît.",
+          "native": "Quarto oito, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je suis belge, mais ma mère est brésilienne.",
+      "question": "De onde é a pessoa?",
+      "answer": "Da Bélgica",
+      "wrong": [
+        {
+          "text": "Do Brasil",
+          "note": "Do Brasil é a mãe."
+        },
+        {
+          "text": "Da França",
+          "note": "França não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "O feminino quase sempre ganha -e: français, française. Em -ien, dobra: brésilien, brésilienne. O som final muda.",
+        "example": {
+          "target": "Elle est italienne.",
+          "native": "Ela é italiana."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous sommes à Lyon.",
+      "native": "Nós estamos em Lyon.",
+      "accepted": [
+        "Nous sommes à Lyon."
+      ],
+      "traps": [
+        {
+          "match": "Nous sommes a Lyon",
+          "note": "A sem acento é “tem”. “Em” é à."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Nous sommes amis.",
+          "native": "Nós somos amigos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vous êtes la mère de Jules ?",
+      "native": "A senhora é a mãe do Jules?",
+      "accepted": [
+        "Vous êtes la mère de Jules ?"
+      ],
+      "traps": [
+        {
+          "match": "Vous êtes la mer de Jules",
+          "note": "Mer é “mar”. O som é igual, mas “mãe” é mère."
+        }
+      ],
+      "why": {
+        "rule": "Tu é informal. Vous serve para “vocês” e também para “o senhor, a senhora”, sempre com o verbo no plural: vous êtes.",
+        "example": {
+          "target": "Vous êtes monsieur Roy ?",
+          "native": "O senhor é o senhor Roy?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ma fille s'appelle Chloé.",
+      "native": "Minha filha se chama Chloé.",
+      "accepted": [
+        "Ma fille s'appelle Chloé."
+      ],
+      "traps": [
+        {
+          "match": "Ma fille s'appelles Chloé",
+          "note": "O -s final é de tu. Com ela, s'appelle."
+        }
+      ],
+      "why": {
+        "rule": "Je m'appelle é “eu me chamo”. Diante de vogal, me vira m' e te vira t'.",
+        "example": {
+          "target": "Elle s'appelle Alice.",
+          "native": "Ela se chama Alice."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous ___ très gentils.",
+      "native": "Vocês são muito gentis.",
+      "options": [
+        "êtes",
+        "sommes",
+        "sont"
+      ],
+      "accepted": [
+        "êtes"
+      ],
+      "traps": [
+        {
+          "match": "sommes",
+          "note": "Sommes é com nous."
+        },
+        {
+          "match": "sont",
+          "note": "Sont é com ils e elles."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Vous êtes prêts ?",
+          "native": "Vocês estão prontos?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle vient ___ Chine.",
+      "native": "Ela vem da China.",
+      "options": [
+        "de",
+        "du",
+        "de la"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "du",
+          "note": "Du é para país masculino. Chine é feminino: de."
+        },
+        {
+          "match": "de la",
+          "note": "Com venir e país feminino, use só de: de Chine."
+        }
+      ],
+      "why": {
+        "rule": "Origem usa venir de: je viens de Lyon. Com país masculino, de + le vira du: du Brésil. Com feminino, de: de France.",
+        "example": {
+          "target": "Elle vient de Belgique.",
+          "native": "Ela vem da Bélgica."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mes sœurs sont ___.",
+      "native": "Minhas irmãs são brasileiras.",
+      "options": [
+        "brésiliennes",
+        "brésiliens",
+        "brésilienne"
+      ],
+      "accepted": [
+        "brésiliennes"
+      ],
+      "traps": [
+        {
+          "match": "brésiliens",
+          "note": "Brésiliens é masculino plural."
+        },
+        {
+          "match": "brésilienne",
+          "note": "Brésilienne é uma só."
+        }
+      ],
+      "why": {
+        "rule": "O feminino quase sempre ganha -e: français, française. Em -ien, dobra: brésilien, brésilienne. O som final muda.",
+        "example": {
+          "target": "Mon amie est allemande.",
+          "native": "Minha amiga é alemã."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ___ dans une école.",
+      "native": "Eu trabalho em uma escola.",
+      "options": [
+        "travaille",
+        "travailles",
+        "suis"
+      ],
+      "accepted": [
+        "travaille"
+      ],
+      "traps": [
+        {
+          "match": "travailles",
+          "note": "O -s final é de tu."
+        },
+        {
+          "match": "suis",
+          "note": "Suis é “estou, sou”. Falta “trabalho”: travaille."
+        }
+      ],
+      "why": {
+        "rule": "Profissão vai sem artigo depois de être: je suis médecin. A pergunta é qu'est-ce que vous faites dans la vie ?",
+        "example": {
+          "target": "Je travaille dans une banque.",
+          "native": "Eu trabalho em um banco."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Ele não está aqui”?",
+      "answer": "Il n'est pas ici.",
+      "wrong": [
+        {
+          "text": "Il non est ici.",
+          "note": "A negação é ne… pas, em volta do verbo."
+        },
+        {
+          "text": "Il est ne pas ici.",
+          "note": "Ne vem antes do verbo, e pas, depois."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Ils sont en retard.",
+          "native": "Eles estão atrasados."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O que é “surnom”?",
+      "answer": "Apelido",
+      "wrong": [
+        {
+          "text": "Sobrenome",
+          "note": "É um falso amigo. Sobrenome é nom."
+        },
+        {
+          "text": "Primeiro nome",
+          "note": "Primeiro nome é prénom."
+        }
+      ],
+      "why": {
+        "rule": "Prénom é o primeiro nome, e nom é o sobrenome. É o contrário do que parece!",
+        "example": {
+          "target": "Quel est votre prénom ?",
+          "native": "Qual é o seu primeiro nome?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Você se despede da chefe às 18h. O que diz?",
+      "answer": "Au revoir, à demain.",
+      "wrong": [
+        {
+          "text": "Bonne nuit, à demain.",
+          "note": "Bonne nuit é só para quem vai dormir."
+        },
+        {
+          "text": "Bonjour, à demain.",
+          "note": "Bonjour é para chegar."
+        }
+      ],
+      "why": {
+        "rule": "Bonjour serve para o dia todo, e bonsoir para o começo da noite. Bonne nuit é só para ir dormir. Salut é informal, para “oi” e “tchau”.",
+        "example": {
+          "target": "Salut, Hugo !",
+          "native": "Oi, Hugo!"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu est en retard.",
+      "native": "Você está atrasado.",
+      "accepted": [
+        "Tu es en retard"
+      ],
+      "traps": [
+        {
+          "match": "Tu suis en retard",
+          "note": "Suis é com je. Com tu, es."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Je suis Marc.",
+          "native": "Eu sou o Marc."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mon oncle est un avocat.",
+      "native": "Meu tio é advogado.",
+      "accepted": [
+        "Mon oncle est avocat"
+      ],
+      "traps": [
+        {
+          "match": "Mon oncle est avocate",
+          "note": "Avocate é feminino. Tio é avocat."
+        }
+      ],
+      "why": {
+        "rule": "Profissão vai sem artigo depois de être: je suis médecin. A pergunta é qu'est-ce que vous faites dans la vie ?",
+        "example": {
+          "target": "Elle est avocate.",
+          "native": "Ela é advogada."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu m'appelles comment ?",
+      "native": "Como você se chama?",
+      "accepted": [
+        "Tu t'appelles comment ?",
+        "Comment {tu t'appelles|t'appelles-tu} ?"
+      ],
+      "traps": [
+        {
+          "match": "Tu s'appelles comment",
+          "note": "S'appelle é com il e elle. Com tu, t'appelles."
+        }
+      ],
+      "why": {
+        "rule": "Je m'appelle é “eu me chamo”. Diante de vogal, me vira m' e te vira t'.",
+        "example": {
+          "target": "Je m'appelle Paul.",
+          "native": "Eu me chamo Paul."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meus amigos vêm do Canadá.",
+      "tokens": [
+        "Mes",
+        "amis",
+        "viennent",
+        "du",
+        "Canada",
+        "vient",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "Mes amis viennent du Canada."
+      ],
+      "traps": [
+        {
+          "match": "Mes amis vient du Canada",
+          "note": "Amis é plural: viennent."
+        }
+      ],
+      "why": {
+        "rule": "Origem usa venir de: je viens de Lyon. Com país masculino, de + le vira du: du Brésil. Com feminino, de: de France.",
+        "example": {
+          "target": "Tu viens d'où ?",
+          "native": "De onde você vem?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela é a professora de francês.",
+      "tokens": [
+        "Elle",
+        "est",
+        "la",
+        "professeure",
+        "de",
+        "français",
+        "es",
+        "et",
+        "le"
+      ],
+      "accepted": [
+        "Elle est la professeure de français."
+      ],
+      "traps": [
+        {
+          "match": "Elle es la professeure de français",
+          "note": "Com elle, est."
+        }
+      ],
+      "why": {
+        "rule": "O feminino quase sempre ganha -e: français, française. Em -ien, dobra: brésilien, brésilienne. O som final muda.",
+        "example": {
+          "target": "Paul est anglais.",
+          "native": "Paul é inglês."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu tenho duas irmãs.",
+      "tokens": [
+        "J'ai",
+        "deux",
+        "sœurs",
+        "suis",
+        "duas",
+        "sœur"
+      ],
+      "accepted": [
+        "J'ai deux sœurs."
+      ],
+      "traps": [
+        {
+          "match": "J'ai deux sœur",
+          "note": "Duas irmãs: sœurs, no plural."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Em sept, o p não soa: “sét”.",
+        "example": {
+          "target": "J'ai deux valises.",
+          "native": "Eu tenho duas malas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles são meus pais.",
+      "accepted": [
+        "{Ils sont|Ce sont} mes parents"
+      ],
+      "traps": [
+        {
+          "match": "Ils sommes mes parents",
+          "note": "Sommes é com nous. Com ils, sont."
+        }
+      ],
+      "why": {
+        "rule": "Être (ser e estar): je suis, tu es, il ou elle est, nous sommes, vous êtes, ils sont. O pronome é obrigatório.",
+        "example": {
+          "target": "Nous sommes amis.",
+          "native": "Nós somos amigos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Minha amiga é espanhola.",
+      "accepted": [
+        "{Mon amie|Ma copine} est espagnole"
+      ],
+      "traps": [
+        {
+          "match": "Ma amie est espagnole",
+          "note": "Diante de vogal, use mon mesmo no feminino: mon amie."
+        },
+        {
+          "match": "Mon amie est espagnol",
+          "note": "Amie é feminino: espagnole."
+        }
+      ],
+      "why": {
+        "rule": "O feminino quase sempre ganha -e: français, française. Em -ien, dobra: brésilien, brésilienne. O som final muda.",
+        "example": {
+          "target": "Il est italien.",
+          "native": "Ele é italiano."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu venho do Brasil.",
+      "accepted": [
+        "Je viens du Brésil"
+      ],
+      "traps": [
+        {
+          "match": "Je viens de Brésil",
+          "note": "Brésil é masculino: du."
+        },
+        {
+          "match": "Viens du Brésil",
+          "note": "O pronome é obrigatório: je viens."
+        }
+      ],
+      "why": {
+        "rule": "Origem usa venir de: je viens de Lyon. Com país masculino, de + le vira du: du Brésil. Com feminino, de: de France.",
+        "example": {
+          "target": "Ils viennent du Japon.",
+          "native": "Eles vêm do Japão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Bonjour, madame. Vous venez d'où ?",
+      "native": "Bom dia, senhora. De onde a senhora vem?",
+      "why": {
+        "rule": "Bonjour serve para o dia todo, e bonsoir para o começo da noite. Bonne nuit é só para ir dormir. Salut é informal, para “oi” e “tchau”.",
+        "example": {
+          "target": "Bonjour, madame Petit.",
+          "native": "Bom dia, senhora Petit."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je suis brésilienne, et je travaille dans un restaurant.",
+      "native": "Eu sou brasileira e trabalho em um restaurante.",
+      "why": {
+        "rule": "Profissão vai sem artigo depois de être: je suis médecin. A pergunta é qu'est-ce que vous faites dans la vie ?",
+        "example": {
+          "target": "Mon père est cuisinier.",
+          "native": "Meu pai é cozinheiro."
+        }
+      }
+    }
+  ]
+}

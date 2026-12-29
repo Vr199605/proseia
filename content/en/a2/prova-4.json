@@ -1,0 +1,831 @@
+{
+  "id": "en-a2-p4",
+  "lang": "en",
+  "level": "a2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "en-a2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso na piscina",
+      "text": "Shower before you swim. No glass near the pool. Children under 12 must be with an adult. The pool closes at 9 p.m.",
+      "question": "Quem não pode ficar sozinho na piscina?",
+      "answer": "Uma criança de 11 anos",
+      "wrong": [
+        {
+          "text": "Um jovem de 15 anos",
+          "note": "A regra vale para menores de 12."
+        },
+        {
+          "text": "Uma pessoa sem touca",
+          "note": "Touca não aparece no aviso."
+        }
+      ],
+      "why": {
+        "rule": "Must é uma obrigação forte, comum em avisos. Mustn't proíbe: You mustn't smoke here. Depois deles, o verbo vem sem to.",
+        "example": {
+          "target": "Drivers must stop here.",
+          "native": "Motoristas devem parar aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "E-mail do trabalho",
+      "text": "Hi, team. You don't have to come to the office on Friday, but you have to join the online meeting at 10. Cameras can be off.",
+      "question": "O que é obrigatório na sexta?",
+      "answer": "Participar da reunião on-line",
+      "wrong": [
+        {
+          "text": "Ir ao escritório",
+          "note": "You don't have to come to the office."
+        },
+        {
+          "text": "Ligar a câmera",
+          "note": "Cameras can be off: pode ficar desligada."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "I have to wake up early.",
+          "native": "Eu tenho que acordar cedo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Receita de família",
+      "text": "My grandmother never wrote this recipe down. I had to watch her and learn it myself. Don't use a machine: you have to make the pasta by hand.",
+      "question": "Como a pessoa aprendeu a receita?",
+      "answer": "Observando a avó",
+      "wrong": [
+        {
+          "text": "Lendo um caderno",
+          "note": "A avó nunca escreveu a receita."
+        },
+        {
+          "text": "Fazendo um curso",
+          "note": "Curso não aparece no texto."
+        }
+      ],
+      "why": {
+        "rule": "Myself, yourself, himself, herself, ourselves e themselves indicam que a pessoa fez algo a si mesma ou sozinha: I cut myself.",
+        "example": {
+          "target": "She cut herself.",
+          "native": "Ela se cortou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anúncio",
+      "text": "Busy family needs help! Two afternoons a week. You will do the ironing and make a simple dinner. You don't have to look after the kids.",
+      "question": "O que a pessoa contratada vai fazer?",
+      "answer": "Passar roupa e cozinhar",
+      "wrong": [
+        {
+          "text": "Cuidar das crianças",
+          "note": "You don't have to look after the kids."
+        },
+        {
+          "text": "Lavar as janelas",
+          "note": "Janelas não aparecem no anúncio."
+        }
+      ],
+      "why": {
+        "rule": "Do vai com tarefas: do the dishes, do the laundry. Make vai com o que se cria: make dinner, make a list. Exceção: make the bed.",
+        "example": {
+          "target": "Who does the laundry?",
+          "native": "Quem lava a roupa?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você está ao telefone, e a ligação está ruim.",
+      "lines": [
+        {
+          "who": "Atendente",
+          "text": "Your code is seven, F, nine…"
+        }
+      ],
+      "answer": "Sorry, could you say that again?",
+      "wrong": [
+        {
+          "text": "Sorry, could you said that again?",
+          "note": "Depois de could, a forma simples: say."
+        },
+        {
+          "text": "Sorry, do you mind if I say that again?",
+          "note": "Assim você pede licença para você mesmo repetir."
+        }
+      ],
+      "why": {
+        "rule": "Could you… e would you… fazem pedidos educados. Do you mind if I…? pede licença, e “sem problema” é not at all.",
+        "example": {
+          "target": "Do you mind if I sit here?",
+          "native": "Você se importa se eu sentar aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua mãe quer levantar para lavar os pratos no aniversário dela.",
+      "lines": [
+        {
+          "who": "Mãe",
+          "text": "Let me do the dishes."
+        }
+      ],
+      "answer": "No, Mom, you don't have to. It's your birthday!",
+      "wrong": [
+        {
+          "text": "No, Mom, you have to. It's your birthday!",
+          "note": "Você quer que ela descanse: don't have to."
+        },
+        {
+          "text": "No, Mom, you didn't have to. It's your birthday!",
+          "note": "Didn't é passado, e a louça ainda está lá."
+        }
+      ],
+      "why": {
+        "rule": "Don't have to quer dizer “não precisa”: não é obrigatório. É bem diferente de mustn't, que proíbe.",
+        "example": {
+          "target": "We don't have to hurry.",
+          "native": "Não precisamos correr."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "You don't have to answer every question.",
+      "accepted": [
+        "{Você|Vocês} não {precisa|precisam|tem que|têm que} responder {a |}{todas as perguntas|toda pergunta|cada pergunta}"
+      ],
+      "traps": [
+        {
+          "match": "{Você|Vocês} não {pode|podem} responder {a |}todas as perguntas",
+          "note": "Don't have to é “não precisa”. “Não pode” seria can't ou mustn't."
+        }
+      ],
+      "why": {
+        "rule": "Don't have to quer dizer “não precisa”: não é obrigatório. É bem diferente de mustn't, que proíbe.",
+        "example": {
+          "target": "You don't have to come.",
+          "native": "Você não precisa vir."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Can you turn up the volume?",
+      "accepted": [
+        "{Você |}{pode|consegue} aumentar o {volume|som}"
+      ],
+      "traps": [
+        {
+          "match": "{Você |}{pode|consegue} {abaixar|baixar} o {volume|som}",
+          "note": "Turn up é “aumentar”. Abaixar é turn down."
+        }
+      ],
+      "why": {
+        "rule": "Turn on é “ligar” e turn off é “desligar”. Turn up aumenta o volume, e turn down abaixa.",
+        "example": {
+          "target": "Please turn the TV down.",
+          "native": "Por favor, abaixe a TV."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My car broke down, so I had to take three buses to get here. Sorry I'm late!",
+      "question": "Como a pessoa chegou?",
+      "answer": "De ônibus",
+      "wrong": [
+        {
+          "text": "De carro",
+          "note": "O carro quebrou: my car broke down."
+        },
+        {
+          "text": "De táxi",
+          "note": "Táxi não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a obrigação é had to para todas as pessoas. A negação é didn't have to.",
+        "example": {
+          "target": "We didn't have to wait.",
+          "native": "Não precisamos esperar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I've made the beds, and I'm doing the laundry now. Can you make a salad for lunch?",
+      "question": "O que a pessoa pede?",
+      "answer": "Uma salada",
+      "wrong": [
+        {
+          "text": "Que arrumem as camas",
+          "note": "I've made the beds: as camas já estão arrumadas."
+        },
+        {
+          "text": "Que lavem a roupa",
+          "note": "Quem está lavando a roupa é quem fala."
+        }
+      ],
+      "why": {
+        "rule": "Do vai com tarefas: do the dishes, do the laundry. Make vai com o que se cria: make dinner, make a list. Exceção: make the bed.",
+        "example": {
+          "target": "I made a cake.",
+          "native": "Eu fiz um bolo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Attention, passengers. You must keep your bags with you at all times. Food and drinks are allowed on this train.",
+      "question": "O que os passageiros devem fazer?",
+      "answer": "Ficar com suas malas",
+      "wrong": [
+        {
+          "text": "Guardar a comida",
+          "note": "Food and drinks are allowed: comida é permitida."
+        },
+        {
+          "text": "Descer do trem",
+          "note": "O aviso não pede para descer."
+        }
+      ],
+      "why": {
+        "rule": "Must é uma obrigação forte, comum em avisos. Mustn't proíbe: You mustn't smoke here. Depois deles, o verbo vem sem to.",
+        "example": {
+          "target": "You mustn't touch that!",
+          "native": "Você não pode tocar nisso!"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "My son has to wear a uniform.",
+      "native": "Meu filho tem que usar uniforme.",
+      "accepted": [
+        "My son has to wear a uniform."
+      ],
+      "traps": [
+        {
+          "match": "My son have to wear a uniform",
+          "note": "Com my son, use has to."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "She has to work on Sunday.",
+          "native": "Ela tem que trabalhar no domingo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Would you mind closing the window?",
+      "native": "Você se importaria de fechar a janela?",
+      "accepted": [
+        "Would you mind closing the window?"
+      ],
+      "traps": [
+        {
+          "match": "Would you mind close the window",
+          "note": "Depois de would you mind, o verbo leva -ing."
+        }
+      ],
+      "why": {
+        "rule": "Could you… e would you… fazem pedidos educados. Do you mind if I…? pede licença, e “sem problema” é not at all.",
+        "example": {
+          "target": "Could you close the door, please?",
+          "native": "Você poderia fechar a porta, por favor?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We really enjoyed ourselves at the party.",
+      "native": "Nós nos divertimos muito na festa.",
+      "accepted": [
+        "We really enjoyed ourselves at the party."
+      ],
+      "traps": [
+        {
+          "match": "We really enjoyed ourself at the party",
+          "note": "Com we, ourselves."
+        }
+      ],
+      "why": {
+        "rule": "Myself, yourself, himself, herself, ourselves e themselves indicam que a pessoa fez algo a si mesma ou sozinha: I cut myself.",
+        "example": {
+          "target": "I made it myself.",
+          "native": "Eu mesmo fiz."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ your sister have to work today?",
+      "native": "Sua irmã tem que trabalhar hoje?",
+      "options": [
+        "Does",
+        "Has",
+        "Do"
+      ],
+      "accepted": [
+        "Does"
+      ],
+      "traps": [
+        {
+          "match": "Has",
+          "note": "A pergunta com have to usa does."
+        },
+        {
+          "match": "Do",
+          "note": "Your sister é “ela”: does."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "Do we have to pay?",
+          "native": "A gente tem que pagar?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Could you ___ me a favor?",
+      "native": "Você poderia me fazer um favor?",
+      "options": [
+        "do",
+        "make",
+        "done"
+      ],
+      "accepted": [
+        "do"
+      ],
+      "traps": [
+        {
+          "match": "make",
+          "note": "A expressão é do me a favor."
+        },
+        {
+          "match": "done",
+          "note": "Depois de could, a forma simples: do."
+        }
+      ],
+      "why": {
+        "rule": "Do vai com tarefas: do the dishes, do the laundry. Make vai com o que se cria: make dinner, make a list. Exceção: make the bed.",
+        "example": {
+          "target": "Did you make your bed?",
+          "native": "Você arrumou sua cama?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It's a secret. You ___ tell anyone!",
+      "native": "É segredo. Você não pode contar a ninguém!",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "didn't have to"
+      ],
+      "accepted": [
+        "mustn't"
+      ],
+      "traps": [
+        {
+          "match": "don't have to",
+          "note": "Isso seria “não precisa contar”. Aqui é proibido."
+        },
+        {
+          "match": "didn't have to",
+          "note": "É passado, e o pedido é para agora."
+        }
+      ],
+      "why": {
+        "rule": "Must é uma obrigação forte, comum em avisos. Mustn't proíbe: You mustn't smoke here. Depois deles, o verbo vem sem to.",
+        "example": {
+          "target": "I must finish this today.",
+          "native": "Eu preciso terminar isto hoje."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It's too dark in here. ___ on the light.",
+      "native": "Está muito escuro aqui. Acenda a luz.",
+      "options": [
+        "Turn",
+        "Open",
+        "Take"
+      ],
+      "accepted": [
+        "Turn"
+      ],
+      "traps": [
+        {
+          "match": "Open",
+          "note": "Luz se “abre” em algumas línguas, mas em inglês é turn on."
+        },
+        {
+          "match": "Take",
+          "note": "Take on não serve para luz."
+        }
+      ],
+      "why": {
+        "rule": "Turn on é “ligar” e turn off é “desligar”. Turn up aumenta o volume, e turn down abaixa.",
+        "example": {
+          "target": "Turn off the lights.",
+          "native": "Apague as luzes."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O voo foi cancelado, e a única saída foi dormir no aeroporto. Como contar?",
+      "answer": "We had to sleep at the airport.",
+      "wrong": [
+        {
+          "text": "We must sleep at the airport.",
+          "note": "Must é presente. O passado é had to."
+        },
+        {
+          "text": "We didn't have to sleep at the airport.",
+          "note": "Isso diz o contrário: não foi preciso."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a obrigação é had to para todas as pessoas. A negação é didn't have to.",
+        "example": {
+          "target": "Did you have to work late?",
+          "native": "Você teve que trabalhar até tarde?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eles moram sozinhos”?",
+      "answer": "They live by themselves.",
+      "wrong": [
+        {
+          "text": "They live by theirselves.",
+          "note": "A forma certa é themselves."
+        },
+        {
+          "text": "They live themselves.",
+          "note": "Falta by: by themselves."
+        }
+      ],
+      "why": {
+        "rule": "Myself, yourself, himself, herself, ourselves e themselves indicam que a pessoa fez algo a si mesma ou sozinha: I cut myself.",
+        "example": {
+          "target": "Enjoy yourselves!",
+          "native": "Divirtam-se!"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual combinação está certa?",
+      "answer": "make a mistake",
+      "wrong": [
+        {
+          "text": "do a mistake",
+          "note": "Erro se “comete” com make."
+        },
+        {
+          "text": "make the dishes",
+          "note": "Lavar a louça é do the dishes."
+        }
+      ],
+      "why": {
+        "rule": "Do vai com tarefas: do the dishes, do the laundry. Make vai com o que se cria: make dinner, make a list. Exceção: make the bed.",
+        "example": {
+          "target": "Let's do the dishes.",
+          "native": "Vamos lavar a louça."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Have you to study tonight?",
+      "native": "Você tem que estudar hoje à noite?",
+      "accepted": [
+        "Do you have to study tonight?"
+      ],
+      "traps": [
+        {
+          "match": "Do you have study tonight",
+          "note": "Faltou to: have to study."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "I have to wake up early.",
+          "native": "Eu tenho que acordar cedo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I'm going to buy me a present.",
+      "native": "Vou comprar um presente para mim mesmo.",
+      "accepted": [
+        "{I'm|I am} going to buy {myself a present|a present for myself}"
+      ],
+      "traps": [
+        {
+          "match": "{I'm|I am} going to buy meself a present",
+          "note": "A forma certa é myself."
+        }
+      ],
+      "why": {
+        "rule": "Myself, yourself, himself, herself, ourselves e themselves indicam que a pessoa fez algo a si mesma ou sozinha: I cut myself.",
+        "example": {
+          "target": "She cut herself.",
+          "native": "Ela se cortou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Do you mind if I using your phone?",
+      "native": "Você se importa se eu usar seu telefone?",
+      "accepted": [
+        "Do you mind if I use your phone?"
+      ],
+      "traps": [
+        {
+          "match": "Do you mind if I to use your phone",
+          "note": "Depois de if I, a forma simples: use."
+        }
+      ],
+      "why": {
+        "rule": "Could you… e would you… fazem pedidos educados. Do you mind if I…? pede licença, e “sem problema” é not at all.",
+        "example": {
+          "target": "Would you help me with this?",
+          "native": "Você me ajudaria com isto?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você não pode esquecer seu passaporte.",
+      "tokens": [
+        "You",
+        "mustn't",
+        "forget",
+        "your",
+        "passport",
+        "don't",
+        "to",
+        "have"
+      ],
+      "accepted": [
+        "You mustn't forget your passport."
+      ],
+      "traps": [
+        {
+          "match": "You don't have to forget your passport",
+          "note": "Don't have to é “não precisa”."
+        }
+      ],
+      "why": {
+        "rule": "Must é uma obrigação forte, comum em avisos. Mustn't proíbe: You mustn't smoke here. Depois deles, o verbo vem sem to.",
+        "example": {
+          "target": "Drivers must stop here.",
+          "native": "Motoristas devem parar aqui."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você poderia me emprestar um guarda-chuva?",
+      "tokens": [
+        "Could",
+        "you",
+        "lend",
+        "me",
+        "an",
+        "umbrella",
+        "borrow",
+        "to",
+        "a"
+      ],
+      "accepted": [
+        "Could you lend me an umbrella?"
+      ],
+      "traps": [
+        {
+          "match": "Could you borrow me an umbrella",
+          "note": "Borrow é “pegar emprestado”. Emprestar é lend."
+        }
+      ],
+      "why": {
+        "rule": "Could you… e would you… fazem pedidos educados. Do you mind if I…? pede licença, e “sem problema” é not at all.",
+        "example": {
+          "target": "Do you mind if I sit here?",
+          "native": "Você se importa se eu sentar aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Os alunos têm que chegar antes das oito.",
+      "tokens": [
+        "Students",
+        "have",
+        "to",
+        "arrive",
+        "before",
+        "eight",
+        "has",
+        "must",
+        "at"
+      ],
+      "accepted": [
+        "Students have to arrive before eight."
+      ],
+      "traps": [
+        {
+          "match": "Students has to arrive before eight",
+          "note": "Students é plural: have to."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "She has to work on Sunday.",
+          "native": "Ela tem que trabalhar no domingo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu tenho que ligar para minha mãe.",
+      "accepted": [
+        "I {have to|need to|must|have got to} call my {mother|mom}"
+      ],
+      "traps": [
+        {
+          "match": "I have to call for my mother",
+          "note": "Call, “ligar”, não leva for nem to."
+        },
+        {
+          "match": "I have call my mother",
+          "note": "Faltou to: have to call."
+        }
+      ],
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "Do we have to pay?",
+          "native": "A gente tem que pagar?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por favor, desligue a TV.",
+      "accepted": [
+        "Please{,|} turn {off the TV|the TV off}",
+        "Turn {off the TV|the TV off}{,|} please"
+      ],
+      "traps": [
+        {
+          "match": "Please close the TV",
+          "note": "Aparelhos se desligam com turn off, não close."
+        }
+      ],
+      "why": {
+        "rule": "Turn on é “ligar” e turn off é “desligar”. Turn up aumenta o volume, e turn down abaixa.",
+        "example": {
+          "target": "Can you turn on the fan?",
+          "native": "Você pode ligar o ventilador?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela não precisa cozinhar hoje.",
+      "accepted": [
+        "She {doesn't|does not} {have|need} to cook today"
+      ],
+      "traps": [
+        {
+          "match": "She don't have to cook today",
+          "note": "Com she, use doesn't."
+        }
+      ],
+      "why": {
+        "rule": "Don't have to quer dizer “não precisa”: não é obrigatório. É bem diferente de mustn't, que proíbe.",
+        "example": {
+          "target": "He doesn't have to wear a tie.",
+          "native": "Ele não precisa usar gravata."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Do you have to work this weekend?",
+      "native": "Você tem que trabalhar neste fim de semana?",
+      "why": {
+        "rule": "Have to é “ter que”. Com he, she e it, vira has to. A pergunta usa do ou does: Do you have to go?",
+        "example": {
+          "target": "I have to wake up early.",
+          "native": "Eu tenho que acordar cedo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Could you help me with these bags?",
+      "native": "Você poderia me ajudar com estas malas?",
+      "why": {
+        "rule": "Could you… e would you… fazem pedidos educados. Do you mind if I…? pede licença, e “sem problema” é not at all.",
+        "example": {
+          "target": "Could you close the door, please?",
+          "native": "Você poderia fechar a porta, por favor?"
+        }
+      }
+    }
+  ]
+}

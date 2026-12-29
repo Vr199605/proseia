@@ -1,0 +1,2351 @@
+{
+  "id": "es-a1-u3",
+  "lang": "es",
+  "level": "a1",
+  "number": 3,
+  "title": "En casa",
+  "objective": "Descrever a casa e dizer onde as coisas estão",
+  "vocabulary": [
+    {
+      "term": "piso",
+      "native": "apartamento, andar",
+      "example": {
+        "target": "Vivo en un piso.",
+        "native": "Moro num apartamento."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "cocina",
+      "native": "cozinha",
+      "example": {
+        "target": "La cocina es pequeña.",
+        "native": "A cozinha é pequena."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "salón",
+      "native": "sala",
+      "example": {
+        "target": "Estamos en el salón.",
+        "native": "Estamos na sala."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "ascensor",
+      "native": "elevador",
+      "example": {
+        "target": "No hay ascensor.",
+        "native": "Não há elevador."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "llave",
+      "native": "chave",
+      "example": {
+        "target": "¿Y la llave?",
+        "native": "E a chave?"
+      },
+      "lesson": 2
+    },
+    {
+      "term": "cama",
+      "native": "cama",
+      "example": {
+        "target": "La cama es grande.",
+        "native": "A cama é grande."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "mesa",
+      "native": "mesa",
+      "example": {
+        "target": "Está en la mesa.",
+        "native": "Está na mesa."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "nevera",
+      "native": "geladeira",
+      "example": {
+        "target": "Abre la nevera.",
+        "native": "Abra a geladeira."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "pasillo",
+      "native": "corredor",
+      "example": {
+        "target": "Un pasillo largo.",
+        "native": "Um corredor comprido."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "espejo",
+      "native": "espelho",
+      "example": {
+        "target": "Hay un espejo.",
+        "native": "Há um espelho."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "ventana",
+      "native": "janela",
+      "example": {
+        "target": "Cierra la ventana.",
+        "native": "Feche a janela."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "reloj",
+      "native": "relógio",
+      "example": {
+        "target": "El reloj no anda.",
+        "native": "O relógio não anda."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "pared",
+      "native": "parede",
+      "example": {
+        "target": "Una pared blanca.",
+        "native": "Uma parede branca."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "techo",
+      "native": "teto",
+      "example": {
+        "target": "El techo es alto.",
+        "native": "O teto é alto."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "alfombra",
+      "native": "tapete",
+      "example": {
+        "target": "Una alfombra roja.",
+        "native": "Um tapete vermelho."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "morado",
+      "native": "roxo",
+      "example": {
+        "target": "Es morado.",
+        "native": "É roxo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "sótano",
+      "native": "porão",
+      "example": {
+        "target": "Está en el sótano.",
+        "native": "Está no porão."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "escritorio",
+      "native": "escrivaninha",
+      "example": {
+        "target": "Un escritorio viejo.",
+        "native": "Uma escrivaninha velha."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "cena",
+      "native": "jantar",
+      "example": {
+        "target": "La cena está lista.",
+        "native": "O jantar está pronto."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "basura",
+      "native": "lixo",
+      "example": {
+        "target": "Saca la basura.",
+        "native": "Leve o lixo para fora."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hay-estar",
+      "title": "Hay ou está",
+      "explanation": [
+        "Hay apresenta o que existe. Está diz onde fica algo já conhecido."
+      ],
+      "table": {
+        "head": [
+          "Uso",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "hay + un/número",
+            "Hay un banco."
+          ],
+          [
+            "está + el/la",
+            "El banco está aquí."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "¿Hay wifi?",
+          "native": "Tem wi-fi?"
+        },
+        {
+          "target": "El wifi está apagado.",
+          "native": "O wi-fi está desligado."
+        }
+      ],
+      "watchOut": "Não se diz “hay el”."
+    },
+    {
+      "id": "posicion",
+      "title": "Preposições de lugar",
+      "explanation": [
+        "Quase todas pedem de antes do nome."
+      ],
+      "table": {
+        "head": [
+          "Espanhol",
+          "Português"
+        ],
+        "rows": [
+          [
+            "encima de",
+            "em cima de"
+          ],
+          [
+            "debajo de",
+            "debaixo de"
+          ],
+          [
+            "delante de",
+            "na frente de"
+          ],
+          [
+            "detrás de",
+            "atrás de"
+          ],
+          [
+            "al lado de",
+            "ao lado de"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Debajo del libro.",
+          "native": "Debaixo do livro."
+        },
+        {
+          "target": "Entre tú y yo.",
+          "native": "Entre você e eu."
+        }
+      ]
+    },
+    {
+      "id": "contracciones",
+      "title": "Del e al",
+      "explanation": [
+        "Só existem essas duas contrações."
+      ],
+      "table": {
+        "head": [
+          "Junta",
+          "Fica"
+        ],
+        "rows": [
+          [
+            "de + el",
+            "del"
+          ],
+          [
+            "a + el",
+            "al"
+          ],
+          [
+            "de + la",
+            "de la"
+          ],
+          [
+            "en + el",
+            "en el"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "El color del coche.",
+          "native": "A cor do carro."
+        },
+        {
+          "target": "Vamos al cine.",
+          "native": "Vamos ao cinema."
+        }
+      ],
+      "watchOut": "Com él (ele), não há contração: de él."
+    },
+    {
+      "id": "colores",
+      "title": "Cores e concordância",
+      "explanation": [
+        "As terminadas em o mudam no feminino."
+      ],
+      "table": {
+        "head": [
+          "Masculino",
+          "Feminino"
+        ],
+        "rows": [
+          [
+            "rojo",
+            "roja"
+          ],
+          [
+            "blanco",
+            "blanca"
+          ],
+          [
+            "verde",
+            "verde"
+          ],
+          [
+            "azul",
+            "azul"
+          ],
+          [
+            "gris",
+            "gris"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Flores rojas.",
+          "native": "Flores vermelhas."
+        },
+        {
+          "target": "Ojos azules.",
+          "native": "Olhos azuis."
+        }
+      ],
+      "watchOut": "O plural de azul é azules."
+    }
+  ],
+  "dialogue": {
+    "title": "Visita guiada",
+    "setting": "Nuria mostra o apartamento a Teo, que quer alugar.",
+    "lines": [
+      {
+        "who": "Nuria",
+        "text": "Aquí está el salón.",
+        "native": "Aqui está a sala."
+      },
+      {
+        "who": "Teo",
+        "text": "¿Y el dormitorio?",
+        "native": "E o quarto?"
+      },
+      {
+        "who": "Nuria",
+        "text": "El dormitorio es el salón.",
+        "native": "O quarto é a sala."
+      },
+      {
+        "who": "Teo",
+        "text": "Ah. ¿Hay cocina?",
+        "native": "Ah. Tem cozinha?"
+      },
+      {
+        "who": "Nuria",
+        "text": "Hay una, detrás de la cortina.",
+        "native": "Há uma, atrás da cortina."
+      },
+      {
+        "who": "Teo",
+        "text": "¿Y el baño está dentro del piso?",
+        "native": "E o banheiro fica dentro do apartamento?"
+      },
+      {
+        "who": "Nuria",
+        "text": "Casi siempre.",
+        "native": "Quase sempre."
+      },
+      {
+        "who": "Teo",
+        "text": "Me gusta la ventana.",
+        "native": "Gosto da janela."
+      },
+      {
+        "who": "Nuria",
+        "text": "Es un cuadro.",
+        "native": "É um quadro."
+      },
+      {
+        "who": "Teo",
+        "text": "Pues es un cuadro muy bonito.",
+        "native": "Pois é um quadro muito bonito."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-a1-u3-l1",
+      "kind": "lesson",
+      "title": "¿Qué hay en la casa?",
+      "goal": "Dizer o que há em cada cômodo",
+      "icon": "house",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "En el salón ___ dos ventanas.",
+          "native": "Na sala há duas janelas.",
+          "options": [
+            "hay",
+            "están",
+            "han"
+          ],
+          "accepted": [
+            "hay"
+          ],
+          "traps": [
+            {
+              "match": "están",
+              "note": "Para apresentar o que existe, hay."
+            },
+            {
+              "match": "han",
+              "note": "Han não indica existência."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay un sofá.",
+              "native": "Há um sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "cocina",
+              "b": "cozinha"
+            },
+            {
+              "a": "salón",
+              "b": "sala de estar"
+            },
+            {
+              "a": "dormitorio",
+              "b": "quarto de dormir"
+            },
+            {
+              "a": "baño",
+              "b": "banheiro"
+            },
+            {
+              "a": "jardín",
+              "b": "jardim"
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay dos baños.",
+              "native": "Há dois banheiros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como se diz “Tem um gato na cozinha”?",
+          "answer": "Hay un gato en la cocina.",
+          "wrong": [
+            {
+              "text": "Tiene un gato en la cocina.",
+              "note": "Para existência, hay."
+            },
+            {
+              "text": "Hay el gato en la cocina.",
+              "note": "Depois de hay, un, não el."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "No hay leche.",
+              "native": "Não tem leite."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Há duas camas no quarto.",
+          "tokens": [
+            "Hay",
+            "dos",
+            "camas",
+            "en",
+            "el",
+            "dormitorio",
+            "tiene",
+            "está",
+            "no"
+          ],
+          "accepted": [
+            "Hay dos camas en el dormitorio"
+          ],
+          "traps": [
+            {
+              "match": "Tiene dos camas en el dormitorio",
+              "note": "“Há” é hay."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay un sofá.",
+              "native": "Há um sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "En mi casa hay tres habitaciones, dos baños y una sola persona que limpia. Soy yo.",
+          "question": "Quantas pessoas limpam a casa?",
+          "answer": "Uma",
+          "wrong": [
+            {
+              "text": "Três",
+              "note": "Três são os quartos."
+            },
+            {
+              "text": "Duas",
+              "note": "Dois são os banheiros."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay dos baños.",
+              "native": "Há dois banheiros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Não há café.",
+          "accepted": [
+            "No hay café"
+          ],
+          "traps": [
+            {
+              "match": "No tiene café hay",
+              "note": "Basta no hay."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "No hay leche.",
+              "native": "Não tem leite."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "En el jardín hay un árbol enorme.",
+          "native": "No jardim há uma árvore enorme.",
+          "accepted": [
+            "En el jardín hay un árbol enorme."
+          ],
+          "traps": [
+            {
+              "match": "En el jardín ay un árbol enorme",
+              "note": "Escreve-se hay, com h."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay un sofá.",
+              "native": "Há um sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Hay muchas libros en el salón.",
+          "native": "Há muitos livros na sala.",
+          "accepted": [
+            "Hay muchos libros en el salón"
+          ],
+          "traps": [
+            {
+              "match": "Hay mucho libros en el salón",
+              "note": "Concorda: muchos."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay dos baños.",
+              "native": "Há dois banheiros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um interessado pergunta sobre o apartamento.",
+          "lines": [
+            {
+              "who": "Cliente",
+              "text": "¿Hay ascensor?"
+            }
+          ],
+          "answer": "No, pero hay una escalera muy bonita.",
+          "wrong": [
+            {
+              "text": "No, pero tiene una escalera mucho bonita.",
+              "note": "Hay para existência, e muy antes de adjetivo."
+            },
+            {
+              "text": "No, pero es una escalera.",
+              "note": "A pergunta pede hay."
+            }
+          ],
+          "followUp": {
+            "who": "Cliente",
+            "text": "¿Y es un sexto piso?"
+          },
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "No hay leche.",
+              "native": "Não tem leite."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Se alquila",
+          "text": "Piso pequeño con mucha luz. Hay cocina, baño y un salón que también es dormitorio, comedor y oficina.",
+          "question": "O que mais a sala é?",
+          "answer": "Quarto, sala de jantar e escritório",
+          "wrong": [
+            {
+              "text": "Cozinha e banheiro",
+              "note": "Esses são separados."
+            },
+            {
+              "text": "Garagem",
+              "note": "Não há garagem."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay un sofá.",
+              "native": "Há um sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "En mi cuarto hay una ventana grande.",
+          "native": "No meu quarto há uma janela grande.",
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay dos baños.",
+              "native": "Há dois banheiros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "No hay nadie en casa.",
+          "accepted": [
+            "Não {há|tem} ninguém em casa"
+          ],
+          "traps": [
+            {
+              "match": "Não há nada em casa",
+              "note": "Nadie é “ninguém”."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "No hay leche.",
+              "native": "Não tem leite."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u3-l2",
+      "kind": "lesson",
+      "title": "¿Dónde está?",
+      "goal": "Localizar coisas e pessoas",
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Las llaves ___ en la mesa.",
+          "native": "As chaves estão na mesa.",
+          "options": [
+            "están",
+            "son",
+            "está"
+          ],
+          "accepted": [
+            "están"
+          ],
+          "traps": [
+            {
+              "match": "son",
+              "note": "Lugar usa estar."
+            },
+            {
+              "match": "está",
+              "note": "Las llaves é plural."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "El gato está en la cama.",
+              "native": "O gato está na cama."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "debajo de",
+              "b": "debaixo de"
+            },
+            {
+              "a": "encima de",
+              "b": "em cima de"
+            },
+            {
+              "a": "delante de",
+              "b": "na frente de"
+            },
+            {
+              "a": "detrás de",
+              "b": "atrás de"
+            },
+            {
+              "a": "al lado de",
+              "b": "ao lado de"
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Está debajo de la mesa.",
+              "native": "Está debaixo da mesa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "O gato não está em cima da cama, mas sob ela. Ele está:",
+          "answer": "debajo de la cama",
+          "wrong": [
+            {
+              "text": "encima de la cama",
+              "note": "Encima é em cima."
+            },
+            {
+              "text": "delante de la cama",
+              "note": "Delante é na frente."
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Al lado de la puerta.",
+              "native": "Ao lado da porta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O cachorro está atrás do sofá.",
+          "tokens": [
+            "El",
+            "perro",
+            "está",
+            "detrás",
+            "del",
+            "sofá",
+            "es",
+            "de",
+            "atrás"
+          ],
+          "accepted": [
+            "El perro está detrás del sofá"
+          ],
+          "traps": [
+            {
+              "match": "El perro es detrás del sofá",
+              "note": "Localização usa estar."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "Las llaves están aquí.",
+              "native": "As chaves estão aqui."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mis gafas no están encima de la mesa ni debajo de la cama. Están en mi cabeza. Otra vez.",
+          "question": "Onde estão os óculos?",
+          "answer": "Na cabeça de quem fala",
+          "wrong": [
+            {
+              "text": "Debaixo da cama",
+              "note": "No están debajo de la cama."
+            },
+            {
+              "text": "Em cima da mesa",
+              "note": "Tampouco."
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Detrás del sofá.",
+              "native": "Atrás do sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Estou na cozinha.",
+          "accepted": [
+            "{Yo |}estoy en la cocina"
+          ],
+          "traps": [
+            {
+              "match": "Soy en la cocina",
+              "note": "Lugar: estar."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "Estoy en casa.",
+              "native": "Estou em casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "El banco está al lado del cine.",
+          "native": "O banco fica ao lado do cinema.",
+          "accepted": [
+            "El banco está al lado del cine."
+          ],
+          "traps": [
+            {
+              "match": "El banco está a lado del cine",
+              "note": "A expressão é al lado de."
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Está debajo de la mesa.",
+              "native": "Está debaixo da mesa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "El gato es debajo de la silla.",
+          "native": "O gato está debaixo da cadeira.",
+          "accepted": [
+            "El gato está debajo de la silla"
+          ],
+          "traps": [
+            {
+              "match": "El gato está abajo la silla",
+              "note": "A locução é debajo de."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "El gato está en la cama.",
+              "native": "O gato está na cama."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Seu irmão não acha o controle remoto.",
+          "lines": [
+            {
+              "who": "Hermano",
+              "text": "¿Dónde está el mando?"
+            }
+          ],
+          "answer": "Está entre los cojines del sofá.",
+          "wrong": [
+            {
+              "text": "Es entre los cojines del sofá.",
+              "note": "Lugar: está."
+            },
+            {
+              "text": "Están entre los cojines del sofá.",
+              "note": "Um só controle: está."
+            }
+          ],
+          "followUp": {
+            "who": "Hermano",
+            "text": "Como siempre."
+          },
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "Las llaves están aquí.",
+              "native": "As chaves estão aqui."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Nota en la nevera",
+          "text": "La leche está detrás de los yogures. El chocolate no está. Si lo buscas detrás de la harina, tampoco.",
+          "question": "Onde está o leite?",
+          "answer": "Atrás dos iogurtes",
+          "wrong": [
+            {
+              "text": "Atrás da farinha",
+              "note": "Ali se procura o chocolate, em vão."
+            },
+            {
+              "text": "Não há leite",
+              "note": "Há, atrás dos iogurtes."
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Al lado de la puerta.",
+              "native": "Ao lado da porta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "¿Estás en casa o en la oficina?",
+          "native": "Você está em casa ou no escritório?",
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "Estoy en casa.",
+              "native": "Estou em casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "El coche está delante de la puerta.",
+          "accepted": [
+            "O carro está {na frente|em frente|diante} {da|à} porta"
+          ],
+          "traps": [
+            {
+              "match": "O coche está atrás da porta",
+              "note": "Delante é “na frente”."
+            }
+          ],
+          "why": {
+            "rule": "Posição: en (em, sobre), encima de, debajo de, al lado de, delante de, detrás de, entre.",
+            "example": {
+              "target": "Detrás del sofá.",
+              "native": "Atrás do sofá."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u3-l3",
+      "kind": "lesson",
+      "title": "Del, al y compañía",
+      "goal": "Usar contrações e artigos",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "La habitación ___ niño es azul.",
+          "native": "O quarto do menino é azul.",
+          "options": [
+            "del",
+            "de el",
+            "do"
+          ],
+          "accepted": [
+            "del"
+          ],
+          "traps": [
+            {
+              "match": "de el",
+              "note": "De + el sempre se contrai: del."
+            },
+            {
+              "match": "do",
+              "note": "Do é português."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "La casa del médico.",
+              "native": "A casa do médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "del",
+              "b": "do"
+            },
+            {
+              "a": "de la",
+              "b": "da"
+            },
+            {
+              "a": "al",
+              "b": "ao"
+            },
+            {
+              "a": "a la",
+              "b": "à"
+            },
+            {
+              "a": "en el",
+              "b": "no"
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "Voy al baño.",
+              "native": "Vou ao banheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Complete: “Vamos ___ jardín.”",
+          "answer": "al",
+          "wrong": [
+            {
+              "text": "a el",
+              "note": "A + el = al."
+            },
+            {
+              "text": "ao",
+              "note": "Ao é português."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "Está en la cocina.",
+              "native": "Está na cozinha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Há um espelho no banheiro.",
+          "tokens": [
+            "Hay",
+            "un",
+            "espejo",
+            "en",
+            "el",
+            "baño",
+            "al",
+            "lo",
+            "no"
+          ],
+          "accepted": [
+            "Hay un espejo en el baño"
+          ],
+          "traps": [
+            {
+              "match": "Hay el espejo en el baño",
+              "note": "Depois de hay, un."
+            }
+          ],
+          "why": {
+            "rule": "Un e una apresentam algo novo; el e la retomam algo conhecido. Depois de hay, não use el nem la.",
+            "example": {
+              "target": "Hay una silla.",
+              "native": "Há uma cadeira."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Hay un problema en la cocina. El problema se llama Toby, tiene cuatro patas y está encima de la mesa.",
+          "question": "Quem é Toby?",
+          "answer": "Um animal que subiu na mesa",
+          "wrong": [
+            {
+              "text": "Um cozinheiro",
+              "note": "Tiene cuatro patas."
+            },
+            {
+              "text": "Uma mesa",
+              "note": "Ele está em cima dela."
+            }
+          ],
+          "why": {
+            "rule": "Un e una apresentam algo novo; el e la retomam algo conhecido. Depois de hay, não use el nem la.",
+            "example": {
+              "target": "La silla es vieja.",
+              "native": "A cadeira é velha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "A chave do carro está aqui.",
+          "accepted": [
+            "La llave del coche está aquí"
+          ],
+          "traps": [
+            {
+              "match": "La llave de el coche está aquí",
+              "note": "Contração obrigatória: del."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "La casa del médico.",
+              "native": "A casa do médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "El perro del vecino va al parque.",
+          "native": "O cachorro do vizinho vai ao parque.",
+          "accepted": [
+            "El perro del vecino va al parque."
+          ],
+          "traps": [
+            {
+              "match": "El perro de el vecino va a el parque",
+              "note": "Del e al."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "Voy al baño.",
+              "native": "Vou ao banheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "El baño está a el fondo.",
+          "native": "O banheiro fica no fundo.",
+          "accepted": [
+            "El baño está al fondo"
+          ],
+          "traps": [
+            {
+              "match": "El baño está ao fondo",
+              "note": "Em espanhol, al."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "Está en la cocina.",
+              "native": "Está na cozinha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um visitante procura o banheiro.",
+          "lines": [
+            {
+              "who": "Visita",
+              "text": "Perdona, ¿el baño?"
+            }
+          ],
+          "answer": "Al fondo, a la derecha, como siempre.",
+          "wrong": [
+            {
+              "text": "A el fondo, a la derecha, como siempre.",
+              "note": "A + el = al."
+            },
+            {
+              "text": "Hay el baño al fondo.",
+              "note": "Não se usa hay com el."
+            }
+          ],
+          "followUp": {
+            "who": "Visita",
+            "text": "Gracias."
+          },
+          "why": {
+            "rule": "Un e una apresentam algo novo; el e la retomam algo conhecido. Depois de hay, não use el nem la.",
+            "example": {
+              "target": "Hay unos libros.",
+              "native": "Há uns livros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "El museo de casa",
+          "text": "En el pasillo está la foto del abuelo, al lado del reloj del bisabuelo, que marca las tres desde 1980.",
+          "question": "O que há com o relógio?",
+          "answer": "Está parado nas três há muito tempo",
+          "wrong": [
+            {
+              "text": "Toca três vezes",
+              "note": "Marca las tres desde 1980."
+            },
+            {
+              "text": "Fica no quarto",
+              "note": "Está no corredor."
+            }
+          ],
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "La casa del médico.",
+              "native": "A casa do médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "El garaje está al lado del jardín.",
+          "native": "A garagem fica ao lado do jardim.",
+          "why": {
+            "rule": "Só há duas contrações: de + el = del, a + el = al. “En el” e “en la” não se juntam.",
+            "example": {
+              "target": "Voy al baño.",
+              "native": "Vou ao banheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Hay unos zapatos en la entrada.",
+          "accepted": [
+            "{Há|Tem} {uns|alguns} sapatos na entrada"
+          ],
+          "traps": [
+            {
+              "match": "Há uns sapos na entrada",
+              "note": "Zapatos são “sapatos”."
+            }
+          ],
+          "why": {
+            "rule": "Un e una apresentam algo novo; el e la retomam algo conhecido. Depois de hay, não use el nem la.",
+            "example": {
+              "target": "Hay una silla.",
+              "native": "Há uma cadeira."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u3-l4",
+      "kind": "lesson",
+      "title": "De colores",
+      "goal": "Dizer de que cor são as coisas",
+      "icon": "sun",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "La puerta es ___.",
+          "native": "A porta é vermelha.",
+          "options": [
+            "roja",
+            "rojo",
+            "vermelha"
+          ],
+          "accepted": [
+            "roja"
+          ],
+          "traps": [
+            {
+              "match": "rojo",
+              "note": "Puerta é feminino."
+            },
+            {
+              "match": "vermelha",
+              "note": "Vermelha é português."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Las paredes son blancas.",
+              "native": "As paredes são brancas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "rojo",
+              "b": "vermelho"
+            },
+            {
+              "a": "amarillo",
+              "b": "amarelo"
+            },
+            {
+              "a": "negro",
+              "b": "preto"
+            },
+            {
+              "a": "gris",
+              "b": "cinza"
+            },
+            {
+              "a": "morado",
+              "b": "roxo"
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Un sofá verde.",
+              "native": "Um sofá verde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual frase está certa?",
+          "answer": "Las sillas son verdes.",
+          "wrong": [
+            {
+              "text": "Las sillas son verde.",
+              "note": "Plural: verdes."
+            },
+            {
+              "text": "Las sillas es verdes.",
+              "note": "Plural: son."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "La puerta es roja.",
+              "native": "A porta é vermelha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O sofá é cinza.",
+          "tokens": [
+            "El",
+            "sofá",
+            "es",
+            "gris",
+            "está",
+            "grisa",
+            "la"
+          ],
+          "accepted": [
+            "El sofá es gris"
+          ],
+          "traps": [
+            {
+              "match": "La sofá es gris",
+              "note": "Sofá é masculino."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Las paredes son blancas.",
+              "native": "As paredes são brancas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Quiero las paredes blancas, dije. Mi hijo de tres años pintó una de morado. Ahora tenemos arte.",
+          "question": "De que cor uma parede ficou?",
+          "answer": "Roxa",
+          "wrong": [
+            {
+              "text": "Branca",
+              "note": "Era o desejo."
+            },
+            {
+              "text": "Marrom",
+              "note": "Morado é roxo, não marrom."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Un sofá verde.",
+              "native": "Um sofá verde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "As cortinas são amarelas.",
+          "accepted": [
+            "Las cortinas son amarillas"
+          ],
+          "traps": [
+            {
+              "match": "Las cortinas son amarillos",
+              "note": "Feminino: amarillas."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "La puerta es roja.",
+              "native": "A porta é vermelha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tengo una mesa negra y dos sillas azules.",
+          "native": "Tenho uma mesa preta e duas cadeiras azuis.",
+          "accepted": [
+            "Tengo una mesa negra y dos sillas azules."
+          ],
+          "traps": [
+            {
+              "match": "Tengo una mesa negra y dos sillas azuis",
+              "note": "Plural de azul: azules."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Las paredes son blancas.",
+              "native": "As paredes são brancas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "La nevera es blanco.",
+          "native": "A geladeira é branca.",
+          "accepted": [
+            "La nevera es blanca"
+          ],
+          "traps": [
+            {
+              "match": "El nevera es blanco",
+              "note": "Nevera é feminino."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Un sofá verde.",
+              "native": "Um sofá verde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na loja, o vendedor pergunta a cor.",
+          "lines": [
+            {
+              "who": "Vendedor",
+              "text": "¿De qué color quiere la alfombra?"
+            }
+          ],
+          "answer": "La quiero azul, por favor.",
+          "wrong": [
+            {
+              "text": "La quiero azula, por favor.",
+              "note": "Azul não muda no feminino."
+            },
+            {
+              "text": "Lo quiero azul, por favor.",
+              "note": "Alfombra é feminino: la."
+            }
+          ],
+          "followUp": {
+            "who": "Vendedor",
+            "text": "Azul, como el cielo."
+          },
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "La puerta es roja.",
+              "native": "A porta é vermelha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Descripción",
+          "text": "Mi casa es la amarilla. No la amarilla grande: la amarilla pequeña, con la puerta verde y el vecino que siempre mira.",
+          "question": "Como é a casa?",
+          "answer": "Amarela, pequena, de porta verde",
+          "wrong": [
+            {
+              "text": "Amarela e grande",
+              "note": "No la amarilla grande."
+            },
+            {
+              "text": "Verde de porta amarela",
+              "note": "É o contrário."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Las paredes son blancas.",
+              "native": "As paredes são brancas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Mi dormitorio es azul y muy tranquilo.",
+          "native": "Meu quarto é azul e muito tranquilo.",
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "Un sofá verde.",
+              "native": "Um sofá verde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "El techo es blanco.",
+          "accepted": [
+            "O teto é branco"
+          ],
+          "traps": [
+            {
+              "match": "O tecido é branco",
+              "note": "Techo é “teto”."
+            }
+          ],
+          "why": {
+            "rule": "As cores concordam: rojo, roja; blanco, blanca. Azul, verde e gris não mudam no feminino.",
+            "example": {
+              "target": "La puerta es roja.",
+              "native": "A porta é vermelha."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u3-l5",
+      "kind": "lesson",
+      "title": "Cuartos y sótanos",
+      "goal": "Evitar os falsos amigos da casa",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Trabajo en el ___ de mi habitación. (escrivaninha)",
+          "native": "Trabalho na escrivaninha do meu quarto.",
+          "options": [
+            "escritorio",
+            "oficina",
+            "escribanía"
+          ],
+          "accepted": [
+            "escritorio"
+          ],
+          "traps": [
+            {
+              "match": "oficina",
+              "note": "Oficina é o local de trabalho, a empresa."
+            },
+            {
+              "match": "escribanía",
+              "note": "Para a mesa, diz-se escritorio."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "El vino está en el sótano.",
+              "native": "O vinho está no porão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "sótano",
+              "b": "porão"
+            },
+            {
+              "a": "escritorio",
+              "b": "escrivaninha"
+            },
+            {
+              "a": "cena",
+              "b": "jantar"
+            },
+            {
+              "a": "sitio",
+              "b": "lugar"
+            },
+            {
+              "a": "cuarto",
+              "b": "quarto"
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "Hay un escritorio.",
+              "native": "Há uma escrivaninha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“No hay sitio en el coche” quer dizer:",
+          "answer": "Não há lugar no carro",
+          "wrong": [
+            {
+              "text": "Não há fazenda no carro",
+              "note": "Sitio é “lugar”."
+            },
+            {
+              "text": "O carro não tem site",
+              "note": "Aqui é espaço físico."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "El vino está en el sótano.",
+              "native": "O vinho está no porão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O vinho está no porão.",
+          "tokens": [
+            "El",
+            "vino",
+            "está",
+            "en",
+            "el",
+            "sótano",
+            "porón",
+            "al",
+            "la"
+          ],
+          "accepted": [
+            "El vino está en el sótano"
+          ],
+          "traps": [
+            {
+              "match": "El vino está en el porón",
+              "note": "“Porão” é sótano."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "Hay un escritorio.",
+              "native": "Há uma escrivaninha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "La cena está en la mesa. Mi padre pregunta qué escena. Mi madre no está para bromas.",
+          "question": "O que está na mesa?",
+          "answer": "O jantar",
+          "wrong": [
+            {
+              "text": "Uma cena de teatro",
+              "note": "Cena é jantar. O pai brinca."
+            },
+            {
+              "text": "Nada",
+              "note": "A mãe serviu."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "No hay sitio.",
+              "native": "Não há lugar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Há um escritório em casa. (um cômodo para trabalhar)",
+          "accepted": [
+            "Hay {un despacho|un estudio|una oficina} en casa"
+          ],
+          "traps": [
+            {
+              "match": "Hay un escritorio en casa",
+              "note": "Escritorio é o móvel. O cômodo é despacho."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "El vino está en el sótano.",
+              "native": "O vinho está no porão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "La basura está debajo del fregadero.",
+          "native": "O lixo está debaixo da pia.",
+          "accepted": [
+            "La basura está debajo del fregadero."
+          ],
+          "traps": [
+            {
+              "match": "La vasura está debajo del fregadero",
+              "note": "Basura, com b."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "Hay un escritorio.",
+              "native": "Há uma escrivaninha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "La escoba está en el porón.",
+          "native": "A vassoura está no porão.",
+          "accepted": [
+            "La escoba está en el sótano"
+          ],
+          "traps": [
+            {
+              "match": "La escoba está en el sótanos",
+              "note": "Singular: el sótano."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "No hay sitio.",
+              "native": "Não há lugar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "A vizinha convida para jantar.",
+          "lines": [
+            {
+              "who": "Vecina",
+              "text": "¿Vienes a la cena el viernes?"
+            }
+          ],
+          "answer": "Sí, claro. ¿Llevo el postre?",
+          "wrong": [
+            {
+              "text": "Sí, claro. ¿Qué escena es?",
+              "note": "Cena é jantar."
+            },
+            {
+              "text": "Sí, claro. ¿Llevo la sobremesa?",
+              "note": "Sobremesa é a conversa após comer. O doce é postre."
+            }
+          ],
+          "followUp": {
+            "who": "Vecina",
+            "text": "Dos, mejor."
+          },
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "El vino está en el sótano.",
+              "native": "O vinho está no porão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "La sobremesa",
+          "text": "En mi casa la comida dura media hora y la sobremesa, tres. Nadie come nada en la sobremesa: solo se habla.",
+          "question": "O que é a sobremesa?",
+          "answer": "A conversa depois de comer",
+          "wrong": [
+            {
+              "text": "O doce",
+              "note": "Nadie come nada en la sobremesa."
+            },
+            {
+              "text": "A toalha de mesa",
+              "note": "Toalha é mantel."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "Hay un escritorio.",
+              "native": "Há uma escrivaninha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "El escritorio está en el cuarto pequeño.",
+          "native": "A escrivaninha está no quarto pequeno.",
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "No hay sitio.",
+              "native": "Não há lugar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Mi cuarto es un desastre.",
+          "accepted": [
+            "{O meu|Meu} quarto é {um desastre|uma bagunça}"
+          ],
+          "traps": [
+            {
+              "match": "Meu quarto é um desastrado",
+              "note": "Desastre é “desastre”."
+            }
+          ],
+          "why": {
+            "rule": "Na casa: cuarto é quarto, sótano é porão, escritorio é escrivaninha, sitio é lugar, cena é jantar.",
+            "example": {
+              "target": "El vino está en el sótano.",
+              "native": "O vinho está no porão."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u3-l6",
+      "kind": "review",
+      "title": "La mudanza",
+      "goal": "Juntar tudo no dia da mudança",
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "es-a1-u3-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "¿Dónde ___ los platos?",
+          "native": "Onde estão os pratos?",
+          "options": [
+            "están",
+            "está",
+            "son"
+          ],
+          "accepted": [
+            "están"
+          ],
+          "traps": [
+            {
+              "match": "está",
+              "note": "Platos é plural."
+            },
+            {
+              "match": "son",
+              "note": "Lugar usa estar."
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde está el baño?",
+              "native": "Onde fica o banheiro?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "¿Dónde está?",
+              "b": "Onde está?"
+            },
+            {
+              "a": "¿Qué hay?",
+              "b": "O que há?"
+            },
+            {
+              "a": "¿De qué color es?",
+              "b": "De que cor é?"
+            },
+            {
+              "a": "¿De quién es?",
+              "b": "De quem é?"
+            },
+            {
+              "a": "¿Cuántos hay?",
+              "b": "Quantos há?"
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde están mis gafas?",
+              "native": "Onde estão meus óculos?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Para perguntar onde fica o banheiro:",
+          "answer": "¿Dónde está el baño?",
+          "wrong": [
+            {
+              "text": "¿Dónde hay el baño?",
+              "note": "Com el, usa-se estar."
+            },
+            {
+              "text": "¿Dónde es el baño?",
+              "note": "Lugar: está."
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Qué hay en la caja?",
+              "native": "O que há na caixa?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Onde estão as minhas chaves?",
+          "tokens": [
+            "Dónde",
+            "están",
+            "mis",
+            "llaves",
+            "está",
+            "mi",
+            "son"
+          ],
+          "accepted": [
+            "¿Dónde están mis llaves?"
+          ],
+          "traps": [
+            {
+              "match": "¿Dónde son mis llaves?",
+              "note": "Lugar usa estar."
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde está el baño?",
+              "native": "Onde fica o banheiro?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "En la caja número uno hay libros. En la dos, más libros. En la tres está el gato, que se muda solo.",
+          "question": "Onde está o gato?",
+          "answer": "Na caixa três",
+          "wrong": [
+            {
+              "text": "Na caixa um",
+              "note": "Ali há livros."
+            },
+            {
+              "text": "Ficou na casa antiga",
+              "note": "Está en la tres."
+            }
+          ],
+          "why": {
+            "rule": "Hay quer dizer “há, tem” e não muda no plural. Usa-se com um, uma, dois, muitos.",
+            "example": {
+              "target": "Hay un sofá.",
+              "native": "Há um sofá."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Onde fica a cozinha?",
+          "accepted": [
+            "¿Dónde está la cocina"
+          ],
+          "traps": [
+            {
+              "match": "¿Onde está la cocina",
+              "note": "Em espanhol, dónde."
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde están mis gafas?",
+              "native": "Onde estão meus óculos?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Qué hay en esa caja tan grande?",
+          "native": "O que há nessa caixa tão grande?",
+          "accepted": [
+            "¿Qué hay en esa caja tan grande?"
+          ],
+          "traps": [
+            {
+              "match": "¿Qué hay en esa casa tan grande",
+              "note": "Casa é “casa”; caixa é caja."
+            }
+          ],
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Qué hay en la caja?",
+              "native": "O que há na caixa?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Hay la lámpara en el suelo.",
+          "native": "Há uma luminária no chão.",
+          "accepted": [
+            "Hay una lámpara en el suelo"
+          ],
+          "traps": [
+            {
+              "match": "Hay un lámpara en el suelo",
+              "note": "Lámpara é feminino: una."
+            }
+          ],
+          "why": {
+            "rule": "Un e una apresentam algo novo; el e la retomam algo conhecido. Depois de hay, não use el nem la.",
+            "example": {
+              "target": "La silla es vieja.",
+              "native": "A cadeira é velha."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "O carregador pergunta onde pôr o piano.",
+          "lines": [
+            {
+              "who": "Mozo",
+              "text": "¿Dónde va el piano?"
+            }
+          ],
+          "answer": "Al lado de la ventana, por favor.",
+          "wrong": [
+            {
+              "text": "A el lado de la ventana, por favor.",
+              "note": "Al, não “a el”."
+            },
+            {
+              "text": "Al lado del ventana, por favor.",
+              "note": "Ventana é feminino: de la."
+            }
+          ],
+          "followUp": {
+            "who": "Mozo",
+            "text": "Es un quinto piso, señora."
+          },
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde está el baño?",
+              "native": "Onde fica o banheiro?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Primer día",
+          "text": "La cama está en el salón, el sofá está en la escalera y la nevera todavía está en el camión. Nosotros estamos en el suelo, comiendo pizza.",
+          "question": "Onde está a geladeira?",
+          "answer": "Ainda no caminhão",
+          "wrong": [
+            {
+              "text": "Na escada",
+              "note": "Ali está o sofá."
+            },
+            {
+              "text": "Na sala",
+              "note": "Ali está a cama."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "El gato está en la cama.",
+              "native": "O gato está na cama."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "¿Dónde ponemos la mesa?",
+          "native": "Onde colocamos a mesa?",
+          "why": {
+            "rule": "Para perguntar o lugar: ¿Dónde está…? no singular e ¿Dónde están…? no plural.",
+            "example": {
+              "target": "¿Dónde están mis gafas?",
+              "native": "Onde estão meus óculos?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u3-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Todavía estamos en la casa vieja.",
+          "accepted": [
+            "{Nós |}ainda estamos na casa {velha|antiga}"
+          ],
+          "traps": [
+            {
+              "match": "Nós estamos todavia na casa velha",
+              "note": "Todavía é “ainda”."
+            }
+          ],
+          "why": {
+            "rule": "Para dizer onde algo está, estar: estoy, estás, está, estamos, estáis, están.",
+            "example": {
+              "target": "Las llaves están aquí.",
+              "native": "As chaves estão aqui."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

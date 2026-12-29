@@ -1,0 +1,834 @@
+{
+  "id": "en-b1-p5",
+  "lang": "en",
+  "level": "b1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "en-b1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pergunta num fórum",
+      "text": "If you found a wallet with $500 and no name in it, would you keep it? Top answer: “I'd leave a note in the place where I found it. If it were mine, I'd go back there first.”",
+      "question": "O que a pessoa da resposta faria?",
+      "answer": "Deixaria um bilhete no local",
+      "wrong": [
+        {
+          "text": "Ficaria com o dinheiro",
+          "note": "Ela quer ajudar o dono a achar a carteira."
+        },
+        {
+          "text": "Levaria à polícia",
+          "note": "A resposta não fala da polícia."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "If I won the lottery, I'd travel.",
+          "native": "Se eu ganhasse na loteria, viajaria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete dentro de um livro usado",
+      "text": "To whoever buys this book: I wish I could read it again for the first time. If I were you, I'd start on a rainy Sunday and turn off my phone. And don't read the last page first. I know you want to. M.",
+      "question": "O que M. sente pelo livro?",
+      "answer": "Gosta muito dele",
+      "wrong": [
+        {
+          "text": "Não gostou do final",
+          "note": "M. só pede que não se leia a última página antes da hora."
+        },
+        {
+          "text": "Nunca terminou de ler",
+          "note": "I wish I could read it again: M. já leu."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "I wish I knew the answer.",
+          "native": "Queria saber a resposta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dicas de um guia de montanha",
+      "text": "You should start before 7 a.m. You ought to carry two liters of water. If the clouds turn dark, you'd better turn around, even if you can see the top. The mountain will be there next year. Make sure you are too.",
+      "question": "O que fazer se o céu escurecer?",
+      "answer": "Voltar",
+      "wrong": [
+        {
+          "text": "Correr até o topo",
+          "note": "You'd better turn around, even if you can see the top."
+        },
+        {
+          "text": "Esperar no lugar",
+          "note": "Turn around é “dar meia-volta”."
+        }
+      ],
+      "why": {
+        "rule": "Should e ought to dão conselho. Should vem sem to, e ought pede to. Had better é mais forte, um aviso.",
+        "example": {
+          "target": "We ought to leave now.",
+          "native": "Devíamos sair agora."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Conversa por mensagem",
+      "text": "Deb: If I finish early, I'll come to the game. Ike: Great! And if you had a car, you could bring my grandma! Deb: Very funny. I'll take the bus. Tell Grandma I said hi.",
+      "question": "O que sabemos sobre Deb?",
+      "answer": "Não tem carro",
+      "wrong": [
+        {
+          "text": "Não vai ao jogo",
+          "note": "If I finish early, I'll come: ela talvez vá."
+        },
+        {
+          "text": "Vai levar a avó",
+          "note": "Sem carro, ela vai de ônibus e só manda um oi."
+        }
+      ],
+      "why": {
+        "rule": "If + presente trata de algo possível: If it rains, I'll stay. If + passado trata de algo imaginário ou pouco provável: If it snowed here, I'd faint.",
+        "example": {
+          "target": "If I see him, I'll tell him.",
+          "native": "Se eu o vir, conto a ele."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua amiga nunca consegue acordar na hora.",
+      "lines": [
+        {
+          "who": "Amiga",
+          "text": "I've been late three times this week!"
+        }
+      ],
+      "answer": "Have you tried putting the alarm on the other side of the room?",
+      "wrong": [
+        {
+          "text": "Have you tried put the alarm on the other side of the room?",
+          "note": "Depois de have you tried, o verbo leva -ing."
+        },
+        {
+          "text": "You ought putting the alarm on the other side of the room.",
+          "note": "Ought pede to + verbo."
+        }
+      ],
+      "why": {
+        "rule": "Advice não se conta: some advice, a piece of advice. O verbo é advise. Para sugerir, why don't you…? ou have you tried + -ing?",
+        "example": {
+          "target": "Can you give me some advice?",
+          "native": "Você pode me dar um conselho?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O vizinho convida você para uma festa, mas você vai trabalhar.",
+      "lines": [
+        {
+          "who": "Vizinho",
+          "text": "It starts at eight. Are you coming?"
+        }
+      ],
+      "answer": "I wish I could, but I'm working tonight.",
+      "wrong": [
+        {
+          "text": "I wish I can, but I'm working tonight.",
+          "note": "Depois de I wish, can vira could."
+        },
+        {
+          "text": "I hope I could, but I'm working tonight.",
+          "note": "Você sabe que não pode ir. Para o que não é real, wish."
+        }
+      ],
+      "why": {
+        "rule": "Para habilidade, I wish I could. Para reclamar de algo que os outros fazem, I wish + pessoa + would.",
+        "example": {
+          "target": "I wish they'd stop shouting.",
+          "native": "Queria que eles parassem de gritar."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Would you still love me if I were a worm?",
+      "accepted": [
+        "{Você |}ainda me amaria se {eu |}fosse {uma minhoca|um verme}",
+        "{Você |}continuaria me amando se {eu |}fosse {uma minhoca|um verme}"
+      ],
+      "traps": [
+        {
+          "match": "{Você |}ainda me {ama|amava} quando {eu |}era {uma minhoca|um verme}",
+          "note": "Would love é “amaria”."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "She'd be happier if she slept more.",
+          "native": "Ela seria mais feliz se dormisse mais."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "You shouldn't have to do everything alone.",
+      "accepted": [
+        "{Você |}não deveria ter {que|de} fazer tudo {sozinho|sozinha}",
+        "{Você |}não devia ter {que|de} fazer tudo {sozinho|sozinha}"
+      ],
+      "traps": [
+        {
+          "match": "{Você |}não {deveria|devia} fazer {nada|tudo} {sozinho|sozinha}",
+          "note": "Have to acrescenta “ter que”: não deveria ter que fazer."
+        }
+      ],
+      "why": {
+        "rule": "Should e ought to dão conselho. Should vem sem to, e ought pede to. Had better é mais forte, um aviso.",
+        "example": {
+          "target": "You'd better hurry.",
+          "native": "É melhor você correr."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "If the baby's a girl, we'll call her Rose. If it's a boy, we'll call him Jack. If it were up to my husband, both would be called Elvis.",
+      "question": "Que nome o marido prefere?",
+      "answer": "Elvis",
+      "wrong": [
+        {
+          "text": "Jack",
+          "note": "Jack é o combinado, se for menino."
+        },
+        {
+          "text": "Rose",
+          "note": "Rose é o combinado, se for menina."
+        }
+      ],
+      "why": {
+        "rule": "If + presente trata de algo possível: If it rains, I'll stay. If + passado trata de algo imaginário ou pouco provável: If it snowed here, I'd faint.",
+        "example": {
+          "target": "If I saw a ghost, I'd run.",
+          "native": "Se eu visse um fantasma, correria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I wish I'd kept… no, I shouldn't complain. The small house is fine. But I do wish it had a garden. The dog looks at me every morning, and I look at the dog.",
+      "question": "O que falta na casa?",
+      "answer": "Um jardim",
+      "wrong": [
+        {
+          "text": "Um cachorro",
+          "note": "O cachorro existe e quer sair."
+        },
+        {
+          "text": "Uma janela",
+          "note": "Janela não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "She wishes she were taller.",
+          "native": "Ela queria ser mais alta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My advice? Never argue with a hungry person. My husband and I have been happy for forty years, and the secret is sandwiches.",
+      "question": "Qual é o conselho?",
+      "answer": "Comer antes de discutir",
+      "wrong": [
+        {
+          "text": "Nunca se casar",
+          "note": "Ela é feliz no casamento há quarenta anos."
+        },
+        {
+          "text": "Discutir na hora do almoço",
+          "note": "É o contrário: não discuta com quem tem fome."
+        }
+      ],
+      "why": {
+        "rule": "Advice não se conta: some advice, a piece of advice. O verbo é advise. Para sugerir, why don't you…? ou have you tried + -ing?",
+        "example": {
+          "target": "That's good advice.",
+          "native": "É um bom conselho."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Where would you live if you could choose?",
+      "native": "Onde você moraria se pudesse escolher?",
+      "accepted": [
+        "Where would you live if you could choose?"
+      ],
+      "traps": [
+        {
+          "match": "Where would you leave if you could choose",
+          "note": "Leave é “partir”. “Morar” é live."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "What would you do if it rained?",
+          "native": "O que você faria se chovesse?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We'd better ask someone for directions.",
+      "native": "É melhor pedirmos informações a alguém.",
+      "accepted": [
+        "We'd better ask someone for directions."
+      ],
+      "traps": [
+        {
+          "match": "We better ask someone for direction",
+          "note": "O áudio diz we'd better e directions, no plural."
+        }
+      ],
+      "why": {
+        "rule": "Should e ought to dão conselho. Should vem sem to, e ought pede to. Had better é mais forte, um aviso.",
+        "example": {
+          "target": "You should apologize.",
+          "native": "Você deveria se desculpar."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "She wishes she had more friends at school.",
+      "native": "Ela queria ter mais amigos na escola.",
+      "accepted": [
+        "She wishes she had more friends at school."
+      ],
+      "traps": [
+        {
+          "match": "She wishes she have more friends at school",
+          "note": "Depois de wish, o passado: had."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "I wish it weren't raining.",
+          "native": "Queria que não estivesse chovendo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "How would you feel if someone ___ that about you?",
+      "native": "Como você se sentiria se alguém dissesse isso de você?",
+      "options": [
+        "said",
+        "says",
+        "would say"
+      ],
+      "accepted": [
+        "said"
+      ],
+      "traps": [
+        {
+          "match": "says",
+          "note": "A situação é imaginária: said."
+        },
+        {
+          "match": "would say",
+          "note": "Would não entra na parte do if."
+        }
+      ],
+      "why": {
+        "rule": "Nesse tipo de frase, be vira were para todas as pessoas: If I were rich. Na fala, was também aparece com I, he e she.",
+        "example": {
+          "target": "If she were here, she'd laugh.",
+          "native": "Se ela estivesse aqui, riria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My son wishes he ___ glasses.",
+      "native": "Meu filho queria não usar óculos.",
+      "options": [
+        "didn't wear",
+        "doesn't wear",
+        "wouldn't wears"
+      ],
+      "accepted": [
+        "didn't wear"
+      ],
+      "traps": [
+        {
+          "match": "doesn't wear",
+          "note": "Depois de wish, o verbo dá um passo atrás: didn't wear."
+        },
+        {
+          "match": "wouldn't wears",
+          "note": "Depois de wouldn't, wear. E, sobre si mesmo, wish pede didn't."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "I wish I knew the answer.",
+          "native": "Queria saber a resposta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "You ought ___ more vegetables.",
+      "native": "Você deveria comer mais verduras.",
+      "options": [
+        "to eat",
+        "eat",
+        "eating"
+      ],
+      "accepted": [
+        "to eat"
+      ],
+      "traps": [
+        {
+          "match": "eat",
+          "note": "Ought pede to."
+        },
+        {
+          "match": "eating",
+          "note": "Ought pede to + verbo."
+        }
+      ],
+      "why": {
+        "rule": "Should e ought to dão conselho. Should vem sem to, e ought pede to. Had better é mais forte, um aviso.",
+        "example": {
+          "target": "We ought to leave now.",
+          "native": "Devíamos sair agora."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I'd go to the gym more often if it ___ closer.",
+      "native": "Eu iria mais à academia se fosse mais perto.",
+      "options": [
+        "were",
+        "would be",
+        "will be"
+      ],
+      "accepted": [
+        "were"
+      ],
+      "traps": [
+        {
+          "match": "would be",
+          "note": "Would não entra na parte do if."
+        },
+        {
+          "match": "will be",
+          "note": "Will não entra na parte do if, e a situação é imaginária: were."
+        }
+      ],
+      "why": {
+        "rule": "Would não entra na parte do if: If I had money, nunca If I would have money.",
+        "example": {
+          "target": "I'd call her if I knew her number.",
+          "native": "Eu ligaria para ela se soubesse o número."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“If she loved him, she'd marry him.” O que a frase sugere?",
+      "answer": "Ela não o ama",
+      "wrong": [
+        {
+          "text": "Ela o amou no passado",
+          "note": "Loved, aqui, é imaginário, não passado."
+        },
+        {
+          "text": "Eles já se casaram",
+          "note": "She'd marry mostra que o casamento não aconteceu."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "If I won the lottery, I'd travel.",
+          "native": "Se eu ganhasse na loteria, viajaria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Queria que você viesse comigo”?",
+      "answer": "I wish you would come with me.",
+      "wrong": [
+        {
+          "text": "I wish you come with me.",
+          "note": "Depois de wish, come precisa mudar: would come."
+        },
+        {
+          "text": "I want that you come with me.",
+          "note": "Want não leva that. E “queria”, como desejo, é I wish."
+        }
+      ],
+      "why": {
+        "rule": "Para habilidade, I wish I could. Para reclamar de algo que os outros fazem, I wish + pessoa + would.",
+        "example": {
+          "target": "I wish I could sing.",
+          "native": "Queria saber cantar."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "She gave me two pieces of advice.",
+      "wrong": [
+        {
+          "text": "She gave me two advices.",
+          "note": "Advice não se conta: two pieces of advice."
+        },
+        {
+          "text": "She adviced me two times.",
+          "note": "O verbo é advise: advised."
+        }
+      ],
+      "why": {
+        "rule": "Advice não se conta: some advice, a piece of advice. O verbo é advise. Para sugerir, why don't you…? ou have you tried + -ing?",
+        "example": {
+          "target": "Have you tried calling him?",
+          "native": "Já tentou ligar para ele?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "What will you do if you found a snake in your bed?",
+      "native": "O que você faria se achasse uma cobra na sua cama?",
+      "accepted": [
+        "What would you do if you found a snake in your bed?"
+      ],
+      "traps": [
+        {
+          "match": "What would you do if you would find a snake in your bed",
+          "note": "Would não entra na parte do if."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "She'd be happier if she slept more.",
+          "native": "Ela seria mais feliz se dormisse mais."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I wish I can remember her name.",
+      "native": "Queria conseguir lembrar o nome dela.",
+      "accepted": [
+        "I wish I could remember her name",
+        "I wish I remembered her name"
+      ],
+      "traps": [
+        {
+          "match": "I wish I could remembered her name",
+          "note": "Depois de could, a forma simples: remember."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "She wishes she were taller.",
+          "native": "Ela queria ser mais alta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "You'd better to lock the door.",
+      "native": "É melhor você trancar a porta.",
+      "accepted": [
+        "{You'd|You had} better lock the door"
+      ],
+      "traps": [
+        {
+          "match": "You better to lock the door",
+          "note": "Had better vem sem to."
+        }
+      ],
+      "why": {
+        "rule": "Should e ought to dão conselho. Should vem sem to, e ought pede to. Had better é mais forte, um aviso.",
+        "example": {
+          "target": "You'd better hurry.",
+          "native": "É melhor você correr."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se eu falasse chinês, moraria em Xangai.",
+      "tokens": [
+        "If",
+        "I",
+        "spoke",
+        "Chinese",
+        "I",
+        "would",
+        "live",
+        "in",
+        "Shanghai",
+        "will",
+        "speak",
+        "lived"
+      ],
+      "accepted": [
+        "If I spoke Chinese, I would live in Shanghai."
+      ],
+      "traps": [
+        {
+          "match": "If I speak Chinese, I would live in Shanghai",
+          "note": "A situação é imaginária: spoke."
+        }
+      ],
+      "why": {
+        "rule": "Would não entra na parte do if: If I had money, nunca If I would have money.",
+        "example": {
+          "target": "If they lived closer, we'd visit.",
+          "native": "Se eles morassem mais perto, nós os visitaríamos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Queria que hoje fosse feriado.",
+      "tokens": [
+        "I",
+        "wish",
+        "today",
+        "were",
+        "a",
+        "holiday",
+        "is",
+        "would",
+        "that's"
+      ],
+      "accepted": [
+        "I wish today were a holiday."
+      ],
+      "traps": [
+        {
+          "match": "I wish today is a holiday",
+          "note": "Depois de I wish, is vira were."
+        }
+      ],
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "I wish it weren't raining.",
+          "native": "Queria que não estivesse chovendo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Obrigado pelos conselhos.",
+      "tokens": [
+        "Thank",
+        "you",
+        "for",
+        "the",
+        "advice",
+        "advices",
+        "advise",
+        "by"
+      ],
+      "accepted": [
+        "Thank you for the advice."
+      ],
+      "traps": [
+        {
+          "match": "Thank you for the advices",
+          "note": "Advice não leva -s."
+        }
+      ],
+      "why": {
+        "rule": "Advice não se conta: some advice, a piece of advice. O verbo é advise. Para sugerir, why don't you…? ou have you tried + -ing?",
+        "example": {
+          "target": "Can you give me some advice?",
+          "native": "Você pode me dar um conselho?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se eu falasse alemão, trabalharia em Berlim.",
+      "accepted": [
+        "If I spoke German{,|} {I'd|I would} work in Berlin",
+        "{I'd|I would} work in Berlin if I spoke German"
+      ],
+      "traps": [
+        {
+          "match": "If I would speak German, I would work in Berlin",
+          "note": "Would não entra na parte do if."
+        }
+      ],
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "What would you do if it rained?",
+          "native": "O que você faria se chovesse?"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se eu fosse você, não iria.",
+      "accepted": [
+        "If I {were|was} you{,|} I {wouldn't|would not} go",
+        "I {wouldn't|would not} go if I {were|was} you"
+      ],
+      "traps": [
+        {
+          "match": "If I were you, I don't go",
+          "note": "A outra parte pede would: wouldn't go."
+        }
+      ],
+      "why": {
+        "rule": "Nesse tipo de frase, be vira were para todas as pessoas: If I were rich. Na fala, was também aparece com I, he e she.",
+        "example": {
+          "target": "If I were you, I'd wait.",
+          "native": "Se eu fosse você, esperaria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Queria poder ajudar.",
+      "accepted": [
+        "I wish I could help{| you}"
+      ],
+      "traps": [
+        {
+          "match": "I wish I can help",
+          "note": "Depois de I wish, can vira could."
+        }
+      ],
+      "why": {
+        "rule": "Para habilidade, I wish I could. Para reclamar de algo que os outros fazem, I wish + pessoa + would.",
+        "example": {
+          "target": "I wish you would listen.",
+          "native": "Queria que você escutasse."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "What would you do if you won a million dollars?",
+      "native": "O que você faria se ganhasse um milhão de dólares?",
+      "why": {
+        "rule": "Para o imaginário, if + passado simples e, na outra parte, would + verbo: If I had time, I would help you.",
+        "example": {
+          "target": "If I won the lottery, I'd travel.",
+          "native": "Se eu ganhasse na loteria, viajaria."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I wish I lived closer to my family.",
+      "native": "Queria morar mais perto da minha família.",
+      "why": {
+        "rule": "I wish + passado simples mostra vontade de que o presente fosse diferente: I wish I had a car.",
+        "example": {
+          "target": "I wish I knew the answer.",
+          "native": "Queria saber a resposta."
+        }
+      }
+    }
+  ]
+}

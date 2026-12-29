@@ -1,0 +1,2397 @@
+{
+  "id": "en-a2-u8",
+  "lang": "en",
+  "level": "a2",
+  "number": 8,
+  "title": "Trabalho e tecnologia",
+  "objective": "Falar de empregos, de como as coisas são feitas e resolver problemas",
+  "vocabulary": [
+    {
+      "term": "job",
+      "native": "emprego",
+      "example": {
+        "target": "It's a hard job.",
+        "native": "É um trabalho difícil."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "salary",
+      "native": "salário",
+      "example": {
+        "target": "The salary is good.",
+        "native": "O salário é bom."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "resume",
+      "native": "currículo",
+      "example": {
+        "target": "Update your resume.",
+        "native": "Atualize seu currículo."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "interview",
+      "native": "entrevista",
+      "example": {
+        "target": "The interview was short.",
+        "native": "A entrevista foi curta."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "look for",
+      "native": "procurar",
+      "example": {
+        "target": "What are you looking for?",
+        "native": "O que você está procurando?"
+      },
+      "lesson": 1
+    },
+    {
+      "term": "part-time",
+      "native": "meio período",
+      "example": {
+        "target": "He works part-time.",
+        "native": "Ele trabalha meio período."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "be made of, be made from",
+      "native": "ser feito de",
+      "example": {
+        "target": "It's made of wood.",
+        "native": "É feito de madeira."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "grow, grown",
+      "native": "cultivar",
+      "example": {
+        "target": "We grow tomatoes.",
+        "native": "Nós cultivamos tomates."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "factory",
+      "native": "fábrica",
+      "example": {
+        "target": "The factory is closed.",
+        "native": "A fábrica está fechada."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "local",
+      "native": "da região",
+      "example": {
+        "target": "I like local food.",
+        "native": "Gosto de comida da região."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "build, built",
+      "native": "construir",
+      "example": {
+        "target": "They built a pool.",
+        "native": "Eles construíram uma piscina."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "steal, stolen",
+      "native": "roubar",
+      "example": {
+        "target": "My bike was stolen.",
+        "native": "Minha bicicleta foi roubada."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "invent",
+      "native": "inventar",
+      "example": {
+        "target": "Who invented this?",
+        "native": "Quem inventou isto?"
+      },
+      "lesson": 3
+    },
+    {
+      "term": "war",
+      "native": "guerra",
+      "example": {
+        "target": "The war is over.",
+        "native": "A guerra acabou."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "find out",
+      "native": "descobrir",
+      "example": {
+        "target": "I'll find out.",
+        "native": "Vou descobrir."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "give up",
+      "native": "desistir",
+      "example": {
+        "target": "I give up!",
+        "native": "Eu desisto!"
+      },
+      "lesson": 4
+    },
+    {
+      "term": "run out of",
+      "native": "ficar sem",
+      "example": {
+        "target": "We ran out of time.",
+        "native": "Ficamos sem tempo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "charger",
+      "native": "carregador",
+      "example": {
+        "target": "Can I use your charger?",
+        "native": "Posso usar seu carregador?"
+      },
+      "lesson": 4
+    },
+    {
+      "term": "password",
+      "native": "senha",
+      "example": {
+        "target": "I forgot my password.",
+        "native": "Esqueci minha senha."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "so do I",
+      "native": "eu também",
+      "example": {
+        "target": "I love it! — So do I!",
+        "native": "Eu adoro! — Eu também!"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "neither do I",
+      "native": "eu também não",
+      "example": {
+        "target": "I don't know. — Neither do I.",
+        "native": "Não sei. — Eu também não."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "say, said",
+      "native": "dizer",
+      "example": {
+        "target": "He said yes.",
+        "native": "Ele disse sim."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "tell, told",
+      "native": "contar, dizer a alguém",
+      "example": {
+        "target": "Don't tell them.",
+        "native": "Não conte a eles."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "remind",
+      "native": "lembrar alguém",
+      "example": {
+        "target": "Remind me tomorrow.",
+        "native": "Me lembre amanhã."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "passive",
+      "title": "Voz passiva",
+      "explanation": [
+        "Use quando a ação importa mais do que a pessoa: My wallet was stolen.",
+        "É sempre be no tempo certo + particípio."
+      ],
+      "table": {
+        "head": [
+          "Tempo",
+          "Ativa",
+          "Passiva"
+        ],
+        "rows": [
+          [
+            "presente",
+            "They make cars here.",
+            "Cars are made here."
+          ],
+          [
+            "passado",
+            "They made it in 1990.",
+            "It was made in 1990."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "The windows are washed every month.",
+          "native": "As janelas são lavadas todo mês."
+        },
+        {
+          "target": "The movie was made in Rio.",
+          "native": "O filme foi feito no Rio."
+        }
+      ],
+      "watchOut": "“Fala-se inglês” e “vende-se casa” costumam virar passiva: English is spoken, house for sale."
+    },
+    {
+      "id": "phrasal-verbs",
+      "title": "Verbos com partícula",
+      "explanation": [
+        "A partícula muda o sentido: look é “olhar”, look for é “procurar”, look after é “cuidar”.",
+        "Se o objeto é pronome e o verbo é separável, ele vai no meio: turn it on, pick them up."
+      ],
+      "table": {
+        "head": [
+          "Verbo",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "fill in",
+            "preencher"
+          ],
+          [
+            "find out",
+            "descobrir"
+          ],
+          [
+            "look after",
+            "cuidar de"
+          ],
+          [
+            "pick up",
+            "pegar / buscar"
+          ],
+          [
+            "write down",
+            "anotar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "She looks after her nephews.",
+          "native": "Ela cuida dos sobrinhos."
+        },
+        {
+          "target": "Write this down.",
+          "native": "Anote isto."
+        }
+      ],
+      "watchOut": "Look for e look after não se separam: look for it, look after them."
+    },
+    {
+      "id": "so-neither",
+      "title": "Eu também, eu também não",
+      "explanation": [
+        "So + auxiliar + pessoa concorda com afirmativas. Neither + auxiliar + pessoa concorda com negativas.",
+        "Mais simples e informal: Me too e Me neither."
+      ],
+      "table": {
+        "head": [
+          "Frase",
+          "Resposta"
+        ],
+        "rows": [
+          [
+            "I'm tired.",
+            "So am I."
+          ],
+          [
+            "I work here.",
+            "So do I."
+          ],
+          [
+            "I saw it.",
+            "So did I."
+          ],
+          [
+            "I don't know.",
+            "Neither do I."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "My wife loves it, and so do I.",
+          "native": "Minha esposa adora, e eu também."
+        },
+        {
+          "target": "He can't drive, and neither can she.",
+          "native": "Ele não sabe dirigir, e ela também não."
+        }
+      ]
+    },
+    {
+      "id": "indirect-questions",
+      "title": "Perguntas mais educadas",
+      "explanation": [
+        "Can you tell me…, Do you know… e I'd like to know… deixam a pergunta gentil.",
+        "A segunda parte fica na ordem de uma frase comum, sem do, does ou did."
+      ],
+      "table": {
+        "head": [
+          "Direta",
+          "Educada"
+        ],
+        "rows": [
+          [
+            "Where is the bank?",
+            "Do you know where the bank is?"
+          ],
+          [
+            "What does it mean?",
+            "Can you tell me what it means?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Do you know when the store opens?",
+          "native": "Você sabe quando a loja abre?"
+        },
+        {
+          "target": "I'd like to know who called.",
+          "native": "Eu gostaria de saber quem ligou."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "O estágio da Bia",
+    "setting": "Primeiro dia de Bia numa empresa de Toronto. Noah mostra o escritório.",
+    "lines": [
+      {
+        "who": "Noah",
+        "text": "Hi, Bia! I was asked to show you around.",
+        "native": "Oi, Bia! Me pediram para te mostrar o lugar."
+      },
+      {
+        "who": "Bia",
+        "text": "Thanks! I'm a little nervous.",
+        "native": "Obrigada! Estou um pouco nervosa."
+      },
+      {
+        "who": "Noah",
+        "text": "So was I on my first day. Here's your desk.",
+        "native": "Eu também fiquei no meu primeiro dia. Aqui está sua mesa."
+      },
+      {
+        "who": "Bia",
+        "text": "Great. Can you tell me how to turn this on?",
+        "native": "Ótimo. Você pode me dizer como ligar isto?"
+      },
+      {
+        "who": "Noah",
+        "text": "Just press here. Your password was sent by e-mail.",
+        "native": "É só apertar aqui. Sua senha foi enviada por e-mail."
+      },
+      {
+        "who": "Bia",
+        "text": "Found it! And do you know where the coffee machine is?",
+        "native": "Achei! E você sabe onde fica a máquina de café?"
+      },
+      {
+        "who": "Noah",
+        "text": "On the second floor, but the coffee is terrible.",
+        "native": "No segundo andar, mas o café é péssimo."
+      },
+      {
+        "who": "Bia",
+        "text": "I'm Brazilian. I can't drink bad coffee!",
+        "native": "Eu sou brasileira. Não consigo tomar café ruim!"
+      },
+      {
+        "who": "Noah",
+        "text": "Neither can I. There's a place across the street where it's made by an Italian lady.",
+        "native": "Eu também não. Tem um lugar do outro lado da rua onde ele é feito por uma senhora italiana."
+      },
+      {
+        "who": "Bia",
+        "text": "I like this job already.",
+        "native": "Já estou gostando deste emprego."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en-a2-u8-l1",
+      "kind": "lesson",
+      "title": "Procurando emprego",
+      "goal": "Falar de vagas, currículo e entrevista",
+      "icon": "tools",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "boss",
+              "b": "chefe"
+            },
+            {
+              "a": "salary",
+              "b": "salário"
+            },
+            {
+              "a": "resume",
+              "b": "currículo"
+            },
+            {
+              "a": "interview",
+              "b": "entrevista"
+            },
+            {
+              "a": "coworker",
+              "b": "colega de trabalho"
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a new job.",
+              "native": "Tenho um emprego novo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "I can't go out tonight. I have too much ___.",
+          "native": "Não posso sair hoje. Tenho trabalho demais.",
+          "options": [
+            "work",
+            "job",
+            "works"
+          ],
+          "accepted": [
+            "work"
+          ],
+          "traps": [
+            {
+              "match": "job",
+              "note": "Job se conta: a job. Com too much, use work."
+            },
+            {
+              "match": "works",
+              "note": "Work, neste sentido, não tem plural."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a lot of work today.",
+              "native": "Tenho muito trabalho hoje."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“I'm looking for a job.” O que a pessoa está fazendo?",
+          "answer": "Procurando emprego",
+          "wrong": [
+            {
+              "text": "Cuidando de um emprego",
+              "note": "Cuidar de é look after."
+            },
+            {
+              "text": "Olhando o trabalho de alguém",
+              "note": "Olhar para é look at."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "Don't give up!",
+              "native": "Não desista!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Você poderia preencher este formulário?",
+          "tokens": [
+            "Could",
+            "you",
+            "fill",
+            "in",
+            "this",
+            "form",
+            "full",
+            "on",
+            "to"
+          ],
+          "accepted": [
+            "Could you fill in this form?"
+          ],
+          "traps": [
+            {
+              "match": "Could you full in this form",
+              "note": "O verbo é fill. Full é “cheio”."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "How did you find out?",
+              "native": "Como você descobriu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The interview went well, but the salary is lower than I expected. I'll think about it this weekend.",
+          "question": "Qual é a dúvida da pessoa?",
+          "answer": "O salário é baixo",
+          "wrong": [
+            {
+              "text": "A entrevista foi ruim",
+              "note": "The interview went well: foi bem."
+            },
+            {
+              "text": "O emprego é longe",
+              "note": "A distância não aparece no áudio."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "She got the job!",
+              "native": "Ela conseguiu o emprego!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela conseguiu um emprego novo.",
+          "accepted": [
+            "{She|She has|She's} {got|found|landed} a new job",
+            "{She has|She's} gotten a new job"
+          ],
+          "traps": [
+            {
+              "match": "She got a new work",
+              "note": "Um emprego é a job. Work não se conta."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a new job.",
+              "native": "Tenho um emprego novo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Please send your resume by Friday.",
+          "native": "Por favor, mande seu currículo até sexta.",
+          "accepted": [
+            "Please send your resume by Friday."
+          ],
+          "traps": [
+            {
+              "match": "Please send your resume bye Friday",
+              "note": "Bye é “tchau”. “Até” um prazo é by."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "I'm looking for a job.",
+              "native": "Estou procurando emprego."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "My sister has two works.",
+          "native": "Minha irmã tem dois empregos.",
+          "accepted": [
+            "My sister has two jobs"
+          ],
+          "traps": [
+            {
+              "match": "My sister have two jobs",
+              "note": "Jobs está certo, mas com my sister o verbo é has."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a lot of work today.",
+              "native": "Tenho muito trabalho hoje."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Primeira pergunta da entrevista.",
+          "lines": [
+            {
+              "who": "Interviewer",
+              "text": "Tell me about your last job."
+            }
+          ],
+          "answer": "I worked in a hotel for three years.",
+          "wrong": [
+            {
+              "text": "I'm looking for my last job in a hotel.",
+              "note": "Looking for é “procurando”. Você quer contar o que fez."
+            },
+            {
+              "text": "I've worked in a hotel three years ago.",
+              "note": "Ago pede passado simples, e o que se quer é a duração: for three years."
+            }
+          ],
+          "followUp": {
+            "who": "Interviewer",
+            "text": "And why did you leave?"
+          },
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "She got the job!",
+              "native": "Ela conseguiu o emprego!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Vaga",
+          "text": "Receptionist, part-time. Four hours a day, Monday to Friday. You must speak English and be good with people. No experience? We'll teach you. Send your resume to jobs@bluehotel.com.",
+          "question": "O que não é exigido?",
+          "answer": "Experiência",
+          "wrong": [
+            {
+              "text": "Inglês",
+              "note": "You must speak English: é obrigatório."
+            },
+            {
+              "text": "Saber lidar com pessoas",
+              "note": "Be good with people faz parte das exigências."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a new job.",
+              "native": "Tenho um emprego novo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "I have a job interview tomorrow morning.",
+          "native": "Tenho uma entrevista de emprego amanhã de manhã.",
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "I have a lot of work today.",
+              "native": "Tenho muito trabalho hoje."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Never give up on your dreams.",
+          "accepted": [
+            "Nunca {desista|desistam|desiste} {dos seus|dos teus|de seus} sonhos"
+          ],
+          "traps": [
+            {
+              "match": "Nunca {conte|contem} seus sonhos",
+              "note": "Give up é “desistir”. Contar é tell."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "Don't give up!",
+              "native": "Não desista!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u8-l2",
+      "kind": "lesson",
+      "title": "Feito no Brasil",
+      "goal": "Dizer como e onde as coisas são feitas",
+      "icon": "globe",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Rice ___ grown in many countries.",
+          "native": "O arroz é cultivado em muitos países.",
+          "options": [
+            "is",
+            "does",
+            "are"
+          ],
+          "accepted": [
+            "is"
+          ],
+          "traps": [
+            {
+              "match": "does",
+              "note": "A passiva usa be: is grown."
+            },
+            {
+              "match": "are",
+              "note": "Rice não se conta e pede singular: is."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "English is spoken here.",
+              "native": "Fala-se inglês aqui."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "make",
+              "b": "made"
+            },
+            {
+              "a": "build",
+              "b": "built"
+            },
+            {
+              "a": "speak",
+              "b": "spoken"
+            },
+            {
+              "a": "sell",
+              "b": "sold"
+            },
+            {
+              "a": "keep",
+              "b": "kept"
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "These shoes are made in Italy.",
+              "native": "Estes sapatos são feitos na Itália."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como dizer “O queijo é feito de leite”?",
+          "answer": "Cheese is made from milk.",
+          "wrong": [
+            {
+              "text": "Cheese makes from milk.",
+              "note": "O queijo não faz: ele é feito. Use is made."
+            },
+            {
+              "text": "Cheese is make from milk.",
+              "note": "Depois de is, o particípio: made."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "The office is cleaned every night.",
+              "native": "O escritório é limpo toda noite."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Estes carros são vendidos no mundo todo.",
+          "tokens": [
+            "These",
+            "cars",
+            "are",
+            "sold",
+            "all",
+            "over",
+            "the",
+            "world",
+            "sell",
+            "is",
+            "by"
+          ],
+          "accepted": [
+            "These cars are sold all over the world."
+          ],
+          "traps": [
+            {
+              "match": "These cars are sell all over the world",
+              "note": "O particípio de sell é sold."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "English is spoken here.",
+              "native": "Fala-se inglês aqui."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The milk is taken to the factory at night, and the ice cream is made early in the morning.",
+          "question": "Quando o sorvete é feito?",
+          "answer": "De manhã cedo",
+          "wrong": [
+            {
+              "text": "À noite",
+              "note": "À noite o leite é levado: is taken."
+            },
+            {
+              "text": "À tarde",
+              "note": "À tarde não aparece no áudio."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "These shoes are made in Italy.",
+              "native": "Estes sapatos são feitos na Itália."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Português é falado em nove países.",
+          "accepted": [
+            "Portuguese is spoken in {nine|9} countries",
+            "People speak Portuguese in {nine|9} countries"
+          ],
+          "traps": [
+            {
+              "match": "Portuguese is spoke in nine countries",
+              "note": "O particípio de speak é spoken."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "The office is cleaned every night.",
+              "native": "O escritório é limpo toda noite."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Breakfast is served from seven to ten.",
+          "native": "O café da manhã é servido das sete às dez.",
+          "accepted": [
+            "Breakfast is served from seven to ten."
+          ],
+          "traps": [
+            {
+              "match": "Breakfast is serve from seven to ten",
+              "note": "Depois de is, o particípio: served."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "English is spoken here.",
+              "native": "Fala-se inglês aqui."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "This bread is make here every day.",
+          "native": "Este pão é feito aqui todo dia.",
+          "accepted": [
+            "This bread is made here every day"
+          ],
+          "traps": [
+            {
+              "match": "This bread made here every day",
+              "note": "Falta is: is made."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "These shoes are made in Italy.",
+              "native": "Estes sapatos são feitos na Itália."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa loja de lembranças, você pega uma bolsa.",
+          "lines": [
+            {
+              "who": "Você",
+              "text": "Where was this made?"
+            },
+            {
+              "who": "Vendedor",
+              "text": "Right here! All our bags are made by local artists."
+            }
+          ],
+          "answer": "Great! I'll take two.",
+          "wrong": [
+            {
+              "text": "Great! I'm made by two.",
+              "note": "Assim você diz que foi feito por dois!"
+            },
+            {
+              "text": "Great! It is make two.",
+              "note": "A frase não faz sentido. Para comprar, I'll take two."
+            }
+          ],
+          "followUp": {
+            "who": "Vendedor",
+            "text": "Wonderful!"
+          },
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "The office is cleaned every night.",
+              "native": "O escritório é limpo toda noite."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Etiqueta de chocolate",
+          "text": "Our chocolate is made with cocoa that is grown in Bahia. No milk is used. Each bar is wrapped by hand. Keep in a cool place.",
+          "question": "O que não vai neste chocolate?",
+          "answer": "Leite",
+          "wrong": [
+            {
+              "text": "Cacau",
+              "note": "Ele é feito com cacau da Bahia."
+            },
+            {
+              "text": "Embalagem",
+              "note": "Cada barra é embrulhada à mão."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "English is spoken here.",
+              "native": "Fala-se inglês aqui."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "A lot of coffee is grown in Brazil.",
+          "native": "Cultiva-se muito café no Brasil.",
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "These shoes are made in Italy.",
+              "native": "Estes sapatos são feitos na Itália."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "This photo was taken in 1965.",
+          "accepted": [
+            "{Esta|Essa} foto foi tirada em 1965"
+          ],
+          "traps": [
+            {
+              "match": "{Esta|Essa} foto foi {vendida|perdida} em 1965",
+              "note": "Take a photo é “tirar uma foto”."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "The house was built in 1950.",
+              "native": "A casa foi construída em 1950."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u8-l3",
+      "kind": "lesson",
+      "title": "Quem inventou isso?",
+      "goal": "Contar a história das coisas",
+      "icon": "camera",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l3-e01",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“The phone was invented in 1876.” Por que a frase não diz quem inventou?",
+          "answer": "O foco é o telefone, não a pessoa",
+          "wrong": [
+            {
+              "text": "Porque foi um erro",
+              "note": "A passiva existe para isso: destacar a coisa."
+            },
+            {
+              "text": "Porque o telefone inventou algo",
+              "note": "Was invented: ele foi inventado."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "We were invited to the wedding.",
+              "native": "Nós fomos convidados para o casamento."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "These paintings ___ done by a child.",
+          "native": "Estas pinturas foram feitas por uma criança.",
+          "options": [
+            "were",
+            "was",
+            "did"
+          ],
+          "accepted": [
+            "were"
+          ],
+          "traps": [
+            {
+              "match": "was",
+              "note": "Paintings é plural: were."
+            },
+            {
+              "match": "did",
+              "note": "A passiva usa be: were done."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "This song was written by a teenager.",
+              "native": "Esta música foi escrita por um adolescente."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "It is made.",
+              "b": "É feito."
+            },
+            {
+              "a": "It was made.",
+              "b": "Foi feito."
+            },
+            {
+              "a": "They are made.",
+              "b": "São feitos."
+            },
+            {
+              "a": "They were made.",
+              "b": "Foram feitos."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "The house was built in 1950.",
+              "native": "A casa foi construída em 1950."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Meu carro foi roubado ontem à noite.",
+          "tokens": [
+            "My",
+            "car",
+            "was",
+            "stolen",
+            "last",
+            "night",
+            "stole",
+            "were",
+            "did"
+          ],
+          "accepted": [
+            "My car was stolen last night."
+          ],
+          "traps": [
+            {
+              "match": "My car was stole last night",
+              "note": "O particípio de steal é stolen."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "We were invited to the wedding.",
+              "native": "Nós fomos convidados para o casamento."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The bridge was built in 1932, but it was closed for five years because of an accident.",
+          "question": "O que aconteceu em 1932?",
+          "answer": "A ponte foi construída",
+          "wrong": [
+            {
+              "text": "Houve um acidente",
+              "note": "O acidente fechou a ponte depois."
+            },
+            {
+              "text": "A ponte foi fechada",
+              "note": "Fechada foi depois, por cinco anos."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "This song was written by a teenager.",
+              "native": "Esta música foi escrita por um adolescente."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O bolo foi feito pela minha mãe.",
+          "accepted": [
+            "The cake was {made|baked} by my {mother|mom}",
+            "My {mother|mom} {made|baked} the cake"
+          ],
+          "traps": [
+            {
+              "match": "The cake was made for my mother",
+              "note": "For seria “para a minha mãe”. “Por” é by."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "The house was built in 1950.",
+              "native": "A casa foi construída em 1950."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Nobody was hurt in the accident.",
+          "native": "Ninguém ficou ferido no acidente.",
+          "accepted": [
+            "Nobody was hurt in the accident."
+          ],
+          "traps": [
+            {
+              "match": "Nobody were hurt in the accident",
+              "note": "Nobody pede singular: was."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "We were invited to the wedding.",
+              "native": "Nós fomos convidados para o casamento."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "The letter was wrote by a soldier.",
+          "native": "A carta foi escrita por um soldado.",
+          "accepted": [
+            "The letter was written by a soldier"
+          ],
+          "traps": [
+            {
+              "match": "The letter was writed by a soldier",
+              "note": "Write é irregular: written."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "This song was written by a teenager.",
+              "native": "Esta música foi escrita por um adolescente."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Num museu, a guia mostra um quadro.",
+          "lines": [
+            {
+              "who": "Guide",
+              "text": "Any questions?"
+            }
+          ],
+          "answer": "Yes. When was it painted?",
+          "wrong": [
+            {
+              "text": "Yes. When did it painted?",
+              "note": "A passiva usa was: when was it painted?"
+            },
+            {
+              "text": "Yes. When was it paint?",
+              "note": "Depois de was, o particípio: painted."
+            }
+          ],
+          "followUp": {
+            "who": "Guide",
+            "text": "In 1889, in only three days!"
+          },
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "The house was built in 1950.",
+              "native": "A casa foi construída em 1950."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "História de um prédio",
+          "text": "This building was opened as a hotel in 1910. It was used as a hospital during the war, and in 1980 it was bought by the university. Today it's a library.",
+          "question": "O que o prédio foi durante a guerra?",
+          "answer": "Um hospital",
+          "wrong": [
+            {
+              "text": "Um hotel",
+              "note": "Hotel foi no começo, em 1910."
+            },
+            {
+              "text": "Uma biblioteca",
+              "note": "Biblioteca é hoje."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "We were invited to the wedding.",
+              "native": "Nós fomos convidados para o casamento."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "This church was built four hundred years ago.",
+          "native": "Esta igreja foi construída há quatrocentos anos.",
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "This song was written by a teenager.",
+              "native": "Esta música foi escrita por um adolescente."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l3-e12",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Your shoes are on the floor. ___, please.",
+          "native": "Seus sapatos estão no chão. Pegue-os, por favor.",
+          "options": [
+            "Pick them up",
+            "Pick up them",
+            "Pick it up"
+          ],
+          "accepted": [
+            "Pick them up"
+          ],
+          "traps": [
+            {
+              "match": "Pick up them",
+              "note": "O pronome vai no meio: pick them up."
+            },
+            {
+              "match": "Pick it up",
+              "note": "Shoes é plural: them."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "Pick it up, please.",
+              "native": "Pegue isso do chão, por favor."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u8-l4",
+      "kind": "lesson",
+      "title": "Não está funcionando",
+      "goal": "Resolver problemas com aparelhos",
+      "icon": "phone",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "look for",
+              "b": "procurar"
+            },
+            {
+              "a": "find out",
+              "b": "descobrir"
+            },
+            {
+              "a": "give up",
+              "b": "desistir"
+            },
+            {
+              "a": "run out of",
+              "b": "ficar sem"
+            },
+            {
+              "a": "back up",
+              "b": "fazer cópia de segurança"
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "How did you find out?",
+              "native": "Como você descobriu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The music is too loud. Turn it ___!",
+          "native": "A música está alta demais. Abaixe!",
+          "options": [
+            "down",
+            "up",
+            "on"
+          ],
+          "accepted": [
+            "down"
+          ],
+          "traps": [
+            {
+              "match": "up",
+              "note": "Turn up aumenta. Para abaixar, turn down."
+            },
+            {
+              "match": "on",
+              "note": "Turn on liga, e a música já está tocando."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "I'll call you back.",
+              "native": "Eu te ligo de volta."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como dizer “Desligue-o”?",
+          "answer": "Turn it off.",
+          "wrong": [
+            {
+              "text": "Turn off it.",
+              "note": "O pronome vai no meio: turn it off."
+            },
+            {
+              "text": "Turn off him.",
+              "note": "Him é para pessoas, e o pronome vai no meio."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "Try them on.",
+              "native": "Experimente-os."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Nós ficamos sem leite.",
+          "tokens": [
+            "We",
+            "ran",
+            "out",
+            "of",
+            "milk",
+            "runned",
+            "from",
+            "off"
+          ],
+          "accepted": [
+            "We ran out of milk."
+          ],
+          "traps": [
+            {
+              "match": "We ran out milk",
+              "note": "A expressão é run out of."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "I'm looking for a job.",
+              "native": "Estou procurando emprego."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "My laptop is so slow! I turned it off and on again, but nothing changed. I think I'll give up and buy a new one.",
+          "question": "O que a pessoa já tentou?",
+          "answer": "Desligar e ligar de novo",
+          "wrong": [
+            {
+              "text": "Levar para o conserto",
+              "note": "Conserto não aparece no áudio."
+            },
+            {
+              "text": "Comprar outro",
+              "note": "Isso é o que ela pensa em fazer: I think I'll."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "Don't give up!",
+              "native": "Não desista!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu te ligo de volta mais tarde.",
+          "accepted": [
+            "{I'll|I will} call you back later"
+          ],
+          "traps": [
+            {
+              "match": "{I'll|I will} call back you later",
+              "note": "O pronome vai no meio: call you back."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "Pick it up, please.",
+              "native": "Pegue isso do chão, por favor."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Do you know where the charger is?",
+          "native": "Você sabe onde está o carregador?",
+          "accepted": [
+            "Do you know where the charger is?"
+          ],
+          "traps": [
+            {
+              "match": "Do you know where is the charger",
+              "note": "Dentro de outra pergunta, a ordem é normal: where the charger is."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "Do you know what time it is?",
+              "native": "Você sabe que horas são?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Can you tell me where is the bathroom?",
+          "native": "Você pode me dizer onde fica o banheiro?",
+          "accepted": [
+            "{Can|Could} you tell me where the bathroom is?"
+          ],
+          "traps": [
+            {
+              "match": "Can you tell me where the bathroom?",
+              "note": "Falta o verbo no fim: where the bathroom is."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "I don't know where she lives.",
+              "native": "Não sei onde ela mora."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Você liga para o suporte técnico.",
+          "lines": [
+            {
+              "who": "Support",
+              "text": "Hello, how can I help?"
+            }
+          ],
+          "answer": "Hi. I'd like to know why my internet is so slow.",
+          "wrong": [
+            {
+              "text": "Hi. I'd like to know why is my internet so slow.",
+              "note": "Dentro da frase, a ordem é normal: why my internet is."
+            },
+            {
+              "text": "Hi. I'd like know why my internet is so slow.",
+              "note": "Falta to: I'd like to know."
+            }
+          ],
+          "followUp": {
+            "who": "Support",
+            "text": "Let me check that for you."
+          },
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "Can you tell me how this works?",
+              "native": "Você pode me dizer como isto funciona?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensagem na tela",
+          "text": "Your phone is running out of space. Back up your photos, and then delete the ones you don't need. If you delete a photo without a copy, you won't get it back.",
+          "question": "O que se deve fazer primeiro?",
+          "answer": "Copiar as fotos",
+          "wrong": [
+            {
+              "text": "Apagar as fotos",
+              "note": "Apagar vem depois: and then delete."
+            },
+            {
+              "text": "Comprar outro celular",
+              "note": "A mensagem não sugere isso."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "How did you find out?",
+              "native": "Como você descobriu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Could you tell me how this works?",
+          "native": "Você poderia me dizer como isto funciona?",
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "Do you know what time it is?",
+              "native": "Você sabe que horas são?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Write it down, or you'll forget it.",
+          "accepted": [
+            "{Anote|Anota|Escreva|Escreve}{ isso|}{,|} ou você vai esquecer{ isso|}"
+          ],
+          "traps": [
+            {
+              "match": "{Leia|Lê}{ isso|}{,|} ou você vai esquecer",
+              "note": "Write down é “anotar”. Ler é read."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "I'll call you back.",
+              "native": "Eu te ligo de volta."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u8-l5",
+      "kind": "lesson",
+      "title": "Eu também!",
+      "goal": "Concordar, contar e perguntar com jeito",
+      "icon": "cup",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "I'm hungry.",
+              "b": "So am I."
+            },
+            {
+              "a": "I like tea.",
+              "b": "So do I."
+            },
+            {
+              "a": "I can't swim.",
+              "b": "Neither can I."
+            },
+            {
+              "a": "I don't smoke.",
+              "b": "Neither do I."
+            },
+            {
+              "a": "I went home.",
+              "b": "So did I."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "So does my sister.",
+              "native": "Minha irmã também."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "“I have a cat.” “So ___ I.”",
+          "native": "“Tenho um gato.” “Eu também.”",
+          "options": [
+            "do",
+            "am",
+            "does"
+          ],
+          "accepted": [
+            "do"
+          ],
+          "traps": [
+            {
+              "match": "am",
+              "note": "Have, aqui, é verbo comum: so do I."
+            },
+            {
+              "match": "does",
+              "note": "Com I, use do."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "Neither did we.",
+              "native": "Nós também não."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Alguém diz “I don't like horror movies”. Você também não gosta. O que responde?",
+          "answer": "Neither do I.",
+          "wrong": [
+            {
+              "text": "So do I.",
+              "note": "So concorda com afirmativas. Aqui a frase é negativa."
+            },
+            {
+              "text": "I don't like too.",
+              "note": "Too não vai em negativas. Use neither do I ou me neither."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "So can Tom.",
+              "native": "O Tom também consegue."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ele me disse que estava cansado.",
+          "tokens": [
+            "He",
+            "told",
+            "me",
+            "that",
+            "he",
+            "was",
+            "tired",
+            "said",
+            "say",
+            "to"
+          ],
+          "accepted": [
+            "He told me that he was tired."
+          ],
+          "traps": [
+            {
+              "match": "He said me that he was tired",
+              "note": "Say não leva a pessoa direto: told me."
+            }
+          ],
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "She told us the truth.",
+              "native": "Ela nos contou a verdade."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "I've never been good at cooking. — Neither have I. — So, pizza? — Pizza!",
+          "question": "O que eles têm em comum?",
+          "answer": "Cozinham mal",
+          "wrong": [
+            {
+              "text": "Cozinham bem",
+              "note": "Never been good at cooking: não são bons nisso."
+            },
+            {
+              "text": "Não gostam de pizza",
+              "note": "Eles decidem pedir pizza."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "So does my sister.",
+              "native": "Minha irmã também."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "“Eu estou cansado.” “Eu também.” (responda com so)",
+          "accepted": [
+            "{I'm|I am} tired. So am I"
+          ],
+          "traps": [
+            {
+              "match": "{I'm|I am} tired. So do I",
+              "note": "A frase usa am, então a resposta também: so am I."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "Neither did we.",
+              "native": "Nós também não."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Can you tell him that I called?",
+          "native": "Você pode dizer a ele que eu liguei?",
+          "accepted": [
+            "Can you tell him that I called?"
+          ],
+          "traps": [
+            {
+              "match": "Can you say him that I called",
+              "note": "Com a pessoa logo depois, tell."
+            }
+          ],
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "What did he say?",
+              "native": "O que ele disse?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "She said me a secret.",
+          "native": "Ela me contou um segredo.",
+          "accepted": [
+            "She told me a secret"
+          ],
+          "traps": [
+            {
+              "match": "She told to me a secret",
+              "note": "Tell vem direto com a pessoa: told me."
+            }
+          ],
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "Tell me about your job.",
+              "native": "Fale sobre seu trabalho."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No intervalo, uma colega nova puxa conversa.",
+          "lines": [
+            {
+              "who": "Dee",
+              "text": "I didn't understand that last part."
+            }
+          ],
+          "answer": "Neither did I!",
+          "wrong": [
+            {
+              "text": "So did I!",
+              "note": "So concorda com afirmativas. Aqui a frase é negativa."
+            },
+            {
+              "text": "Neither do I!",
+              "note": "A frase está no passado: did."
+            }
+          ],
+          "followUp": {
+            "who": "Dee",
+            "text": "Let's ask the teacher."
+          },
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "So can Tom.",
+              "native": "O Tom também consegue."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Recado do escritório",
+          "text": "Marge called. She said the meeting is at 3, not 2, and she told me to remind you about the report. She also asked where you were!",
+          "question": "O que mudou na reunião?",
+          "answer": "A hora",
+          "wrong": [
+            {
+              "text": "O lugar",
+              "note": "O recado só muda a hora: at 3, not 2."
+            },
+            {
+              "text": "O assunto",
+              "note": "O assunto não aparece no recado."
+            }
+          ],
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "She told us the truth.",
+              "native": "Ela nos contou a verdade."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Tell me what happened.",
+          "native": "Me conte o que aconteceu.",
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "What did he say?",
+              "native": "O que ele disse?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "I don't remember what her name is.",
+          "accepted": [
+            "{Eu |}não {me |}lembro {qual é o nome dela|do nome dela|como ela se chama|o nome dela}"
+          ],
+          "traps": [
+            {
+              "match": "{Eu |}não {me |}lembro onde ela mora",
+              "note": "What her name is é “qual é o nome dela”."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "I don't know where she lives.",
+              "native": "Não sei onde ela mora."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u8-l6",
+      "kind": "review",
+      "title": "Primeiro dia",
+      "goal": "Começar num emprego novo",
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "en-a2-u8-l6-e01",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Seu computador novo não liga no primeiro dia.",
+          "lines": [
+            {
+              "who": "Coworker",
+              "text": "Is everything OK?"
+            }
+          ],
+          "answer": "Not really. I can't turn on my computer.",
+          "wrong": [
+            {
+              "text": "Not really. I can't turn on it my computer.",
+              "note": "Escolha um: it ou my computer."
+            },
+            {
+              "text": "Not really. I can't open my computer on.",
+              "note": "Ligar um aparelho é turn on."
+            }
+          ],
+          "followUp": {
+            "who": "Coworker",
+            "text": "Let me see. Oh, it isn't plugged in!"
+          },
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "I'm looking for a job.",
+              "native": "Estou procurando emprego."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "I'm new here. Could you tell me where ___?",
+          "native": "Sou novo aqui. Você poderia me dizer onde é a cozinha?",
+          "options": [
+            "the kitchen is",
+            "is the kitchen",
+            "does the kitchen"
+          ],
+          "accepted": [
+            "the kitchen is"
+          ],
+          "traps": [
+            {
+              "match": "is the kitchen",
+              "note": "Dentro de outra pergunta, a ordem é normal."
+            },
+            {
+              "match": "does the kitchen",
+              "note": "Sem do ou does nesse caso: where the kitchen is."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas dentro de outra frase ficam na ordem normal, sem do: Can you tell me where the bank is?",
+            "example": {
+              "target": "Can you tell me how this works?",
+              "native": "Você pode me dizer como isto funciona?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e03",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "All visitors are met at the front desk, and phones are not allowed in the lab. Your lunch is paid for by the company.",
+          "question": "O que a empresa paga?",
+          "answer": "O almoço",
+          "wrong": [
+            {
+              "text": "O celular",
+              "note": "Phones are not allowed: celular é proibido no laboratório."
+            },
+            {
+              "text": "O estacionamento",
+              "note": "Estacionamento não aparece no áudio."
+            }
+          ],
+          "why": {
+            "rule": "Na voz passiva, importa o que acontece com a coisa, não quem faz: be + particípio. Coffee is grown in Brazil.",
+            "example": {
+              "target": "The office is cleaned every night.",
+              "native": "O escritório é limpo toda noite."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A reunião foi cancelada pelo chefe.",
+          "tokens": [
+            "The",
+            "meeting",
+            "was",
+            "canceled",
+            "by",
+            "the",
+            "boss",
+            "cancel",
+            "were",
+            "from"
+          ],
+          "accepted": [
+            "The meeting was canceled by the boss."
+          ],
+          "traps": [
+            {
+              "match": "The meeting was cancel by the boss",
+              "note": "Depois de was, o particípio: canceled."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "The house was built in 1950.",
+              "native": "A casa foi construída em 1950."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e05",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "say",
+              "b": "hello"
+            },
+            {
+              "a": "tell",
+              "b": "me a story"
+            },
+            {
+              "a": "ask",
+              "b": "a question"
+            },
+            {
+              "a": "speak",
+              "b": "three languages"
+            }
+          ],
+          "why": {
+            "rule": "Tell pede a pessoa: tell me, tell him. Say não: say something, say it to me.",
+            "example": {
+              "target": "Tell me about your job.",
+              "native": "Fale sobre seu trabalho."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu descobri a verdade.",
+          "accepted": [
+            "{I've|I} found out the truth",
+            "I discovered the truth"
+          ],
+          "traps": [
+            {
+              "match": "I founded out the truth",
+              "note": "Find é irregular: found out."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "Don't give up!",
+              "native": "Não desista!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "This word is wrong. Look up it in the dictionary.",
+          "native": "Esta palavra está errada. Procure-a no dicionário.",
+          "accepted": [
+            "This word is wrong. Look it up in the dictionary"
+          ],
+          "traps": [
+            {
+              "match": "This word is wrong. Look for up it in the dictionary",
+              "note": "Consultar é look up, com o pronome no meio: look it up."
+            }
+          ],
+          "why": {
+            "rule": "Em muitos deles o objeto pode ir no meio. Se for pronome (it, them), tem que ir: turn it off, nunca turn off it.",
+            "example": {
+              "target": "Try them on.",
+              "native": "Experimente-os."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "I really like my new coworkers.",
+          "native": "Gosto muito dos meus novos colegas de trabalho.",
+          "accepted": [
+            "I really like my new coworkers."
+          ],
+          "traps": [
+            {
+              "match": "I really like my news coworkers",
+              "note": "Adjetivo não vai para o plural: new."
+            }
+          ],
+          "why": {
+            "rule": "Job é um emprego ou uma tarefa, e se conta: a job. Work é o trabalho em geral e não se conta. “Procurar emprego” é look for a job.",
+            "example": {
+              "target": "She got the job!",
+              "native": "Ela conseguiu o emprego!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e09",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Boas-vindas da empresa",
+          "text": "Welcome! Your desk was cleaned this morning, and your computer was set up by our IT team. Your password was sent to your personal e-mail. Please change it today.",
+          "question": "O que o novo funcionário precisa fazer hoje?",
+          "answer": "Trocar a senha",
+          "wrong": [
+            {
+              "text": "Configurar o computador",
+              "note": "Isso já foi feito pela equipe de TI."
+            },
+            {
+              "text": "Limpar a mesa",
+              "note": "Your desk was cleaned: já está limpa."
+            }
+          ],
+          "why": {
+            "rule": "No passado, a passiva usa was ou were + particípio. Quem fez vem com by: It was painted by my aunt.",
+            "example": {
+              "target": "We were invited to the wedding.",
+              "native": "Nós fomos convidados para o casamento."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e10",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Uma colega diz “I'm from Belém”, e você também é. O que diz?",
+          "answer": "Really? So am I!",
+          "wrong": [
+            {
+              "text": "Really? So do I!",
+              "note": "A frase usa am: so am I."
+            },
+            {
+              "text": "Really? Neither am I!",
+              "note": "Neither é para negativas."
+            }
+          ],
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "So does my sister.",
+              "native": "Minha irmã também."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "So do I! What a coincidence!",
+          "native": "Eu também! Que coincidência!",
+          "why": {
+            "rule": "Para concordar: So do I depois de afirmativa, Neither do I depois de negativa. O auxiliar repete o tempo: I'm tired. So am I.",
+            "example": {
+              "target": "Neither did we.",
+              "native": "Nós também não."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u8-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "My boss looks after thirty people.",
+          "accepted": [
+            "{Meu|Minha|O meu|A minha} {chefe|patrão|patroa} {cuida de|é responsável por|toma conta de} trinta pessoas"
+          ],
+          "traps": [
+            {
+              "match": "{Meu|Minha} chefe {procura|está procurando} trinta pessoas",
+              "note": "Look after é “cuidar de”. Procurar é look for."
+            }
+          ],
+          "why": {
+            "rule": "Verbos com partícula têm sentido próprio: look for é “procurar”, find out é “descobrir”, give up é “desistir” e fill in é “preencher”.",
+            "example": {
+              "target": "How did you find out?",
+              "native": "Como você descobriu?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

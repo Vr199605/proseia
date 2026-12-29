@@ -1,0 +1,2343 @@
+{
+  "id": "es-a1-u2",
+  "lang": "es",
+  "level": "a1",
+  "number": 2,
+  "title": "Mi gente",
+  "objective": "Apresentar a família, dizer a idade e descrever pessoas",
+  "vocabulary": [
+    {
+      "term": "abuelo, abuela",
+      "native": "avô, avó",
+      "example": {
+        "target": "Mi abuela cocina.",
+        "native": "Minha avó cozinha."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "hijo, hija",
+      "native": "filho, filha",
+      "example": {
+        "target": "Tengo una hija.",
+        "native": "Tenho uma filha."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "primo, prima",
+      "native": "primo, prima",
+      "example": {
+        "target": "Es mi primo.",
+        "native": "É meu primo."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "tío, tía",
+      "native": "tio, tia",
+      "example": {
+        "target": "Mi tía es rubia.",
+        "native": "Minha tia é loira."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "año",
+      "native": "ano",
+      "example": {
+        "target": "Un año nuevo.",
+        "native": "Um ano novo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "cumpleaños",
+      "native": "aniversário",
+      "example": {
+        "target": "Feliz cumpleaños.",
+        "native": "Feliz aniversário."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "veinte",
+      "native": "vinte",
+      "example": {
+        "target": "Veinte euros.",
+        "native": "Vinte euros."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "tarta",
+      "native": "bolo, torta",
+      "example": {
+        "target": "La tarta está rica.",
+        "native": "O bolo está gostoso."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "alto, alta",
+      "native": "alto, alta",
+      "example": {
+        "target": "Es muy alto.",
+        "native": "Ele é muito alto."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "rubio, rubia",
+      "native": "loiro, loira",
+      "example": {
+        "target": "Soy rubia.",
+        "native": "Sou loira."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "gafas",
+      "native": "óculos",
+      "example": {
+        "target": "Lleva gafas.",
+        "native": "Usa óculos."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "mayor",
+      "native": "idoso, mais velho",
+      "example": {
+        "target": "Es un señor mayor.",
+        "native": "É um senhor idoso."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "hombre",
+      "native": "homem",
+      "example": {
+        "target": "Un hombre serio.",
+        "native": "Um homem sério."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "mujer",
+      "native": "mulher",
+      "example": {
+        "target": "Una mujer fuerte.",
+        "native": "Uma mulher forte."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "niño, niña",
+      "native": "menino, menina",
+      "example": {
+        "target": "La niña duerme.",
+        "native": "A menina dorme."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "vecino, vecina",
+      "native": "vizinho, vizinha",
+      "example": {
+        "target": "Mi vecino canta.",
+        "native": "Meu vizinho canta."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "novio, novia",
+      "native": "namorado, namorada",
+      "example": {
+        "target": "Es mi novia.",
+        "native": "É minha namorada."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "nieto, nieta",
+      "native": "neto, neta",
+      "example": {
+        "target": "Tiene tres nietos.",
+        "native": "Tem três netos."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "apodo",
+      "native": "apelido",
+      "example": {
+        "target": "Mi apodo es Pipo.",
+        "native": "Meu apelido é Pipo."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "exquisito",
+      "native": "delicioso, refinado",
+      "example": {
+        "target": "Un plato exquisito.",
+        "native": "Um prato delicioso."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tener",
+      "title": "O verbo tener",
+      "explanation": [
+        "Tener indica posse, idade e várias sensações."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Forma"
+        ],
+        "rows": [
+          [
+            "yo",
+            "tengo"
+          ],
+          [
+            "tú",
+            "tienes"
+          ],
+          [
+            "él ella usted",
+            "tiene"
+          ],
+          [
+            "nosotros",
+            "tenemos"
+          ],
+          [
+            "vosotros",
+            "tenéis"
+          ],
+          [
+            "ellos ustedes",
+            "tienen"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Tengo frío.",
+          "native": "Estou com frio."
+        },
+        {
+          "target": "¿Tienes hambre?",
+          "native": "Está com fome?"
+        }
+      ],
+      "watchOut": "Idade nunca usa ser: tengo veinte años."
+    },
+    {
+      "id": "posesivos",
+      "title": "Possessivos",
+      "explanation": [
+        "Concordam com o que é possuído, não com o dono. Vêm sem artigo."
+      ],
+      "table": {
+        "head": [
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "mi",
+            "mis"
+          ],
+          [
+            "tu",
+            "tus"
+          ],
+          [
+            "su",
+            "sus"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Mis hijos.",
+          "native": "Meus filhos."
+        },
+        {
+          "target": "Su casa.",
+          "native": "A casa dele (ou dela)."
+        }
+      ],
+      "watchOut": "Tú (você) leva acento; tu (seu) não leva."
+    },
+    {
+      "id": "plural",
+      "title": "Plural e artigos",
+      "explanation": [
+        "Vogal ganha s; consoante ganha es."
+      ],
+      "table": {
+        "head": [
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "el niño",
+            "los niños"
+          ],
+          [
+            "la niña",
+            "las niñas"
+          ],
+          [
+            "la mujer",
+            "las mujeres"
+          ],
+          [
+            "el señor",
+            "los señores"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Los padres.",
+          "native": "Os pais."
+        },
+        {
+          "target": "Las flores.",
+          "native": "As flores."
+        }
+      ],
+      "watchOut": "Padres significa “pais”, não sacerdotes apenas."
+    },
+    {
+      "id": "muy-mucho",
+      "title": "Muy ou mucho",
+      "explanation": [
+        "Muy antes de adjetivo e advérbio. Mucho com verbo; mucho, mucha, muchos, muchas com substantivo."
+      ],
+      "table": {
+        "head": [
+          "Uso",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "com adjetivo",
+            "muy alto"
+          ],
+          [
+            "com verbo",
+            "hablo mucho"
+          ],
+          [
+            "com substantivo",
+            "muchas cosas"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Muy bien.",
+          "native": "Muito bem."
+        },
+        {
+          "target": "Trabaja mucho.",
+          "native": "Trabalha muito."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "La foto",
+    "setting": "Rosa mostra uma foto ao colega novo, Iván.",
+    "lines": [
+      {
+        "who": "Iván",
+        "text": "¿Quiénes son?",
+        "native": "Quem são?"
+      },
+      {
+        "who": "Rosa",
+        "text": "Es mi familia. Este es mi padre.",
+        "native": "É minha família. Este é meu pai."
+      },
+      {
+        "who": "Iván",
+        "text": "¿Y la niña rubia?",
+        "native": "E a menina loira?"
+      },
+      {
+        "who": "Rosa",
+        "text": "Es mi nieta. Tiene cuatro años.",
+        "native": "É minha neta. Tem quatro anos."
+      },
+      {
+        "who": "Iván",
+        "text": "¿Tu nieta? ¿Cuántos años tienes tú?",
+        "native": "Sua neta? Quantos anos você tem?"
+      },
+      {
+        "who": "Rosa",
+        "text": "Los suficientes.",
+        "native": "O suficiente."
+      },
+      {
+        "who": "Iván",
+        "text": "Pues no lo parece.",
+        "native": "Pois não parece."
+      },
+      {
+        "who": "Rosa",
+        "text": "Muy amable. ¿Y el señor del sombrero?",
+        "native": "Muito gentil. E o senhor de chapéu?"
+      },
+      {
+        "who": "Iván",
+        "text": "Eso pregunto yo.",
+        "native": "É o que eu pergunto."
+      },
+      {
+        "who": "Rosa",
+        "text": "No sé. Está en todas las fotos.",
+        "native": "Não sei. Está em todas as fotos."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-a1-u2-l1",
+      "kind": "lesson",
+      "title": "Mi familia",
+      "goal": "Falar dos parentes com mi, tu, su",
+      "icon": "house",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Esta es ___ madre. (minha)",
+          "native": "Esta é minha mãe.",
+          "options": [
+            "mi",
+            "mí",
+            "mis"
+          ],
+          "accepted": [
+            "mi"
+          ],
+          "traps": [
+            {
+              "match": "mí",
+              "note": "Com acento, mí vem depois de preposição: para mí."
+            },
+            {
+              "match": "mis",
+              "note": "Mis é para o plural."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Mi madre es alta.",
+              "native": "Minha mãe é alta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "padre",
+              "b": "pai"
+            },
+            {
+              "a": "madre",
+              "b": "mãe"
+            },
+            {
+              "a": "hijo",
+              "b": "filho"
+            },
+            {
+              "a": "abuela",
+              "b": "avó"
+            },
+            {
+              "a": "primo",
+              "b": "primo"
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Tus primos son simpáticos.",
+              "native": "Seus primos são simpáticos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como se diz “meus pais” em espanhol?",
+          "answer": "mis padres",
+          "wrong": [
+            {
+              "text": "mis países",
+              "note": "Países são “países”."
+            },
+            {
+              "text": "los mis padres",
+              "note": "O possessivo não leva artigo."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Su abuelo vive aquí.",
+              "native": "O avô dele mora aqui."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Meu avô mora aqui.",
+          "tokens": [
+            "Mi",
+            "abuelo",
+            "vive",
+            "aquí",
+            "el",
+            "mis",
+            "vives"
+          ],
+          "accepted": [
+            "Mi abuelo vive aquí"
+          ],
+          "traps": [
+            {
+              "match": "El mi abuelo vive aquí",
+              "note": "Sem artigo antes de mi."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Mi madre es alta.",
+              "native": "Minha mãe é alta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Tengo tres hijos, dos gatos y un marido. El marido es el que más ruido hace.",
+          "question": "Quem faz mais barulho?",
+          "answer": "O marido",
+          "wrong": [
+            {
+              "text": "Os gatos",
+              "note": "El marido es el que más ruido hace."
+            },
+            {
+              "text": "Os filhos",
+              "note": "Eles não são citados como barulhentos."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Tus primos son simpáticos.",
+              "native": "Seus primos são simpáticos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Sua irmã é médica.",
+          "accepted": [
+            "{Tu|Su} hermana es médica"
+          ],
+          "traps": [
+            {
+              "match": "Tu hermana es médico",
+              "note": "Feminino: médica."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Su abuelo vive aquí.",
+              "native": "O avô dele mora aqui."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mis abuelos viven en Sevilla.",
+          "native": "Meus avós moram em Sevilha.",
+          "accepted": [
+            "Mis abuelos viven en Sevilla."
+          ],
+          "traps": [
+            {
+              "match": "Mis abuelos vive en Sevilla",
+              "note": "Plural: viven."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Mi madre es alta.",
+              "native": "Minha mãe é alta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Los mis primos son de Perú.",
+          "native": "Meus primos são do Peru.",
+          "accepted": [
+            "Mis primos son de Perú"
+          ],
+          "traps": [
+            {
+              "match": "Mi primos son de Perú",
+              "note": "Plural: mis."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Tus primos son simpáticos.",
+              "native": "Seus primos são simpáticos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um colega pergunta sobre a foto na sua mesa.",
+          "lines": [
+            {
+              "who": "Colega",
+              "text": "¿Quién es la señora de la foto?"
+            }
+          ],
+          "answer": "Es mi abuela.",
+          "wrong": [
+            {
+              "text": "Es la mi abuela.",
+              "note": "O possessivo dispensa o artigo."
+            },
+            {
+              "text": "Soy mi abuela.",
+              "note": "Soy é “sou”. Ela é: es."
+            }
+          ],
+          "followUp": {
+            "who": "Colega",
+            "text": "Tiene tus ojos."
+          },
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Su abuelo vive aquí.",
+              "native": "O avô dele mora aqui."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Una foto",
+          "text": "Esta es mi familia. Mi padre es el del sombrero y mi madre es la que lo mira con paciencia. El perro cree que es mi hermano.",
+          "question": "Quem usa chapéu?",
+          "answer": "O pai",
+          "wrong": [
+            {
+              "text": "A mãe",
+              "note": "Ela olha com paciência."
+            },
+            {
+              "text": "O cachorro",
+              "note": "Ele só acha que é irmão."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Mi madre es alta.",
+              "native": "Minha mãe é alta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Mi familia es pequeña pero ruidosa.",
+          "native": "Minha família é pequena, mas barulhenta.",
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Tus primos son simpáticos.",
+              "native": "Seus primos são simpáticos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "¿Es tu padre?",
+          "accepted": [
+            "{É|Ele é} {o |}{seu|teu} pai"
+          ],
+          "traps": [
+            {
+              "match": "É seu padre",
+              "note": "Padre em espanhol é “pai”."
+            }
+          ],
+          "why": {
+            "rule": "Possessivos vêm sem artigo: mi casa, tu padre, su madre. No plural: mis, tus, sus.",
+            "example": {
+              "target": "Su abuelo vive aquí.",
+              "native": "O avô dele mora aqui."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u2-l2",
+      "kind": "lesson",
+      "title": "¿Cuántos años tienes?",
+      "goal": "Dizer a idade e contar até 50",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Yo ___ veinte años.",
+          "native": "Tenho vinte anos.",
+          "options": [
+            "tengo",
+            "soy",
+            "teno"
+          ],
+          "accepted": [
+            "tengo"
+          ],
+          "traps": [
+            {
+              "match": "soy",
+              "note": "Idade usa tener, não ser."
+            },
+            {
+              "match": "teno",
+              "note": "A primeira pessoa é irregular: tengo."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tengo un hermano.",
+              "native": "Tenho um irmão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "once",
+              "b": "11"
+            },
+            {
+              "a": "doce",
+              "b": "12"
+            },
+            {
+              "a": "quince",
+              "b": "15"
+            },
+            {
+              "a": "veinte",
+              "b": "20"
+            },
+            {
+              "a": "treinta",
+              "b": "30"
+            }
+          ],
+          "why": {
+            "rule": "Números: once, doce, trece, catorce, quince, dieciséis, veinte, veintiuno, treinta, cuarenta, cincuenta.",
+            "example": {
+              "target": "Tiene quince años.",
+              "native": "Tem quinze anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "¿Cuántos años tiene Lucía? Lucía tiene catorce años.",
+          "answer": "14",
+          "wrong": [
+            {
+              "text": "40",
+              "note": "Cuarenta é 40."
+            },
+            {
+              "text": "4",
+              "note": "Cuatro é 4."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Ella tiene treinta años.",
+              "native": "Ela tem trinta anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Quantos anos você tem?",
+          "tokens": [
+            "Cuántos",
+            "años",
+            "tienes",
+            "eres",
+            "cuánto",
+            "año"
+          ],
+          "accepted": [
+            "¿Cuántos años tienes?"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuántos años eres?",
+              "note": "Com idade, o verbo é tener."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tenemos dos gatos.",
+              "native": "Temos dois gatos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi abuelo dice que tiene veinte años. Tiene veinte años desde hace cincuenta.",
+          "question": "Quantos anos o avô realmente tem, aproximadamente?",
+          "answer": "Uns setenta",
+          "wrong": [
+            {
+              "text": "Vinte",
+              "note": "Ele tem “vinte” há cinquenta anos."
+            },
+            {
+              "text": "Cinquenta",
+              "note": "São os anos que se somam aos vinte."
+            }
+          ],
+          "why": {
+            "rule": "Números: once, doce, trece, catorce, quince, dieciséis, veinte, veintiuno, treinta, cuarenta, cincuenta.",
+            "example": {
+              "target": "Somos doce.",
+              "native": "Somos doze."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela tem trinta anos.",
+          "accepted": [
+            "{Ella |}tiene {treinta|30} años"
+          ],
+          "traps": [
+            {
+              "match": "Ella está con treinta años",
+              "note": "Use tener."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tengo un hermano.",
+              "native": "Tenho um irmão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Somos dieciséis primos.",
+          "native": "Somos dezesseis primos.",
+          "accepted": [
+            "Somos dieciséis primos@@Somos 16 primos"
+          ],
+          "traps": [
+            {
+              "match": "Somos diez y seis primos",
+              "note": "Escreve-se junto: dieciséis."
+            }
+          ],
+          "why": {
+            "rule": "Números: once, doce, trece, catorce, quince, dieciséis, veinte, veintiuno, treinta, cuarenta, cincuenta.",
+            "example": {
+              "target": "Tengo cuarenta años.",
+              "native": "Tenho quarenta anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Mi hijo es cinco años.",
+          "native": "Meu filho tem cinco anos.",
+          "accepted": [
+            "Mi hijo tiene {cinco|5} años"
+          ],
+          "traps": [
+            {
+              "match": "Mi hijo tengo cinco años",
+              "note": "Ele: tiene."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Ella tiene treinta años.",
+              "native": "Ela tem trinta anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na recepção de uma academia.",
+          "lines": [
+            {
+              "who": "Recepcionista",
+              "text": "¿Cuántos años tiene usted?"
+            }
+          ],
+          "answer": "Tengo veintidós años.",
+          "wrong": [
+            {
+              "text": "Soy veintidós años.",
+              "note": "Idade usa tener."
+            },
+            {
+              "text": "Tiene veintidós años.",
+              "note": "Falando de si: tengo."
+            }
+          ],
+          "followUp": {
+            "who": "Recepcionista",
+            "text": "Perfecto, firme aquí."
+          },
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tenemos dos gatos.",
+              "native": "Temos dois gatos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cumpleaños",
+          "text": "Hoy mi tía cumple cuarenta años. En la tarta hay doce velas, porque, según ella, las otras no cuentan.",
+          "question": "Quantas velas há no bolo?",
+          "answer": "Doze",
+          "wrong": [
+            {
+              "text": "Quarenta",
+              "note": "É a idade dela, não o número de velas."
+            },
+            {
+              "text": "Nenhuma",
+              "note": "Há doze."
+            }
+          ],
+          "why": {
+            "rule": "Números: once, doce, trece, catorce, quince, dieciséis, veinte, veintiuno, treinta, cuarenta, cincuenta.",
+            "example": {
+              "target": "Tiene quince años.",
+              "native": "Tem quinze anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Tengo veinticinco años.",
+          "native": "Tenho vinte e cinco anos.",
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tengo un hermano.",
+              "native": "Tenho um irmão."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Mi primo tiene once años.",
+          "accepted": [
+            "{O meu|Meu} primo tem {onze|11} anos"
+          ],
+          "traps": [
+            {
+              "match": "Meu primo tem doze anos",
+              "note": "Once é onze."
+            }
+          ],
+          "why": {
+            "rule": "Números: once, doce, trece, catorce, quince, dieciséis, veinte, veintiuno, treinta, cuarenta, cincuenta.",
+            "example": {
+              "target": "Somos doce.",
+              "native": "Somos doze."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u2-l3",
+      "kind": "lesson",
+      "title": "¿Cómo es?",
+      "goal": "Descrever pessoas",
+      "icon": "face",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi madre es ___.",
+          "native": "Minha mãe é alta.",
+          "options": [
+            "alta",
+            "alto",
+            "altas"
+          ],
+          "accepted": [
+            "alta"
+          ],
+          "traps": [
+            {
+              "match": "alto",
+              "note": "Madre é feminino: alta."
+            },
+            {
+              "match": "altas",
+              "note": "Só uma pessoa: singular."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Mi padre es alto.",
+              "native": "Meu pai é alto."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "alto",
+              "b": "alto"
+            },
+            {
+              "a": "bajo",
+              "b": "baixo"
+            },
+            {
+              "a": "rubio",
+              "b": "loiro"
+            },
+            {
+              "a": "moreno",
+              "b": "moreno"
+            },
+            {
+              "a": "simpático",
+              "b": "simpático"
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Ellas son rubias.",
+              "native": "Elas são loiras."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Complete: “Es ___ simpático.”",
+          "answer": "muy",
+          "wrong": [
+            {
+              "text": "mucho",
+              "note": "Antes de adjetivo, muy."
+            },
+            {
+              "text": "muito",
+              "note": "Essa é a palavra portuguesa."
+            }
+          ],
+          "why": {
+            "rule": "Muy vem antes de adjetivo: muy alto. Mucho acompanha substantivo e concorda: muchos primos, mucha gente.",
+            "example": {
+              "target": "Es muy simpática.",
+              "native": "Ela é muito simpática."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Meus irmãos são muito altos.",
+          "tokens": [
+            "Mis",
+            "hermanos",
+            "son",
+            "muy",
+            "altos",
+            "mucho",
+            "alto",
+            "es"
+          ],
+          "accepted": [
+            "Mis hermanos son muy altos"
+          ],
+          "traps": [
+            {
+              "match": "Mis hermanos son mucho altos",
+              "note": "Antes de adjetivo, muy."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "El niño es tímido.",
+              "native": "O menino é tímido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi jefe es bajo, calvo y muy serio. Mi jefe también es mi padre, así que yo tengo un problema de futuro.",
+          "question": "Por que a pessoa se preocupa?",
+          "answer": "Pode ficar parecida com o chefe, que é seu pai",
+          "wrong": [
+            {
+              "text": "O chefe vai demiti-la",
+              "note": "Nada se diz de demissão."
+            },
+            {
+              "text": "O pai é alto demais",
+              "note": "Ele é baixo."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Mi padre es alto.",
+              "native": "Meu pai é alto."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela é loira e simpática.",
+          "accepted": [
+            "{Ella |}es rubia y simpática"
+          ],
+          "traps": [
+            {
+              "match": "Ella es rubio y simpático",
+              "note": "Feminino: rubia, simpática."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Ellas son rubias.",
+              "native": "Elas são loiras."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tu tía es muy graciosa.",
+          "native": "Sua tia é muito engraçada.",
+          "accepted": [
+            "Tu tía es muy graciosa."
+          ],
+          "traps": [
+            {
+              "match": "Tu tía es mui graciosa",
+              "note": "Em espanhol, muy."
+            }
+          ],
+          "why": {
+            "rule": "Muy vem antes de adjetivo: muy alto. Mucho acompanha substantivo e concorda: muchos primos, mucha gente.",
+            "example": {
+              "target": "Tengo muchos tíos.",
+              "native": "Tenho muitos tios."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Tengo muy amigos.",
+          "native": "Tenho muitos amigos.",
+          "accepted": [
+            "Tengo muchos amigos"
+          ],
+          "traps": [
+            {
+              "match": "Tengo mucho amigos",
+              "note": "Concorda: muchos."
+            }
+          ],
+          "why": {
+            "rule": "Muy vem antes de adjetivo: muy alto. Mucho acompanha substantivo e concorda: muchos primos, mucha gente.",
+            "example": {
+              "target": "Hay mucha gente.",
+              "native": "Há muita gente."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Você vai buscar um desconhecido na estação.",
+          "lines": [
+            {
+              "who": "Amiga",
+              "text": "¿Cómo es tu primo?"
+            }
+          ],
+          "answer": "Es alto y moreno, y lleva gafas.",
+          "wrong": [
+            {
+              "text": "Está alto y moreno, y lleva gafas.",
+              "note": "Característica usa ser: es."
+            },
+            {
+              "text": "Es alta y morena, y lleva gafas.",
+              "note": "Primo é masculino."
+            }
+          ],
+          "followUp": {
+            "who": "Amiga",
+            "text": "Como media estación."
+          },
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "El niño es tímido.",
+              "native": "O menino é tímido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mi vecina",
+          "text": "Mi vecina es muy mayor y muy pequeña. Tiene un perro enorme. Cuando salen a la calle, no sé quién pasea a quién.",
+          "question": "Como é a vizinha?",
+          "answer": "Idosa e pequena",
+          "wrong": [
+            {
+              "text": "Jovem e alta",
+              "note": "Mayor é idosa; pequeña é pequena."
+            },
+            {
+              "text": "Enorme",
+              "note": "Enorme é o cachorro."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Mi padre es alto.",
+              "native": "Meu pai é alto."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Mi hermana es morena y muy lista.",
+          "native": "Minha irmã é morena e muito esperta.",
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Ellas son rubias.",
+              "native": "Elas são loiras."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Mis padres son muy tranquilos.",
+          "accepted": [
+            "{Os meus|Meus} pais são muito {calmos|tranquilos}"
+          ],
+          "traps": [
+            {
+              "match": "Meus padres são muito tranquilos",
+              "note": "Padres é “pais”."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "El niño es tímido.",
+              "native": "O menino é tímido."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u2-l4",
+      "kind": "lesson",
+      "title": "Los niños y las niñas",
+      "goal": "Usar o plural e os artigos",
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ niños están en casa.",
+          "native": "As crianças estão em casa.",
+          "options": [
+            "Los",
+            "Las",
+            "El"
+          ],
+          "accepted": [
+            "Los"
+          ],
+          "traps": [
+            {
+              "match": "Las",
+              "note": "Niños é masculino (ou misto): los."
+            },
+            {
+              "match": "El",
+              "note": "El é singular."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los niños juegan.",
+              "native": "As crianças brincam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "el hombre",
+              "b": "o homem"
+            },
+            {
+              "a": "la mujer",
+              "b": "a mulher"
+            },
+            {
+              "a": "el niño",
+              "b": "o menino"
+            },
+            {
+              "a": "los hijos",
+              "b": "os filhos"
+            },
+            {
+              "a": "las hijas",
+              "b": "as filhas"
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Las mujeres hablan.",
+              "native": "As mulheres conversam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual é o plural de “la mujer”?",
+          "answer": "las mujeres",
+          "wrong": [
+            {
+              "text": "las mujers",
+              "note": "Depois de consoante: es."
+            },
+            {
+              "text": "los mujeres",
+              "note": "Mujer é feminino: las."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los padres de Ana.",
+              "native": "Os pais da Ana."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "As mães falam muito.",
+          "tokens": [
+            "Las",
+            "madres",
+            "hablan",
+            "mucho",
+            "los",
+            "madre",
+            "muy"
+          ],
+          "accepted": [
+            "Las madres hablan mucho"
+          ],
+          "traps": [
+            {
+              "match": "Las madres hablan muy",
+              "note": "Depois de verbo, mucho."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los niños juegan.",
+              "native": "As crianças brincam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Los señores del tercero tienen un loro. El loro imita a las señoras del segundo, y las señoras no están contentas.",
+          "question": "Quem não está contente?",
+          "answer": "As senhoras do segundo andar",
+          "wrong": [
+            {
+              "text": "O papagaio",
+              "note": "Ele imita, feliz."
+            },
+            {
+              "text": "Os senhores do terceiro",
+              "note": "São os donos do papagaio."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Las mujeres hablan.",
+              "native": "As mulheres conversam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Os pais de Ana são professores.",
+          "accepted": [
+            "Los padres de Ana son profesores"
+          ],
+          "traps": [
+            {
+              "match": "Los padres de Ana son profesor",
+              "note": "Plural: profesores."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los niños juegan.",
+              "native": "As crianças brincam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Las niñas juegan en el jardín.",
+          "native": "As meninas brincam no jardim.",
+          "accepted": [
+            "Las niñas juegan en el jardín."
+          ],
+          "traps": [
+            {
+              "match": "Las niña juega en el jardín",
+              "note": "São várias: niñas juegan."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Las mujeres hablan.",
+              "native": "As mulheres conversam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Los hombre son altos.",
+          "native": "Os homens são altos.",
+          "accepted": [
+            "Los hombres son altos"
+          ],
+          "traps": [
+            {
+              "match": "Los hombres son alto",
+              "note": "O adjetivo também vai ao plural."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los padres de Ana.",
+              "native": "Os pais da Ana."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa festa, perguntam pelas crianças.",
+          "lines": [
+            {
+              "who": "Anfitriona",
+              "text": "¿Dónde están los niños?"
+            }
+          ],
+          "answer": "Están en la cocina, con los abuelos.",
+          "wrong": [
+            {
+              "text": "Está en la cocina, con los abuelos.",
+              "note": "Eles: están."
+            },
+            {
+              "text": "Están en la cocina, con las abuelos.",
+              "note": "Abuelos pede los."
+            }
+          ],
+          "followUp": {
+            "who": "Anfitriona",
+            "text": "Adiós, galletas."
+          },
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los niños juegan.",
+              "native": "As crianças brincam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Aviso",
+          "text": "Señores vecinos: los gatos del portal no son de nadie. Los bocadillos que desaparecen, tampoco. Firmado: las vecinas del primero.",
+          "question": "Quem assina o aviso?",
+          "answer": "As vizinhas do primeiro andar",
+          "wrong": [
+            {
+              "text": "Os gatos",
+              "note": "Gatos não assinam."
+            },
+            {
+              "text": "Os senhores vizinhos",
+              "note": "O aviso é dirigido a eles."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Las mujeres hablan.",
+              "native": "As mulheres conversam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Los abuelos cuentan muchas historias.",
+          "native": "Os avós contam muitas histórias.",
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los padres de Ana.",
+              "native": "Os pais da Ana."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Las mujeres de mi familia son fuertes.",
+          "accepted": [
+            "As mulheres da minha família são fortes"
+          ],
+          "traps": [
+            {
+              "match": "As mulheres de minha familiar são fortes",
+              "note": "Familia é “família”."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Los niños juegan.",
+              "native": "As crianças brincam."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u2-l5",
+      "kind": "lesson",
+      "title": "Novio, nieto y otros",
+      "goal": "Não cair nos falsos amigos",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "El hijo de mi hijo es mi ___.",
+          "native": "O filho do meu filho é meu neto.",
+          "options": [
+            "nieto",
+            "neto",
+            "novio"
+          ],
+          "accepted": [
+            "nieto"
+          ],
+          "traps": [
+            {
+              "match": "neto",
+              "note": "Neto, em espanhol, é “líquido” (peso neto)."
+            },
+            {
+              "match": "novio",
+              "note": "Novio é “namorado”."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Mi novio es médico.",
+              "native": "Meu namorado é médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "novio",
+              "b": "namorado"
+            },
+            {
+              "a": "nieto",
+              "b": "neto"
+            },
+            {
+              "a": "apellido",
+              "b": "sobrenome"
+            },
+            {
+              "a": "apodo",
+              "b": "apelido"
+            },
+            {
+              "a": "niño",
+              "b": "criança, menino"
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Es mi nieta.",
+              "native": "É minha neta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Ana tiene novio” significa que Ana tem:",
+          "answer": "um namorado",
+          "wrong": [
+            {
+              "text": "um noivo de casamento marcado, só isso",
+              "note": "Novio é, em geral, namorado. Noivo com anel é prometido."
+            },
+            {
+              "text": "um neto",
+              "note": "Neto é nieto."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "El niño tiene sueño.",
+              "native": "O menino está com sono."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O sobrenome dele é García.",
+          "tokens": [
+            "Su",
+            "apellido",
+            "es",
+            "García",
+            "apodo",
+            "tu",
+            "nombre"
+          ],
+          "accepted": [
+            "Su apellido es García"
+          ],
+          "traps": [
+            {
+              "match": "Su apodo es García",
+              "note": "Apodo é “apelido”."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Mi novio es médico.",
+              "native": "Meu namorado é médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi abuela pregunta si tengo novio. Le digo que no. Ella me presenta al nieto de una amiga. Otra vez.",
+          "question": "O que a avó faz?",
+          "answer": "Apresenta o neto de uma amiga",
+          "wrong": [
+            {
+              "text": "Apresenta a própria neta",
+              "note": "É o nieto de una amiga."
+            },
+            {
+              "text": "Conta que ela tem namorado",
+              "note": "Ela pergunta."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Es mi nieta.",
+              "native": "É minha neta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Qual é o seu apelido?",
+          "accepted": [
+            "¿Cuál es tu apodo",
+            "¿Cuál es su apodo"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuál es tu apellido",
+              "note": "Apellido é “sobrenome”."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "El niño tiene sueño.",
+              "native": "O menino está com sono."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mi novio tiene un apellido muy largo.",
+          "native": "Meu namorado tem um sobrenome muito comprido.",
+          "accepted": [
+            "Mi novio tiene un apellido muy largo."
+          ],
+          "traps": [
+            {
+              "match": "Mi novio tiene un apellido mui largo",
+              "note": "Escreve-se muy."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Mi novio es médico.",
+              "native": "Meu namorado é médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Mi neta se llama Sol y tiene dos anos.",
+          "native": "Minha neta se chama Sol e tem dois anos.",
+          "accepted": [
+            "Mi nieta se llama Sol y tiene dos años"
+          ],
+          "traps": [
+            {
+              "match": "Mi nieta se llama Sol y tiene dos anos",
+              "note": "Anos é outra coisa: a idade é años, com ñ."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Es mi nieta.",
+              "native": "É minha neta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um formulário é lido em voz alta.",
+          "lines": [
+            {
+              "who": "Funcionaria",
+              "text": "¿Su apellido, por favor?"
+            }
+          ],
+          "answer": "Souza, con zeta.",
+          "wrong": [
+            {
+              "text": "Me llaman Juju, desde niña.",
+              "note": "Ela pede o sobrenome, não o apelido."
+            },
+            {
+              "text": "Soy Souza años.",
+              "note": "Não é a idade."
+            }
+          ],
+          "followUp": {
+            "who": "Funcionaria",
+            "text": "Con zeta. Muy bien."
+          },
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "El niño tiene sueño.",
+              "native": "O menino está com sono."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Un mensaje",
+          "text": "Abuela: los niños están bien. La pequeña está exquisita con su vestido. No te preocupes: nadie se la va a comer.",
+          "question": "O que “exquisita” quer dizer aqui?",
+          "answer": "Encantadora",
+          "wrong": [
+            {
+              "text": "Esquisita",
+              "note": "Exquisito é elogio: delicioso, refinado."
+            },
+            {
+              "text": "Suja",
+              "note": "Nada se diz sobre sujeira."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Mi novio es médico.",
+              "native": "Meu namorado é médico."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Mis nietos son mi alegría.",
+          "native": "Meus netos são minha alegria.",
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "Es mi nieta.",
+              "native": "É minha neta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Ella es la novia de mi hermano.",
+          "accepted": [
+            "Ela é a namorada do meu irmão"
+          ],
+          "traps": [
+            {
+              "match": "Ela é a noiva do meu tio",
+              "note": "Hermano é “irmão”."
+            }
+          ],
+          "why": {
+            "rule": "Falsos amigos da família: nieto é neto, novio é namorado, apellido é sobrenome, niño é criança.",
+            "example": {
+              "target": "El niño tiene sueño.",
+              "native": "O menino está com sono."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u2-l6",
+      "kind": "review",
+      "title": "La cena familiar",
+      "goal": "Juntar tudo numa noite em família",
+      "icon": "plate",
+      "exercises": [
+        {
+          "id": "es-a1-u2-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "¿___ es el señor del bigote?",
+          "native": "Quem é o senhor de bigode?",
+          "options": [
+            "Quién",
+            "Qué",
+            "Cuál"
+          ],
+          "accepted": [
+            "Quién"
+          ],
+          "traps": [
+            {
+              "match": "Qué",
+              "note": "Para pessoas, quién."
+            },
+            {
+              "match": "Cuál",
+              "note": "Cuál escolhe entre opções. Para identificar uma pessoa, quién."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Cuántos años tienes?",
+              "native": "Quantos anos você tem?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "¿Quién es?",
+              "b": "Quem é?"
+            },
+            {
+              "a": "¿Cómo es?",
+              "b": "Como ele é?"
+            },
+            {
+              "a": "¿Cuántos son?",
+              "b": "Quantos são?"
+            },
+            {
+              "a": "¿Dónde está?",
+              "b": "Onde está?"
+            },
+            {
+              "a": "¿Qué edad tiene?",
+              "b": "Que idade tem?"
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Cómo es tu jefe?",
+              "native": "Como é seu chefe?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Para perguntar como alguém é fisicamente, você diz:",
+          "answer": "¿Cómo es tu tío?",
+          "wrong": [
+            {
+              "text": "¿Cómo está tu tío?",
+              "note": "Isso pergunta como ele vai de saúde."
+            },
+            {
+              "text": "¿Quién es tu tío?",
+              "note": "Isso pergunta quem ele é."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Quién es?",
+              "native": "Quem é?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Quantos irmãos você tem?",
+          "tokens": [
+            "Cuántos",
+            "hermanos",
+            "tienes",
+            "cuántas",
+            "tiene",
+            "hermanas"
+          ],
+          "accepted": [
+            "¿Cuántos hermanos tienes?"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuántas hermanos tienes?",
+              "note": "Hermanos pede cuántos."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Cuántos años tienes?",
+              "native": "Quantos anos você tem?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi cuñado es muy gracioso, según mi cuñado.",
+          "question": "Quem acha o cunhado engraçado?",
+          "answer": "Ele mesmo",
+          "wrong": [
+            {
+              "text": "A família toda",
+              "note": "Según mi cuñado: só ele."
+            },
+            {
+              "text": "Ninguém, nem ele",
+              "note": "Ele acha."
+            }
+          ],
+          "why": {
+            "rule": "Para descrever, ser + adjetivo, que concorda em gênero e número: alto, alta, altos, altas.",
+            "example": {
+              "target": "Mi padre es alto.",
+              "native": "Meu pai é alto."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Quem é aquela menina?",
+          "accepted": [
+            "¿Quién es {esa|aquella} {niña|chica}"
+          ],
+          "traps": [
+            {
+              "match": "¿Quién es esa nieta",
+              "note": "Nieta é “neta”."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Cómo es tu jefe?",
+              "native": "Como é seu chefe?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tenemos una familia enorme.",
+          "native": "Temos uma família enorme.",
+          "accepted": [
+            "Tenemos una familia enorme."
+          ],
+          "traps": [
+            {
+              "match": "Tenemos una familia enormes",
+              "note": "Singular: enorme."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Ella tiene treinta años.",
+              "native": "Ela tem trinta anos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Mis tíos es muy simpático.",
+          "native": "Meus tios são muito simpáticos.",
+          "accepted": [
+            "Mis tíos son muy simpáticos"
+          ],
+          "traps": [
+            {
+              "match": "Mis tíos son mucho simpáticos",
+              "note": "Antes de adjetivo, muy."
+            }
+          ],
+          "why": {
+            "rule": "Plural: vogal ganha s (hijo, hijos) e consoante ganha es (mujer, mujeres). O artigo acompanha: el, la, los, las.",
+            "example": {
+              "target": "Las mujeres hablan.",
+              "native": "As mulheres conversam."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua sogra oferece o terceiro prato.",
+          "lines": [
+            {
+              "who": "Suegra",
+              "text": "¿Un poco más?"
+            }
+          ],
+          "answer": "Gracias, está muy rico, pero no puedo más.",
+          "wrong": [
+            {
+              "text": "Gracias, está mucho rico, pero no puedo más.",
+              "note": "Antes de adjetivo, muy."
+            },
+            {
+              "text": "Gracias, está muy exquisito el perro.",
+              "note": "Perro é cachorro."
+            }
+          ],
+          "followUp": {
+            "who": "Suegra",
+            "text": "Un poquito."
+          },
+          "why": {
+            "rule": "Muy vem antes de adjetivo: muy alto. Mucho acompanha substantivo e concorda: muchos primos, mucha gente.",
+            "example": {
+              "target": "Es muy simpática.",
+              "native": "Ela é muito simpática."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "La mesa",
+          "text": "En la mesa somos once. Mi tío habla, mi madre sirve, mi abuela opina y yo como. Cada uno tiene su trabajo.",
+          "question": "O que faz quem narra?",
+          "answer": "Come",
+          "wrong": [
+            {
+              "text": "Serve",
+              "note": "Quem serve é a mãe."
+            },
+            {
+              "text": "Opina",
+              "note": "Quem opina é a avó."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Quién es?",
+              "native": "Quem é?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "¿Cuántos sois en tu familia?",
+          "native": "Quantos são na sua família?",
+          "why": {
+            "rule": "Perguntas: quién é “quem”, cuántos é “quantos”, cómo es pede a descrição.",
+            "example": {
+              "target": "¿Cuántos años tienes?",
+              "native": "Quantos anos você tem?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u2-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "No tengo hermanos, pero tengo muchos primos.",
+          "accepted": [
+            "{Eu |}não tenho irmãos, mas {eu |}tenho muitos primos"
+          ],
+          "traps": [
+            {
+              "match": "Não tenho irmãos, pelo tenho muito primos",
+              "note": "Pero é “mas”."
+            }
+          ],
+          "why": {
+            "rule": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. Idade usa tener: tengo veinte años.",
+            "example": {
+              "target": "Tenemos dos gatos.",
+              "native": "Temos dois gatos."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2364 @@
+{
+  "id": "en-c1-u3",
+  "lang": "en",
+  "level": "c1",
+  "number": 3,
+  "title": "Mundo acadêmico",
+  "objective": "Ler e escrever textos acadêmicos: citar, comparar autores e afirmar com cautela",
+  "vocabulary": [
+    {
+      "term": "argue",
+      "native": "defender, argumentar",
+      "example": {
+        "target": "She argues well.",
+        "native": "Ela argumenta bem."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "dispute",
+      "native": "contestar",
+      "example": {
+        "target": "Nobody disputes that.",
+        "native": "Ninguém contesta isso."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "finding",
+      "native": "descoberta, resultado",
+      "example": {
+        "target": "The findings are clear.",
+        "native": "Os resultados são claros."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "assume",
+      "native": "presumir",
+      "example": {
+        "target": "I assume you're ready.",
+        "native": "Presumo que esteja pronto."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "remain",
+      "native": "permanecer",
+      "example": {
+        "target": "Two questions remain.",
+        "native": "Restam duas perguntas."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "survey",
+      "native": "pesquisa de opinião",
+      "example": {
+        "target": "Fill in the survey.",
+        "native": "Preencha a pesquisa."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "examine",
+      "native": "examinar",
+      "example": {
+        "target": "We examined every case.",
+        "native": "Examinamos todos os casos."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "unclear",
+      "native": "pouco claro",
+      "example": {
+        "target": "The reason is unclear.",
+        "native": "O motivo não está claro."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "unlike",
+      "native": "ao contrário de",
+      "example": {
+        "target": "Unlike me, he's patient.",
+        "native": "Ao contrário de mim, ele é paciente."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "previous",
+      "native": "anterior",
+      "example": {
+        "target": "See the previous page.",
+        "native": "Veja a página anterior."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "in line with",
+      "native": "de acordo com",
+      "example": {
+        "target": "It's in line with the law.",
+        "native": "Está de acordo com a lei."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "sum up",
+      "native": "resumir",
+      "example": {
+        "target": "Let me sum up.",
+        "native": "Deixe-me resumir."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "to some extent",
+      "native": "até certo ponto",
+      "example": {
+        "target": "I agree to some extent.",
+        "native": "Concordo até certo ponto."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "associated with",
+      "native": "associado a",
+      "example": {
+        "target": "Pain is associated with stress.",
+        "native": "Dor está associada a estresse."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "grant",
+      "native": "bolsa, verba",
+      "example": {
+        "target": "We got the grant.",
+        "native": "Conseguimos a verba."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "conclusive",
+      "native": "conclusivo",
+      "example": {
+        "target": "It isn't conclusive.",
+        "native": "Não é conclusivo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "carry out",
+      "native": "realizar",
+      "example": {
+        "target": "They carried out a test.",
+        "native": "Realizaram um teste."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "criterion, criteria",
+      "native": "critério, critérios",
+      "example": {
+        "target": "What are the criteria?",
+        "native": "Quais são os critérios?"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "research",
+      "native": "pesquisa",
+      "example": {
+        "target": "Research takes years.",
+        "native": "Pesquisa leva anos."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "hypothesis",
+      "native": "hipótese",
+      "example": {
+        "target": "Test your hypothesis.",
+        "native": "Teste sua hipótese."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "reporting-academic",
+      "title": "A força do verbo de citação",
+      "explanation": [
+        "O verbo diz ao leitor quanto confiar na ideia citada."
+      ],
+      "table": {
+        "head": [
+          "Força",
+          "Verbos"
+        ],
+        "rows": [
+          [
+            "forte",
+            "shows / demonstrates / establishes"
+          ],
+          [
+            "média",
+            "argues / finds / maintains"
+          ],
+          [
+            "fraca",
+            "suggests / implies / speculates"
+          ],
+          [
+            "com dúvida",
+            "claims / alleges"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Rossi maintains that the text is a forgery.",
+          "native": "Rossi sustenta que o texto é uma falsificação."
+        },
+        {
+          "target": "The results imply a different cause.",
+          "native": "Os resultados sugerem outra causa."
+        }
+      ],
+      "watchOut": "Discuss, describe e examine pedem substantivo, nunca that + frase."
+    },
+    {
+      "id": "academic-impersonal",
+      "title": "Escrever sem “eu”",
+      "explanation": [
+        "Passiva (was measured), it + passiva (it is assumed that) e sujeito não humano (the table shows)."
+      ],
+      "examples": [
+        {
+          "target": "The interviews were recorded.",
+          "native": "As entrevistas foram gravadas."
+        },
+        {
+          "target": "Table 1 compares the groups.",
+          "native": "A Tabela 1 compara os grupos."
+        }
+      ],
+      "watchOut": "We é aceito em muitas áreas, para decisões dos autores: we chose, we excluded."
+    },
+    {
+      "id": "noun-verb-academic",
+      "title": "Combinações acadêmicas",
+      "explanation": [
+        "Aprenda o par completo, não só o substantivo."
+      ],
+      "table": {
+        "head": [
+          "Substantivo",
+          "Verbo"
+        ],
+        "rows": [
+          [
+            "research",
+            "conduct / carry out"
+          ],
+          [
+            "a conclusion",
+            "reach / draw"
+          ],
+          [
+            "evidence",
+            "provide / find"
+          ],
+          [
+            "a hypothesis",
+            "test / reject"
+          ],
+          [
+            "an argument",
+            "put forward / challenge"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "We can draw two conclusions.",
+          "native": "Podemos tirar duas conclusões."
+        },
+        {
+          "target": "They put forward a new theory.",
+          "native": "Eles propuseram uma nova teoria."
+        }
+      ],
+      "watchOut": "Research e evidence não têm plural."
+    },
+    {
+      "id": "correlation-cause",
+      "title": "Junto não é por causa",
+      "explanation": [
+        "Escolha o verbo conforme a prova."
+      ],
+      "table": {
+        "head": [
+          "Associação",
+          "Causa"
+        ],
+        "rows": [
+          [
+            "is linked to",
+            "causes"
+          ],
+          [
+            "is associated with",
+            "leads to"
+          ],
+          [
+            "tends to accompany",
+            "results in"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Poverty is linked to poor health.",
+          "native": "A pobreza está ligada à saúde ruim."
+        },
+        {
+          "target": "The leak resulted in a fire.",
+          "native": "O vazamento resultou num incêndio."
+        }
+      ],
+      "watchOut": "Result in é “causar”. Result from é “ser causado por”."
+    }
+  ],
+  "dialogue": {
+    "title": "A nota de rodapé",
+    "setting": "Tomás mostra o rascunho da tese à orientadora, Dr. Quill.",
+    "lines": [
+      {
+        "who": "Quill",
+        "text": "Your argument is persuasive, but one source worries me.",
+        "native": "Seu argumento convence, mas uma fonte me preocupa."
+      },
+      {
+        "who": "Tomás",
+        "text": "Which one?",
+        "native": "Qual delas?"
+      },
+      {
+        "who": "Quill",
+        "text": "Footnote 48. “Personal communication, my grandmother.”",
+        "native": "Nota 48. “Comunicação pessoal, minha avó.”"
+      },
+      {
+        "who": "Tomás",
+        "text": "She lived through the events in question.",
+        "native": "Ela viveu os acontecimentos em questão."
+      },
+      {
+        "who": "Quill",
+        "text": "I don't dispute that. You write that she “demonstrates” that the mayor was a thief.",
+        "native": "Não contesto isso. Você escreve que ela “demonstra” que o prefeito era ladrão."
+      },
+      {
+        "who": "Tomás",
+        "text": "“Suggests”?",
+        "native": "“Sugere”?"
+      },
+      {
+        "who": "Quill",
+        "text": "“Maintains”, perhaps. Contrary to the official version.",
+        "native": "“Sustenta”, talvez. Ao contrário da versão oficial."
+      },
+      {
+        "who": "Tomás",
+        "text": "She also has the receipts.",
+        "native": "Ela também tem os recibos."
+      },
+      {
+        "who": "Quill",
+        "text": "The receipts?",
+        "native": "Os recibos?"
+      },
+      {
+        "who": "Tomás",
+        "text": "Three boxes. Under the bed.",
+        "native": "Três caixas. Debaixo da cama."
+      },
+      {
+        "who": "Quill",
+        "text": "Tomás, further research is needed. Get your coat.",
+        "native": "Tomás, são necessárias mais pesquisas. Pegue seu casaco."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en-c1-u3-l1",
+      "kind": "lesson",
+      "title": "Segundo a autora…",
+      "goal": "Citar com o verbo certo",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "In her latest book, Marsh ___ that boredom is useful, though she admits the evidence is thin.",
+          "native": "Em seu último livro, Marsh defende que o tédio é útil, embora admita que as provas são poucas.",
+          "options": [
+            "argues",
+            "proves",
+            "discusses"
+          ],
+          "accepted": [
+            "argues"
+          ],
+          "traps": [
+            {
+              "match": "proves",
+              "note": "Prove não combina com provas escassas."
+            },
+            {
+              "match": "discusses",
+              "note": "Discuss pede um substantivo, não that + frase."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Lee argues that cities are healthier.",
+              "native": "Lee defende que as cidades são mais saudáveis."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "argue",
+              "b": "defender uma posição"
+            },
+            {
+              "a": "note",
+              "b": "observar"
+            },
+            {
+              "a": "dispute",
+              "b": "contestar"
+            },
+            {
+              "a": "demonstrate",
+              "b": "mostrar com provas"
+            },
+            {
+              "a": "assume",
+              "b": "partir do princípio de que"
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "The author notes a change.",
+              "native": "O autor observa uma mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Vance claims that dogs understand irony.” O que o verbo claims sugere?",
+          "answer": "Quem escreve não está convencido",
+          "wrong": [
+            {
+              "text": "Quem escreve concorda",
+              "note": "Para concordar, usaria shows ou demonstrates."
+            },
+            {
+              "text": "Vance fez a prova definitiva",
+              "note": "Claim afirma sem garantir prova."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Their data demonstrates the opposite.",
+              "native": "Os dados deles demonstram o contrário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Nas palavras da autora, a memória é um editor.",
+          "tokens": [
+            "As",
+            "the",
+            "author",
+            "puts",
+            "it",
+            "memory",
+            "is",
+            "an",
+            "editor",
+            "says",
+            "like",
+            "that"
+          ],
+          "accepted": [
+            "As the author puts it, memory is an editor."
+          ],
+          "traps": [
+            {
+              "match": "As the author puts, memory is an editor",
+              "note": "Falta it: as the author puts it."
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "In other words, the sample was too small.",
+              "native": "Em outras palavras, a amostra era pequena demais."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "In my thesis I cited one professor forty times. He turned out to be on my committee. He asked me only one question: whether I had read anybody else.",
+          "question": "O que o professor apontou?",
+          "answer": "A falta de outras fontes",
+          "wrong": [
+            {
+              "text": "O excesso de elogios",
+              "note": "A pergunta mostra que ele quer mais leituras."
+            },
+            {
+              "text": "Um erro nas citações",
+              "note": "As citações não estavam erradas. Só vinham todas dele."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Lee argues that cities are healthier.",
+              "native": "Lee defende que as cidades são mais saudáveis."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Os autores sugerem que o clima influencia o humor.",
+          "accepted": [
+            "The authors suggest {that |}{the |}{weather|climate} {influences|affects} {mood|our mood|people's mood}"
+          ],
+          "traps": [
+            {
+              "match": "The authors suggest the climate to influence mood",
+              "note": "Suggest pede that + frase."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "The author notes a change.",
+              "native": "O autor observa uma mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "The findings have since been disputed.",
+          "native": "Desde então, as descobertas têm sido contestadas.",
+          "accepted": [
+            "The findings have since been disputed."
+          ],
+          "traps": [
+            {
+              "match": "The findings have since being disputed",
+              "note": "Depois de have, o particípio: been."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Their data demonstrates the opposite.",
+              "native": "Os dados deles demonstram o contrário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "The study discusses that children need more sleep.",
+          "native": "O estudo defende que as crianças precisam de mais sono.",
+          "accepted": [
+            "The study {argues|suggests|shows|claims|states|finds} {that |}children need more sleep"
+          ],
+          "traps": [
+            {
+              "match": "The study discuss that children need more sleep",
+              "note": "Discuss não pede that + frase. Use argues ou suggests."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Lee argues that cities are healthier.",
+              "native": "Lee defende que as cidades são mais saudáveis."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua orientadora comenta um parágrafo seu.",
+          "lines": [
+            {
+              "who": "Tutor",
+              "text": "You write that Ng “proves” this. With twelve participants?"
+            }
+          ],
+          "answer": "You're right. “Suggests” would be more accurate.",
+          "wrong": [
+            {
+              "text": "You're right. “Suggest” would be more accurately.",
+              "note": "Depois de be, o adjetivo: accurate."
+            },
+            {
+              "text": "You have reason. “Suggests” would be more accurate.",
+              "note": "“Ter razão” é be right."
+            }
+          ],
+          "followUp": {
+            "who": "Tutor",
+            "text": "Exactly. Verbs are promises."
+          },
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "The author notes a change.",
+              "native": "O autor observa uma mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "A cadeia de citações",
+          "text": "For decades, articles repeated that people swallow eight spiders a year in their sleep. Each author cited an earlier one. When a journalist finally followed the chain to its end, there was nothing there: no study, no spider. A citation tells you who said something. It does not tell you that anybody checked.",
+          "question": "Qual é a lição?",
+          "answer": "Uma citação não garante que algo foi verificado",
+          "wrong": [
+            {
+              "text": "Citar autores antigos é errado",
+              "note": "O problema não é a idade da fonte, é ninguém ter checado."
+            },
+            {
+              "text": "As aranhas são perigosas",
+              "note": "O caso das aranhas é só o exemplo de um mito."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Their data demonstrates the opposite.",
+              "native": "Os dados deles demonstram o contrário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "The authors argue that more research is needed.",
+          "native": "Os autores defendem que são necessárias mais pesquisas.",
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Lee argues that cities are healthier.",
+              "native": "Lee defende que as cidades são mais saudáveis."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "As the saying goes, correlation is not causation.",
+          "accepted": [
+            "Como {diz o ditado|se diz|se costuma dizer}{,|} correlação não é {causalidade|causa|causação}"
+          ],
+          "traps": [
+            {
+              "match": "Como {diz o ditado|se diz}{,|} correlação é {causalidade|causa}",
+              "note": "Is not nega: não é."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "The author notes a change.",
+              "native": "O autor observa uma mudança."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c1-u3-l2",
+      "kind": "lesson",
+      "title": "Pode-se argumentar que…",
+      "goal": "Tirar o “eu” do texto",
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "It ___ be noted that the survey was voluntary.",
+          "native": "Vale notar que a pesquisa foi voluntária.",
+          "options": [
+            "should",
+            "has",
+            "would"
+          ],
+          "accepted": [
+            "should"
+          ],
+          "traps": [
+            {
+              "match": "has",
+              "note": "Has pede to: has to be noted. Antes de be, should."
+            },
+            {
+              "match": "would",
+              "note": "A fórmula é it should be noted that."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It can be argued that both are right.",
+              "native": "Pode-se argumentar que ambos têm razão."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "I think this is wrong.",
+              "b": "This claim is open to question."
+            },
+            {
+              "a": "You can see the results in Table 2.",
+              "b": "The results are shown in Table 2."
+            },
+            {
+              "a": "I looked at ten schools.",
+              "b": "This study examines ten schools."
+            },
+            {
+              "a": "Nobody knows why.",
+              "b": "The reasons remain unclear."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "This paper examines three cases.",
+              "native": "Este artigo examina três casos."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual frase cabe num artigo científico?",
+          "answer": "The interviews were conducted in Spanish.",
+          "wrong": [
+            {
+              "text": "I did the interviews in Spanish, which was fun.",
+              "note": "O comentário pessoal e o tom informal não cabem."
+            },
+            {
+              "text": "You'd never guess, but we used Spanish.",
+              "note": "É tom de conversa."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It should be noted that costs vary.",
+              "native": "Vale notar que os custos variam."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Este artigo examina as causas da crise.",
+          "tokens": [
+            "This",
+            "paper",
+            "examines",
+            "the",
+            "causes",
+            "of",
+            "the",
+            "crisis",
+            "article's",
+            "papers",
+            "examine"
+          ],
+          "accepted": [
+            "This paper examines the causes of the crisis."
+          ],
+          "traps": [
+            {
+              "match": "This paper examine the causes of the crisis",
+              "note": "This paper é singular: examines."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It can be argued that both are right.",
+              "native": "Pode-se argumentar que ambos têm razão."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "“It was decided that the samples would be stored in the fridge.” It was also decided, apparently, by someone else, that they looked like lunch.",
+          "question": "O que aconteceu com as amostras?",
+          "answer": "Alguém as comeu",
+          "wrong": [
+            {
+              "text": "Foram bem conservadas",
+              "note": "They looked like lunch: alguém as confundiu com almoço."
+            },
+            {
+              "text": "Foram decididas por votação",
+              "note": "It was decided é só a fórmula impessoal."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "This paper examines three cases.",
+              "native": "Este artigo examina três casos."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Pode-se argumentar que a lei é injusta.",
+          "accepted": [
+            "It {can|could|may|might} be argued that the law is {unfair|unjust}"
+          ],
+          "traps": [
+            {
+              "match": "It can argue that the law is unfair",
+              "note": "A estrutura é passiva: it can be argued."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It should be noted that costs vary.",
+              "native": "Vale notar que os custos variam."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Leia de novo a ideia: “people decide in seconds whether to trust a speaker”. Escreva em inglês um parágrafo acadêmico, com pelo menos 80 palavras, que apresente a ideia, cite um autor (pode inventar), compare com outro e conclua com cautela.",
+          "minWords": 80,
+          "model": "It is often assumed that audiences judge speakers by their arguments. Harlan (2019), however, argues that trust is established within seconds, largely on the basis of voice and posture. By contrast, Iweala (2021) suggests that first impressions tend to fade once listeners are given reasons to change their minds. The two positions are not necessarily incompatible. First impressions may well shape how arguments are heard, while the arguments themselves determine what is remembered. Further research, preferably outside the classroom, would be needed to confirm this.",
+          "checklist": [
+            "Usei dois verbos de citação diferentes",
+            "Não usei I think nem you",
+            "Comparei os autores com by contrast ou similarly",
+            "Concluí com may, tend to ou seems"
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Their data demonstrates the opposite.",
+              "native": "Os dados deles demonstram o contrário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "In this paper is analyzed the history of tea.",
+          "native": "Neste artigo, analisa-se a história do chá.",
+          "accepted": [
+            "In this paper, the history of tea is analyzed",
+            "This paper {analyzes|examines} the history of tea"
+          ],
+          "traps": [
+            {
+              "match": "In this paper the history of tea analyzed",
+              "note": "Falta is: is analyzed."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It can be argued that both are right.",
+              "native": "Pode-se argumentar que ambos têm razão."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um colega acha seu texto frio demais.",
+          "lines": [
+            {
+              "who": "Colega",
+              "text": "Where are you in all this?"
+            }
+          ],
+          "answer": "In the acknowledgments. The paper is supposed to be about the bees.",
+          "wrong": [
+            {
+              "text": "In the acknowledgments. The paper is suppose to be about the bees.",
+              "note": "É supposed, com d."
+            },
+            {
+              "text": "In the knowledge. The paper is supposed to be about the bees.",
+              "note": "Knowledge é “conhecimento”. A seção de agradecimentos é acknowledgments."
+            }
+          ],
+          "followUp": {
+            "who": "Colega",
+            "text": "The bees could use a little drama."
+          },
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "This paper examines three cases.",
+              "native": "Este artigo examina três casos."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Quem some da frase",
+          "text": "Scientific prose prefers the passive: “the mice were given sugar”. The advantage is that attention stays on the mice. The disadvantage is that responsibility evaporates: “errors were introduced” sounds like weather. Many journals now encourage the occasional “we”. Science, after all, is done by people, and it is people who drop the mice.",
+          "question": "Por que algumas revistas aceitam “we”?",
+          "answer": "Para mostrar quem é responsável",
+          "wrong": [
+            {
+              "text": "Para deixar o texto mais longo",
+              "note": "O tamanho não é citado."
+            },
+            {
+              "text": "Porque a passiva está errada",
+              "note": "O texto reconhece uma vantagem da passiva."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It should be noted that costs vary.",
+              "native": "Vale notar que os custos variam."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e11",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "The participants were asked to rate each image.",
+          "native": "Pediu-se aos participantes que avaliassem cada imagem.",
+          "accepted": [
+            "The participants were asked to rate each image."
+          ],
+          "traps": [
+            {
+              "match": "The participants were asked to rat each image",
+              "note": "Rat é “rato”. “Avaliar” é rate."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It can be argued that both are right.",
+              "native": "Pode-se argumentar que ambos têm razão."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Little is known about the origins of the song.",
+          "accepted": [
+            "{Pouco se sabe|Sabe-se pouco|Sabe-se muito pouco} sobre {as origens|a origem} da {música|canção}"
+          ],
+          "traps": [
+            {
+              "match": "{Um pouco se sabe|Sabe-se muito} sobre {as origens|a origem} da {música|canção}",
+              "note": "Little, sem a, é “pouco”, quase nada."
+            }
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "This paper examines three cases.",
+              "native": "Este artigo examina três casos."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c1-u3-l3",
+      "kind": "lesson",
+      "title": "Ao contrário de Reed",
+      "goal": "Comparar autores e resultados",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ to popular belief, goldfish do not have a three-second memory.",
+          "native": "Ao contrário do que se pensa, peixinhos dourados não têm memória de três segundos.",
+          "options": [
+            "Contrary",
+            "Contrast",
+            "Unlike"
+          ],
+          "accepted": [
+            "Contrary"
+          ],
+          "traps": [
+            {
+              "match": "Contrast",
+              "note": "Contrast vai em by contrast. A expressão é contrary to."
+            },
+            {
+              "match": "Unlike",
+              "note": "Unlike não leva to."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Unlike Reed, Tan sees a benefit.",
+              "native": "Ao contrário de Reed, Tan vê um benefício."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "in line with",
+              "b": "de acordo com"
+            },
+            {
+              "a": "contrary to",
+              "b": "ao contrário de"
+            },
+            {
+              "a": "by contrast",
+              "b": "em contraste"
+            },
+            {
+              "a": "likewise",
+              "b": "igualmente"
+            },
+            {
+              "a": "as opposed to",
+              "b": "em vez de, em oposição a"
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "This is in line with earlier work.",
+              "native": "Isso está de acordo com trabalhos anteriores."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Similarly, Dahl finds no difference between the groups.” O que se sabe do autor citado antes?",
+          "answer": "Também não achou diferença",
+          "wrong": [
+            {
+              "text": "Achou uma grande diferença",
+              "note": "Similarly mostra que os dois concordam."
+            },
+            {
+              "text": "Discorda de Dahl",
+              "note": "Para discordar, seria by contrast."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Similarly, Gomez finds no effect.",
+              "native": "Do mesmo modo, Gomez não acha efeito algum."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ao contrário dos estudos anteriores, este incluiu crianças.",
+          "tokens": [
+            "Unlike",
+            "previous",
+            "studies",
+            "this",
+            "one",
+            "included",
+            "children",
+            "contrary",
+            "of",
+            "to"
+          ],
+          "accepted": [
+            "Unlike previous studies, this one included children."
+          ],
+          "traps": [
+            {
+              "match": "Contrary of previous studies, this one included children",
+              "note": "“Ao contrário de” é unlike ou contrary to."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Unlike Reed, Tan sees a benefit.",
+              "native": "Ao contrário de Reed, Tan vê um benefício."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Professor A says the painting is a masterpiece. Professor B, by contrast, says it's upside down. The museum has asked Professor A to look again.",
+          "question": "O que o museu parece pensar?",
+          "answer": "Que B pode ter razão",
+          "wrong": [
+            {
+              "text": "Que A está certo",
+              "note": "Pedir a A que olhe de novo mostra a dúvida."
+            },
+            {
+              "text": "Que o quadro é falso",
+              "note": "Ninguém fala em falsificação."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "This is in line with earlier work.",
+              "native": "Isso está de acordo com trabalhos anteriores."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Os resultados estão de acordo com pesquisas anteriores.",
+          "accepted": [
+            "The results are {in line|consistent} with {previous|earlier|prior|past} {research|studies}"
+          ],
+          "traps": [
+            {
+              "match": "The results are agree with previous research",
+              "note": "Agree é verbo: the results agree with."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Similarly, Gomez finds no effect.",
+              "native": "Do mesmo modo, Gomez não acha efeito algum."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Both authors reach similar conclusions.",
+          "native": "Os dois autores chegam a conclusões semelhantes.",
+          "accepted": [
+            "Both authors reach similar conclusions."
+          ],
+          "traps": [
+            {
+              "match": "Both authors reach similar conclusion",
+              "note": "Similar conclusions, no plural."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Unlike Reed, Tan sees a benefit.",
+              "native": "Ao contrário de Reed, Tan vê um benefício."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Differently of Moretti, Sand believes that habits can change.",
+          "native": "Diferentemente de Moretti, Sand acredita que hábitos podem mudar.",
+          "accepted": [
+            "Unlike Moretti, Sand believes {that |}habits can change",
+            "In contrast to Moretti, Sand believes {that |}habits can change"
+          ],
+          "traps": [
+            {
+              "match": "Different from of Moretti, Sand believes that habits can change",
+              "note": "“Diferentemente de”, no começo, é unlike."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "This is in line with earlier work.",
+              "native": "Isso está de acordo com trabalhos anteriores."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Num seminário, pedem que você relacione dois textos.",
+          "lines": [
+            {
+              "who": "Professor",
+              "text": "How do these two readings speak to each other?"
+            }
+          ],
+          "answer": "They ask the same question but reach opposite conclusions.",
+          "wrong": [
+            {
+              "text": "They make the same question but reach opposite conclusions.",
+              "note": "Pergunta se “faz” com ask."
+            },
+            {
+              "text": "They ask the same question but reach to opposite conclusions.",
+              "note": "Reach vem direto com o objeto, sem to."
+            }
+          ],
+          "followUp": {
+            "who": "Professor",
+            "text": "And whom do you find more convincing?"
+          },
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Similarly, Gomez finds no effect.",
+              "native": "Do mesmo modo, Gomez não acha efeito algum."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Duas teorias sobre o bocejo",
+          "text": "According to one view, we yawn to cool the brain. Supporters point out that people yawn less when holding a cold pack to the forehead. A second view holds that yawning is social: it spreads through groups, and more easily between friends. The two accounts are not mutually exclusive. You may, at this very moment, be providing evidence for the second.",
+          "question": "O que a última frase sugere?",
+          "answer": "Que o leitor pode estar bocejando",
+          "wrong": [
+            {
+              "text": "Que o leitor tem o cérebro quente",
+              "note": "Isso apoiaria a primeira teoria. Ela fala da segunda, a social."
+            },
+            {
+              "text": "Que o texto é científico",
+              "note": "É uma piada: ler sobre bocejo dá vontade de bocejar."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Unlike Reed, Tan sees a benefit.",
+              "native": "Ao contrário de Reed, Tan vê um benefício."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Contrary to popular belief, bats are not blind.",
+          "native": "Ao contrário do que se pensa, morcegos não são cegos.",
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "This is in line with earlier work.",
+              "native": "Isso está de acordo com trabalhos anteriores."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l3-e12",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "To ___ the main argument in one sentence: sleep is not a luxury.",
+          "native": "Para resumir o argumento principal numa frase: dormir não é luxo.",
+          "options": [
+            "sum up",
+            "resume",
+            "sum"
+          ],
+          "accepted": [
+            "sum up"
+          ],
+          "traps": [
+            {
+              "match": "resume",
+              "note": "É um falso amigo: resume é “retomar”."
+            },
+            {
+              "match": "sum",
+              "note": "Sum é “somar”. “Resumir” é sum up."
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "As Diaz puts it, “silence is data”.",
+              "native": "Nas palavras de Diaz, “o silêncio é um dado”."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c1-u3-l4",
+      "kind": "lesson",
+      "title": "Até certo ponto",
+      "goal": "Afirmar só o que a prova permite",
+      "icon": "cloud",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The theory holds true only ___ certain conditions.",
+          "native": "A teoria só vale sob certas condições.",
+          "options": [
+            "under",
+            "in",
+            "below"
+          ],
+          "accepted": [
+            "under"
+          ],
+          "traps": [
+            {
+              "match": "in",
+              "note": "A combinação é under certain conditions."
+            },
+            {
+              "match": "below",
+              "note": "Below é “abaixo de”, em posição. A combinação é under conditions."
+            }
+          ],
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "The effect may be temporary.",
+              "native": "O efeito pode ser temporário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "A causes B.",
+              "b": "A provoca B."
+            },
+            {
+              "a": "A is associated with B.",
+              "b": "A e B aparecem juntos, sem afirmar causa."
+            },
+            {
+              "a": "A contributes to B.",
+              "b": "A é uma das causas de B."
+            },
+            {
+              "a": "A prevents B.",
+              "b": "A impede B."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "Coffee is associated with longer life.",
+              "native": "Café está associado a vida mais longa."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Children with more books at home get better grades.” Qual conclusão é segura?",
+          "answer": "Livros em casa e notas estão associados",
+          "wrong": [
+            {
+              "text": "Comprar livros melhora as notas",
+              "note": "Pode haver outra causa, como a renda ou o tempo dos pais."
+            },
+            {
+              "text": "Boas notas fazem os pais comprar livros",
+              "note": "Também é uma causa que o dado não prova."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "Smoking causes cancer.",
+              "native": "Fumar causa câncer."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Isso pode ser explicado, em parte, pela idade.",
+          "tokens": [
+            "This",
+            "may",
+            "be",
+            "explained",
+            "in",
+            "part",
+            "by",
+            "age",
+            "from",
+            "explains",
+            "maybe"
+          ],
+          "accepted": [
+            "This may be explained, in part, by age."
+          ],
+          "traps": [
+            {
+              "match": "This maybe explained, in part, by age",
+              "note": "Falta be: may be explained."
+            }
+          ],
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "This is true to some extent.",
+              "native": "Isso é verdade até certo ponto."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "My research shows that people who own horses live longer. I've applied for a grant to buy a horse. The committee suggests that what I need first is the money.",
+          "question": "O que o comitê apontou?",
+          "answer": "É o dinheiro, não o cavalo, que explica",
+          "wrong": [
+            {
+              "text": "Falta dinheiro para a pesquisa",
+              "note": "A resposta critica o raciocínio: quem tem cavalo é rico, e ricos vivem mais."
+            },
+            {
+              "text": "Cavalos vivem pouco",
+              "note": "O áudio fala da vida das pessoas."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "The two are closely linked.",
+              "native": "Os dois estão muito ligados."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Isso é verdade até certo ponto.",
+          "accepted": [
+            "{This|That|It} is true{,|} {to some extent|to a certain extent|up to a point|to an extent}"
+          ],
+          "traps": [
+            {
+              "match": "This is true until certain point",
+              "note": "“Até certo ponto” é to some extent ou up to a point."
+            }
+          ],
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "Sleep is likely to play a role.",
+              "native": "É provável que o sono tenha um papel."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "The two variables are closely related.",
+          "native": "As duas variáveis estão muito relacionadas.",
+          "accepted": [
+            "The two variables are closely related."
+          ],
+          "traps": [
+            {
+              "match": "The two variables are close related",
+              "note": "Antes de related, o advérbio: closely."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "Coffee is associated with longer life.",
+              "native": "Café está associado a vida mais longa."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Stress is associated to heart disease.",
+          "native": "O estresse está associado a doenças do coração.",
+          "accepted": [
+            "Stress is {associated with|linked to|linked with} heart disease"
+          ],
+          "traps": [
+            {
+              "match": "Stress is associate with heart disease",
+              "note": "É o particípio: associated, com with."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "Smoking causes cancer.",
+              "native": "Fumar causa câncer."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Uma repórter quer uma frase forte sobre sua pesquisa.",
+          "lines": [
+            {
+              "who": "Reporter",
+              "text": "So chocolate makes you smarter?"
+            }
+          ],
+          "answer": "Not quite. We found a small effect in one test, in one age group.",
+          "wrong": [
+            {
+              "text": "Not quiet. We found a small effect in one test, in one age group.",
+              "note": "Quiet é “silencioso”. A expressão é not quite."
+            },
+            {
+              "text": "Not quite. We found a small affect in one test, in one age group.",
+              "note": "Affect é o verbo. O substantivo é effect."
+            }
+          ],
+          "followUp": {
+            "who": "Reporter",
+            "text": "“Scientist says chocolate makes you smarter.” Got it."
+          },
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "The effect may be temporary.",
+              "native": "O efeito pode ser temporário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Conclusão de um artigo",
+          "text": "Taken together, these results suggest that short walks may improve concentration, at least in adults who normally sit for long periods. The sample was small, however, and the participants knew what was being tested. It is therefore too early to recommend walking as a treatment. It is not, on the other hand, too early to recommend walking.",
+          "question": "O que a última frase acrescenta?",
+          "answer": "Caminhar faz sentido mesmo sem prova final",
+          "wrong": [
+            {
+              "text": "A pesquisa estava errada",
+              "note": "As limitações são reconhecidas, mas o resultado não é negado."
+            },
+            {
+              "text": "Caminhar deve ser receitado como tratamento",
+              "note": "É o que a frase anterior diz ser cedo demais."
+            }
+          ],
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "This is true to some extent.",
+              "native": "Isso é verdade até certo ponto."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "This may, to some extent, explain the results.",
+          "native": "Isso pode, até certo ponto, explicar os resultados.",
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "Sleep is likely to play a role.",
+              "native": "É provável que o sono tenha um papel."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "There is no conclusive evidence either way.",
+          "accepted": [
+            "Não há {provas conclusivas|prova conclusiva|evidências conclusivas|evidência conclusiva} {nem de um lado nem de outro|nem para um lado nem para o outro|em nenhum dos sentidos|a favor nem contra|de nenhum dos lados}"
+          ],
+          "traps": [
+            {
+              "match": "Há {provas conclusivas|evidências conclusivas} {dos dois lados|de um lado}",
+              "note": "Either way, com no: nem a favor, nem contra."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "The two are closely linked.",
+              "native": "Os dois estão muito ligados."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c1-u3-l5",
+      "kind": "lesson",
+      "title": "Uma análise foi realizada",
+      "goal": "Condensar com substantivos e plurais cultos",
+      "icon": "tools",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The main ___ for selection was age.",
+          "native": "O principal critério de seleção foi a idade.",
+          "options": [
+            "criterion",
+            "criteria",
+            "criterium"
+          ],
+          "accepted": [
+            "criterion"
+          ],
+          "traps": [
+            {
+              "match": "criteria",
+              "note": "Criteria é plural, e was pede singular."
+            },
+            {
+              "match": "criterium",
+              "note": "O singular é criterion."
+            }
+          ],
+          "why": {
+            "rule": "Criterion, criteria; phenomenon, phenomena; hypothesis, hypotheses; analysis, analyses. Data aceita singular ou plural.",
+            "example": {
+              "target": "There are three criteria.",
+              "native": "Há três critérios."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "phenomenon",
+              "b": "phenomena"
+            },
+            {
+              "a": "analysis",
+              "b": "analyses"
+            },
+            {
+              "a": "criterion",
+              "b": "criteria"
+            },
+            {
+              "a": "medium",
+              "b": "media"
+            },
+            {
+              "a": "appendix",
+              "b": "appendices"
+            }
+          ],
+          "why": {
+            "rule": "Criterion, criteria; phenomenon, phenomena; hypothesis, hypotheses; analysis, analyses. Data aceita singular ou plural.",
+            "example": {
+              "target": "It's a strange phenomenon.",
+              "native": "É um fenômeno estranho."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual verbo combina com “research” num texto acadêmico?",
+          "answer": "conduct",
+          "wrong": [
+            {
+              "text": "make",
+              "note": "Pesquisa não se “faz” com make."
+            },
+            {
+              "text": "realize",
+              "note": "É um falso amigo: realize é “perceber”."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "The study provides evidence of change.",
+              "native": "O estudo traz provas de mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "São necessárias mais pesquisas sobre o tema.",
+          "tokens": [
+            "Further",
+            "research",
+            "on",
+            "the",
+            "topic",
+            "is",
+            "needed",
+            "are",
+            "researches",
+            "about"
+          ],
+          "accepted": [
+            "Further research on the topic is needed."
+          ],
+          "traps": [
+            {
+              "match": "Further researches on the topic are needed",
+              "note": "Research não se conta: further research is."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "An analysis was carried out.",
+              "native": "Fez-se uma análise."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The conclusion of every paper is that further research is needed. The conclusion of my mother is that I need a job. There is, I admit, some overlap.",
+          "question": "O que a mãe quer?",
+          "answer": "Que a pessoa arrume emprego",
+          "wrong": [
+            {
+              "text": "Que ela pesquise mais",
+              "note": "Isso é o que os artigos concluem, não a mãe."
+            },
+            {
+              "text": "Que ela termine o artigo",
+              "note": "A mãe só fala em emprego."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "The study provides evidence of change.",
+              "native": "O estudo traz provas de mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O estudo fornece novas provas.",
+          "accepted": [
+            "The study {provides|offers|presents} new evidence"
+          ],
+          "traps": [
+            {
+              "match": "The study provides new evidences",
+              "note": "Evidence não tem plural."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "An analysis was carried out.",
+              "native": "Fez-se uma análise."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "These phenomena are not well understood.",
+          "native": "Esses fenômenos não são bem compreendidos.",
+          "accepted": [
+            "These phenomena are not well understood."
+          ],
+          "traps": [
+            {
+              "match": "These phenomenon are not well understood",
+              "note": "These pede plural: phenomena."
+            }
+          ],
+          "why": {
+            "rule": "Criterion, criteria; phenomenon, phenomena; hypothesis, hypotheses; analysis, analyses. Data aceita singular ou plural.",
+            "example": {
+              "target": "Both hypotheses failed.",
+              "native": "As duas hipóteses falharam."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "The team realized an experiment with 40 volunteers.",
+          "native": "A equipe realizou um experimento com 40 voluntários.",
+          "accepted": [
+            "The team {conducted|carried out|performed|ran|did} an experiment with {40|forty} volunteers"
+          ],
+          "traps": [
+            {
+              "match": "The team made an experiment with 40 volunteers",
+              "note": "Experimento se “realiza” com conduct ou carry out."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "Further research is needed.",
+              "native": "São necessárias mais pesquisas."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um revisor da revista critica seu manuscrito.",
+          "lines": [
+            {
+              "who": "Editor",
+              "text": "The data are excellent, but the analysis is thin."
+            }
+          ],
+          "answer": "I see. We could carry out a further analysis of the interviews.",
+          "wrong": [
+            {
+              "text": "I see. We could carry on a further analysis of the interviews.",
+              "note": "Carry on é “continuar”. “Realizar” é carry out."
+            },
+            {
+              "text": "I see. We could carry out further analysis' of the interviews.",
+              "note": "O plural é analyses, e a further analysis é singular."
+            }
+          ],
+          "followUp": {
+            "who": "Editor",
+            "text": "That would strengthen the paper considerably."
+          },
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "The study provides evidence of change.",
+              "native": "O estudo traz provas de mudança."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Notas de uma revisora",
+          "text": "“Data is” or “data are”? Both are now accepted; pick one and be faithful to it. “A phenomena” is not accepted anywhere, except in advertisements. As for “criterias”, I have a drawer in which I keep them. It is a large drawer. Authors who survive me tend to thank me, some of them sincerely.",
+          "question": "O que ela diz sobre data?",
+          "answer": "Aceita singular ou plural, com consistência",
+          "wrong": [
+            {
+              "text": "Só aceita o plural",
+              "note": "Both are now accepted."
+            },
+            {
+              "text": "Prefere que se evite a palavra",
+              "note": "Ela só pede para escolher uma forma e mantê-la."
+            }
+          ],
+          "why": {
+            "rule": "Criterion, criteria; phenomenon, phenomena; hypothesis, hypotheses; analysis, analyses. Data aceita singular ou plural.",
+            "example": {
+              "target": "There are three criteria.",
+              "native": "Há três critérios."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Further research is needed to confirm this.",
+          "native": "São necessárias mais pesquisas para confirmar isso.",
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "An analysis was carried out.",
+              "native": "Fez-se uma análise."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l5-e12",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The ___ of these figures requires some caution.",
+          "native": "A interpretação desses números exige certa cautela.",
+          "options": [
+            "interpretation",
+            "interpreting",
+            "interpreter"
+          ],
+          "accepted": [
+            "interpretation"
+          ],
+          "traps": [
+            {
+              "match": "interpreting",
+              "note": "Com the… of, o substantivo: interpretation."
+            },
+            {
+              "match": "interpreter",
+              "note": "Interpreter é o intérprete, a pessoa."
+            }
+          ],
+          "why": {
+            "rule": "Nominalizar condensa: the researchers analyzed the data vira the analysis of the data. Combine com verbos como carry out, conduct, provide.",
+            "example": {
+              "target": "Further research is needed.",
+              "native": "São necessárias mais pesquisas."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c1-u3-l6",
+      "kind": "review",
+      "title": "A defesa",
+      "goal": "Apresentar e defender uma pesquisa",
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "en-c1-u3-l6-e01",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na defesa, um membro da banca provoca.",
+          "lines": [
+            {
+              "who": "Examiner",
+              "text": "Couldn't this simply be a coincidence?"
+            }
+          ],
+          "answer": "It could, which is why we repeated the study twice.",
+          "wrong": [
+            {
+              "text": "It could, what is why we repeated the study twice.",
+              "note": "Para retomar a frase inteira, which."
+            },
+            {
+              "text": "It could, which is because we repeated the study twice.",
+              "note": "A repetição é consequência da dúvida: which is why."
+            }
+          ],
+          "followUp": {
+            "who": "Examiner",
+            "text": "And the third time?"
+          },
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "The effect may be temporary.",
+              "native": "O efeito pode ser temporário."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "If you use the author's exact words, put them in ___ marks.",
+          "native": "Se você usar as palavras exatas do autor, ponha entre aspas.",
+          "options": [
+            "quotation",
+            "citation",
+            "comma"
+          ],
+          "accepted": [
+            "quotation"
+          ],
+          "traps": [
+            {
+              "match": "citation",
+              "note": "Citation é a referência à fonte. Aspas são quotation marks."
+            },
+            {
+              "match": "comma",
+              "note": "Comma é “vírgula”."
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "This view is shared by Okoro.",
+              "native": "Essa visão é compartilhada por Okoro."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e03",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "I spent five years proving that my supervisor was wrong. She was delighted. She said that was the first time anyone had read her work so carefully.",
+          "question": "Como a orientadora reagiu?",
+          "answer": "Com orgulho",
+          "wrong": [
+            {
+              "text": "Com raiva",
+              "note": "She was delighted: ficou encantada."
+            },
+            {
+              "text": "Com indiferença",
+              "note": "Ela agradeceu a leitura cuidadosa."
+            }
+          ],
+          "why": {
+            "rule": "Para comparar autores: similarly, by contrast, unlike, while, both, in line with, contrary to.",
+            "example": {
+              "target": "Similarly, Gomez finds no effect.",
+              "native": "Do mesmo modo, Gomez não acha efeito algum."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A autora contesta essa interpretação.",
+          "tokens": [
+            "The",
+            "author",
+            "disputes",
+            "this",
+            "interpretation",
+            "with",
+            "contests",
+            "of"
+          ],
+          "accepted": [
+            "The author disputes this interpretation."
+          ],
+          "traps": [
+            {
+              "match": "The author disputes with this interpretation",
+              "note": "Dispute vem direto com o objeto."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de citação mostram a posição do autor: argues (defende), suggests (sugere), notes (observa), claims (alega), demonstrates (demonstra).",
+            "example": {
+              "target": "Lee argues that cities are healthier.",
+              "native": "Lee defende que as cidades são mais saudáveis."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e05",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "abstract",
+              "b": "resumo de um artigo"
+            },
+            {
+              "a": "footnote",
+              "b": "nota de rodapé"
+            },
+            {
+              "a": "peer review",
+              "b": "avaliação por outros pesquisadores"
+            },
+            {
+              "a": "draft",
+              "b": "rascunho"
+            },
+            {
+              "a": "plagiarism",
+              "b": "cópia sem citar a fonte"
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "In other words, the sample was too small.",
+              "native": "Em outras palavras, a amostra era pequena demais."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Correlação não implica causa.",
+          "accepted": [
+            "Correlation {does not|doesn't} imply {causation|causality|cause}"
+          ],
+          "traps": [
+            {
+              "match": "Correlation doesn't implies causation",
+              "note": "Depois de doesn't, imply."
+            }
+          ],
+          "why": {
+            "rule": "Correlação não é causa. Is associated with e is linked to não afirmam causa. Causes, leads to e results in afirmam.",
+            "example": {
+              "target": "Coffee is associated with longer life.",
+              "native": "Café está associado a vida mais longa."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "This phenomena has several causes.",
+          "native": "Este fenômeno tem várias causas.",
+          "accepted": [
+            "This phenomenon has several causes",
+            "These phenomena have several causes"
+          ],
+          "traps": [
+            {
+              "match": "This phenomenon have several causes",
+              "note": "Phenomenon é singular: has."
+            }
+          ],
+          "why": {
+            "rule": "Criterion, criteria; phenomenon, phenomena; hypothesis, hypotheses; analysis, analyses. Data aceita singular ou plural.",
+            "example": {
+              "target": "It's a strange phenomenon.",
+              "native": "É um fenômeno estranho."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "To quote the author directly would be misleading.",
+          "native": "Citar o autor diretamente seria enganoso.",
+          "accepted": [
+            "To quote the author directly would be misleading."
+          ],
+          "traps": [
+            {
+              "match": "To quit the author directly would be misleading",
+              "note": "Quit é “largar”. “Citar” é quote."
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "As Diaz puts it, “silence is data”.",
+              "native": "Nas palavras de Diaz, “o silêncio é um dado”."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e09",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Paráfrase ou plágio?",
+          "text": "Original: “Cities grow noisier as they grow richer.” Student A: “Cities become louder as they become wealthier.” Student B: “Economic growth, according to Lund (2017), tends to bring noise with it.” Student A has changed four words and stolen a sentence. Student B has changed everything except the idea, and has told us whose it is.",
+          "question": "O que torna B correto?",
+          "answer": "Reescreveu a ideia e citou a fonte",
+          "wrong": [
+            {
+              "text": "Usou palavras mais difíceis",
+              "note": "A dificuldade não importa. O que conta é a estrutura própria e o crédito."
+            },
+            {
+              "text": "Trocou quatro palavras",
+              "note": "Foi A quem fez isso, e copiou a frase."
+            }
+          ],
+          "why": {
+            "rule": "Parafrasear é mudar palavras e estrutura e manter a ideia e a fonte. Trocar só alguns sinônimos ainda é plágio.",
+            "example": {
+              "target": "This view is shared by Okoro.",
+              "native": "Essa visão é compartilhada por Okoro."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e10",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em inglês o resumo (abstract) de uma pesquisa inventada, com pelo menos 100 palavras: tema, método, resultado, limitação e conclusão.",
+          "minWords": 100,
+          "model": "This study examines whether talking to houseplants influences their growth. Sixty identical plants were divided into three groups: the first was spoken to for ten minutes a day, the second was exposed to recorded music, and the third was left in silence. After eight weeks, the plants in the first group were, on average, slightly taller than those in the other two. The difference was small, however, and may be explained by the fact that the speakers also tended to water them more often. The findings are in line with earlier work suggesting that attention, rather than sound, is the key factor. Further research, with stricter control of watering, is needed.",
+          "checklist": [
+            "Escrevi sem I nem you",
+            "Usei a voz passiva para o método",
+            "Reconheci uma limitação com however ou may",
+            "Comparei com outros trabalhos",
+            "Terminei com uma conclusão cautelosa"
+          ],
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It should be noted that costs vary.",
+              "native": "Vale notar que os custos variam."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e11",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual título de artigo é mais cuidadoso?",
+          "answer": "Is walking associated with better memory in older adults?",
+          "wrong": [
+            {
+              "text": "Walking: the cure for memory loss",
+              "note": "Promete uma cura e uma causa certa."
+            },
+            {
+              "text": "Why everyone must walk now",
+              "note": "Generaliza e dá ordem."
+            }
+          ],
+          "why": {
+            "rule": "A cautela mede a força da prova: may, might, is likely to, tends to, to some extent, under certain conditions.",
+            "example": {
+              "target": "This is true to some extent.",
+              "native": "Isso é verdade até certo ponto."
+            }
+          }
+        },
+        {
+          "id": "en-c1-u3-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "It should be noted that the sample was small.",
+          "native": "Vale notar que a amostra era pequena.",
+          "why": {
+            "rule": "O texto acadêmico evita I think e you. Use it can be argued that, this paper examines, the data suggest.",
+            "example": {
+              "target": "It can be argued that both are right.",
+              "native": "Pode-se argumentar que ambos têm razão."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

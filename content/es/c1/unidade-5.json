@@ -1,0 +1,2354 @@
+{
+  "id": "es-c1-u5",
+  "lang": "es",
+  "level": "c1",
+  "number": 5,
+  "title": "Según dijo",
+  "objective": "Contar o que outros disseram, com a intenção de cada um",
+  "vocabulary": [
+    {
+      "term": "víspera",
+      "native": "véspera",
+      "example": {
+        "target": "La víspera no dormí.",
+        "native": "Na véspera não dormi."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "oscuras",
+      "native": "escuras",
+      "example": {
+        "target": "Estaba a oscuras.",
+        "native": "Estava no escuro."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "tardar",
+      "native": "demorar",
+      "example": {
+        "target": "No tardo.",
+        "native": "Não demoro."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "contestar",
+      "native": "responder",
+      "example": {
+        "target": "No contestó.",
+        "native": "Não respondeu."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "helecho",
+      "native": "samambaia",
+      "example": {
+        "target": "El helecho está triste.",
+        "native": "A samambaia está triste."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "cáscara",
+      "native": "casca",
+      "example": {
+        "target": "Deja las cáscaras.",
+        "native": "Deixa as cascas."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "conducir",
+      "native": "dirigir",
+      "example": {
+        "target": "No puede conducir.",
+        "native": "Não pode dirigir."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "césped",
+      "native": "gramado",
+      "example": {
+        "target": "No pises el césped.",
+        "native": "Não pise na grama."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "portavoz",
+      "native": "porta-voz",
+      "example": {
+        "target": "Habla el portavoz.",
+        "native": "Fala o porta-voz."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "jarrón",
+      "native": "vaso",
+      "example": {
+        "target": "Un jarrón caro.",
+        "native": "Um vaso caro."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "triángulo",
+      "native": "triângulo",
+      "example": {
+        "target": "Toca el triángulo.",
+        "native": "Toca triângulo."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "empeñarse",
+      "native": "teimar",
+      "example": {
+        "target": "Se empeña en ir.",
+        "native": "Teima em ir."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "cuantía",
+      "native": "quantia",
+      "example": {
+        "target": "Sube la cuantía.",
+        "native": "A quantia sobe."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "bollo",
+      "native": "pãozinho doce",
+      "example": {
+        "target": "Compra bollos.",
+        "native": "Compra pãezinhos."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "rotundo",
+      "native": "categórico",
+      "example": {
+        "target": "Un no rotundo.",
+        "native": "Um não categórico."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "tenedor",
+      "native": "garfo",
+      "example": {
+        "target": "Un tenedor sucio.",
+        "native": "Um garfo sujo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "aumento",
+      "native": "aumento",
+      "example": {
+        "target": "Pide un aumento.",
+        "native": "Pede um aumento."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "maletas",
+      "native": "malas",
+      "example": {
+        "target": "Hace las maletas.",
+        "native": "Faz as malas."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "rajatabla",
+      "native": "à risca",
+      "example": {
+        "target": "Lo cumple a rajatabla.",
+        "native": "Cumpre à risca."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "convocatoria",
+      "native": "convocação",
+      "example": {
+        "target": "No recibí la convocatoria.",
+        "native": "Não recebi a convocação."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "concordancia",
+      "title": "Correlación de tiempos",
+      "explanation": [
+        "O verbo que relata, no passado, puxa os outros para trás."
+      ],
+      "table": {
+        "head": [
+          "Direto",
+          "Indireto"
+        ],
+        "rows": [
+          [
+            "presente",
+            "imperfecto"
+          ],
+          [
+            "pretérito perfecto",
+            "pluscuamperfecto"
+          ],
+          [
+            "futuro",
+            "condicional"
+          ],
+          [
+            "imperativo",
+            "imperfecto de subjuntivo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Dice que vendrá.",
+          "native": "Diz que virá."
+        },
+        {
+          "target": "Dijo que vendría.",
+          "native": "Disse que viria."
+        }
+      ],
+      "watchOut": "Se o que se disse continua válido, o presente pode ficar."
+    },
+    {
+      "id": "verboshabla",
+      "title": "Verbos de habla",
+      "explanation": [
+        "Escolher o verbo evita repetir dijo."
+      ],
+      "table": {
+        "head": [
+          "Verbo",
+          "Estrutura"
+        ],
+        "rows": [
+          [
+            "advertir",
+            "que + indicativo"
+          ],
+          [
+            "reprochar",
+            "que + subjuntivo"
+          ],
+          [
+            "insistir en",
+            "que + os dois"
+          ],
+          [
+            "negarse a",
+            "infinitivo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Se quejó de que hacía frío.",
+          "native": "Reclamou que fazia frio."
+        },
+        {
+          "target": "Insiste en que vayamos.",
+          "native": "Insiste para que vamos."
+        }
+      ],
+      "watchOut": "O modo muda o sentido: informar pede indicativo; pedir, subjuntivo."
+    },
+    {
+      "id": "negacion",
+      "title": "Negar e duvidar",
+      "explanation": [
+        "A negação do fato pede subjuntivo."
+      ],
+      "table": {
+        "head": [
+          "Verbo",
+          "Modo"
+        ],
+        "rows": [
+          [
+            "negar que",
+            "subjuntivo"
+          ],
+          [
+            "desmentir que",
+            "subjuntivo"
+          ],
+          [
+            "dudar que",
+            "subjuntivo"
+          ],
+          [
+            "no decir que",
+            "subjuntivo ou indicativo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "No digo que mienta.",
+          "native": "Não digo que minta."
+        },
+        {
+          "target": "No dije que me iba.",
+          "native": "Não falei que ia embora."
+        }
+      ],
+      "watchOut": "Com no dije que + indicativo, o fato é verdadeiro."
+    },
+    {
+      "id": "deixis",
+      "title": "Tiempo y lugar en el relato",
+      "explanation": [
+        "As referências mudam com o ponto de vista."
+      ],
+      "table": {
+        "head": [
+          "Direto",
+          "Relato"
+        ],
+        "rows": [
+          [
+            "hoy",
+            "aquel día"
+          ],
+          [
+            "mañana",
+            "al día siguiente"
+          ],
+          [
+            "ayer",
+            "el día anterior"
+          ],
+          [
+            "aquí",
+            "allí"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Dos días después.",
+          "native": "Dois dias depois."
+        },
+        {
+          "target": "Por aquel entonces.",
+          "native": "Naquela época."
+        }
+      ],
+      "watchOut": "Se o relato é feito no mesmo dia e lugar, nada muda."
+    }
+  ],
+  "dialogue": {
+    "title": "El recado",
+    "setting": "Um casal, Ana e Raúl, reconstrói o que disse o encanador.",
+    "lines": [
+      {
+        "who": "Ana",
+        "text": "¿Qué ha dicho el fontanero?",
+        "native": "O que disse o encanador?"
+      },
+      {
+        "who": "Raúl",
+        "text": "Que no tocáramos nada.",
+        "native": "Que não tocássemos em nada."
+      },
+      {
+        "who": "Ana",
+        "text": "¿Y cuándo venía?",
+        "native": "E quando vinha?"
+      },
+      {
+        "who": "Raúl",
+        "text": "Dijo que mañana, pero eso fue el lunes.",
+        "native": "Disse que amanhã, mas isso foi na segunda."
+      },
+      {
+        "who": "Ana",
+        "text": "¿Le preguntaste si era grave?",
+        "native": "Você perguntou se era grave?"
+      },
+      {
+        "who": "Raúl",
+        "text": "Negó que lo fuera y pidió una toalla.",
+        "native": "Negou e pediu uma toalha."
+      },
+      {
+        "who": "Ana",
+        "text": "¿Una sola?",
+        "native": "Uma só?"
+      },
+      {
+        "who": "Raúl",
+        "text": "Luego sugirió que sacáramos los muebles.",
+        "native": "Depois sugeriu que tirássemos os móveis."
+      },
+      {
+        "who": "Ana",
+        "text": "¿Te advirtió de algo más?",
+        "native": "Avisou de mais alguma coisa?"
+      },
+      {
+        "who": "Raúl",
+        "text": "Que cobraba aunque no viniera.",
+        "native": "Que cobrava mesmo que não viesse."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-c1-u5-l1",
+      "kind": "lesson",
+      "title": "Dijo que…",
+      "goal": "Fazer os tempos recuarem",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Ayer me dijo que ___ a llamarme, y aquí sigo. (ir)",
+          "native": "Ontem disse que ia me ligar, e continuo esperando.",
+          "options": [
+            "iba",
+            "irá",
+            "fuera"
+          ],
+          "accepted": [
+            "iba"
+          ],
+          "traps": [
+            {
+              "match": "irá",
+              "note": "Com dijo, o futuro vira iba ou iría."
+            },
+            {
+              "match": "fuera",
+              "note": "Declaração: indicativo."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Te llamaré”, dito ontem, relata-se como:",
+          "answer": "Dijo que me llamaría.",
+          "wrong": [
+            {
+              "text": "Dijo que me llamará ayer.",
+              "note": "Com passado, condicional."
+            },
+            {
+              "text": "Dijo que me llamara.",
+              "note": "Seria um pedido."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que vendría.",
+              "native": "Disse que viria."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "«estoy»",
+              "b": "que estaba"
+            },
+            {
+              "a": "«he ido»",
+              "b": "que había ido"
+            },
+            {
+              "a": "«iré»",
+              "b": "que iría"
+            },
+            {
+              "a": "«fui»",
+              "b": "que había ido antes"
+            },
+            {
+              "a": "«ven»",
+              "b": "que fuera"
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que lo había visto.",
+              "native": "Disse que o tinha visto."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Contou que nunca tinha visto o mar.",
+          "tokens": [
+            "Contó",
+            "que",
+            "nunca",
+            "había",
+            "visto",
+            "el",
+            "mar",
+            "ha",
+            "habría"
+          ],
+          "accepted": [
+            "Contó que nunca había visto el mar"
+          ],
+          "traps": [
+            {
+              "match": "Contó que nunca ha visto el mar",
+              "note": "Había."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El técnico dijo que vendría entre las ocho y las ocho. Preguntamos de qué día. Contestó que ya nos llamaría.",
+          "question": "O que ficou indefinido?",
+          "answer": "O dia da visita",
+          "wrong": [
+            {
+              "text": "A hora",
+              "note": "Disse “às oito”."
+            },
+            {
+              "text": "O nome do técnico",
+              "note": "Não se cita."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que lo había visto.",
+              "native": "Disse que o tinha visto."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela disse que já tinha jantado.",
+          "accepted": [
+            "{Ella |}dijo que ya había cenado"
+          ],
+          "traps": [
+            {
+              "match": "Dijo que ya tenía cenado",
+              "note": "Había cenado."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Aseguró que lo tendría listo el lunes.",
+          "native": "Garantiu que o teria pronto na segunda.",
+          "accepted": [
+            "Aseguró que lo tendría listo el lunes."
+          ],
+          "traps": [
+            {
+              "match": "Aseguró que lo tendría listo el lunez",
+              "note": "Lunes."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que vendría.",
+              "native": "Disse que viria."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Me dijo que no puede venir ayer.",
+          "native": "Disse-me que não podia vir ontem.",
+          "accepted": [
+            "Me dijo que no podía venir ayer"
+          ],
+          "traps": [
+            {
+              "match": "Me dijo que no pueda venir ayer",
+              "note": "Podía."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que lo había visto.",
+              "native": "Disse que o tinha visto."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Relatando uma ligação.",
+          "lines": [
+            {
+              "who": "Jefa",
+              "text": "¿Qué ha dicho el cliente?"
+            }
+          ],
+          "answer": "Que estaba encantado, pero que no iba a pagar.",
+          "wrong": [
+            {
+              "text": "Que está encantado pero no pagar.",
+              "note": "Que no iba a pagar."
+            },
+            {
+              "text": "Que estuviera encantado y pago.",
+              "note": "Declaração no indicativo."
+            }
+          ],
+          "followUp": {
+            "who": "Jefa",
+            "text": "Las dos cosas no caben."
+          },
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Acta vecinal",
+          "text": "El presidente afirmó que el problema estaba resuelto. Lo afirmó a oscuras, porque se había ido la luz de la escalera, que era el problema.",
+          "question": "O que desmente o presidente?",
+          "answer": "A luz continuava sem funcionar",
+          "wrong": [
+            {
+              "text": "Ele não estava na reunião",
+              "note": "Falou nela."
+            },
+            {
+              "text": "A escada foi consertada",
+              "note": "Estava escura."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que vendría.",
+              "native": "Disse que viria."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Me aseguraron que no tardarían.",
+          "native": "Garantiram que não iam demorar.",
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que lo había visto.",
+              "native": "Disse que o tinha visto."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Preguntó si habíamos comido.",
+          "accepted": [
+            "{Ele |Ela |}perguntou se {nós |}{tínhamos comido|já tínhamos comido|havíamos comido|já havíamos comido}"
+          ],
+          "traps": [
+            {
+              "match": "Perguntou se habíamos comida",
+              "note": "É o verbo comer."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c1-u5-l2",
+      "kind": "lesson",
+      "title": "Me pidió que…",
+      "goal": "Relatar ordens e pedidos",
+      "icon": "phone",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi madre me pidió que le ___ una foto del piso. (mandar)",
+          "native": "Minha mãe pediu que eu mandasse uma foto do apartamento.",
+          "options": [
+            "mandara",
+            "mandar",
+            "mandaría"
+          ],
+          "accepted": [
+            "mandara"
+          ],
+          "traps": [
+            {
+              "match": "mandar",
+              "note": "Depois de pedir que: subjuntivo."
+            },
+            {
+              "match": "mandaría",
+              "note": "Imperfeito do subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Me pidió que esperara.",
+              "native": "Pediu que eu esperasse."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Cállate” relata-se como:",
+          "answer": "Me dijo que me callara.",
+          "wrong": [
+            {
+              "text": "Me dijo que me callaba.",
+              "note": "Ordem pede subjuntivo."
+            },
+            {
+              "text": "Me dijo callarme que.",
+              "note": "Frase mal formada."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Nos dijo que no volviéramos.",
+              "native": "Disse para não voltarmos."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "me rogó que",
+              "b": "implorou que"
+            },
+            {
+              "a": "nos exigió que",
+              "b": "exigiu que"
+            },
+            {
+              "a": "le aconsejé que",
+              "b": "aconselhei que"
+            },
+            {
+              "a": "les prohibió que",
+              "b": "proibiu que"
+            },
+            {
+              "a": "te suplico que",
+              "b": "te suplico que"
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Te ruega que vayas.",
+              "native": "Pede que você vá."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Disseram para não tocarmos em nada.",
+          "tokens": [
+            "Nos",
+            "dijeron",
+            "que",
+            "no",
+            "tocáramos",
+            "nada",
+            "tocamos",
+            "tocar"
+          ],
+          "accepted": [
+            "Nos dijeron que no tocáramos nada"
+          ],
+          "traps": [
+            {
+              "match": "Nos dijeron que no tocamos nada",
+              "note": "Ordem: tocáramos."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Me pidió que esperara.",
+              "native": "Pediu que eu esperasse."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi jefe me pidió que fuera breve. Se lo pidió a todos, uno por uno, durante una reunión de tres horas.",
+          "question": "Qual é a contradição?",
+          "answer": "O chefe pede brevidade e se alonga",
+          "wrong": [
+            {
+              "text": "A reunião foi curta",
+              "note": "Três horas."
+            },
+            {
+              "text": "Ninguém recebeu o pedido",
+              "note": "Todos receberam."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Nos dijo que no volviéramos.",
+              "native": "Disse para não voltarmos."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Pediu que eu não contasse.",
+          "accepted": [
+            "{Él |Ella |}me pidió que no {lo |}contara",
+            "Me pidió que no {lo |}contase"
+          ],
+          "traps": [
+            {
+              "match": "Me pidió para no contar",
+              "note": "Pedir que + subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Te ruega que vayas.",
+              "native": "Pede que você vá."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 80 palavras, o relato das instruções confusas que alguém lhe deu.",
+          "minWords": 80,
+          "model": "Antes de irse de viaje, mi vecina me pidió que cuidara sus plantas. Me explicó que la del balcón necesitaba agua a diario, pero insistió en que no la regara demasiado. Me rogó que hablara con el helecho, porque, según ella, se deprimía. Me prohibió que abriera la ventana y, acto seguido, me recomendó que ventilara bien. Le pregunté cuál era el helecho. Contestó que ya lo notaría por su actitud. Cuando volvió, me reprochó que todos estuvieran muy tristes.",
+          "checklist": [
+            "Usei pedir ou rogar que + subjuntivo",
+            "Usei verbos variados para relatar",
+            "Concordei os tempos com o passado",
+            "Contei o resultado"
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Me pidió que esperara.",
+              "native": "Pediu que eu esperasse."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Me aconsejó de ir al médico.",
+          "native": "Aconselhou-me a ir ao médico.",
+          "accepted": [
+            "Me aconsejó que fuera al médico",
+            "Me aconsejó ir al médico"
+          ],
+          "traps": [
+            {
+              "match": "Me aconsejó a ir al médico",
+              "note": "Sem preposição."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Nos dijo que no volviéramos.",
+              "native": "Disse para não voltarmos."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um recado mal dado.",
+          "lines": [
+            {
+              "who": "Padre",
+              "text": "¿Qué ha dicho tu madre?"
+            }
+          ],
+          "answer": "Que sacaras el pollo del congelador a las nueve.",
+          "wrong": [
+            {
+              "text": "Que sacar el pollo nueve.",
+              "note": "Que sacaras."
+            },
+            {
+              "text": "Que sacas pollo ayer.",
+              "note": "Frase mal formada."
+            }
+          ],
+          "followUp": {
+            "who": "Padre",
+            "text": "Son las dos."
+          },
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Te ruega que vayas.",
+              "native": "Pede que você vá."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Carta del dentista",
+          "text": "En la última visita le rogamos que dejara los frutos secos. Nos consta que los ha dejado: en nuestra sala de espera, con las cáscaras.",
+          "question": "O que o paciente fez?",
+          "answer": "Entendeu “dejar” literalmente: deixou na sala",
+          "wrong": [
+            {
+              "text": "Parou de comer nozes",
+              "note": "Ironia."
+            },
+            {
+              "text": "Não voltou ao dentista",
+              "note": "Esteve lá."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Me pidió que esperara.",
+              "native": "Pediu que eu esperasse."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Te ruego que no se lo digas a nadie.",
+          "native": "Peço que não conte a ninguém.",
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Nos dijo que no volviéramos.",
+              "native": "Disse para não voltarmos."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "El médico le prohibió que condujera.",
+          "accepted": [
+            "O médico {o |lhe |}proibiu {de dirigir|de conduzir}",
+            "O médico proibiu que {ele |ela |}{dirigisse|conduzisse}"
+          ],
+          "traps": [
+            {
+              "match": "O médico o proibiu que conduz",
+              "note": "Prohibir que + subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Te ruega que vayas.",
+              "native": "Pede que você vá."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c1-u5-l3",
+      "kind": "lesson",
+      "title": "Me reprochó que…",
+      "goal": "Resumir intenções com o verbo certo",
+      "icon": "face",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Me ___ que el suelo estaba mojado, pero no le hice caso. (advertir)",
+          "native": "Avisou-me que o chão estava molhado, mas não dei ouvidos.",
+          "options": [
+            "advirtió",
+            "advertió",
+            "advirtiera"
+          ],
+          "accepted": [
+            "advirtió"
+          ],
+          "traps": [
+            {
+              "match": "advertió",
+              "note": "Irregular: advirtió."
+            },
+            {
+              "match": "advirtiera",
+              "note": "Declaração: indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Me reprochó que llegara tarde” exprime:",
+          "answer": "uma censura pelo atraso",
+          "wrong": [
+            {
+              "text": "um pedido para chegar tarde",
+              "note": "Reprochar é censurar."
+            },
+            {
+              "text": "um elogio",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Le reprochó que no llamara.",
+              "native": "Censurou-o por não ligar."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "alegar",
+              "b": "justificar-se dizendo"
+            },
+            {
+              "a": "recalcar",
+              "b": "frisar"
+            },
+            {
+              "a": "soltar",
+              "b": "disparar, dizer de repente"
+            },
+            {
+              "a": "insinuar",
+              "b": "insinuar"
+            },
+            {
+              "a": "negarse a",
+              "b": "recusar-se a"
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Alegó que no sabía.",
+              "native": "Alegou que não sabia."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Recusou-se a responder.",
+          "tokens": [
+            "Se",
+            "negó",
+            "a",
+            "contestar",
+            "de",
+            "contestando"
+          ],
+          "accepted": [
+            "Se negó a contestar"
+          ],
+          "traps": [
+            {
+              "match": "Se negó de contestar",
+              "note": "Negarse a."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El niño alegó que el jarrón ya estaba roto cuando lo tiró al suelo.",
+          "question": "O que há de estranho na defesa?",
+          "answer": "Ele admite ter jogado o vaso",
+          "wrong": [
+            {
+              "text": "O vaso está inteiro",
+              "note": "Fala em quebrado."
+            },
+            {
+              "text": "Outro o jogou",
+              "note": "Lo tiró é ele."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Le reprochó que no llamara.",
+              "native": "Censurou-o por não ligar."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ele sugeriu que fôssemos de trem.",
+          "accepted": [
+            "{Él |}sugirió que {fuéramos|fuésemos} en tren"
+          ],
+          "traps": [
+            {
+              "match": "Sugirió que íbamos en tren",
+              "note": "Fuéramos."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Alegó que no sabía.",
+              "native": "Alegou que não sabia."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Me echó en cara que nunca llamo.",
+          "native": "Jogou na minha cara que nunca ligo.",
+          "accepted": [
+            "Me echó en cara que nunca llamo."
+          ],
+          "traps": [
+            {
+              "match": "Me echó en cara que nunca yamo",
+              "note": "Llamo."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Insistió de que pagaba él.",
+          "native": "Insistiu que ele pagava.",
+          "accepted": [
+            "Insistió en que pagaba él",
+            "Insistió en pagar él"
+          ],
+          "traps": [
+            {
+              "match": "Insistió que pagaba él ya",
+              "note": "Insistir en."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Le reprochó que no llamara.",
+              "native": "Censurou-o por não ligar."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Comentando uma discussão.",
+          "lines": [
+            {
+              "who": "Amigo",
+              "text": "¿Y tu hermano qué dijo?"
+            }
+          ],
+          "answer": "Me reprochó que no hubiera ido a su concierto.",
+          "wrong": [
+            {
+              "text": "Me reprochó no ir a concierto tú.",
+              "note": "Que no hubiera ido."
+            },
+            {
+              "text": "Me reprochó de que no voy.",
+              "note": "Sem “de” e no subjuntivo."
+            }
+          ],
+          "followUp": {
+            "who": "Amigo",
+            "text": "¿Tocaba el triángulo?"
+          },
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Alegó que no sabía.",
+              "native": "Alegou que não sabia."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Declaraciones",
+          "text": "El portavoz negó, matizó, aclaró, puntualizó y, por último, confirmó exactamente lo que había negado al principio.",
+          "question": "Qual foi o resultado final?",
+          "answer": "Confirmou o que antes negara",
+          "wrong": [
+            {
+              "text": "Manteve a negação",
+              "note": "Confirmou."
+            },
+            {
+              "text": "Não disse nada",
+              "note": "Falou muito."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Se empeñó en que nos quedáramos.",
+          "native": "Teimou que ficássemos.",
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Le reprochó que no llamara.",
+              "native": "Censurou-o por não ligar."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Dejó caer que buscaba otro trabajo.",
+          "accepted": [
+            "{Ele |Ela |}{deu a entender|deixou escapar|insinuou|soltou a informação de} que {estava procurando|procurava} {outro|um outro} {emprego|trabalho}"
+          ],
+          "traps": [
+            {
+              "match": "Deixou cair que buscava trabalho",
+              "note": "Dejar caer é “dar a entender”."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Alegó que no sabía.",
+              "native": "Alegou que não sabia."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c1-u5-l4",
+      "kind": "lesson",
+      "title": "Negó que fuera suyo",
+      "goal": "Negar e desmentir",
+      "icon": "cross",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "El actor desmintió que ___ casado en secreto. (haberse)",
+          "native": "O ator desmentiu que tivesse se casado em segredo.",
+          "options": [
+            "se hubiera",
+            "se había",
+            "haberse"
+          ],
+          "accepted": [
+            "se hubiera"
+          ],
+          "traps": [
+            {
+              "match": "se había",
+              "note": "Desmentir que pede subjuntivo."
+            },
+            {
+              "match": "haberse",
+              "note": "Conjugue o verbo."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Negó que fuera suyo.",
+              "native": "Negou que fosse dele."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa?",
+          "answer": "Negó que lo conociera.",
+          "wrong": [
+            {
+              "text": "Negó que lo conocía.",
+              "note": "Negar que pede subjuntivo."
+            },
+            {
+              "text": "Negó que lo conocerá.",
+              "note": "Sem futuro."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Desmintió que hubiera dimitido.",
+              "native": "Desmentiu que tivesse renunciado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "negar",
+              "b": "negar"
+            },
+            {
+              "a": "desmentir",
+              "b": "desmentir"
+            },
+            {
+              "a": "rectificar",
+              "b": "retificar"
+            },
+            {
+              "a": "retractarse",
+              "b": "retratar-se"
+            },
+            {
+              "a": "puntualizar",
+              "b": "precisar"
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Dudo que lo dijera así.",
+              "native": "Duvido que tenha dito assim."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Negou que tivesse recebido o dinheiro.",
+          "tokens": [
+            "Negó",
+            "que",
+            "hubiera",
+            "recibido",
+            "el",
+            "dinero",
+            "había",
+            "habría"
+          ],
+          "accepted": [
+            "Negó que hubiera recibido el dinero"
+          ],
+          "traps": [
+            {
+              "match": "Negó que había recibido el dinero",
+              "note": "Hubiera."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Negó que fuera suyo.",
+              "native": "Negou que fosse dele."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "La empresa desmiente que vaya a subir los precios. Aclara que se trata de un reajuste positivo de la cuantía.",
+          "question": "O que a empresa de fato vai fazer?",
+          "answer": "Aumentar os preços com outro nome",
+          "wrong": [
+            {
+              "text": "Baixar os preços",
+              "note": "Reajuste positivo é aumento."
+            },
+            {
+              "text": "Manter tudo igual",
+              "note": "Há reajuste."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Desmintió que hubiera dimitido.",
+              "native": "Desmentiu que tivesse renunciado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Não nego que seja difícil.",
+          "accepted": [
+            "No niego que {sea|es} difícil"
+          ],
+          "traps": [
+            {
+              "match": "No nego que sea difícil",
+              "note": "Niego."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Dudo que lo dijera así.",
+              "native": "Duvido que tenha dito assim."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tuvo que retractarse al día siguiente.",
+          "native": "Teve que se retratar no dia seguinte.",
+          "accepted": [
+            "Tuvo que retractarse al día siguiente."
+          ],
+          "traps": [
+            {
+              "match": "Tubo que retractarse al día siguiente",
+              "note": "Tuvo."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Negó que fuera suyo.",
+              "native": "Negou que fosse dele."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Dudo que lo dijo en serio.",
+          "native": "Duvido que tenha dito a sério.",
+          "accepted": [
+            "Dudo que lo dijera en serio",
+            "Dudo que lo haya dicho en serio"
+          ],
+          "traps": [
+            {
+              "match": "Dudo que lo diría en serio",
+              "note": "Dijera ou haya dicho."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Desmintió que hubiera dimitido.",
+              "native": "Desmentiu que tivesse renunciado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Interrogando sobre um bolo.",
+          "lines": [
+            {
+              "who": "Madre",
+              "text": "Hay chocolate en tu camisa."
+            }
+          ],
+          "answer": "Niego que tenga relación con la tarta.",
+          "wrong": [
+            {
+              "text": "Niego que tiene relación tarta.",
+              "note": "Tenga."
+            },
+            {
+              "text": "Nego que tenga de tarta.",
+              "note": "Niego."
+            }
+          ],
+          "followUp": {
+            "who": "Madre",
+            "text": "¿Y el tenedor en el bolsillo?"
+          },
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Dudo que lo dijera así.",
+              "native": "Duvido que tenha dito assim."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Comunicado oficial",
+          "text": "Es rotundamente falso que el director haya usado el helicóptero para ir a comprar pan. Fue a comprar bollos.",
+          "question": "O que o comunicado acaba admitindo?",
+          "answer": "Que o diretor usou o helicóptero para compras",
+          "wrong": [
+            {
+              "text": "Que foi a pé",
+              "note": "Só corrige o produto."
+            },
+            {
+              "text": "Que não há helicóptero",
+              "note": "Não se nega."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Negó que fuera suyo.",
+              "native": "Negou que fosse dele."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "No es cierto que yo haya dicho eso.",
+          "native": "Não é verdade que eu tenha dito isso.",
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Desmintió que hubiera dimitido.",
+              "native": "Desmentiu que tivesse renunciado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Desmintió rotundamente que fuera a dimitir.",
+          "accepted": [
+            "{Ele |Ela |}desmentiu {categoricamente|taxativamente|totalmente|redondamente} que {fosse renunciar|fosse se demitir|iria renunciar|ia renunciar|fosse pedir demissão}"
+          ],
+          "traps": [
+            {
+              "match": "Desmentiu redondo que foi dimitir",
+              "note": "Fuera a é “fosse”."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Dudo que lo dijera así.",
+              "native": "Duvido que tenha dito assim."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c1-u5-l5",
+      "kind": "lesson",
+      "title": "Al día siguiente",
+      "goal": "Mudar lugar e tempo no relato",
+      "icon": "calendar",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Dijo que se iba aquella tarde o, como muy tarde, al día ___.",
+          "native": "Disse que ia naquela tarde ou, no máximo, no dia seguinte.",
+          "options": [
+            "siguiente",
+            "seguido",
+            "que viene"
+          ],
+          "accepted": [
+            "siguiente"
+          ],
+          "traps": [
+            {
+              "match": "seguido",
+              "note": "A expressão é al día siguiente."
+            },
+            {
+              "match": "que viene",
+              "note": "Que viene é visto de hoje."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Dijo que iría al día siguiente.",
+              "native": "Disse que iria no dia seguinte."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Ayer” num relato antigo vira:",
+          "answer": "el día anterior",
+          "wrong": [
+            {
+              "text": "mañana",
+              "note": "É o dia seguinte."
+            },
+            {
+              "text": "hoy mismo",
+              "note": "Muda o momento."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Contó que la víspera no durmió.",
+              "native": "Contou que na véspera não dormiu."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "hoy",
+              "b": "aquel día"
+            },
+            {
+              "a": "mañana",
+              "b": "al día siguiente"
+            },
+            {
+              "a": "ayer",
+              "b": "la víspera"
+            },
+            {
+              "a": "ahora",
+              "b": "en ese momento"
+            },
+            {
+              "a": "el año que viene",
+              "b": "al año siguiente"
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Explicó que allí no había luz.",
+              "native": "Explicou que lá não havia luz."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Contou que na véspera tinha chovido.",
+          "tokens": [
+            "Contó",
+            "que",
+            "la",
+            "víspera",
+            "había",
+            "llovido",
+            "ayer",
+            "ha"
+          ],
+          "accepted": [
+            "Contó que la víspera había llovido"
+          ],
+          "traps": [
+            {
+              "match": "Contó que la víspera ha llovido",
+              "note": "Había."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Dijo que iría al día siguiente.",
+              "native": "Disse que iria no dia seguinte."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "En 1998 mi tío anunció que al año siguiente dejaría de fumar. Lo ha anunciado, puntualmente, cada año desde entonces.",
+          "question": "O que se repete?",
+          "answer": "A promessa não cumprida",
+          "wrong": [
+            {
+              "text": "O tio fuma só um ano",
+              "note": "Promete todo ano."
+            },
+            {
+              "text": "Parou em 1999",
+              "note": "Continua anunciando."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Contó que la víspera no durmió.",
+              "native": "Contou que na véspera não dormiu."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Pediu que eu lhe trouxesse o guarda-chuva (a ela, aqui).",
+          "accepted": [
+            "Me pidió que le trajera el paraguas",
+            "Me pidió que le trajese el paraguas"
+          ],
+          "traps": [
+            {
+              "match": "Me pidió que le trouxera el paraguas",
+              "note": "Trajera."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: ir x venir e llevar x traer seguem quem fala; e depois de pedir que não se usa infinitivo.",
+            "example": {
+              "target": "Me pidió que le llevara el libro.",
+              "native": "Pediu que eu lhe levasse o livro."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Quedamos en vernos a la semana siguiente.",
+          "native": "Combinamos de nos ver na semana seguinte.",
+          "accepted": [
+            "Quedamos en vernos a la semana siguiente."
+          ],
+          "traps": [
+            {
+              "match": "Quedamos en vernos a la semana siguente",
+              "note": "Siguiente."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Explicó que allí no había luz.",
+              "native": "Explicou que lá não havia luz."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Preguntó que si quedaba café a mí para hacer.",
+          "native": "Perguntou se sobrava café.",
+          "accepted": [
+            "Preguntó si quedaba café",
+            "Preguntó que si quedaba café"
+          ],
+          "traps": [
+            {
+              "match": "Preguntó se quedaba café",
+              "note": "Si."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: ir x venir e llevar x traer seguem quem fala; e depois de pedir que não se usa infinitivo.",
+            "example": {
+              "target": "Dijo que vendría aquí.",
+              "native": "Disse que viria aqui."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Contando uma entrevista antiga.",
+          "lines": [
+            {
+              "who": "Nieta",
+              "text": "¿Qué te dijo el jefe, abuelo?"
+            }
+          ],
+          "answer": "Que empezaba al día siguiente y sin cobrar.",
+          "wrong": [
+            {
+              "text": "Que empiezo mañana sin cobrando.",
+              "note": "No relato: empezaba al día siguiente."
+            },
+            {
+              "text": "Que empezaría ayer futuro.",
+              "note": "Frase sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Nieta",
+            "text": "¿Y fuiste?"
+          },
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Dijo que iría al día siguiente.",
+              "native": "Disse que iria no dia seguinte."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Diario hallado",
+          "text": "Lunes: el jefe dice que mañana hablaremos del aumento. Viernes: recuerdo que el lunes dijo que hablaríamos al día siguiente. Sospecho que «mañana» es un lugar.",
+          "question": "O que o autor conclui?",
+          "answer": "Que a conversa prometida nunca chega",
+          "wrong": [
+            {
+              "text": "Que o aumento saiu na terça",
+              "note": "Continua esperando."
+            },
+            {
+              "text": "Que mudou de cidade",
+              "note": "É ironia."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Contó que la víspera no durmió.",
+              "native": "Contou que na véspera não dormiu."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Aquel mismo día hizo las maletas.",
+          "native": "Naquele mesmo dia fez as malas.",
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Explicó que allí no había luz.",
+              "native": "Explicou que lá não havia luz."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "La víspera había firmado el contrato.",
+          "accepted": [
+            "{Na véspera|No dia anterior}, {ele |ela |eu |}{tinha assinado|havia assinado|assinara} o contrato",
+            "{Ele |Ela |Eu |}{tinha assinado|havia assinado|assinara} o contrato {na véspera|no dia anterior}"
+          ],
+          "traps": [
+            {
+              "match": "A véspera havia firmado o contrato",
+              "note": "Em português: “na véspera”."
+            }
+          ],
+          "why": {
+            "rule": "Ao relatar, mudam lugar e tempo: hoy → aquel día; mañana → al día siguiente; aquí → allí.",
+            "example": {
+              "target": "Dijo que iría al día siguiente.",
+              "native": "Disse que iria no dia seguinte."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c1-u5-l6",
+      "kind": "review",
+      "title": "Repaso",
+      "goal": "Relatar uma conversa inteira",
+      "icon": "bag",
+      "exercises": [
+        {
+          "id": "es-c1-u5-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "El guardia nos ordenó que ___ del césped. (salir)",
+          "native": "O guarda ordenou que saíssemos da grama.",
+          "options": [
+            "saliéramos",
+            "salimos",
+            "salir"
+          ],
+          "accepted": [
+            "saliéramos"
+          ],
+          "traps": [
+            {
+              "match": "salimos",
+              "note": "Ordem relatada: subjuntivo."
+            },
+            {
+              "match": "salir",
+              "note": "Depois de que, conjugue."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Me pidió que esperara.",
+              "native": "Pediu que eu esperasse."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Soltar” em “soltó que se casaba” quer dizer:",
+          "answer": "dizer de repente",
+          "wrong": [
+            {
+              "text": "libertar alguém",
+              "note": "Aqui é falar."
+            },
+            {
+              "text": "soltar o cabelo",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "afirmar",
+              "b": "sustentar que é assim"
+            },
+            {
+              "a": "preguntar",
+              "b": "querer saber"
+            },
+            {
+              "a": "pedir",
+              "b": "querer obter"
+            },
+            {
+              "a": "avisar",
+              "b": "prevenir"
+            },
+            {
+              "a": "quejarse",
+              "b": "reclamar"
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Le reprochó que no llamara.",
+              "native": "Censurou-o por não ligar."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Exigiu que lhe devolvêssemos as chaves.",
+          "tokens": [
+            "Exigió",
+            "que",
+            "le",
+            "devolviéramos",
+            "las",
+            "llaves",
+            "devolvemos",
+            "devolver"
+          ],
+          "accepted": [
+            "Exigió que le devolviéramos las llaves"
+          ],
+          "traps": [
+            {
+              "match": "Exigió que le devolvemos las llaves",
+              "note": "Devolviéramos."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Nos dijo que no volviéramos.",
+              "native": "Disse para não voltarmos."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me juró que no se lo contaría a nadie. Lo cumplió a rajatabla: se lo contó a todos a la vez.",
+          "question": "Como a promessa foi “cumprida”?",
+          "answer": "Contando a muita gente de uma só vez",
+          "wrong": [
+            {
+              "text": "Guardando segredo",
+              "note": "Contou."
+            },
+            {
+              "text": "Contando a uma pessoa",
+              "note": "A todos."
+            }
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Alegó que no sabía.",
+              "native": "Alegou que não sabia."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Disse que se chovesse não viria.",
+          "accepted": [
+            "Dijo que si llovía no vendría"
+          ],
+          "traps": [
+            {
+              "match": "Dijo que si lloviese no vendrá",
+              "note": "Vendría."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que vendría.",
+              "native": "Disse que viria."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Desmintieron que había habido víctimas.",
+          "native": "Desmentiram que tivesse havido vítimas.",
+          "accepted": [
+            "Desmintieron que hubiera habido víctimas",
+            "Desmintieron que hubiese habido víctimas"
+          ],
+          "traps": [
+            {
+              "match": "Desmintieron que habría habido víctimas",
+              "note": "Hubiera habido."
+            }
+          ],
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Negó que fuera suyo.",
+              "native": "Negou que fosse dele."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Le encareció que fuera discreto.",
+          "native": "Recomendou-lhe muito que fosse discreto.",
+          "accepted": [
+            "Le encareció que fuera discreto."
+          ],
+          "traps": [
+            {
+              "match": "Le encareció que fuera discrto",
+              "note": "Discreto."
+            }
+          ],
+          "why": {
+            "rule": "Ordens e pedidos relatados pedem subjuntivo: me pidió que + imperfeito.",
+            "example": {
+              "target": "Te ruega que vayas.",
+              "native": "Pede que você vá."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um recado do banco.",
+          "lines": [
+            {
+              "who": "Pareja",
+              "text": "¿Qué querían?"
+            }
+          ],
+          "answer": "Que habíamos pagado dos veces y que nos devolvían una.",
+          "wrong": [
+            {
+              "text": "Que pagamos dos y devolver.",
+              "note": "Que habíamos pagado y que devolvían."
+            },
+            {
+              "text": "Que hubiéramos pagar dos.",
+              "note": "Indicativo: habíamos pagado."
+            }
+          ],
+          "followUp": {
+            "who": "Pareja",
+            "text": "Pide que lo repitan por escrito."
+          },
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que lo había visto.",
+              "native": "Disse que o tinha visto."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Entrevista",
+          "text": "El escritor contó que había tardado diez años en terminar la novela. Su pareja precisó que nueve y medio los había pasado buscando el título.",
+          "question": "O que a companheira revela?",
+          "answer": "Que quase todo o tempo foi para o título",
+          "wrong": [
+            {
+              "text": "Que o livro levou seis meses só",
+              "note": "Levou dez anos no total."
+            },
+            {
+              "text": "Que ela escreveu o romance",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "No discurso indireto em passado, os tempos recuam: digo → dijo que decía.",
+            "example": {
+              "target": "Dijo que estaba cansado.",
+              "native": "Disse que estava cansado."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e11",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 110 palavras, a crônica de uma reunião em que ninguém concordou.",
+          "minWords": 110,
+          "model": "La reunión empezó cuando el presidente anunció que sería breve. La del primero alegó que no había recibido la convocatoria, aunque la llevaba en la mano. El del cuarto le reprochó que siempre dijera lo mismo, y ella negó que eso fuera cierto. Alguien sugirió que habláramos por turnos; nadie se dio por enterado. Mi vecino insistió en que se pintara la escalera de verde, color que su mujer desmintió que le gustara. Yo pregunté si quedaban galletas y me contestaron que no constaba en el orden del día. A las once, ya agotado, el presidente propuso que volviéramos a vernos al mes siguiente, y todos aceptaron con tal de irse.",
+          "checklist": [
+            "Usei pelo menos três verbos de relato diferentes",
+            "Usei o subjuntivo após negar, sugerir ou pedir",
+            "Ajustei tempos e datas ao relato",
+            "Fechei a crônica"
+          ],
+          "why": {
+            "rule": "Verbos que resumem a intenção: advertir, reprochar, alegar, sugerir, negarse a.",
+            "example": {
+              "target": "Me advirtió que resbalaba.",
+              "native": "Avisou que escorregava."
+            }
+          }
+        },
+        {
+          "id": "es-c1-u5-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Nunca dije que fuera fácil.",
+          "native": "Eu nunca disse que seria fácil.",
+          "why": {
+            "rule": "Negar que, desmentir que e dudar que pedem subjuntivo.",
+            "example": {
+              "target": "Desmintió que hubiera dimitido.",
+              "native": "Desmentiu que tivesse renunciado."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

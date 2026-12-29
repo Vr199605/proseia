@@ -1,0 +1,828 @@
+{
+  "id": "es-c2-p7",
+  "lang": "es",
+  "level": "c2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-c2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portada",
+      "text": "Rescatado un gato que llevaba dos días en un árbol. El gato niega necesitar ayuda.",
+      "question": "O que há de humor?",
+      "answer": "O resgatado recusa a versão do resgate",
+      "wrong": [
+        {
+          "text": "O gato caiu",
+          "note": "Foi resgatado."
+        },
+        {
+          "text": "A árvore foi cortada",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Aprobada la ley de vivienda.",
+          "native": "Aprovada a lei de habitação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Última hora",
+      "text": "El meteorito habría pasado de largo. En caso contrario, no habrá edición de mañana.",
+      "question": "O que se garante?",
+      "answer": "Nada, apenas uma suposição",
+      "wrong": [
+        {
+          "text": "Que o meteorito caiu",
+          "note": "Teria passado."
+        },
+        {
+          "text": "Que haverá edição sempre",
+          "note": "Depende."
+        }
+      ],
+      "why": {
+        "rule": "O condicional de boato noticia sem confirmar: el ministro habría dimitido.",
+        "example": {
+          "target": "Los hechos habrían ocurrido de noche.",
+          "native": "Os fatos teriam ocorrido à noite."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reseña",
+      "text": "El ponente tuvo la amabilidad de terminar.",
+      "question": "Qual é a opinião implícita?",
+      "answer": "A palestra foi longa ou ruim",
+      "wrong": [
+        {
+          "text": "O palestrante foi brilhante",
+          "note": "Só agradece o fim."
+        },
+        {
+          "text": "Não houve palestra",
+          "note": "Terminou."
+        }
+      ],
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "Apenas cien personas.",
+          "native": "Apenas cem pessoas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Se necesita persona sabiendo idiomas. Y, antes, alguien que sepa redactar anuncios.",
+      "question": "O que se corrige?",
+      "answer": "O gerúndio usado como adjetivo",
+      "wrong": [
+        {
+          "text": "A falta de idiomas",
+          "note": "É a redação."
+        },
+        {
+          "text": "O salário",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio de posterioridade é criticado: prefira y + verbo.",
+        "example": {
+          "target": "Salió corriendo.",
+          "native": "Saiu correndo."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o telejornal.",
+      "lines": [
+        {
+          "who": "Abuela",
+          "text": "Ese señor no informa, sermonea."
+        }
+      ],
+      "answer": "Cambiemos de cadena y comparamos.",
+      "wrong": [
+        {
+          "text": "Cambiemos cadena comparando de.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Cambiar usted cadena comparamos.",
+          "note": "Mistura formas."
+        }
+      ],
+      "followUp": {
+        "who": "Abuela",
+        "text": "En la otra sermonea su hermano."
+      },
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "Nada menos que cien.",
+          "native": "Nada menos que cem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pedindo um título.",
+      "lines": [
+        {
+          "who": "Becario",
+          "text": "¿«Perro encuentra dueño»?"
+        }
+      ],
+      "answer": "Si el dueño estaba perdido, adelante.",
+      "wrong": [
+        {
+          "text": "Si dueño perdiendo adelante de.",
+          "note": "Estaba perdido."
+        },
+        {
+          "text": "Sí, perro dueño el encontrado de.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Becario",
+        "text": "Un poco sí."
+      },
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Huelga de trenes este lunes.",
+          "native": "Greve de trens nesta segunda."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Aplazada la votación por falta de quórum.",
+      "accepted": [
+        "{Adiada a votação|A votação foi adiada|Votação adiada} por falta de quórum"
+      ],
+      "traps": [
+        {
+          "match": "Aplaudida a votação por falta de quórum",
+          "note": "Aplazar é “adiar”."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "El Gobierno, contra las cuerdas.",
+          "native": "O governo nas cordas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se cubrieron de gloria.",
+      "accepted": [
+        "{Fizeram um papelão|Que papelão|Se deram muito mal|Deram um vexame|Passaram vergonha}"
+      ],
+      "traps": [
+        {
+          "match": "Cobriram-se de gloss",
+          "note": "Em uso irônico: “fizeram um papelão”."
+        }
+      ],
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "El alcalde admite el error.",
+          "native": "O prefeito admite o erro."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La boda sería en mayo, según la madre; en junio, según la novia; y nunca, según el novio.",
+      "question": "O que há de certo sobre o casamento?",
+      "answer": "Nada, as versões se contradizem",
+      "wrong": [
+        {
+          "text": "Será em maio",
+          "note": "É só a versão da mãe."
+        },
+        {
+          "text": "Já aconteceu",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O condicional de boato noticia sem confirmar: el ministro habría dimitido.",
+        "example": {
+          "target": "El actor estaría ingresado.",
+          "native": "O ator estaria internado."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Volvía yo silbando cuando me encontré con mi jefe, que creía que estaba enfermo.",
+      "question": "O que fazia a pessoa?",
+      "answer": "Voltava assobiando, quando deveria estar doente",
+      "wrong": [
+        {
+          "text": "Trabalhava doente",
+          "note": "Voltava pela rua."
+        },
+        {
+          "text": "Dormia em casa",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio de posterioridade é criticado: prefira y + verbo.",
+        "example": {
+          "target": "Habiendo terminado, se fue.",
+          "native": "Tendo terminado, foi embora."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No se descarta que el informe exista.",
+      "question": "O que se sabe do relatório?",
+      "answer": "Nem sequer é certo que exista",
+      "wrong": [
+        {
+          "text": "Que foi descartado",
+          "note": "A frase fala de possibilidade."
+        },
+        {
+          "text": "Que está publicado",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Según fuentes municipales.",
+          "native": "Segundo fontes da prefeitura."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Récord de asistencia en la feria.",
+      "native": "Recorde de público na feira.",
+      "accepted": [
+        "Récord de asistencia en la feria."
+      ],
+      "traps": [
+        {
+          "match": "Récord de asistensia en la feria",
+          "note": "Asistencia."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Aprobada la ley de vivienda.",
+          "native": "Aprovada a lei de habitação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Los ladrones habrían entrado por el tejado.",
+      "native": "Os ladrões teriam entrado pelo telhado.",
+      "accepted": [
+        "Los ladrones habrían entrado por el tejado."
+      ],
+      "traps": [
+        {
+          "match": "Los ladrones habrían entrado por el tejedo",
+          "note": "Tejado."
+        }
+      ],
+      "why": {
+        "rule": "O condicional de boato noticia sem confirmar: el ministro habría dimitido.",
+        "example": {
+          "target": "Habría tres heridos.",
+          "native": "Haveria três feridos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "El diputado desliza una amenaza.",
+      "native": "O deputado deixa escapar uma ameaça.",
+      "accepted": [
+        "El diputado desliza una amenaza."
+      ],
+      "traps": [
+        {
+          "match": "El diputado deslisa una amenaza",
+          "note": "Desliza."
+        }
+      ],
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "Apenas cien personas.",
+          "native": "Apenas cem pessoas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El país, ___ vilo por las elecciones.",
+      "native": "O país em suspense pelas eleições.",
+      "options": [
+        "en",
+        "a",
+        "de"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "En vilo."
+        },
+        {
+          "match": "de",
+          "note": "En vilo."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Huelga de trenes este lunes.",
+          "native": "Greve de trens nesta segunda."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El cantante ___ cancelado la gira, según fans. (haber)",
+      "native": "O cantor teria cancelado a turnê, segundo fãs.",
+      "options": [
+        "habría",
+        "habrá",
+        "haya"
+      ],
+      "accepted": [
+        "habría"
+      ],
+      "traps": [
+        {
+          "match": "habrá",
+          "note": "Boato: condicional."
+        },
+        {
+          "match": "haya",
+          "note": "Condicional: habría."
+        }
+      ],
+      "why": {
+        "rule": "O condicional de boato noticia sem confirmar: el ministro habría dimitido.",
+        "example": {
+          "target": "Los hechos habrían ocurrido de noche.",
+          "native": "Os fatos teriam ocorrido à noite."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me enteré de buena ___.",
+      "native": "Soube de fonte segura.",
+      "options": [
+        "tinta",
+        "fuente de",
+        "pluma"
+      ],
+      "accepted": [
+        "tinta"
+      ],
+      "traps": [
+        {
+          "match": "fuente de",
+          "note": "A locução é de buena tinta."
+        },
+        {
+          "match": "pluma",
+          "note": "Forma fixa: tinta."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Al parecer, no habrá subida.",
+          "native": "Ao que parece, não haverá aumento."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Llevan dos horas ___ explicaciones. (pedir)",
+      "native": "Estão pedindo explicações há duas horas.",
+      "options": [
+        "pidiendo",
+        "pediendo",
+        "pedir"
+      ],
+      "accepted": [
+        "pidiendo"
+      ],
+      "traps": [
+        {
+          "match": "pediendo",
+          "note": "Irregular: pidiendo."
+        },
+        {
+          "match": "pedir",
+          "note": "Llevar + gerúndio."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio de posterioridade é criticado: prefira y + verbo.",
+        "example": {
+          "target": "Chocó y causó daños.",
+          "native": "Bateu e causou danos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Muere el pintor” num jornal de hoje refere-se:",
+      "answer": "a um fato já ocorrido",
+      "wrong": [
+        {
+          "text": "a um fato habitual",
+          "note": "Presente por passado."
+        },
+        {
+          "text": "a uma previsão",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "El Gobierno, contra las cuerdas.",
+          "native": "O governo nas cordas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“No consta” quer dizer:",
+      "answer": "não há registro",
+      "wrong": [
+        {
+          "text": "não tem consistência",
+          "note": "Constar é estar registrado."
+        },
+        {
+          "text": "não custa",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Por lo visto, se han peleado.",
+          "native": "Pelo visto, brigaram."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo é mais neutro para relatar?",
+      "answer": "decir",
+      "wrong": [
+        {
+          "text": "admitir",
+          "note": "Sugere culpa."
+        },
+        {
+          "text": "presumir",
+          "note": "Sugere vaidade."
+        }
+      ],
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "Nada menos que cien.",
+          "native": "Nada menos que cem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Aprobado la nueva ordenanza.",
+      "native": "Aprovado o novo decreto.",
+      "accepted": [
+        "Aprobada la nueva ordenanza"
+      ],
+      "traps": [
+        {
+          "match": "Aprobando la nueva ordenanza",
+          "note": "Aprobada."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Aprobada la ley de vivienda.",
+          "native": "Aprovada a lei de habitação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Por la vista, han cerrado.",
+      "native": "Pelo visto, fecharam.",
+      "accepted": [
+        "Por lo visto, han cerrado"
+      ],
+      "traps": [
+        {
+          "match": "Por el visto, han cerrado",
+          "note": "Por lo visto."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Según fuentes municipales.",
+          "native": "Segundo fontes da prefeitura."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Arremetió a la prensa.",
+      "native": "Investiu contra a imprensa.",
+      "accepted": [
+        "Arremetió contra la prensa"
+      ],
+      "traps": [
+        {
+          "match": "Arremetió de la prensa",
+          "note": "Arremeter contra."
+        }
+      ],
+      "why": {
+        "rule": "A opinião se disfarça em adjetivos e verbos: admite, presume, apenas, tan solo.",
+        "example": {
+          "target": "El alcalde admite el error.",
+          "native": "O prefeito admite o erro."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Luz verde ao novo parque.",
+      "tokens": [
+        "Luz",
+        "verde",
+        "al",
+        "nuevo",
+        "parque",
+        "luna",
+        "el"
+      ],
+      "accepted": [
+        "Luz verde al nuevo parque"
+      ],
+      "traps": [
+        {
+          "match": "Luz verde a el nuevo parque",
+          "note": "Al."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Huelga de trenes este lunes.",
+          "native": "Greve de trens nesta segunda."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ao que parece, ninguém sabia.",
+      "tokens": [
+        "Al",
+        "parecer",
+        "nadie",
+        "lo",
+        "sabía",
+        "parece",
+        "saber"
+      ],
+      "accepted": [
+        "Al parecer nadie lo sabía"
+      ],
+      "traps": [
+        {
+          "match": "Al parece nadie lo sabía",
+          "note": "Al parecer."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Al parecer, no habrá subida.",
+          "native": "Ao que parece, não haverá aumento."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela saiu rindo.",
+      "tokens": [
+        "Ella",
+        "salió",
+        "riendo",
+        "riyendo",
+        "reír"
+      ],
+      "accepted": [
+        "Ella salió riendo"
+      ],
+      "traps": [
+        {
+          "match": "Ella salió riyendo",
+          "note": "Riendo."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio de posterioridade é criticado: prefira y + verbo.",
+        "example": {
+          "target": "Salió corriendo.",
+          "native": "Saiu correndo."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O suposto ladrão estaria preso.",
+      "accepted": [
+        "El presunto ladrón {estaría|estaría ya} {detenido|preso|en prisión}"
+      ],
+      "traps": [
+        {
+          "match": "El presunto ladrón estaba preso",
+          "note": "Boato: estaría."
+        }
+      ],
+      "why": {
+        "rule": "O condicional de boato noticia sem confirmar: el ministro habría dimitido.",
+        "example": {
+          "target": "El actor estaría ingresado.",
+          "native": "O ator estaria internado."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Na opinião dos vizinhos, é tarde.",
+      "accepted": [
+        "{A juicio de los vecinos|En opinión de los vecinos|Según los vecinos}, es tarde"
+      ],
+      "traps": [
+        {
+          "match": "A juicio por los vecinos es tarde",
+          "note": "A juicio de."
+        }
+      ],
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Por lo visto, se han peleado.",
+          "native": "Pelo visto, brigaram."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Greve de ônibus amanhã.",
+      "accepted": [
+        "{Huelga|Paro} de autobuses mañana",
+        "Mañana, {huelga|paro} de autobuses"
+      ],
+      "traps": [
+        {
+          "match": "Greve de autobuses mañana",
+          "note": "Huelga."
+        }
+      ],
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "El Gobierno, contra las cuerdas.",
+          "native": "O governo nas cordas."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Última hora: se busca sensatez.",
+      "native": "Urgente: procura-se sensatez.",
+      "why": {
+        "rule": "O titular condensa: cai artigo e verbo, e o particípio faz a ação.",
+        "example": {
+          "target": "Aprobada la ley de vivienda.",
+          "native": "Aprovada a lei de habitação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Dicho sea con todas las reservas.",
+      "native": "Diga-se com todas as ressalvas.",
+      "why": {
+        "rule": "A imprensa atribui: según fuentes, al parecer, por lo visto, a juicio de.",
+        "example": {
+          "target": "Según fuentes municipales.",
+          "native": "Segundo fontes da prefeitura."
+        }
+      }
+    }
+  ]
+}

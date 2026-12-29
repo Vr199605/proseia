@@ -1,0 +1,829 @@
+{
+  "id": "es-a2-p6",
+  "lang": "es",
+  "level": "a2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "es-a2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Ahora con menos envase y más precio que nunca.",
+      "question": "O que aumentou?",
+      "answer": "O preço",
+      "wrong": [
+        {
+          "text": "A embalagem",
+          "note": "Há menos envase."
+        },
+        {
+          "text": "A quantidade do produto",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Cuesta menos que antes.",
+          "native": "Custa menos que antes."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Entrevista",
+      "text": "Mi perro es tan listo como yo. Los dos comemos zapatos, pero él más.",
+      "question": "Quem come mais sapatos, na piada?",
+      "answer": "O cachorro",
+      "wrong": [
+        {
+          "text": "Quem fala",
+          "note": "Él más."
+        },
+        {
+          "text": "Os dois igual",
+          "note": "Ele come mais."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: tan + adjetivo + como; tanto/tanta/tantos + nome + como.",
+        "example": {
+          "target": "No es tan fácil.",
+          "native": "Não é tão fácil."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartel",
+      "text": "La mejor oferta del año dura hasta hoy. Mañana empieza la mejor oferta del año.",
+      "question": "O que há de estranho?",
+      "answer": "A melhor oferta se repete sem fim",
+      "wrong": [
+        {
+          "text": "A loja fecha amanhã",
+          "note": "Começa outra oferta."
+        },
+        {
+          "text": "Não há oferta",
+          "note": "Há duas."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: el/la más… de.",
+        "example": {
+          "target": "El mejor día de mi vida.",
+          "native": "O melhor dia da minha vida."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Contrato",
+      "text": "El alquiler incluye agua y luz. La luz es la del sol, de nueve a diez.",
+      "question": "Quanta luz o contrato realmente oferece?",
+      "answer": "Uma hora de sol",
+      "wrong": [
+        {
+          "text": "Eletricidade o dia todo",
+          "note": "É a luz do sol."
+        },
+        {
+          "text": "Nenhuma",
+          "note": "Das nove às dez."
+        }
+      ],
+      "why": {
+        "rule": "Na casa: el salón, el dormitorio, la cocina, el baño, el alquiler, amueblado, luminoso.",
+        "example": {
+          "target": "Pago el alquiler.",
+          "native": "Pago o aluguel."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Escolhendo horário.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "¿Mañana o tarde?"
+        }
+      ],
+      "answer": "Mañana, estoy más despierto que por la tarde.",
+      "wrong": [
+        {
+          "text": "Mañana, estoy más despierto como por la tarde.",
+          "note": "Más… que."
+        },
+        {
+          "text": "Mañana, soy muy más despierto.",
+          "note": "Más, com estar."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Hecho."
+      },
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Soy más alto que tú.",
+          "native": "Sou mais alto que você."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam da prova.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "¿Qué tal el examen?"
+        }
+      ],
+      "answer": "Mejor de lo que esperaba.",
+      "wrong": [
+        {
+          "text": "Más mejor que esperaba.",
+          "note": "Sem más."
+        },
+        {
+          "text": "Muy mejor, esperaba.",
+          "note": "Mucho mejor."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "¡Bien!"
+      },
+      "why": {
+        "rule": "Irregulares: mejor, peor, mayor, menor. Não levam más.",
+        "example": {
+          "target": "Es mejor así.",
+          "native": "É melhor assim."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Fue la peor noche de mi vida.",
+      "accepted": [
+        "Foi a pior noite da minha vida"
+      ],
+      "traps": [
+        {
+          "match": "Foi a melhor noite da minha vida",
+          "note": "Peor é “pior”."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: el/la más… de.",
+        "example": {
+          "target": "Lo menos caro.",
+          "native": "O menos caro."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Me quedo en casa; no me apetece salir.",
+      "accepted": [
+        "{Vou ficar|Fico} em casa; não {estou com vontade|estou a fim|tenho vontade|quero} {de |}sair"
+      ],
+      "traps": [
+        {
+          "match": "Me fico em casa; não me apetite salada",
+          "note": "Salir é “sair”."
+        }
+      ],
+      "why": {
+        "rule": "Preferir (prefiero), me gusta más, me quedo con, me da igual.",
+        "example": {
+          "target": "Me da igual.",
+          "native": "Tanto faz."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Antes ganaba menos y ahorraba más. Ahora gano más y no sé dónde está.",
+      "question": "O que acontece agora com o dinheiro?",
+      "answer": "Some, apesar de ganhar mais",
+      "wrong": [
+        {
+          "text": "Economiza mais",
+          "note": "Isso era antes."
+        },
+        {
+          "text": "Ganha menos",
+          "note": "Ganha mais."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Es más grande que la otra.",
+          "native": "É maior que a outra."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi hermano menor mide dos metros. Lo de menor es por la edad.",
+      "question": "O irmão é baixo?",
+      "answer": "Não, é o mais novo mas muito alto",
+      "wrong": [
+        {
+          "text": "Sim, é o menor de tamanho",
+          "note": "Mede dois metros."
+        },
+        {
+          "text": "É o mais velho",
+          "note": "Menor é o mais novo."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: mejor, peor, mayor, menor. Não levam más.",
+        "example": {
+          "target": "Mi hermano mayor.",
+          "native": "Meu irmão mais velho."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La película es larguísima. He envejecido en la butaca.",
+      "question": "Qual é a queixa?",
+      "answer": "O filme é longo demais",
+      "wrong": [
+        {
+          "text": "A poltrona quebrou",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O filme é curto",
+          "note": "Larguísima."
+        }
+      ],
+      "why": {
+        "rule": "Muito intenso: -ísimo/-ísima. Carísimo, buenísimo, facilísimo.",
+        "example": {
+          "target": "Está riquísimo.",
+          "native": "Está uma delícia."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Prefiero vivir cerca del trabajo.",
+      "native": "Prefiro morar perto do trabalho.",
+      "accepted": [
+        "Prefiero vivir cerca del trabajo."
+      ],
+      "traps": [
+        {
+          "match": "Prefiero vivir cerca de trabajar yo",
+          "note": "Del trabajo."
+        }
+      ],
+      "why": {
+        "rule": "Preferir (prefiero), me gusta más, me quedo con, me da igual.",
+        "example": {
+          "target": "Prefiero el segundo.",
+          "native": "Prefiro o segundo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ese armario es demasiado ancho.",
+      "native": "Esse armário é largo demais.",
+      "accepted": [
+        "Ese armario es demasiado ancho."
+      ],
+      "traps": [
+        {
+          "match": "Ese armario es demasiado hecho",
+          "note": "Ancho."
+        }
+      ],
+      "why": {
+        "rule": "Salón é sala; sala de estar; largo é comprido; ancho é largo; cadera é quadril; cuadro é quadro de arte; vaso é copo.",
+        "example": {
+          "target": "Un vaso de agua.",
+          "native": "Um copo de água."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Es el barrio más tranquilo de todos.",
+      "native": "É o bairro mais tranquilo de todos.",
+      "accepted": [
+        "Es el barrio más tranquilo de todos."
+      ],
+      "traps": [
+        {
+          "match": "Es el barro más tranquilo de todos",
+          "note": "Barrio."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: el/la más… de.",
+        "example": {
+          "target": "Es la más bonita del barrio.",
+          "native": "É a mais bonita do bairro."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Hay más ___ diez personas.",
+      "native": "Há mais de dez pessoas.",
+      "options": [
+        "de",
+        "que",
+        "como"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Com número: de."
+        },
+        {
+          "match": "como",
+          "note": "Não se usa."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Cuesta menos que antes.",
+          "native": "Custa menos que antes."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No tengo ___ paciencia como tú.",
+      "native": "Não tenho tanta paciência quanto você.",
+      "options": [
+        "tanta",
+        "tanto",
+        "tan"
+      ],
+      "accepted": [
+        "tanta"
+      ],
+      "traps": [
+        {
+          "match": "tanto",
+          "note": "Paciencia é feminino."
+        },
+        {
+          "match": "tan",
+          "note": "Antes de nome: tanta."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: tan + adjetivo + como; tanto/tanta/tantos + nome + como.",
+        "example": {
+          "target": "Es tan caro como este.",
+          "native": "É tão caro quanto este."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mi abuela es ___ que mi abuelo.",
+      "native": "Minha avó é mais velha que meu avô.",
+      "options": [
+        "mayor",
+        "más mayor de",
+        "mejor"
+      ],
+      "accepted": [
+        "mayor"
+      ],
+      "traps": [
+        {
+          "match": "más mayor de",
+          "note": "Basta mayor."
+        },
+        {
+          "match": "mejor",
+          "note": "Mejor é “melhor”."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: mejor, peor, mayor, menor. Não levam más.",
+        "example": {
+          "target": "Hoy estoy peor.",
+          "native": "Hoje estou pior."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Es ___ mejor película del año.",
+      "native": "É o melhor filme do ano.",
+      "options": [
+        "la",
+        "el",
+        "lo"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "traps": [
+        {
+          "match": "el",
+          "note": "Película é feminino."
+        },
+        {
+          "match": "lo",
+          "note": "Antes de nome, artigo comum."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: el/la más… de.",
+        "example": {
+          "target": "El mejor día de mi vida.",
+          "native": "O melhor dia da minha vida."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Carísima” quer dizer:",
+      "answer": "muito cara",
+      "wrong": [
+        {
+          "text": "queridíssima",
+          "note": "Querida é querida."
+        },
+        {
+          "text": "pouco cara",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Muito intenso: -ísimo/-ísima. Carísimo, buenísimo, facilísimo.",
+        "example": {
+          "target": "Es carísima.",
+          "native": "É caríssima."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Amueblado” quer dizer:",
+      "answer": "mobiliado",
+      "wrong": [
+        {
+          "text": "amuado",
+          "note": "Não tem relação."
+        },
+        {
+          "text": "reformado",
+          "note": "É reformado."
+        }
+      ],
+      "why": {
+        "rule": "Na casa: el salón, el dormitorio, la cocina, el baño, el alquiler, amueblado, luminoso.",
+        "example": {
+          "target": "Está amueblado.",
+          "native": "Está mobiliado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Me da igual” quer dizer:",
+      "answer": "tanto faz",
+      "wrong": [
+        {
+          "text": "me dá o mesmo preço",
+          "note": "Não é sobre preço."
+        },
+        {
+          "text": "quero igual",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Preferir (prefiero), me gusta más, me quedo con, me da igual.",
+        "example": {
+          "target": "Me quedo con este.",
+          "native": "Fico com este."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mi ciudad es más pequeña de la tuya.",
+      "native": "Minha cidade é menor que a sua.",
+      "accepted": [
+        "Mi ciudad es más pequeña que la tuya"
+      ],
+      "traps": [
+        {
+          "match": "Mi ciudad es más pequeño que la tuya",
+          "note": "Ciudad é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Soy más alto que tú.",
+          "native": "Sou mais alto que você."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Este café es más bueno nada, el otro es muy mejor.",
+      "native": "O outro café é muito melhor.",
+      "accepted": [
+        "El otro café es mucho mejor"
+      ],
+      "traps": [
+        {
+          "match": "El otro café es muy mejor",
+          "note": "Mucho mejor."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: mejor, peor, mayor, menor. Não levam más.",
+        "example": {
+          "target": "Es mejor así.",
+          "native": "É melhor assim."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El corredor de mi casa es muy comprido.",
+      "native": "O corredor da minha casa é muito comprido.",
+      "accepted": [
+        "El pasillo de mi casa es muy largo"
+      ],
+      "traps": [
+        {
+          "match": "El pasillo de mi casa es muy ancho de comprido",
+          "note": "Largo."
+        }
+      ],
+      "why": {
+        "rule": "Salón é sala; sala de estar; largo é comprido; ancho é largo; cadera é quadril; cuadro é quadro de arte; vaso é copo.",
+        "example": {
+          "target": "La calle es larga.",
+          "native": "A rua é comprida."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela canta tão bem quanto você.",
+      "tokens": [
+        "Ella",
+        "canta",
+        "tan",
+        "bien",
+        "como",
+        "tú",
+        "tanto",
+        "que"
+      ],
+      "accepted": [
+        "Ella canta tan bien como tú"
+      ],
+      "traps": [
+        {
+          "match": "Ella canta tanto bien como tú",
+          "note": "Tan."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: tan + adjetivo + como; tanto/tanta/tantos + nome + como.",
+        "example": {
+          "target": "Tengo tantos libros como tú.",
+          "native": "Tenho tantos livros quanto você."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "A paella está uma delícia.",
+      "tokens": [
+        "La",
+        "paella",
+        "está",
+        "riquísima",
+        "muy",
+        "rico"
+      ],
+      "accepted": [
+        "La paella está riquísima"
+      ],
+      "traps": [
+        {
+          "match": "La paella está muy riquísima",
+          "note": "Sem muy."
+        }
+      ],
+      "why": {
+        "rule": "Muito intenso: -ísimo/-ísima. Carísimo, buenísimo, facilísimo.",
+        "example": {
+          "target": "Muchísimas gracias.",
+          "native": "Muitíssimo obrigado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quanto é o aluguel?",
+      "tokens": [
+        "Cuánto",
+        "es",
+        "el",
+        "alquiler",
+        "aluguel",
+        "cuanta"
+      ],
+      "accepted": [
+        "¿Cuánto es el alquiler?"
+      ],
+      "traps": [
+        {
+          "match": "¿Cuánta es el alquiler?",
+          "note": "Cuánto."
+        }
+      ],
+      "why": {
+        "rule": "Na casa: el salón, el dormitorio, la cocina, el baño, el alquiler, amueblado, luminoso.",
+        "example": {
+          "target": "El salón es grande.",
+          "native": "A sala é grande."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu quarto é maior que o seu.",
+      "accepted": [
+        "Mi {habitación|cuarto} es más grande que {el tuyo|la tuya}"
+      ],
+      "traps": [
+        {
+          "match": "Mi habitación es mayor grande que la tuya",
+          "note": "Más grande."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Es más grande que la otra.",
+          "native": "É maior que a outra."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Hoje está pior que ontem.",
+      "accepted": [
+        "Hoy está peor que ayer"
+      ],
+      "traps": [
+        {
+          "match": "Hoy está más peor que ayer",
+          "note": "Peor."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: mejor, peor, mayor, menor. Não levam más.",
+        "example": {
+          "target": "Mi hermano mayor.",
+          "native": "Meu irmão mais velho."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Prefiro este aqui.",
+      "accepted": [
+        "Prefiero este{ de aquí|}",
+        "Prefiero este aquí"
+      ],
+      "traps": [
+        {
+          "match": "Prefero este",
+          "note": "Prefiero."
+        }
+      ],
+      "why": {
+        "rule": "Preferir (prefiero), me gusta más, me quedo con, me da igual.",
+        "example": {
+          "target": "Me da igual.",
+          "native": "Tanto faz."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Está todo buenísimo, gracias.",
+      "native": "Está tudo ótimo, obrigado.",
+      "why": {
+        "rule": "Muito intenso: -ísimo/-ísima. Carísimo, buenísimo, facilísimo.",
+        "example": {
+          "target": "Está riquísimo.",
+          "native": "Está uma delícia."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Hay algo más barato?",
+      "native": "Há algo mais barato?",
+      "why": {
+        "rule": "Comparação: más… que e menos… que.",
+        "example": {
+          "target": "Cuesta menos que antes.",
+          "native": "Custa menos que antes."
+        }
+      }
+    }
+  ]
+}

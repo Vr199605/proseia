@@ -1,0 +1,829 @@
+{
+  "id": "es-c1-p4",
+  "lang": "es",
+  "level": "c1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "es-c1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Informe escolar",
+      "text": "El alumno no malgasta esfuerzos en los deberes. Tampoco en los exámenes. En el recreo, en cambio, rinde al máximo.",
+      "question": "O que o professor quer dizer?",
+      "answer": "Que o aluno não se esforça nos estudos",
+      "wrong": [
+        {
+          "text": "Que é muito eficiente nos exames",
+          "note": "É ironia."
+        },
+        {
+          "text": "Que falta ao recreio",
+          "note": "Lá se dedica."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No diría yo que no.",
+          "native": "Eu não diria que não."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Enhorabuena a quien ha aparcado ocupando tres plazas. Se necesita mucho talento para hacerlo con un coche tan pequeño.",
+      "question": "O tom é de:",
+      "answer": "crítica irônica",
+      "wrong": [
+        {
+          "text": "admiração sincera",
+          "note": "Reclama."
+        },
+        {
+          "text": "oferta de prêmio",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Menudo día!",
+          "native": "Que dia!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "Te pido una cosita: que me acompañes a devolver un regalito. Es un piano.",
+      "question": "Por que há humor?",
+      "answer": "O objeto é enorme, apesar dos diminutivos",
+      "wrong": [
+        {
+          "text": "O presente é barato",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A pessoa toca mal",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "O diminutivo atenua: un momentito, un poquito, una preguntita.",
+        "example": {
+          "target": "Es un pelín caro.",
+          "native": "É um tantinho caro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota del casero",
+      "text": "No estaría de más que el alquiler de febrero llegara antes de marzo. Es solo una idea que les dejo.",
+      "question": "O que o proprietário quer?",
+      "answer": "Receber o aluguel em dia",
+      "wrong": [
+        {
+          "text": "Adiar o pagamento",
+          "note": "Quer antes de março."
+        },
+        {
+          "text": "Sugerir mudança de casa",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Pedir sem mandar: a ver si, no estaría de más, igual convendría.",
+        "example": {
+          "target": "No estaría de más ventilar.",
+          "native": "Não seria mau arejar."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre um filme.",
+      "lines": [
+        {
+          "who": "Amiga",
+          "text": "¿Te ha gustado?"
+        }
+      ],
+      "answer": "No es de las que volvería a ver.",
+      "wrong": [
+        {
+          "text": "No es de la que volver ver.",
+          "note": "Volvería a ver."
+        },
+        {
+          "text": "No me ha gustada de.",
+          "note": "Gustado."
+        }
+      ],
+      "followUp": {
+        "who": "Amiga",
+        "text": "Has roncado."
+      },
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No es precisamente un genio.",
+          "native": "Não é exatamente um gênio."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falando de um carro caro.",
+      "lines": [
+        {
+          "who": "Cuñado",
+          "text": "Corre a trescientos."
+        }
+      ],
+      "answer": "Correrá mucho, pero en este atasco va a cinco.",
+      "wrong": [
+        {
+          "text": "Corra mucho, pero va cinco.",
+          "note": "Correrá."
+        },
+        {
+          "text": "Correrá mucho pero irá ayer.",
+          "note": "Frase sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Cuñado",
+        "text": "Pero a cinco muy cómodo."
+      },
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Será muy listo, pero no saluda.",
+          "native": "Pode ser muito esperto, mas não cumprimenta."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¡Qué va! Si no ha sido nada.",
+      "accepted": [
+        "{Que nada|Imagina}! {Não foi nada|Nem foi nada}"
+      ],
+      "traps": [
+        {
+          "match": "Que vá! Se não foi nada",
+          "note": "Qué va é “que nada”."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: ya te vale é censura; ya verás promete; ya, ya indica descrença; a buenas horas reclama atraso.",
+        "example": {
+          "target": "¡Ya te vale!",
+          "native": "Você, hein!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¡Pues sí que empezamos bien!",
+      "accepted": [
+        "{Começamos bem|Que belo começo|Estamos começando bem|Que começo} {mesmo|hein|, hein|}!"
+      ],
+      "traps": [
+        {
+          "match": "Pois sim que empecemos bem",
+          "note": "É “começamos bem, hein”."
+        }
+      ],
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Vaya horas de llamar!",
+          "native": "Que horas para ligar!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "¿No tienes un poco de calor? Yo lo digo por ti. Bueno, y porque llevo media hora delante de la ventana cerrada sin poder abrirla.",
+      "question": "O que a pessoa quer?",
+      "answer": "Que abram a janela",
+      "wrong": [
+        {
+          "text": "Que fechem a janela",
+          "note": "Está fechada."
+        },
+        {
+          "text": "Saber a temperatura",
+          "note": "É indireta."
+        }
+      ],
+      "why": {
+        "rule": "Pedir sem mandar: a ver si, no estaría de más, igual convendría.",
+        "example": {
+          "target": "¿Qué tal si bajas el volumen?",
+          "native": "Que tal abaixar o volume?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No diré que me aburrí. Diré que conté las baldosas, las volví a contar y los dos resultados coincidieron.",
+      "question": "Como foi o evento?",
+      "answer": "Muito tedioso",
+      "wrong": [
+        {
+          "text": "Muito divertido",
+          "note": "Contou azulejos."
+        },
+        {
+          "text": "Sobre matemática",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No está nada mal.",
+          "native": "Não está nada mau."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tendrá todos los diplomas del mundo, pero todavía no sabe abrir un paquete de galletas sin que exploten.",
+      "question": "O que se contrapõe aos diplomas?",
+      "answer": "A falta de jeito prático",
+      "wrong": [
+        {
+          "text": "A falta de estudo",
+          "note": "Tem muitos diplomas."
+        },
+        {
+          "text": "A fome",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Tendrá razón, mas molesta.",
+          "native": "Pode ter razão, mas incomoda."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Qué detalle, acordarte justo un mes después.",
+      "native": "Que delicadeza, lembrar exatamente um mês depois.",
+      "accepted": [
+        "Qué detalle, acordarte justo un mes después."
+      ],
+      "traps": [
+        {
+          "match": "Qué detalle, acordarte justo un mes depués",
+          "note": "Después."
+        }
+      ],
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Valiente ayuda!",
+          "native": "Grande ajuda!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ponme un cafelito cuando puedas.",
+      "native": "Me traz um cafezinho quando puder.",
+      "accepted": [
+        "Ponme un cafelito cuando puedas."
+      ],
+      "traps": [
+        {
+          "match": "Ponme un cafecito cuando puedas ya",
+          "note": "Sem “ya”."
+        }
+      ],
+      "why": {
+        "rule": "O diminutivo atenua: un momentito, un poquito, una preguntita.",
+        "example": {
+          "target": "¿Me haces un favorcito?",
+          "native": "Me faz um favorzinho?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Anda que no te lo advertí.",
+      "native": "E como eu te avisei.",
+      "accepted": [
+        "Anda que no te lo advertí."
+      ],
+      "traps": [
+        {
+          "match": "Anda que no te lo advirtí",
+          "note": "Irregular: advertí."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: ya te vale é censura; ya verás promete; ya, ya indica descrença; a buenas horas reclama atraso.",
+        "example": {
+          "target": "Sí, sí, ya, ya.",
+          "native": "Sei, sei."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ese chico no es muy hablador que ___.",
+      "native": "Esse rapaz não é lá muito falante.",
+      "options": [
+        "digamos",
+        "decimos",
+        "dicen"
+      ],
+      "accepted": [
+        "digamos"
+      ],
+      "traps": [
+        {
+          "match": "decimos",
+          "note": "A expressão é que digamos."
+        },
+        {
+          "match": "dicen",
+          "note": "Que digamos."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No diría yo que no.",
+          "native": "Eu não diria que não."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¡___ manera de empezar la semana!",
+      "native": "Que jeito de começar a semana!",
+      "options": [
+        "Vaya",
+        "Vayan",
+        "Valga"
+      ],
+      "accepted": [
+        "Vaya"
+      ],
+      "traps": [
+        {
+          "match": "Vayan",
+          "note": "Vaya não varia."
+        },
+        {
+          "match": "Valga",
+          "note": "Não forma a expressão."
+        }
+      ],
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Menudo día!",
+          "native": "Que dia!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ lo que tú quieras, pero es mi hermano. (ser)",
+      "native": "Seja o que você quiser, mas é meu irmão.",
+      "options": [
+        "Será",
+        "Fuera",
+        "Sería"
+      ],
+      "accepted": [
+        "Será"
+      ],
+      "traps": [
+        {
+          "match": "Fuera",
+          "note": "Concessão sobre o presente: será."
+        },
+        {
+          "match": "Sería",
+          "note": "Futuro: será."
+        }
+      ],
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Habrá estudiado, pero no se nota.",
+          "native": "Pode ter estudado, mas não parece."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No estaría de más que ___ las gracias. (tú, dar)",
+      "native": "Não seria mau você agradecer.",
+      "options": [
+        "dieras",
+        "darías",
+        "das"
+      ],
+      "accepted": [
+        "dieras"
+      ],
+      "traps": [
+        {
+          "match": "darías",
+          "note": "Depois de que: subjuntivo."
+        },
+        {
+          "match": "das",
+          "note": "Com estaría: dieras."
+        }
+      ],
+      "why": {
+        "rule": "Pedir sem mandar: a ver si, no estaría de más, igual convendría.",
+        "example": {
+          "target": "A ver si me llamas.",
+          "native": "Vê se me liga."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“No le falta razón” quer dizer:",
+      "answer": "tem boa dose de razão",
+      "wrong": [
+        {
+          "text": "falta-lhe razão",
+          "note": "É negação do contrário."
+        },
+        {
+          "text": "não tem assunto",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No es precisamente un genio.",
+          "native": "Não é exatamente um gênio."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ratito” vem de:",
+      "answer": "rato, momento",
+      "wrong": [
+        {
+          "text": "ratón, animal",
+          "note": "O animal dá ratoncito."
+        },
+        {
+          "text": "ratio, proporção",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O diminutivo atenua: un momentito, un poquito, una preguntita.",
+        "example": {
+          "target": "Está un poquito soso.",
+          "native": "Está um pouco sem sal."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“¡Ni hablar!” serve para:",
+      "answer": "recusar com força",
+      "wrong": [
+        {
+          "text": "pedir silêncio",
+          "note": "É recusa."
+        },
+        {
+          "text": "dizer que não sabe falar",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: ya te vale é censura; ya verás promete; ya, ya indica descrença; a buenas horas reclama atraso.",
+        "example": {
+          "target": "¡Qué va!",
+          "native": "Que nada!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "No es que digamos muy simpático.",
+      "native": "Não é lá muito simpático.",
+      "accepted": [
+        "No es muy simpático que digamos"
+      ],
+      "traps": [
+        {
+          "match": "No es muy simpático que decimos",
+          "note": "Que digamos."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No está nada mal.",
+          "native": "Não está nada mau."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sea muy famoso, pero no lo conozco.",
+      "native": "Pode ser muito famoso, mas não o conheço.",
+      "accepted": [
+        "Será muy famoso, pero no lo conozco"
+      ],
+      "traps": [
+        {
+          "match": "Fuera muy famoso, pero no lo conozco",
+          "note": "Será."
+        }
+      ],
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Será muy listo, pero no saluda.",
+          "native": "Pode ser muito esperto, mas não cumprimenta."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "A ver si me escribes de una vez, haber.",
+      "native": "Vê se me escreve de uma vez, vai.",
+      "accepted": [
+        "A ver si me escribes de una vez, anda"
+      ],
+      "traps": [
+        {
+          "match": "Haber si me escribes de una vez",
+          "note": "A ver."
+        }
+      ],
+      "why": {
+        "rule": "Pedir sem mandar: a ver si, no estaría de más, igual convendría.",
+        "example": {
+          "target": "No estaría de más ventilar.",
+          "native": "Não seria mau arejar."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Que confusão você armou!",
+      "tokens": [
+        "Menudo",
+        "lío",
+        "has",
+        "montado",
+        "menuda",
+        "montando"
+      ],
+      "accepted": [
+        "Menudo lío has montado"
+      ],
+      "traps": [
+        {
+          "match": "Menuda lío has montado",
+          "note": "Lío é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Vaya horas de llamar!",
+          "native": "Que horas para ligar!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vai saber muito, mas não explica nada.",
+      "tokens": [
+        "Sabrá",
+        "mucho",
+        "pero",
+        "no",
+        "explica",
+        "nada",
+        "saberá",
+        "sepa"
+      ],
+      "accepted": [
+        "Sabrá mucho pero no explica nada"
+      ],
+      "traps": [
+        {
+          "match": "Saberá mucho pero no explica nada",
+          "note": "Irregular: sabrá."
+        }
+      ],
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Tendrá razón, mas molesta.",
+          "native": "Pode ter razão, mas incomoda."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ah, fala sério, não exagere.",
+      "tokens": [
+        "Venga",
+        "ya",
+        "no",
+        "exageres",
+        "exageras",
+        "ven"
+      ],
+      "accepted": [
+        "Venga ya no exageres"
+      ],
+      "traps": [
+        {
+          "match": "Venga ya no exageras",
+          "note": "Imperativo negativo: exageres."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: ya te vale é censura; ya verás promete; ya, ya indica descrença; a buenas horas reclama atraso.",
+        "example": {
+          "target": "¡Ya te vale!",
+          "native": "Você, hein!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele não é exatamente um exemplo.",
+      "accepted": [
+        "{Él |}no es precisamente un ejemplo"
+      ],
+      "traps": [
+        {
+          "match": "No es exactamente un exemplo",
+          "note": "Ejemplo."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No diría yo que no.",
+          "native": "Eu não diria que não."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Chegue um pouquinho mais perto.",
+      "accepted": [
+        "{Acércate|Acérquese} un poquito más"
+      ],
+      "traps": [
+        {
+          "match": "Llegue un pouquito más cerca",
+          "note": "Poquito."
+        }
+      ],
+      "why": {
+        "rule": "O diminutivo atenua: un momentito, un poquito, una preguntita.",
+        "example": {
+          "target": "Es un pelín caro.",
+          "native": "É um tantinho caro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pode até ser, mas duvido.",
+      "accepted": [
+        "Será, pero lo dudo",
+        "Puede ser, pero lo dudo"
+      ],
+      "traps": [
+        {
+          "match": "Sea, pero dudo",
+          "note": "Será, pero lo dudo."
+        }
+      ],
+      "why": {
+        "rule": "O futuro concede para depois discordar: será muy listo, pero…",
+        "example": {
+          "target": "Habrá estudiado, pero no se nota.",
+          "native": "Pode ter estudado, mas não parece."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Tonto no es, desde luego.",
+      "native": "Bobo ele não é, com certeza.",
+      "why": {
+        "rule": "Negar o contrário suaviza: no es precisamente barato = é caro.",
+        "example": {
+          "target": "No es precisamente un genio.",
+          "native": "Não é exatamente um gênio."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Así da gusto trabajar.",
+      "native": "Assim dá gosto trabalhar.",
+      "why": {
+        "rule": "Menudo, vaya e valiente antes de substantivo costumam ser irônicos.",
+        "example": {
+          "target": "¡Valiente ayuda!",
+          "native": "Grande ajuda!"
+        }
+      }
+    }
+  ]
+}

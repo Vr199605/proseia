@@ -1,0 +1,830 @@
+{
+  "id": "es-b1-p4",
+  "lang": "es",
+  "level": "b1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "es-b1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Es obligatorio que los visitantes firmen al entrar y conveniente que firmen al salir, para que sepamos a quién buscar.",
+      "question": "O que é obrigatório?",
+      "answer": "Assinar na entrada",
+      "wrong": [
+        {
+          "text": "Assinar na saída",
+          "note": "Isso é apenas conveniente."
+        },
+        {
+          "text": "Procurar alguém",
+          "note": "Não se pede."
+        }
+      ],
+      "why": {
+        "rule": "Es importante que, es mejor que, es necesario que + subjuntivo. Sem sujeito, infinitivo.",
+        "example": {
+          "target": "Es necesario que firmen.",
+          "native": "É necessário que assinem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Te recomiendo que pruebes la sopa antes de opinar. Te recomiendo que no la pruebes si tienes prisa: quema.",
+      "question": "Por que não provar com pressa?",
+      "answer": "A sopa está muito quente",
+      "wrong": [
+        {
+          "text": "A sopa é ruim",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A sopa acabou",
+          "note": "Há sopa."
+        }
+      ],
+      "why": {
+        "rule": "Te recomiendo que, te aconsejo que + subjuntivo.",
+        "example": {
+          "target": "Te recomiendo reservar.",
+          "native": "Recomendo reservar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "No vengas todavía. Cuando digo todavía, quiero decir hasta que encuentre el suelo.",
+      "question": "O que se deduz da casa?",
+      "answer": "Está muito bagunçada",
+      "wrong": [
+        {
+          "text": "Está sem piso, em obras",
+          "note": "É figurado: há coisas no chão."
+        },
+        {
+          "text": "A pessoa saiu",
+          "note": "Está arrumando."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No toques eso.",
+          "native": "Não toque nisso."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Horóscopo",
+      "text": "Deberías ahorrar. Deberías dormir. Deberías dejar de leer horóscopos, pero eso no nos conviene.",
+      "question": "Qual conselho não interessa a quem escreve?",
+      "answer": "Parar de ler horóscopos",
+      "wrong": [
+        {
+          "text": "Economizar",
+          "note": "Aconselha sem ressalva."
+        },
+        {
+          "text": "Dormir",
+          "note": "Também."
+        }
+      ],
+      "why": {
+        "rule": "Deberías, podrías e yo que tú suavizam o conselho.",
+        "example": {
+          "target": "Yo que tú no iría.",
+          "native": "Eu, no seu lugar, não iria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na recepção do hotel.",
+      "lines": [
+        {
+          "who": "Recepcionista",
+          "text": "Firme aquí, por favor."
+        }
+      ],
+      "answer": "Claro. ¿Me deja un bolígrafo?",
+      "wrong": [
+        {
+          "text": "Claro. ¿Me deje un bolígrafo?",
+          "note": "Pergunta: deja."
+        },
+        {
+          "text": "Claro. ¿Me presta usted bolígrafo una?",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Recepcionista",
+        "text": "Tome."
+      },
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Esperen un momento.",
+          "native": "Esperem um momento."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Surpresa escondida.",
+      "lines": [
+        {
+          "who": "Hermana",
+          "text": "¿Qué hay en la caja?"
+        }
+      ],
+      "answer": "No la abras todavía.",
+      "wrong": [
+        {
+          "text": "No abre la todavía.",
+          "note": "No la abras."
+        },
+        {
+          "text": "No ábrela todavía.",
+          "note": "Negativo: pronome antes."
+        }
+      ],
+      "followUp": {
+        "who": "Hermana",
+        "text": "Demasiado tarde."
+      },
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "Levántese.",
+          "native": "Levante-se."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Cuéntamelo todo.",
+      "accepted": [
+        "{Me conte|Conte-me|Me conta} tudo",
+        "{Conte|Conta} {isso |}tudo para mim"
+      ],
+      "traps": [
+        {
+          "match": "Conte-o todo mundo",
+          "note": "Todo aqui é “tudo”."
+        }
+      ],
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "Dímelo.",
+          "native": "Diga-me."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "No me esperéis para cenar.",
+      "accepted": [
+        "Não me {esperem|esperem para} {para |}jantar"
+      ],
+      "traps": [
+        {
+          "match": "Não me desesperem na cena",
+          "note": "Cenar é “jantar”."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No te preocupes.",
+          "native": "Não se preocupe."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Es importante que hagas deporte, dijo el médico, sentado desde las ocho con una bolsa de patatas.",
+      "question": "O que há de irônico?",
+      "answer": "Quem aconselha não dá o exemplo",
+      "wrong": [
+        {
+          "text": "O médico corre muito",
+          "note": "Está sentado."
+        },
+        {
+          "text": "O paciente é atleta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Es importante que, es mejor que, es necesario que + subjuntivo. Sem sujeito, infinitivo.",
+        "example": {
+          "target": "Es importante que duermas.",
+          "native": "É importante que você durma."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No llames antes de las diez. No llames después de las diez. Escribe.",
+      "question": "Como a pessoa quer ser contatada?",
+      "answer": "Por mensagem",
+      "wrong": [
+        {
+          "text": "Por telefone às dez",
+          "note": "Não quer ligação."
+        },
+        {
+          "text": "Pessoalmente",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No salgáis sin abrigo.",
+          "native": "Não saiam sem casaco."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Deberías ver esa serie, me dijo. Dura nueve temporadas. Yo tengo una vida, o la tenía.",
+      "question": "O que aconteceu, ao que parece?",
+      "answer": "A pessoa começou a ver e a série tomou o tempo",
+      "wrong": [
+        {
+          "text": "Recusou na hora",
+          "note": "“O la tenía” indica que caiu."
+        },
+        {
+          "text": "A série é curta",
+          "note": "São nove temporadas."
+        }
+      ],
+      "why": {
+        "rule": "Deberías, podrías e yo que tú suavizam o conselho.",
+        "example": {
+          "target": "Podrías llamarla.",
+          "native": "Você poderia ligar para ela."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No os olvidéis de apagar las luces.",
+      "native": "Não se esqueçam de apagar as luzes.",
+      "accepted": [
+        "No os olvidéis de apagar las luces."
+      ],
+      "traps": [
+        {
+          "match": "No os olvidáis de apagar las luces",
+          "note": "Olvidéis."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No toques eso.",
+          "native": "Não toque nisso."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Disculpe, ¿me dice la hora?",
+      "native": "Desculpe, pode me dizer as horas?",
+      "accepted": [
+        "Disculpe, ¿me dice la hora?"
+      ],
+      "traps": [
+        {
+          "match": "Disculpe, ¿me dice la ora?",
+          "note": "Hora, com h."
+        }
+      ],
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Pase, por favor.",
+          "native": "Entre, por favor."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Levántate, que llegamos tarde.",
+      "native": "Levante, que vamos chegar tarde.",
+      "accepted": [
+        "Levántate, que llegamos tarde."
+      ],
+      "traps": [
+        {
+          "match": "Levanta te, que llegamos tarde",
+          "note": "Junto e com acento: levántate."
+        }
+      ],
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "No me lo digas.",
+          "native": "Não me diga."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No es necesario que ___ hoy. (ustedes, pagar)",
+      "native": "Não é necessário que paguem hoje.",
+      "options": [
+        "paguen",
+        "pagan",
+        "pagarán"
+      ],
+      "accepted": [
+        "paguen"
+      ],
+      "traps": [
+        {
+          "match": "pagan",
+          "note": "Subjuntivo."
+        },
+        {
+          "match": "pagarán",
+          "note": "Sem futuro."
+        }
+      ],
+      "why": {
+        "rule": "Es importante que, es mejor que, es necesario que + subjuntivo. Sem sujeito, infinitivo.",
+        "example": {
+          "target": "Es mejor esperar.",
+          "native": "É melhor esperar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No ___ sin despedirte. (irse)",
+      "native": "Não vá embora sem se despedir.",
+      "options": [
+        "te vayas",
+        "te vas",
+        "vete"
+      ],
+      "accepted": [
+        "te vayas"
+      ],
+      "traps": [
+        {
+          "match": "te vas",
+          "note": "Negativo: subjuntivo."
+        },
+        {
+          "match": "vete",
+          "note": "É o afirmativo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No te preocupes.",
+          "native": "Não se preocupe."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ usted por esta puerta. (salir)",
+      "native": "Saia por esta porta.",
+      "options": [
+        "Salga",
+        "Sal",
+        "Sale"
+      ],
+      "accepted": [
+        "Salga"
+      ],
+      "traps": [
+        {
+          "match": "Sal",
+          "note": "É a forma de tú."
+        },
+        {
+          "match": "Sale",
+          "note": "É indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Firme aquí.",
+          "native": "Assine aqui."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El informe es urgente: ___ hoy. (tú, mandarlo a mí)",
+      "native": "O relatório é urgente: me mande hoje.",
+      "options": [
+        "mándamelo",
+        "me lo manda",
+        "mándalome"
+      ],
+      "accepted": [
+        "mándamelo"
+      ],
+      "traps": [
+        {
+          "match": "me lo manda",
+          "note": "Imperativo de tú: mándamelo."
+        },
+        {
+          "match": "mándalome",
+          "note": "Me antes de lo."
+        }
+      ],
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "Levántese.",
+          "native": "Levante-se."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual proibição está certa?",
+      "answer": "No salgas sin llaves.",
+      "wrong": [
+        {
+          "text": "No sales sin llaves.",
+          "note": "Proibição pede subjuntivo."
+        },
+        {
+          "text": "No sal sin llaves.",
+          "note": "No salgas."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No salgáis sin abrigo.",
+          "native": "Não saiam sem casaco."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperativo de “decir” para usted é:",
+      "answer": "diga",
+      "wrong": [
+        {
+          "text": "di",
+          "note": "É de tú."
+        },
+        {
+          "text": "dice",
+          "note": "É indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Esperen un momento.",
+          "native": "Esperem um momento."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Borra la pizarra” quer dizer:",
+      "answer": "Apague o quadro",
+      "wrong": [
+        {
+          "text": "Borre o quadro de tinta",
+          "note": "Borrar é apagar."
+        },
+        {
+          "text": "Pinte o quadro",
+          "note": "É pintar."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado com: oficina, escritorio, borrar (apagar), firmar (assinar), firma (assinatura ou empresa), prohibido, multa.",
+        "example": {
+          "target": "Le pusieron una multa.",
+          "native": "Multaram-no."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "No hablas con la boca llena.",
+      "native": "Não fale de boca cheia.",
+      "accepted": [
+        "No hables con la boca llena"
+      ],
+      "traps": [
+        {
+          "match": "No habla tú con la boca llena",
+          "note": "No hables."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No toques eso.",
+          "native": "Não toque nisso."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vengan conmigo, señor García.",
+      "native": "Venha comigo, senhor García.",
+      "accepted": [
+        "Venga conmigo, señor García"
+      ],
+      "traps": [
+        {
+          "match": "Vengas conmigo, señor García",
+          "note": "Venga."
+        }
+      ],
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Pase, por favor.",
+          "native": "Entre, por favor."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tiene que assinar la firma del papel.",
+      "native": "O senhor tem que assinar o papel.",
+      "accepted": [
+        "Tiene que firmar el papel"
+      ],
+      "traps": [
+        {
+          "match": "Tiene que firmar la firma del papel",
+          "note": "Basta firmar el papel."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado com: oficina, escritorio, borrar (apagar), firmar (assinar), firma (assinatura ou empresa), prohibido, multa.",
+        "example": {
+          "target": "Firme el contrato.",
+          "native": "Assine o contrato."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aconselho que você não vá sozinho.",
+      "tokens": [
+        "Te",
+        "aconsejo",
+        "que",
+        "no",
+        "vayas",
+        "solo",
+        "vas",
+        "de"
+      ],
+      "accepted": [
+        "Te aconsejo que no vayas solo"
+      ],
+      "traps": [
+        {
+          "match": "Te aconsejo que no vas solo",
+          "note": "Vayas."
+        }
+      ],
+      "why": {
+        "rule": "Te recomiendo que, te aconsejo que + subjuntivo.",
+        "example": {
+          "target": "Te recomiendo que reserves.",
+          "native": "Recomendo que você reserve."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não me ligue à noite.",
+      "tokens": [
+        "No",
+        "me",
+        "llames",
+        "por",
+        "la",
+        "noche",
+        "llama",
+        "lo"
+      ],
+      "accepted": [
+        "No me llames por la noche"
+      ],
+      "traps": [
+        {
+          "match": "No llames me por la noche",
+          "note": "Me antes."
+        }
+      ],
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "Dímelo.",
+          "native": "Diga-me."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sigam-me, por favor. (ustedes)",
+      "tokens": [
+        "Síganme",
+        "por",
+        "favor",
+        "siguen",
+        "mí"
+      ],
+      "accepted": [
+        "Síganme por favor"
+      ],
+      "traps": [
+        {
+          "match": "Siguen me por favor",
+          "note": "Síganme."
+        }
+      ],
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Firme aquí.",
+          "native": "Assine aqui."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não se esqueça das chaves. (tú)",
+      "accepted": [
+        "No {te olvides de|olvides} las llaves"
+      ],
+      "traps": [
+        {
+          "match": "No te olvidas de las llaves",
+          "note": "Olvides."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo usa o subjuntivo: no hables, no comas, no vayas.",
+        "example": {
+          "target": "No te preocupes.",
+          "native": "Não se preocupe."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É melhor que você não saiba.",
+      "accepted": [
+        "Es mejor que no {lo |}sepas"
+      ],
+      "traps": [
+        {
+          "match": "Es mejor que no sabes",
+          "note": "Sepas."
+        }
+      ],
+      "why": {
+        "rule": "Es importante que, es mejor que, es necesario que + subjuntivo. Sem sujeito, infinitivo.",
+        "example": {
+          "target": "Es necesario que firmen.",
+          "native": "É necessário que assinem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você poderia me ligar amanhã.",
+      "accepted": [
+        "{Podrías llamarme|Me podrías llamar} mañana"
+      ],
+      "traps": [
+        {
+          "match": "Podrías me llamar mañana",
+          "note": "Llamarme."
+        }
+      ],
+      "why": {
+        "rule": "Deberías, podrías e yo que tú suavizam o conselho.",
+        "example": {
+          "target": "Deberías descansar.",
+          "native": "Você deveria descansar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Rellene sus datos y firme abajo.",
+      "native": "Preencha seus dados e assine abaixo.",
+      "why": {
+        "rule": "Para usted e ustedes, o imperativo é o subjuntivo: pase, firme, esperen.",
+        "example": {
+          "target": "Esperen un momento.",
+          "native": "Esperem um momento."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No me digas que no te avisé.",
+      "native": "Não diga que não avisei.",
+      "why": {
+        "rule": "No afirmativo o pronome vai grudado; no negativo vai antes: siéntate, no te sientes.",
+        "example": {
+          "target": "No me lo digas.",
+          "native": "Não me diga."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "id": "en-a1-p7",
+  "lang": "en",
+  "level": "a1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "en-a1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem para o chefe",
+      "text": "Hi, Mr. Cole. I can't come to work today. My son has a fever, and I need to take him to the doctor. I can work from home in the afternoon.",
+      "question": "Quem está doente?",
+      "answer": "O filho",
+      "wrong": [
+        {
+          "text": "Quem escreve",
+          "note": "Quem escreve vai levar o filho ao médico."
+        },
+        {
+          "text": "O Sr. Cole",
+          "note": "O Sr. Cole é o chefe que recebe a mensagem."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "I have a toothache.",
+          "native": "Estou com dor de dente."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartaz no posto",
+      "text": "Hot day? Drink water, wear a hat, and stay in the shade from 11 to 3. You should not leave children or pets in the car.",
+      "question": "O que o cartaz diz para não fazer?",
+      "answer": "Deixar crianças no carro",
+      "wrong": [
+        {
+          "text": "Usar chapéu",
+          "note": "Wear a hat é recomendado."
+        },
+        {
+          "text": "Beber água gelada",
+          "note": "Beber água é recomendado."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "Should I call a doctor?",
+          "native": "Eu deveria chamar um médico?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Agenda",
+      "text": "Dentist: March 2nd. Mom's birthday: March 12th. Eye doctor: April 2nd. Trip to Rio: April 20th.",
+      "question": "Quando é o oftalmologista?",
+      "answer": "2 de abril",
+      "wrong": [
+        {
+          "text": "2 de março",
+          "note": "2 de março é o dentista."
+        },
+        {
+          "text": "12 de março",
+          "note": "12 de março é o aniversário da mãe."
+        }
+      ],
+      "why": {
+        "rule": "Datas usam on e números ordinais: on May 3rd se lê “May third”. Meses têm letra maiúscula e usam in.",
+        "example": {
+          "target": "The appointment is on April 2nd.",
+          "native": "A consulta é em 2 de abril."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Post-it",
+      "text": "Ben, the cat is sick. Please take her to the vet and give her this pill with food. I love you both! Kim",
+      "question": "O que Ben deve fazer?",
+      "answer": "Levar a gata ao veterinário",
+      "wrong": [
+        {
+          "text": "Levar Kim ao médico",
+          "note": "Her, aqui, é a gata: the cat is sick."
+        },
+        {
+          "text": "Comprar comida",
+          "note": "A comida é para dar o comprimido: with food."
+        }
+      ],
+      "why": {
+        "rule": "Depois do verbo ou de preposição, use me, you, him, her, it, us, them: call me, talk to him.",
+        "example": {
+          "target": "These pills are good. Take them.",
+          "native": "Estes comprimidos são bons. Tome-os."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você passou mal ontem. Hoje está melhor, e uma amiga liga.",
+      "lines": [
+        {
+          "who": "Nora",
+          "text": "How do you feel today?"
+        }
+      ],
+      "answer": "Much better, thanks.",
+      "wrong": [
+        {
+          "text": "Much bigger, thanks.",
+          "note": "Bigger é “maior”. Melhor é better."
+        },
+        {
+          "text": "I feel a doctor, thanks.",
+          "note": "Feel vem com adjetivo: better, sick, tired."
+        }
+      ],
+      "why": {
+        "rule": "Feel é “sentir-se” e vem direto com o adjetivo: I feel sick. How do you feel? pergunta como a pessoa está.",
+        "example": {
+          "target": "Do you feel OK?",
+          "native": "Você está se sentindo bem?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A recepcionista da clínica atende o telefone.",
+      "lines": [
+        {
+          "who": "Recepcionista",
+          "text": "Hill Clinic, good morning."
+        }
+      ],
+      "answer": "Good morning. I need to see a doctor today.",
+      "wrong": [
+        {
+          "text": "Good morning. I need see a doctor today.",
+          "note": "Antes de outra ação, use need to."
+        },
+        {
+          "text": "Good morning. I am a doctor today.",
+          "note": "Assim você diz que é médico hoje."
+        }
+      ],
+      "why": {
+        "rule": "Need é “precisar de”, e o “de” não se traduz. Antes de outra ação, use need to.",
+        "example": {
+          "target": "She needs some water.",
+          "native": "Ela precisa de água."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My arm hurts.",
+      "accepted": [
+        "{O |}meu braço {dói|está doendo|tá doendo}"
+      ],
+      "traps": [
+        {
+          "match": "{A |}minha perna {dói|está doendo}",
+          "note": "Arm é “braço”. Perna é leg."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "My back hurts.",
+          "native": "Minhas costas doem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "You shouldn't eat so much sugar.",
+      "accepted": [
+        "{Você |}não {deveria|devia|deve} comer {tanto|tanto assim de} açúcar"
+      ],
+      "traps": [
+        {
+          "match": "{Você |}{deveria|devia} comer mais açúcar",
+          "note": "Shouldn't nega: não deveria."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "We should go home.",
+          "native": "Nós deveríamos ir para casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My back is OK now, but my left leg hurts.",
+      "question": "O que dói?",
+      "answer": "A perna esquerda",
+      "wrong": [
+        {
+          "text": "As costas",
+          "note": "My back is OK now: as costas já estão bem."
+        },
+        {
+          "text": "A perna direita",
+          "note": "Direita é right. O áudio diz left."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "He has a fever.",
+          "native": "Ele está com febre."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "The clinic is closed from December twenty-fourth to January second.",
+      "question": "Quando a clínica fecha?",
+      "answer": "24 de dezembro",
+      "wrong": [
+        {
+          "text": "2 de janeiro",
+          "note": "2 de janeiro é o fim do período."
+        },
+        {
+          "text": "20 de dezembro",
+          "note": "O áudio diz twenty-fourth, 24."
+        }
+      ],
+      "why": {
+        "rule": "Datas usam on e números ordinais: on May 3rd se lê “May third”. Meses têm letra maiúscula e usam in.",
+        "example": {
+          "target": "Today is October 1st.",
+          "native": "Hoje é 1º de outubro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "You don't need any medicine. Just drink hot tea and sleep.",
+      "question": "O que o médico recomenda?",
+      "answer": "Chá e sono",
+      "wrong": [
+        {
+          "text": "Um remédio",
+          "note": "You don't need any medicine: não precisa."
+        },
+        {
+          "text": "Água gelada",
+          "note": "O áudio diz hot tea, chá quente."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "You should sleep more.",
+          "native": "Você deveria dormir mais."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tell him to call us.",
+      "native": "Diga a ele para nos ligar.",
+      "accepted": [
+        "Tell him to call us."
+      ],
+      "traps": [
+        {
+          "match": "Tell he to call us",
+          "note": "Depois do verbo, use him."
+        }
+      ],
+      "why": {
+        "rule": "Depois do verbo ou de preposição, use me, you, him, her, it, us, them: call me, talk to him.",
+        "example": {
+          "target": "Wait for him.",
+          "native": "Espere por ele."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "She feels tired today.",
+      "native": "Ela está se sentindo cansada hoje.",
+      "accepted": [
+        "She feels tired today."
+      ],
+      "traps": [
+        {
+          "match": "She feel tired today",
+          "note": "Com she, feel vira feels."
+        }
+      ],
+      "why": {
+        "rule": "Feel é “sentir-se” e vem direto com o adjetivo: I feel sick. How do you feel? pergunta como a pessoa está.",
+        "example": {
+          "target": "I feel tired.",
+          "native": "Estou me sentindo cansado."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I have something in my eye.",
+      "native": "Tenho alguma coisa no olho.",
+      "accepted": [
+        "I have something in my eye."
+      ],
+      "traps": [
+        {
+          "match": "I have something in my I",
+          "note": "I é “eu”. Olho é eye, com o mesmo som."
+        }
+      ],
+      "why": {
+        "rule": "As partes do corpo levam my, your, his ou her em inglês: my head, e não “the head”. Foot vira feet, e tooth vira teeth.",
+        "example": {
+          "target": "My feet are cold.",
+          "native": "Meus pés estão frios."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Where are my glasses? I can't find ___.",
+      "native": "Onde estão meus óculos? Não consigo achá-los.",
+      "options": [
+        "them",
+        "it",
+        "they"
+      ],
+      "accepted": [
+        "them"
+      ],
+      "traps": [
+        {
+          "match": "it",
+          "note": "Glasses é plural: them."
+        },
+        {
+          "match": "they",
+          "note": "Depois do verbo, use them."
+        }
+      ],
+      "why": {
+        "rule": "Depois do verbo ou de preposição, use me, you, him, her, it, us, them: call me, talk to him.",
+        "example": {
+          "target": "I love her.",
+          "native": "Eu a amo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "He ___ a bad cold.",
+      "native": "Ele está com um resfriado forte.",
+      "options": [
+        "has",
+        "is",
+        "have"
+      ],
+      "accepted": [
+        "has"
+      ],
+      "traps": [
+        {
+          "match": "is",
+          "note": "Doença usa have: he has."
+        },
+        {
+          "match": "have",
+          "note": "Com he, have vira has."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "My feet hurt.",
+          "native": "Meus pés doem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "She ___ to rest.",
+      "native": "Ela precisa descansar.",
+      "options": [
+        "needs",
+        "need",
+        "should"
+      ],
+      "accepted": [
+        "needs"
+      ],
+      "traps": [
+        {
+          "match": "need",
+          "note": "Com she, need vira needs."
+        },
+        {
+          "match": "should",
+          "note": "Should não leva to: she should rest."
+        }
+      ],
+      "why": {
+        "rule": "Need é “precisar de”, e o “de” não se traduz. Antes de outra ação, use need to.",
+        "example": {
+          "target": "Do I need to pay now?",
+          "native": "Eu preciso pagar agora?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My vacation is ___ January.",
+      "native": "Minhas férias são em janeiro.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "accepted": [
+        "in"
+      ],
+      "traps": [
+        {
+          "match": "on",
+          "note": "On é para o dia. Só o mês usa in."
+        },
+        {
+          "match": "at",
+          "note": "At é para horas. Mês usa in."
+        }
+      ],
+      "why": {
+        "rule": "Datas usam on e números ordinais: on May 3rd se lê “May third”. Meses têm letra maiúscula e usam in.",
+        "example": {
+          "target": "See you on March 5th.",
+          "native": "Até 5 de março."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase é um conselho?",
+      "answer": "You should see a dentist.",
+      "wrong": [
+        {
+          "text": "You can see a dentist.",
+          "note": "Can fala de possibilidade."
+        },
+        {
+          "text": "You see a dentist.",
+          "note": "Isso só descreve um fato."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "He shouldn't drink coffee.",
+          "native": "Ele não deveria tomar café."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Vou lavar o cabelo”, falando do seu?",
+      "answer": "I'm washing my hair.",
+      "wrong": [
+        {
+          "text": "I'm washing the hair.",
+          "note": "Partes do corpo levam possessivo: my hair."
+        },
+        {
+          "text": "I'm washing me hair.",
+          "note": "“Meu” é my."
+        }
+      ],
+      "why": {
+        "rule": "As partes do corpo levam my, your, his ou her em inglês: my head, e não “the head”. Foot vira feet, e tooth vira teeth.",
+        "example": {
+          "target": "She has beautiful teeth.",
+          "native": "Ela tem dentes bonitos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Ele nos conhece”?",
+      "answer": "He knows us.",
+      "wrong": [
+        {
+          "text": "He us knows.",
+          "note": "O pronome vem depois do verbo."
+        },
+        {
+          "text": "He knows we.",
+          "note": "Depois do verbo, use us."
+        }
+      ],
+      "why": {
+        "rule": "Depois do verbo ou de preposição, use me, you, him, her, it, us, them: call me, talk to him.",
+        "example": {
+          "target": "Can you help us?",
+          "native": "Você pode nos ajudar?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He shoulds stop smoking.",
+      "native": "Ele deveria parar de fumar.",
+      "accepted": [
+        "He should stop smoking"
+      ],
+      "traps": [
+        {
+          "match": "He should to stop smoking",
+          "note": "Should não leva -s nem to."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "Should I call a doctor?",
+          "native": "Eu deveria chamar um médico?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I'm with a headache.",
+      "native": "Estou com dor de cabeça.",
+      "accepted": [
+        "{I have|I've got} a headache"
+      ],
+      "traps": [
+        {
+          "match": "I have headache",
+          "note": "Faltou o a: a headache."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "I have a toothache.",
+          "native": "Estou com dor de dente."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I need of a pharmacy.",
+      "native": "Eu preciso de uma farmácia.",
+      "accepted": [
+        "I need a pharmacy"
+      ],
+      "traps": [
+        {
+          "match": "I need to a pharmacy",
+          "note": "Need to vem antes de verbo. Com substantivo, só need."
+        }
+      ],
+      "why": {
+        "rule": "Need é “precisar de”, e o “de” não se traduz. Antes de outra ação, use need to.",
+        "example": {
+          "target": "I need a doctor.",
+          "native": "Eu preciso de um médico."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu quero falar com ela.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "talk",
+        "to",
+        "her",
+        "she",
+        "of",
+        "hers"
+      ],
+      "accepted": [
+        "I want to talk to her."
+      ],
+      "traps": [
+        {
+          "match": "I want to talk to she",
+          "note": "Depois de to, use her."
+        }
+      ],
+      "why": {
+        "rule": "Depois do verbo ou de preposição, use me, you, him, her, it, us, them: call me, talk to him.",
+        "example": {
+          "target": "These pills are good. Take them.",
+          "native": "Estes comprimidos são bons. Tome-os."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meus pés doem à noite.",
+      "tokens": [
+        "My",
+        "feet",
+        "hurt",
+        "at",
+        "night",
+        "foot",
+        "hurts",
+        "in"
+      ],
+      "accepted": [
+        "My feet hurt at night."
+      ],
+      "traps": [
+        {
+          "match": "My feet hurts at night",
+          "note": "Feet é plural: hurt."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "My back hurts.",
+          "native": "Minhas costas doem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nós não deveríamos esperar aqui.",
+      "tokens": [
+        "We",
+        "shouldn't",
+        "wait",
+        "here",
+        "don't",
+        "to",
+        "waits"
+      ],
+      "accepted": [
+        "We shouldn't wait here."
+      ],
+      "traps": [
+        {
+          "match": "We shouldn't to wait here",
+          "note": "Depois de shouldn't não se usa to."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "We should go home.",
+          "native": "Nós deveríamos ir para casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você deveria beber mais água.",
+      "accepted": [
+        "You should drink more water"
+      ],
+      "traps": [
+        {
+          "match": "You should to drink more water",
+          "note": "Depois de should não se usa to."
+        }
+      ],
+      "why": {
+        "rule": "Should dá conselho: “deveria”. Não muda com a pessoa, e o verbo seguinte vem sem to.",
+        "example": {
+          "target": "You should sleep more.",
+          "native": "Você deveria dormir mais."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu pai está com tosse.",
+      "accepted": [
+        "My {father|dad} has a cough"
+      ],
+      "traps": [
+        {
+          "match": "My father is with cough",
+          "note": "“Estar com” doença é have: has a cough."
+        }
+      ],
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "He has a fever.",
+          "native": "Ele está com febre."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu preciso descansar.",
+      "accepted": [
+        "I need to rest",
+        "I need {some |a |}rest"
+      ],
+      "traps": [
+        {
+          "match": "I need of rest",
+          "note": "Need não leva of."
+        }
+      ],
+      "why": {
+        "rule": "Need é “precisar de”, e o “de” não se traduz. Antes de outra ação, use need to.",
+        "example": {
+          "target": "You need to rest.",
+          "native": "Você precisa descansar."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I have a fever, and my throat hurts.",
+      "native": "Estou com febre e minha garganta dói.",
+      "why": {
+        "rule": "Use have para dores e doenças: I have a headache, I have the flu. Hurt é “doer”: my leg hurts.",
+        "example": {
+          "target": "My feet hurt.",
+          "native": "Meus pés doem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "You need to drink water and rest.",
+      "native": "Você precisa beber água e descansar.",
+      "why": {
+        "rule": "Need é “precisar de”, e o “de” não se traduz. Antes de outra ação, use need to.",
+        "example": {
+          "target": "She needs some water.",
+          "native": "Ela precisa de água."
+        }
+      }
+    }
+  ]
+}

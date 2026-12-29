@@ -1,0 +1,836 @@
+{
+  "id": "en-a2-p5",
+  "lang": "en",
+  "level": "a2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "en-a2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Previsão do tempo",
+      "text": "It will be cloudy in the morning, but the sun will come out after lunch. Temperatures won't go above 18 degrees.",
+      "question": "Como vai ser a tarde?",
+      "answer": "Com sol e fresca",
+      "wrong": [
+        {
+          "text": "Nublada e quente",
+          "note": "Nublada é a manhã, e não passa de 18 graus."
+        },
+        {
+          "text": "Chuvosa",
+          "note": "Chuva não aparece na previsão."
+        }
+      ],
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "She'll love this.",
+          "native": "Ela vai adorar isto."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "E-mail do Pedro",
+      "text": "Hi, Aunt Lu! I'm starting my new job on the 3rd, so I'm not coming to the family lunch. But I'm visiting you on the 10th. I'll bring the wine!",
+      "question": "Quando Pedro visita a tia?",
+      "answer": "No dia 10",
+      "wrong": [
+        {
+          "text": "No dia 3",
+          "note": "No dia 3 ele começa no emprego novo."
+        },
+        {
+          "text": "No almoço de família",
+          "note": "Ele não vai ao almoço: I'm not coming."
+        }
+      ],
+      "why": {
+        "rule": "Para compromissos marcados, o presente contínuo também indica futuro: I'm meeting Ana at six.",
+        "example": {
+          "target": "We're flying to Rio on Friday.",
+          "native": "Vamos de avião para o Rio na sexta."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso da escola",
+      "text": "If it snows more than 10 cm tonight, there won't be classes tomorrow. We'll send a message before 6 a.m. If you don't get a message, school will open as usual.",
+      "question": "O que significa não receber mensagem?",
+      "answer": "Que haverá aula",
+      "wrong": [
+        {
+          "text": "Que não haverá aula",
+          "note": "School will open as usual: a escola abre normalmente."
+        },
+        {
+          "text": "Que nevou muito",
+          "note": "Se nevar muito, a escola avisa."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "We'll miss the train if we don't hurry.",
+          "native": "Vamos perder o trem se não corrermos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fofoca do bairro",
+      "text": "They say the old cinema might become a supermarket. The owner hasn't decided yet. If he sells it, I'll be very sad. I met my husband there!",
+      "question": "Qual é a situação do cinema?",
+      "answer": "Pode ser vendido",
+      "wrong": [
+        {
+          "text": "Já foi vendido",
+          "note": "The owner hasn't decided yet."
+        },
+        {
+          "text": "Já é um supermercado",
+          "note": "Might become: é só uma possibilidade."
+        }
+      ],
+      "why": {
+        "rule": "Might e maybe mostram dúvida. Might vem antes do verbo, sem to: I might go. Maybe abre a frase: Maybe I'll go.",
+        "example": {
+          "target": "She might be at home.",
+          "native": "Ela talvez esteja em casa."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na loja, você decide levar o casaco azul.",
+      "lines": [
+        {
+          "who": "Vendedora",
+          "text": "Which one would you like?"
+        }
+      ],
+      "answer": "I'll take the blue one.",
+      "wrong": [
+        {
+          "text": "I take the blue one yesterday.",
+          "note": "A decisão é de agora: I'll take."
+        },
+        {
+          "text": "I'll taking the blue one.",
+          "note": "Depois de will, a forma simples: take."
+        }
+      ],
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "We'll see.",
+          "native": "Vamos ver."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Está muito quente, e vocês estão sem ideia do que fazer.",
+      "lines": [
+        {
+          "who": "Tim",
+          "text": "It's so hot! What shall we do?"
+        }
+      ],
+      "answer": "How about going to the pool?",
+      "wrong": [
+        {
+          "text": "How about go to the pool?",
+          "note": "Depois de how about, o verbo leva -ing."
+        },
+        {
+          "text": "Let's to go to the pool.",
+          "note": "Let's não leva to."
+        }
+      ],
+      "why": {
+        "rule": "Para sugerir: Shall we…?, Let's…, Why don't we…? e How about…? + verbo com -ing.",
+        "example": {
+          "target": "How about going to the beach?",
+          "native": "Que tal ir à praia?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "We might sell our car.",
+      "accepted": [
+        "Talvez {nós vendamos|a gente venda|vendamos} {o |}nosso carro",
+        "{Nós podemos|Podemos|Pode ser que a gente|Pode ser que nós} {vender|venda|vendamos} {o |}nosso carro"
+      ],
+      "traps": [
+        {
+          "match": "{Nós |}{vendemos|vamos vender} {o |}nosso carro",
+          "note": "Might mostra dúvida: talvez."
+        }
+      ],
+      "why": {
+        "rule": "Might e maybe mostram dúvida. Might vem antes do verbo, sem to: I might go. Maybe abre a frase: Maybe I'll go.",
+        "example": {
+          "target": "It might snow tonight.",
+          "native": "Talvez neve hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "He won't be here tomorrow.",
+      "accepted": [
+        "Ele não {vai estar|estará} aqui amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Ele não estava aqui ontem",
+          "note": "Won't é futuro, e tomorrow é amanhã."
+        }
+      ],
+      "why": {
+        "rule": "A negação de will é won't. Na pergunta, will vem antes da pessoa: Will you come?",
+        "example": {
+          "target": "It won't take long.",
+          "native": "Não vai demorar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Before you go to bed, please lock the door. I'll be home after midnight.",
+      "question": "O que a pessoa pede?",
+      "answer": "Para trancar a porta",
+      "wrong": [
+        {
+          "text": "Para esperar acordado",
+          "note": "A pessoa só avisa que chega depois da meia-noite."
+        },
+        {
+          "text": "Para deixar a porta aberta",
+          "note": "Lock é “trancar”."
+        }
+      ],
+      "why": {
+        "rule": "Depois de when, before, after e as soon as, o futuro também vai no presente: I'll call you when I arrive.",
+        "example": {
+          "target": "I'll text you when I get home.",
+          "native": "Eu te mando mensagem quando chegar em casa."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "If the store doesn't have black, get dark blue. But don't get brown. She hates brown.",
+      "question": "Qual é a segunda opção?",
+      "answer": "Azul-escuro",
+      "wrong": [
+        {
+          "text": "Marrom",
+          "note": "Don't get brown: marrom, não."
+        },
+        {
+          "text": "Preto",
+          "note": "Preto é a primeira opção."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "If she calls, I'll tell you.",
+          "native": "Se ela ligar, eu te aviso."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "We're not going to have a big wedding. We're just going to invite our families and have lunch by the sea.",
+      "question": "Como vai ser o casamento?",
+      "answer": "Pequeno",
+      "wrong": [
+        {
+          "text": "Grande",
+          "note": "We're not going to have a big wedding."
+        },
+        {
+          "text": "Só para os noivos",
+          "note": "As famílias foram convidadas."
+        }
+      ],
+      "why": {
+        "rule": "Going to é o plano já decidido: I'm going to travel in May. Will é a decisão na hora: the phone's ringing, I'll get it!",
+        "example": {
+          "target": "We're going to get a dog.",
+          "native": "Nós vamos ter um cachorro."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I'm sure you'll find a better job.",
+      "native": "Tenho certeza de que você vai achar um emprego melhor.",
+      "accepted": [
+        "I'm sure you'll find a better job."
+      ],
+      "traps": [
+        {
+          "match": "I'm sure you find a better job",
+          "note": "O áudio diz you'll, futuro."
+        }
+      ],
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "I'll help you.",
+          "native": "Eu ajudo você."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Shall I open the window?",
+      "native": "Quer que eu abra a janela?",
+      "accepted": [
+        "Shall I open the window?"
+      ],
+      "traps": [
+        {
+          "match": "Shell I open the window",
+          "note": "Shell é “concha”. O áudio diz shall."
+        }
+      ],
+      "why": {
+        "rule": "Para sugerir: Shall we…?, Let's…, Why don't we…? e How about…? + verbo com -ing.",
+        "example": {
+          "target": "Shall we dance?",
+          "native": "Vamos dançar?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We'll be late if we don't leave now.",
+      "native": "Vamos nos atrasar se não sairmos agora.",
+      "accepted": [
+        "We'll be late if we don't leave now."
+      ],
+      "traps": [
+        {
+          "match": "We'll be late if we won't leave now",
+          "note": "Depois de if, o presente: don't."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "If you study, you'll pass.",
+          "native": "Se você estudar, vai passar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "As soon as the movie ___, we'll order some food.",
+      "native": "Assim que o filme terminar, vamos pedir comida.",
+      "options": [
+        "ends",
+        "will end",
+        "ended"
+      ],
+      "accepted": [
+        "ends"
+      ],
+      "traps": [
+        {
+          "match": "will end",
+          "note": "Depois de as soon as, o presente: ends."
+        },
+        {
+          "match": "ended",
+          "note": "O filme ainda não terminou: ends."
+        }
+      ],
+      "why": {
+        "rule": "Depois de when, before, after e as soon as, o futuro também vai no presente: I'll call you when I arrive.",
+        "example": {
+          "target": "Wash your hands before you eat.",
+          "native": "Lave as mãos antes de comer."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I'm sure they ___ mind. They're very nice.",
+      "native": "Tenho certeza de que eles não vão se importar. São muito gentis.",
+      "options": [
+        "won't",
+        "not will",
+        "aren't"
+      ],
+      "accepted": [
+        "won't"
+      ],
+      "traps": [
+        {
+          "match": "not will",
+          "note": "A negação de will é won't."
+        },
+        {
+          "match": "aren't",
+          "note": "Mind é verbo e pede won't."
+        }
+      ],
+      "why": {
+        "rule": "A negação de will é won't. Na pergunta, will vem antes da pessoa: Will you come?",
+        "example": {
+          "target": "I won't tell anyone.",
+          "native": "Não vou contar a ninguém."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ she's stuck in traffic.",
+      "native": "Talvez ela esteja presa no trânsito.",
+      "options": [
+        "Maybe",
+        "Might",
+        "Must be"
+      ],
+      "accepted": [
+        "Maybe"
+      ],
+      "traps": [
+        {
+          "match": "Might",
+          "note": "Might vem depois da pessoa: she might be. No começo, maybe."
+        },
+        {
+          "match": "Must be",
+          "note": "Não cabe antes de she's. No começo, maybe."
+        }
+      ],
+      "why": {
+        "rule": "Might e maybe mostram dúvida. Might vem antes do verbo, sem to: I might go. Maybe abre a frase: Maybe I'll go.",
+        "example": {
+          "target": "Maybe they're lost.",
+          "native": "Talvez eles estejam perdidos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Why don't ___ take a taxi?",
+      "native": "Por que não pegamos um táxi?",
+      "options": [
+        "we",
+        "we to",
+        "us"
+      ],
+      "accepted": [
+        "we"
+      ],
+      "traps": [
+        {
+          "match": "we to",
+          "note": "Depois de why don't we, sem to."
+        },
+        {
+          "match": "us",
+          "note": "Us vem depois do verbo. Aqui é we."
+        }
+      ],
+      "why": {
+        "rule": "Para sugerir: Shall we…?, Let's…, Why don't we…? e How about…? + verbo com -ing.",
+        "example": {
+          "target": "Why don't we order pizza?",
+          "native": "Por que não pedimos pizza?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Você tem dúvida se seu amigo vem à festa. O que diz?",
+      "answer": "If he comes, I'll be happy.",
+      "wrong": [
+        {
+          "text": "When he comes, I'll be happy.",
+          "note": "When indica certeza de que ele vem."
+        },
+        {
+          "text": "If he'll come, I'll be happy.",
+          "note": "Depois de if não vai will."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "We'll miss the train if we don't hurry.",
+          "native": "Vamos perder o trem se não corrermos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase mostra um plano já decidido?",
+      "answer": "I'm going to quit my job in June.",
+      "wrong": [
+        {
+          "text": "I'll quit my job! Right now!",
+          "note": "Isso é uma decisão do momento."
+        },
+        {
+          "text": "I might quit my job.",
+          "note": "Might é só uma possibilidade."
+        }
+      ],
+      "why": {
+        "rule": "Going to é o plano já decidido: I'm going to travel in May. Will é a decisão na hora: the phone's ringing, I'll get it!",
+        "example": {
+          "target": "Wait, I'll open the door for you.",
+          "native": "Espere, eu abro a porta para você."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Não vamos brigar”?",
+      "answer": "Let's not fight.",
+      "wrong": [
+        {
+          "text": "Let's don't fight.",
+          "note": "A negação é let's not."
+        },
+        {
+          "text": "Shall we fight?",
+          "note": "Assim você convida para brigar!"
+        }
+      ],
+      "why": {
+        "rule": "Para sugerir: Shall we…?, Let's…, Why don't we…? e How about…? + verbo com -ing.",
+        "example": {
+          "target": "How about going to the beach?",
+          "native": "Que tal ir à praia?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "It doesn't will take long.",
+      "native": "Não vai demorar.",
+      "accepted": [
+        "It {won't|will not} take long"
+      ],
+      "traps": [
+        {
+          "match": "It won't takes long",
+          "note": "Depois de won't, a forma simples: take."
+        }
+      ],
+      "why": {
+        "rule": "A negação de will é won't. Na pergunta, will vem antes da pessoa: Will you come?",
+        "example": {
+          "target": "Will they win?",
+          "native": "Eles vão ganhar?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I'll give her the letter when I'll see her.",
+      "native": "Vou dar a carta a ela quando a vir.",
+      "accepted": [
+        "{I'll|I will} give her the letter when I see her"
+      ],
+      "traps": [
+        {
+          "match": "{I'll|I will} give her the letter when I saw her",
+          "note": "Saw é passado. Depois de when, o presente: see."
+        }
+      ],
+      "why": {
+        "rule": "Depois de when, before, after e as soon as, o futuro também vai no presente: I'll call you when I arrive.",
+        "example": {
+          "target": "As soon as he arrives, we'll start.",
+          "native": "Assim que ele chegar, a gente começa."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "She might comes with us.",
+      "native": "Talvez ela venha conosco.",
+      "accepted": [
+        "She might come with us"
+      ],
+      "traps": [
+        {
+          "match": "She might coming with us",
+          "note": "Depois de might, a forma simples: come."
+        }
+      ],
+      "why": {
+        "rule": "Might e maybe mostram dúvida. Might vem antes do verbo, sem to: I might go. Maybe abre a frase: Maybe I'll go.",
+        "example": {
+          "target": "She might be at home.",
+          "native": "Ela talvez esteja em casa."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu acho que eles vão gostar do filme.",
+      "tokens": [
+        "I",
+        "think",
+        "they",
+        "will",
+        "like",
+        "the",
+        "movie",
+        "going",
+        "likes",
+        "to"
+      ],
+      "accepted": [
+        "I think they will like the movie."
+      ],
+      "traps": [
+        {
+          "match": "I think they will likes the movie",
+          "note": "Depois de will, a forma simples: like."
+        }
+      ],
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "It will be sunny tomorrow.",
+          "native": "Vai fazer sol amanhã."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu vou encontrar o Rui às oito.",
+      "tokens": [
+        "I'm",
+        "meeting",
+        "Rui",
+        "at",
+        "eight",
+        "meet",
+        "will",
+        "on"
+      ],
+      "accepted": [
+        "I'm meeting Rui at eight."
+      ],
+      "traps": [
+        {
+          "match": "I'm meet Rui at eight",
+          "note": "Depois de I'm, meeting."
+        }
+      ],
+      "why": {
+        "rule": "Para compromissos marcados, o presente contínuo também indica futuro: I'm meeting Ana at six.",
+        "example": {
+          "target": "What are you doing tonight?",
+          "native": "O que você vai fazer hoje à noite?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu te ajudo se você me ajudar.",
+      "tokens": [
+        "I'll",
+        "help",
+        "you",
+        "if",
+        "you",
+        "help",
+        "me",
+        "will",
+        "helps",
+        "to"
+      ],
+      "accepted": [
+        "I'll help you if you help me."
+      ],
+      "traps": [
+        {
+          "match": "I'll help you if you will help me",
+          "note": "Depois de if, o presente: help."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "If she calls, I'll tell you.",
+          "native": "Se ela ligar, eu te aviso."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não vai ser fácil.",
+      "accepted": [
+        "It {won't|will not} be easy",
+        "{It's|It is} not going to be easy"
+      ],
+      "traps": [
+        {
+          "match": "It won't is easy",
+          "note": "Depois de won't, be."
+        },
+        {
+          "match": "Won't be easy",
+          "note": "Falta o sujeito it."
+        }
+      ],
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "She'll love this.",
+          "native": "Ela vai adorar isto."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se você estiver cansado, nós voltamos.",
+      "accepted": [
+        "If {you're|you are} tired{,|} {we'll|we will|we can} go {back|home}",
+        "If {you're|you are} tired{,|} {we'll|we will} {come back|return}"
+      ],
+      "traps": [
+        {
+          "match": "If you will be tired, we'll go back",
+          "note": "Depois de if não vai will."
+        }
+      ],
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "If you study, you'll pass.",
+          "native": "Se você estudar, vai passar."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Talvez eu compre uma bicicleta.",
+      "accepted": [
+        "I {might|may} {buy|get} a {bike|bicycle}",
+        "{Maybe|Perhaps} {I'll|I will} {buy|get} a {bike|bicycle}"
+      ],
+      "traps": [
+        {
+          "match": "I might to buy a bike",
+          "note": "Might não leva to."
+        }
+      ],
+      "why": {
+        "rule": "Might e maybe mostram dúvida. Might vem antes do verbo, sem to: I might go. Maybe abre a frase: Maybe I'll go.",
+        "example": {
+          "target": "It might snow tonight.",
+          "native": "Talvez neve hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Don't worry, I'll be there at six.",
+      "native": "Não se preocupe, estarei lá às seis.",
+      "why": {
+        "rule": "Will + verbo fala do futuro que você prevê, promete ou decide na hora. Não muda com a pessoa. Na fala, vira 'll.",
+        "example": {
+          "target": "We'll see.",
+          "native": "Vamos ver."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "If you're hungry, I'll make you a sandwich.",
+      "native": "Se você estiver com fome, eu te faço um sanduíche.",
+      "why": {
+        "rule": "Depois de if use o presente, e na outra parte use will: If it rains, we'll stay home. Nunca ponha will logo depois de if.",
+        "example": {
+          "target": "We'll miss the train if we don't hurry.",
+          "native": "Vamos perder o trem se não corrermos."
+        }
+      }
+    }
+  ]
+}

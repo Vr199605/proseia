@@ -1,0 +1,839 @@
+{
+  "id": "en-a1-p3",
+  "lang": "en",
+  "level": "a1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "en-a1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Rotina do porteiro",
+      "text": "Joe starts work at ten in the evening and goes home at six in the morning. He sleeps until two.",
+      "question": "Quando Joe trabalha?",
+      "answer": "À noite e de madrugada",
+      "wrong": [
+        {
+          "text": "De manhã e à tarde",
+          "note": "De manhã ele vai para casa: goes home at six."
+        },
+        {
+          "text": "Só à tarde",
+          "note": "À tarde ele acorda: sleeps until two."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "My son goes to school.",
+          "native": "Meu filho vai à escola."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso da academia",
+      "text": "Yoga: Tuesday and Thursday, 7 a.m. Swimming: Monday and Wednesday, half past six in the evening.",
+      "question": "Quando é a natação?",
+      "answer": "Segunda e quarta, às 18h30",
+      "wrong": [
+        {
+          "text": "Terça e quinta, às 7h",
+          "note": "Terça e quinta às 7h é a ioga."
+        },
+        {
+          "text": "Segunda e quarta, às 6h30",
+          "note": "In the evening é “à noite”: 18h30."
+        }
+      ],
+      "why": {
+        "rule": "Para a hora certa use o'clock. Half past é “e meia”, quarter past é “e quinze” e quarter to é “quinze para”.",
+        "example": {
+          "target": "It's a quarter to nine.",
+          "native": "São quinze para as nove."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anúncio de quarto",
+      "text": "Room for rent. I don't smoke, I don't have pets, and I'm never home on weekends.",
+      "question": "O que é verdade sobre quem escreve?",
+      "answer": "Passa o fim de semana fora",
+      "wrong": [
+        {
+          "text": "Tem um cachorro",
+          "note": "Don't have pets: não tem bichos."
+        },
+        {
+          "text": "Fuma em casa",
+          "note": "I don't smoke: não fuma."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "She doesn't eat meat.",
+          "native": "Ela não come carne."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem do pai",
+      "text": "Your brother usually finishes school at four, but on Fridays he finishes at two. Please pick him up today. It's Friday!",
+      "question": "A que horas o irmão sai hoje?",
+      "answer": "Às 14h",
+      "wrong": [
+        {
+          "text": "Às 16h",
+          "note": "Às 16h é o normal: usually. Hoje é sexta."
+        },
+        {
+          "text": "Às 17h",
+          "note": "Cinco (five) não aparece na mensagem."
+        }
+      ],
+      "why": {
+        "rule": "Always, usually, sometimes e never ficam antes do verbo, mas depois de be.",
+        "example": {
+          "target": "We usually eat at home.",
+          "native": "Nós geralmente comemos em casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No avião, a passageira ao lado puxa conversa.",
+      "lines": [
+        {
+          "who": "Passageira",
+          "text": "Do you live in New York?"
+        }
+      ],
+      "answer": "No, I don't. I live in Belo Horizonte.",
+      "wrong": [
+        {
+          "text": "No, I'm not. I live in Belo Horizonte.",
+          "note": "À pergunta com do, responda com do: I don't."
+        },
+        {
+          "text": "Yes, I do. I live in Belo Horizonte.",
+          "note": "O yes contradiz o resto da resposta."
+        }
+      ],
+      "why": {
+        "rule": "Para perguntar, comece com do. Com he, she e it, comece com does, e o verbo principal fica sem -s.",
+        "example": {
+          "target": "Does he speak Spanish?",
+          "native": "Ele fala espanhol?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você liga para uma farmácia para saber o horário.",
+      "lines": [
+        {
+          "who": "Atendente",
+          "text": "Hello, City Pharmacy."
+        }
+      ],
+      "answer": "Hello. What time do you close today?",
+      "wrong": [
+        {
+          "text": "Hello. What time is it close today?",
+          "note": "Close é ação e pede do."
+        },
+        {
+          "text": "Hello. What day is today?",
+          "note": "Você quer o horário, não o dia."
+        }
+      ],
+      "why": {
+        "rule": "Para a hora certa use o'clock. Half past é “e meia”, quarter past é “e quinze” e quarter to é “quinze para”.",
+        "example": {
+          "target": "It's ten to five.",
+          "native": "São dez para as cinco."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My mother takes a bus to work.",
+      "accepted": [
+        "{A |}minha mãe {pega {um |o |}ônibus|vai de ônibus} {para o|pro|ao} trabalho",
+        "{A |}minha mãe vai trabalhar de ônibus"
+      ],
+      "traps": [
+        {
+          "match": "{A |}minha mãe vai de carro {para o|ao} trabalho",
+          "note": "Bus é “ônibus”. Carro é car."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "She studies English.",
+          "native": "Ela estuda inglês."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I don't drink coffee at night.",
+      "accepted": [
+        "{Eu |}não {bebo|tomo} café {à|de} noite"
+      ],
+      "traps": [
+        {
+          "match": "{Eu |}não {bebo|tomo} chá à noite",
+          "note": "Coffee é “café”. Chá é tea."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "I don't work on Sundays.",
+          "native": "Eu não trabalho aos domingos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Breakfast is from half past seven to ten.",
+      "question": "Até que horas vai o café da manhã?",
+      "answer": "10h",
+      "wrong": [
+        {
+          "text": "7h30",
+          "note": "7h30 é quando começa: from half past seven."
+        },
+        {
+          "text": "22h",
+          "note": "Breakfast é o café da manhã, então ten é 10h."
+        }
+      ],
+      "why": {
+        "rule": "Para a hora certa use o'clock. Half past é “e meia”, quarter past é “e quinze” e quarter to é “quinze para”.",
+        "example": {
+          "target": "It's three o'clock.",
+          "native": "São três horas."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I work from Tuesday to Saturday, so I'm free on Mondays.",
+      "question": "Em que dia a pessoa folga?",
+      "answer": "Segunda",
+      "wrong": [
+        {
+          "text": "Terça",
+          "note": "Terça (Tuesday) é quando ela começa a semana."
+        },
+        {
+          "text": "Sábado",
+          "note": "Sábado ela trabalha: to Saturday."
+        }
+      ],
+      "why": {
+        "rule": "Dias da semana sempre têm letra maiúscula. Every quer dizer “todo, toda”: every day é “todo dia”.",
+        "example": {
+          "target": "I run every Saturday.",
+          "native": "Eu corro todo sábado."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My daughter doesn't like milk, but she drinks orange juice every day.",
+      "question": "O que a filha bebe todo dia?",
+      "answer": "Suco de laranja",
+      "wrong": [
+        {
+          "text": "Leite",
+          "note": "Doesn't like milk: ela não gosta de leite."
+        },
+        {
+          "text": "Café",
+          "note": "Café (coffee) não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "He doesn't like tea.",
+          "native": "Ele não gosta de chá."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "She has lunch at school.",
+      "native": "Ela almoça na escola.",
+      "accepted": [
+        "She has lunch at school."
+      ],
+      "traps": [
+        {
+          "match": "She have lunch at school",
+          "note": "Com she, use has."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "She lives in Lisbon.",
+          "native": "Ela mora em Lisboa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "What time do you go to bed?",
+      "native": "A que horas você vai dormir?",
+      "accepted": [
+        "What time do you go to bed?"
+      ],
+      "traps": [
+        {
+          "match": "What time you go to bed",
+          "note": "Faltou do: what time do you go?"
+        }
+      ],
+      "why": {
+        "rule": "Para perguntar, comece com do. Com he, she e it, comece com does, e o verbo principal fica sem -s.",
+        "example": {
+          "target": "Where do they live?",
+          "native": "Onde eles moram?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "My friends are always late.",
+      "native": "Meus amigos estão sempre atrasados.",
+      "accepted": [
+        "My friends are always late."
+      ],
+      "traps": [
+        {
+          "match": "My friend are always late",
+          "note": "O áudio diz friends, no plural."
+        }
+      ],
+      "why": {
+        "rule": "Always, usually, sometimes e never ficam antes do verbo, mas depois de be.",
+        "example": {
+          "target": "He sometimes works late.",
+          "native": "Às vezes ele trabalha até tarde."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The train ___ at a quarter past nine.",
+      "native": "O trem chega às nove e quinze.",
+      "options": [
+        "arrives",
+        "arrive",
+        "arriving"
+      ],
+      "accepted": [
+        "arrives"
+      ],
+      "traps": [
+        {
+          "match": "arrive",
+          "note": "Train é it: arrives, com -s."
+        },
+        {
+          "match": "arriving",
+          "note": "Arriving precisa de is antes."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "He watches TV at night.",
+          "native": "Ele vê TV à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We ___ work on Sundays.",
+      "native": "Nós não trabalhamos aos domingos.",
+      "options": [
+        "don't",
+        "doesn't",
+        "aren't"
+      ],
+      "accepted": [
+        "don't"
+      ],
+      "traps": [
+        {
+          "match": "doesn't",
+          "note": "Doesn't é para he, she e it."
+        },
+        {
+          "match": "aren't",
+          "note": "Aren't nega be. Work pede don't."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "They don't have a car.",
+          "native": "Eles não têm carro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I usually read ___ night.",
+      "native": "Eu geralmente leio à noite.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "accepted": [
+        "at"
+      ],
+      "traps": [
+        {
+          "match": "in",
+          "note": "In é com morning, afternoon e evening. Com night, use at."
+        },
+        {
+          "match": "on",
+          "note": "On é para dias da semana."
+        }
+      ],
+      "why": {
+        "rule": "Use at com horas, on com dias da semana e in com partes do dia: at six, on Monday, in the morning. Exceção: at night.",
+        "example": {
+          "target": "He works at night.",
+          "native": "Ele trabalha à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Where ___ your brother work?",
+      "native": "Onde seu irmão trabalha?",
+      "options": [
+        "does",
+        "do",
+        "is"
+      ],
+      "accepted": [
+        "does"
+      ],
+      "traps": [
+        {
+          "match": "do",
+          "note": "Your brother é “ele”: does."
+        },
+        {
+          "match": "is",
+          "note": "Work é ação e pede does."
+        }
+      ],
+      "why": {
+        "rule": "Para perguntar, comece com do. Com he, she e it, comece com does, e o verbo principal fica sem -s.",
+        "example": {
+          "target": "Does she have children?",
+          "native": "Ela tem filhos?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Nós nunca comemos carne”?",
+      "answer": "We never eat meat.",
+      "wrong": [
+        {
+          "text": "We don't never eat meat.",
+          "note": "Never já nega. Em inglês, não se nega duas vezes."
+        },
+        {
+          "text": "We eat never meat.",
+          "note": "Never vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Always, usually, sometimes e never ficam antes do verbo, mas depois de be.",
+        "example": {
+          "target": "I never drink soda.",
+          "native": "Eu nunca bebo refrigerante."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual combinação está certa?",
+      "answer": "on Friday, at eight",
+      "wrong": [
+        {
+          "text": "in Friday, at eight",
+          "note": "Dias usam on."
+        },
+        {
+          "text": "on Friday, in eight",
+          "note": "Horas usam at."
+        }
+      ],
+      "why": {
+        "rule": "Use at com horas, on com dias da semana e in com partes do dia: at six, on Monday, in the morning. Exceção: at night.",
+        "example": {
+          "target": "The meeting is on Friday.",
+          "native": "A reunião é na sexta."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a forma de “watch” com she?",
+      "answer": "watches",
+      "wrong": [
+        {
+          "text": "watchs",
+          "note": "Depois de -ch o final é -es."
+        },
+        {
+          "text": "watch",
+          "note": "Com she, o verbo leva final: watches."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "My son goes to school.",
+          "native": "Meu filho vai à escola."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "My father work in a school.",
+      "native": "Meu pai trabalha em uma escola.",
+      "accepted": [
+        "My father works {in|at} a school"
+      ],
+      "traps": [
+        {
+          "match": "My father working in a school",
+          "note": "Rotina usa a forma simples com -s: works."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "She studies English.",
+          "native": "Ela estuda inglês."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Do she speak French?",
+      "native": "Ela fala francês?",
+      "accepted": [
+        "Does she speak French?"
+      ],
+      "traps": [
+        {
+          "match": "Does she speaks French",
+          "note": "Com does, o verbo principal perde o -s."
+        }
+      ],
+      "why": {
+        "rule": "Para perguntar, comece com do. Com he, she e it, comece com does, e o verbo principal fica sem -s.",
+        "example": {
+          "target": "Do you work here?",
+          "native": "Você trabalha aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Are ten o'clock.",
+      "native": "São dez horas.",
+      "accepted": [
+        "{It is|It's} ten o'clock"
+      ],
+      "traps": [
+        {
+          "match": "They are ten o'clock",
+          "note": "Hora é sempre it is."
+        }
+      ],
+      "why": {
+        "rule": "Para a hora certa use o'clock. Half past é “e meia”, quarter past é “e quinze” e quarter to é “quinze para”.",
+        "example": {
+          "target": "It's half past six.",
+          "native": "São seis e meia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "A que horas a loja abre?",
+      "tokens": [
+        "What",
+        "time",
+        "does",
+        "the",
+        "store",
+        "open",
+        "do",
+        "is",
+        "opens"
+      ],
+      "accepted": [
+        "What time does the store open?"
+      ],
+      "traps": [
+        {
+          "match": "What time do the store open",
+          "note": "The store é it: does."
+        }
+      ],
+      "why": {
+        "rule": "Para perguntar, comece com do. Com he, she e it, comece com does, e o verbo principal fica sem -s.",
+        "example": {
+          "target": "Does he speak Spanish?",
+          "native": "Ele fala espanhol?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu geralmente janto em casa.",
+      "tokens": [
+        "I",
+        "usually",
+        "have",
+        "dinner",
+        "at",
+        "home",
+        "has",
+        "in",
+        "am"
+      ],
+      "accepted": [
+        "I usually have dinner at home."
+      ],
+      "traps": [
+        {
+          "match": "I usually have dinner in home",
+          "note": "“Em casa” é at home."
+        }
+      ],
+      "why": {
+        "rule": "Always, usually, sometimes e never ficam antes do verbo, mas depois de be.",
+        "example": {
+          "target": "She is always happy.",
+          "native": "Ela está sempre feliz."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele não toma café da manhã.",
+      "tokens": [
+        "He",
+        "doesn't",
+        "have",
+        "breakfast",
+        "has",
+        "don't",
+        "not"
+      ],
+      "accepted": [
+        "He doesn't have breakfast."
+      ],
+      "traps": [
+        {
+          "match": "He doesn't has breakfast",
+          "note": "Com doesn't, o verbo volta a have."
+        },
+        {
+          "match": "He don't have breakfast",
+          "note": "Com he, use doesn't."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "She doesn't eat meat.",
+          "native": "Ela não come carne."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A aula é na quinta às sete.",
+      "accepted": [
+        "The class is on Thursday at {seven|7}{| o'clock}"
+      ],
+      "traps": [
+        {
+          "match": "The class is in Thursday at seven",
+          "note": "Dias usam on."
+        },
+        {
+          "match": "The class is on Tuesday at seven",
+          "note": "Tuesday é terça. Quinta é Thursday."
+        }
+      ],
+      "why": {
+        "rule": "Use at com horas, on com dias da semana e in com partes do dia: at six, on Monday, in the morning. Exceção: at night.",
+        "example": {
+          "target": "I get up at seven.",
+          "native": "Eu me levanto às sete."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu acordo cedo todo dia.",
+      "accepted": [
+        "I {wake|get} up early every day",
+        "Every day I {wake|get} up early"
+      ],
+      "traps": [
+        {
+          "match": "I wake up early all day",
+          "note": "All day é “o dia inteiro”. “Todo dia” é every day."
+        }
+      ],
+      "why": {
+        "rule": "Para falar de rotina use o verbo simples: I work, you work, we work, they work.",
+        "example": {
+          "target": "We live in Porto Alegre.",
+          "native": "Nós moramos em Porto Alegre."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles não moram aqui.",
+      "accepted": [
+        "They {don't|do not} live here"
+      ],
+      "traps": [
+        {
+          "match": "They not live here",
+          "note": "Faltou do: they don't live."
+        },
+        {
+          "match": "They doesn't live here",
+          "note": "Com they, use don't."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use don't. Com he, she e it, use doesn't, e o verbo principal perde o -s.",
+        "example": {
+          "target": "I don't work on Sundays.",
+          "native": "Eu não trabalho aos domingos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My brother gets up at five every day.",
+      "native": "Meu irmão se levanta às cinco todo dia.",
+      "why": {
+        "rule": "Com he, she e it, o verbo ganha -s: he works. Alguns ganham -es (goes, watches), e study vira studies.",
+        "example": {
+          "target": "She lives in Lisbon.",
+          "native": "Ela mora em Lisboa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We never work on Saturdays.",
+      "native": "Nós nunca trabalhamos aos sábados.",
+      "why": {
+        "rule": "Always, usually, sometimes e never ficam antes do verbo, mas depois de be.",
+        "example": {
+          "target": "We usually eat at home.",
+          "native": "Nós geralmente comemos em casa."
+        }
+      }
+    }
+  ]
+}

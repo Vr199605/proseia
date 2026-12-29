@@ -1,0 +1,827 @@
+{
+  "id": "es-b1-p7",
+  "lang": "es",
+  "level": "b1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-b1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "La comunidad informa de que el ascensor funciona. Los vecinos informan de que no.",
+      "question": "Quem tem mais chance de saber a verdade no dia a dia?",
+      "answer": "Quem usa o elevador",
+      "wrong": [
+        {
+          "text": "A administração, sem dúvida",
+          "note": "Os moradores contestam."
+        },
+        {
+          "text": "Ninguém tem informação",
+          "note": "Os dois lados informam."
+        }
+      ],
+      "why": {
+        "rule": "Se quem conta usa o presente ou o perfeito (dice, ha dicho), o tempo não muda.",
+        "example": {
+          "target": "Ha dicho que vendrá.",
+          "native": "Disse que virá."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Excusa",
+      "text": "Dijo que no había venido porque tenía un examen. Luego dijo que porque había muerto su pez. No tiene pez ni estudia.",
+      "question": "O que se conclui?",
+      "answer": "As desculpas são falsas",
+      "wrong": [
+        {
+          "text": "O peixe está doente",
+          "note": "Não há peixe."
+        },
+        {
+          "text": "A pessoa passou na prova",
+          "note": "Não estuda."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“Estoy bien”: dijo que estaba bien.",
+          "native": "Disse que estava bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Visita",
+      "text": "El niño me preguntó si yo era muy viejo. Le dije que no tanto. Me preguntó si había visto dinosaurios.",
+      "question": "A criança acreditou na resposta?",
+      "answer": "Parece que não",
+      "wrong": [
+        {
+          "text": "Sim, completamente",
+          "note": "Pergunta por dinossauros."
+        },
+        {
+          "text": "Não fez outra pergunta",
+          "note": "Fez."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta indireta: si para sim ou não; qué, dónde, cuándo mantêm o acento.",
+        "example": {
+          "target": "No sé qué quiere.",
+          "native": "Não sei o que ele quer."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Me pidieron que fuera breve. Gracias.",
+      "question": "O que o orador fez?",
+      "answer": "Encerrou de imediato, atendendo ao pedido",
+      "wrong": [
+        {
+          "text": "Fez um longo discurso",
+          "note": "Só agradeceu."
+        },
+        {
+          "text": "Recusou falar antes de começar",
+          "note": "Falou e agradeceu."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me dijo que esperara.",
+          "native": "Disse para eu esperar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Cadê a Paula?",
+      "lines": [
+        {
+          "who": "Profesor",
+          "text": "¿Dónde está Paula?"
+        }
+      ],
+      "answer": "Dice que viene ahora.",
+      "wrong": [
+        {
+          "text": "Dice que venir ahora.",
+          "note": "Conjugue."
+        },
+        {
+          "text": "Dice de que viene ahora.",
+          "note": "Sem de."
+        }
+      ],
+      "followUp": {
+        "who": "Profesor",
+        "text": "Eso dijo ayer."
+      },
+      "why": {
+        "rule": "Se quem conta usa o presente ou o perfeito (dice, ha dicho), o tempo não muda.",
+        "example": {
+          "target": "Dice que ha comido.",
+          "native": "Diz que comeu."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na imobiliária.",
+      "lines": [
+        {
+          "who": "Agente",
+          "text": "¿Alguna duda?"
+        }
+      ],
+      "answer": "Quería preguntar si aceptan mascotas.",
+      "wrong": [
+        {
+          "text": "Quería pedir si aceptan mascotas.",
+          "note": "Pergunta: preguntar."
+        },
+        {
+          "text": "Quería preguntar que mascotas si.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Agente",
+        "text": "Depende del tamaño."
+      },
+      "why": {
+        "rule": "Pedir é solicitar; preguntar é fazer pergunta.",
+        "example": {
+          "target": "Pregunté la hora.",
+          "native": "Perguntei as horas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Nos dijeron que no nos moviéramos.",
+      "accepted": [
+        "{Disseram|Mandaram|Disseram para nós} {que não nos {mexêssemos|movêssemos}|para não nos mexermos|para a gente não se mexer|que a gente não se mexesse}"
+      ],
+      "traps": [
+        {
+          "match": "Disseram que não nos movemos",
+          "note": "É ordem."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Nos pidieron que calláramos.",
+          "native": "Pediram que ficássemos quietos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Comentó que se iba a casar.",
+      "accepted": [
+        "{Ele |Ela |}{comentou|disse} que {ia se casar|se casaria|iria se casar|ia casar}"
+      ],
+      "traps": [
+        {
+          "match": "Comentou que se foi à casa",
+          "note": "Casarse é “casar-se”."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“He comido”: dijo que había comido.",
+          "native": "Disse que tinha comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Me preguntaron la edad. Contesté que la suficiente. Me preguntaron la suficiente para qué. No supe qué decir.",
+      "question": "Quem ficou sem resposta?",
+      "answer": "Quem respondeu primeiro, com esperteza",
+      "wrong": [
+        {
+          "text": "Quem perguntou",
+          "note": "Fez a tréplica."
+        },
+        {
+          "text": "Ninguém",
+          "note": "No supe."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta indireta: si para sim ou não; qué, dónde, cuándo mantêm o acento.",
+        "example": {
+          "target": "Me preguntó si venía.",
+          "native": "Perguntou se eu vinha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Te he dejado un recado, otro recado y un recado sobre los recados anteriores.",
+      "question": "O que a frase sugere?",
+      "answer": "Que a pessoa não responde",
+      "wrong": [
+        {
+          "text": "Que os recados foram lidos",
+          "note": "Insiste."
+        },
+        {
+          "text": "Que só há um recado",
+          "note": "São vários."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: llevar e traer, ir e venir seguem o lugar de quem fala; contar é “contar”; “recado” é recado.",
+        "example": {
+          "target": "¿Me lo traes?",
+          "native": "Você me traz?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi padre me pidió que no tocara su radio. Lleva rota desde que la tocó él.",
+      "question": "Quem quebrou o rádio?",
+      "answer": "O próprio pai",
+      "wrong": [
+        {
+          "text": "O filho",
+          "note": "La tocó él."
+        },
+        {
+          "text": "Ninguém sabe",
+          "note": "Se diz."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me pidió que viniera.",
+          "native": "Pediu que eu viesse."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me preguntó cómo me llamaba.",
+      "native": "Perguntou como eu me chamava.",
+      "accepted": [
+        "Me preguntó cómo me llamaba."
+      ],
+      "traps": [
+        {
+          "match": "Me preguntó cómo me llamada",
+          "note": "Llamaba."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta indireta: si para sim ou não; qué, dónde, cuándo mantêm o acento.",
+        "example": {
+          "target": "Me preguntó dónde vivía.",
+          "native": "Perguntou onde eu morava."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dice que no le ha llegado el mensaje.",
+      "native": "Diz que a mensagem não chegou.",
+      "accepted": [
+        "Dice que no le ha llegado el mensaje."
+      ],
+      "traps": [
+        {
+          "match": "Dice que no le ha llegado el masaje",
+          "note": "Mensaje."
+        }
+      ],
+      "why": {
+        "rule": "Se quem conta usa o presente ou o perfeito (dice, ha dicho), o tempo não muda.",
+        "example": {
+          "target": "Dice que está bien.",
+          "native": "Diz que está bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Quería que la acompañara al médico.",
+      "native": "Ela queria que eu a acompanhasse ao médico.",
+      "accepted": [
+        "Quería que la acompañara al médico."
+      ],
+      "traps": [
+        {
+          "match": "Quería que la acompañaba al médico",
+          "note": "Acompañara."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me dijo que esperara.",
+          "native": "Disse para eu esperar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El cartel dice que no se ___ fumar.",
+      "native": "A placa diz que não se pode fumar.",
+      "options": [
+        "puede",
+        "pueda",
+        "poder"
+      ],
+      "accepted": [
+        "puede"
+      ],
+      "traps": [
+        {
+          "match": "pueda",
+          "note": "Informação: indicativo."
+        },
+        {
+          "match": "poder",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Se quem conta usa o presente ou o perfeito (dice, ha dicho), o tempo não muda.",
+        "example": {
+          "target": "Ha dicho que vendrá.",
+          "native": "Disse que virá."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me contaron que de joven él ___ torero.",
+      "native": "Contaram que, quando jovem, ele tinha sido toureiro.",
+      "options": [
+        "había sido",
+        "ha sido",
+        "hubiera sido"
+      ],
+      "accepted": [
+        "había sido"
+      ],
+      "traps": [
+        {
+          "match": "ha sido",
+          "note": "Recua: había sido."
+        },
+        {
+          "match": "hubiera sido",
+          "note": "Informação: indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“Iré”: dijo que iría.",
+          "native": "Disse que iria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Preguntaron ___ hora salía el tren.",
+      "native": "Perguntaram a que horas saía o trem.",
+      "options": [
+        "a qué",
+        "cuál",
+        "si qué"
+      ],
+      "accepted": [
+        "a qué"
+      ],
+      "traps": [
+        {
+          "match": "cuál",
+          "note": "Com hora, usa-se qué."
+        },
+        {
+          "match": "si qué",
+          "note": "Sem si."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta indireta: si para sim ou não; qué, dónde, cuándo mantêm o acento.",
+        "example": {
+          "target": "No sé qué quiere.",
+          "native": "Não sei o que ele quer."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El policía me pidió que ___ el coche. (mover)",
+      "native": "O policial pediu que eu tirasse o carro.",
+      "options": [
+        "moviera",
+        "movía",
+        "mueva"
+      ],
+      "accepted": [
+        "moviera"
+      ],
+      "traps": [
+        {
+          "match": "movía",
+          "note": "Pedido: subjuntivo."
+        },
+        {
+          "match": "mueva",
+          "note": "No passado: moviera."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Nos pidieron que calláramos.",
+          "native": "Pediram que ficássemos quietos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Preguntó por ti” quer dizer:",
+      "answer": "perguntou por você",
+      "wrong": [
+        {
+          "text": "pediu por sua causa",
+          "note": "Preguntar é perguntar."
+        },
+        {
+          "text": "perguntou a você",
+          "note": "Seria te preguntó."
+        }
+      ],
+      "why": {
+        "rule": "Pedir é solicitar; preguntar é fazer pergunta.",
+        "example": {
+          "target": "Pedí ayuda.",
+          "native": "Pedi ajuda."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Trabajo aquí.” Dias depois, em outro lugar:",
+      "answer": "Dijo que trabajaba allí.",
+      "wrong": [
+        {
+          "text": "Dijo que trabajo aquí.",
+          "note": "Muda a pessoa e o tempo."
+        },
+        {
+          "text": "Dijo que trabajara allí.",
+          "note": "Informação: indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“Estoy bien”: dijo que estaba bien.",
+          "native": "Disse que estava bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperfeito do subjuntivo de “ser” (yo) é:",
+      "answer": "fuera",
+      "wrong": [
+        {
+          "text": "sea",
+          "note": "É o presente."
+        },
+        {
+          "text": "era",
+          "note": "É indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me pidió que viniera.",
+          "native": "Pediu que eu viesse."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me dijo que vendrá la semana pasada.",
+      "native": "Disse que viria na semana passada.",
+      "accepted": [
+        "Me dijo que vendría la semana pasada"
+      ],
+      "traps": [
+        {
+          "match": "Me dijo que venga la semana pasada",
+          "note": "Vendría."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“He comido”: dijo que había comido.",
+          "native": "Disse que tinha comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me pidió que le hago un favor.",
+      "native": "Pediu que eu lhe fizesse um favor.",
+      "accepted": [
+        "Me pidió que le hiciera un favor"
+      ],
+      "traps": [
+        {
+          "match": "Me pidió que le hacía un favor",
+          "note": "Hiciera."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me dijo que esperara.",
+          "native": "Disse para eu esperar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Voy a pedir a qué hora abren.",
+      "native": "Vou perguntar a que horas abrem.",
+      "accepted": [
+        "Voy a preguntar a qué hora abren"
+      ],
+      "traps": [
+        {
+          "match": "Voy a preguntar a qué hora abran",
+          "note": "Indicativo: abren."
+        }
+      ],
+      "why": {
+        "rule": "Pedir é solicitar; preguntar é fazer pergunta.",
+        "example": {
+          "target": "Me preguntó si podía.",
+          "native": "Perguntou se eu podia."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Disse que voltaria cedo.",
+      "tokens": [
+        "Dijo",
+        "que",
+        "volvería",
+        "pronto",
+        "volverá",
+        "ha"
+      ],
+      "accepted": [
+        "Dijo que volvería pronto"
+      ],
+      "traps": [
+        {
+          "match": "Dijo que volverá pronto ayer",
+          "note": "Volvería."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“Iré”: dijo que iría.",
+          "native": "Disse que iria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pediram que saíssemos.",
+      "tokens": [
+        "Nos",
+        "pidieron",
+        "que",
+        "saliéramos",
+        "salimos",
+        "salir"
+      ],
+      "accepted": [
+        "Nos pidieron que saliéramos"
+      ],
+      "traps": [
+        {
+          "match": "Nos pidieron que salimos",
+          "note": "Saliéramos."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Nos pidieron que calláramos.",
+          "native": "Pediram que ficássemos quietos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Diz que está chegando.",
+      "tokens": [
+        "Dice",
+        "que",
+        "está",
+        "llegando",
+        "esté",
+        "llegado"
+      ],
+      "accepted": [
+        "Dice que está llegando"
+      ],
+      "traps": [
+        {
+          "match": "Dice que esté llegando",
+          "note": "Indicativo: está."
+        }
+      ],
+      "why": {
+        "rule": "Se quem conta usa o presente ou o perfeito (dice, ha dicho), o tempo não muda.",
+        "example": {
+          "target": "Dice que ha comido.",
+          "native": "Diz que comeu."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela disse que tinha perdido o celular.",
+      "accepted": [
+        "{Ella |}dijo que había perdido el móvil",
+        "{Ella |}dijo que había perdido el celular"
+      ],
+      "traps": [
+        {
+          "match": "Ella dijo que tenía perdido el móvil",
+          "note": "Había."
+        }
+      ],
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“Estoy bien”: dijo que estaba bien.",
+          "native": "Disse que estava bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Perguntei quanto custava.",
+      "accepted": [
+        "Pregunté cuánto {costaba|valía}"
+      ],
+      "traps": [
+        {
+          "match": "Pregunté cuánto cuesta ayer",
+          "note": "Costaba."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta indireta: si para sim ou não; qué, dónde, cuándo mantêm o acento.",
+        "example": {
+          "target": "Me preguntó si venía.",
+          "native": "Perguntou se eu vinha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu queria que você viesse.",
+      "accepted": [
+        "{Yo |}quería que {vinieras|vinieses|usted viniera}"
+      ],
+      "traps": [
+        {
+          "match": "Quería que vienes",
+          "note": "Vinieras."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me pidió que viniera.",
+          "native": "Pediu que eu viesse."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Dijo que no tenía prisa.",
+      "native": "Disse que não tinha pressa.",
+      "why": {
+        "rule": "Com dijo que, o presente vira imperfeito e o perfeito vira pluscuamperfecto.",
+        "example": {
+          "target": "“He comido”: dijo que había comido.",
+          "native": "Disse que tinha comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Me dijo que le hiciera caso.",
+      "native": "Ele me disse para lhe dar ouvidos.",
+      "why": {
+        "rule": "Pedidos contados no passado: me pidió que + imperfeito do subjuntivo (viniera, hiciera).",
+        "example": {
+          "target": "Me dijo que esperara.",
+          "native": "Disse para eu esperar."
+        }
+      }
+    }
+  ]
+}

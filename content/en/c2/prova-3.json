@@ -1,0 +1,834 @@
+{
+  "id": "en-c2-p3",
+  "lang": "en",
+  "level": "c2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "en-c2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Legendas de um documentário",
+      "text": "The man says, quite clearly, “I'm gonna lose the farm.” The first subtitle read “going to”. His daughter objected. He had never in his life said “going to”, she told us, and on that evening least of all. We changed it back.",
+      "question": "Por que a filha pediu a mudança?",
+      "answer": "A forma reduzida era a voz verdadeira do pai",
+      "wrong": [
+        {
+          "text": "A legenda tinha erro de gramática",
+          "note": "A forma completa estava correta, mas não era ele."
+        },
+        {
+          "text": "O pai não queria perder a fazenda",
+          "note": "A discussão é sobre a legenda."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "I'm gonna head out.",
+          "native": "Vou indo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Resenha de um hostel",
+      "text": "Great vibes, chill staff, dirt cheap. Had to share the room with a guy who practised the trumpet, but he was so apologetic about it that you couldn't stay mad. Ten out of ten, would crash again. Bring earplugs.",
+      "question": "Qual é a avaliação?",
+      "answer": "Muito positiva, apesar de um incômodo",
+      "wrong": [
+        {
+          "text": "Péssima, por causa do trompete",
+          "note": "Ten out of ten."
+        },
+        {
+          "text": "Negativa, por ser caro",
+          "note": "Dirt cheap é muito barato."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "He bailed on us.",
+          "native": "Ele furou com a gente."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Um mal-entendido no escritório",
+      "text": "She wrote “Fine.” He read it nine times. With an exclamation mark it would have meant fine; with no punctuation it might have meant fine; with that small, solid full stop it plainly meant that he should update his CV. She had simply finished the sentence.",
+      "question": "Por que ele se preocupou?",
+      "answer": "Leu o ponto final como sinal de irritação",
+      "wrong": [
+        {
+          "text": "Ela o demitiu por escrito",
+          "note": "Ela só terminou a frase."
+        },
+        {
+          "text": "Havia um erro no currículo dele",
+          "note": "O currículo é o temor dele."
+        }
+      ],
+      "why": {
+        "rule": "Na internet: lol, idk, tbh, ngl, fyi, imo. Ótimas entre amigos, ruins num e-mail ao chefe.",
+        "example": {
+          "target": "Tbh, I'm not sure.",
+          "native": "Sinceramente, não sei bem."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Coluna sobre gíria",
+      "text": "By the time a word reaches the bank's advertising, the young have left it. They do not hold a meeting about this. They simply hear their own word in the mouth of a mortgage adviser and go quietly elsewhere, the way you leave a café when your boss walks in.",
+      "question": "Por que os jovens abandonam uma gíria?",
+      "answer": "Ela perde a graça quando as empresas a adotam",
+      "wrong": [
+        {
+          "text": "Ela é proibida por lei",
+          "note": "Ninguém proíbe: eles apenas saem."
+        },
+        {
+          "text": "O banco inventa outra",
+          "note": "O banco só copia a antiga."
+        }
+      ],
+      "why": {
+        "rule": "Gíria envelhece depressa. Entenda a nova, use a estável, e não force o que soa como imitação.",
+        "example": {
+          "target": "It didn't age well.",
+          "native": "Isso envelheceu mal."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um cliente antigo manda “u there?” às dez da noite.",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "u there?"
+        }
+      ],
+      "answer": "Hi! I'm here. What do you need?",
+      "wrong": [
+        {
+          "text": "Dear Sir, I hereby acknowledge receipt of your esteemed enquiry.",
+          "note": "Cerimonioso demais para esse tom."
+        },
+        {
+          "text": "Hi! I'm here. What do you need of?",
+          "note": "Need não pede of."
+        }
+      ],
+      "followUp": {
+        "who": "Client",
+        "text": "lifesaver. the link's broken"
+      },
+      "why": {
+        "rule": "O que diverte no grupo pode ofender numa entrevista. Antes de usar gíria, pense em quem ouve e no que está em jogo.",
+        "example": {
+          "target": "I'm afraid I can't make it.",
+          "native": "Infelizmente não vou poder ir."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A colega oferece carona, e você já tem a sua.",
+      "lines": [
+        {
+          "who": "Colleague",
+          "text": "Want a ride?"
+        }
+      ],
+      "answer": "I'm good, thanks. My sister's picking me up.",
+      "wrong": [
+        {
+          "text": "I'm well, thanks. My sister's picking me up.",
+          "note": "I'm well responde sobre saúde, não recusa."
+        },
+        {
+          "text": "I'm good, thanks. My sister's picking up me.",
+          "note": "Com pronome: picking me up."
+        }
+      ],
+      "followUp": {
+        "who": "Colleague",
+        "text": "Cool, see you."
+      },
+      "why": {
+        "rule": "Expressões de intimidade: I'm down (topo), I'm good (não, obrigado), no biggie (sem problema), my bad (foi mal).",
+        "example": {
+          "target": "Pizza? I'm down.",
+          "native": "Pizza? Topo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Idk, ask your mum.",
+      "accepted": [
+        "{Sei lá|Não sei}, {pergunta|pergunte} {à|para a|pra} {sua |}mãe"
+      ],
+      "traps": [
+        {
+          "match": "Eu fiz, pergunte à sua mãe",
+          "note": "Idk é I don't know, “não sei”."
+        }
+      ],
+      "why": {
+        "rule": "Na internet: lol, idk, tbh, ngl, fyi, imo. Ótimas entre amigos, ruins num e-mail ao chefe.",
+        "example": {
+          "target": "Fyi, the shop is closed.",
+          "native": "Para sua informação, a loja fechou."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I'm gonna crash. I'm wrecked.",
+      "accepted": [
+        "Vou {dormir|capotar|apagar}. Estou {acabado|um caco|morto|quebrado|exausto}"
+      ],
+      "traps": [
+        {
+          "match": "Vou bater o carro. Estou destruído",
+          "note": "Crash, ali, é “capotar de sono”."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "Let's just chill.",
+          "native": "Vamos só relaxar."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "The invitation said “casual”. I came in shorts. It was casual the way a wedding is casual.",
+      "question": "O que aconteceu?",
+      "answer": "A pessoa foi malvestida para o evento",
+      "wrong": [
+        {
+          "text": "O casamento foi cancelado",
+          "note": "A comparação é sobre o traje."
+        },
+        {
+          "text": "O convite pedia bermuda",
+          "note": "Só dizia casual."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "Can I crash here?",
+          "native": "Posso dormir aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“I'm down to my last five dollars.” “I'm down too!” said Theo, who had only heard the first two words.",
+      "question": "O que Theo entendeu?",
+      "answer": "Que era um convite, e topou",
+      "wrong": [
+        {
+          "text": "Que o amigo estava sem dinheiro",
+          "note": "Ele só ouviu I'm down."
+        },
+        {
+          "text": "Que o amigo tinha caído",
+          "note": "Down, para ele, foi “topo”."
+        }
+      ],
+      "why": {
+        "rule": "Expressões de intimidade: I'm down (topo), I'm good (não, obrigado), no biggie (sem problema), my bad (foi mal).",
+        "example": {
+          "target": "More cake? I'm good.",
+          "native": "Mais bolo? Não, obrigado."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“So, um, about the car.” My son has used that opening three times, and there have been three cars.",
+      "question": "O que o “um” anuncia?",
+      "answer": "Uma má notícia sobre o carro",
+      "wrong": [
+        {
+          "text": "Um presente",
+          "note": "A hesitação prepara a confissão."
+        },
+        {
+          "text": "Que ele comprou três carros",
+          "note": "Há três casos, não três compras."
+        }
+      ],
+      "why": {
+        "rule": "Like, you know, I mean e sort of ganham tempo e suavizam. Em excesso, cansam.",
+        "example": {
+          "target": "I mean, it's not ideal.",
+          "native": "Quer dizer, não é o ideal."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I've got to get out of here.",
+      "native": "Preciso sair daqui.",
+      "accepted": [
+        "I've got to get out of here."
+      ],
+      "traps": [
+        {
+          "match": "I've got to get out off here",
+          "note": "“Para fora de” é out of."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "Do you wanna come?",
+          "native": "Quer vir?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "For what it's worth, I think you're right.",
+      "native": "Se serve de alguma coisa, acho que você tem razão.",
+      "accepted": [
+        "For what it's worth, I think you're right."
+      ],
+      "traps": [
+        {
+          "match": "For what it's worse, I think you're right",
+          "note": "A expressão é for what it's worth."
+        }
+      ],
+      "why": {
+        "rule": "Na internet: lol, idk, tbh, ngl, fyi, imo. Ótimas entre amigos, ruins num e-mail ao chefe.",
+        "example": {
+          "target": "Idk, maybe later.",
+          "native": "Sei lá, talvez depois."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No biggie, we'll sort it out tomorrow.",
+      "native": "Sem problema, a gente resolve amanhã.",
+      "accepted": [
+        "No biggie, we'll sort it out tomorrow."
+      ],
+      "traps": [
+        {
+          "match": "No biggie, we'll sought it out tomorrow",
+          "note": "Sort out é “resolver”. Sought é passado de seek."
+        }
+      ],
+      "why": {
+        "rule": "Expressões de intimidade: I'm down (topo), I'm good (não, obrigado), no biggie (sem problema), my bad (foi mal).",
+        "example": {
+          "target": "My bad, sorry.",
+          "native": "Foi mal, desculpa."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Written out in full, “I dunno” is “I ___ know”.",
+      "native": "Por extenso, “I dunno” é “I don't know”.",
+      "options": [
+        "don't",
+        "didn't",
+        "won't"
+      ],
+      "accepted": [
+        "don't"
+      ],
+      "traps": [
+        {
+          "match": "didn't",
+          "note": "Dunno é presente."
+        },
+        {
+          "match": "won't",
+          "note": "Won't é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "It's kinda weird.",
+          "native": "É meio estranho."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Fifty dollars for a sandwich? What a ___.",
+      "native": "Cinquenta dólares num sanduíche? Que roubo.",
+      "options": [
+        "rip-off",
+        "steal",
+        "bargain"
+      ],
+      "accepted": [
+        "rip-off"
+      ],
+      "traps": [
+        {
+          "match": "steal",
+          "note": "A steal é o contrário: uma pechincha."
+        },
+        {
+          "match": "bargain",
+          "note": "Bargain é bom negócio."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "He bailed on us.",
+          "native": "Ele furou com a gente."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sent to a colleague: “___, the printer on floor two is out of toner.”",
+      "native": "A um colega: “Só para avisar, a impressora do segundo andar está sem toner.”",
+      "options": [
+        "Fyi",
+        "Brb",
+        "Lol"
+      ],
+      "accepted": [
+        "Fyi"
+      ],
+      "traps": [
+        {
+          "match": "Brb",
+          "note": "Brb é “já volto”."
+        },
+        {
+          "match": "Lol",
+          "note": "Lol marca riso."
+        }
+      ],
+      "why": {
+        "rule": "Na internet: lol, idk, tbh, ngl, fyi, imo. Ótimas entre amigos, ruins num e-mail ao chefe.",
+        "example": {
+          "target": "Tbh, I'm not sure.",
+          "native": "Sinceramente, não sei bem."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "In a cover letter: “I ___ welcome the chance to discuss my application.”",
+      "native": "Numa carta de apresentação: “Eu teria prazer em conversar sobre minha candidatura.”",
+      "options": [
+        "would",
+        "wanna",
+        "gotta"
+      ],
+      "accepted": [
+        "would"
+      ],
+      "traps": [
+        {
+          "match": "wanna",
+          "note": "Wanna é redução de fala e não cabe antes de welcome."
+        },
+        {
+          "match": "gotta",
+          "note": "Gotta é fala informal."
+        }
+      ],
+      "why": {
+        "rule": "O que diverte no grupo pode ofender numa entrevista. Antes de usar gíria, pense em quem ouve e no que está em jogo.",
+        "example": {
+          "target": "Could we reschedule?",
+          "native": "Poderíamos remarcar?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Shoulda called.” Como se escreve por extenso?",
+      "answer": "should have called",
+      "wrong": [
+        {
+          "text": "should of called",
+          "note": "Soa assim, mas of está errado."
+        },
+        {
+          "text": "should to call",
+          "note": "Should vem sem to."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "I'm gonna head out.",
+          "native": "Vou indo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“I'm over it.” significa:",
+      "answer": "Já superei ou cansei disso",
+      "wrong": [
+        {
+          "text": "Estou em cima disso, cuidando",
+          "note": "Para “cuidando” seria I'm on it."
+        },
+        {
+          "text": "Terminei antes do prazo",
+          "note": "Não se fala de prazo."
+        }
+      ],
+      "why": {
+        "rule": "Expressões de intimidade: I'm down (topo), I'm good (não, obrigado), no biggie (sem problema), my bad (foi mal).",
+        "example": {
+          "target": "Pizza? I'm down.",
+          "native": "Pizza? Topo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a atitude mais sensata com gíria nova?",
+      "answer": "Entender primeiro e usar com parcimônia",
+      "wrong": [
+        {
+          "text": "Usar todas para soar nativo",
+          "note": "Gíria forçada soa como imitação."
+        },
+        {
+          "text": "Ignorar todas",
+          "note": "Sem entender, perde-se a conversa."
+        }
+      ],
+      "why": {
+        "rule": "Gíria envelhece depressa. Entenda a nova, use a estável, e não force o que soa como imitação.",
+        "example": {
+          "target": "That word is so last year.",
+          "native": "Essa palavra já era."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "You should of told me.",
+      "native": "Você devia ter me contado.",
+      "accepted": [
+        "You should have told me",
+        "You should've told me"
+      ],
+      "traps": [
+        {
+          "match": "You should have tell me",
+          "note": "Depois de have, o particípio: told."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "Do you wanna come?",
+          "native": "Quer vir?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "For your informations, we're closed.",
+      "native": "Para sua informação, estamos fechados.",
+      "accepted": [
+        "For your information, {we're|we are} closed"
+      ],
+      "traps": [
+        {
+          "match": "For you information, we're closed",
+          "note": "O possessivo é your."
+        }
+      ],
+      "why": {
+        "rule": "Na internet: lol, idk, tbh, ngl, fyi, imo. Ótimas entre amigos, ruins num e-mail ao chefe.",
+        "example": {
+          "target": "Fyi, the shop is closed.",
+          "native": "Para sua informação, a loja fechou."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Can I crash in your couch?",
+      "native": "Posso dormir no seu sofá?",
+      "accepted": [
+        "Can I {crash|sleep} on your {couch|sofa}"
+      ],
+      "traps": [
+        {
+          "match": "Can I crash at your couch",
+          "note": "Em cima de um móvel: on."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "Let's just chill.",
+          "native": "Vamos só relaxar."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Peço desculpas por qualquer confusão.",
+      "tokens": [
+        "I",
+        "apologise",
+        "for",
+        "any",
+        "confusion",
+        "my",
+        "bad",
+        "of"
+      ],
+      "accepted": [
+        "I apologise for any confusion."
+      ],
+      "traps": [
+        {
+          "match": "I apologise of any confusion",
+          "note": "Apologise for algo."
+        }
+      ],
+      "why": {
+        "rule": "O que diverte no grupo pode ofender numa entrevista. Antes de usar gíria, pense em quem ouve e no que está em jogo.",
+        "example": {
+          "target": "Sorry, can't make it!",
+          "native": "Foi mal, não vou dar conta!"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ninguém mais diz isso.",
+      "tokens": [
+        "Nobody",
+        "says",
+        "that",
+        "anymore",
+        "no",
+        "one-none",
+        "speak"
+      ],
+      "accepted": [
+        "Nobody says that anymore."
+      ],
+      "traps": [
+        {
+          "match": "Nobody speaks that anymore",
+          "note": "Dizer uma palavra é say."
+        }
+      ],
+      "why": {
+        "rule": "Gíria envelhece depressa. Entenda a nova, use a estável, e não force o que soa como imitação.",
+        "example": {
+          "target": "It didn't age well.",
+          "native": "Isso envelheceu mal."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vamos pegar alguma coisa para comer.",
+      "tokens": [
+        "Let's",
+        "grab",
+        "something",
+        "to",
+        "eat",
+        "catch",
+        "for",
+        "eating"
+      ],
+      "accepted": [
+        "Let's grab something to eat."
+      ],
+      "traps": [
+        {
+          "match": "Let's grab something for eat",
+          "note": "Para comer é to eat."
+        }
+      ],
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "Can I crash here?",
+          "native": "Posso dormir aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "(forma completa) Deixa eu te mostrar.",
+      "accepted": [
+        "Let me show you"
+      ],
+      "traps": [
+        {
+          "match": "Lemme show you",
+          "note": "A tarefa pede a forma completa."
+        }
+      ],
+      "why": {
+        "rule": "Na fala rápida, going to vira gonna, want to vira wanna, got to vira gotta, kind of vira kinda. São formas de fala, não de texto formal.",
+        "example": {
+          "target": "It's kinda weird.",
+          "native": "É meio estranho."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pode contar comigo. (aceitando um convite, use count)",
+      "accepted": [
+        "Count me in"
+      ],
+      "traps": [
+        {
+          "match": "Count with me",
+          "note": "A expressão é count me in."
+        }
+      ],
+      "why": {
+        "rule": "Expressões de intimidade: I'm down (topo), I'm good (não, obrigado), no biggie (sem problema), my bad (foi mal).",
+        "example": {
+          "target": "More cake? I'm good.",
+          "native": "Mais bolo? Não, obrigado."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "(formal) Um momento, por favor.",
+      "accepted": [
+        "One moment, please",
+        "Just a moment, please",
+        "{Could|Would} you bear with me {for |}a moment, please"
+      ],
+      "traps": [
+        {
+          "match": "Hang on, please",
+          "note": "Hang on é informal."
+        }
+      ],
+      "why": {
+        "rule": "O que diverte no grupo pode ofender numa entrevista. Antes de usar gíria, pense em quem ouve e no que está em jogo.",
+        "example": {
+          "target": "I'm afraid I can't make it.",
+          "native": "Infelizmente não vou poder ir."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Nobody says that anymore, Grandpa.",
+      "native": "Ninguém mais fala assim, vô.",
+      "why": {
+        "rule": "Gíria envelhece depressa. Entenda a nova, use a estável, e não force o que soa como imitação.",
+        "example": {
+          "target": "That word is so last year.",
+          "native": "Essa palavra já era."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Let's grab a bite and just chill.",
+      "native": "Vamos comer alguma coisa e só relaxar.",
+      "why": {
+        "rule": "Gíria de sempre: chill (relaxar, tranquilo), crash (dormir na casa de alguém), bail (furar), a bargain vira a steal.",
+        "example": {
+          "target": "He bailed on us.",
+          "native": "Ele furou com a gente."
+        }
+      }
+    }
+  ]
+}

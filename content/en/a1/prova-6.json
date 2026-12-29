@@ -1,0 +1,834 @@
+{
+  "id": "en-a1-p6",
+  "lang": "en",
+  "level": "a1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "en-a1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regras da piscina",
+      "text": "Children can swim from 9 to 5. You can't run or eat near the water. You can bring your own chair.",
+      "question": "O que é permitido?",
+      "answer": "Levar uma cadeira",
+      "wrong": [
+        {
+          "text": "Comer perto da água",
+          "note": "You can't eat near the water."
+        },
+        {
+          "text": "Correr",
+          "note": "You can't run: não pode correr."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "He can't come today.",
+          "native": "Ele não pode vir hoje."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem de trabalho",
+      "text": "I'm on the train, so I can't call you. Tom is finishing the report, and Ann is talking to the client.",
+      "question": "Quem está falando com o cliente?",
+      "answer": "Ann",
+      "wrong": [
+        {
+          "text": "Tom",
+          "note": "Tom está terminando o relatório."
+        },
+        {
+          "text": "Quem escreve",
+          "note": "Quem escreve está no trem e não pode ligar."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "She's sleeping.",
+          "native": "Ela está dormindo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta da vitrine",
+      "text": "All jackets: 50% off. Shoes from $20. Dresses not on sale. Open until 9 tonight.",
+      "question": "O que não está em promoção?",
+      "answer": "Vestidos",
+      "wrong": [
+        {
+          "text": "Jaquetas",
+          "note": "Jaquetas estão com 50% de desconto."
+        },
+        {
+          "text": "Sapatos",
+          "note": "Sapatos começam em 20 dólares."
+        }
+      ],
+      "why": {
+        "rule": "Try on é “experimentar” roupa, e size é “tamanho”. Use it para uma peça e them para plurais.",
+        "example": {
+          "target": "I'll take them.",
+          "native": "Vou levar."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartão-postal",
+      "text": "Dear Lu, Dublin is beautiful, but it's raining every day. I'm wearing two jackets in July! Love, Teo.",
+      "question": "Como está o tempo em Dublin?",
+      "answer": "Frio e chuvoso",
+      "wrong": [
+        {
+          "text": "Quente e seco",
+          "note": "Ele usa duas jaquetas e chove todo dia."
+        },
+        {
+          "text": "Nevando",
+          "note": "Neve (snow) não aparece no texto."
+        }
+      ],
+      "why": {
+        "rule": "O tempo usa it: it's hot, it's raining. O it não se traduz.",
+        "example": {
+          "target": "It's snowing in Canada.",
+          "native": "Está nevando no Canadá."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você toca a campainha, e seu vizinho abre a porta de pijama.",
+      "lines": [
+        {
+          "who": "Você",
+          "text": "Hi! Are you sleeping?"
+        },
+        {
+          "who": "Vizinho",
+          "text": "No, I'm working from home."
+        }
+      ],
+      "answer": "Sorry! I can come back later.",
+      "wrong": [
+        {
+          "text": "Sorry! I can to come back later.",
+          "note": "Depois de can não se usa to."
+        },
+        {
+          "text": "Sorry! I'm come back later.",
+          "note": "Falta can: I can come back later."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, be vem antes da pessoa: are you working? Para negar, ponha not depois de be.",
+        "example": {
+          "target": "I'm not watching TV.",
+          "native": "Eu não estou vendo TV."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você combina de encontrar alguém que não conhece num café.",
+      "lines": [
+        {
+          "who": "Alguém",
+          "text": "What are you wearing?"
+        }
+      ],
+      "answer": "A red shirt and a black hat.",
+      "wrong": [
+        {
+          "text": "A shirt red and a hat black.",
+          "note": "A cor vem antes da peça."
+        },
+        {
+          "text": "I'm having a coffee.",
+          "note": "A pergunta é sobre a sua roupa."
+        }
+      ],
+      "why": {
+        "rule": "Wear é “vestir, usar” roupa. Pants, shorts, shoes e glasses são plurais em inglês.",
+        "example": {
+          "target": "I wear glasses.",
+          "native": "Eu uso óculos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My parents are watching TV.",
+      "accepted": [
+        "{Os |}meus pais estão {vendo|assistindo|assistindo à|olhando} {TV|televisão|a TV|a televisão}"
+      ],
+      "traps": [
+        {
+          "match": "{Os |}meus parentes estão vendo TV",
+          "note": "Parents são os pais. Parentes é relatives."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "We're having lunch.",
+          "native": "Nós estamos almoçando."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "It's very cold outside.",
+      "accepted": [
+        "Está {muito frio|fazendo muito frio} {lá fora|fora|do lado de fora|aqui fora}"
+      ],
+      "traps": [
+        {
+          "match": "Está muito quente lá fora",
+          "note": "Cold é “frio”. Quente é hot."
+        }
+      ],
+      "why": {
+        "rule": "O tempo usa it: it's hot, it's raining. O it não se traduz.",
+        "example": {
+          "target": "Is it cold there?",
+          "native": "Está frio aí?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My sister can speak English and French, but she can't speak Italian.",
+      "question": "Que língua ela não fala?",
+      "answer": "Italiano",
+      "wrong": [
+        {
+          "text": "Francês",
+          "note": "English and French ela fala."
+        },
+        {
+          "text": "Inglês",
+          "note": "English and French ela fala."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "They can speak German.",
+          "native": "Eles sabem falar alemão."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Shh! The baby is sleeping, and Grandma is resting too.",
+      "question": "O que a avó está fazendo?",
+      "answer": "Descansando",
+      "wrong": [
+        {
+          "text": "Cozinhando",
+          "note": "Cozinhar (cook) não aparece. Ela está resting."
+        },
+        {
+          "text": "Dando banho no bebê",
+          "note": "O bebê está dormindo."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "The phone is ringing.",
+          "native": "O telefone está tocando."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "The white shoes are eighty dollars, but the black ones are only eighteen.",
+      "question": "Quanto custam os sapatos pretos?",
+      "answer": "18 dólares",
+      "wrong": [
+        {
+          "text": "80 dólares",
+          "note": "Oitenta (eighty) são os brancos."
+        },
+        {
+          "text": "8 dólares",
+          "note": "Oito é eight. O áudio diz eighteen."
+        }
+      ],
+      "why": {
+        "rule": "Try on é “experimentar” roupa, e size é “tamanho”. Use it para uma peça e them para plurais.",
+        "example": {
+          "target": "Can I try this on?",
+          "native": "Posso experimentar isto?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "What are they talking about?",
+      "native": "Sobre o que eles estão falando?",
+      "accepted": [
+        "What are they talking about?"
+      ],
+      "traps": [
+        {
+          "match": "What are they talk about",
+          "note": "Faltou -ing: talking."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, be vem antes da pessoa: are you working? Para negar, ponha not depois de be.",
+        "example": {
+          "target": "What are you doing?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I can't find my glasses.",
+      "native": "Não consigo achar meus óculos.",
+      "accepted": [
+        "I can't find my glasses."
+      ],
+      "traps": [
+        {
+          "match": "I can find my glasses",
+          "note": "O áudio nega: can't."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "I can drive.",
+          "native": "Eu sei dirigir."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "It's windy, but it's not cold.",
+      "native": "Está ventando, mas não está frio.",
+      "accepted": [
+        "It's windy, but it's not cold."
+      ],
+      "traps": [
+        {
+          "match": "Is windy, but is not cold",
+          "note": "Falta o it: it's windy, it's not cold."
+        }
+      ],
+      "why": {
+        "rule": "O tempo usa it: it's hot, it's raining. O it não se traduz.",
+        "example": {
+          "target": "It's sunny today.",
+          "native": "Hoje está ensolarado."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Listen! Someone ___ singing.",
+      "native": "Ouça! Alguém está cantando.",
+      "options": [
+        "is",
+        "are",
+        "does"
+      ],
+      "accepted": [
+        "is"
+      ],
+      "traps": [
+        {
+          "match": "are",
+          "note": "Someone é uma pessoa: is."
+        },
+        {
+          "match": "does",
+          "note": "Com -ing, use be: is."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "They're waiting outside.",
+          "native": "Eles estão esperando lá fora."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "They can ___ very fast.",
+      "native": "Eles sabem correr muito rápido.",
+      "options": [
+        "run",
+        "running",
+        "to run"
+      ],
+      "accepted": [
+        "run"
+      ],
+      "traps": [
+        {
+          "match": "running",
+          "note": "Depois de can vem a forma simples: run."
+        },
+        {
+          "match": "to run",
+          "note": "Depois de can não se usa to."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "Can you cook?",
+          "native": "Você sabe cozinhar?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "She ___ eating meat today.",
+      "native": "Ela não está comendo carne hoje.",
+      "options": [
+        "isn't",
+        "doesn't",
+        "aren't"
+      ],
+      "accepted": [
+        "isn't"
+      ],
+      "traps": [
+        {
+          "match": "doesn't",
+          "note": "Com -ing, negue o be: isn't."
+        },
+        {
+          "match": "aren't",
+          "note": "Com she, use isn't."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, be vem antes da pessoa: are you working? Para negar, ponha not depois de be.",
+        "example": {
+          "target": "It isn't working.",
+          "native": "Não está funcionando."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I like ___ pants. How much are they?",
+      "native": "Gostei desta calça. Quanto custa?",
+      "options": [
+        "these",
+        "this",
+        "that"
+      ],
+      "accepted": [
+        "these"
+      ],
+      "traps": [
+        {
+          "match": "this",
+          "note": "Pants é plural: these."
+        },
+        {
+          "match": "that",
+          "note": "Pants é plural, e that é singular."
+        }
+      ],
+      "why": {
+        "rule": "Wear é “vestir, usar” roupa. Pants, shorts, shoes e glasses são plurais em inglês.",
+        "example": {
+          "target": "Where are my shoes?",
+          "native": "Onde estão meus sapatos?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual destas frases fala do que acontece agora?",
+      "answer": "He's playing tennis.",
+      "wrong": [
+        {
+          "text": "He plays tennis on Mondays.",
+          "note": "Isso é rotina: on Mondays."
+        },
+        {
+          "text": "He can play tennis.",
+          "note": "Isso é habilidade."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, be vem antes da pessoa: are you working? Para negar, ponha not depois de be.",
+        "example": {
+          "target": "Is she studying?",
+          "native": "Ela está estudando?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está escrito certo?",
+      "answer": "swimming",
+      "wrong": [
+        {
+          "text": "swiming",
+          "note": "Swim dobra o m: swimming."
+        },
+        {
+          "text": "swimeing",
+          "note": "Swim não tem -e. Só dobra o m."
+        }
+      ],
+      "why": {
+        "rule": "Verbo terminado em -e perde o -e: make, making. Muitos verbos curtos dobram a última letra: run, running.",
+        "example": {
+          "target": "She's making coffee.",
+          "native": "Ela está fazendo café."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A roupa ficou grande demais. O que você diz?",
+      "answer": "It's too big.",
+      "wrong": [
+        {
+          "text": "It's two big.",
+          "note": "Two é “dois”. “Demais” é too."
+        },
+        {
+          "text": "It's very expensive.",
+          "note": "Isso é sobre o preço."
+        }
+      ],
+      "why": {
+        "rule": "Try on é “experimentar” roupa, e size é “tamanho”. Use it para uma peça e them para plurais.",
+        "example": {
+          "target": "What size are you?",
+          "native": "Qual é o seu tamanho?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Do you can open the door?",
+      "native": "Você pode abrir a porta?",
+      "accepted": [
+        "Can you open the door?"
+      ],
+      "traps": [
+        {
+          "match": "Can you to open the door",
+          "note": "Depois de can não se usa to."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "He can't come today.",
+          "native": "Ele não pode vir hoje."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "We are wait for you.",
+      "native": "Nós estamos esperando você.",
+      "accepted": [
+        "{We are|We're} waiting for you"
+      ],
+      "traps": [
+        {
+          "match": "We waiting for you",
+          "note": "Waiting está certo, mas agora falta are."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "She's sleeping.",
+          "native": "Ela está dormindo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Raining a lot in Recife.",
+      "native": "Está chovendo muito em Recife.",
+      "accepted": [
+        "{It is|It's} raining a lot in Recife"
+      ],
+      "traps": [
+        {
+          "match": "Is raining a lot in Recife",
+          "note": "Falta o sujeito it."
+        }
+      ],
+      "why": {
+        "rule": "O tempo usa it: it's hot, it's raining. O it não se traduz.",
+        "example": {
+          "target": "It's very windy.",
+          "native": "Está ventando muito."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu avô não sabe usar o computador.",
+      "tokens": [
+        "My",
+        "grandfather",
+        "can't",
+        "use",
+        "the",
+        "computer",
+        "don't",
+        "to",
+        "uses"
+      ],
+      "accepted": [
+        "My grandfather can't use the computer."
+      ],
+      "traps": [
+        {
+          "match": "My grandfather can't uses the computer",
+          "note": "Depois de can't, o verbo não leva -s."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "They can speak German.",
+          "native": "Eles sabem falar alemão."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela está usando um vestido preto.",
+      "tokens": [
+        "She",
+        "is",
+        "wearing",
+        "a",
+        "black",
+        "dress",
+        "using",
+        "wears",
+        "are"
+      ],
+      "accepted": [
+        "She is wearing a black dress."
+      ],
+      "traps": [
+        {
+          "match": "She is using a black dress",
+          "note": "Para roupa, “usar” é wear."
+        }
+      ],
+      "why": {
+        "rule": "Wear é “vestir, usar” roupa. Pants, shorts, shoes e glasses são plurais em inglês.",
+        "example": {
+          "target": "He's wearing a black jacket.",
+          "native": "Ele está usando uma jaqueta preta."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aonde eles estão indo?",
+      "tokens": [
+        "Where",
+        "are",
+        "they",
+        "going",
+        "do",
+        "go",
+        "is"
+      ],
+      "accepted": [
+        "Where are they going?"
+      ],
+      "traps": [
+        {
+          "match": "Where do they going",
+          "note": "Com -ing, a pergunta usa are."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, be vem antes da pessoa: are you working? Para negar, ponha not depois de be.",
+        "example": {
+          "target": "I'm not watching TV.",
+          "native": "Eu não estou vendo TV."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu estou lendo um livro.",
+      "accepted": [
+        "{I am|I'm} reading a book"
+      ],
+      "traps": [
+        {
+          "match": "I read a book",
+          "note": "Assim é rotina ou passado. Agora é I'm reading."
+        },
+        {
+          "match": "I reading a book",
+          "note": "Faltou am."
+        }
+      ],
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "We're having lunch.",
+          "native": "Nós estamos almoçando."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu não posso ir hoje.",
+      "accepted": [
+        "I {can't|can not} {go|come} today",
+        "Today I {can't|can not} {go|come}"
+      ],
+      "traps": [
+        {
+          "match": "I don't can go today",
+          "note": "Can se nega sozinho: can't."
+        }
+      ],
+      "why": {
+        "rule": "Can é “poder” ou “saber fazer”. Ele não muda com a pessoa, e o verbo seguinte vem sem to: she can swim.",
+        "example": {
+          "target": "I can drive.",
+          "native": "Eu sei dirigir."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Posso experimentar estes sapatos?",
+      "accepted": [
+        "{Can|Could|May} I try {these shoes on|on these shoes}"
+      ],
+      "traps": [
+        {
+          "match": "{Can|Could|May} I try on this shoes",
+          "note": "Shoes é plural: these."
+        }
+      ],
+      "why": {
+        "rule": "Try on é “experimentar” roupa, e size é “tamanho”. Use it para uma peça e them para plurais.",
+        "example": {
+          "target": "It's too big.",
+          "native": "Está grande demais."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My brother is washing the car.",
+      "native": "Meu irmão está lavando o carro.",
+      "why": {
+        "rule": "O que acontece agora usa be + verbo com -ing: I'm working.",
+        "example": {
+          "target": "The phone is ringing.",
+          "native": "O telefone está tocando."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "It's raining, but it isn't cold.",
+      "native": "Está chovendo, mas não está frio.",
+      "why": {
+        "rule": "O tempo usa it: it's hot, it's raining. O it não se traduz.",
+        "example": {
+          "target": "It's snowing in Canada.",
+          "native": "Está nevando no Canadá."
+        }
+      }
+    }
+  ]
+}

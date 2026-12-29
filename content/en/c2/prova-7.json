@@ -1,0 +1,835 @@
+{
+  "id": "en-c2-p7",
+  "lang": "en",
+  "level": "c2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "en-c2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regra de uma biblioteca",
+      "text": "“Readers may borrow six books. Staff may, in their discretion, allow a seventh. No reader shall be allowed an eighth, the undersigned included, who has tried.”",
+      "question": "O que acontece com o sétimo livro?",
+      "answer": "Depende da decisão da equipe",
+      "wrong": [
+        {
+          "text": "É um direito do leitor",
+          "note": "May, at their discretion: permissão."
+        },
+        {
+          "text": "É proibido sempre",
+          "note": "O proibido é o oitavo."
+        }
+      ],
+      "why": {
+        "rule": "Em contratos, shall indica obrigação, may indica permissão e shall not, proibição. Na fala comum, use must, may e must not.",
+        "example": {
+          "target": "The owner may inspect the flat.",
+          "native": "O proprietário poderá vistoriar o apartamento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Garantia de um guarda-chuva",
+      "text": "“Guaranteed for life, subject to normal use. Wind is not normal use. Neither is rain heavier than the umbrella had reasonably expected.”",
+      "question": "Quanto vale a garantia?",
+      "answer": "Muito pouco, por causa das exceções",
+      "wrong": [
+        {
+          "text": "Cobre qualquer dano",
+          "note": "Vento e chuva forte ficam fora."
+        },
+        {
+          "text": "Só vale na chuva",
+          "note": "Nem toda chuva é coberta."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de condição e exceção: provided that, subject to, notwithstanding, unless otherwise agreed.",
+        "example": {
+          "target": "Unless otherwise agreed in writing.",
+          "native": "Salvo acordo diverso por escrito."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota de um jornal",
+      "text": "Our headline yesterday said cheese prevents loneliness. The study said that people who eat cheese with others report less loneliness. We regret the error, and suspect that the others were doing most of the work.",
+      "question": "O que provavelmente explica o resultado?",
+      "answer": "A companhia",
+      "wrong": [
+        {
+          "text": "O queijo",
+          "note": "A nota sugere que o efeito vem das outras pessoas."
+        },
+        {
+          "text": "O jornal inventou o estudo",
+          "note": "O estudo existe; a manchete exagerou."
+        }
+      ],
+      "why": {
+        "rule": "Na ciência, significant é estatístico, theory é explicação testada e may indica hipótese. Não transforme associação em causa.",
+        "example": {
+          "target": "The effect was not significant.",
+          "native": "O efeito não foi significativo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta de um padeiro",
+      "text": "Flour is up a third since spring. I have raised my loaf by a tenth and lowered my expectations by the rest.",
+      "question": "Quem está pagando a maior parte do aumento?",
+      "answer": "O próprio padeiro",
+      "wrong": [
+        {
+          "text": "Os clientes",
+          "note": "Subiu o pão só um décimo, bem menos que a farinha."
+        },
+        {
+          "text": "O fornecedor de farinha",
+          "note": "Ele é quem cobra mais."
+        }
+      ],
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Prices rose by five percent.",
+          "native": "Os preços subiram cinco por cento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo pergunta se pode sair do contrato antes.",
+      "lines": [
+        {
+          "who": "Friend",
+          "text": "Can I just leave?"
+        }
+      ],
+      "answer": "Check for a break clause before you do anything.",
+      "wrong": [
+        {
+          "text": "Check for a break clause before you will do anything.",
+          "note": "Depois de before, presente."
+        },
+        {
+          "text": "Check for a broke clause before you do anything.",
+          "note": "A expressão é break clause."
+        }
+      ],
+      "followUp": {
+        "who": "Friend",
+        "text": "A what clause?"
+      },
+      "why": {
+        "rule": "Termos com sentido próprio: party (parte), breach (descumprimento), liable (responsável), terminate (rescindir), consideration (contraprestação).",
+        "example": {
+          "target": "Either party may terminate.",
+          "native": "Qualquer das partes poderá rescindir."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A loja promete “até 50% de desconto” e sua sogra quer tudo pela metade.",
+      "lines": [
+        {
+          "who": "Shopper",
+          "text": "Everything's half price!"
+        }
+      ],
+      "answer": "It says “up to”, so some things may be barely reduced.",
+      "wrong": [
+        {
+          "text": "It says “up to”, so some things may to be barely reduced.",
+          "note": "May vem sem to."
+        },
+        {
+          "text": "It says “up to”, so all things are half.",
+          "note": "Up to é o máximo."
+        }
+      ],
+      "followUp": {
+        "who": "Shopper",
+        "text": "Such a suspicious boy."
+      },
+      "why": {
+        "rule": "Precisão: each, either e neither falam de um por um; up to inclui o limite máximo, não o garante; within indica prazo.",
+        "example": {
+          "target": "Up to half may be refunded.",
+          "native": "Até metade pode ser reembolsada."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Smoking shall not be permitted.",
+      "accepted": [
+        "{Não será permitido|É proibido|Fica proibido|Não se permitirá} fumar"
+      ],
+      "traps": [
+        {
+          "match": "Fumantes não serão admitidos a fumar pouco",
+          "note": "A frase proíbe o ato de fumar."
+        }
+      ],
+      "why": {
+        "rule": "Em contratos, shall indica obrigação, may indica permissão e shall not, proibição. Na fala comum, use must, may e must not.",
+        "example": {
+          "target": "The buyer shall not resell it.",
+          "native": "O comprador não poderá revendê-lo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Each party shall bear its own costs.",
+      "accepted": [
+        "Cada {parte|uma das partes} {arcará com|pagará} {suas próprias|as próprias|suas} {custas|despesas}"
+      ],
+      "traps": [
+        {
+          "match": "Cada festa terá um urso com custos",
+          "note": "Party é “parte” e bear, “arcar com”."
+        }
+      ],
+      "why": {
+        "rule": "Precisão: each, either e neither falam de um por um; up to inclui o limite máximo, não o garante; within indica prazo.",
+        "example": {
+          "target": "Neither party is liable.",
+          "native": "Nenhuma das partes é responsável."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“Guests may use the pool.” The pool was drained in October. We may, apparently, stand in it.",
+      "question": "Os hóspedes podem nadar?",
+      "answer": "Não, a piscina está vazia",
+      "wrong": [
+        {
+          "text": "Sim, o regulamento garante",
+          "note": "A permissão não enche a piscina."
+        },
+        {
+          "text": "Só em outubro",
+          "note": "Em outubro ela foi esvaziada."
+        }
+      ],
+      "why": {
+        "rule": "Em contratos, shall indica obrigação, may indica permissão e shall not, proibição. Na fala comum, use must, may e must not.",
+        "example": {
+          "target": "The tenant shall pay monthly.",
+          "native": "O inquilino deverá pagar mensalmente."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“Studies show,” said my uncle. I asked which ones. He said the ones that show it.",
+      "question": "Qual é o problema?",
+      "answer": "Não há fonte",
+      "wrong": [
+        {
+          "text": "Há estudos demais",
+          "note": "Ele não consegue citar um."
+        },
+        {
+          "text": "Os estudos discordam",
+          "note": "Nem se sabe quais são."
+        }
+      ],
+      "why": {
+        "rule": "Na ciência, significant é estatístico, theory é explicação testada e may indica hipótese. Não transforme associação em causa.",
+        "example": {
+          "target": "The results are consistent with the model.",
+          "native": "Os resultados são compatíveis com o modelo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Good news: our debts are now growing at a slower pace than our salaries are shrinking.",
+      "question": "A situação é boa?",
+      "answer": "Não: as dívidas crescem e os salários encolhem",
+      "wrong": [
+        {
+          "text": "Sim: as dívidas sumiram",
+          "note": "Ainda crescem."
+        },
+        {
+          "text": "Sim: os salários subiram",
+          "note": "Shrinking é encolhendo."
+        }
+      ],
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Unemployment fell to six percent.",
+          "native": "O desemprego caiu para seis por cento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Subject to contract, the price is agreed.",
+      "native": "Sujeito à assinatura do contrato, o preço está acordado.",
+      "accepted": [
+        "Subject to contract, the price is agreed."
+      ],
+      "traps": [
+        {
+          "match": "Subject to contact, the price is agreed",
+          "note": "Contract é “contrato”. Contact é “contato”."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de condição e exceção: provided that, subject to, notwithstanding, unless otherwise agreed.",
+        "example": {
+          "target": "Notwithstanding the above.",
+          "native": "Não obstante o disposto acima."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The court awarded damages of one dollar.",
+      "native": "O tribunal concedeu indenização de um dólar.",
+      "accepted": [
+        "The court awarded damages of one dollar."
+      ],
+      "traps": [
+        {
+          "match": "The cord awarded damages of one dollar",
+          "note": "Court é “tribunal”. Cord é “corda”."
+        }
+      ],
+      "why": {
+        "rule": "Termos com sentido próprio: party (parte), breach (descumprimento), liable (responsável), terminate (rescindir), consideration (contraprestação).",
+        "example": {
+          "target": "He is liable for damages.",
+          "native": "Ele responde pelos danos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Attached hereto is the revised schedule.",
+      "native": "Segue anexo o cronograma revisado.",
+      "accepted": [
+        "Attached hereto is the revised schedule."
+      ],
+      "traps": [
+        {
+          "match": "Attacked hereto is the revised schedule",
+          "note": "Attached é “anexado”. Attacked é “atacado”."
+        }
+      ],
+      "why": {
+        "rule": "Hereby, herein, thereof e thereto apontam para o próprio documento ou algo já citado. Em linguagem clara, troque-os.",
+        "example": {
+          "target": "The house and the contents thereof.",
+          "native": "A casa e o seu conteúdo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Guests ___ bring their own towels if they wish, but are not obliged to.",
+      "native": "Os hóspedes podem trazer as próprias toalhas, mas não são obrigados.",
+      "options": [
+        "may",
+        "shall",
+        "must"
+      ],
+      "accepted": [
+        "may"
+      ],
+      "traps": [
+        {
+          "match": "shall",
+          "note": "Shall criaria um dever."
+        },
+        {
+          "match": "must",
+          "note": "Must obriga, e a frase diz que não há obrigação."
+        }
+      ],
+      "why": {
+        "rule": "Em contratos, shall indica obrigação, may indica permissão e shall not, proibição. Na fala comum, use must, may e must not.",
+        "example": {
+          "target": "The owner may inspect the flat.",
+          "native": "O proprietário poderá vistoriar o apartamento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We will refund you unless the item ___ been used.",
+      "native": "Reembolsaremos, a menos que o item tenha sido usado.",
+      "options": [
+        "has",
+        "will have",
+        "have"
+      ],
+      "accepted": [
+        "has"
+      ],
+      "traps": [
+        {
+          "match": "will have",
+          "note": "Depois de unless, não se usa will."
+        },
+        {
+          "match": "have",
+          "note": "The item é singular: has."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de condição e exceção: provided that, subject to, notwithstanding, unless otherwise agreed.",
+        "example": {
+          "target": "Subject to approval.",
+          "native": "Sujeito a aprovação."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The evidence does not allow us to ___ out chance.",
+      "native": "As provas não nos permitem descartar o acaso.",
+      "options": [
+        "rule",
+        "put",
+        "take"
+      ],
+      "accepted": [
+        "rule"
+      ],
+      "traps": [
+        {
+          "match": "put",
+          "note": "Put out é “apagar”."
+        },
+        {
+          "match": "take",
+          "note": "“Descartar uma hipótese” é rule out."
+        }
+      ],
+      "why": {
+        "rule": "Na ciência, significant é estatístico, theory é explicação testada e may indica hipótese. Não transforme associação em causa.",
+        "example": {
+          "target": "Further research is needed.",
+          "native": "São necessárias mais pesquisas."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "There has been a sharp fall ___ demand.",
+      "native": "Houve uma queda acentuada na demanda.",
+      "options": [
+        "in",
+        "of",
+        "by"
+      ],
+      "accepted": [
+        "in"
+      ],
+      "traps": [
+        {
+          "match": "of",
+          "note": "Of indicaria o tamanho: a fall of 5%."
+        },
+        {
+          "match": "by",
+          "note": "By vem com o verbo: fell by."
+        }
+      ],
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Inflation has slowed.",
+          "native": "A inflação desacelerou."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Hereinafter the Company” significa:",
+      "answer": "daqui em diante chamada de a Empresa",
+      "wrong": [
+        {
+          "text": "a empresa anterior",
+          "note": "Hereinafter aponta para a frente."
+        },
+        {
+          "text": "a empresa daqui do lado",
+          "note": "Não é lugar físico."
+        }
+      ],
+      "why": {
+        "rule": "Hereby, herein, thereof e thereto apontam para o próprio documento ou algo já citado. Em linguagem clara, troque-os.",
+        "example": {
+          "target": "We hereby confirm the order.",
+          "native": "Confirmamos, por este ato, o pedido."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual palavra significa “rescindir”?",
+      "answer": "terminate",
+      "wrong": [
+        {
+          "text": "determinate",
+          "note": "Determinate é um adjetivo raro, “definido”."
+        },
+        {
+          "text": "exterminate",
+          "note": "Exterminate é “exterminar”."
+        }
+      ],
+      "why": {
+        "rule": "Termos com sentido próprio: party (parte), breach (descumprimento), liable (responsável), terminate (rescindir), consideration (contraprestação).",
+        "example": {
+          "target": "That is a breach of contract.",
+          "native": "Isso é quebra de contrato."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Within ten days” permite pagar:",
+      "answer": "no terceiro dia",
+      "wrong": [
+        {
+          "text": "só no décimo dia",
+          "note": "Within inclui qualquer dia até lá."
+        },
+        {
+          "text": "no décimo primeiro",
+          "note": "Já passou do prazo."
+        }
+      ],
+      "why": {
+        "rule": "Precisão: each, either e neither falam de um por um; up to inclui o limite máximo, não o garante; within indica prazo.",
+        "example": {
+          "target": "Pay within thirty days.",
+          "native": "Pague em até trinta dias."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Visitors may not to feed the animals.",
+      "native": "Os visitantes não podem alimentar os animais.",
+      "accepted": [
+        "Visitors {may not|must not|shall not|cannot} feed the animals"
+      ],
+      "traps": [
+        {
+          "match": "Visitors may not feeding the animals",
+          "note": "Depois de modal, a forma base."
+        }
+      ],
+      "why": {
+        "rule": "Em contratos, shall indica obrigação, may indica permissão e shall not, proibição. Na fala comum, use must, may e must not.",
+        "example": {
+          "target": "The buyer shall not resell it.",
+          "native": "O comprador não poderá revendê-lo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The researches prove that it causes maybe.",
+      "native": "A pesquisa sugere que talvez cause.",
+      "accepted": [
+        "The research suggests that it {may|might} cause {it|this}"
+      ],
+      "traps": [
+        {
+          "match": "The research suggest that it may cause it",
+          "note": "Research é incontável e singular: suggests."
+        }
+      ],
+      "why": {
+        "rule": "Na ciência, significant é estatístico, theory é explicação testada e may indica hipótese. Não transforme associação em causa.",
+        "example": {
+          "target": "The effect was not significant.",
+          "native": "O efeito não foi significativo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The unemployment raised to 9%.",
+      "native": "O desemprego subiu para 9%.",
+      "accepted": [
+        "Unemployment {rose|increased|went up} to {9%|nine percent|9 percent}"
+      ],
+      "traps": [
+        {
+          "match": "Unemployment rised to 9%",
+          "note": "O passado de rise é rose."
+        }
+      ],
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Prices rose by five percent.",
+          "native": "Os preços subiram cinco por cento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Desde que você avise, não há taxa.",
+      "tokens": [
+        "Provided",
+        "that",
+        "you",
+        "tell",
+        "us",
+        "there",
+        "is",
+        "no",
+        "fee",
+        "unless",
+        "since-that",
+        "of"
+      ],
+      "accepted": [
+        "Provided that you tell us, there is no fee."
+      ],
+      "traps": [
+        {
+          "match": "Provided of you tell us, there is no fee",
+          "note": "A fórmula é provided that."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de condição e exceção: provided that, subject to, notwithstanding, unless otherwise agreed.",
+        "example": {
+          "target": "Unless otherwise agreed in writing.",
+          "native": "Salvo acordo diverso por escrito."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "O efeito não foi significativo.",
+      "tokens": [
+        "The",
+        "effect",
+        "was",
+        "not",
+        "significant",
+        "signify",
+        "meaning-of",
+        "no"
+      ],
+      "accepted": [
+        "The effect was not significant."
+      ],
+      "traps": [
+        {
+          "match": "The effect was no significant",
+          "note": "Com adjetivo, not."
+        }
+      ],
+      "why": {
+        "rule": "Na ciência, significant é estatístico, theory é explicação testada e may indica hipótese. Não transforme associação em causa.",
+        "example": {
+          "target": "The results are consistent with the model.",
+          "native": "Os resultados são compatíveis com o modelo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pague em até trinta dias.",
+      "tokens": [
+        "Pay",
+        "within",
+        "thirty",
+        "days",
+        "until",
+        "in-up",
+        "thirtieth"
+      ],
+      "accepted": [
+        "Pay within thirty days."
+      ],
+      "traps": [
+        {
+          "match": "Pay until thirty days",
+          "note": "Prazo máximo é within."
+        }
+      ],
+      "why": {
+        "rule": "Precisão: each, either e neither falam de um por um; up to inclui o limite máximo, não o garante; within indica prazo.",
+        "example": {
+          "target": "Up to half may be refunded.",
+          "native": "Até metade pode ser reembolsada."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O proprietário não se responsabiliza por perdas.",
+      "accepted": [
+        "The {owner|landlord} is not liable for {any |}{losses|loss}"
+      ],
+      "traps": [
+        {
+          "match": "The owner is not liable of losses",
+          "note": "Liable for."
+        }
+      ],
+      "why": {
+        "rule": "Termos com sentido próprio: party (parte), breach (descumprimento), liable (responsável), terminate (rescindir), consideration (contraprestação).",
+        "example": {
+          "target": "Either party may terminate.",
+          "native": "Qualquer das partes poderá rescindir."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Os preços pararam de subir.",
+      "accepted": [
+        "Prices {have stopped|stopped} {rising|going up}"
+      ],
+      "traps": [
+        {
+          "match": "Prices stopped to rise",
+          "note": "Stop to é parar para fazer. “Parar de” é stop + -ing."
+        }
+      ],
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Unemployment fell to six percent.",
+          "native": "O desemprego caiu para seis por cento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você deve nos avisar por escrito.",
+      "accepted": [
+        "You {must|have to|need to} {tell|inform|notify|let} us {know |}in writing"
+      ],
+      "traps": [
+        {
+          "match": "You must to tell us by write",
+          "note": "Must sem to, e “por escrito” é in writing."
+        }
+      ],
+      "why": {
+        "rule": "Linguagem clara não é vaga: frases curtas, sujeito explícito, you e we, um dever por frase.",
+        "example": {
+          "target": "You must tell us within a week.",
+          "native": "Você deve nos avisar em uma semana."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Inflation has slowed, but prices are still rising.",
+      "native": "A inflação desacelerou, mas os preços continuam subindo.",
+      "why": {
+        "rule": "Em economia, distinga nível e variação: inflation fell não quer dizer que os preços caíram. Use rose by para a diferença e rose to para o total.",
+        "example": {
+          "target": "Prices rose by five percent.",
+          "native": "Os preços subiram cinco por cento."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Notwithstanding the above, you may cancel.",
+      "native": "Não obstante o acima, você pode cancelar.",
+      "why": {
+        "rule": "Fórmulas de condição e exceção: provided that, subject to, notwithstanding, unless otherwise agreed.",
+        "example": {
+          "target": "Subject to approval.",
+          "native": "Sujeito a aprovação."
+        }
+      }
+    }
+  ]
+}

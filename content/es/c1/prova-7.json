@@ -1,0 +1,829 @@
+{
+  "id": "es-c1-p7",
+  "lang": "es",
+  "level": "c1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-c1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Grafiti",
+      "text": "Si leés esto, ya sabés leer. Ahora andá y devolvé los libros que pediste.",
+      "question": "O que o texto manda fazer?",
+      "answer": "Devolver livros emprestados",
+      "wrong": [
+        {
+          "text": "Aprender a ler",
+          "note": "Já sabe."
+        },
+        {
+          "text": "Comprar livros",
+          "note": "Devolver."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vení mañana.",
+          "native": "Venha amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso escolar de Lima",
+      "text": "Estimados padres: los uniformes que sus hijos perdieron están en la dirección. Vengan por ellos; ya no caben más.",
+      "question": "O que os pais devem fazer?",
+      "answer": "Buscar os uniformes",
+      "wrong": [
+        {
+          "text": "Comprar uniformes novos",
+          "note": "Os perdidos estão lá."
+        },
+        {
+          "text": "Levar uniformes para doar",
+          "note": "Não se pede."
+        }
+      ],
+      "why": {
+        "rule": "Na América e nas Canárias, ustedes serve para o plural informal e formal; vosotros é da Espanha.",
+        "example": {
+          "target": "Chicos, ¿vosotros venís?",
+          "native": "Gente, vocês vêm?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Titular doble",
+      "text": "Un diario de Madrid escribe «El museo ha abierto hoy»; uno de Bogotá, «El museo abrió hoy». El museo, ajeno al debate, cierra a las seis.",
+      "question": "Os dois títulos informam:",
+      "answer": "o mesmo fato",
+      "wrong": [
+        {
+          "text": "aberturas em dias diferentes",
+          "note": "Os dois dizem hoy."
+        },
+        {
+          "text": "que o museu fechou de vez",
+          "note": "Fecha às seis."
+        }
+      ],
+      "why": {
+        "rule": "Na Espanha, hoy he comido; em boa parte da América e no noroeste espanhol, hoy comí.",
+        "example": {
+          "target": "Hoy me levanté tarde.",
+          "native": "Hoje acordei tarde."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Esta maleta viajó con un móvil, un celular y un teléfono. Era el mismo aparato, según quién preguntara.",
+      "question": "Quantos aparelhos havia?",
+      "answer": "Um",
+      "wrong": [
+        {
+          "text": "Três",
+          "note": "É o mesmo."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Havia um."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Alquilo un departamento.",
+          "native": "Alugo um apartamento."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pedindo informação em Montevidéu.",
+      "lines": [
+        {
+          "who": "Turista",
+          "text": "¿Sabe dónde está la rambla?"
+        }
+      ],
+      "answer": "Seguí derecho y la vas a ver.",
+      "wrong": [
+        {
+          "text": "Seguid derecho y la veréis.",
+          "note": "Fala com uma pessoa, no voseo."
+        },
+        {
+          "text": "Sigue derecho vos ver la.",
+          "note": "Seguí."
+        }
+      ],
+      "followUp": {
+        "who": "Turista",
+        "text": "¿Está lejos?"
+      },
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vos tenés razón.",
+          "native": "Você tem razão."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na recepção em Santiago.",
+      "lines": [
+        {
+          "who": "Huésped",
+          "text": "¿Tienen cómo cargar el celular?"
+        }
+      ],
+      "answer": "Sí, hay un enchufe junto a la ventana.",
+      "wrong": [
+        {
+          "text": "Sí, hay enchufe móvil cargar tú de.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Sí, cargamos el celular en el camión.",
+          "note": "Não responde."
+        }
+      ],
+      "followUp": {
+        "who": "Huésped",
+        "text": "¿Y el adaptador?"
+      },
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Se me olvidó el celular.",
+          "native": "Esqueci o celular."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¡Qué padre que hayas venido!",
+      "accepted": [
+        "Que {legal|bom|massa|ótimo|maravilha} que {você |tu |}{tenha vindo|veio|vieste|tenhas vindo}",
+        "Que bom {te ver|que você está aqui}"
+      ],
+      "traps": [
+        {
+          "match": "Que padre que vieste o pai",
+          "note": "Qué padre é “que legal”."
+        }
+      ],
+      "why": {
+        "rule": "Marcas regionais: ahorita (México), che (Argentina), vale (Espanha), chévere (Caribe).",
+        "example": {
+          "target": "¡Qué chévere!",
+          "native": "Que legal!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Tomá el colectivo de la esquina.",
+      "accepted": [
+        "{Pega|Pegue|Tome|Toma} o ônibus {da|na} esquina"
+      ],
+      "traps": [
+        {
+          "match": "Toma o coletivo da esquina de bebida",
+          "note": "Tomá é “pegue”."
+        }
+      ],
+      "why": {
+        "rule": "Palavras inocentes num país podem ser grosseiras em outro: por isso tomar é mais seguro que coger na América.",
+        "example": {
+          "target": "Agarrá el paraguas.",
+          "native": "Pegue o guarda-chuva (Argentina)."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si vos cocinás, yo lavo. Si cocino yo, pedimos pizza.",
+      "question": "O que acontece quando quem fala cozinha?",
+      "answer": "Acabam pedindo pizza",
+      "wrong": [
+        {
+          "text": "O outro lava",
+          "note": "Isso é quando o outro cozinha."
+        },
+        {
+          "text": "Comem o que foi feito",
+          "note": "Pedem pizza."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "¿Sos de acá?",
+          "native": "Você é daqui?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "En mi casa hay dos computadoras, un ordenador y ninguno prende.",
+      "question": "Qual é o problema?",
+      "answer": "Nenhum aparelho liga",
+      "wrong": [
+        {
+          "text": "Falta um computador",
+          "note": "Há vários."
+        },
+        {
+          "text": "Há um incêndio",
+          "note": "Prender aqui é ligar."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Aparca el coche.",
+          "native": "Estacione o carro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Me dijeron que me parara y yo, que venía caminando, me detuve. Querían que me levantara, pero ya estaba de pie.",
+      "question": "O que houve?",
+      "answer": "Confusão com o sentido de pararse",
+      "wrong": [
+        {
+          "text": "A pessoa caiu",
+          "note": "Estava de pé."
+        },
+        {
+          "text": "Pediram que sentasse",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Palavras inocentes num país podem ser grosseiras em outro: por isso tomar é mais seguro que coger na América.",
+        "example": {
+          "target": "Voy a tomar el autobús.",
+          "native": "Vou pegar o ônibus."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Al tiro le traigo la cuenta.",
+      "native": "Já lhe trago a conta.",
+      "accepted": [
+        "Al tiro le traigo la cuenta."
+      ],
+      "traps": [
+        {
+          "match": "Al tiro le traygo la cuenta",
+          "note": "Traigo."
+        }
+      ],
+      "why": {
+        "rule": "Marcas regionais: ahorita (México), che (Argentina), vale (Espanha), chévere (Caribe).",
+        "example": {
+          "target": "Ahorita lo hago.",
+          "native": "Já faço (ou daqui a pouco)."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No te preocupés, que yo invito.",
+      "native": "Não se preocupe, que eu pago.",
+      "accepted": [
+        "No te preocupés, que yo invito."
+      ],
+      "traps": [
+        {
+          "match": "No te preocupés, que yo imbito",
+          "note": "Invito."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vení mañana.",
+          "native": "Venha amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dejé el auto a media cuadra.",
+      "native": "Deixei o carro a meio quarteirão.",
+      "accepted": [
+        "Dejé el auto a media cuadra."
+      ],
+      "traps": [
+        {
+          "match": "Dejé el auto a media quadra",
+          "note": "Cuadra, com c."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Alquilo un departamento.",
+          "native": "Alugo um apartamento."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vos ___ muy bien que no fui yo. (saber)",
+      "native": "Você sabe muito bem que não fui eu.",
+      "options": [
+        "sabés",
+        "sabe",
+        "sabéis"
+      ],
+      "accepted": [
+        "sabés"
+      ],
+      "traps": [
+        {
+          "match": "sabe",
+          "note": "É a forma de usted ou de él."
+        },
+        {
+          "match": "sabéis",
+          "note": "É de vosotros."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vos tenés razón.",
+          "native": "Você tem razão."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Niños, ___ las manos antes de comer. (lavarse, ustedes)",
+      "native": "Crianças, lavem as mãos antes de comer.",
+      "options": [
+        "lávense",
+        "lavaos",
+        "lávese"
+      ],
+      "accepted": [
+        "lávense"
+      ],
+      "traps": [
+        {
+          "match": "lavaos",
+          "note": "Essa é de vosotros."
+        },
+        {
+          "match": "lávese",
+          "note": "É singular."
+        }
+      ],
+      "why": {
+        "rule": "Na América e nas Canárias, ustedes serve para o plural informal e formal; vosotros é da Espanha.",
+        "example": {
+          "target": "Siéntense, niños.",
+          "native": "Sentem-se, crianças."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En Madrid: «Todavía no ___ el paquete». (llegar)",
+      "native": "Em Madri: “O pacote ainda não chegou”.",
+      "options": [
+        "ha llegado",
+        "llega a",
+        "había llegado"
+      ],
+      "accepted": [
+        "ha llegado"
+      ],
+      "traps": [
+        {
+          "match": "llega a",
+          "note": "É passado até agora."
+        },
+        {
+          "match": "había llegado",
+          "note": "Sem referência passada, ha llegado."
+        }
+      ],
+      "why": {
+        "rule": "Na Espanha, hoy he comido; em boa parte da América e no noroeste espanhol, hoy comí.",
+        "example": {
+          "target": "¿Ya comiste?",
+          "native": "Você já comeu?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En Bogotá piden «un jugo»; en Sevilla, «un ___».",
+      "native": "Em Bogotá pedem “jugo”; em Sevilha, “zumo”.",
+      "options": [
+        "zumo",
+        "sumo",
+        "suco"
+      ],
+      "accepted": [
+        "zumo"
+      ],
+      "traps": [
+        {
+          "match": "sumo",
+          "note": "Com z."
+        },
+        {
+          "match": "suco",
+          "note": "É português."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Se me olvidó el celular.",
+          "native": "Esqueci o celular."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperativo de voseo de “venir” é:",
+      "answer": "vení",
+      "wrong": [
+        {
+          "text": "ven",
+          "note": "É de tú."
+        },
+        {
+          "text": "venid",
+          "note": "É de vosotros."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "¿Sos de acá?",
+          "native": "Você é daqui?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sale”, no México, pode significar:",
+      "answer": "combinado",
+      "wrong": [
+        {
+          "text": "liquidação apenas",
+          "note": "Como resposta, é “fechado”."
+        },
+        {
+          "text": "saia daqui",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Marcas regionais: ahorita (México), che (Argentina), vale (Espanha), chévere (Caribe).",
+        "example": {
+          "target": "Che, ¿qué hacés?",
+          "native": "Ei, o que está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Manejar” em boa parte da América é:",
+      "answer": "dirigir um carro",
+      "wrong": [
+        {
+          "text": "manejar gado apenas",
+          "note": "Também é dirigir."
+        },
+        {
+          "text": "caminhar",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Aparca el coche.",
+          "native": "Estacione o carro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Decídme vos la verdad.",
+      "native": "Diga você a verdade.",
+      "accepted": [
+        "Decime vos la verdad"
+      ],
+      "traps": [
+        {
+          "match": "Dime vos la verdad",
+          "note": "Com vos: decime."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vení mañana.",
+          "native": "Venha amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ustedes sabéis la respuesta.",
+      "native": "Vocês sabem a resposta.",
+      "accepted": [
+        "Ustedes saben la respuesta",
+        "Vosotros sabéis la respuesta"
+      ],
+      "traps": [
+        {
+          "match": "Ustedes sabe la respuesta",
+          "note": "Plural: saben."
+        }
+      ],
+      "why": {
+        "rule": "Na América e nas Canárias, ustedes serve para o plural informal e formal; vosotros é da Espanha.",
+        "example": {
+          "target": "Chicos, ¿ustedes vienen?",
+          "native": "Gente, vocês vêm?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Párese de caminar, por favor, está parado.",
+      "native": "Levante-se, por favor, está sentado.",
+      "accepted": [
+        "Párese, por favor, está sentado"
+      ],
+      "traps": [
+        {
+          "match": "Párese, por favor, está sentiendo",
+          "note": "Sentado."
+        }
+      ],
+      "why": {
+        "rule": "O vocabulário varia: coche/carro/auto; móvil/celular; ordenador/computadora; piso/departamento.",
+        "example": {
+          "target": "Alquilo un departamento.",
+          "native": "Alugo um apartamento."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Olha, eu não sei. (voseo)",
+      "tokens": [
+        "Mirá",
+        "yo",
+        "no",
+        "sé",
+        "mira",
+        "mirad"
+      ],
+      "accepted": [
+        "Mirá yo no sé"
+      ],
+      "traps": [
+        {
+          "match": "Mira yo no sé vos",
+          "note": "Mirá, com acento."
+        }
+      ],
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "Vos tenés razón.",
+          "native": "Você tem razão."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vocês têm razão. (Peru)",
+      "tokens": [
+        "Ustedes",
+        "tienen",
+        "razón",
+        "tenéis",
+        "vos"
+      ],
+      "accepted": [
+        "Ustedes tienen razón"
+      ],
+      "traps": [
+        {
+          "match": "Ustedes tenéis razón",
+          "note": "Ustedes tienen."
+        }
+      ],
+      "why": {
+        "rule": "Na América e nas Canárias, ustedes serve para o plural informal e formal; vosotros é da Espanha.",
+        "example": {
+          "target": "Chicos, ¿vosotros venís?",
+          "native": "Gente, vocês vêm?"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Beleza, te ligo daqui a pouco. (Espanha)",
+      "tokens": [
+        "Vale",
+        "te",
+        "llamo",
+        "en",
+        "un",
+        "rato",
+        "dale",
+        "llamó"
+      ],
+      "accepted": [
+        "Vale te llamo en un rato"
+      ],
+      "traps": [
+        {
+          "match": "Vale te llamó en un rato",
+          "note": "Llamo, presente."
+        }
+      ],
+      "why": {
+        "rule": "Marcas regionais: ahorita (México), che (Argentina), vale (Espanha), chévere (Caribe).",
+        "example": {
+          "target": "¡Qué chévere!",
+          "native": "Que legal!"
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vocês podem entrar. (México)",
+      "accepted": [
+        "{Ustedes |}{pueden pasar|pueden entrar}"
+      ],
+      "traps": [
+        {
+          "match": "Ustedes podéis entrar",
+          "note": "Ustedes pueden."
+        }
+      ],
+      "why": {
+        "rule": "Na América e nas Canárias, ustedes serve para o plural informal e formal; vosotros é da Espanha.",
+        "example": {
+          "target": "Siéntense, niños.",
+          "native": "Sentem-se, crianças."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Já vi esse filme. (Argentina)",
+      "accepted": [
+        "Ya vi {esa|la} película"
+      ],
+      "traps": [
+        {
+          "match": "Ya he visto esa película",
+          "note": "Correto na Espanha; na Argentina o usual é ya vi."
+        }
+      ],
+      "why": {
+        "rule": "Na Espanha, hoy he comido; em boa parte da América e no noroeste espanhol, hoy comí.",
+        "example": {
+          "target": "Hoy me he levantado tarde.",
+          "native": "Hoje acordei tarde."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vou pegar um táxi. (México)",
+      "accepted": [
+        "Voy a tomar un taxi"
+      ],
+      "traps": [
+        {
+          "match": "Voy a coger un taxi",
+          "note": "No México, evite coger: tomar."
+        }
+      ],
+      "why": {
+        "rule": "Palavras inocentes num país podem ser grosseiras em outro: por isso tomar é mais seguro que coger na América.",
+        "example": {
+          "target": "Voy a coger el autobús.",
+          "native": "Vou pegar o ônibus (Espanha)."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Vale, quedamos a las ocho.",
+      "native": "Beleza, fica para as oito.",
+      "why": {
+        "rule": "Marcas regionais: ahorita (México), che (Argentina), vale (Espanha), chévere (Caribe).",
+        "example": {
+          "target": "Ahorita lo hago.",
+          "native": "Já faço (ou daqui a pouco)."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sos lo más, de verdad.",
+      "native": "Você é o máximo, de verdade.",
+      "why": {
+        "rule": "No Rio da Prata usa-se vos no lugar de tú: vos tenés, vos sos, vení.",
+        "example": {
+          "target": "¿Sos de acá?",
+          "native": "Você é daqui?"
+        }
+      }
+    }
+  ]
+}

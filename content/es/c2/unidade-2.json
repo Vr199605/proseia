@@ -1,0 +1,2339 @@
+{
+  "id": "es-c2-u2",
+  "lang": "es",
+  "level": "c2",
+  "number": 2,
+  "title": "A buen entendedor",
+  "objective": "Entender e usar provérbios e expressões cultas",
+  "vocabulary": [
+    {
+      "term": "herrero",
+      "native": "ferreiro",
+      "example": {
+        "target": "El herrero trabaja.",
+        "native": "O ferreiro trabalha."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "cuchillo",
+      "native": "faca",
+      "example": {
+        "target": "Un cuchillo de palo.",
+        "native": "Uma faca de pau."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "grifo",
+      "native": "torneira",
+      "example": {
+        "target": "El grifo gotea.",
+        "native": "A torneira pinga."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "madrugar",
+      "native": "madrugar",
+      "example": {
+        "target": "Madrugo mucho.",
+        "native": "Acordo muito cedo."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "borrón",
+      "native": "borrão",
+      "example": {
+        "target": "Un borrón de tinta.",
+        "native": "Um borrão de tinta."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "cojín",
+      "native": "almofada",
+      "example": {
+        "target": "Bajo el cojín.",
+        "native": "Sob a almofada."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "sepultura",
+      "native": "sepultura",
+      "example": {
+        "target": "Hasta la sepultura.",
+        "native": "Até o túmulo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "factura",
+      "native": "nota fiscal",
+      "example": {
+        "target": "Pide la factura.",
+        "native": "Peça a nota."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "sillón",
+      "native": "poltrona",
+      "example": {
+        "target": "Mi sillón.",
+        "native": "Minha poltrona."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "sombra",
+      "native": "sombra",
+      "example": {
+        "target": "Buena sombra.",
+        "native": "Boa sombra."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "fregar",
+      "native": "lavar louça",
+      "example": {
+        "target": "Hoy friego yo.",
+        "native": "Hoje eu lavo."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "hallar",
+      "native": "achar",
+      "example": {
+        "target": "No hallo salida.",
+        "native": "Não acho saída."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "ahorro",
+      "native": "economia",
+      "example": {
+        "target": "Cierran por ahorro.",
+        "native": "Fecham por economia."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "puente",
+      "native": "ponte",
+      "example": {
+        "target": "Un puente viejo.",
+        "native": "Uma ponte velha."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "furgoneta",
+      "native": "van",
+      "example": {
+        "target": "Alquilan una furgoneta.",
+        "native": "Alugam uma van."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "pleno",
+      "native": "sessão plenária",
+      "example": {
+        "target": "El pleno vota.",
+        "native": "O plenário vota."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "plomo",
+      "native": "chumbo",
+      "example": {
+        "target": "Pesa como el plomo.",
+        "native": "Pesa como chumbo."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "calabaza",
+      "native": "abóbora",
+      "example": {
+        "target": "Crema de calabaza.",
+        "native": "Creme de abóbora."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "clavo",
+      "native": "prego",
+      "example": {
+        "target": "Clava un clavo.",
+        "native": "Prega um prego."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "tesorero",
+      "native": "tesoureiro",
+      "example": {
+        "target": "El tesorero informa.",
+        "native": "O tesoureiro informa."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "refranes",
+      "title": "Refranes",
+      "explanation": [
+        "Sabedoria em forma fixa."
+      ],
+      "table": {
+        "head": [
+          "Refrán",
+          "Idea"
+        ],
+        "rows": [
+          [
+            "a lo hecho pecho",
+            "assumir o feito"
+          ],
+          [
+            "quien mucho abarca poco aprieta",
+            "ambição demais"
+          ],
+          [
+            "a río revuelto ganancia de pescadores",
+            "lucrar na confusão"
+          ],
+          [
+            "dime con quién andas",
+            "influência das companhias"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Ya sabes: más vale prevenir.",
+          "native": "Você sabe: melhor prevenir."
+        },
+        {
+          "target": "Como dicen: al pan pan.",
+          "native": "Como dizem: pão é pão."
+        }
+      ],
+      "watchOut": "Citar provérbio demais soa antiquado."
+    },
+    {
+      "id": "estructura",
+      "title": "Estructura de los refranes",
+      "explanation": [
+        "Ritmo e economia."
+      ],
+      "table": {
+        "head": [
+          "Recurso",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "rima",
+            "perro ladrador poco mordedor"
+          ],
+          [
+            "sem verbo",
+            "año de nieves año de bienes"
+          ],
+          [
+            "paralelismo",
+            "ojos que no ven"
+          ],
+          [
+            "quien sem antecedente",
+            "quien calla otorga"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "A enemigo que huye, puente de plata.",
+          "native": "A inimigo que foge, ponte de prata."
+        },
+        {
+          "target": "Cual el padre, tal el hijo.",
+          "native": "Tal pai, tal filho."
+        }
+      ],
+      "watchOut": "A forma não se altera, salvo por humor."
+    },
+    {
+      "id": "locuciones",
+      "title": "Locuciones cultas",
+      "explanation": [
+        "Próprias de texto formal."
+      ],
+      "table": {
+        "head": [
+          "Locución",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "a la postre",
+            "no fim"
+          ],
+          [
+            "en aras de",
+            "em nome de"
+          ],
+          [
+            "a la sazón",
+            "na época"
+          ],
+          [
+            "motu proprio",
+            "por vontade própria"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Por ende.",
+          "native": "Por conseguinte."
+        },
+        {
+          "target": "No obstante.",
+          "native": "Não obstante."
+        }
+      ],
+      "watchOut": "Motu proprio e grosso modo dispensam preposição."
+    },
+    {
+      "id": "cuerpo",
+      "title": "El cuerpo en la lengua",
+      "explanation": [
+        "Partes do corpo geram muitas expressões."
+      ],
+      "table": {
+        "head": [
+          "Expresión",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "meter la pata",
+            "errar"
+          ],
+          [
+            "echar una mano",
+            "ajudar"
+          ],
+          [
+            "hacer la vista gorda",
+            "tolerar"
+          ],
+          [
+            "costar un riñón",
+            "custar caro"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Se me hace la boca agua.",
+          "native": "Fico com água na boca."
+        },
+        {
+          "target": "Tiene mucha cara.",
+          "native": "É muito cara de pau."
+        }
+      ],
+      "watchOut": "Tener cara é ser descarado."
+    }
+  ],
+  "dialogue": {
+    "title": "La sobremesa",
+    "setting": "Depois do almoço, a avó, dona Pilar, conversa com o neto, Iván.",
+    "lines": [
+      {
+        "who": "Pilar",
+        "text": "Me han dicho que dejas el trabajo.",
+        "native": "Me disseram que você vai largar o emprego."
+      },
+      {
+        "who": "Iván",
+        "text": "Para montar una tienda de cometas.",
+        "native": "Para abrir uma loja de pipas."
+      },
+      {
+        "who": "Pilar",
+        "text": "Más vale pájaro en mano.",
+        "native": "Mais vale um pássaro na mão."
+      },
+      {
+        "who": "Iván",
+        "text": "Quien no arriesga no gana.",
+        "native": "Quem não arrisca não petisca."
+      },
+      {
+        "who": "Pilar",
+        "text": "Zapatero, a tus zapatos.",
+        "native": "Cada macaco no seu galho."
+      },
+      {
+        "who": "Iván",
+        "text": "Soy contable, abuela. Estoy hasta las narices.",
+        "native": "Sou contador, vó. Estou de saco cheio."
+      },
+      {
+        "who": "Pilar",
+        "text": "Eso ya es otra cosa. ¿Has echado cuentas?",
+        "native": "Aí é outra coisa. Fez as contas?"
+      },
+      {
+        "who": "Iván",
+        "text": "Soy contable.",
+        "native": "Sou contador."
+      },
+      {
+        "who": "Pilar",
+        "text": "Pues ve con pies de plomo.",
+        "native": "Então vá com muito cuidado."
+      },
+      {
+        "who": "Iván",
+        "text": "Con cometas no conviene.",
+        "native": "Com pipas não convém."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-c2-u2-l1",
+      "kind": "lesson",
+      "title": "Más vale tarde",
+      "goal": "Completar provérbios",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "A caballo regalado no le mires el ___.",
+          "native": "A cavalo dado não se olham os dentes.",
+          "options": [
+            "diente",
+            "dentado",
+            "diento"
+          ],
+          "accepted": [
+            "diente"
+          ],
+          "traps": [
+            {
+              "match": "dentado",
+              "note": "Pede-se o substantivo."
+            },
+            {
+              "match": "diento",
+              "note": "Não existe."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "A buen entendedor, pocas palabras.",
+              "native": "Para bom entendedor, meia palavra basta."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“En casa del herrero, cuchillo de palo” descreve:",
+          "answer": "a falta do que seria de esperar",
+          "wrong": [
+            {
+              "text": "a pobreza dos ferreiros",
+              "note": "É figurado."
+            },
+            {
+              "text": "a preferência por madeira",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "Más vale tarde que nunca.",
+              "native": "Antes tarde do que nunca."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "a buen entendedor",
+              "b": "para bom entendedor"
+            },
+            {
+              "a": "al mal tiempo, buena cara",
+              "b": "enfrentar o azar com ânimo"
+            },
+            {
+              "a": "a lo hecho, pecho",
+              "b": "o que está feito, está feito"
+            },
+            {
+              "a": "no hay mal que por bien no venga",
+              "b": "há males que vêm para bem"
+            },
+            {
+              "a": "agua que no has de beber",
+              "b": "não se meta no que não é seu"
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "A buen entendedor, pocas palabras.",
+              "native": "Para bom entendedor, meia palavra basta."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Antes tarde do que nunca.",
+          "tokens": [
+            "Más",
+            "vale",
+            "tarde",
+            "que",
+            "nunca",
+            "antes",
+            "de"
+          ],
+          "accepted": [
+            "Más vale tarde que nunca"
+          ],
+          "traps": [
+            {
+              "match": "Antes vale tarde que nunca",
+              "note": "Más vale."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "En casa del herrero, cuchillo de palo.",
+              "native": "Casa de ferreiro, espeto de pau."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi padre, fontanero, tiene tres grifos goteando desde 2019. Él dice que así los oye y sabe que hay agua.",
+          "question": "Que provérbio descreve a situação?",
+          "answer": "En casa del herrero, cuchillo de palo",
+          "wrong": [
+            {
+              "text": "Perro ladrador, poco mordedor",
+              "note": "Fala de ameaças."
+            },
+            {
+              "text": "Quien calla, otorga",
+              "note": "Fala de silêncio."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "Más vale tarde que nunca.",
+              "native": "Antes tarde do que nunca."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Casa de ferreiro, espeto de pau.",
+          "accepted": [
+            "En casa del herrero, cuchillo de palo"
+          ],
+          "traps": [
+            {
+              "match": "En casa de ferreiro espeto de palo",
+              "note": "Herrero e cuchillo."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "A buen entendedor, pocas palabras.",
+              "native": "Para bom entendedor, meia palavra basta."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "No por mucho madrugar amanece más temprano.",
+          "native": "Não é por acordar cedo que amanhece antes.",
+          "accepted": [
+            "No por mucho madrugar amanece más temprano."
+          ],
+          "traps": [
+            {
+              "match": "No por mucho madrugar amanece mas temprano",
+              "note": "Más com acento."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "En casa del herrero, cuchillo de palo.",
+              "native": "Casa de ferreiro, espeto de pau."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Más vale pájaro en la mano que cien volantes.",
+          "native": "Mais vale um pássaro na mão que cem voando.",
+          "accepted": [
+            "Más vale pájaro en mano que ciento volando",
+            "Más vale pájaro en la mano que ciento volando"
+          ],
+          "traps": [
+            {
+              "match": "Más vale pájaro en mano que cientos volantes",
+              "note": "Ciento volando."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "Más vale tarde que nunca.",
+              "native": "Antes tarde do que nunca."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Depois de um erro.",
+          "lines": [
+            {
+              "who": "Socio",
+              "text": "Ya hemos firmado."
+            }
+          ],
+          "answer": "Pues a lo hecho, pecho.",
+          "wrong": [
+            {
+              "text": "A lo hecho, hombro tú.",
+              "note": "Pecho."
+            },
+            {
+              "text": "Al hecho pechos de.",
+              "note": "A lo hecho, pecho."
+            }
+          ],
+          "followUp": {
+            "who": "Socio",
+            "text": "¿Y si leemos ahora?"
+          },
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "A buen entendedor, pocas palabras.",
+              "native": "Para bom entendedor, meia palavra basta."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Sabiduría discutible",
+          "text": "El refranero recomienda madrugar y también advierte de que no por hacerlo amanece antes. Uno se vuelve a la cama con respaldo académico.",
+          "question": "O que o autor aproveita?",
+          "answer": "A contradição entre provérbios para dormir",
+          "wrong": [
+            {
+              "text": "A certeza de que madrugar é bom",
+              "note": "Volta para a cama."
+            },
+            {
+              "text": "A falta de provérbios",
+              "note": "Há dois."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "En casa del herrero, cuchillo de palo.",
+              "native": "Casa de ferreiro, espeto de pau."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Al mal tiempo, buena cara.",
+          "native": "Ao mau tempo, boa cara.",
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "Más vale tarde que nunca.",
+              "native": "Antes tarde do que nunca."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "No hay peor sordo que el que no quiere oír.",
+          "accepted": [
+            "{O pior surdo é aquele que não quer ouvir|Não há pior surdo {do que|que} {o que|aquele que|quem} não quer ouvir|O pior cego é o que não quer ver}"
+          ],
+          "traps": [
+            {
+              "match": "Não há pior soldo que o que não quer ouro",
+              "note": "Sordo é surdo."
+            }
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "A buen entendedor, pocas palabras.",
+              "native": "Para bom entendedor, meia palavra basta."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u2-l2",
+      "kind": "lesson",
+      "title": "Ojos que no ven",
+      "goal": "Ler frases sem artigo",
+      "icon": "face",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Perro ladrador, poco ___.",
+          "native": "Cão que ladra não morde.",
+          "options": [
+            "mordedor",
+            "mordisco",
+            "muerde"
+          ],
+          "accepted": [
+            "mordedor"
+          ],
+          "traps": [
+            {
+              "match": "mordisco",
+              "note": "A rima é ladrador/mordedor."
+            },
+            {
+              "match": "muerde",
+              "note": "Forma fixa: mordedor."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Ojos que no ven, corazón que no siente.",
+              "native": "O que os olhos não veem o coração não sente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Año de nieves, año de bienes” quer dizer:",
+          "answer": "muita neve anuncia boa colheita",
+          "wrong": [
+            {
+              "text": "nevar custa caro",
+              "note": "Bienes são bens."
+            },
+            {
+              "text": "todo ano neva",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Genio y figura.",
+              "native": "Pau que nasce torto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "genio y figura",
+              "b": "quem é assim, assim fica"
+            },
+            {
+              "a": "dicho y hecho",
+              "b": "dito e feito"
+            },
+            {
+              "a": "cara o cruz",
+              "b": "cara ou coroa"
+            },
+            {
+              "a": "borrón y cuenta nueva",
+              "b": "passar uma borracha"
+            },
+            {
+              "a": "mano de santo",
+              "b": "remédio infalível"
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Perro ladrador, poco mordedor.",
+              "native": "Cão que ladra não morde."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Vamos passar uma borracha e começar de novo.",
+          "tokens": [
+            "Borrón",
+            "y",
+            "cuenta",
+            "nueva",
+            "borrador",
+            "cuento"
+          ],
+          "accepted": [
+            "Borrón y cuenta nueva"
+          ],
+          "traps": [
+            {
+              "match": "Borrador y cuenta nueva",
+              "note": "Borrón."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Ojos que no ven, corazón que no siente.",
+              "native": "O que os olhos não veem o coração não sente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Dicho y hecho, anunció. Cuatro años después seguíamos en el dicho.",
+          "question": "O que aconteceu?",
+          "answer": "A promessa não se cumpriu",
+          "wrong": [
+            {
+              "text": "Foi feito na hora",
+              "note": "Quatro anos depois, nada."
+            },
+            {
+              "text": "Ele não prometeu",
+              "note": "Anunciou."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Genio y figura.",
+              "native": "Pau que nasce torto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O que os olhos não veem o coração não sente.",
+          "accepted": [
+            "Ojos que no ven, corazón que no siente"
+          ],
+          "traps": [
+            {
+              "match": "Ojos que no veen corazón que no siente",
+              "note": "Ven."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Perro ladrador, poco mordedor.",
+              "native": "Cão que ladra não morde."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 90 palavras, uma anedota que termine dando razão a um provérbio.",
+          "minWords": 90,
+          "model": "Mi tía presumía de no fiarse de nadie. Cuando un vecino le ofreció gratis un sofá, ella, muy digna, respondió que a caballo regalado sí se le miraba el diente, y la dentadura entera. Lo examinó por arriba y por abajo, pidió la factura y preguntó de dónde venía. El vecino, ofendido, se lo regaló a la del tercero. A las dos semanas supimos que dentro de un cojín había un sobre con dinero. Mi tía sostiene que no hay mal que por bien no venga. Nosotros creemos que quien mucho desconfía se sienta en el suelo.",
+          "checklist": [
+            "Contei uma situação concreta",
+            "Citei um provérbio completo",
+            "Adaptei um provérbio com humor",
+            "O fim confirma a ideia"
+          ],
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "En casa del herrero, cuchillo de palo.",
+              "native": "Casa de ferreiro, espeto de pau."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Perro ladrador, poco de morder.",
+          "native": "Cão que ladra não morde.",
+          "accepted": [
+            "Perro ladrador, poco mordedor"
+          ],
+          "traps": [
+            {
+              "match": "Perro ladrado, poco mordedor",
+              "note": "Ladrador."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Ojos que no ven, corazón que no siente.",
+              "native": "O que os olhos não veem o coração não sente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sobre uma briga antiga.",
+          "lines": [
+            {
+              "who": "Hermana",
+              "text": "¿Sigues enfadado?"
+            }
+          ],
+          "answer": "No, borrón y cuenta nueva.",
+          "wrong": [
+            {
+              "text": "No, borrar y cuenta de nuevo.",
+              "note": "Borrón y cuenta nueva."
+            },
+            {
+              "text": "No, borrón en cuento nueve.",
+              "note": "Cuenta nueva."
+            }
+          ],
+          "followUp": {
+            "who": "Hermana",
+            "text": "Entonces devuélveme la bici."
+          },
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Genio y figura.",
+              "native": "Pau que nasce torto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Consejo del abuelo",
+          "text": "Genio y figura hasta la sepultura, decía él, que a los noventa seguía discutiendo el precio del pan.",
+          "question": "O que o provérbio explica?",
+          "answer": "Que o temperamento dele não mudou",
+          "wrong": [
+            {
+              "text": "Que o pão era caro aos noventa",
+              "note": "É o temperamento."
+            },
+            {
+              "text": "Que era escultor",
+              "note": "Figura não é estátua."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Perro ladrador, poco mordedor.",
+              "native": "Cão que ladra não morde."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Dicho y hecho: mañana mismo.",
+          "native": "Dito e feito: amanhã mesmo.",
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Ojos que no ven, corazón que no siente.",
+              "native": "O que os olhos não veem o coração não sente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Para este dolor, la siesta es mano de santo.",
+          "accepted": [
+            "Para {essa|esta} dor, a {soneca|sesta|sesteada|cochilada} é {um santo remédio|tiro e queda|infalível}"
+          ],
+          "traps": [
+            {
+              "match": "Para esta dor a sesta é mão de santo de igreja",
+              "note": "É “santo remédio”."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Genio y figura.",
+              "native": "Pau que nasce torto."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u2-l3",
+      "kind": "lesson",
+      "title": "Quien calla, otorga",
+      "goal": "Formular verdades gerais",
+      "icon": "moon",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Quien mucho abarca, poco ___.",
+          "native": "Quem tudo quer, nada tem.",
+          "options": [
+            "aprieta",
+            "apreta",
+            "apriete"
+          ],
+          "accepted": [
+            "aprieta"
+          ],
+          "traps": [
+            {
+              "match": "apreta",
+              "note": "Irregular: aprieta."
+            },
+            {
+              "match": "apriete",
+              "note": "Indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien calla, otorga.",
+              "native": "Quem cala consente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Dime con quién andas y te diré quién eres” trata da:",
+          "answer": "influência das companhias",
+          "wrong": [
+            {
+              "text": "curiosidade sobre passeios",
+              "note": "É figurado."
+            },
+            {
+              "text": "identificação por documento",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "El que avisa no es traidor.",
+              "native": "Quem avisa amigo é."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "quien avisa",
+              "b": "quem previne"
+            },
+            {
+              "a": "quien paga, manda",
+              "b": "manda quem paga"
+            },
+            {
+              "a": "quien busca, halla",
+              "b": "quem procura acha"
+            },
+            {
+              "a": "quien ríe el último",
+              "b": "quem ri por último"
+            },
+            {
+              "a": "quien fue a Sevilla",
+              "b": "quem sai perde o lugar"
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien mucho abarca, poco aprieta.",
+              "native": "Quem tudo quer, nada tem."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Quem cala consente.",
+          "tokens": [
+            "Quien",
+            "calla",
+            "otorga",
+            "que",
+            "consiente"
+          ],
+          "accepted": [
+            "Quien calla otorga"
+          ],
+          "traps": [
+            {
+              "match": "Que calla otorga",
+              "note": "Quien."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "El que avisa no es traidor.",
+              "native": "Quem avisa amigo é."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Quien paga, manda, dijo mi jefe. Pagó él la comida y ordenó que yo eligiera otra cosa más barata.",
+          "question": "Que ordem deu o chefe?",
+          "answer": "Escolher algo mais barato",
+          "wrong": [
+            {
+              "text": "Pedir o prato mais caro",
+              "note": "O contrário."
+            },
+            {
+              "text": "Pagar a conta",
+              "note": "Ele pagou."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien mucho abarca, poco aprieta.",
+              "native": "Quem tudo quer, nada tem."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Quem avisa amigo é.",
+          "accepted": [
+            "{Quien avisa no es traidor|El que avisa no es traidor}"
+          ],
+          "traps": [
+            {
+              "match": "Quien avisa amigo es de",
+              "note": "A forma consagrada é “no es traidor”."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien calla, otorga.",
+              "native": "Quem cala consente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Quien a buen árbol se arrima, buena sombra le cobija.",
+          "native": "Quem tem bons protetores está bem amparado.",
+          "accepted": [
+            "Quien a buen árbol se arrima, buena sombra le cobija."
+          ],
+          "traps": [
+            {
+              "match": "Quien a buen árbol se arima buena sombra le cobija",
+              "note": "Arrima."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "El que avisa no es traidor.",
+              "native": "Quem avisa amigo é."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Quienes busca, halla.",
+          "native": "Quem procura acha.",
+          "accepted": [
+            "Quien busca, halla",
+            "El que busca, halla"
+          ],
+          "traps": [
+            {
+              "match": "Quien busca, haya",
+              "note": "Halla, com ll."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien mucho abarca, poco aprieta.",
+              "native": "Quem tudo quer, nada tem."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Disputa por uma poltrona.",
+          "lines": [
+            {
+              "who": "Primo",
+              "text": "Ese sillón era mío."
+            }
+          ],
+          "answer": "Quien fue a Sevilla perdió su silla.",
+          "wrong": [
+            {
+              "text": "Quien iba Sevilla perder silla.",
+              "note": "Quien fue, perdió."
+            },
+            {
+              "text": "Quien va Sevilla tiene silla.",
+              "note": "Inverte o sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Primo",
+            "text": "Solo fui al baño."
+          },
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien calla, otorga.",
+              "native": "Quem cala consente."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cartel en la cocina",
+          "text": "Quien cocina no friega. Quien no cocina friega. Quien dice que ha cocinado porque abrió un yogur friega dos veces.",
+          "question": "Qual desculpa é punida?",
+          "answer": "Fingir que abrir um iogurte é cozinhar",
+          "wrong": [
+            {
+              "text": "Comer iogurte",
+              "note": "É a desculpa."
+            },
+            {
+              "text": "Cozinhar mal",
+              "note": "Não se cita."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "El que avisa no es traidor.",
+              "native": "Quem avisa amigo é."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Quien ríe el último, ríe mejor.",
+          "native": "Quem ri por último ri melhor.",
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien mucho abarca, poco aprieta.",
+              "native": "Quem tudo quer, nada tem."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Quien no llora, no mama.",
+          "accepted": [
+            "{Quem não chora não mama}"
+          ],
+          "traps": [
+            {
+              "match": "Quem não chora não ama",
+              "note": "Mama é “mama”."
+            }
+          ],
+          "why": {
+            "rule": "Quien sem antecedente formula verdades gerais: quien calla, otorga.",
+            "example": {
+              "target": "Quien calla, otorga.",
+              "native": "Quem cala consente."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u2-l4",
+      "kind": "lesson",
+      "title": "A la postre",
+      "goal": "Usar locuções cultas",
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "En ___ de la convivencia, retiró la queja.",
+          "native": "Em nome da convivência, retirou a queixa.",
+          "options": [
+            "aras",
+            "áreas",
+            "arar"
+          ],
+          "accepted": [
+            "aras"
+          ],
+          "traps": [
+            {
+              "match": "áreas",
+              "note": "A locução é en aras de."
+            },
+            {
+              "match": "arar",
+              "note": "É lavrar."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "A la postre, ganó.",
+              "native": "No fim das contas, ganhou."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“A la postre” significa:",
+          "answer": "no fim das contas",
+          "wrong": [
+            {
+              "text": "depois da sobremesa",
+              "note": "Postre feminino é “fim”."
+            },
+            {
+              "text": "por correio",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "En aras de la paz.",
+              "native": "Em nome da paz."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "grosso modo",
+              "b": "por alto"
+            },
+            {
+              "a": "motu proprio",
+              "b": "por iniciativa própria"
+            },
+            {
+              "a": "in fraganti",
+              "b": "em flagrante"
+            },
+            {
+              "a": "de buenas a primeras",
+              "b": "de repente"
+            },
+            {
+              "a": "a la sazón",
+              "b": "na época"
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "Vino motu proprio.",
+              "native": "Veio por vontade própria."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Veio por iniciativa própria.",
+          "tokens": [
+            "Vino",
+            "motu",
+            "proprio",
+            "de",
+            "por"
+          ],
+          "accepted": [
+            "Vino motu proprio"
+          ],
+          "traps": [
+            {
+              "match": "Vino de motu proprio",
+              "note": "Sem “de”."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "A la postre, ganó.",
+              "native": "No fim das contas, ganhou."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Grosso modo, el viaje salió bien. Si entramos en detalles, falta una maleta, un primo y la furgoneta.",
+          "question": "O que “grosso modo” esconde?",
+          "answer": "Que houve perdas graves",
+          "wrong": [
+            {
+              "text": "Que tudo correu perfeitamente",
+              "note": "Faltam coisas."
+            },
+            {
+              "text": "Que não viajaram",
+              "note": "Viajaram."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "En aras de la paz.",
+              "native": "Em nome da paz."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Foi apanhado em flagrante.",
+          "accepted": [
+            "{Lo pillaron|Lo cogieron|Lo sorprendieron|Fue sorprendido|Fue pillado} in fraganti"
+          ],
+          "traps": [
+            {
+              "match": "Fue pillado en flagranti",
+              "note": "In fraganti."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "Vino motu proprio.",
+              "native": "Veio por vontade própria."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "De buenas a primeras dejó de hablarme.",
+          "native": "De repente deixou de falar comigo.",
+          "accepted": [
+            "De buenas a primeras dejó de hablarme."
+          ],
+          "traps": [
+            {
+              "match": "De buenas a primeras dejó de ablarme",
+              "note": "Hablarme."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "A la postre, ganó.",
+              "native": "No fim das contas, ganhou."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Lo hizo de motu propio.",
+          "native": "Fez por iniciativa própria.",
+          "accepted": [
+            "Lo hizo motu proprio",
+            "Lo hizo por iniciativa propia"
+          ],
+          "traps": [
+            {
+              "match": "Lo hizo en motu proprio",
+              "note": "Sem preposição."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "En aras de la paz.",
+              "native": "Em nome da paz."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa reunião de condomínio.",
+          "lines": [
+            {
+              "who": "Vecino",
+              "text": "Resuma, por favor."
+            }
+          ],
+          "answer": "Grosso modo, no hay dinero.",
+          "wrong": [
+            {
+              "text": "A grosso modo, no hay.",
+              "note": "A forma culta é sem “a”."
+            },
+            {
+              "text": "Grueso modo de dinero.",
+              "note": "Grosso modo."
+            }
+          ],
+          "followUp": {
+            "who": "Vecino",
+            "text": "¿Y con detalle? Menos."
+          },
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "Vino motu proprio.",
+              "native": "Veio por vontade própria."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Biografía breve",
+          "text": "A la sazón era ministro de Puentes. No había ríos en la región, lo que a la postre facilitó mucho su gestión.",
+          "question": "Por que a gestão foi fácil?",
+          "answer": "Não havia rios",
+          "wrong": [
+            {
+              "text": "Havia muitas pontes",
+              "note": "Sem rios."
+            },
+            {
+              "text": "Era muito experiente",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "A la postre, ganó.",
+              "native": "No fim das contas, ganhou."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "En honor a la verdad, no estuvo mal.",
+          "native": "Para ser justo, não foi ruim.",
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "En aras de la paz.",
+              "native": "Em nome da paz."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "A fin de cuentas, somos vecinos.",
+          "accepted": [
+            "{Afinal de contas|No fim das contas|Afinal|Ao fim e ao cabo}, somos vizinhos"
+          ],
+          "traps": [
+            {
+              "match": "A fim de contos somos vizinhos",
+              "note": "É “afinal de contas”."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "Vino motu proprio.",
+              "native": "Veio por vontade própria."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u2-l5",
+      "kind": "lesson",
+      "title": "Meter la pata",
+      "goal": "Entender o corpo nas expressões",
+      "icon": "heart",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Antes de decidir, conviene ir con pies de ___.",
+          "native": "Antes de decidir, convém ir com muito cuidado.",
+          "options": [
+            "plomo",
+            "pluma",
+            "pluma de ave"
+          ],
+          "accepted": [
+            "plomo"
+          ],
+          "traps": [
+            {
+              "match": "pluma",
+              "note": "Seria leveza."
+            },
+            {
+              "match": "pluma de ave",
+              "note": "A imagem é chumbo."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "He metido la pata.",
+              "native": "Dei uma mancada."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“No tiene dos dedos de frente” quer dizer:",
+          "answer": "é pouco sensato",
+          "wrong": [
+            {
+              "text": "tem a testa pequena apenas",
+              "note": "É figurado."
+            },
+            {
+              "text": "perdeu dois dedos",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Va con pies de plomo.",
+              "native": "Vai com muito cuidado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "meter la pata",
+              "b": "dar uma mancada"
+            },
+            {
+              "a": "echar una mano",
+              "b": "dar uma mão"
+            },
+            {
+              "a": "dar la cara",
+              "b": "assumir a responsabilidade"
+            },
+            {
+              "a": "hacer la vista gorda",
+              "b": "fazer vista grossa"
+            },
+            {
+              "a": "estar hasta las narices",
+              "b": "estar de saco cheio"
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Me cuesta un ojo de la cara.",
+              "native": "Custa os olhos da cara."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ele fez vista grossa.",
+          "tokens": [
+            "Hizo",
+            "la",
+            "vista",
+            "gorda",
+            "grande",
+            "vistas"
+          ],
+          "accepted": [
+            "Hizo la vista gorda"
+          ],
+          "traps": [
+            {
+              "match": "Hizo la vista grande",
+              "note": "La vista gorda."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "He metido la pata.",
+              "native": "Dei uma mancada."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me pidió que le echara una mano. A media tarde yo le había echado las dos, la espalda y el sábado.",
+          "question": "Como terminou o pedido?",
+          "answer": "Exigiu muito mais que o previsto",
+          "wrong": [
+            {
+              "text": "Foi rápido",
+              "note": "Tomou o sábado."
+            },
+            {
+              "text": "Foi recusado",
+              "note": "Ajudou."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Va con pies de plomo.",
+              "native": "Vai com muito cuidado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Custou os olhos da cara.",
+          "accepted": [
+            "{Costó|Me costó|Ha costado|Me ha costado} un ojo de la cara"
+          ],
+          "traps": [
+            {
+              "match": "Costó los ojos de la cara",
+              "note": "Um ojo."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Me cuesta un ojo de la cara.",
+              "native": "Custa os olhos da cara."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tiene la lengua muy larga.",
+          "native": "Fala demais.",
+          "accepted": [
+            "Tiene la lengua muy larga."
+          ],
+          "traps": [
+            {
+              "match": "Tiene la legua muy larga",
+              "note": "Lengua."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "He metido la pata.",
+              "native": "Dei uma mancada."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "He metido la pierna delante del jefe.",
+          "native": "Dei uma mancada na frente do chefe.",
+          "accepted": [
+            "He metido la pata delante del jefe"
+          ],
+          "traps": [
+            {
+              "match": "He metido el pato delante del jefe",
+              "note": "La pata."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Va con pies de plomo.",
+              "native": "Vai com muito cuidado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um favor.",
+          "lines": [
+            {
+              "who": "Compañera",
+              "text": "¿Me echas un cable?"
+            }
+          ],
+          "answer": "Claro, para eso estamos.",
+          "wrong": [
+            {
+              "text": "Claro, qué cable eléctrico quieres.",
+              "note": "Echar un cable é ajudar."
+            },
+            {
+              "text": "Claro, te echo fuera.",
+              "note": "Seria expulsar."
+            }
+          ],
+          "followUp": {
+            "who": "Compañera",
+            "text": "Es que la presentación era hoy."
+          },
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Me cuesta un ojo de la cara.",
+              "native": "Custa os olhos da cara."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Retrato",
+          "text": "Tiene buen ojo para los negocios, mala mano para las plantas y muy poca cabeza para recordar dónde dejó ambos.",
+          "question": "No que ele é bom?",
+          "answer": "Em perceber oportunidades de negócio",
+          "wrong": [
+            {
+              "text": "Em jardinagem",
+              "note": "Má mão para plantas."
+            },
+            {
+              "text": "Em memória",
+              "note": "Pouca cabeça."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "He metido la pata.",
+              "native": "Dei uma mancada."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "No pegué ojo en toda la noche.",
+          "native": "Não preguei o olho a noite toda.",
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Va con pies de plomo.",
+              "native": "Vai com muito cuidado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Estoy hasta las narices de este asunto.",
+          "accepted": [
+            "{Estou |}{de saco cheio|farto|farta|cheio|cheia|até aqui|por aqui} {desse|deste|com esse|com este} {assunto|negócio}"
+          ],
+          "traps": [
+            {
+              "match": "Estou até o nariz de cheiro",
+              "note": "É “estar farto”."
+            }
+          ],
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "Me cuesta un ojo de la cara.",
+              "native": "Custa os olhos da cara."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u2-l6",
+      "kind": "review",
+      "title": "Repaso",
+      "goal": "Fraseologia em contexto",
+      "icon": "bag",
+      "exercises": [
+        {
+          "id": "es-c2-u2-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Le pidió salir y ella le dio ___.",
+          "native": "Ele a chamou para sair e levou um fora.",
+          "options": [
+            "calabazas",
+            "calabaceras",
+            "abóboras"
+          ],
+          "accepted": [
+            "calabazas"
+          ],
+          "traps": [
+            {
+              "match": "calabaceras",
+              "note": "A expressão é dar calabazas."
+            },
+            {
+              "match": "abóboras",
+              "note": "É português."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Me estás tomando el pelo.",
+              "native": "Você está me zoando."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Irse por los cerros de Úbeda” é:",
+          "answer": "fugir do assunto",
+          "wrong": [
+            {
+              "text": "fazer turismo",
+              "note": "É figurado."
+            },
+            {
+              "text": "subir na vida",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Le dio calabazas.",
+              "native": "Deu um fora nele."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "tomar el pelo",
+              "b": "zombar"
+            },
+            {
+              "a": "dar calabazas",
+              "b": "dar um fora"
+            },
+            {
+              "a": "estar en Babia",
+              "b": "estar no mundo da lua"
+            },
+            {
+              "a": "ser pan comido",
+              "b": "ser moleza"
+            },
+            {
+              "a": "dar en el clavo",
+              "b": "acertar em cheio"
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Se fue por los cerros de Úbeda.",
+              "native": "Fugiu do assunto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Para ser justo, ele tentou.",
+          "tokens": [
+            "En",
+            "honor",
+            "a",
+            "la",
+            "verdad",
+            "lo",
+            "intentó",
+            "honra",
+            "de"
+          ],
+          "accepted": [
+            "En honor a la verdad lo intentó"
+          ],
+          "traps": [
+            {
+              "match": "En honra a la verdad lo intentó",
+              "note": "En honor a."
+            }
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "A la postre, ganó.",
+              "native": "No fim das contas, ganhou."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Le pregunté por las cuentas y me habló de su infancia, del clima y de lo mucho que ha subido el aceite.",
+          "question": "O que a pessoa fez?",
+          "answer": "Desviou do assunto",
+          "wrong": [
+            {
+              "text": "Explicou as contas",
+              "note": "Falou de outras coisas."
+            },
+            {
+              "text": "Ficou calada",
+              "note": "Falou muito."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Me estás tomando el pelo.",
+              "native": "Você está me zoando."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Isso é moleza.",
+          "accepted": [
+            "{Eso es pan comido|Es pan comido}"
+          ],
+          "traps": [
+            {
+              "match": "Eso es moleza",
+              "note": "Pan comido."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Le dio calabazas.",
+              "native": "Deu um fora nele."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Me estás cogiendo el cabello.",
+          "native": "Você está tirando sarro de mim.",
+          "accepted": [
+            "Me estás tomando el pelo"
+          ],
+          "traps": [
+            {
+              "match": "Me estás tomando los pelos",
+              "note": "El pelo."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Se fue por los cerros de Úbeda.",
+              "native": "Fugiu do assunto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Has dado en el clavo.",
+          "native": "Você acertou em cheio.",
+          "accepted": [
+            "Has dado en el clavo."
+          ],
+          "traps": [
+            {
+              "match": "Has dado en el calvo",
+              "note": "Clavo é prego; calvo é careca."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: estar en las nubes, no monte da lua; tomar el pelo é caçoar; dar calabazas é rejeitar.",
+            "example": {
+              "target": "Me estás tomando el pelo.",
+              "native": "Você está me zoando."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "O orçamento da obra.",
+          "lines": [
+            {
+              "who": "Cliente",
+              "text": "Me sale carísimo."
+            }
+          ],
+          "answer": "Lo barato sale caro, se lo aseguro.",
+          "wrong": [
+            {
+              "text": "El barato sale cara.",
+              "note": "Lo barato sale caro."
+            },
+            {
+              "text": "Barato es caro de salida.",
+              "note": "Forma fixa."
+            }
+          ],
+          "followUp": {
+            "who": "Cliente",
+            "text": "Lo caro también, por lo visto."
+          },
+          "why": {
+            "rule": "O provérbio costuma ser citado pela metade: a buen entendedor…; en casa del herrero…",
+            "example": {
+              "target": "Más vale tarde que nunca.",
+              "native": "Antes tarde do que nunca."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Acta",
+          "text": "Borrón y cuenta nueva, propuso el tesorero. La asamblea preguntó primero por la cuenta vieja.",
+          "question": "O que a assembleia quer?",
+          "answer": "Esclarecer as contas antigas antes",
+          "wrong": [
+            {
+              "text": "Esquecer tudo",
+              "note": "Pergunta pela velha."
+            },
+            {
+              "text": "Trocar de banco",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Muitos provérbios dispensam artigo e verbo: año de nieves, año de bienes.",
+            "example": {
+              "target": "Perro ladrador, poco mordedor.",
+              "native": "Cão que ladra não morde."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e11",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 120 palavras, um comentário sobre uma decisão pública usando locuções cultas.",
+          "minWords": 120,
+          "model": "El ayuntamiento anunció, de buenas a primeras, que cerraría la biblioteca del barrio en aras del ahorro. A la sazón, el concejal de Cultura se encontraba de vacaciones, lo que explica, grosso modo, la calidad del comunicado. Nadie consultó a los lectores, que acudieron motu proprio al pleno con los libros en la mano. En honor a la verdad, hay que decir que el edificio necesita obras y que el presupuesto no da para mucho. Ahora bien, cerrar no es reparar. A fin de cuentas, lo que se ahorra en calefacción se pierde en vecinos que dejan de cruzarse. Ojalá a la postre se imponga la sensatez y el concejal, a su regreso, haga algo más que la vista gorda.",
+          "checklist": [
+            "Usei pelo menos três locuções",
+            "Usei en aras de ou a la postre",
+            "Apresentei um argumento contrário",
+            "Mantive o registro culto"
+          ],
+          "why": {
+            "rule": "Locuções cultas e latinas: a la postre, en aras de, motu proprio, grosso modo.",
+            "example": {
+              "target": "En aras de la paz.",
+              "native": "Em nome da paz."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u2-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Hay que dar la cara cuando toca.",
+          "native": "É preciso assumir quando chega a hora.",
+          "why": {
+            "rule": "Fraseologia com o corpo: meter la pata, no tener dos dedos de frente, ir con pies de plomo.",
+            "example": {
+              "target": "He metido la pata.",
+              "native": "Dei uma mancada."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

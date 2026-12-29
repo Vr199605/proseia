@@ -1,0 +1,836 @@
+{
+  "id": "en-c1-p1",
+  "lang": "en",
+  "level": "c1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "en-c1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Boletim meteorológico de uma ilha",
+      "text": "Tonight: breezy. Residents of the north side may wish to bring in their garden furniture, their animals and their roofs. The ferry will be running somewhat irregularly, in the sense that it will not be running. Tomorrow: a little fresher. The bakery hopes to open.",
+      "question": "O que se espera para esta noite?",
+      "answer": "Uma tempestade forte",
+      "wrong": [
+        {
+          "text": "Uma brisa agradável",
+          "note": "Breezy é ironia: pedem que recolham até os telhados."
+        },
+        {
+          "text": "Uma noite calma, com a balsa funcionando",
+          "note": "It will not be running: a balsa não sai."
+        }
+      ],
+      "why": {
+        "rule": "Understatement diz menos do que se pensa: not bad pode ser ótimo, e a bit of a problem pode ser um desastre.",
+        "example": {
+          "target": "He's not exactly thin.",
+          "native": "Magro, magro, ele não é."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Convite de um ex-colega",
+      "text": "We'd be delighted to see you at the reunion. Dress is smart; last time's outfit is still being discussed. Partners are welcome, though we do ask that you bring the same one all evening. There will be speeches. Yours needn't be prepared, as we have taken the liberty of not scheduling it.",
+      "question": "O que se deduz sobre o convidado?",
+      "answer": "Causou constrangimento na última festa",
+      "wrong": [
+        {
+          "text": "É o orador principal",
+          "note": "O discurso dele nem foi marcado: taken the liberty of not scheduling it."
+        },
+        {
+          "text": "Nunca foi a um encontro",
+          "note": "Last time's outfit is still being discussed: ele já foi."
+        }
+      ],
+      "why": {
+        "rule": "Imply é quem fala que faz (insinuar). Infer é quem ouve que faz (deduzir).",
+        "example": {
+          "target": "Are you implying that I lied?",
+          "native": "Está insinuando que eu menti?"
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta do leitor",
+      "text": "Your critic calls the new bridge “arguably the ugliest in Europe”. Granted, it is not pretty. Admittedly, the green was a mistake. To be fair, though, the old one was considerably less useful, being at the bottom of the river.",
+      "question": "Que argumento defende a ponte nova?",
+      "answer": "A antiga nem servia mais",
+      "wrong": [
+        {
+          "text": "Ela é bonita à sua maneira",
+          "note": "O leitor admite que ela não é bonita."
+        },
+        {
+          "text": "O verde combina com o rio",
+          "note": "The green was a mistake."
+        }
+      ],
+      "why": {
+        "rule": "Admittedly, to be fair, granted e arguably admitem um ponto ou marcam que ele é discutível.",
+        "example": {
+          "target": "To be fair, he did apologize.",
+          "native": "Para ser justo, ele se desculpou."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso de um professor",
+      "text": "Several essays appear to have been written by the same person, who seems to have been in a hurry and to have a cat, since all five mention its name. I am not accusing anyone. I would simply like to meet the cat.",
+      "question": "O que o professor insinua?",
+      "answer": "Que cinco alunos copiaram",
+      "wrong": [
+        {
+          "text": "Que gosta de animais",
+          "note": "O gato é só a prova da cópia."
+        },
+        {
+          "text": "Que todos os alunos têm gato",
+          "note": "O mesmo gato aparece nos cinco textos."
+        }
+      ],
+      "why": {
+        "rule": "Seem to, appear to e tend to deixam a afirmação menos direta. Na negativa, don't seem to ou can't seem to.",
+        "example": {
+          "target": "There appears to be a delay.",
+          "native": "Parece haver um atraso."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Seu amigo devolve seu carro com o tanque vazio, mais uma vez.",
+      "lines": [
+        {
+          "who": "Amigo",
+          "text": "Thanks! It runs beautifully."
+        }
+      ],
+      "answer": "Funny, it always seems to run on empty after you've had it.",
+      "wrong": [
+        {
+          "text": "Funny, it always seems running on empty after you've had it.",
+          "note": "Seem pede to + verbo: seems to run."
+        },
+        {
+          "text": "Funny, it always seems that to run on empty after you've had it.",
+          "note": "Seem to run, sem that."
+        }
+      ],
+      "why": {
+        "rule": "Uma indireta (hint) comenta a situação em vez de pedir: It's getting late pode ser “vá embora”. Drop a hint é “dar uma indireta”.",
+        "example": {
+          "target": "He took the hint.",
+          "native": "Ele entendeu a indireta."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Seu irmão diz que limpou a cozinha, mas a pia está cheia.",
+      "lines": [
+        {
+          "who": "Irmão",
+          "text": "All done!"
+        }
+      ],
+      "answer": "So this is your so-called clean kitchen?",
+      "wrong": [
+        {
+          "text": "So this is your called clean kitchen?",
+          "note": "A expressão é so-called."
+        },
+        {
+          "text": "So this is your clean so-called kitchen?",
+          "note": "Assim você duvida de que seja uma cozinha. O que está em dúvida é “limpa”."
+        }
+      ],
+      "why": {
+        "rule": "Supposedly, so-called, or so he says e as if marcam distância: quem fala não acredita.",
+        "example": {
+          "target": "He was ill, or so he said.",
+          "native": "Ele estava doente, pelo menos foi o que disse."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "His fears were not without foundation.",
+      "accepted": [
+        "{Os |}{seus medos|seus temores|medos dele|temores dele} {tinham|não eram sem|não deixavam de ter} {fundamento|algum fundamento|razão de ser}"
+      ],
+      "traps": [
+        {
+          "match": "{Os |}{seus medos|medos dele} {não tinham|eram sem} fundamento",
+          "note": "Not without é “não sem”: havia fundamento."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: not unlike é “parecido com”, not uncommon é “até comum”, not without reason é “com alguma razão”.",
+        "example": {
+          "target": "It's not unusual to feel lost.",
+          "native": "Não é raro se sentir perdido."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Granted, he's young, but he learns fast.",
+      "accepted": [
+        "{Tudo bem|É verdade|Está certo|Certo|De fato|É claro}{,|} {que |}ele é {jovem|novo}{,|} mas aprende rápido"
+      ],
+      "traps": [
+        {
+          "match": "{Garantido|Concedido}{,|} ele é {jovem|novo}{,|} mas aprende rápido",
+          "note": "Granted, no começo, admite um ponto: “é verdade”."
+        }
+      ],
+      "why": {
+        "rule": "Admittedly, to be fair, granted e arguably admitem um ponto ou marcam que ele é discutível.",
+        "example": {
+          "target": "It's arguably her best book.",
+          "native": "É talvez o melhor livro dela."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Was I nervous? Let's just say I wasn't unaware of my own heartbeat. Neither, I believe, was the front row.",
+      "question": "Como a pessoa estava?",
+      "answer": "Muito nervosa",
+      "wrong": [
+        {
+          "text": "Tranquila",
+          "note": "O coração batia tão forte que até a primeira fila “ouvia”."
+        },
+        {
+          "text": "Doente do coração",
+          "note": "É um exagero cômico sobre o nervosismo."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: not unlike é “parecido com”, not uncommon é “até comum”, not without reason é “com alguma razão”.",
+        "example": {
+          "target": "She's not unkind.",
+          "native": "Ela não é má pessoa."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“You're still here!” he said, warmly. I've been thinking about that sentence all weekend.",
+      "question": "O que preocupa a pessoa?",
+      "answer": "Se a frase foi um elogio ou uma indireta",
+      "wrong": [
+        {
+          "text": "Se ele a reconheceu",
+          "note": "Ele sabe quem ela é. A dúvida é o sentido de still here."
+        },
+        {
+          "text": "Se vai trabalhar no fim de semana",
+          "note": "O fim de semana foi só o tempo que ela passou pensando."
+        }
+      ],
+      "why": {
+        "rule": "Uma indireta (hint) comenta a situação em vez de pedir: It's getting late pode ser “vá embora”. Drop a hint é “dar uma indireta”.",
+        "example": {
+          "target": "Is it me, or is it cold in here?",
+          "native": "Sou eu, ou está frio aqui?"
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "The interview went reasonably well, in that nobody cried, and I managed to find the door on my second attempt.",
+      "question": "Como foi a entrevista?",
+      "answer": "Desastrosa",
+      "wrong": [
+        {
+          "text": "Muito boa",
+          "note": "Reasonably well vem seguido de provas do contrário."
+        },
+        {
+          "text": "Curta demais",
+          "note": "A duração não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Somewhat, rather, slightly, a touch e more or less medem a força do que se diz. Rather costuma trazer um tom crítico.",
+        "example": {
+          "target": "It's rather late.",
+          "native": "Está meio tarde."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "You don't seem to have been listening.",
+      "native": "Parece que você não estava ouvindo.",
+      "accepted": [
+        "You don't seem to have been listening."
+      ],
+      "traps": [
+        {
+          "match": "You don't seem to have being listening",
+          "note": "Depois de have, o particípio: been."
+        }
+      ],
+      "why": {
+        "rule": "Seem to, appear to e tend to deixam a afirmação menos direta. Na negativa, don't seem to ou can't seem to.",
+        "example": {
+          "target": "I seem to have lost my keys.",
+          "native": "Parece que perdi minhas chaves."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "It wasn't quite the welcome I'd hoped for.",
+      "native": "Não foi bem a recepção que eu esperava.",
+      "accepted": [
+        "It wasn't quite the welcome I'd hoped for."
+      ],
+      "traps": [
+        {
+          "match": "It wasn't quite the welcome I hope for",
+          "note": "O áudio diz I'd hoped, forma curta de I had hoped."
+        }
+      ],
+      "why": {
+        "rule": "Understatement diz menos do que se pensa: not bad pode ser ótimo, e a bit of a problem pode ser um desastre.",
+        "example": {
+          "target": "We had a bit of a flood.",
+          "native": "Tivemos uma pequena inundação."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Admittedly, I should have checked.",
+      "native": "Admito que devia ter conferido.",
+      "accepted": [
+        "Admittedly, I should have checked."
+      ],
+      "traps": [
+        {
+          "match": "Admittedly, I should have cheeked",
+          "note": "Cheek é “bochecha”. O verbo é check."
+        }
+      ],
+      "why": {
+        "rule": "Admittedly, to be fair, granted e arguably admitem um ponto ou marcam que ele é discutível.",
+        "example": {
+          "target": "Granted, it was late.",
+          "native": "É verdade que era tarde."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "What can we ___ from these footprints?",
+      "native": "O que podemos deduzir destas pegadas?",
+      "options": [
+        "infer",
+        "imply",
+        "hint"
+      ],
+      "accepted": [
+        "infer"
+      ],
+      "traps": [
+        {
+          "match": "imply",
+          "note": "As pegadas é que sugerem. Quem as lê deduz: infer."
+        },
+        {
+          "match": "hint",
+          "note": "Hint é dar uma pista, não tirar conclusões."
+        }
+      ],
+      "why": {
+        "rule": "Imply é quem fala que faz (insinuar). Infer é quem ouve que faz (deduzir).",
+        "example": {
+          "target": "I inferred from his tone that he was angry.",
+          "native": "Pelo tom, deduzi que ele estava bravo."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "He spends money as if it ___ on trees.",
+      "native": "Ele gasta dinheiro como se desse em árvore.",
+      "options": [
+        "grew",
+        "grown",
+        "is growing"
+      ],
+      "accepted": [
+        "grew"
+      ],
+      "traps": [
+        {
+          "match": "grown",
+          "note": "Falta o verbo no passado: grew."
+        },
+        {
+          "match": "is growing",
+          "note": "Depois de as if, para o irreal, o passado: grew."
+        }
+      ],
+      "why": {
+        "rule": "Supposedly, so-called, or so he says e as if marcam distância: quem fala não acredita.",
+        "example": {
+          "target": "As if I had time!",
+          "native": "Como se eu tivesse tempo!"
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "She ___ to have a gift for languages.",
+      "native": "Ela parece ter um dom para línguas.",
+      "options": [
+        "appears",
+        "resembles",
+        "looks"
+      ],
+      "accepted": [
+        "appears"
+      ],
+      "traps": [
+        {
+          "match": "resembles",
+          "note": "Resemble é “parecer-se com” alguém."
+        },
+        {
+          "match": "looks",
+          "note": "Look não vai com to + verbo. Use appears ou seems."
+        }
+      ],
+      "why": {
+        "rule": "Seem to, appear to e tend to deixam a afirmação menos direta. Na negativa, don't seem to ou can't seem to.",
+        "example": {
+          "target": "He can't seem to stop.",
+          "native": "Ele não consegue parar."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It is not ___ that prices will fall.",
+      "native": "Não é impossível que os preços caiam.",
+      "options": [
+        "inconceivable",
+        "conceivable",
+        "conceive"
+      ],
+      "accepted": [
+        "inconceivable"
+      ],
+      "traps": [
+        {
+          "match": "conceivable",
+          "note": "Not conceivable diria que é impossível."
+        },
+        {
+          "match": "conceive",
+          "note": "Falta um adjetivo: inconceivable."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: not unlike é “parecido com”, not uncommon é “até comum”, not without reason é “com alguma razão”.",
+        "example": {
+          "target": "I'm not unhappy with it.",
+          "native": "Não estou insatisfeito com isso."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase critica com mais delicadeza?",
+      "answer": "The plan is perhaps a little ambitious.",
+      "wrong": [
+        {
+          "text": "The plan is absurdly ambitious.",
+          "note": "Absurdly pesa na crítica."
+        },
+        {
+          "text": "The plan is a perhaps little ambitious.",
+          "note": "A ordem é perhaps a little ambitious."
+        }
+      ],
+      "why": {
+        "rule": "Somewhat, rather, slightly, a touch e more or less medem a força do que se diz. Rather costuma trazer um tom crítico.",
+        "example": {
+          "target": "The soup is a touch salty.",
+          "native": "A sopa está um tiquinho salgada."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“It's undeniably expensive” e “It's arguably expensive”. Qual admite debate?",
+      "answer": "A segunda",
+      "wrong": [
+        {
+          "text": "A primeira",
+          "note": "Undeniably é “sem que se possa negar”."
+        },
+        {
+          "text": "As duas",
+          "note": "Só arguably admite que haja quem discorde."
+        }
+      ],
+      "why": {
+        "rule": "Admittedly, to be fair, granted e arguably admitem um ponto ou marcam que ele é discutível.",
+        "example": {
+          "target": "To be fair, he did apologize.",
+          "native": "Para ser justo, ele se desculpou."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Num jantar, alguém diz: “Don't let us keep you.” O que quer?",
+      "answer": "Que você vá embora",
+      "wrong": [
+        {
+          "text": "Que você fique mais",
+          "note": "É uma fórmula gentil para dispensar alguém."
+        },
+        {
+          "text": "Que você não conte um segredo",
+          "note": "Keep you é “prender você aqui”, não guardar segredo."
+        }
+      ],
+      "why": {
+        "rule": "Uma indireta (hint) comenta a situação em vez de pedir: It's getting late pode ser “vá embora”. Drop a hint é “dar uma indireta”.",
+        "example": {
+          "target": "Some of us have to work tomorrow.",
+          "native": "Tem gente aqui que trabalha amanhã."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "This is not an unimportant. We should discuss it.",
+      "native": "Isto não é sem importância. Devíamos discutir.",
+      "accepted": [
+        "This is not unimportant. We should discuss it"
+      ],
+      "traps": [
+        {
+          "match": "This isn't not important. We should discuss it",
+          "note": "Para negar o contrário, use o prefixo: not unimportant."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário suaviza: not unlike é “parecido com”, not uncommon é “até comum”, not without reason é “com alguma razão”.",
+        "example": {
+          "target": "It's not unusual to feel lost.",
+          "native": "Não é raro se sentir perdido."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Suppose he is a doctor, but nobody has seen his diploma.",
+      "native": "Supostamente ele é médico, mas ninguém viu o diploma.",
+      "accepted": [
+        "{Supposedly|Allegedly}, {he's|he is} a doctor, but {nobody|no one} has seen his diploma",
+        "He is supposedly a doctor, but {nobody|no one} has seen his diploma",
+        "He is supposed to be a doctor, but {nobody|no one} has seen his diploma"
+      ],
+      "traps": [
+        {
+          "match": "Supposed he is a doctor, but nobody has seen his diploma",
+          "note": "O advérbio é supposedly."
+        }
+      ],
+      "why": {
+        "rule": "Supposedly, so-called, or so he says e as if marcam distância: quem fala não acredita.",
+        "example": {
+          "target": "My so-called friend forgot me.",
+          "native": "Meu suposto amigo me esqueceu."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "It seems to be that nobody lives here.",
+      "native": "Parece que ninguém mora aqui.",
+      "accepted": [
+        "It {seems|appears} {that |}{nobody|no one} lives here",
+        "{Nobody|No one} {seems|appears} to live here"
+      ],
+      "traps": [
+        {
+          "match": "It seems nobody to live here",
+          "note": "Escolha: it seems that nobody lives ou nobody seems to live."
+        }
+      ],
+      "why": {
+        "rule": "Seem to, appear to e tend to deixam a afirmação menos direta. Na negativa, don't seem to ou can't seem to.",
+        "example": {
+          "target": "There appears to be a delay.",
+          "native": "Parece haver um atraso."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "As coisas não saíram bem como planejado.",
+      "tokens": [
+        "Things",
+        "didn't",
+        "quite",
+        "go",
+        "as",
+        "planned",
+        "quiet",
+        "like",
+        "gone"
+      ],
+      "accepted": [
+        "Things didn't quite go as planned."
+      ],
+      "traps": [
+        {
+          "match": "Things didn't quite went as planned",
+          "note": "Depois de didn't, go."
+        }
+      ],
+      "why": {
+        "rule": "Understatement diz menos do que se pensa: not bad pode ser ótimo, e a bit of a problem pode ser um desastre.",
+        "example": {
+          "target": "That's not the worst idea.",
+          "native": "Não é a pior ideia do mundo."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "É talvez a invenção mais importante do século.",
+      "tokens": [
+        "It",
+        "is",
+        "arguably",
+        "the",
+        "most",
+        "important",
+        "invention",
+        "of",
+        "the",
+        "century",
+        "more",
+        "argue",
+        "in"
+      ],
+      "accepted": [
+        "It is arguably the most important invention of the century."
+      ],
+      "traps": [
+        {
+          "match": "It is arguably the more important invention of the century",
+          "note": "Entre todas, the most."
+        }
+      ],
+      "why": {
+        "rule": "Admittedly, to be fair, granted e arguably admitem um ponto ou marcam que ele é discutível.",
+        "example": {
+          "target": "It's arguably her best book.",
+          "native": "É talvez o melhor livro dela."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele fala como se soubesse tudo.",
+      "tokens": [
+        "He",
+        "talks",
+        "as",
+        "if",
+        "he",
+        "knew",
+        "everything",
+        "know",
+        "like",
+        "would"
+      ],
+      "accepted": [
+        "He talks as if he knew everything."
+      ],
+      "traps": [
+        {
+          "match": "He talks as if he know everything",
+          "note": "Para o irreal, o passado: knew."
+        }
+      ],
+      "why": {
+        "rule": "Supposedly, so-called, or so he says e as if marcam distância: quem fala não acredita.",
+        "example": {
+          "target": "He was ill, or so he said.",
+          "native": "Ele estava doente, pelo menos foi o que disse."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não foi exatamente um sucesso.",
+      "accepted": [
+        "It {wasn't|was not} exactly a success",
+        "That {wasn't|was not} exactly a success"
+      ],
+      "traps": [
+        {
+          "match": "It wasn't exactly a succeed",
+          "note": "Succeed é o verbo. O substantivo é success."
+        }
+      ],
+      "why": {
+        "rule": "Understatement diz menos do que se pensa: not bad pode ser ótimo, e a bit of a problem pode ser um desastre.",
+        "example": {
+          "target": "He's not exactly thin.",
+          "native": "Magro, magro, ele não é."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Parece haver um problema com a chave.",
+      "accepted": [
+        "There {seems|appears} to be {a problem|something wrong} with the key"
+      ],
+      "traps": [
+        {
+          "match": "It seems to have a problem with the key",
+          "note": "“Parece haver” é there seems to be."
+        }
+      ],
+      "why": {
+        "rule": "Seem to, appear to e tend to deixam a afirmação menos direta. Na negativa, don't seem to ou can't seem to.",
+        "example": {
+          "target": "I seem to have lost my keys.",
+          "native": "Parece que perdi minhas chaves."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele não entendeu a indireta.",
+      "accepted": [
+        "He {didn't|did not} {take|get} the hint"
+      ],
+      "traps": [
+        {
+          "match": "He didn't take the clue",
+          "note": "Clue é “pista”. “Indireta” é hint."
+        }
+      ],
+      "why": {
+        "rule": "Uma indireta (hint) comenta a situação em vez de pedir: It's getting late pode ser “vá embora”. Drop a hint é “dar uma indireta”.",
+        "example": {
+          "target": "He took the hint.",
+          "native": "Ele entendeu a indireta."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "It wasn't exactly what I had in mind.",
+      "native": "Não era exatamente o que eu tinha em mente.",
+      "why": {
+        "rule": "Understatement diz menos do que se pensa: not bad pode ser ótimo, e a bit of a problem pode ser um desastre.",
+        "example": {
+          "target": "We had a bit of a flood.",
+          "native": "Tivemos uma pequena inundação."
+        }
+      }
+    },
+    {
+      "id": "en-c1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I'm not sure what you're implying.",
+      "native": "Não sei bem o que você está insinuando.",
+      "why": {
+        "rule": "Imply é quem fala que faz (insinuar). Infer é quem ouve que faz (deduzir).",
+        "example": {
+          "target": "What's the implication?",
+          "native": "O que isso dá a entender?"
+        }
+      }
+    }
+  ]
+}

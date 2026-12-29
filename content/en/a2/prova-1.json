@@ -1,0 +1,842 @@
+{
+  "id": "en-a2-p1",
+  "lang": "en",
+  "level": "a2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "en-a2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso no celular",
+      "text": "Your flight to Toronto leaves from gate 22, not gate 12. Boarding starts at 6:15 p.m. Please have your passport ready.",
+      "question": "O que mudou?",
+      "answer": "O portão",
+      "wrong": [
+        {
+          "text": "O horário",
+          "note": "O aviso só informa a hora do embarque. O que mudou foi o portão: gate 22, not gate 12."
+        },
+        {
+          "text": "O destino",
+          "note": "O destino continua Toronto."
+        }
+      ],
+      "why": {
+        "rule": "Flight é “voo”, gate é “portão de embarque” e boarding pass é “cartão de embarque”. Delayed quer dizer “atrasado”.",
+        "example": {
+          "target": "Go to gate twelve.",
+          "native": "Vá para o portão doze."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Relato de um vizinho",
+      "text": "I was washing my car when I heard a loud noise. A tree was lying across the street! Nobody was hurt, but we didn't have power for two days.",
+      "question": "O que caiu na rua?",
+      "answer": "Uma árvore",
+      "wrong": [
+        {
+          "text": "Um poste",
+          "note": "O texto diz a tree. A falta de luz foi a consequência."
+        },
+        {
+          "text": "Um carro",
+          "note": "O carro o vizinho estava lavando."
+        }
+      ],
+      "why": {
+        "rule": "While é “enquanto” e vem antes da ação longa: while I was waiting, I read a book.",
+        "example": {
+          "target": "While she was sleeping, I packed.",
+          "native": "Enquanto ela dormia, eu fiz as malas."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "E-mail ao professor",
+      "text": "Dear Mr. Cho, I didn't finish my homework because my computer stopped working last night. I'm going to use my brother's today. Sorry! Nina",
+      "question": "Por que Nina não terminou a tarefa?",
+      "answer": "O computador parou",
+      "wrong": [
+        {
+          "text": "Ela estava doente",
+          "note": "O e-mail não fala de doença."
+        },
+        {
+          "text": "O irmão usou o computador dela",
+          "note": "É ela que vai usar o do irmão hoje."
+        }
+      ],
+      "why": {
+        "rule": "Because traz o motivo, e so traz o resultado. I was tired, so I slept é igual a I slept because I was tired.",
+        "example": {
+          "target": "I was hungry, but the café was closed.",
+          "native": "Eu estava com fome, mas o café estava fechado."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crítica de cinema",
+      "text": "The story is a little slow, and some parts are boring. But the actors are wonderful, and the ending is really surprising.",
+      "question": "O que a crítica elogia?",
+      "answer": "Os atores e o final",
+      "wrong": [
+        {
+          "text": "O ritmo da história",
+          "note": "A história é lenta: a little slow."
+        },
+        {
+          "text": "A música",
+          "note": "Música não aparece no texto."
+        }
+      ],
+      "why": {
+        "rule": "-ed diz como a pessoa se sente: I'm bored. -ing diz como a coisa é: the movie is boring.",
+        "example": {
+          "target": "The game was exciting.",
+          "native": "O jogo foi emocionante."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Seu irmão ligou três vezes ontem à noite, e você só viu hoje.",
+      "lines": [
+        {
+          "who": "Irmão",
+          "text": "Why didn't you answer last night?"
+        }
+      ],
+      "answer": "Sorry, I was sleeping.",
+      "wrong": [
+        {
+          "text": "Sorry, I'm sleeping.",
+          "note": "I'm sleeping é agora, e você está acordado."
+        },
+        {
+          "text": "Sorry, I didn't sleeping.",
+          "note": "Com sleeping, use was: I was sleeping."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, was ou were vem antes da pessoa. Na negação, use wasn't ou weren't. Não entra did.",
+        "example": {
+          "target": "They weren't working.",
+          "native": "Eles não estavam trabalhando."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma amiga ouve a história do seu dia.",
+      "lines": [
+        {
+          "who": "Pam",
+          "text": "So the car stopped on the bridge. And then?"
+        }
+      ],
+      "answer": "Then we called my dad, and he came to help.",
+      "wrong": [
+        {
+          "text": "First, the car stopped on the bridge.",
+          "note": "Ela já sabe disso e quer saber o que veio depois."
+        },
+        {
+          "text": "Then we call my dad, and he comes to help.",
+          "note": "A história está no passado: called, came."
+        }
+      ],
+      "why": {
+        "rule": "Para pôr a história em ordem: first (primeiro), then (depois), after that (depois disso) e finally (finalmente).",
+        "example": {
+          "target": "Finally, the bus came.",
+          "native": "Finalmente, o ônibus chegou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "He left his jacket on the plane.",
+      "accepted": [
+        "Ele {deixou|esqueceu} {{a |}{jaqueta|sua jaqueta|jaqueta dele}|{o |}{casaco|seu casaco|casaco dele}} no avião"
+      ],
+      "traps": [
+        {
+          "match": "Ele perdeu o avião",
+          "note": "Left é “deixou”. Perder o avião seria missed the plane."
+        }
+      ],
+      "why": {
+        "rule": "Mais irregulares do passado: leave vira left, lose vira lost, find vira found, forget vira forgot, fly vira flew e tell vira told.",
+        "example": {
+          "target": "We left at noon.",
+          "native": "Nós saímos ao meio-dia."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "We were leaving when it started to rain.",
+      "accepted": [
+        "{Nós |}{estávamos saindo|estávamos indo embora|saíamos} quando começou a chover",
+        "A gente {estava saindo|estava indo embora} quando começou a chover"
+      ],
+      "traps": [
+        {
+          "match": "{Nós |}saímos quando parou de chover",
+          "note": "Started é “começou”. Parou seria stopped."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa vai no passado contínuo. A curta, que acontece no meio, vai no passado simples, muitas vezes com when: I was sleeping when you called.",
+        "example": {
+          "target": "It was snowing when we landed.",
+          "native": "Estava nevando quando pousamos."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Good evening, everyone. We're sorry, but tonight's flight to Dallas is canceled. Please go to the information desk.",
+      "question": "O que os passageiros devem fazer?",
+      "answer": "Ir ao balcão de informações",
+      "wrong": [
+        {
+          "text": "Esperar no portão",
+          "note": "O voo foi cancelado (canceled). Não adianta esperar."
+        },
+        {
+          "text": "Mostrar o passaporte",
+          "note": "Passaporte não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Flight é “voo”, gate é “portão de embarque” e boarding pass é “cartão de embarque”. Delayed quer dizer “atrasado”.",
+        "example": {
+          "target": "Can I see your boarding pass?",
+          "native": "Posso ver seu cartão de embarque?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "We wanted to go to the lake, but first we stopped to buy food. In the end, we stayed at the market all afternoon!",
+      "question": "Onde eles passaram a tarde?",
+      "answer": "No mercado",
+      "wrong": [
+        {
+          "text": "No lago",
+          "note": "Eles queriam ir ao lago, mas ficaram no mercado."
+        },
+        {
+          "text": "Em casa",
+          "note": "Casa não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Para pôr a história em ordem: first (primeiro), then (depois), after that (depois disso) e finally (finalmente).",
+        "example": {
+          "target": "First, we checked in.",
+          "native": "Primeiro, fizemos o check-in."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My first day at work wasn't scary at all. Everybody was friendly, but I was so tired at the end!",
+      "question": "Como a pessoa se sentiu no fim do dia?",
+      "answer": "Cansada",
+      "wrong": [
+        {
+          "text": "Com medo",
+          "note": "Wasn't scary at all: não deu medo nenhum."
+        },
+        {
+          "text": "Triste",
+          "note": "Triste seria sad. O áudio diz tired."
+        }
+      ],
+      "why": {
+        "rule": "-ed diz como a pessoa se sente: I'm bored. -ing diz como a coisa é: the movie is boring.",
+        "example": {
+          "target": "We were tired.",
+          "native": "Nós estávamos cansados."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I missed the first ten minutes of the class.",
+      "native": "Eu perdi os primeiros dez minutos da aula.",
+      "accepted": [
+        "I missed the first ten minutes of the class."
+      ],
+      "traps": [
+        {
+          "match": "I miss the first ten minutes of the class",
+          "note": "O áudio conta o passado: missed."
+        }
+      ],
+      "why": {
+        "rule": "“Perder” tem duas traduções. Miss é não chegar a tempo: miss the bus. Lose é não achar mais: lose your keys.",
+        "example": {
+          "target": "Hurry, or we'll miss the bus!",
+          "native": "Corra, ou vamos perder o ônibus!"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We weren't looking at the map.",
+      "native": "Nós não estávamos olhando o mapa.",
+      "accepted": [
+        "We weren't looking at the map."
+      ],
+      "traps": [
+        {
+          "match": "We were looking at the map",
+          "note": "O áudio nega: weren't."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, was ou were vem antes da pessoa. Na negação, use wasn't ou weren't. Não entra did.",
+        "example": {
+          "target": "What were you doing?",
+          "native": "O que você estava fazendo?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "It was cold, so I wore two sweaters.",
+      "native": "Estava frio, então eu usei dois suéteres.",
+      "accepted": [
+        "It was cold, so I wore two sweaters."
+      ],
+      "traps": [
+        {
+          "match": "It was cold, so I wear two sweaters",
+          "note": "Wear é presente. O áudio diz wore."
+        }
+      ],
+      "why": {
+        "rule": "Because traz o motivo, e so traz o resultado. I was tired, so I slept é igual a I slept because I was tired.",
+        "example": {
+          "target": "It was late, so we took a taxi.",
+          "native": "Estava tarde, então pegamos um táxi."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My parents ___ in the garden when I arrived.",
+      "native": "Meus pais estavam trabalhando no jardim quando cheguei.",
+      "options": [
+        "were working",
+        "was working",
+        "are working"
+      ],
+      "accepted": [
+        "were working"
+      ],
+      "traps": [
+        {
+          "match": "was working",
+          "note": "Parents é plural: were."
+        },
+        {
+          "match": "are working",
+          "note": "Are é presente. A história está no passado."
+        }
+      ],
+      "why": {
+        "rule": "Para uma ação em andamento no passado, use was ou were + verbo com -ing: I was sleeping é “eu estava dormindo”.",
+        "example": {
+          "target": "They were talking.",
+          "native": "Eles estavam conversando."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I was late ___ I couldn't find a parking space.",
+      "native": "Eu me atrasei porque não achei vaga.",
+      "options": [
+        "because",
+        "so",
+        "then"
+      ],
+      "accepted": [
+        "because"
+      ],
+      "traps": [
+        {
+          "match": "so",
+          "note": "So traria o resultado. Não achar vaga é o motivo: because."
+        },
+        {
+          "match": "then",
+          "note": "Then só dá a ordem dos fatos."
+        }
+      ],
+      "why": {
+        "rule": "Because traz o motivo, e so traz o resultado. I was tired, so I slept é igual a I slept because I was tired.",
+        "example": {
+          "target": "I stayed home because I was sick.",
+          "native": "Fiquei em casa porque estava doente."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I was ___ when I heard the news.",
+      "native": "Eu fiquei surpreso quando ouvi a notícia.",
+      "options": [
+        "surprised",
+        "surprising",
+        "surprise"
+      ],
+      "accepted": [
+        "surprised"
+      ],
+      "traps": [
+        {
+          "match": "surprising",
+          "note": "Surprising é a notícia. Quem sente é surprised."
+        },
+        {
+          "match": "surprise",
+          "note": "Surprise é “surpresa”, o substantivo. Depois de was, use surprised."
+        }
+      ],
+      "why": {
+        "rule": "-ed diz como a pessoa se sente: I'm bored. -ing diz como a coisa é: the movie is boring.",
+        "example": {
+          "target": "Her job is interesting.",
+          "native": "O trabalho dela é interessante."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We don't have ___ luggage.",
+      "native": "Nós não temos muita bagagem.",
+      "options": [
+        "much",
+        "many",
+        "a"
+      ],
+      "accepted": [
+        "much"
+      ],
+      "traps": [
+        {
+          "match": "many",
+          "note": "Many é para o que se conta. Luggage não se conta: much."
+        },
+        {
+          "match": "a",
+          "note": "Luggage não se conta e não leva a."
+        }
+      ],
+      "why": {
+        "rule": "Luggage não se conta em inglês: nunca luggages nem a luggage. Para contar malas, use bags ou suitcases.",
+        "example": {
+          "target": "We have two suitcases.",
+          "native": "Nós temos duas malas."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eu perdi meus óculos”?",
+      "answer": "I lost my glasses.",
+      "wrong": [
+        {
+          "text": "I missed my glasses.",
+          "note": "Miss é não chegar a tempo ou sentir falta."
+        },
+        {
+          "text": "I losed my glasses.",
+          "note": "Lose é irregular: lost."
+        }
+      ],
+      "why": {
+        "rule": "“Perder” tem duas traduções. Miss é não chegar a tempo: miss the bus. Lose é não achar mais: lose your keys.",
+        "example": {
+          "target": "I missed the last train.",
+          "native": "Eu perdi o último trem."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como perguntar “Ela estava chorando?”",
+      "answer": "Was she crying?",
+      "wrong": [
+        {
+          "text": "Did she crying?",
+          "note": "Com crying, use was. Did pede o verbo simples."
+        },
+        {
+          "text": "Is she crying?",
+          "note": "Is é presente: “ela está chorando?”."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, was ou were vem antes da pessoa. Na negação, use wasn't ou weren't. Não entra did.",
+        "example": {
+          "target": "I wasn't listening.",
+          "native": "Eu não estava ouvindo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase quer dizer que as duas ações aconteceram ao mesmo tempo?",
+      "answer": "While he was cooking, I was cleaning.",
+      "wrong": [
+        {
+          "text": "He cooked, and then I cleaned.",
+          "note": "Then mostra que uma veio depois da outra."
+        },
+        {
+          "text": "First he cooked, and after that I cleaned.",
+          "note": "After that mostra que uma veio depois da outra."
+        }
+      ],
+      "why": {
+        "rule": "While é “enquanto” e vem antes da ação longa: while I was waiting, I read a book.",
+        "example": {
+          "target": "He called while we were driving.",
+          "native": "Ele ligou enquanto estávamos dirigindo."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "My uncle telled us the story.",
+      "native": "Meu tio nos contou a história.",
+      "accepted": [
+        "My uncle told us the story"
+      ],
+      "traps": [
+        {
+          "match": "My uncle told to us the story",
+          "note": "Tell vem direto com a pessoa: told us."
+        }
+      ],
+      "why": {
+        "rule": "Mais irregulares do passado: leave vira left, lose vira lost, find vira found, forget vira forgot, fly vira flew e tell vira told.",
+        "example": {
+          "target": "I forgot my umbrella.",
+          "native": "Eu esqueci meu guarda-chuva."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "We was driving home when the car stopped.",
+      "native": "Nós estávamos indo de carro para casa quando o carro parou.",
+      "accepted": [
+        "We were driving home when the car stopped"
+      ],
+      "traps": [
+        {
+          "match": "We are driving home when the car stopped",
+          "note": "A história está no passado: were."
+        }
+      ],
+      "why": {
+        "rule": "A ação longa vai no passado contínuo. A curta, que acontece no meio, vai no passado simples, muitas vezes com when: I was sleeping when you called.",
+        "example": {
+          "target": "I was reading when the lights went out.",
+          "native": "Eu estava lendo quando a luz acabou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I have three luggages.",
+      "native": "Eu tenho três malas.",
+      "accepted": [
+        "I have three {bags|suitcases|pieces of luggage}"
+      ],
+      "traps": [
+        {
+          "match": "I have three luggage",
+          "note": "Luggage não se conta. Para contar, use bags ou suitcases."
+        }
+      ],
+      "why": {
+        "rule": "Luggage não se conta em inglês: nunca luggages nem a luggage. Para contar malas, use bags ou suitcases.",
+        "example": {
+          "target": "Is this your luggage?",
+          "native": "Esta é a sua bagagem?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Um homem estava lendo jornal no trem.",
+      "tokens": [
+        "A",
+        "man",
+        "was",
+        "reading",
+        "a",
+        "newspaper",
+        "on",
+        "the",
+        "train",
+        "were",
+        "read",
+        "did"
+      ],
+      "accepted": [
+        "A man was reading a newspaper on the train."
+      ],
+      "traps": [
+        {
+          "match": "A man were reading a newspaper on the train",
+          "note": "Um homem só: was."
+        }
+      ],
+      "why": {
+        "rule": "Para uma ação em andamento no passado, use was ou were + verbo com -ing: I was sleeping é “eu estava dormindo”.",
+        "example": {
+          "target": "She was wearing a red coat.",
+          "native": "Ela estava usando um casaco vermelho."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela me ligou enquanto eu estava correndo.",
+      "tokens": [
+        "She",
+        "called",
+        "me",
+        "while",
+        "I",
+        "was",
+        "running",
+        "were",
+        "run",
+        "did"
+      ],
+      "accepted": [
+        "She called me while I was running."
+      ],
+      "traps": [
+        {
+          "match": "She called me while I were running",
+          "note": "Com I, use was."
+        }
+      ],
+      "why": {
+        "rule": "While é “enquanto” e vem antes da ação longa: while I was waiting, I read a book.",
+        "example": {
+          "target": "While they were shopping, it rained.",
+          "native": "Enquanto eles faziam compras, choveu."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "A aula não foi chata.",
+      "tokens": [
+        "The",
+        "class",
+        "wasn't",
+        "boring",
+        "bored",
+        "didn't",
+        "no"
+      ],
+      "accepted": [
+        "The class wasn't boring."
+      ],
+      "traps": [
+        {
+          "match": "The class wasn't bored",
+          "note": "Bored é como a pessoa se sente. A aula é boring."
+        }
+      ],
+      "why": {
+        "rule": "-ed diz como a pessoa se sente: I'm bored. -ing diz como a coisa é: the movie is boring.",
+        "example": {
+          "target": "I'm interested in history.",
+          "native": "Eu me interesso por história."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu esqueci minhas chaves no hotel.",
+      "accepted": [
+        "I {forgot|left} my keys {at|in} the hotel"
+      ],
+      "traps": [
+        {
+          "match": "I forgot my keys in hotel",
+          "note": "Hotel precisa do artigo: at the hotel."
+        },
+        {
+          "match": "I forget my keys at the hotel",
+          "note": "Forget é presente. O passado é forgot."
+        }
+      ],
+      "why": {
+        "rule": "Mais irregulares do passado: leave vira left, lose vira lost, find vira found, forget vira forgot, fly vira flew e tell vira told.",
+        "example": {
+          "target": "He found his keys.",
+          "native": "Ele achou as chaves."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que eles estavam comendo?",
+      "accepted": [
+        "What were they eating"
+      ],
+      "traps": [
+        {
+          "match": "What they were eating",
+          "note": "Na pergunta, were vem antes de they."
+        },
+        {
+          "match": "What did they eating",
+          "note": "Com eating, use were."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, was ou were vem antes da pessoa. Na negação, use wasn't ou weren't. Não entra did.",
+        "example": {
+          "target": "Was he driving?",
+          "native": "Ele estava dirigindo?"
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estava tarde, então nós pegamos um táxi.",
+      "accepted": [
+        "It was late, so we {took|got|caught} a {taxi|cab}"
+      ],
+      "traps": [
+        {
+          "match": "It was late because we took a taxi",
+          "note": "Because daria o motivo. Aqui vem o resultado: so."
+        },
+        {
+          "match": "Was late, so we took a taxi",
+          "note": "Falta o sujeito it."
+        }
+      ],
+      "why": {
+        "rule": "Because traz o motivo, e so traz o resultado. I was tired, so I slept é igual a I slept because I was tired.",
+        "example": {
+          "target": "I was hungry, but the café was closed.",
+          "native": "Eu estava com fome, mas o café estava fechado."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I was sleeping when the plane landed.",
+      "native": "Eu estava dormindo quando o avião pousou.",
+      "why": {
+        "rule": "A ação longa vai no passado contínuo. A curta, que acontece no meio, vai no passado simples, muitas vezes com when: I was sleeping when you called.",
+        "example": {
+          "target": "We were eating when he arrived.",
+          "native": "Nós estávamos comendo quando ele chegou."
+        }
+      }
+    },
+    {
+      "id": "en-a2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "The trip was tiring, but I'm really happy.",
+      "native": "A viagem foi cansativa, mas estou muito feliz.",
+      "why": {
+        "rule": "-ed diz como a pessoa se sente: I'm bored. -ing diz como a coisa é: the movie is boring.",
+        "example": {
+          "target": "The game was exciting.",
+          "native": "O jogo foi emocionante."
+        }
+      }
+    }
+  ]
+}

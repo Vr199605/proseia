@@ -1,0 +1,2353 @@
+{
+  "id": "en-b2-u2",
+  "lang": "en",
+  "level": "b2",
+  "number": 2,
+  "title": "E se tivesse sido diferente?",
+  "objective": "Falar de decisões, arrependimentos e do que poderia ter acontecido",
+  "vocabulary": [
+    {
+      "term": "go off",
+      "native": "tocar, disparar",
+      "example": {
+        "target": "The alarm went off at five.",
+        "native": "O alarme tocou às cinco."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "instead of",
+      "native": "em vez de",
+      "example": {
+        "target": "Tea instead of coffee, please.",
+        "native": "Chá em vez de café, por favor."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "tidy",
+      "native": "arrumado",
+      "example": {
+        "target": "Her room is always tidy.",
+        "native": "O quarto dela está sempre arrumado."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "invitation",
+      "native": "convite",
+      "example": {
+        "target": "We lost the invitation.",
+        "native": "Perdemos o convite."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "mold",
+      "native": "mofo",
+      "example": {
+        "target": "There's mold on the wall.",
+        "native": "Há mofo na parede."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "should have",
+      "native": "devia ter",
+      "example": {
+        "target": "I should have asked.",
+        "native": "Eu devia ter perguntado."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "could have",
+      "native": "podia ter",
+      "example": {
+        "target": "It could have been me.",
+        "native": "Podia ter sido eu."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "trust",
+      "native": "confiar em",
+      "example": {
+        "target": "I don't trust him.",
+        "native": "Não confio nele."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "charge",
+      "native": "carregar (bateria)",
+      "example": {
+        "target": "Charge your phone.",
+        "native": "Carregue seu celular."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "accountant",
+      "native": "contador",
+      "example": {
+        "target": "My accountant is honest.",
+        "native": "Meu contador é honesto."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "own",
+      "native": "ter, possuir",
+      "example": {
+        "target": "Who owns this land?",
+        "native": "De quem é esta terra?"
+      },
+      "lesson": 3
+    },
+    {
+      "term": "lie",
+      "native": "mentir",
+      "example": {
+        "target": "Don't lie to me.",
+        "native": "Não minta para mim."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "reach",
+      "native": "alcançar",
+      "example": {
+        "target": "I can't reach the shelf.",
+        "native": "Não alcanço a prateleira."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "regret",
+      "native": "arrepender-se de",
+      "example": {
+        "target": "You'll regret it.",
+        "native": "Você vai se arrepender."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "if only",
+      "native": "se ao menos",
+      "example": {
+        "target": "If only it were true!",
+        "native": "Se ao menos fosse verdade!"
+      },
+      "lesson": 4
+    },
+    {
+      "term": "receipt",
+      "native": "recibo",
+      "example": {
+        "target": "Keep the receipt.",
+        "native": "Guarde o recibo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "give away",
+      "native": "doar",
+      "example": {
+        "target": "I gave away my old books.",
+        "native": "Doei meus livros velhos."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "spelling",
+      "native": "ortografia",
+      "example": {
+        "target": "Check your spelling.",
+        "native": "Confira sua ortografia."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "otherwise",
+      "native": "senão, caso contrário",
+      "example": {
+        "target": "Otherwise, we'll starve.",
+        "native": "Senão, vamos passar fome."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "or else",
+      "native": "senão",
+      "example": {
+        "target": "Run, or else!",
+        "native": "Corra, senão!"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "spare key",
+      "native": "chave reserva",
+      "example": {
+        "target": "The spare key is lost.",
+        "native": "A chave reserva sumiu."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "oversleep, overslept",
+      "native": "dormir demais",
+      "example": {
+        "target": "I overslept again.",
+        "native": "Dormi demais de novo."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "turn back",
+      "native": "voltar atrás",
+      "example": {
+        "target": "It's too late to turn back.",
+        "native": "É tarde demais para voltar."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "third-conditional",
+      "title": "O passado que não aconteceu",
+      "explanation": [
+        "If + had + particípio, would have + particípio. Nada disso aconteceu de verdade.",
+        "Could have e might have também cabem na segunda parte."
+      ],
+      "table": {
+        "head": [
+          "Parte",
+          "Forma"
+        ],
+        "rows": [
+          [
+            "condição",
+            "If I had known"
+          ],
+          [
+            "resultado",
+            "I would have come / I might have come"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "If she had called, I'd have answered.",
+          "native": "Se ela tivesse ligado, eu teria atendido."
+        },
+        {
+          "target": "We might have won if you'd played.",
+          "native": "Talvez tivéssemos ganhado se você tivesse jogado."
+        }
+      ],
+      "watchOut": "O 'd de if I'd known é had. O de I'd have come é would."
+    },
+    {
+      "id": "mixed-conditionals",
+      "title": "Misturar passado e presente",
+      "explanation": [
+        "Passado que muda o presente: If I had studied, I'd have a better job now.",
+        "Característica de hoje que muda o passado: If I weren't afraid, I'd have jumped."
+      ],
+      "table": {
+        "head": [
+          "Condição",
+          "Resultado"
+        ],
+        "rows": [
+          [
+            "had + particípio",
+            "would + verbo (agora)"
+          ],
+          [
+            "passado simples",
+            "would have + particípio (antes)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "If they'd left on time, they'd be here.",
+          "native": "Se tivessem saído na hora, estariam aqui."
+        },
+        {
+          "target": "If I had more patience, I'd have waited.",
+          "native": "Se eu tivesse mais paciência, teria esperado."
+        }
+      ]
+    },
+    {
+      "id": "past-modals",
+      "title": "Should have, could have, needn't have",
+      "explanation": [
+        "Todos usam have + particípio, para qualquer pessoa."
+      ],
+      "table": {
+        "head": [
+          "Forma",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "should have gone",
+            "era o certo e não foi"
+          ],
+          [
+            "shouldn't have gone",
+            "foi e não devia"
+          ],
+          [
+            "could have gone",
+            "era possível e não foi"
+          ],
+          [
+            "needn't have gone",
+            "foi sem precisar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "You shouldn't have waited for me.",
+          "native": "Você não devia ter me esperado."
+        },
+        {
+          "target": "I could have danced all night.",
+          "native": "Eu podia ter dançado a noite toda."
+        }
+      ],
+      "watchOut": "Na fala soa como “should of”, mas nunca se escreve assim."
+    },
+    {
+      "id": "wish-past",
+      "title": "Wish, if only e regret",
+      "explanation": [
+        "Wish + had + particípio lamenta o passado. If only é mais intenso. Regret + -ing diz de que você se arrepende."
+      ],
+      "examples": [
+        {
+          "target": "If only I had listened!",
+          "native": "Se ao menos eu tivesse escutado!"
+        },
+        {
+          "target": "I regret not going to the party.",
+          "native": "Eu me arrependo de não ter ido à festa."
+        }
+      ],
+      "watchOut": "I wish I knew é sobre agora. I wish I had known é sobre antes."
+    }
+  ],
+  "dialogue": {
+    "title": "O carro amarelo",
+    "setting": "Marta e o irmão, Dario, esperam o guincho na beira da estrada.",
+    "lines": [
+      {
+        "who": "Marta",
+        "text": "If you had checked the oil, we wouldn't be here.",
+        "native": "Se você tivesse olhado o óleo, não estaríamos aqui."
+      },
+      {
+        "who": "Dario",
+        "text": "If you hadn't wanted a yellow car, I'd have bought a good one.",
+        "native": "Se você não quisesse um carro amarelo, eu teria comprado um bom."
+      },
+      {
+        "who": "Marta",
+        "text": "You should have told me it was thirty years old!",
+        "native": "Você devia ter me contado que ele tinha trinta anos!"
+      },
+      {
+        "who": "Dario",
+        "text": "You should have asked!",
+        "native": "Você devia ter perguntado!"
+      },
+      {
+        "who": "Marta",
+        "text": "I wish we had taken the train.",
+        "native": "Queria que tivéssemos ido de trem."
+      },
+      {
+        "who": "Dario",
+        "text": "Look at the bright side. It could have broken down in the tunnel.",
+        "native": "Veja o lado bom. Ele podia ter quebrado no túnel."
+      },
+      {
+        "who": "Marta",
+        "text": "That's true. And without this disaster, we'd never have stopped here.",
+        "native": "É verdade. E, sem este desastre, nunca teríamos parado aqui."
+      },
+      {
+        "who": "Dario",
+        "text": "It's actually a beautiful view.",
+        "native": "Na verdade, a vista é linda."
+      },
+      {
+        "who": "Marta",
+        "text": "It is. Do you regret buying it?",
+        "native": "É mesmo. Você se arrepende de ter comprado o carro?"
+      },
+      {
+        "who": "Dario",
+        "text": "Never. But if only it had a radio!",
+        "native": "Nunca. Mas se ao menos ele tivesse rádio!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en-b2-u2-l1",
+      "kind": "lesson",
+      "title": "Se eu soubesse…",
+      "goal": "Imaginar um passado diferente",
+      "icon": "road",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "If the alarm ___ off, I wouldn't have missed the flight.",
+          "native": "Se o despertador tivesse tocado, eu não teria perdido o voo.",
+          "options": [
+            "had gone",
+            "would have gone",
+            "has gone"
+          ],
+          "accepted": [
+            "had gone"
+          ],
+          "traps": [
+            {
+              "match": "would have gone",
+              "note": "Would have não entra na parte do if."
+            },
+            {
+              "match": "has gone",
+              "note": "O passado imaginário pede had + particípio."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If I had known, I would have called.",
+              "native": "Se eu soubesse, teria ligado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "If she hadn't lost her keys,",
+              "b": "she'd have been on time."
+            },
+            {
+              "a": "If I'd had your number,",
+              "b": "I'd have texted you."
+            },
+            {
+              "a": "If the soup hadn't been so salty,",
+              "b": "we'd have finished it."
+            },
+            {
+              "a": "If you'd worn a coat,",
+              "b": "you wouldn't have caught a cold."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "We'd have won if he had played.",
+              "native": "Teríamos ganhado se ele tivesse jogado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“If he had apologized, she would have stayed.” O que aconteceu?",
+          "answer": "Ele não se desculpou, e ela foi embora",
+          "wrong": [
+            {
+              "text": "Ele se desculpou, e ela ficou",
+              "note": "Had apologized, aqui, é imaginário: não aconteceu."
+            },
+            {
+              "text": "Ela ainda está decidindo",
+              "note": "Would have stayed fala de um passado já encerrado."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If it hadn't rained, we'd have gone out.",
+              "native": "Se não tivesse chovido, teríamos saído."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu teria ido se você tivesse me convidado.",
+          "tokens": [
+            "I",
+            "would",
+            "have",
+            "gone",
+            "if",
+            "you",
+            "had",
+            "invited",
+            "me",
+            "would've",
+            "went",
+            "has"
+          ],
+          "accepted": [
+            "I would have gone if you had invited me."
+          ],
+          "traps": [
+            {
+              "match": "I would have gone if you would have invited me",
+              "note": "Would have não entra na parte do if."
+            }
+          ],
+          "why": {
+            "rule": "Would have não entra na parte do if: If I had seen you, nunca If I would have seen you.",
+            "example": {
+              "target": "If you had asked, I'd have helped.",
+              "native": "Se você tivesse pedido, eu teria ajudado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "If I'd turned left instead of right that morning, I wouldn't have hit your mother's car, I wouldn't have met you, and we wouldn't be sitting here now with four children. So yes, I'm a terrible driver. Thank goodness.",
+          "question": "Como a pessoa vê o acidente hoje?",
+          "answer": "Como sorte",
+          "wrong": [
+            {
+              "text": "Como um arrependimento",
+              "note": "Thank goodness: sem ele, não teria conhecido o marido ou a esposa."
+            },
+            {
+              "text": "Como culpa da sogra",
+              "note": "Quem bateu no carro foi quem fala."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If I had known, I would have called.",
+              "native": "Se eu soubesse, teria ligado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Se eu tivesse visto você, teria dito oi.",
+          "accepted": [
+            "If I had seen you{,|} I would have said {hi|hello}",
+            "I would have said {hi|hello} if I had seen you"
+          ],
+          "traps": [
+            {
+              "match": "If I would have seen you, I would have said hi",
+              "note": "Would have não entra na parte do if."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "We'd have won if he had played.",
+              "native": "Teríamos ganhado se ele tivesse jogado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "If you'd listened, you'd have heard it.",
+          "native": "Se você tivesse escutado, teria ouvido.",
+          "accepted": [
+            "If you'd listened, you'd have heard it."
+          ],
+          "traps": [
+            {
+              "match": "If you listened, you'd have heard it",
+              "note": "O áudio diz you'd listened, forma curta de you had listened."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If it hadn't rained, we'd have gone out.",
+              "native": "Se não tivesse chovido, teríamos saído."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "If I would have known the price, I would have ordered water.",
+          "native": "Se eu soubesse o preço, teria pedido água.",
+          "accepted": [
+            "If I had known the price{,|} I would have ordered water"
+          ],
+          "traps": [
+            {
+              "match": "If I have known the price, I would have ordered water",
+              "note": "O passado imaginário pede had known."
+            }
+          ],
+          "why": {
+            "rule": "Would have não entra na parte do if: If I had seen you, nunca If I would have seen you.",
+            "example": {
+              "target": "If they had left earlier, they'd have caught it.",
+              "native": "Se tivessem saído antes, teriam pegado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua amiga chega atrasada à festa surpresa e estraga a surpresa.",
+          "lines": [
+            {
+              "who": "Gwen",
+              "text": "Why did nobody tell me it was a surprise?"
+            }
+          ],
+          "answer": "If you'd read the invitation, you'd have known.",
+          "wrong": [
+            {
+              "text": "If you'd have read the invitation, you'd known.",
+              "note": "É o contrário: had read na parte do if, e would have known na outra."
+            },
+            {
+              "text": "If you read the invitation, you'll know.",
+              "note": "A festa já aconteceu: had read, would have known."
+            }
+          ],
+          "followUp": {
+            "who": "Gwen",
+            "text": "There was an invitation?"
+          },
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If I had known, I would have called.",
+              "native": "Se eu soubesse, teria ligado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Pequenas coisas, grandes efeitos",
+          "text": "In 1928, Alexander Fleming went on vacation and left his laboratory in a mess. When he came back, mold had grown on one of his dishes and killed the bacteria around it. If he had been a tidier man, penicillin might have been discovered years later. Think about that the next time someone criticizes your desk.",
+          "question": "O que ajudou na descoberta?",
+          "answer": "A desordem de Fleming",
+          "wrong": [
+            {
+              "text": "Um experimento planejado",
+              "note": "O mofo cresceu porque o laboratório ficou bagunçado."
+            },
+            {
+              "text": "As férias dos colegas",
+              "note": "Quem tirou férias foi o próprio Fleming."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "We'd have won if he had played.",
+              "native": "Teríamos ganhado se ele tivesse jogado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "If I had known, I would have told you.",
+          "native": "Se eu soubesse, teria te contado.",
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If it hadn't rained, we'd have gone out.",
+              "native": "Se não tivesse chovido, teríamos saído."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "It would have been worse if we had stayed.",
+          "accepted": [
+            "{Teria sido|Seria} pior se {nós |}{tivéssemos ficado|tivéssemos permanecido}",
+            "{Teria sido|Seria} pior se a gente tivesse ficado"
+          ],
+          "traps": [
+            {
+              "match": "{Vai ser|Foi} pior {se|porque} {nós |}{ficarmos|ficamos}",
+              "note": "Would have been é “teria sido”: não aconteceu."
+            }
+          ],
+          "why": {
+            "rule": "Para imaginar um passado diferente: if + had + particípio, e na outra parte would have + particípio.",
+            "example": {
+              "target": "If I had known, I would have called.",
+              "native": "Se eu soubesse, teria ligado."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-b2-u2-l2",
+      "kind": "lesson",
+      "title": "Você devia ter me avisado!",
+      "goal": "Criticar e se arrepender do que passou",
+      "icon": "face",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "You ___ have shouted at him. He's only a child.",
+          "native": "Você não devia ter gritado com ele. É só uma criança.",
+          "options": [
+            "shouldn't",
+            "mustn't",
+            "didn't should"
+          ],
+          "accepted": [
+            "shouldn't"
+          ],
+          "traps": [
+            {
+              "match": "mustn't",
+              "note": "Mustn't have não se usa para criticar. Para o que foi feito e não devia, shouldn't have."
+            },
+            {
+              "match": "didn't should",
+              "note": "Should não vai com didn't."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "You should have told me.",
+              "native": "Você devia ter me contado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "I ate six doughnuts.",
+              "b": "You shouldn't have eaten so many."
+            },
+            {
+              "a": "I got lost.",
+              "b": "You should have taken a map."
+            },
+            {
+              "a": "My phone died.",
+              "b": "You should have charged it."
+            },
+            {
+              "a": "I told him the secret.",
+              "b": "You shouldn't have trusted him."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "I shouldn't have eaten so much.",
+              "native": "Eu não devia ter comido tanto."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“You needn't have brought a present.” O que aconteceu?",
+          "answer": "A pessoa levou um presente sem precisar",
+          "wrong": [
+            {
+              "text": "A pessoa não levou presente",
+              "note": "Needn't have + particípio mostra que ela levou, sim."
+            },
+            {
+              "text": "A pessoa era obrigada a levar",
+              "note": "Needn't é “não precisava”."
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "You could have been hurt!",
+              "native": "Você podia ter se machucado!"
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu devia ter escutado minha mãe.",
+          "tokens": [
+            "I",
+            "should",
+            "have",
+            "listened",
+            "to",
+            "my",
+            "mother",
+            "must",
+            "had",
+            "listen"
+          ],
+          "accepted": [
+            "I should have listened to my mother."
+          ],
+          "traps": [
+            {
+              "match": "I should had listened to my mother",
+              "note": "Depois de should, sempre have."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "They should have left earlier.",
+              "native": "Eles deviam ter saído mais cedo."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "You could have called. You could have sent a message. You could have sent a pigeon! I made dinner for ten, and I've been eating lasagna since Sunday.",
+          "question": "Por que a pessoa está brava?",
+          "answer": "Ninguém avisou que não vinha",
+          "wrong": [
+            {
+              "text": "O jantar ficou ruim",
+              "note": "A lasanha foi comida a semana toda. O problema foi a falta de aviso."
+            },
+            {
+              "text": "Recebeu um pombo",
+              "note": "O pombo é só uma ironia sobre jeitos de avisar."
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "He could have been a doctor.",
+              "native": "Ele poderia ter sido médico."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Nós devíamos ter reservado uma mesa.",
+          "accepted": [
+            "We should have {booked|reserved} a table",
+            "We ought to have {booked|reserved} a table"
+          ],
+          "traps": [
+            {
+              "match": "We should had booked a table",
+              "note": "Depois de should, sempre have."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "You should have told me.",
+              "native": "Você devia ter me contado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "She could have won if she'd tried.",
+          "native": "Ela poderia ter ganhado se tivesse tentado.",
+          "accepted": [
+            "She could have won if she'd tried."
+          ],
+          "traps": [
+            {
+              "match": "She could of won if she'd tried",
+              "note": "O som é parecido, mas se escreve could have."
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "You needn't have cooked.",
+              "native": "Você não precisava ter cozinhado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "You should told me about the party.",
+          "native": "Você devia ter me contado da festa.",
+          "accepted": [
+            "You should have told me about the party",
+            "You ought to have told me about the party"
+          ],
+          "traps": [
+            {
+              "match": "You should have tell me about the party",
+              "note": "Depois de have, o particípio: told."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "I shouldn't have eaten so much.",
+              "native": "Eu não devia ter comido tanto."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Seu irmão pintou a cozinha de laranja sem perguntar a ninguém.",
+          "lines": [
+            {
+              "who": "Irmão",
+              "text": "So? Do you love it?"
+            }
+          ],
+          "answer": "It's… bright. You should have asked us first.",
+          "wrong": [
+            {
+              "text": "It's… bright. You must have asked us first.",
+              "note": "Must have asked seria uma dedução: “você deve ter perguntado”."
+            },
+            {
+              "text": "It's… bright. You should ask us first yesterday.",
+              "note": "A pintura já aconteceu: should have asked."
+            }
+          ],
+          "followUp": {
+            "who": "Irmão",
+            "text": "I'll take that as a yes."
+          },
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "They should have left earlier.",
+              "native": "Eles deviam ter saído mais cedo."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Carta nunca enviada",
+          "text": "Dear Tom, I should have written this in 1987. I should have run after you at the station, but I had just bought a sandwich, and there was a line behind me. I've thought about you often. I've also thought about that sandwich. It wasn't even good.",
+          "question": "O que a pessoa lamenta?",
+          "answer": "Não ter ido atrás de Tom",
+          "wrong": [
+            {
+              "text": "Não ter comido o sanduíche",
+              "note": "Ela ficou com o sanduíche, e nem era bom."
+            },
+            {
+              "text": "Ter escrito a carta em 1987",
+              "note": "I should have written this in 1987: ela não escreveu."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "You should have told me.",
+              "native": "Você devia ter me contado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "I shouldn't have said that. I'm sorry.",
+          "native": "Eu não devia ter dito isso. Desculpe.",
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "I shouldn't have eaten so much.",
+              "native": "Eu não devia ter comido tanto."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "You could have told me the truth.",
+          "accepted": [
+            "{Você |}{podia|poderia} ter {me |}{contado|dito|falado} a verdade{ para mim|}"
+          ],
+          "traps": [
+            {
+              "match": "{Você |}{pode|poderá} me {contar|dizer} a verdade",
+              "note": "Could have told é “podia ter contado”: já passou."
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "You could have been hurt!",
+              "native": "Você podia ter se machucado!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-b2-u2-l3",
+      "kind": "lesson",
+      "title": "Hoje seria outra vida",
+      "goal": "Ligar o passado ao presente",
+      "icon": "house",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "If I hadn't drunk three coffees, I ___ sleeping now.",
+          "native": "Se eu não tivesse tomado três cafés, estaria dormindo agora.",
+          "options": [
+            "would be",
+            "would have been",
+            "will be"
+          ],
+          "accepted": [
+            "would be"
+          ],
+          "traps": [
+            {
+              "match": "would have been",
+              "note": "Now mostra que o efeito é no presente: would be."
+            },
+            {
+              "match": "will be",
+              "note": "A situação é imaginária: would be."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If we'd bought that house, we'd be rich now.",
+              "native": "Se tivéssemos comprado aquela casa, estaríamos ricos agora."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "If I'd studied law,",
+              "b": "I'd be a judge today."
+            },
+            {
+              "a": "If we hadn't missed the bus,",
+              "b": "we'd be home by now."
+            },
+            {
+              "a": "If she weren't so shy,",
+              "b": "she'd have asked you to dance."
+            },
+            {
+              "a": "If he didn't live so far,",
+              "b": "he'd have come to the wedding."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If he hadn't moved, he'd still work here.",
+              "native": "Se ele não tivesse se mudado, ainda trabalharia aqui."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“If I had learned Italian, I'd live in Rome.” Onde a pessoa mora?",
+          "answer": "Fora de Roma",
+          "wrong": [
+            {
+              "text": "Em Roma",
+              "note": "I'd live é imaginário: ela não mora lá."
+            },
+            {
+              "text": "Ela morou em Roma e saiu",
+              "note": "A frase não diz que ela já morou lá."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If I were braver, I'd have told her.",
+              "native": "Se eu fosse mais corajoso, teria contado a ela."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Se você tivesse me escutado, não estaríamos perdidos.",
+          "tokens": [
+            "If",
+            "you",
+            "had",
+            "listened",
+            "to",
+            "me",
+            "we",
+            "wouldn't",
+            "be",
+            "lost",
+            "would",
+            "been",
+            "weren't"
+          ],
+          "accepted": [
+            "If you had listened to me, we wouldn't be lost."
+          ],
+          "traps": [
+            {
+              "match": "If you had listened to me, we wouldn't been lost",
+              "note": "O efeito é no presente: wouldn't be."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If we'd bought that house, we'd be rich now.",
+              "native": "Se tivéssemos comprado aquela casa, estaríamos ricos agora."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "If my grandfather hadn't sold the farm in 1960, I'd own half of the city center now. He sold it for a horse and a radio. The horse, they say, was lovely.",
+          "question": "O que a pessoa quer dizer?",
+          "answer": "Que a venda foi um péssimo negócio",
+          "wrong": [
+            {
+              "text": "Que o avô ficou rico",
+              "note": "Ele trocou a terra por um cavalo e um rádio."
+            },
+            {
+              "text": "Que ela tem metade do centro",
+              "note": "I'd own é imaginário: ela não tem."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If he hadn't moved, he'd still work here.",
+              "native": "Se ele não tivesse se mudado, ainda trabalharia aqui."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Se eu tivesse dormido mais, não estaria tão cansado agora.",
+          "accepted": [
+            "If I had slept more{,|} I {wouldn't|would not} be so tired now",
+            "I {wouldn't|would not} be so tired now if I had slept more"
+          ],
+          "traps": [
+            {
+              "match": "If I had slept more, I wouldn't have been so tired now",
+              "note": "Now pede o efeito no presente: wouldn't be."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If I were braver, I'd have told her.",
+              "native": "Se eu fosse mais corajoso, teria contado a ela."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Pense numa decisão importante da sua vida. Escreva em inglês, em pelo menos 60 palavras, como as coisas seriam hoje se você tivesse decidido de outro jeito.",
+          "minWords": 60,
+          "model": "Ten years ago, I was offered a job in Manaus, and I said no. If I had accepted it, I would probably speak Spanish now, because I'd have worked with people from Peru. I might be living in a house by the river. On the other hand, I wouldn't have met my wife, and our daughter wouldn't exist. I sometimes wonder what that other life would be like, but I don't regret my decision.",
+          "checklist": [
+            "Usei if + had + particípio",
+            "Usei would + verbo para o presente",
+            "Usei would have + particípio para o passado",
+            "Não usei would depois de if"
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If we'd bought that house, we'd be rich now.",
+              "native": "Se tivéssemos comprado aquela casa, estaríamos ricos agora."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "If she took the job, she would be in Paris now. She said no last year.",
+          "native": "Se ela tivesse aceitado o emprego, estaria em Paris agora. Ela recusou no ano passado.",
+          "accepted": [
+            "If she had taken the job{,|} she would be in Paris now. She said no last year"
+          ],
+          "traps": [
+            {
+              "match": "If she had took the job, she would be in Paris now. She said no last year",
+              "note": "O particípio de take é taken."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If he hadn't moved, he'd still work here.",
+              "native": "Se ele não tivesse se mudado, ainda trabalharia aqui."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Vocês chegaram ao cinema, e os ingressos acabaram.",
+          "lines": [
+            {
+              "who": "Ola",
+              "text": "Sold out! I can't believe it."
+            }
+          ],
+          "answer": "If we'd bought them online, we'd be sitting inside now.",
+          "wrong": [
+            {
+              "text": "If we'd bought them online, we'd have been sitting inside now.",
+              "note": "Now pede o efeito no presente: we'd be sitting."
+            },
+            {
+              "text": "If we'll buy them online, we'd be sitting inside now.",
+              "note": "Depois de if não vai will, e a compra não aconteceu: had bought."
+            }
+          ],
+          "followUp": {
+            "who": "Ola",
+            "text": "Next time, you're in charge."
+          },
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If I were braver, I'd have told her.",
+              "native": "Se eu fosse mais corajoso, teria contado a ela."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Entrevista com uma chef",
+          "text": "“I burned my first cake so badly that the fire department came. One of the firefighters tasted it and said, ‘You know, the middle's not bad.’ If he hadn't said that, I'd be an accountant today. We've been married for nineteen years. He still only eats the middle.”",
+          "question": "O que fez a chef seguir na cozinha?",
+          "answer": "O comentário do bombeiro",
+          "wrong": [
+            {
+              "text": "O sucesso do primeiro bolo",
+              "note": "O bolo queimou tanto que os bombeiros vieram."
+            },
+            {
+              "text": "Um curso de contabilidade",
+              "note": "Contadora é o que ela seria se ele não tivesse falado."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If we'd bought that house, we'd be rich now.",
+              "native": "Se tivéssemos comprado aquela casa, estaríamos ricos agora."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e11",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "If I were taller, I'd have reached it.",
+          "native": "Se eu fosse mais alto, teria alcançado.",
+          "accepted": [
+            "If I were taller, I'd have reached it."
+          ],
+          "traps": [
+            {
+              "match": "If I were taller, I'd have reach it",
+              "note": "Depois de have, o particípio: reached."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If he hadn't moved, he'd still work here.",
+              "native": "Se ele não tivesse se mudado, ainda trabalharia aqui."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "We'd still be friends if you hadn't lied.",
+          "accepted": [
+            "{Nós |}ainda {seríamos|éramos} {amigos|amigas} se você não tivesse mentido",
+            "A gente ainda seria amigo se você não tivesse mentido"
+          ],
+          "traps": [
+            {
+              "match": "{Nós |}ainda somos {amigos|amigas}{,|} {porque|mesmo que} você mentiu",
+              "note": "We'd be é imaginário: eles não são mais amigos."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If I were braver, I'd have told her.",
+              "native": "Se eu fosse mais corajoso, teria contado a ela."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-b2-u2-l4",
+      "kind": "lesson",
+      "title": "Quem me dera ter…",
+      "goal": "Lamentar e aceitar o passado",
+      "icon": "moon",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "I wish I ___ that e-mail. I was so angry!",
+          "native": "Queria não ter mandado aquele e-mail. Eu estava tão bravo!",
+          "options": [
+            "hadn't sent",
+            "didn't send",
+            "wouldn't send"
+          ],
+          "accepted": [
+            "hadn't sent"
+          ],
+          "traps": [
+            {
+              "match": "didn't send",
+              "note": "Para lamentar o passado, wish + had + particípio."
+            },
+            {
+              "match": "wouldn't send",
+              "note": "Sobre o próprio passado, wish pede hadn't sent."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "I wish I had studied more.",
+              "native": "Queria ter estudado mais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "I wish I had a dog.",
+              "b": "Queria ter um cachorro."
+            },
+            {
+              "a": "I wish I'd had a dog.",
+              "b": "Queria ter tido um cachorro."
+            },
+            {
+              "a": "I hope I get a dog.",
+              "b": "Tomara que eu ganhe um cachorro."
+            },
+            {
+              "a": "I'm glad I had a dog.",
+              "b": "Que bom que tive um cachorro."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "If only we had known!",
+              "native": "Se ao menos tivéssemos sabido!"
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“I regret telling her.” O que a pessoa fez?",
+          "answer": "Contou e se arrependeu",
+          "wrong": [
+            {
+              "text": "Lamenta ter que contar agora",
+              "note": "Isso seria I regret to tell her."
+            },
+            {
+              "text": "Não contou e se arrependeu",
+              "note": "Isso seria I regret not telling her."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "I don't regret leaving.",
+              "native": "Não me arrependo de ter saído."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Se ao menos eu tivesse guardado o recibo!",
+          "tokens": [
+            "If",
+            "only",
+            "I",
+            "had",
+            "kept",
+            "the",
+            "receipt",
+            "just",
+            "have",
+            "keep"
+          ],
+          "accepted": [
+            "If only I had kept the receipt!"
+          ],
+          "traps": [
+            {
+              "match": "If only I have kept the receipt",
+              "note": "O lamento sobre o passado pede had kept."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "She wishes she hadn't sold it.",
+              "native": "Ela queria não ter vendido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "People ask if I regret the tattoo. I don't regret getting it. I regret not checking the spelling. Anyway, that's the story of “No Regerts”.",
+          "question": "Qual é o arrependimento da pessoa?",
+          "answer": "Não ter conferido a escrita",
+          "wrong": [
+            {
+              "text": "Ter feito a tatuagem",
+              "note": "I don't regret getting it."
+            },
+            {
+              "text": "Ter contado a história",
+              "note": "Ela conta a história com humor."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "He regrets not learning to swim.",
+              "native": "Ele se arrepende de não ter aprendido a nadar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Queria ter conhecido meu avô.",
+          "accepted": [
+            "I wish I had {known|met} my {grandfather|grandpa}"
+          ],
+          "traps": [
+            {
+              "match": "I wish I knew my grandfather",
+              "note": "O lamento é sobre o passado: had known."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "I wish I had studied more.",
+              "native": "Queria ter estudado mais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "If only they'd told us sooner!",
+          "native": "Se ao menos tivessem nos contado antes!",
+          "accepted": [
+            "If only they'd told us sooner!"
+          ],
+          "traps": [
+            {
+              "match": "If only they told us sooner",
+              "note": "O áudio diz they'd told, forma curta de they had told."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "If only we had known!",
+              "native": "Se ao menos tivéssemos sabido!"
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "He regrets to have not finished school.",
+          "native": "Ele se arrepende de não ter terminado a escola.",
+          "accepted": [
+            "He regrets not {finishing|having finished} school"
+          ],
+          "traps": [
+            {
+              "match": "He regrets not finish school",
+              "note": "Regret pede -ing: not finishing."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "We regret to say that the shop is closing.",
+              "native": "Lamentamos dizer que a loja vai fechar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua avó olha a foto de um vestido antigo que ela doou.",
+          "lines": [
+            {
+              "who": "Grandma",
+              "text": "I gave it away in the seventies. Now they're in fashion again!"
+            }
+          ],
+          "answer": "Oh no! I bet you wish you'd kept it.",
+          "wrong": [
+            {
+              "text": "Oh no! I bet you wish you'd keep it.",
+              "note": "O lamento é sobre o passado: had kept, com o particípio."
+            },
+            {
+              "text": "Oh no! I bet you hope you kept it.",
+              "note": "Hope é para o que pode acontecer. Aqui é wish."
+            }
+          ],
+          "followUp": {
+            "who": "Grandma",
+            "text": "I wish I still had the waist, too."
+          },
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "She wishes she hadn't sold it.",
+              "native": "Ela queria não ter vendido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Pesquisa com pessoas de 80 anos",
+          "text": "Asked about their regrets, very few mentioned mistakes. They mentioned the things they hadn't done: letters not sent, trips put off, a guitar sold too soon. “I regret worrying,” said one woman. “I worried for forty years about things that never happened. And the ones that did happen, I hadn't worried about.”",
+          "question": "De que as pessoas mais se arrependem?",
+          "answer": "Do que deixaram de fazer",
+          "wrong": [
+            {
+              "text": "Dos erros que cometeram",
+              "note": "Very few mentioned mistakes."
+            },
+            {
+              "text": "De ter viajado demais",
+              "note": "As viagens foram adiadas: trips put off."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "I don't regret leaving.",
+              "native": "Não me arrependo de ter saído."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "I wish I had started learning earlier.",
+          "native": "Queria ter começado a aprender antes.",
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "I wish I had studied more.",
+              "native": "Queria ter estudado mais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "We regret to inform you that the position has been filled.",
+          "accepted": [
+            "{Lamentamos|Lamentamos ter que|Lamentamos ter de} informar que {a|essa} vaga {já |}foi preenchida",
+            "{Lamentamos|Lamentamos ter que} informá-lo de que a vaga {já |}foi preenchida",
+            "{Lamentamos|Lamentamos ter que} informá-lo que a vaga {já |}foi preenchida"
+          ],
+          "traps": [
+            {
+              "match": "{Nós nos arrependemos|Arrependemo-nos} de {ter informado|informar} que a vaga foi preenchida",
+              "note": "Regret to inform é uma fórmula: “lamentamos informar”."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "He regrets not learning to swim.",
+              "native": "Ele se arrepende de não ter aprendido a nadar."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-b2-u2-l5",
+      "kind": "lesson",
+      "title": "Senão, seria pior",
+      "goal": "Falar de consequências sem repetir if",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Write it down, ___ you'll forget.",
+          "native": "Anote, senão você vai esquecer.",
+          "options": [
+            "or else",
+            "unless",
+            "if not that"
+          ],
+          "accepted": [
+            "or else"
+          ],
+          "traps": [
+            {
+              "match": "unless",
+              "note": "Unless é “a não ser que”."
+            },
+            {
+              "match": "if not that",
+              "note": "If not that não existe com esse sentido. “Senão” é or else ou otherwise."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "I set an alarm. Otherwise, I'd have overslept.",
+              "native": "Pus o despertador. Senão, teria dormido demais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "Without the map,",
+              "b": "we'd have got lost."
+            },
+            {
+              "a": "Luckily, I had a spare key.",
+              "b": "Otherwise, I'd have slept in the car."
+            },
+            {
+              "a": "Eat something now,",
+              "b": "or you'll be hungry later."
+            },
+            {
+              "a": "With a bit more time,",
+              "b": "we could have finished it."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Without your help, we'd have lost.",
+              "native": "Sem sua ajuda, teríamos perdido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Without Ana, the project would have failed.” O que a frase quer dizer?",
+          "answer": "Ana salvou o projeto",
+          "wrong": [
+            {
+              "text": "O projeto fracassou por causa de Ana",
+              "note": "Would have failed é imaginário: não fracassou."
+            },
+            {
+              "text": "Ana saiu do projeto",
+              "note": "Without, aqui, imagina a ausência dela."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Hurry, or else we'll be late.",
+              "native": "Corra, senão vamos nos atrasar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Sem a sua ajuda, eu teria desistido.",
+          "tokens": [
+            "Without",
+            "your",
+            "help",
+            "I",
+            "would",
+            "have",
+            "given",
+            "up",
+            "gave",
+            "if",
+            "had"
+          ],
+          "accepted": [
+            "Without your help, I would have given up."
+          ],
+          "traps": [
+            {
+              "match": "Without your help, I would have gave up",
+              "note": "O particípio de give é given."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "I set an alarm. Otherwise, I'd have overslept.",
+              "native": "Pus o despertador. Senão, teria dormido demais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "I always carry a book. Otherwise, I'd have to talk to people on trains. Then one day I forgot it, and that's how I met your father. He was carrying two.",
+          "question": "O que aconteceu no dia em que esqueceu o livro?",
+          "answer": "Conheceu o futuro marido",
+          "wrong": [
+            {
+              "text": "Leu dois livros",
+              "note": "Quem levava dois livros era ele."
+            },
+            {
+              "text": "Perdeu o trem",
+              "note": "Ela estava no trem quando o conheceu."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Without your help, we'd have lost.",
+              "native": "Sem sua ajuda, teríamos perdido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Leve um casaco, senão você vai passar frio.",
+          "accepted": [
+            "{Take|Bring} a {coat|jacket}{,|} {or|or else|otherwise} {you'll|you will|you're going to} {be|get|feel} cold"
+          ],
+          "traps": [
+            {
+              "match": "Take a coat, unless you'll be cold",
+              "note": "Unless é “a não ser que”. “Senão” é or ou otherwise."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Hurry, or else we'll be late.",
+              "native": "Corra, senão vamos nos atrasar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "I left early. Otherwise, I'd have missed the train.",
+          "native": "Saí cedo. Senão, teria perdido o trem.",
+          "accepted": [
+            "I left early. Otherwise, I'd have missed the train."
+          ],
+          "traps": [
+            {
+              "match": "I left early. Other wise, I'd have missed the train",
+              "note": "Otherwise é uma palavra só."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "I set an alarm. Otherwise, I'd have overslept.",
+              "native": "Pus o despertador. Senão, teria dormido demais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Without you, I didn't would have finished.",
+          "native": "Sem você, eu não teria terminado.",
+          "accepted": [
+            "Without you, I {wouldn't|would not} have finished",
+            "Without you, I would never have finished"
+          ],
+          "traps": [
+            {
+              "match": "Without you, I wouldn't had finished",
+              "note": "Depois de wouldn't, sempre have."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Without your help, we'd have lost.",
+              "native": "Sem sua ajuda, teríamos perdido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Você escapou por pouco de um acidente de bicicleta.",
+          "lines": [
+            {
+              "who": "Jules",
+              "text": "Are you all right? What happened?"
+            }
+          ],
+          "answer": "I'm fine, but it could have been much worse.",
+          "wrong": [
+            {
+              "text": "I'm fine, but it could be much worse yesterday.",
+              "note": "Já passou: could have been."
+            },
+            {
+              "text": "I'm fine, but it must have been much worse.",
+              "note": "Must have been é uma dedução. O que era possível e não aconteceu é could have been."
+            }
+          ],
+          "followUp": {
+            "who": "Jules",
+            "text": "Thank goodness you were wearing a helmet."
+          },
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "He could have been a doctor.",
+              "native": "Ele poderia ter sido médico."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Do diário de uma alpinista",
+          "text": "Day 9. We turned back 80 meters from the top. Eighty! The sky was clear, and Bruno was furious. An hour later, the storm hit. If we had gone on, nobody would be reading this. Bruno has apologized twice and made me tea. It was terrible tea. I drank all of it.",
+          "question": "O que a decisão de voltar evitou?",
+          "answer": "Uma tragédia",
+          "wrong": [
+            {
+              "text": "Uma briga com Bruno",
+              "note": "Bruno ficou furioso na hora: a briga não foi evitada."
+            },
+            {
+              "text": "A chegada ao topo com sol",
+              "note": "O céu estava limpo, mas a tempestade veio uma hora depois."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Hurry, or else we'll be late.",
+              "native": "Corra, senão vamos nos atrasar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Without you, I would never have done it.",
+          "native": "Sem você, eu nunca teria conseguido.",
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "I set an alarm. Otherwise, I'd have overslept.",
+              "native": "Pus o despertador. Senão, teria dormido demais."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l5-e12",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "He's lucky. He ___ have broken his leg.",
+          "native": "Ele tem sorte. Podia ter quebrado a perna.",
+          "options": [
+            "could",
+            "can",
+            "should"
+          ],
+          "accepted": [
+            "could"
+          ],
+          "traps": [
+            {
+              "match": "can",
+              "note": "Can have não serve para o que era possível no passado. Use could have."
+            },
+            {
+              "match": "should",
+              "note": "Should have diria que ele devia ter quebrado a perna!"
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "You needn't have cooked.",
+              "native": "Você não precisava ter cozinhado."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-b2-u2-l6",
+      "kind": "review",
+      "title": "O emprego que não aceitei",
+      "goal": "Conversar sobre escolhas e caminhos",
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "en-b2-u2-l6-e01",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um velho amigo pergunta se você se arrepende de não ter ido para o exterior.",
+          "lines": [
+            {
+              "who": "Hal",
+              "text": "Do you ever think about that job in Toronto?"
+            }
+          ],
+          "answer": "Sometimes. If I'd gone, I'd be skiing right now.",
+          "wrong": [
+            {
+              "text": "Sometimes. If I'd gone, I'd have been skiing right now.",
+              "note": "Right now pede o efeito no presente: I'd be skiing."
+            },
+            {
+              "text": "Sometimes. If I would go, I was skiing right now.",
+              "note": "Would não entra na parte do if, e a outra parte pede would be."
+            }
+          ],
+          "followUp": {
+            "who": "Hal",
+            "text": "You hate the cold!"
+          },
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If we'd bought that house, we'd be rich now.",
+              "native": "Se tivéssemos comprado aquela casa, estaríamos ricos agora."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "If they ___ harder, they'd have beaten us.",
+          "native": "Se tivessem treinado mais, teriam nos vencido.",
+          "options": [
+            "had trained",
+            "would have trained",
+            "have trained"
+          ],
+          "accepted": [
+            "had trained"
+          ],
+          "traps": [
+            {
+              "match": "would have trained",
+              "note": "Would have não entra na parte do if."
+            },
+            {
+              "match": "have trained",
+              "note": "O passado imaginário pede had."
+            }
+          ],
+          "why": {
+            "rule": "Would have não entra na parte do if: If I had seen you, nunca If I would have seen you.",
+            "example": {
+              "target": "I'd have said yes if she had asked me.",
+              "native": "Eu teria dito sim se ela tivesse me pedido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e03",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The doctor said I should have come ten years ago. I said, “I did. You told me to come back if it got worse.”",
+          "question": "Quem falhou, segundo a história?",
+          "answer": "O médico",
+          "wrong": [
+            {
+              "text": "O paciente",
+              "note": "Ele foi há dez anos: I did."
+            },
+            {
+              "text": "Ninguém, a doença era nova",
+              "note": "O problema já existia há dez anos."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "They should have left earlier.",
+              "native": "Eles deviam ter saído mais cedo."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu não me arrependo de ter tentado.",
+          "tokens": [
+            "I",
+            "don't",
+            "regret",
+            "trying",
+            "to",
+            "of",
+            "tried"
+          ],
+          "accepted": [
+            "I don't regret trying."
+          ],
+          "traps": [
+            {
+              "match": "I don't regret to try",
+              "note": "Para algo já feito, regret + -ing."
+            }
+          ],
+          "why": {
+            "rule": "Regret + -ing lamenta o que se fez: I regret saying that. Regret to + verbo é formal e anuncia má notícia: We regret to inform you.",
+            "example": {
+              "target": "We regret to say that the shop is closing.",
+              "native": "Lamentamos dizer que a loja vai fechar."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e05",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "You should have come.",
+              "b": "Pena que você não veio, era o certo."
+            },
+            {
+              "a": "You could have come.",
+              "b": "Era possível, e você não veio."
+            },
+            {
+              "a": "You must have come.",
+              "b": "Com certeza você veio."
+            },
+            {
+              "a": "You needn't have come.",
+              "b": "Você veio, mas não era preciso."
+            }
+          ],
+          "why": {
+            "rule": "Could have mostra o que era possível e não aconteceu. Needn't have: foi feito sem necessidade.",
+            "example": {
+              "target": "You could have been hurt!",
+              "native": "Você podia ter se machucado!"
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Se nós tivéssemos saído antes, não teríamos perdido o começo.",
+          "accepted": [
+            "If we had left {earlier|before|sooner}{,|} we {wouldn't|would not} have missed the {beginning|start}",
+            "We {wouldn't|would not} have missed the {beginning|start} if we had left {earlier|sooner}"
+          ],
+          "traps": [
+            {
+              "match": "If we had left earlier, we wouldn't have lost the beginning",
+              "note": "Perder o começo de algo é miss."
+            }
+          ],
+          "why": {
+            "rule": "Would have não entra na parte do if: If I had seen you, nunca If I would have seen you.",
+            "example": {
+              "target": "If you had asked, I'd have helped.",
+              "native": "Se você tivesse pedido, eu teria ajudado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "I wish I would have bought two of them.",
+          "native": "Queria ter comprado dois.",
+          "accepted": [
+            "I wish I had bought two{ of them|}"
+          ],
+          "traps": [
+            {
+              "match": "I wish I have bought two of them",
+              "note": "O lamento sobre o passado pede had bought."
+            }
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "If only we had known!",
+              "native": "Se ao menos tivéssemos sabido!"
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "We should have thought of that before.",
+          "native": "Devíamos ter pensado nisso antes.",
+          "accepted": [
+            "We should have thought of that before."
+          ],
+          "traps": [
+            {
+              "match": "We should have though of that before",
+              "note": "Though é “embora”. O particípio de think é thought."
+            }
+          ],
+          "why": {
+            "rule": "Should have + particípio critica o que não se fez. Shouldn't have critica o que se fez.",
+            "example": {
+              "target": "You should have told me.",
+              "native": "Você devia ter me contado."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e09",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Coluna: a estrada não tomada",
+          "text": "We love to imagine our other lives. In them, we play the piano, have better hair and married someone who listens. But notice that nobody ever says, “If I had chosen differently, I'd be in prison.” The lives we didn't live are perfect for one reason: they never had a Monday.",
+          "question": "Qual é a ideia principal?",
+          "answer": "Idealizamos o que não vivemos",
+          "wrong": [
+            {
+              "text": "Deveríamos mudar de vida",
+              "note": "O texto não dá esse conselho. Ele brinca com a nossa imaginação."
+            },
+            {
+              "text": "As escolhas erradas levam à prisão",
+              "note": "É um exemplo do que ninguém costuma imaginar."
+            }
+          ],
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If he hadn't moved, he'd still work here.",
+              "native": "Se ele não tivesse se mudado, ainda trabalharia aqui."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e10",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em inglês uma carta para você mesmo dez anos mais jovem, em pelo menos 70 palavras: o que você devia ter feito, o que não devia e de que não se arrepende.",
+          "minWords": 70,
+          "model": "Dear younger me, You should have saved some money, and you shouldn't have cut your own hair before that interview. I wish you had spent more time with Grandma. If you had asked her for the recipe, we'd be eating that cake today. On the other hand, I don't regret changing courses. If you had listened to everyone else, you'd be bored now. Without your mistakes, I wouldn't be me. So thank you. And buy sunscreen. Love, Me",
+          "checklist": [
+            "Usei should have e shouldn't have",
+            "Usei I wish + had + particípio",
+            "Usei pelo menos um if + had com efeito no presente",
+            "Terminei com um conselho ou agradecimento"
+          ],
+          "why": {
+            "rule": "Para lamentar o passado, I wish ou if only + had + particípio.",
+            "example": {
+              "target": "She wishes she hadn't sold it.",
+              "native": "Ela queria não ter vendido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e11",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual frase quer dizer o mesmo que “If you hadn't helped, I'd have failed”?",
+          "answer": "Without your help, I'd have failed.",
+          "wrong": [
+            {
+              "text": "Unless your help, I'd have failed.",
+              "note": "Unless pede uma frase com verbo."
+            },
+            {
+              "text": "Because of your help, I failed.",
+              "note": "Assim a ajuda teria causado o fracasso."
+            }
+          ],
+          "why": {
+            "rule": "Otherwise e without substituem o if: Take a map, otherwise you'll get lost. Without you, I'd have failed.",
+            "example": {
+              "target": "Without your help, we'd have lost.",
+              "native": "Sem sua ajuda, teríamos perdido."
+            }
+          }
+        },
+        {
+          "id": "en-b2-u2-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "If I had taken that job, I'd be living in Canada.",
+          "native": "Se eu tivesse aceitado aquele emprego, estaria morando no Canadá.",
+          "why": {
+            "rule": "Condição no passado com efeito no presente: If I had slept, I wouldn't be tired now. É had + particípio com would + verbo simples.",
+            "example": {
+              "target": "If I were braver, I'd have told her.",
+              "native": "Se eu fosse mais corajoso, teria contado a ela."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

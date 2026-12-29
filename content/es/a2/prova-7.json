@@ -1,0 +1,827 @@
+{
+  "id": "es-a2-p7",
+  "lang": "es",
+  "level": "a2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-a2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Estamos pintando la escalera. Suban con cuidado o con ropa vieja.",
+      "question": "Por que usar roupa velha?",
+      "answer": "A escada está sendo pintada",
+      "wrong": [
+        {
+          "text": "Há uma festa",
+          "note": "Estão pintando."
+        },
+        {
+          "text": "Está chovendo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "Estoy trabajando.",
+          "native": "Estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "No me llames: estoy durmiendo. Si contesto, sigo durmiendo.",
+      "question": "O que o bilhete pede?",
+      "answer": "Não ligar",
+      "wrong": [
+        {
+          "text": "Ligar mais tarde todo dia",
+          "note": "No me llames."
+        },
+        {
+          "text": "Entrar sem bater",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndios irregulares: leyendo, oyendo, durmiendo, pidiendo, diciendo, yendo.",
+        "example": {
+          "target": "Está leyendo.",
+          "native": "Está lendo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartel en la nevera",
+      "text": "Los yogures con nombre no los cojáis. Los sin nombre tienen nombre por detrás.",
+      "question": "Sobram iogurtes livres?",
+      "answer": "Não, todos têm dono",
+      "wrong": [
+        {
+          "text": "Sim, os sem nome",
+          "note": "Têm nome atrás."
+        },
+        {
+          "text": "Não há iogurtes",
+          "note": "Há vários."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "El informe, lo tengo yo.",
+          "native": "O relatório, eu o tenho."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Le presté mi paraguas a Juan y se lo presté otra vez: la primera no me lo devolvió, así que compré otro.",
+      "question": "Por que comprou outro guarda-chuva?",
+      "answer": "Juan não devolveu o primeiro",
+      "wrong": [
+        {
+          "text": "O primeiro quebrou",
+          "note": "No me lo devolvió."
+        },
+        {
+          "text": "Juan pediu um novo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "Se lo doy mañana.",
+          "native": "Dou isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Num escritório.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "¿Puedes cubrirme un momento?"
+        }
+      ],
+      "answer": "Claro, sin problema.",
+      "wrong": [
+        {
+          "text": "Claro, sin problemo yo puedo de.",
+          "note": "Problema; sem de."
+        },
+        {
+          "text": "Claro, puedes tú me.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Te debo una."
+      },
+      "why": {
+        "rule": "Pedidos: ¿puedes…?, ¿podrías…?, ¿me dejas…?, ¿te importa…?",
+        "example": {
+          "target": "¿Te importa esperar?",
+          "native": "Você se importa de esperar?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém bate à porta.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "¿Qué estás haciendo ahí?"
+        }
+      ],
+      "answer": "Estoy ordenando mi cuarto.",
+      "wrong": [
+        {
+          "text": "Soy ordenando mi cuarto.",
+          "note": "Estar."
+        },
+        {
+          "text": "Estoy ordenar mi cuarto.",
+          "note": "Gerúndio."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "Eso quiero verlo."
+      },
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "Está comiendo.",
+          "native": "Está comendo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¿Se lo has contado a tus padres?",
+      "accepted": [
+        "{Você |}{já |}{contou|contou isso} {aos|para os} seus pais"
+      ],
+      "traps": [
+        {
+          "match": "Se lo contaste aos parentes",
+          "note": "Padres é “pais”."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "Me lo dijo.",
+          "native": "Ele me disse."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Les voy a preguntar mañana.",
+      "accepted": [
+        "{Eu |}vou {perguntar {a|para} eles|lhes perguntar|perguntar-lhes} amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Vou perguntar para ele ontem",
+          "note": "Les é plural."
+        }
+      ],
+      "why": {
+        "rule": "Objeto indireto: me, te, le, nos, os, les. Indica a quem.",
+        "example": {
+          "target": "Le escribo.",
+          "native": "Escrevo para ele."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Estoy haciendo dieta. Ahora mismo estoy haciendo una pausa.",
+      "question": "O que a pessoa está fazendo neste momento?",
+      "answer": "Interrompendo a dieta",
+      "wrong": [
+        {
+          "text": "Seguindo a dieta à risca",
+          "note": "Está em pausa."
+        },
+        {
+          "text": "Fazendo ginástica",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "¿Qué estás haciendo?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "A mi jefe no lo entiendo. Él a mí tampoco. Nos llevamos muy bien.",
+      "question": "Como é a relação?",
+      "answer": "Boa, apesar de não se entenderem",
+      "wrong": [
+        {
+          "text": "Péssima",
+          "note": "Se llevan bien."
+        },
+        {
+          "text": "Entendem-se perfeitamente",
+          "note": "Não se entendem."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "La llamo luego.",
+          "native": "Ligo para ela depois."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "¿Podrías venir el sábado? Es voluntario. Voluntario obligatorio.",
+      "question": "O convite de sábado é opcional?",
+      "answer": "Na prática, não",
+      "wrong": [
+        {
+          "text": "Sim, totalmente",
+          "note": "É obrigatório."
+        },
+        {
+          "text": "Não há convite",
+          "note": "Há."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos: ¿puedes…?, ¿podrías…?, ¿me dejas…?, ¿te importa…?",
+        "example": {
+          "target": "¿Puedes ayudarme?",
+          "native": "Pode me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "El abuelo está leyendo el periódico.",
+      "native": "O avô está lendo o jornal.",
+      "accepted": [
+        "El abuelo está leyendo el periódico."
+      ],
+      "traps": [
+        {
+          "match": "El abuelo está leyendo el periódica",
+          "note": "Periódico."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndios irregulares: leyendo, oyendo, durmiendo, pidiendo, diciendo, yendo.",
+        "example": {
+          "target": "Sigo durmiendo.",
+          "native": "Continuo dormindo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dáselo a tu hermana.",
+      "native": "Dê isso para sua irmã.",
+      "accepted": [
+        "Dáselo a tu hermana."
+      ],
+      "traps": [
+        {
+          "match": "Dáselo tu hermana",
+          "note": "A tu hermana."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "¿Te la envío?",
+          "native": "Envio para você?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Os voy a explicar las normas.",
+      "native": "Vou explicar as regras a vocês.",
+      "accepted": [
+        "Os voy a explicar las normas."
+      ],
+      "traps": [
+        {
+          "match": "Os voy a explicar las hormas",
+          "note": "Normas."
+        }
+      ],
+      "why": {
+        "rule": "Objeto indireto: me, te, le, nos, os, les. Indica a quem.",
+        "example": {
+          "target": "Les he dicho la verdad.",
+          "native": "Disse a verdade a eles."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mis vecinos están ___ una pared.",
+      "native": "Meus vizinhos estão pintando uma parede.",
+      "options": [
+        "pintando",
+        "pintar",
+        "pintado"
+      ],
+      "accepted": [
+        "pintando"
+      ],
+      "traps": [
+        {
+          "match": "pintar",
+          "note": "Gerúndio depois de estar."
+        },
+        {
+          "match": "pintado",
+          "note": "Particípio."
+        }
+      ],
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "Estoy trabajando.",
+          "native": "Estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Las invitaciones? ___ mando hoy.",
+      "native": "Os convites? Mando hoje.",
+      "options": [
+        "Las",
+        "Los",
+        "Les"
+      ],
+      "accepted": [
+        "Las"
+      ],
+      "traps": [
+        {
+          "match": "Los",
+          "note": "Invitaciones é feminino."
+        },
+        {
+          "match": "Les",
+          "note": "Objeto direto: las."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "Los veo mañana.",
+          "native": "Vejo eles amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A mis padres ___ escribo cada domingo.",
+      "native": "Escrevo aos meus pais todo domingo.",
+      "options": [
+        "les",
+        "los",
+        "le"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "traps": [
+        {
+          "match": "los",
+          "note": "A quem: indireto."
+        },
+        {
+          "match": "le",
+          "note": "Plural: les."
+        }
+      ],
+      "why": {
+        "rule": "Objeto indireto: me, te, le, nos, os, les. Indica a quem.",
+        "example": {
+          "target": "¿Me prestas un boli?",
+          "native": "Me empresta uma caneta?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El camarero sigue ___ perdón.",
+      "native": "O garçom continua pedindo desculpas.",
+      "options": [
+        "pidiendo",
+        "pediendo",
+        "pedido"
+      ],
+      "accepted": [
+        "pidiendo"
+      ],
+      "traps": [
+        {
+          "match": "pediendo",
+          "note": "Muda e para i."
+        },
+        {
+          "match": "pedido",
+          "note": "Particípio."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndios irregulares: leyendo, oyendo, durmiendo, pidiendo, diciendo, yendo.",
+        "example": {
+          "target": "Estamos pidiendo.",
+          "native": "Estamos pedindo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Las llaves” é substituído por:",
+      "answer": "las",
+      "wrong": [
+        {
+          "text": "los",
+          "note": "Feminino."
+        },
+        {
+          "text": "les",
+          "note": "É indireto."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "El informe, lo tengo yo.",
+          "native": "O relatório, eu o tenho."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Le” antes de “la” vira:",
+      "answer": "se",
+      "wrong": [
+        {
+          "text": "si",
+          "note": "Si é “se” condicional."
+        },
+        {
+          "text": "les",
+          "note": "Não é isso."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "Se lo doy mañana.",
+          "native": "Dou isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Onde o pronome está bem colocado?",
+      "answer": "Quiero verte.",
+      "wrong": [
+        {
+          "text": "Quiero ver te.",
+          "note": "Grudado no infinitivo."
+        },
+        {
+          "text": "Te quiero ver tú te.",
+          "note": "Repete o pronome."
+        }
+      ],
+      "why": {
+        "rule": "O pronome vem antes do verbo conjugado ou grudado no infinitivo e no gerúndio.",
+        "example": {
+          "target": "Voy a hacerlo.",
+          "native": "Vou fazê-lo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ella es cantando en la ducha.",
+      "native": "Ela está cantando no chuveiro.",
+      "accepted": [
+        "{Ella |}está cantando en la ducha"
+      ],
+      "traps": [
+        {
+          "match": "Ella está cantado en la ducha",
+          "note": "Cantando."
+        }
+      ],
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "Está comiendo.",
+          "native": "Está comendo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "A tu hermano le vi ayer y la saludé.",
+      "native": "Vi seu irmão ontem e o cumprimentei.",
+      "accepted": [
+        "A tu hermano lo vi ayer y lo saludé"
+      ],
+      "traps": [
+        {
+          "match": "A tu hermano lo vi ayer y la saludé",
+          "note": "Hermano: lo."
+        }
+      ],
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "La llamo luego.",
+          "native": "Ligo para ela depois."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Lo me dijo por teléfono.",
+      "native": "Ele me disse por telefone.",
+      "accepted": [
+        "Me lo dijo por teléfono"
+      ],
+      "traps": [
+        {
+          "match": "Me lo dijeron yo por teléfono",
+          "note": "Me lo dijo."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "¿Te la envío?",
+          "native": "Envio para você?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estou indo para casa.",
+      "tokens": [
+        "Estoy",
+        "yendo",
+        "a",
+        "casa",
+        "indo",
+        "en"
+      ],
+      "accepted": [
+        "Estoy yendo a casa"
+      ],
+      "traps": [
+        {
+          "match": "Estoy iendo a casa",
+          "note": "Yendo."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndios irregulares: leyendo, oyendo, durmiendo, pidiendo, diciendo, yendo.",
+        "example": {
+          "target": "Está leyendo.",
+          "native": "Está lendo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Me empresta dinheiro?",
+      "tokens": [
+        "Me",
+        "prestas",
+        "dinero",
+        "prestes",
+        "lo"
+      ],
+      "accepted": [
+        "¿Me prestas dinero?"
+      ],
+      "traps": [
+        {
+          "match": "¿Me prestas la dinero?",
+          "note": "Dinero sem artigo aqui."
+        }
+      ],
+      "why": {
+        "rule": "Objeto indireto: me, te, le, nos, os, les. Indica a quem.",
+        "example": {
+          "target": "Le escribo.",
+          "native": "Escrevo para ele."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou fazer isso amanhã.",
+      "tokens": [
+        "Lo",
+        "voy",
+        "a",
+        "hacer",
+        "mañana",
+        "le",
+        "hacerlo"
+      ],
+      "accepted": [
+        "Lo voy a hacer mañana"
+      ],
+      "traps": [
+        {
+          "match": "Le voy a hacer mañana",
+          "note": "Lo."
+        }
+      ],
+      "why": {
+        "rule": "O pronome vem antes do verbo conjugado ou grudado no infinitivo e no gerúndio.",
+        "example": {
+          "target": "Estoy mirándolo.",
+          "native": "Estou olhando."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Está chovendo muito.",
+      "accepted": [
+        "Está lloviendo mucho"
+      ],
+      "traps": [
+        {
+          "match": "Está llovendo mucho",
+          "note": "Lloviendo."
+        }
+      ],
+      "why": {
+        "rule": "Estar + gerúndio mostra ação em andamento. -ar vira -ando; -er e -ir viram -iendo.",
+        "example": {
+          "target": "¿Qué estás haciendo?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vou te contar. (a história)",
+      "accepted": [
+        "Te la voy a contar",
+        "Voy a contártela"
+      ],
+      "traps": [
+        {
+          "match": "La te voy a contar",
+          "note": "Te antes de la."
+        }
+      ],
+      "why": {
+        "rule": "Com dois pronomes: indireto antes do direto; le e les viram se antes de lo ou la.",
+        "example": {
+          "target": "Se lo doy mañana.",
+          "native": "Dou isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pode repetir, por favor? (usted)",
+      "accepted": [
+        "¿{Puede|Podría} repetir{lo|}, por favor"
+      ],
+      "traps": [
+        {
+          "match": "¿Pode repetir por favor",
+          "note": "Puede."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos: ¿puedes…?, ¿podrías…?, ¿me dejas…?, ¿te importa…?",
+        "example": {
+          "target": "¿Me dejas tu boli?",
+          "native": "Me empresta sua caneta?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ya lo he terminado.",
+      "native": "Já terminei isso.",
+      "why": {
+        "rule": "Objeto direto: lo, la, los, las. Substituem a coisa ou a pessoa.",
+        "example": {
+          "target": "Los veo mañana.",
+          "native": "Vejo eles amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Podrías hablar más despacio?",
+      "native": "Poderia falar mais devagar?",
+      "why": {
+        "rule": "Pedidos: ¿puedes…?, ¿podrías…?, ¿me dejas…?, ¿te importa…?",
+        "example": {
+          "target": "¿Te importa esperar?",
+          "native": "Você se importa de esperar?"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "id": "en-a1-p4",
+  "lang": "en",
+  "level": "a1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "en-a1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Promoção",
+      "text": "Lunch special: any sandwich and a drink for $11. Add a salad for $4. Monday to Thursday only.",
+      "question": "Quanto custam sanduíche, bebida e salada?",
+      "answer": "15 dólares",
+      "wrong": [
+        {
+          "text": "11 dólares",
+          "note": "11 é só o sanduíche com a bebida."
+        },
+        {
+          "text": "4 dólares",
+          "note": "4 é só a salada."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much water do we need?",
+          "native": "De quanta água precisamos?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem da visita",
+      "text": "Hi! Thanks for the dinner invitation. I eat everything, but my husband doesn't eat meat or cheese.",
+      "question": "O que o marido pode comer?",
+      "answer": "Arroz com legumes",
+      "wrong": [
+        {
+          "text": "Pizza de queijo",
+          "note": "Ele não come queijo: cheese."
+        },
+        {
+          "text": "Frango",
+          "note": "Frango é carne (meat), e ele não come."
+        }
+      ],
+      "why": {
+        "rule": "Like é “gostar de”, e o “de” não se traduz: I like fish. Antes de outra ação, use to ou -ing: I like to cook.",
+        "example": {
+          "target": "We don't like onions.",
+          "native": "Nós não gostamos de cebola."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Receita",
+      "text": "You need two eggs, some milk, and a cup of flour. You don't need any sugar.",
+      "question": "O que a receita não leva?",
+      "answer": "Açúcar",
+      "wrong": [
+        {
+          "text": "Leite",
+          "note": "Some milk: leva leite."
+        },
+        {
+          "text": "Ovos",
+          "note": "Two eggs: leva dois ovos."
+        }
+      ],
+      "why": {
+        "rule": "Some é para frases afirmativas e para oferecer. Any é para negar e perguntar.",
+        "example": {
+          "target": "We don't have any milk.",
+          "native": "Nós não temos leite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartão do hotel",
+      "text": "Would you like breakfast in your room? Call 9 before 10 p.m. It's free on Sundays.",
+      "question": "O que o hóspede deve fazer para ter o serviço?",
+      "answer": "Ligar até as 22h",
+      "wrong": [
+        {
+          "text": "Ligar às 9h da manhã",
+          "note": "O 9 é o ramal: call 9."
+        },
+        {
+          "text": "Pagar no domingo",
+          "note": "No domingo é grátis: free on Sundays."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "She'd like the soup.",
+          "native": "Ela gostaria da sopa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Seu garfo caiu no chão.",
+      "lines": [
+        {
+          "who": "Garçonete",
+          "text": "Is everything OK?"
+        }
+      ],
+      "answer": "Can I have another fork, please?",
+      "wrong": [
+        {
+          "text": "Can I am another fork, please?",
+          "note": "Depois de can vem have, não am."
+        },
+        {
+          "text": "Yes, I like forks.",
+          "note": "Você precisa pedir um garfo novo."
+        }
+      ],
+      "why": {
+        "rule": "Can I have…? pede algo com simpatia, e please deixa o pedido educado.",
+        "example": {
+          "target": "Can I have the menu, please?",
+          "native": "Pode me trazer o cardápio, por favor?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na padaria, você quer quatro pães de queijo.",
+      "lines": [
+        {
+          "who": "Atendente",
+          "text": "How many would you like?"
+        }
+      ],
+      "answer": "Four, please.",
+      "wrong": [
+        {
+          "text": "Four dollars, please.",
+          "note": "How many pergunta a quantidade, não o preço."
+        },
+        {
+          "text": "Very much, please.",
+          "note": "Diga o número: four."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much are these?",
+          "native": "Quanto custam estes?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Would you like some coffee?",
+      "accepted": [
+        "{Você |}{gostaria de|quer|aceita} {um |}{café|pouco de café|cafezinho}"
+      ],
+      "traps": [
+        {
+          "match": "Você gosta de café",
+          "note": "Isso é do you like coffee? Would you like oferece algo."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "We'd like a table by the window.",
+          "native": "Nós gostaríamos de uma mesa perto da janela."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "We don't have any bread.",
+      "accepted": [
+        "{Nós |A gente |}não {temos|tem} {nenhum |}pão"
+      ],
+      "traps": [
+        {
+          "match": "{Nós |}{temos|precisamos de} pão",
+          "note": "Don't have any: não temos."
+        }
+      ],
+      "why": {
+        "rule": "Some é para frases afirmativas e para oferecer. Any é para negar e perguntar.",
+        "example": {
+          "target": "Is there any sugar?",
+          "native": "Tem açúcar?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Your table is number fifteen, near the window.",
+      "question": "Qual é o número da mesa?",
+      "answer": "15",
+      "wrong": [
+        {
+          "text": "50",
+          "note": "Cinquenta é FIFty. O áudio diz fifTEEN."
+        },
+        {
+          "text": "5",
+          "note": "Cinco é five."
+        }
+      ],
+      "why": {
+        "rule": "As dezenas terminam em -ty: twenty, thirty, forty. De 13 a 19, o final é -teen. A força muda: thirTEEN, THIRty.",
+        "example": {
+          "target": "It's thirteen dollars.",
+          "native": "São treze dólares."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I'd like a cheese sandwich and a cup of tea, please. Oh, sorry, no tea. A coffee.",
+      "question": "O que a pessoa vai beber?",
+      "answer": "Café",
+      "wrong": [
+        {
+          "text": "Chá",
+          "note": "Ela mudou de ideia: no tea."
+        },
+        {
+          "text": "Água",
+          "note": "Água (water) não aparece."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "I'd like a coffee, please.",
+          "native": "Eu gostaria de um café, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Paul likes beer, but his wife prefers wine.",
+      "question": "Quem gosta de cerveja?",
+      "answer": "Paul",
+      "wrong": [
+        {
+          "text": "A esposa de Paul",
+          "note": "Ela prefere vinho: wine."
+        },
+        {
+          "text": "Os dois",
+          "note": "Só Paul: likes beer."
+        }
+      ],
+      "why": {
+        "rule": "Like é “gostar de”, e o “de” não se traduz: I like fish. Antes de outra ação, use to ou -ing: I like to cook.",
+        "example": {
+          "target": "He likes to eat out.",
+          "native": "Ele gosta de comer fora."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We'd like a table for four.",
+      "native": "Gostaríamos de uma mesa para quatro.",
+      "accepted": [
+        "We'd like a table for four."
+      ],
+      "traps": [
+        {
+          "match": "We like a table for four",
+          "note": "O áudio diz we'd like, que é um pedido."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "Would you like some water?",
+          "native": "Você gostaria de água?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Is there any milk in the fridge?",
+      "native": "Tem leite na geladeira?",
+      "accepted": [
+        "Is there any milk in the fridge?"
+      ],
+      "traps": [
+        {
+          "match": "Is there any milk on the fridge",
+          "note": "Dentro da geladeira é in. On seria em cima."
+        }
+      ],
+      "why": {
+        "rule": "Some é para frases afirmativas e para oferecer. Any é para negar e perguntar.",
+        "example": {
+          "target": "Would you like some cake?",
+          "native": "Você quer bolo?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "How much is this cheese?",
+      "native": "Quanto custa este queijo?",
+      "accepted": [
+        "How much is this cheese?"
+      ],
+      "traps": [
+        {
+          "match": "How much is these cheese",
+          "note": "Cheese é um só: this."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much is the soup?",
+          "native": "Quanto custa a sopa?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Are there ___ apples?",
+      "native": "Tem maçãs?",
+      "options": [
+        "any",
+        "a",
+        "much"
+      ],
+      "accepted": [
+        "any"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "Apples é plural e não combina com a."
+        },
+        {
+          "match": "much",
+          "note": "Much é para o que não se conta."
+        }
+      ],
+      "why": {
+        "rule": "Some é para frases afirmativas e para oferecer. Any é para negar e perguntar.",
+        "example": {
+          "target": "I have some cheese.",
+          "native": "Eu tenho queijo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My daughter ___ like some ice cream.",
+      "native": "Minha filha gostaria de sorvete.",
+      "options": [
+        "would",
+        "is",
+        "does"
+      ],
+      "accepted": [
+        "would"
+      ],
+      "traps": [
+        {
+          "match": "is",
+          "note": "Para pedir, use would like."
+        },
+        {
+          "match": "does",
+          "note": "Does like só enfatiza o gosto. Para pedir, use would like."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "She'd like the soup.",
+          "native": "Ela gostaria da sopa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "How ___ sugar do you want?",
+      "native": "Quanto açúcar você quer?",
+      "options": [
+        "much",
+        "many",
+        "any"
+      ],
+      "accepted": [
+        "much"
+      ],
+      "traps": [
+        {
+          "match": "many",
+          "note": "Sugar não se conta: how much."
+        },
+        {
+          "match": "any",
+          "note": "Depois de how vem much ou many."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How many apples do you want?",
+          "native": "Quantas maçãs você quer?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Do you like ___ breakfast at home?",
+      "native": "Você gosta de fazer o café da manhã em casa?",
+      "options": [
+        "to make",
+        "make",
+        "of make"
+      ],
+      "accepted": [
+        "to make"
+      ],
+      "traps": [
+        {
+          "match": "make",
+          "note": "Depois de like, use to make ou making."
+        },
+        {
+          "match": "of make",
+          "note": "Like não leva of."
+        }
+      ],
+      "why": {
+        "rule": "Like é “gostar de”, e o “de” não se traduz: I like fish. Antes de outra ação, use to ou -ing: I like to cook.",
+        "example": {
+          "target": "I like chocolate.",
+          "native": "Eu gosto de chocolate."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Estou com fome”?",
+      "answer": "I'm hungry.",
+      "wrong": [
+        {
+          "text": "I have hungry.",
+          "note": "Fome usa be: I'm."
+        },
+        {
+          "text": "I'm angry.",
+          "note": "Angry é “com raiva”. Com fome é hungry."
+        }
+      ],
+      "why": {
+        "rule": "Algumas comidas se contam (an egg, two eggs). Outras não têm plural em inglês: bread, rice, water, meat.",
+        "example": {
+          "target": "The bread is fresh.",
+          "native": "O pão está fresco."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é o jeito mais educado de pedir a conta?",
+      "answer": "Can we have the check, please?",
+      "wrong": [
+        {
+          "text": "I want the check.",
+          "note": "Está correto, mas soa seco."
+        },
+        {
+          "text": "Give me the check.",
+          "note": "É uma ordem."
+        }
+      ],
+      "why": {
+        "rule": "Can I have…? pede algo com simpatia, e please deixa o pedido educado.",
+        "example": {
+          "target": "Can I have a fork, please?",
+          "native": "Pode me trazer um garfo, por favor?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “duas fatias de pão”?",
+      "answer": "two slices of bread",
+      "wrong": [
+        {
+          "text": "two breads",
+          "note": "Bread não tem plural."
+        },
+        {
+          "text": "two slice of breads",
+          "note": "O plural vai em slice, não em bread."
+        }
+      ],
+      "why": {
+        "rule": "Algumas comidas se contam (an egg, two eggs). Outras não têm plural em inglês: bread, rice, water, meat.",
+        "example": {
+          "target": "I eat rice and beans.",
+          "native": "Eu como arroz e feijão."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "How many is the juice?",
+      "native": "Quanto custa o suco?",
+      "accepted": [
+        "How much is the juice?",
+        "How much does the juice cost?"
+      ],
+      "traps": [
+        {
+          "match": "How much are the juice",
+          "note": "Juice é um só: is."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much water do we need?",
+          "native": "De quanta água precisamos?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He like of beer.",
+      "native": "Ele gosta de cerveja.",
+      "accepted": [
+        "He likes beer"
+      ],
+      "traps": [
+        {
+          "match": "He likes of beer",
+          "note": "Like não leva of."
+        },
+        {
+          "match": "He like beer",
+          "note": "Com he, like vira likes."
+        }
+      ],
+      "why": {
+        "rule": "Like é “gostar de”, e o “de” não se traduz: I like fish. Antes de outra ação, use to ou -ing: I like to cook.",
+        "example": {
+          "target": "She likes hot tea.",
+          "native": "Ela gosta de chá quente."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Can I to have the menu, please?",
+      "native": "Pode me trazer o cardápio, por favor?",
+      "accepted": [
+        "Can I have the menu, please?"
+      ],
+      "traps": [
+        {
+          "match": "Can I has the menu, please",
+          "note": "Depois de can, use have."
+        }
+      ],
+      "why": {
+        "rule": "Can I have…? pede algo com simpatia, e please deixa o pedido educado.",
+        "example": {
+          "target": "Can we have some bread?",
+          "native": "Pode nos trazer pão?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você gostaria de uma sobremesa?",
+      "tokens": [
+        "Would",
+        "you",
+        "like",
+        "a",
+        "dessert",
+        "do",
+        "are",
+        "desert"
+      ],
+      "accepted": [
+        "Would you like a dessert?"
+      ],
+      "traps": [
+        {
+          "match": "Do you like a dessert",
+          "note": "Para oferecer, use would."
+        }
+      ],
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "We'd like a table by the window.",
+          "native": "Nós gostaríamos de uma mesa perto da janela."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quantas garrafas de água você quer?",
+      "tokens": [
+        "How",
+        "many",
+        "bottles",
+        "of",
+        "water",
+        "do",
+        "you",
+        "want",
+        "much",
+        "waters",
+        "are"
+      ],
+      "accepted": [
+        "How many bottles of water do you want?"
+      ],
+      "traps": [
+        {
+          "match": "How much bottles of water do you want",
+          "note": "Bottles se contam: how many."
+        }
+      ],
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much are these?",
+          "native": "Quanto custam estes?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nós não temos nenhum queijo.",
+      "tokens": [
+        "We",
+        "don't",
+        "have",
+        "any",
+        "cheese",
+        "some",
+        "not",
+        "cheeses"
+      ],
+      "accepted": [
+        "We don't have any cheese."
+      ],
+      "traps": [
+        {
+          "match": "We don't have some cheese",
+          "note": "Na negativa, use any."
+        }
+      ],
+      "why": {
+        "rule": "Some é para frases afirmativas e para oferecer. Any é para negar e perguntar.",
+        "example": {
+          "target": "We don't have any milk.",
+          "native": "Nós não temos leite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu filho não gosta de leite.",
+      "accepted": [
+        "My son {doesn't|does not} like milk"
+      ],
+      "traps": [
+        {
+          "match": "My son don't like milk",
+          "note": "My son é “ele”: doesn't."
+        },
+        {
+          "match": "My son doesn't like of milk",
+          "note": "Like não leva of."
+        }
+      ],
+      "why": {
+        "rule": "Like é “gostar de”, e o “de” não se traduz: I like fish. Antes de outra ação, use to ou -ing: I like to cook.",
+        "example": {
+          "target": "We don't like onions.",
+          "native": "Nós não gostamos de cebola."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pode me trazer um copo de água, por favor?",
+      "accepted": [
+        "{Can|Could|May} I {have|get} a glass of water{,|} please",
+        "{Can|Could} you bring me a glass of water{,|} please"
+      ],
+      "traps": [
+        {
+          "match": "Can I have a cup of water, please",
+          "note": "Cup é xícara. Copo é glass."
+        }
+      ],
+      "why": {
+        "rule": "Can I have…? pede algo com simpatia, e please deixa o pedido educado.",
+        "example": {
+          "target": "Can I have the menu, please?",
+          "native": "Pode me trazer o cardápio, por favor?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nós estamos com muita fome.",
+      "accepted": [
+        "{We are|We're} {very|so|really} hungry"
+      ],
+      "traps": [
+        {
+          "match": "We have very hungry",
+          "note": "Fome usa be: we're hungry."
+        }
+      ],
+      "why": {
+        "rule": "Algumas comidas se contam (an egg, two eggs). Outras não têm plural em inglês: bread, rice, water, meat.",
+        "example": {
+          "target": "Two eggs, please.",
+          "native": "Dois ovos, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I'd like the fish with rice, please.",
+      "native": "Eu gostaria do peixe com arroz, por favor.",
+      "why": {
+        "rule": "I'd like é “eu gostaria de” e é o jeito educado de pedir. I like é “eu gosto”.",
+        "example": {
+          "target": "I'd like a coffee, please.",
+          "native": "Eu gostaria de um café, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "How much is a cup of coffee?",
+      "native": "Quanto custa uma xícara de café?",
+      "why": {
+        "rule": "Many é para o que se conta (eggs, people), e much é para o que não se conta (water, money). Preço se pergunta com how much.",
+        "example": {
+          "target": "How much is the soup?",
+          "native": "Quanto custa a sopa?"
+        }
+      }
+    }
+  ]
+}

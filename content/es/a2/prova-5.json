@@ -1,0 +1,825 @@
+{
+  "id": "es-a2-p5",
+  "lang": "es",
+  "level": "a2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "es-a2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta",
+      "text": "Me duelen las manos de escribir, así que seré breve: mándame dinero.",
+      "question": "Por que a carta é curta?",
+      "answer": "As mãos doem",
+      "wrong": [
+        {
+          "text": "Não há assunto",
+          "note": "Há um pedido."
+        },
+        {
+          "text": "Acabou o papel",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "Me duelen los pies.",
+          "native": "Meus pés doem."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "El profesor está resfriado. La clase se mantiene, pero en voz baja y a tres metros.",
+      "question": "O que muda na aula?",
+      "answer": "Voz baixa e distância",
+      "wrong": [
+        {
+          "text": "É cancelada",
+          "note": "Se mantiene."
+        },
+        {
+          "text": "Muda de professor",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Me encuentro mal.",
+          "native": "Estou me sentindo mal."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Agita antes de usar. Lee antes de agitar.",
+      "question": "O que se deve fazer primeiro?",
+      "answer": "Ler",
+      "wrong": [
+        {
+          "text": "Agitar",
+          "note": "Lee antes."
+        },
+        {
+          "text": "Usar",
+          "note": "É o último."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tú: regular é igual à 3ª pessoa: habla, come, abre.",
+        "example": {
+          "target": "Abre la boca.",
+          "native": "Abra a boca."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Foro",
+      "text": "Deberías dormir más, dice alguien que escribe a las cuatro de la madrugada.",
+      "question": "Quem aconselha parece seguir o conselho?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Escreve às quatro."
+        },
+        {
+          "text": "Não há conselho",
+          "note": "Há um."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: ¿por qué no…?, deberías, lo mejor es + infinitivo.",
+        "example": {
+          "target": "¿Por qué no descansas?",
+          "native": "Por que você não descansa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você está pálido.",
+      "lines": [
+        {
+          "who": "Compañera",
+          "text": "Tienes mala cara."
+        }
+      ],
+      "answer": "Es que estoy un poco mareado.",
+      "wrong": [
+        {
+          "text": "Es que soy un poco mareado.",
+          "note": "Estado: estar."
+        },
+        {
+          "text": "Es que tengo un poco mareado.",
+          "note": "Estar mareado."
+        }
+      ],
+      "followUp": {
+        "who": "Compañera",
+        "text": "Siéntate."
+      },
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Tengo fiebre.",
+          "native": "Estou com febre."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se pode ficar mais.",
+      "lines": [
+        {
+          "who": "Amigo",
+          "text": "¿Te quedas a cenar?"
+        }
+      ],
+      "answer": "No puedo, tengo que madrugar.",
+      "wrong": [
+        {
+          "text": "No puedo, tengo de madrugar.",
+          "note": "Tener que."
+        },
+        {
+          "text": "No puedo, debo que madrugar.",
+          "note": "Deber sem que."
+        }
+      ],
+      "followUp": {
+        "who": "Amigo",
+        "text": "Otra vez será."
+      },
+      "why": {
+        "rule": "Tener que e deber indicam obrigação da pessoa; hay que é impessoal.",
+        "example": {
+          "target": "Tienes que descansar.",
+          "native": "Você tem que descansar."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Toma una pastilla antes de dormir.",
+      "accepted": [
+        "Tome um {comprimido|remédio} antes de dormir"
+      ],
+      "traps": [
+        {
+          "match": "Toma uma pastilha depois de acordar",
+          "note": "Antes de dormir."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tú: regular é igual à 3ª pessoa: habla, come, abre.",
+        "example": {
+          "target": "Descansa un poco.",
+          "native": "Descanse um pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Lo mejor es esperar un poco.",
+      "accepted": [
+        "O melhor é esperar um {pouco|pouquinho}"
+      ],
+      "traps": [
+        {
+          "match": "O mejor é esperar um polvo",
+          "note": "Un poco é “um pouco”."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: ¿por qué no…?, deberías, lo mejor es + infinitivo.",
+        "example": {
+          "target": "Deberías ir al médico.",
+          "native": "Você deveria ir ao médico."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Me duelen los pies porque estrené zapatos y quise ir andando a presumir.",
+      "question": "Por que doem os pés?",
+      "answer": "Sapatos novos e caminhada",
+      "wrong": [
+        {
+          "text": "Sapatos velhos",
+          "note": "Estrenó."
+        },
+        {
+          "text": "Correu uma maratona",
+          "note": "Foi andando."
+        }
+      ],
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "¿Te duele algo?",
+          "native": "Dói alguma coisa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ven, siéntate, no toques nada. Ah, y ten cuidado con el gato.",
+      "question": "Com o que se deve ter cuidado?",
+      "answer": "Com o gato",
+      "wrong": [
+        {
+          "text": "Com a cadeira",
+          "note": "É o gato."
+        },
+        {
+          "text": "Com a porta",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Imperativos irregulares de tú: ven, pon, ten, haz, di, sal, ve, sé.",
+        "example": {
+          "target": "Ven aquí.",
+          "native": "Venha cá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tengo que hacer deporte, así que me he comprado unas zapatillas. Están muy bien en su caja.",
+      "question": "A pessoa já se exercitou?",
+      "answer": "Não, os tênis seguem na caixa",
+      "wrong": [
+        {
+          "text": "Sim, todos os dias",
+          "note": "Estão na caixa."
+        },
+        {
+          "text": "Não comprou nada",
+          "note": "Comprou tênis."
+        }
+      ],
+      "why": {
+        "rule": "Tener que e deber indicam obrigação da pessoa; hay que é impessoal.",
+        "example": {
+          "target": "Debes beber agua.",
+          "native": "Você deve beber água."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Di treinta y tres, por favor.",
+      "native": "Diga trinta e três, por favor.",
+      "accepted": [
+        "Di treinta y tres, por favor."
+      ],
+      "traps": [
+        {
+          "match": "Di trenta y tres, por favor",
+          "note": "Treinta."
+        }
+      ],
+      "why": {
+        "rule": "Imperativos irregulares de tú: ven, pon, ten, haz, di, sal, ve, sé.",
+        "example": {
+          "target": "Haz ejercicio.",
+          "native": "Faça exercício."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Deberíais beber más agua.",
+      "native": "Vocês deveriam beber mais água.",
+      "accepted": [
+        "Deberíais beber más agua."
+      ],
+      "traps": [
+        {
+          "match": "Deberíamos beber más agua",
+          "note": "Deberíais."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: ¿por qué no…?, deberías, lo mejor es + infinitivo.",
+        "example": {
+          "target": "Lo mejor es dormir.",
+          "native": "O melhor é dormir."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A mi padre le duele la rodilla.",
+      "native": "O joelho do meu pai dói.",
+      "accepted": [
+        "A mi padre le duele la rodilla."
+      ],
+      "traps": [
+        {
+          "match": "A mi padre le duelen la rodilla",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "Me duele la cabeza.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A mi madre ___ duelen las manos.",
+      "native": "As mãos da minha mãe doem.",
+      "options": [
+        "le",
+        "se",
+        "la"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "traps": [
+        {
+          "match": "se",
+          "note": "Doler usa le."
+        },
+        {
+          "match": "la",
+          "note": "Objeto indireto: le."
+        }
+      ],
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "Me duelen los pies.",
+          "native": "Meus pés doem."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mi hija ___ resfriada.",
+      "native": "Minha filha está resfriada.",
+      "options": [
+        "está",
+        "tiene",
+        "es"
+      ],
+      "accepted": [
+        "está"
+      ],
+      "traps": [
+        {
+          "match": "tiene",
+          "note": "Resfriada é estado: estar."
+        },
+        {
+          "match": "es",
+          "note": "Passageiro: estar."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Estoy resfriado.",
+          "native": "Estou resfriado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ la medicina después de comer. (tú)",
+      "native": "Tome o remédio depois de comer.",
+      "options": [
+        "Toma",
+        "Tomas",
+        "Tomar"
+      ],
+      "accepted": [
+        "Toma"
+      ],
+      "traps": [
+        {
+          "match": "Tomas",
+          "note": "Imperativo sem s."
+        },
+        {
+          "match": "Tomar",
+          "note": "Infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tú: regular é igual à 3ª pessoa: habla, come, abre.",
+        "example": {
+          "target": "Bebe agua.",
+          "native": "Beba água."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vivo sin azúcar desde ___ un mes.",
+      "native": "Vivo sem açúcar há um mês.",
+      "options": [
+        "hace",
+        "hay",
+        "en"
+      ],
+      "accepted": [
+        "hace"
+      ],
+      "traps": [
+        {
+          "match": "hay",
+          "note": "Desde hace."
+        },
+        {
+          "match": "en",
+          "note": "Não se usa."
+        }
+      ],
+      "why": {
+        "rule": "Desde + data; desde hace + quantidade de tempo.",
+        "example": {
+          "target": "Desde el lunes.",
+          "native": "Desde segunda."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Me encuentro fatal” quer dizer:",
+      "answer": "Estou péssimo",
+      "wrong": [
+        {
+          "text": "Me encontrei com a fatalidade",
+          "note": "É estado de saúde."
+        },
+        {
+          "text": "Estou ótimo",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Me encuentro mal.",
+          "native": "Estou me sentindo mal."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Imperativo (tú) de “descansar”:",
+      "answer": "descansa",
+      "wrong": [
+        {
+          "text": "descanses",
+          "note": "É outra forma verbal."
+        },
+        {
+          "text": "descanso",
+          "note": "É presente de yo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tú: regular é igual à 3ª pessoa: habla, come, abre.",
+        "example": {
+          "target": "Abre la boca.",
+          "native": "Abra a boca."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Estreñido” quer dizer:",
+      "answer": "com prisão de ventre",
+      "wrong": [
+        {
+          "text": "resfriado",
+          "note": "Isso é constipado."
+        },
+        {
+          "text": "estreante",
+          "note": "Não tem relação."
+        }
+      ],
+      "why": {
+        "rule": "Constipado é resfriado; receta é receita médica ou de cozinha; cena é jantar; pierna é perna; espalda é costas.",
+        "example": {
+          "target": "Me duele la espalda.",
+          "native": "Estou com dor nas costas."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me duele mi estómago de yo.",
+      "native": "Meu estômago dói.",
+      "accepted": [
+        "Me duele el estómago"
+      ],
+      "traps": [
+        {
+          "match": "Me duelo el estómago",
+          "note": "O estômago dói: duele."
+        }
+      ],
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "¿Te duele algo?",
+          "native": "Dói alguma coisa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Hace la cama ahora, hijo.",
+      "native": "Arrume a cama agora, filho.",
+      "accepted": [
+        "Haz la cama ahora, hijo"
+      ],
+      "traps": [
+        {
+          "match": "Haces la cama ahora, hijo",
+          "note": "Imperativo: haz."
+        }
+      ],
+      "why": {
+        "rule": "Imperativos irregulares de tú: ven, pon, ten, haz, di, sal, ve, sé.",
+        "example": {
+          "target": "Ten cuidado.",
+          "native": "Tome cuidado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Soy mucha fiebre hoy.",
+      "native": "Estou com muita febre hoje.",
+      "accepted": [
+        "Tengo mucha fiebre hoy"
+      ],
+      "traps": [
+        {
+          "match": "Tengo mucho fiebre hoy",
+          "note": "Fiebre é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Tengo fiebre.",
+          "native": "Estou com febre."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Beba muita água.",
+      "tokens": [
+        "Bebe",
+        "mucha",
+        "agua",
+        "bebes",
+        "mucho"
+      ],
+      "accepted": [
+        "Bebe mucha agua"
+      ],
+      "traps": [
+        {
+          "match": "Bebe mucho agua",
+          "note": "Agua é feminino: mucha."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tú: regular é igual à 3ª pessoa: habla, come, abre.",
+        "example": {
+          "target": "Descansa un poco.",
+          "native": "Descanse um pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu filho está com tosse.",
+      "tokens": [
+        "Mi",
+        "hijo",
+        "tiene",
+        "tos",
+        "está",
+        "con"
+      ],
+      "accepted": [
+        "Mi hijo tiene tos"
+      ],
+      "traps": [
+        {
+          "match": "Mi hijo está tos",
+          "note": "Tener tos."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Estoy resfriado.",
+          "native": "Estou resfriado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "O melhor é descansar.",
+      "tokens": [
+        "Lo",
+        "mejor",
+        "es",
+        "descansar",
+        "El",
+        "de"
+      ],
+      "accepted": [
+        "Lo mejor es descansar"
+      ],
+      "traps": [
+        {
+          "match": "El mejor es descansar",
+          "note": "Lo mejor."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: ¿por qué no…?, deberías, lo mejor es + infinitivo.",
+        "example": {
+          "target": "¿Por qué no descansas?",
+          "native": "Por que você não descansa?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estamos muito cansados.",
+      "accepted": [
+        "{Nosotros |}estamos muy cansados"
+      ],
+      "traps": [
+        {
+          "match": "Somos muy cansados",
+          "note": "Estar."
+        }
+      ],
+      "why": {
+        "rule": "Tener fiebre, tos, gripe; estar resfriado, mareado, cansado; encontrarse bien o mal.",
+        "example": {
+          "target": "Me encuentro mal.",
+          "native": "Estou me sentindo mal."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Venha amanhã, por favor. (tú)",
+      "accepted": [
+        "Ven mañana{ por favor|}"
+      ],
+      "traps": [
+        {
+          "match": "Venga tú mañana por favor",
+          "note": "Com tú: ven."
+        }
+      ],
+      "why": {
+        "rule": "Imperativos irregulares de tú: ven, pon, ten, haz, di, sal, ve, sé.",
+        "example": {
+          "target": "Ven aquí.",
+          "native": "Venha cá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Desde quando dói?",
+      "accepted": [
+        "¿Desde cuándo {te |le |}duele"
+      ],
+      "traps": [
+        {
+          "match": "¿Desde quando duele",
+          "note": "Cuándo."
+        }
+      ],
+      "why": {
+        "rule": "Desde + data; desde hace + quantidade de tempo.",
+        "example": {
+          "target": "Desde hace tres días.",
+          "native": "Há três dias."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Me duelen mucho las piernas.",
+      "native": "Minhas pernas doem muito.",
+      "why": {
+        "rule": "Doler funciona como gustar: me duele a cabeça (singular), me duelen os pés (plural).",
+        "example": {
+          "target": "Me duele la cabeza.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Por qué no te acuestas un rato?",
+      "native": "Por que você não se deita um pouco?",
+      "why": {
+        "rule": "Para aconselhar: ¿por qué no…?, deberías, lo mejor es + infinitivo.",
+        "example": {
+          "target": "Deberías ir al médico.",
+          "native": "Você deveria ir ao médico."
+        }
+      }
+    }
+  ]
+}

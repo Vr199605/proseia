@@ -1,0 +1,826 @@
+{
+  "id": "es-a1-p5",
+  "lang": "es",
+  "level": "a1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "es-a1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Se busca compañero de piso. No me gustan las fiestas, pero me encantan los pasteles. Se aceptan reposteros silenciosos.",
+      "question": "Quem é o candidato ideal?",
+      "answer": "Um confeiteiro quieto",
+      "wrong": [
+        {
+          "text": "Um DJ",
+          "note": "Não gosta de festas."
+        },
+        {
+          "text": "Qualquer festeiro",
+          "note": "Idem."
+        }
+      ],
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "No me gusta el frío.",
+          "native": "Não gosto de frio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Familia",
+      "text": "A mi madre le gusta el orden. A mi padre le gustan los periódicos viejos. Llevan treinta años negociando.",
+      "question": "Sobre o que eles devem discutir?",
+      "answer": "Os jornais velhos acumulados",
+      "wrong": [
+        {
+          "text": "A comida",
+          "note": "Não se cita."
+        },
+        {
+          "text": "O time de futebol",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes de gostar: me, te, le, nos, os, les. Para dar ênfase: a mí, a ti, a él, a nosotros.",
+        "example": {
+          "target": "A mí me gusta.",
+          "native": "Eu gosto."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "La reunión fue muy aburrida. El jefe se enojó con la impresora y la impresora, como siempre, no contestó.",
+      "question": "Como foi a reunião?",
+      "answer": "Chata",
+      "wrong": [
+        {
+          "text": "Irritante para a impressora",
+          "note": "Aburrida é chata."
+        },
+        {
+          "text": "Muito engraçada",
+          "note": "Aburrida é o contrário."
+        }
+      ],
+      "why": {
+        "rule": "No lazer: aburrido é entediado ou chato, divertido é divertido, gracioso é engraçado, ligar é paquerar, pelado é sem cabelo ou descascado.",
+        "example": {
+          "target": "Contesta el móvil.",
+          "native": "Atende o celular."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta",
+      "text": "Queridos Reyes: quiero una bici. Si no puede ser, prefiero un perro. Si no puede ser, quiero que mi hermano sea un perro.",
+      "question": "Qual é a primeira escolha?",
+      "answer": "Uma bicicleta",
+      "wrong": [
+        {
+          "text": "Um cachorro",
+          "note": "É a segunda."
+        },
+        {
+          "text": "Um irmão",
+          "note": "Já tem um."
+        }
+      ],
+      "why": {
+        "rule": "Querer e preferir mudam a vogal: quiero, quieres; prefiero, prefieres; queremos, preferimos.",
+        "example": {
+          "target": "Prefiero el té.",
+          "native": "Prefiro chá."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sua sogra pergunta se gostou do presente.",
+      "lines": [
+        {
+          "who": "Suegra",
+          "text": "¿Te gusta el jersey?"
+        }
+      ],
+      "answer": "Me encanta, gracias.",
+      "wrong": [
+        {
+          "text": "Me encanta mucho, gracias.",
+          "note": "Encantar não leva mucho."
+        },
+        {
+          "text": "Lo gusto, gracias.",
+          "note": "Diz-se me gusta."
+        }
+      ],
+      "followUp": {
+        "who": "Suegra",
+        "text": "Tiene renos."
+      },
+      "why": {
+        "rule": "Graus: me encanta (adoro), me gusta mucho, no me gusta nada, odio. “Encantar” não leva muy nem mucho.",
+        "example": {
+          "target": "No me gusta nada.",
+          "native": "Não gosto nada."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega diz que odeia reuniões.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "No me gustan las reuniones."
+        }
+      ],
+      "answer": "A mí tampoco.",
+      "wrong": [
+        {
+          "text": "A mí también.",
+          "note": "Depois de negativa: tampoco."
+        },
+        {
+          "text": "Yo no gusto.",
+          "note": "A estrutura é a mí."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Tenemos una ahora."
+      },
+      "why": {
+        "rule": "Para concordar: yo también (afirmativa), yo tampoco (negativa). Para discordar: yo sí, yo no.",
+        "example": {
+          "target": "Pues yo no.",
+          "native": "Pois eu não."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Me gustas mucho.",
+      "accepted": [
+        "{Eu |}gosto muito de {você|ti}"
+      ],
+      "traps": [
+        {
+          "match": "Gosto muito das suas coisas",
+          "note": "Me gustas é “gosto de você”."
+        }
+      ],
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "Me gusta la playa.",
+          "native": "Gosto da praia."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Toco la guitarra en un grupo.",
+      "accepted": [
+        "{Eu |}toco {violão|guitarra} numa banda",
+        "{Eu |}toco {violão|guitarra} em {um grupo|uma banda}"
+      ],
+      "traps": [
+        {
+          "match": "Toco o grupo de guitarras",
+          "note": "Toco um instrumento num grupo."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: jugar al fútbol, tocar la guitarra, hacer deporte, ir al cine, salir con amigos.",
+        "example": {
+          "target": "Vamos al cine.",
+          "native": "Vamos ao cinema."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "A Carla le gusta el fútbol y a su hermano le gusta Carla jugando lejos.",
+      "question": "Quem gosta de futebol?",
+      "answer": "Carla",
+      "wrong": [
+        {
+          "text": "O irmão",
+          "note": "Ele quer que ela jogue longe."
+        },
+        {
+          "text": "Ninguém",
+          "note": "A Carla gosta."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes de gostar: me, te, le, nos, os, les. Para dar ênfase: a mí, a ti, a él, a nosotros.",
+        "example": {
+          "target": "¿Te gusta?",
+          "native": "Você gosta?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Prefiero el té al café, pero a las siete quiero café.",
+      "question": "O que a pessoa quer às sete?",
+      "answer": "Café",
+      "wrong": [
+        {
+          "text": "Chá",
+          "note": "É a preferência geral."
+        },
+        {
+          "text": "Suco",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Querer e preferir mudam a vogal: quiero, quieres; prefiero, prefieres; queremos, preferimos.",
+        "example": {
+          "target": "¿Quieres venir?",
+          "native": "Quer vir?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No sé cantar y mi hermana tampoco.",
+      "question": "Quem sabe cantar?",
+      "answer": "Nenhuma das duas",
+      "wrong": [
+        {
+          "text": "A irmã",
+          "note": "Tampoco: também não."
+        },
+        {
+          "text": "As duas",
+          "note": "A frase é negativa."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar: yo también (afirmativa), yo tampoco (negativa). Para discordar: yo sí, yo no.",
+        "example": {
+          "target": "A mí también.",
+          "native": "Eu também (gosto)."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Juego al ajedrez con mi vecino.",
+      "native": "Jogo xadrez com meu vizinho.",
+      "accepted": [
+        "Juego al ajedrez con mi vecino."
+      ],
+      "traps": [
+        {
+          "match": "Juego el ajedrez con mi vecino",
+          "note": "Jugar a."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: jugar al fútbol, tocar la guitarra, hacer deporte, ir al cine, salir con amigos.",
+        "example": {
+          "target": "Juego al tenis.",
+          "native": "Jogo tênis."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Qué película tan graciosa.",
+      "native": "Que filme engraçado.",
+      "accepted": [
+        "Qué película tan graciosa@@¡Qué película tan graciosa!"
+      ],
+      "traps": [
+        {
+          "match": "Que película tan graciosa",
+          "note": "Exclamação: qué, com acento."
+        }
+      ],
+      "why": {
+        "rule": "No lazer: aburrido é entediado ou chato, divertido é divertido, gracioso é engraçado, ligar é paquerar, pelado é sem cabelo ou descascado.",
+        "example": {
+          "target": "Estoy aburrido.",
+          "native": "Estou entediado."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me gusta cocinar para otros.",
+      "native": "Gosto de cozinhar para os outros.",
+      "accepted": [
+        "Me gusta cocinar para otros."
+      ],
+      "traps": [
+        {
+          "match": "Me gusta cocinar para otro",
+          "note": "Otros, plural."
+        }
+      ],
+      "why": {
+        "rule": "Com verbos, gustar fica no singular e sem preposição: me gusta bailar, nunca “me gusta de bailar”.",
+        "example": {
+          "target": "Me gusta cantar.",
+          "native": "Gosto de cantar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me ___ este parque.",
+      "native": "Gosto deste parque.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto"
+      ],
+      "accepted": [
+        "gusta"
+      ],
+      "traps": [
+        {
+          "match": "gustan",
+          "note": "Um parque só: gusta."
+        },
+        {
+          "match": "gusto",
+          "note": "A coisa é o sujeito."
+        }
+      ],
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "Me gustan los gatos.",
+          "native": "Gosto de gatos."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A los niños ___ gusta el helado.",
+      "native": "As crianças gostam de sorvete.",
+      "options": [
+        "les",
+        "le",
+        "los"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "traps": [
+        {
+          "match": "le",
+          "note": "Niños é plural: les."
+        },
+        {
+          "match": "los",
+          "note": "Com gustar, les."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes de gostar: me, te, le, nos, os, les. Para dar ênfase: a mí, a ti, a él, a nosotros.",
+        "example": {
+          "target": "A Juan le gusta leer.",
+          "native": "O Juan gosta de ler."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "— Yo nado. — Yo ___.",
+      "native": "— Eu nado. — Eu também.",
+      "options": [
+        "también",
+        "tampoco",
+        "a mí"
+      ],
+      "accepted": [
+        "también"
+      ],
+      "traps": [
+        {
+          "match": "tampoco",
+          "note": "A frase é afirmativa."
+        },
+        {
+          "match": "a mí",
+          "note": "Nadar não é gustar: yo."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar: yo también (afirmativa), yo tampoco (negativa). Para discordar: yo sí, yo no.",
+        "example": {
+          "target": "A mí tampoco.",
+          "native": "Eu também não."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Tú ___ cine o teatro?",
+      "native": "Você prefere cinema ou teatro?",
+      "options": [
+        "prefieres",
+        "preferes",
+        "prefiere"
+      ],
+      "accepted": [
+        "prefieres"
+      ],
+      "traps": [
+        {
+          "match": "preferes",
+          "note": "A vogal muda: prefieres."
+        },
+        {
+          "match": "prefiere",
+          "note": "Com tú: prefieres."
+        }
+      ],
+      "why": {
+        "rule": "Querer e preferir mudam a vogal: quiero, quieres; prefiero, prefieres; queremos, preferimos.",
+        "example": {
+          "target": "Quiero bailar.",
+          "native": "Quero dançar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “___ mí me gusta.”",
+      "answer": "A",
+      "wrong": [
+        {
+          "text": "Para",
+          "note": "Com gustar, a mí."
+        },
+        {
+          "text": "En",
+          "note": "A preposição é a."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes de gostar: me, te, le, nos, os, les. Para dar ênfase: a mí, a ti, a él, a nosotros.",
+        "example": {
+          "target": "A mí me gusta.",
+          "native": "Eu gosto."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo vai com “el piano”?",
+      "answer": "tocar",
+      "wrong": [
+        {
+          "text": "jugar",
+          "note": "Jugar é para jogos e esportes."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: jugar al fútbol, tocar la guitarra, hacer deporte, ir al cine, salir con amigos.",
+        "example": {
+          "target": "Toca el piano.",
+          "native": "Toca piano."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual mostra mais entusiasmo?",
+      "answer": "Me encanta.",
+      "wrong": [
+        {
+          "text": "Me gusta un poco.",
+          "note": "É fraco."
+        },
+        {
+          "text": "No me gusta mucho.",
+          "note": "É negativo."
+        }
+      ],
+      "why": {
+        "rule": "Graus: me encanta (adoro), me gusta mucho, no me gusta nada, odio. “Encantar” não leva muy nem mucho.",
+        "example": {
+          "target": "Odio madrugar.",
+          "native": "Odeio madrugar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me gusta los perros.",
+      "native": "Gosto de cachorros.",
+      "accepted": [
+        "Me gustan los perros"
+      ],
+      "traps": [
+        {
+          "match": "Me gusto los perros",
+          "note": "Os cachorros são o sujeito: gustan."
+        }
+      ],
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "No me gusta el frío.",
+          "native": "Não gosto de frio."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Juego en fútbol con mis hijos.",
+      "native": "Jogo futebol com meus filhos.",
+      "accepted": [
+        "Juego al fútbol con mis hijos"
+      ],
+      "traps": [
+        {
+          "match": "Juego el fútbol con mis hijos",
+          "note": "Jugar a: al."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: jugar al fútbol, tocar la guitarra, hacer deporte, ir al cine, salir con amigos.",
+        "example": {
+          "target": "Vamos al cine.",
+          "native": "Vamos ao cinema."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ella quere un gato.",
+      "native": "Ela quer um gato.",
+      "accepted": [
+        "{Ella |}quiere un gato"
+      ],
+      "traps": [
+        {
+          "match": "Ella quiero un gato",
+          "note": "Ella: quiere."
+        }
+      ],
+      "why": {
+        "rule": "Querer e preferir mudam a vogal: quiero, quieres; prefiero, prefieres; queremos, preferimos.",
+        "example": {
+          "target": "Prefiero el té.",
+          "native": "Prefiro chá."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Gostamos da sua cidade.",
+      "tokens": [
+        "Nos",
+        "gusta",
+        "tu",
+        "ciudad",
+        "gustamos",
+        "de",
+        "tú"
+      ],
+      "accepted": [
+        "Nos gusta tu ciudad"
+      ],
+      "traps": [
+        {
+          "match": "Nos gustan tu ciudad",
+          "note": "Uma cidade: gusta."
+        }
+      ],
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "Me gusta la playa.",
+          "native": "Gosto da praia."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu também gosto.",
+      "tokens": [
+        "A",
+        "mí",
+        "también",
+        "me",
+        "gusta",
+        "yo",
+        "tampoco",
+        "gusto"
+      ],
+      "accepted": [
+        "A mí también me gusta"
+      ],
+      "traps": [
+        {
+          "match": "A mí me también gusta",
+          "note": "También não separa o pronome do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar: yo también (afirmativa), yo tampoco (negativa). Para discordar: yo sí, yo no.",
+        "example": {
+          "target": "Pues yo no.",
+          "native": "Pois eu não."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Odeio barulho.",
+      "tokens": [
+        "Odio",
+        "el",
+        "ruido",
+        "me",
+        "de",
+        "odia"
+      ],
+      "accepted": [
+        "Odio el ruido"
+      ],
+      "traps": [
+        {
+          "match": "Me odio el ruido",
+          "note": "Odiar é verbo normal: odio."
+        }
+      ],
+      "why": {
+        "rule": "Graus: me encanta (adoro), me gusta mucho, no me gusta nada, odio. “Encantar” não leva muy nem mucho.",
+        "example": {
+          "target": "Me encanta la música.",
+          "native": "Adoro música."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele gosta de gatos.",
+      "accepted": [
+        "{A él |}le gustan los gatos"
+      ],
+      "traps": [
+        {
+          "match": "A él le gusta los gatos",
+          "note": "Plural: gustan."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes de gostar: me, te, le, nos, os, les. Para dar ênfase: a mí, a ti, a él, a nosotros.",
+        "example": {
+          "target": "¿Te gusta?",
+          "native": "Você gosta?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Queremos dançar.",
+      "accepted": [
+        "{Nosotros |}queremos bailar"
+      ],
+      "traps": [
+        {
+          "match": "Quieremos bailar",
+          "note": "Com nosotros não há ie."
+        }
+      ],
+      "why": {
+        "rule": "Querer e preferir mudam a vogal: quiero, quieres; prefiero, prefieres; queremos, preferimos.",
+        "example": {
+          "target": "¿Quieres venir?",
+          "native": "Quer vir?"
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Gosto de nadar.",
+      "accepted": [
+        "{A mí |}me gusta nadar"
+      ],
+      "traps": [
+        {
+          "match": "Me gusta de nadar",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Com verbos, gustar fica no singular e sem preposição: me gusta bailar, nunca “me gusta de bailar”.",
+        "example": {
+          "target": "Nos gusta viajar.",
+          "native": "Gostamos de viajar."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No me gusta nada el frío.",
+      "native": "Não gosto nada de frio.",
+      "why": {
+        "rule": "Gustar concorda com a coisa de que se gosta: me gusta el cine, me gustan los libros.",
+        "example": {
+          "target": "Me gustan los gatos.",
+          "native": "Gosto de gatos."
+        }
+      }
+    },
+    {
+      "id": "es-a1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Te apetece ir al cine esta noche?",
+      "native": "Está a fim de ir ao cinema hoje à noite?",
+      "why": {
+        "rule": "Atividades: jugar al fútbol, tocar la guitarra, hacer deporte, ir al cine, salir con amigos.",
+        "example": {
+          "target": "Juego al tenis.",
+          "native": "Jogo tênis."
+        }
+      }
+    }
+  ]
+}

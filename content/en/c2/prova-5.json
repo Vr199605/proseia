@@ -1,0 +1,836 @@
+{
+  "id": "en-c2-p5",
+  "lang": "en",
+  "level": "c2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "en-c2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta de um comerciante",
+      "text": "“I opposed the pedestrian street, and loudly. I said it would ruin me. It has certainly inconvenienced me: my deliveries now arrive on foot. It has also doubled my window-shoppers, some of whom, to my great surprise, have doors in mind.”",
+      "question": "O que o comerciante admite?",
+      "answer": "Que a rua lhe trouxe benefícios apesar do incômodo",
+      "wrong": [
+        {
+          "text": "Que a rua o arruinou",
+          "note": "Ele dobrou os olhares na vitrine e há clientes entrando."
+        },
+        {
+          "text": "Que nunca foi contra",
+          "note": "Foi, e em voz alta."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "Admittedly, we were slow.",
+          "native": "Reconheço que fomos lentos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sobre dois candidatos a síndico",
+      "text": "One offered to hear every complaint; the other offered to fix the three most common. The first was cheered. The second was elected, quietly, by people who had complained before and been warmly heard.",
+      "question": "Por que o segundo venceu?",
+      "answer": "Prometia resolver, não apenas ouvir",
+      "wrong": [
+        {
+          "text": "Prometia ouvir mais",
+          "note": "Essa era a promessa do primeiro."
+        },
+        {
+          "text": "Foi mais aplaudido",
+          "note": "O aplauso foi para o primeiro."
+        }
+      ],
+      "why": {
+        "rule": "A antítese opõe duas ideias na mesma forma: not to praise, but to repair; less of this, more of that.",
+        "example": {
+          "target": "The less we guess, the more we learn.",
+          "native": "Quanto menos chutamos, mais aprendemos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crônica",
+      "text": "My son asks why he must tidy a room that will only become untidy again. I ask why we eat. He considers this, with real seriousness, and agrees that there is no point in lunch either, and could he skip both.",
+      "question": "O que deu errado na pergunta retórica?",
+      "answer": "O menino aceitou a conclusão absurda",
+      "wrong": [
+        {
+          "text": "O menino arrumou o quarto",
+          "note": "Ele quer pular as duas coisas."
+        },
+        {
+          "text": "A mãe não respondeu",
+          "note": "Ela respondeu com outra pergunta."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica não espera resposta: Who could object? Is that really too much to ask? Responda-a se houver dúvida.",
+        "example": {
+          "target": "Who could object to that?",
+          "native": "Quem poderia ser contra isso?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fim de um discurso de formatura",
+      "text": "“I was asked to give you advice. I have looked for some, and what I found was secondhand. So I will give you this room instead: look at it now, the heat, the programmes used as fans, your grandmother waving at the wrong graduate. Keep it. You will want it sooner than you think.”",
+      "question": "O que o orador oferece?",
+      "answer": "Guardar a lembrança daquele momento",
+      "wrong": [
+        {
+          "text": "Uma lista de conselhos práticos",
+          "note": "Os que achou eram de segunda mão."
+        },
+        {
+          "text": "Uma reclamação sobre o calor",
+          "note": "O calor faz parte da lembrança."
+        }
+      ],
+      "why": {
+        "rule": "O fecho volta à imagem do começo, diz o que fazer e para. Não introduza argumento novo no fim.",
+        "example": {
+          "target": "Let us begin on Monday.",
+          "native": "Comecemos na segunda."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um candidato pede uma opinião sobre seu slogan.",
+      "lines": [
+        {
+          "who": "Candidate",
+          "text": "“Safe streets, good schools, and I like dogs.”"
+        }
+      ],
+      "answer": "Make the third match: “open parks”.",
+      "wrong": [
+        {
+          "text": "Make the third to match: “open parks”.",
+          "note": "Make + objeto + verbo, sem to."
+        },
+        {
+          "text": "Make the three match: “opening parks”.",
+          "note": "A lista é de adjetivo + substantivo: open parks."
+        }
+      ],
+      "followUp": {
+        "who": "Candidate",
+        "text": "But I do like dogs."
+      },
+      "why": {
+        "rule": "Três itens paralelos soam completos; o último costuma ser o mais longo ou o mais forte.",
+        "example": {
+          "target": "It is cheap, fast and fair.",
+          "native": "É barato, rápido e justo."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém diz que “todo mundo sabe” que o plano vai falhar.",
+      "lines": [
+        {
+          "who": "Neighbor",
+          "text": "Everyone knows it won't work."
+        }
+      ],
+      "answer": "Who's everyone, and what have they seen?",
+      "wrong": [
+        {
+          "text": "Who are everyone, and what have they seen?",
+          "note": "Everyone é singular: is."
+        },
+        {
+          "text": "Who's everyone, and what did they have saw?",
+          "note": "Depois de have, o particípio seen."
+        }
+      ],
+      "followUp": {
+        "who": "Neighbor",
+        "text": "Well. My brother."
+      },
+      "why": {
+        "rule": "Uma tese precisa de prova e medida: the data suggest, consider the case of, by the same token. Não prometa mais do que a prova dá.",
+        "example": {
+          "target": "By the same token, we should fund both.",
+          "native": "Pela mesma lógica, deveríamos financiar os dois."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "By the same token, we should help both.",
+      "accepted": [
+        "{Pela mesma lógica|Pelo mesmo motivo|Da mesma forma|Pela mesma razão}, {devemos|deveríamos} ajudar {os dois|ambos}"
+      ],
+      "traps": [
+        {
+          "match": "Pelo mesmo símbolo, ajudamos os dois",
+          "note": "By the same token é “pela mesma lógica”."
+        }
+      ],
+      "why": {
+        "rule": "Uma tese precisa de prova e medida: the data suggest, consider the case of, by the same token. Não prometa mais do que a prova dá.",
+        "example": {
+          "target": "The evidence points in one direction.",
+          "native": "As provas apontam numa direção."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Never again will we wait.",
+      "accepted": [
+        "{Nunca mais|Jamais{ de novo|}} {vamos esperar|esperaremos}",
+        "Não {vamos esperar|esperaremos} nunca mais"
+      ],
+      "traps": [
+        {
+          "match": "Nunca novamente queremos pesar",
+          "note": "Wait é “esperar”; weigh é pesar."
+        }
+      ],
+      "why": {
+        "rule": "A anáfora repete o começo de frases seguidas para dar impulso. Use pouco, para não cansar.",
+        "example": {
+          "target": "This is why we meet; this is why we vote.",
+          "native": "É por isso que nos reunimos, é por isso que votamos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“We are not asking you to love the plan,” she said. “We are asking you to read it.” Half of them looked alarmed.",
+      "question": "Por que se assustaram?",
+      "answer": "Ler daria mais trabalho que opinar",
+      "wrong": [
+        {
+          "text": "O plano era perigoso",
+          "note": "O susto é com o pedido de leitura."
+        },
+        {
+          "text": "Ela exigiu que amassem o plano",
+          "note": "Ela disse que não pedia isso."
+        }
+      ],
+      "why": {
+        "rule": "A antítese opõe duas ideias na mesma forma: not to praise, but to repair; less of this, more of that.",
+        "example": {
+          "target": "We need not more rules but better ones.",
+          "native": "Não precisamos de mais regras, e sim de regras melhores."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“You may well be right,” said the chair, in the voice she uses for people who are not.",
+      "question": "O que a presidente pensa?",
+      "answer": "Que a pessoa está errada",
+      "wrong": [
+        {
+          "text": "Que a pessoa tem toda a razão",
+          "note": "O tom é o de quem discorda."
+        },
+        {
+          "text": "Que não ouviu a pergunta",
+          "note": "Ela respondeu a ela."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "That may be so, yet the risk remains.",
+          "native": "Pode ser, mas o risco continua."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I would not go so far as to call the report useless. I would go nearly that far, and stop for a cup of tea.",
+      "question": "Qual é a opinião sobre o relatório?",
+      "answer": "Quase inútil",
+      "wrong": [
+        {
+          "text": "Muito útil",
+          "note": "Vai quase até “useless”."
+        },
+        {
+          "text": "Ainda não foi lido",
+          "note": "A pessoa já o avaliou."
+        }
+      ],
+      "why": {
+        "rule": "Certeza demais afasta. It is hard to escape the conclusion, few would deny e I would go further dosam a força.",
+        "example": {
+          "target": "Few would deny that something is wrong.",
+          "native": "Poucos negariam que algo está errado."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Much as I'd like to, I can't support it.",
+      "native": "Por mais que quisesse, não posso apoiar.",
+      "accepted": [
+        "Much as I'd like to, I can't support it."
+      ],
+      "traps": [
+        {
+          "match": "Much has I'd like to, I can't support it",
+          "note": "A estrutura é much as."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "Granted, it's costly, but it works.",
+          "native": "É verdade que é caro, mas funciona."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Judge us by what we do, not by what we say.",
+      "native": "Julgue-nos pelo que fazemos, não pelo que dizemos.",
+      "accepted": [
+        "Judge us by what we do, not by what we say."
+      ],
+      "traps": [
+        {
+          "match": "Judge us buy what we do, not buy what we say",
+          "note": "By é “por, pelo”. Buy é comprar."
+        }
+      ],
+      "why": {
+        "rule": "A antítese opõe duas ideias na mesma forma: not to praise, but to repair; less of this, more of that.",
+        "example": {
+          "target": "Ask not why it failed, but what it taught.",
+          "native": "Não pergunte por que falhou, mas o que ensinou."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Which brings me back to where I began.",
+      "native": "O que me traz de volta ao começo.",
+      "accepted": [
+        "Which brings me back to where I began."
+      ],
+      "traps": [
+        {
+          "match": "Which brings me back to were I began",
+          "note": "“Onde” é where. Were é “era”."
+        }
+      ],
+      "why": {
+        "rule": "O fecho volta à imagem do começo, diz o que fazer e para. Não introduza argumento novo no fim.",
+        "example": {
+          "target": "The choice, then, is ours.",
+          "native": "A escolha, portanto, é nossa."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Much ___ I admire the idea, I doubt we can pay for it.",
+      "native": "Por mais que eu admire a ideia, duvido que possamos pagar.",
+      "options": [
+        "as",
+        "than",
+        "that"
+      ],
+      "accepted": [
+        "as"
+      ],
+      "traps": [
+        {
+          "match": "than",
+          "note": "A estrutura é much as."
+        },
+        {
+          "match": "that",
+          "note": "Much that não faz concessão."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "Admittedly, we were slow.",
+          "native": "Reconheço que fomos lentos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The new rule is unfair, unclear and, above all, ___.",
+      "native": "A nova regra é injusta, confusa e, acima de tudo, desnecessária.",
+      "options": [
+        "unnecessary",
+        "unnecessarily",
+        "not need"
+      ],
+      "accepted": [
+        "unnecessary"
+      ],
+      "traps": [
+        {
+          "match": "unnecessarily",
+          "note": "Os itens são adjetivos."
+        },
+        {
+          "match": "not need",
+          "note": "Quebra o paralelo de adjetivos."
+        }
+      ],
+      "why": {
+        "rule": "Três itens paralelos soam completos; o último costuma ser o mais longo ou o mais forte.",
+        "example": {
+          "target": "No water, no roads, no school.",
+          "native": "Sem água, sem estradas, sem escola."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "There is little ___ that the roof needs repair.",
+      "native": "Há pouca dúvida de que o telhado precisa de conserto.",
+      "options": [
+        "doubt",
+        "doubtful",
+        "doubts"
+      ],
+      "accepted": [
+        "doubt"
+      ],
+      "traps": [
+        {
+          "match": "doubtful",
+          "note": "Depois de little, um substantivo."
+        },
+        {
+          "match": "doubts",
+          "note": "Little pede incontável no singular."
+        }
+      ],
+      "why": {
+        "rule": "Uma tese precisa de prova e medida: the data suggest, consider the case of, by the same token. Não prometa mais do que a prova dá.",
+        "example": {
+          "target": "Consider the case of our own library.",
+          "native": "Veja o caso da nossa própria biblioteca."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I ask you, ___, to vote for the garden.",
+      "native": "Peço, portanto, que votem pela horta.",
+      "options": [
+        "therefore",
+        "therefor",
+        "so that"
+      ],
+      "accepted": [
+        "therefore"
+      ],
+      "traps": [
+        {
+          "match": "therefor",
+          "note": "Sem o e final é um termo jurídico raro, com outro sentido."
+        },
+        {
+          "match": "so that",
+          "note": "So that introduz finalidade e não cabe entre vírgulas."
+        }
+      ],
+      "why": {
+        "rule": "O fecho volta à imagem do começo, diz o que fazer e para. Não introduza argumento novo no fim.",
+        "example": {
+          "target": "And that is all I ask.",
+          "native": "E é só isso que peço."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase é uma antítese equilibrada?",
+      "answer": "We can pay now, or we can pay much more later.",
+      "wrong": [
+        {
+          "text": "We can pay now, and the weather is nice.",
+          "note": "Não opõe ideias."
+        },
+        {
+          "text": "Paying is a thing that happens.",
+          "note": "Não há oposição."
+        }
+      ],
+      "why": {
+        "rule": "A antítese opõe duas ideias na mesma forma: not to praise, but to repair; less of this, more of that.",
+        "example": {
+          "target": "The less we guess, the more we learn.",
+          "native": "Quanto menos chutamos, mais aprendemos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a prova mais forte?",
+      "answer": "Registros de um ano inteiro",
+      "wrong": [
+        {
+          "text": "A opinião de um amigo",
+          "note": "É uma opinião isolada."
+        },
+        {
+          "text": "A certeza de quem fala",
+          "note": "Convicção não é prova."
+        }
+      ],
+      "why": {
+        "rule": "Uma tese precisa de prova e medida: the data suggest, consider the case of, by the same token. Não prometa mais do que a prova dá.",
+        "example": {
+          "target": "By the same token, we should fund both.",
+          "native": "Pela mesma lógica, deveríamos financiar os dois."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é o risco da anáfora longa?",
+      "answer": "Cansar e soar mecânica",
+      "wrong": [
+        {
+          "text": "Deixar o texto sem verbos",
+          "note": "A repetição não elimina verbos."
+        },
+        {
+          "text": "Tornar o texto informal",
+          "note": "Ela costuma ser solene."
+        }
+      ],
+      "why": {
+        "rule": "A anáfora repete o começo de frases seguidas para dar impulso. Use pouco, para não cansar.",
+        "example": {
+          "target": "We will build. We will repair. We will stay.",
+          "native": "Vamos construir. Vamos consertar. Vamos ficar."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Even the plan is risky, we should try.",
+      "native": "Mesmo que o plano seja arriscado, devemos tentar.",
+      "accepted": [
+        "{Even if|Even though|Although|Though} the plan is risky, we should try"
+      ],
+      "traps": [
+        {
+          "match": "Even that the plan is risky, we should try",
+          "note": "“Mesmo que” é even if."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "That may be so, yet the risk remains.",
+          "native": "Pode ser, mas o risco continua."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Never we will give up.",
+      "native": "Nunca vamos desistir.",
+      "accepted": [
+        "{We will|We'll} never give up",
+        "Never will we give up"
+      ],
+      "traps": [
+        {
+          "match": "Never we give up will",
+          "note": "Com never na frente, inverta: never will we."
+        }
+      ],
+      "why": {
+        "rule": "A anáfora repete o começo de frases seguidas para dar impulso. Use pouco, para não cansar.",
+        "example": {
+          "target": "Every child, every street, every day.",
+          "native": "Toda criança, toda rua, todo dia."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Let's to make it happen.",
+      "native": "Vamos fazer acontecer.",
+      "accepted": [
+        "{Let's|Let us} make it happen"
+      ],
+      "traps": [
+        {
+          "match": "Let's make it to happen",
+          "note": "Make it happen, sem to."
+        }
+      ],
+      "why": {
+        "rule": "O fecho volta à imagem do começo, diz o que fazer e para. Não introduza argumento novo no fim.",
+        "example": {
+          "target": "Let us begin on Monday.",
+          "native": "Comecemos na segunda."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há pouco que discutir.",
+      "tokens": [
+        "There",
+        "is",
+        "little",
+        "to",
+        "discuss",
+        "few",
+        "for",
+        "discussing"
+      ],
+      "accepted": [
+        "There is little to discuss."
+      ],
+      "traps": [
+        {
+          "match": "There is few to discuss",
+          "note": "Com ideia incontável, little."
+        }
+      ],
+      "why": {
+        "rule": "Certeza demais afasta. It is hard to escape the conclusion, few would deny e I would go further dosam a força.",
+        "example": {
+          "target": "I would go further.",
+          "native": "Eu iria mais longe."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Em resumo, os números falam por si.",
+      "tokens": [
+        "In",
+        "short",
+        "the",
+        "figures",
+        "speak",
+        "for",
+        "themselves",
+        "resume",
+        "say",
+        "by-itself"
+      ],
+      "accepted": [
+        "In short, the figures speak for themselves."
+      ],
+      "traps": [
+        {
+          "match": "In short, the figures speak by themselves",
+          "note": "A expressão é speak for themselves."
+        }
+      ],
+      "why": {
+        "rule": "Uma tese precisa de prova e medida: the data suggest, consider the case of, by the same token. Não prometa mais do que a prova dá.",
+        "example": {
+          "target": "The evidence points in one direction.",
+          "native": "As provas apontam numa direção."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Mesmo assim, vale a pena tentar.",
+      "tokens": [
+        "Even",
+        "so",
+        "it's",
+        "worth",
+        "trying",
+        "same",
+        "value",
+        "try"
+      ],
+      "accepted": [
+        "Even so, it's worth trying."
+      ],
+      "traps": [
+        {
+          "match": "Even so, it's worth to try",
+          "note": "Depois de worth, -ing."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de discordar fortalece a tese: Granted, …, but; Admittedly; To be sure; That may be so, yet.",
+        "example": {
+          "target": "Granted, it's costly, but it works.",
+          "native": "É verdade que é caro, mas funciona."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quanto mais cedo, melhor.",
+      "accepted": [
+        "The sooner, the better"
+      ],
+      "traps": [
+        {
+          "match": "How sooner, better",
+          "note": "A fórmula é the sooner, the better."
+        }
+      ],
+      "why": {
+        "rule": "A antítese opõe duas ideias na mesma forma: not to praise, but to repair; less of this, more of that.",
+        "example": {
+          "target": "We need not more rules but better ones.",
+          "native": "Não precisamos de mais regras, e sim de regras melhores."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quem poderia ser contra isso?",
+      "accepted": [
+        "Who {could|would|can} {object to|be against|oppose} {that|this|it}"
+      ],
+      "traps": [
+        {
+          "match": "Who could be contra that",
+          "note": "“Contra” é against."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica não espera resposta: Who could object? Is that really too much to ask? Responda-a se houver dúvida.",
+        "example": {
+          "target": "Is it too much to ask?",
+          "native": "É pedir demais?"
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A escolha é nossa.",
+      "accepted": [
+        "The choice is ours"
+      ],
+      "traps": [
+        {
+          "match": "The choice is our",
+          "note": "Sem substantivo depois, ours."
+        }
+      ],
+      "why": {
+        "rule": "O fecho volta à imagem do começo, diz o que fazer e para. Não introduza argumento novo no fim.",
+        "example": {
+          "target": "The choice, then, is ours.",
+          "native": "A escolha, portanto, é nossa."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We can wait, we can talk, or we can act.",
+      "native": "Podemos esperar, podemos conversar ou podemos agir.",
+      "why": {
+        "rule": "A anáfora repete o começo de frases seguidas para dar impulso. Use pouco, para não cansar.",
+        "example": {
+          "target": "This is why we meet; this is why we vote.",
+          "native": "É por isso que nos reunimos, é por isso que votamos."
+        }
+      }
+    },
+    {
+      "id": "en-c2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Few would deny that we can do better.",
+      "native": "Poucos negariam que podemos fazer melhor.",
+      "why": {
+        "rule": "Certeza demais afasta. It is hard to escape the conclusion, few would deny e I would go further dosam a força.",
+        "example": {
+          "target": "It is hard to escape that conclusion.",
+          "native": "É difícil fugir dessa conclusão."
+        }
+      }
+    }
+  ]
+}

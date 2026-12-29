@@ -1,0 +1,832 @@
+{
+  "id": "es-b2-p5",
+  "lang": "es",
+  "level": "b2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "es-b2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Llevamos treinta años arreglando relojes. Algunos clientes llevan el mismo tiempo sin venir a recogerlos. Pasen, por favor.",
+      "question": "O que a relojoaria pede?",
+      "answer": "Que busquem relógios esquecidos",
+      "wrong": [
+        {
+          "text": "Que comprem relógios novos",
+          "note": "Fala de recolher."
+        },
+        {
+          "text": "Que voltem daqui a trinta anos",
+          "note": "Já passaram trinta."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "¿Cuánto llevas esperando?",
+          "native": "Há quanto tempo está esperando?"
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Inventario",
+      "text": "Quedan en la nevera un yogur sin caducar, lo cual es noticia, y tres que caducaron en otra época.",
+      "question": "O que é surpreendente?",
+      "answer": "Haver um iogurte dentro da validade",
+      "wrong": [
+        {
+          "text": "Haver iogurtes",
+          "note": "A surpresa é não estar vencido."
+        },
+        {
+          "text": "A geladeira estar vazia",
+          "note": "Há quatro."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Llevo un mes sin fumar.",
+          "native": "Há um mês que não fumo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Acabamos de pintar el banco. Si usted acaba de sentarse, ya lo sabe.",
+      "question": "O que aconteceu com quem sentou?",
+      "answer": "Manchou-se de tinta",
+      "wrong": [
+        {
+          "text": "Vai pintar o banco",
+          "note": "Já foi pintado."
+        },
+        {
+          "text": "Precisa pagar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "Acabo de llegar.",
+          "native": "Acabei de chegar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crónica",
+      "text": "El alcalde se puso a hablar a las diez. A las once el público se puso a mirar el reloj, y a las doce se echó a la calle. Él siguió hablando.",
+      "question": "Como o público reagiu no fim?",
+      "answer": "Foi embora",
+      "wrong": [
+        {
+          "text": "Aplaudiu muito",
+          "note": "Olhava o relógio e saiu."
+        },
+        {
+          "text": "Começou a discursar",
+          "note": "Quem fala é o prefeito."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Suelo cenar tarde.",
+          "native": "Costumo jantar tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntando pelo projeto.",
+      "lines": [
+        {
+          "who": "Jefe",
+          "text": "¿Cómo va el informe?"
+        }
+      ],
+      "answer": "Va tomando forma.",
+      "wrong": [
+        {
+          "text": "Va tomar forma ayer.",
+          "note": "Ir + gerundio."
+        },
+        {
+          "text": "Va tomado de la forma.",
+          "note": "Va tomando."
+        }
+      ],
+      "followUp": {
+        "who": "Jefe",
+        "text": "Lo quiero con forma el viernes."
+      },
+      "why": {
+        "rule": "Seguir, ir e acabar + gerundio: continuidade, progresso e resultado.",
+        "example": {
+          "target": "Sigue viviendo allí.",
+          "native": "Continua morando lá."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Chamando para jantar.",
+      "lines": [
+        {
+          "who": "Padre",
+          "text": "La cena está en la mesa."
+        }
+      ],
+      "answer": "Ahora voy, estoy a punto de terminar.",
+      "wrong": [
+        {
+          "text": "Ahora voy, estoy en punto terminar.",
+          "note": "A punto de."
+        },
+        {
+          "text": "Ahora voy, acabo terminando ayer.",
+          "note": "Frase sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Padre",
+        "text": "Se enfría."
+      },
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Se puso a limpiar.",
+          "native": "Começou a limpar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ese traje está sin estrenar.",
+      "accepted": [
+        "{Esse|Aquele|Este} {terno|traje} {nunca foi usado|está sem usar|está novinho|nunca foi vestido}"
+      ],
+      "traps": [
+        {
+          "match": "Esse traje está sem estrear a peça",
+          "note": "Sin estrenar é “nunca usado”."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Sigue sin contestar.",
+          "native": "Continua sem responder."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Desde que se mudó, no hemos vuelto a saber de él.",
+      "accepted": [
+        "Desde que {ele |}se mudou, {nunca mais |não }{tivemos|soubemos} {notícias dele|mais nada dele|dele}",
+        "Desde que {ele |}se mudou, nunca mais soubemos dele"
+      ],
+      "traps": [
+        {
+          "match": "Desde que se mudou, não voltamos a saber de ela",
+          "note": "Él é “ele”."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: o espanhol não diz “estudo há dois anos” com hace no meio do verbo: Estudio desde hace dos años, ou Llevo dos años estudiando.",
+        "example": {
+          "target": "Hace un año que vivo aquí.",
+          "native": "Faz um ano que moro aqui."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Llevo diciendo que mañana empiezo desde hace tanto que mañana ya me conoce.",
+      "question": "Que hábito se confessa?",
+      "answer": "Adiar sempre o começo",
+      "wrong": [
+        {
+          "text": "Acordar cedo",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Já ter começado",
+          "note": "Continua dizendo que começa."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "Llevamos una hora aquí.",
+          "native": "Estamos aqui há uma hora."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "He dejado de mirar el precio del café. No porque haya bajado, sino por salud.",
+      "question": "Por que parou de olhar o preço?",
+      "answer": "Para não se aborrecer",
+      "wrong": [
+        {
+          "text": "Porque o café ficou barato",
+          "note": "Nega isso."
+        },
+        {
+          "text": "Porque parou de beber café",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "He vuelto a empezar.",
+          "native": "Comecei de novo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Empecé corrigiendo una coma y he acabado reescribiendo el libro entero.",
+      "question": "O que aconteceu com a correção?",
+      "answer": "Virou um trabalho muito maior",
+      "wrong": [
+        {
+          "text": "Ficou só na vírgula",
+          "note": "Reescreveu tudo."
+        },
+        {
+          "text": "Desistiu do livro",
+          "note": "Está reescrevendo."
+        }
+      ],
+      "why": {
+        "rule": "Seguir, ir e acabar + gerundio: continuidade, progresso e resultado.",
+        "example": {
+          "target": "Vamos mejorando.",
+          "native": "Vamos melhorando aos poucos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No suele llamar a estas horas.",
+      "native": "Não costuma ligar a essa hora.",
+      "accepted": [
+        "No suele llamar a estas horas."
+      ],
+      "traps": [
+        {
+          "match": "No suele yamar a estas horas",
+          "note": "Llamar."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Se echó a llorar.",
+          "native": "Caiu no choro."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Llevábamos años queriendo venir.",
+      "native": "Há anos queríamos vir.",
+      "accepted": [
+        "Llevábamos años queriendo venir."
+      ],
+      "traps": [
+        {
+          "match": "Llevábamos años queriendo benir",
+          "note": "Venir."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "Llevo dos años estudiando.",
+          "native": "Estudo há dois anos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La pared sigue sin pintar.",
+      "native": "A parede continua sem pintar.",
+      "accepted": [
+        "La pared sigue sin pintar."
+      ],
+      "traps": [
+        {
+          "match": "La pared sigue sin pintor",
+          "note": "Pintar."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Está sin pintar.",
+          "native": "Está sem pintar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cuando lo conocí, llevaba meses ___ trabajo. (buscar)",
+      "native": "Quando o conheci, fazia meses que procurava trabalho.",
+      "options": [
+        "buscando",
+        "buscar",
+        "buscado"
+      ],
+      "accepted": [
+        "buscando"
+      ],
+      "traps": [
+        {
+          "match": "buscar",
+          "note": "Llevar + gerundio."
+        },
+        {
+          "match": "buscado",
+          "note": "Gerundio."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "¿Cuánto llevas esperando?",
+          "native": "Há quanto tempo está esperando?"
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Llevan dos días sin ___ luz. (tener)",
+      "native": "Estão há dois dias sem luz.",
+      "options": [
+        "tener",
+        "teniendo",
+        "tienen"
+      ],
+      "accepted": [
+        "tener"
+      ],
+      "traps": [
+        {
+          "match": "teniendo",
+          "note": "Depois de sin, infinitivo."
+        },
+        {
+          "match": "tienen",
+          "note": "Infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Llevo un mes sin fumar.",
+          "native": "Há um mês que não fumo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "He vuelto ___ soñar lo mismo.",
+      "native": "Voltei a sonhar a mesma coisa.",
+      "options": [
+        "a",
+        "de",
+        "que"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Volver a."
+        },
+        {
+          "match": "que",
+          "note": "Volver a."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "Ha dejado de llover.",
+          "native": "Parou de chover."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No te preocupes, ya irás ___. (entender)",
+      "native": "Não se preocupe, você vai entendendo.",
+      "options": [
+        "entendiendo",
+        "entender",
+        "entendido"
+      ],
+      "accepted": [
+        "entendiendo"
+      ],
+      "traps": [
+        {
+          "match": "entender",
+          "note": "Ir + gerundio."
+        },
+        {
+          "match": "entendido",
+          "note": "Gerundio."
+        }
+      ],
+      "why": {
+        "rule": "Seguir, ir e acabar + gerundio: continuidade, progresso e resultado.",
+        "example": {
+          "target": "Acabé aceptando.",
+          "native": "Acabei aceitando."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Acabé por irme” equivale a:",
+      "answer": "acabé yéndome",
+      "wrong": [
+        {
+          "text": "acabo de irme",
+          "note": "É passado recente."
+        },
+        {
+          "text": "dejé de irme",
+          "note": "É o oposto."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "Acabo de llegar.",
+          "native": "Acabei de chegar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Llevo dos días sin verlo” quer dizer:",
+      "answer": "não o vejo há dois dias",
+      "wrong": [
+        {
+          "text": "vejo-o há dois dias",
+          "note": "Sin nega."
+        },
+        {
+          "text": "vou vê-lo em dois dias",
+          "note": "Fala do passado até agora."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Sigue sin contestar.",
+          "native": "Continua sem responder."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual combina com “echarse a”?",
+      "answer": "llorar",
+      "wrong": [
+        {
+          "text": "estudiar",
+          "note": "Com estudiar usa-se ponerse a."
+        },
+        {
+          "text": "limpiar",
+          "note": "Ponerse a limpiar."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Suelo cenar tarde.",
+          "native": "Costumo jantar tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ha vuelto de llamar tu madre.",
+      "native": "Sua mãe ligou de novo.",
+      "accepted": [
+        "Ha vuelto a llamar tu madre",
+        "Tu madre ha vuelto a llamar"
+      ],
+      "traps": [
+        {
+          "match": "Ha volvido a llamar tu madre",
+          "note": "Vuelto."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "He vuelto a empezar.",
+          "native": "Comecei de novo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se puso de trabajar a las nueve.",
+      "native": "Começou a trabalhar às nove.",
+      "accepted": [
+        "Se puso a trabajar a las nueve"
+      ],
+      "traps": [
+        {
+          "match": "Se puso en trabajar a las nueve",
+          "note": "Ponerse a."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Se puso a limpiar.",
+          "native": "Começou a limpar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Seguimos a buscar piso.",
+      "native": "Continuamos procurando apartamento.",
+      "accepted": [
+        "Seguimos buscando piso"
+      ],
+      "traps": [
+        {
+          "match": "Seguimos a buscando piso",
+          "note": "Sem “a”."
+        }
+      ],
+      "why": {
+        "rule": "Seguir, ir e acabar + gerundio: continuidade, progresso e resultado.",
+        "example": {
+          "target": "Sigue viviendo allí.",
+          "native": "Continua morando lá."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "O quarto continua sem arrumar.",
+      "tokens": [
+        "La",
+        "habitación",
+        "sigue",
+        "sin",
+        "ordenar",
+        "no",
+        "ordenando"
+      ],
+      "accepted": [
+        "La habitación sigue sin ordenar"
+      ],
+      "traps": [
+        {
+          "match": "La habitación sigue no ordenar",
+          "note": "Sin ordenar."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Está sin pintar.",
+          "native": "Está sem pintar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estou há uma semana comendo sopa.",
+      "tokens": [
+        "Llevo",
+        "una",
+        "semana",
+        "comiendo",
+        "sopa",
+        "hace",
+        "comer"
+      ],
+      "accepted": [
+        "Llevo una semana comiendo sopa"
+      ],
+      "traps": [
+        {
+          "match": "Llevo una semana comer sopa",
+          "note": "Comiendo."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "Llevamos una hora aquí.",
+          "native": "Estamos aqui há uma hora."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles pararam de se falar.",
+      "tokens": [
+        "Han",
+        "dejado",
+        "de",
+        "hablarse",
+        "parado",
+        "a"
+      ],
+      "accepted": [
+        "Han dejado de hablarse"
+      ],
+      "traps": [
+        {
+          "match": "Han dejado hablarse",
+          "note": "Dejar de."
+        }
+      ],
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "Ha dejado de llover.",
+          "native": "Parou de chover."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Há quanto tempo vocês moram aqui?",
+      "accepted": [
+        "¿Cuánto tiempo {lleváis|llevan} viviendo aquí",
+        "¿Desde cuándo {vivís|viven} aquí"
+      ],
+      "traps": [
+        {
+          "match": "¿Cuánto tiempo hacéis viviendo aquí",
+          "note": "Lleváis."
+        }
+      ],
+      "why": {
+        "rule": "Llevar + tempo + gerundio: há quanto tempo se faz algo.",
+        "example": {
+          "target": "Llevo dos años estudiando.",
+          "native": "Estudo há dois anos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Continue tentando.",
+      "accepted": [
+        "{Sigue|Siga|Continúa} intentándolo",
+        "{Sigue|Siga|Continúa} intentando"
+      ],
+      "traps": [
+        {
+          "match": "Sigue intentar",
+          "note": "Intentando."
+        }
+      ],
+      "why": {
+        "rule": "Seguir, ir e acabar + gerundio: continuidade, progresso e resultado.",
+        "example": {
+          "target": "Vamos mejorando.",
+          "native": "Vamos melhorando aos poucos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Costumo almoçar em casa.",
+      "accepted": [
+        "Suelo {almorzar|comer} en casa"
+      ],
+      "traps": [
+        {
+          "match": "Acostumbro de comer en casa",
+          "note": "Suelo comer."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse a e echarse a: começar; estar a punto de: estar prestes a; soler: costumar.",
+        "example": {
+          "target": "Se echó a llorar.",
+          "native": "Caiu no choro."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No vuelvas a llegar tarde, por favor.",
+      "native": "Não chegue atrasado de novo, por favor.",
+      "why": {
+        "rule": "Acabar de = acabou de; volver a = de novo; dejar de = parar de.",
+        "example": {
+          "target": "Acabo de llegar.",
+          "native": "Acabei de chegar."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Seguimos sin noticias suyas.",
+      "native": "Continuamos sem notícias dele.",
+      "why": {
+        "rule": "Na negativa: llevar + tempo + sin + infinitivo.",
+        "example": {
+          "target": "Llevo un mes sin fumar.",
+          "native": "Há um mês que não fumo."
+        }
+      }
+    }
+  ]
+}

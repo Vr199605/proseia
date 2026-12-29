@@ -1,0 +1,1312 @@
+{
+  "id": "pt-a1-p1",
+  "lang": "pt",
+  "level": "a1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "pt-a1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lista de hóspedes",
+      "text": "Quarto 1: Omar, egípcio, médico. Quarto 2: Greta, alemã, professora. Quarto 3: Luis, cubano, músico.",
+      "question": {
+        "en": "What does Greta do?",
+        "es": "¿A qué se dedica Greta?"
+      },
+      "answer": {
+        "en": "She's a teacher",
+        "es": "Es profesora"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "She's a doctor",
+            "es": "Es médica"
+          },
+          "note": {
+            "en": "The doctor is Omar.",
+            "es": "El médico es Omar."
+          }
+        },
+        {
+          "text": {
+            "en": "She's a musician",
+            "es": "Es música"
+          },
+          "note": {
+            "en": "The musician is Luis.",
+            "es": "El músico es Luis."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Jobs take no article: sou médica. The usual question is “O que você faz?”.",
+          "es": "Las profesiones van sin artículo: sou médica. La pregunta habitual es “O que você faz?”."
+        },
+        "example": {
+          "target": "O que ela faz?",
+          "native": {
+            "en": "What does she do?",
+            "es": "¿A qué se dedica ella?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete",
+      "text": "Oi, Clara! A chave está com a dona Lúcia. Ela é a mãe do Beto, do quarto cinco. Obrigado! Igor",
+      "question": {
+        "en": "Who has the key?",
+        "es": "¿Quién tiene la llave?"
+      },
+      "answer": {
+        "en": "Beto's mother",
+        "es": "La madre de Beto"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Beto",
+            "es": "Beto, el del cuarto cinco"
+          },
+          "note": {
+            "en": "The key is with his mother: a mãe do Beto.",
+            "es": "La llave la tiene su madre: a mãe do Beto."
+          }
+        },
+        {
+          "text": {
+            "en": "Igor",
+            "es": "Igor, quien escribe"
+          },
+          "note": {
+            "en": "Igor wrote the note.",
+            "es": "Igor escribió la nota."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ser: eu sou, você é, ele or ela é, nós somos, vocês são, eles são. Você takes the same form as ele.",
+          "es": "Ser: eu sou, você é, ele o ela é, nós somos, vocês são, eles são. Você usa la misma forma que ele."
+        },
+        "example": {
+          "target": "Ela é minha irmã.",
+          "native": {
+            "en": "She is my sister.",
+            "es": "Ella es mi hermana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Minha mãe é da Coreia, meu pai é do Paraná e eu sou de Curitiba. Meu nome é Helena Kim.",
+      "question": {
+        "en": "Where is Helena from?",
+        "es": "¿De dónde es Helena?"
+      },
+      "answer": {
+        "en": "Curitiba",
+        "es": "Es de Curitiba"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Korea",
+            "es": "Es de Corea"
+          },
+          "note": {
+            "en": "Her mother is from Korea.",
+            "es": "De Corea es su madre."
+          }
+        },
+        {
+          "text": {
+            "en": "Paraguay",
+            "es": "Es de Paraguay"
+          },
+          "note": {
+            "en": "Her father is from Paraná, a Brazilian state.",
+            "es": "Su padre es de Paraná, un estado brasileño."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: de + o = do, de + a = da. Countries have gender: do Japão, da França. Most cities take only de: de Lisboa.",
+          "es": "De se une al artículo: de + o = do, de + a = da. Los países tienen género: do Japão, da França. La mayoría de las ciudades lleva solo de: de Lisboa."
+        },
+        "example": {
+          "target": "Eu sou da Alemanha.",
+          "native": {
+            "en": "I'm from Germany.",
+            "es": "Soy de Alemania."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem do vizinho",
+      "text": "E aí, Jack! Valeu pela ajuda ontem. Tô fazendo churrasco sábado. Cê vem?",
+      "question": {
+        "en": "What is the neighbour doing?",
+        "es": "¿Qué hace el vecino?"
+      },
+      "answer": {
+        "en": "Inviting Jack to a barbecue",
+        "es": "Invita a Jack a una parrillada"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Asking Jack for help",
+            "es": "Le pide ayuda a Jack"
+          },
+          "note": {
+            "en": "Valeu pela ajuda: he's thanking Jack for past help.",
+            "es": "Valeu pela ajuda: le agradece la ayuda."
+          }
+        },
+        {
+          "text": {
+            "en": "Saying he's moving",
+            "es": "Avisa que se muda"
+          },
+          "note": {
+            "en": "Moving is not mentioned.",
+            "es": "No habla de mudarse."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Beleza means “all good”, valeu is a casual “thanks”, e aí is “what's up?” and legal means “cool”.",
+          "es": "Beleza quiere decir “todo bien”, valeu es un “gracias” informal, e aí es “¿qué tal?” y legal significa “genial”."
+        },
+        "example": {
+          "target": "Que legal!",
+          "native": {
+            "en": "How cool!",
+            "es": "¡Qué genial!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "The waiter brings your açaí. You're a man.",
+        "es": "El camarero te trae tu açaí. Eres hombre."
+      },
+      "lines": [
+        {
+          "who": "Garçom",
+          "text": "Aqui está. Bom apetite!"
+        }
+      ],
+      "answer": "Obrigado!",
+      "wrong": [
+        {
+          "text": "Obrigada!",
+          "note": {
+            "en": "Obrigada is said by a woman.",
+            "es": "Obrigada lo dice una mujer."
+          }
+        },
+        {
+          "text": "De nada!",
+          "note": {
+            "en": "De nada is “you're welcome”.",
+            "es": "De nada responde a un agradecimiento."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Obrigado changes with the speaker, not the listener: men say obrigado, women say obrigada.",
+          "es": "Obrigado cambia según quien habla, no según quien escucha: los hombres dicen obrigado y las mujeres, obrigada."
+        },
+        "example": {
+          "target": "De nada!",
+          "native": {
+            "en": "You're welcome!",
+            "es": "¡De nada!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Your colleague passes you in the hallway.",
+        "es": "Tu colega se cruza contigo en el pasillo."
+      },
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "E aí, tudo bem?"
+        }
+      ],
+      "answer": "Tudo, e com você?",
+      "wrong": [
+        {
+          "text": "Sou tudo, e você?",
+          "note": {
+            "en": "For how you are, no ser: just tudo.",
+            "es": "Para cómo estás no se usa ser: solo tudo."
+          }
+        },
+        {
+          "text": "Prazer, e você?",
+          "note": {
+            "en": "You already know each other.",
+            "es": "Ya se conocen."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "“Tudo bem?” is both the question and the answer: “Tudo bem? Tudo bem!”. Oi is the everyday hello.",
+          "es": "“Tudo bem?” es la pregunta y también la respuesta: “Tudo bem? Tudo bem!”. Oi es el saludo de todos los días."
+        },
+        "example": {
+          "target": "Tudo bem, e você?",
+          "native": {
+            "en": "I'm fine, and you?",
+            "es": "Bien, ¿y tú?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Você é muito legal!",
+      "accepted": [
+        {
+          "en": "{You are|You're} {very|really|so} {cool|nice}",
+          "es": "{Tú |}eres muy {genial|simpático|simpática|majo|maja|buena onda|agradable}"
+        },
+        {
+          "en": "{You are|You're} {very|really|so} {cool|nice}",
+          "es": "{Usted |}es muy {simpático|simpática|agradable}"
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "{You are|You're} very legal",
+            "es": "{Tú |}eres muy legal"
+          },
+          "note": {
+            "en": "Legal in everyday Brazilian Portuguese means “cool, nice”.",
+            "es": "Legal, en el portugués de Brasil, significa “genial, simpático”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ser: eu sou, você é, ele or ela é, nós somos, vocês são, eles são. Você takes the same form as ele.",
+          "es": "Ser: eu sou, você é, ele o ela é, nós somos, vocês são, eles são. Você usa la misma forma que ele."
+        },
+        "example": {
+          "target": "Vocês são amigos?",
+          "native": {
+            "en": "Are you friends?",
+            "es": "¿Ustedes son amigos?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Minha esposa é brasileira.",
+      "accepted": [
+        {
+          "en": "My wife is Brazilian",
+          "es": "Mi {esposa|mujer} es {brasileña|brasilera}"
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "My husband is Brazilian",
+            "es": "Mi {esposo|marido} es brasileño"
+          },
+          "note": {
+            "en": "Esposa is “wife”. Husband is marido.",
+            "es": "Esposa es igual en español. Marido es “esposo”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nationalities and jobs in -o change to -a for women: italiano, italiana. Those in -ês change to -esa: inglês, inglesa. Those in -e or -ista stay the same.",
+          "es": "Las nacionalidades y profesiones en -o cambian a -a: italiano, italiana. Las en -ês cambian a -esa: inglês, inglesa. Las en -e o -ista no cambian."
+        },
+        "example": {
+          "target": "Ela é francesa.",
+          "native": {
+            "en": "She's French.",
+            "es": "Ella es francesa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Meu marido é professor, e eu sou advogada.",
+      "question": {
+        "en": "What does the woman do?",
+        "es": "¿A qué se dedica la mujer?"
+      },
+      "answer": {
+        "en": "She's a lawyer",
+        "es": "Es abogada"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "She's a teacher",
+            "es": "Es profesora"
+          },
+          "note": {
+            "en": "The teacher is her husband.",
+            "es": "El profesor es su marido."
+          }
+        },
+        {
+          "text": {
+            "en": "She's a doctor",
+            "es": "Es médica"
+          },
+          "note": {
+            "en": "Doctor (médica) is not mentioned.",
+            "es": "No se menciona médica."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Jobs take no article: sou médica. The usual question is “O que você faz?”.",
+          "es": "Las profesiones van sin artículo: sou médica. La pregunta habitual es “O que você faz?”."
+        },
+        "example": {
+          "target": "Eu trabalho em casa.",
+          "native": {
+            "en": "I work from home.",
+            "es": "Trabajo en casa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Anota aí: sete, meia, dois, zero.",
+      "question": {
+        "en": "What's the number?",
+        "es": "¿Cuál es el número?"
+      },
+      "answer": "7620",
+      "wrong": [
+        {
+          "text": "7120",
+          "note": {
+            "en": "Meia is six.",
+            "es": "Meia es seis."
+          }
+        },
+        {
+          "text": "7302",
+          "note": {
+            "en": "Meia is six in phone numbers, not thirty.",
+            "es": "En los teléfonos meia es seis, no treinta."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Zero to ten: zero, um, dois, três, quatro, cinco, seis, sete, oito, nove, dez. In phone numbers, six is often meia, from meia dúzia, half a dozen.",
+          "es": "De cero a diez: zero, um, dois, três, quatro, cinco, seis, sete, oito, nove, dez. En los teléfonos, el seis suele ser meia, de meia dúzia, media docena."
+        },
+        "example": {
+          "target": "Meu número é dois, meia, um.",
+          "native": {
+            "en": "My number is 2, 6, 1.",
+            "es": "Mi número es 2, 6, 1."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Eu não sou argentina, sou uruguaia, de Montevidéu.",
+      "question": {
+        "en": "Where is she from?",
+        "es": "¿De dónde es?"
+      },
+      "answer": {
+        "en": "Uruguay",
+        "es": "De Uruguay"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Argentina",
+            "es": "De Argentina"
+          },
+          "note": {
+            "en": "Não sou argentina: she denies it.",
+            "es": "Não sou argentina: lo niega."
+          }
+        },
+        {
+          "text": {
+            "en": "Paraguay",
+            "es": "De Paraguay"
+          },
+          "note": {
+            "en": "The recording says uruguaia.",
+            "es": "El audio dice uruguaia."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: de + o = do, de + a = da. Countries have gender: do Japão, da França. Most cities take only de: de Lisboa.",
+          "es": "De se une al artículo: de + o = do, de + a = da. Los países tienen género: do Japão, da França. La mayoría de las ciudades lleva solo de: de Lisboa."
+        },
+        "example": {
+          "target": "Ele é do Chile.",
+          "native": {
+            "en": "He's from Chile.",
+            "es": "Él es de Chile."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nós somos da Polônia.",
+      "native": {
+        "en": "We are from Poland.",
+        "es": "Somos de Polonia."
+      },
+      "accepted": [
+        "Nós somos da Polônia."
+      ],
+      "traps": [
+        {
+          "match": "Nós são da Polônia",
+          "note": {
+            "en": "With nós, somos.",
+            "es": "Con nós, somos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ser: eu sou, você é, ele or ela é, nós somos, vocês são, eles são. Você takes the same form as ele.",
+          "es": "Ser: eu sou, você é, ele o ela é, nós somos, vocês são, eles são. Você usa la misma forma que ele."
+        },
+        "example": {
+          "target": "Nós somos do Peru.",
+          "native": {
+            "en": "We are from Peru.",
+            "es": "Nosotros somos de Perú."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Boa tarde, dona Célia.",
+      "native": {
+        "en": "Good afternoon, Dona Célia.",
+        "es": "Buenas tardes, doña Célia."
+      },
+      "accepted": [
+        "Boa tarde, dona Célia."
+      ],
+      "traps": [
+        {
+          "match": "Bom tarde, dona Célia",
+          "note": {
+            "en": "Tarde is feminine: boa.",
+            "es": "Tarde es femenino: boa."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Use bom dia until noon, boa tarde until sunset and boa noite after that. Boa noite works both for arriving and for leaving.",
+          "es": "Usa bom dia hasta el mediodía, boa tarde hasta que anochece y boa noite después. Boa noite sirve para llegar y para irse."
+        },
+        "example": {
+          "target": "Boa noite, até amanhã.",
+          "native": {
+            "en": "Good night, see you tomorrow.",
+            "es": "Buenas noches, hasta mañana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Minha avó é portuguesa.",
+      "native": {
+        "en": "My grandmother is Portuguese.",
+        "es": "Mi abuela es portuguesa."
+      },
+      "accepted": [
+        "Minha avó é portuguesa."
+      ],
+      "traps": [
+        {
+          "match": "Minha avô é portuguesa",
+          "note": {
+            "en": "Avô, with ô, is “grandfather”. Grandmother is avó.",
+            "es": "Avô, con ô, es “abuelo”. Abuela es avó."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nationalities and jobs in -o change to -a for women: italiano, italiana. Those in -ês change to -esa: inglês, inglesa. Those in -e or -ista stay the same.",
+          "es": "Las nacionalidades y profesiones en -o cambian a -a: italiano, italiana. Las en -ês cambian a -esa: inglês, inglesa. Las en -e o -ista no cambian."
+        },
+        "example": {
+          "target": "Ele é dentista.",
+          "native": {
+            "en": "He's a dentist.",
+            "es": "Él es dentista."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ela é ___ Índia.",
+      "native": {
+        "en": "She's from India.",
+        "es": "Ella es de India."
+      },
+      "options": [
+        "da",
+        "do",
+        "de"
+      ],
+      "accepted": [
+        "da"
+      ],
+      "traps": [
+        {
+          "match": "do",
+          "note": {
+            "en": "Índia is feminine: da.",
+            "es": "Índia es femenino: da."
+          }
+        },
+        {
+          "match": "de",
+          "note": {
+            "en": "Índia takes the article: de + a = da.",
+            "es": "Índia lleva artículo: de + a = da."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: de + o = do, de + a = da. Countries have gender: do Japão, da França. Most cities take only de: de Lisboa.",
+          "es": "De se une al artículo: de + o = do, de + a = da. Los países tienen género: do Japão, da França. La mayoría de las ciudades lleva solo de: de Lisboa."
+        },
+        "example": {
+          "target": "Nós somos de Boston.",
+          "native": {
+            "en": "We're from Boston.",
+            "es": "Somos de Boston."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vocês ___ irmãos?",
+      "native": {
+        "en": "Are you brothers?",
+        "es": "¿Ustedes son hermanos?"
+      },
+      "options": [
+        "são",
+        "é",
+        "somos"
+      ],
+      "accepted": [
+        "são"
+      ],
+      "traps": [
+        {
+          "match": "é",
+          "note": {
+            "en": "É is for one person: você é.",
+            "es": "É es para una sola persona: você é."
+          }
+        },
+        {
+          "match": "somos",
+          "note": {
+            "en": "Somos goes with nós.",
+            "es": "Somos va con nós."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ser: eu sou, você é, ele or ela é, nós somos, vocês são, eles são. Você takes the same form as ele.",
+          "es": "Ser: eu sou, você é, ele o ela é, nós somos, vocês são, eles são. Você usa la misma forma que ele."
+        },
+        "example": {
+          "target": "Eu sou alto.",
+          "native": {
+            "en": "I'm tall.",
+            "es": "Yo soy alto."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Minhas amigas são ___.",
+      "native": {
+        "en": "My friends are Italian.",
+        "es": "Mis amigas son italianas."
+      },
+      "options": [
+        "italianas",
+        "italianos",
+        "italiana"
+      ],
+      "accepted": [
+        "italianas"
+      ],
+      "traps": [
+        {
+          "match": "italianos",
+          "note": {
+            "en": "Amigas is feminine: italianas.",
+            "es": "Amigas es femenino: italianas."
+          }
+        },
+        {
+          "match": "italiana",
+          "note": {
+            "en": "Amigas is plural: italianas.",
+            "es": "Amigas es plural: italianas."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nationalities and jobs in -o change to -a for women: italiano, italiana. Those in -ês change to -esa: inglês, inglesa. Those in -e or -ista stay the same.",
+          "es": "Las nacionalidades y profesiones en -o cambian a -a: italiano, italiana. Las en -ês cambian a -esa: inglês, inglesa. Las en -e o -ista no cambian."
+        },
+        "example": {
+          "target": "Minha mãe é cubana.",
+          "native": {
+            "en": "My mother is Cuban.",
+            "es": "Mi madre es cubana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Isso é ___ seu irmão. (como se fala)",
+      "native": {
+        "en": "This is for your brother.",
+        "es": "Esto es para tu hermano."
+      },
+      "options": [
+        "pro",
+        "pra",
+        "tô"
+      ],
+      "accepted": [
+        "pro"
+      ],
+      "traps": [
+        {
+          "match": "pra",
+          "note": {
+            "en": "Pra joins a feminine article or none. With o seu irmão, pro.",
+            "es": "Pra va con femenino o sin artículo. Con o seu irmão, pro."
+          }
+        },
+        {
+          "match": "tô",
+          "note": {
+            "en": "Tô is “I am”.",
+            "es": "Tô es “estoy”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "In everyday speech, Brazilians shorten words: estou becomes tô, está becomes tá, você becomes cê and para becomes pra. Fine in texts to friends, not in formal writing.",
+          "es": "Al hablar, los brasileños acortan palabras: estou se vuelve tô, está se vuelve tá, você se vuelve cê y para se vuelve pra. Vale en mensajes a amigos, no en textos formales."
+        },
+        "example": {
+          "target": "Tô com fome.",
+          "native": {
+            "en": "I'm hungry.",
+            "es": "Tengo hambre."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "How do you say “I'm a nurse”? (a woman speaking)",
+        "es": "¿Cómo dice una mujer “soy enfermera”?"
+      },
+      "answer": "Eu sou enfermeira.",
+      "wrong": [
+        {
+          "text": "Eu sou uma enfermeira.",
+          "note": {
+            "en": "Jobs take no article.",
+            "es": "Las profesiones van sin artículo."
+          }
+        },
+        {
+          "text": "Eu estou enfermeira.",
+          "note": {
+            "en": "Jobs use ser: eu sou.",
+            "es": "Las profesiones usan ser: eu sou."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Jobs take no article: sou médica. The usual question is “O que você faz?”.",
+          "es": "Las profesiones van sin artículo: sou médica. La pregunta habitual es “O que você faz?”."
+        },
+        "example": {
+          "target": "Eu sou cozinheiro.",
+          "native": {
+            "en": "I'm a cook.",
+            "es": "Soy cocinero."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "You need to ask an elderly lady something. How do you address her?",
+        "es": "Tienes que preguntarle algo a una señora mayor. ¿Cómo la tratas?"
+      },
+      "answer": "A senhora",
+      "wrong": [
+        {
+          "text": "Cê",
+          "note": {
+            "en": "Cê is very casual.",
+            "es": "Cê es muy informal."
+          }
+        },
+        {
+          "text": "Cara",
+          "note": {
+            "en": "Cara is “dude”.",
+            "es": "Cara es como “tío”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Você is the usual “you” in most of Brazil. Some regions prefer tu. With older people or in formal settings, use o senhor or a senhora.",
+          "es": "Você es el “tú” de casi todo Brasil. En algunas regiones prefieren tu. Con personas mayores o en situaciones formales, usa o senhor o a senhora."
+        },
+        "example": {
+          "target": "O senhor é o médico?",
+          "native": {
+            "en": "Are you the doctor, sir?",
+            "es": "¿Usted es el médico?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Which one belongs in an email to your boss?",
+        "es": "¿Cuál va en un correo a tu jefe?"
+      },
+      "answer": "Eu estou em casa hoje.",
+      "wrong": [
+        {
+          "text": "Eu tô em casa hoje.",
+          "note": {
+            "en": "Tô is for speech and texts to friends.",
+            "es": "Tô es para hablar y para mensajes a amigos."
+          }
+        },
+        {
+          "text": "Eu sou em casa hoje.",
+          "note": {
+            "en": "Location of a person uses estar: estou.",
+            "es": "Dónde estás usa estar: estou."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "In everyday speech, Brazilians shorten words: estou becomes tô, está becomes tá, você becomes cê and para becomes pra. Fine in texts to friends, not in formal writing.",
+          "es": "Al hablar, los brasileños acortan palabras: estou se vuelve tô, está se vuelve tá, você se vuelve cê y para se vuelve pra. Vale en mensajes a amigos, no en textos formales."
+        },
+        "example": {
+          "target": "Cê tá bem?",
+          "native": {
+            "en": "Are you OK?",
+            "es": "¿Estás bien?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Eles é do Haiti.",
+      "native": {
+        "en": "They're from Haiti.",
+        "es": "Ellos son de Haití."
+      },
+      "accepted": [
+        "Eles são do Haiti"
+      ],
+      "traps": [
+        {
+          "match": "Eles são da Haiti",
+          "note": {
+            "en": "São is right, but Haiti is masculine: do.",
+            "es": "São está bien, pero Haiti es masculino: do."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ser: eu sou, você é, ele or ela é, nós somos, vocês são, eles são. Você takes the same form as ele.",
+          "es": "Ser: eu sou, você é, ele o ela é, nós somos, vocês são, eles são. Você usa la misma forma que ele."
+        },
+        "example": {
+          "target": "Ela é minha irmã.",
+          "native": {
+            "en": "She is my sister.",
+            "es": "Ella es mi hermana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Minha nome é Wei.",
+      "native": {
+        "en": "My name is Wei.",
+        "es": "Me llamo Wei."
+      },
+      "accepted": [
+        "Meu nome é Wei"
+      ],
+      "traps": [
+        {
+          "match": "Meu nome e Wei",
+          "note": {
+            "en": "The verb needs its accent: é.",
+            "es": "El verbo lleva acento: é."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Say meu nome é or eu me chamo. Brazilians often just say eu sou o or eu sou a plus the name.",
+          "es": "Se dice meu nome é o eu me chamo. Los brasileños suelen decir solo eu sou o o eu sou a más el nombre."
+        },
+        "example": {
+          "target": "Como você se chama?",
+          "native": {
+            "en": "What's your name?",
+            "es": "¿Cómo te llamas?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ele é um dentista.",
+      "native": {
+        "en": "He's a dentist.",
+        "es": "Él es dentista."
+      },
+      "accepted": [
+        "Ele é dentista"
+      ],
+      "traps": [
+        {
+          "match": "Ele está dentista",
+          "note": {
+            "en": "Jobs use ser: é.",
+            "es": "Las profesiones usan ser: é."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Jobs take no article: sou médica. The usual question is “O que você faz?”.",
+          "es": "Las profesiones van sin artículo: sou médica. La pregunta habitual es “O que você faz?”."
+        },
+        "example": {
+          "target": "O que ela faz?",
+          "native": {
+            "en": "What does she do?",
+            "es": "¿A qué se dedica ella?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Where are your parents from?",
+        "es": "¿De dónde son tus padres?"
+      },
+      "tokens": [
+        "De",
+        "onde",
+        "são",
+        "seus",
+        "pais",
+        "é",
+        "país",
+        "do"
+      ],
+      "accepted": [
+        "De onde são seus pais?"
+      ],
+      "traps": [
+        {
+          "match": "De onde é seus pais",
+          "note": {
+            "en": "Pais is plural: são.",
+            "es": "Pais es plural: são."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: de + o = do, de + a = da. Countries have gender: do Japão, da França. Most cities take only de: de Lisboa.",
+          "es": "De se une al artículo: de + o = do, de + a = da. Los países tienen género: do Japão, da França. La mayoría de las ciudades lleva solo de: de Lisboa."
+        },
+        "example": {
+          "target": "Ela é dos Estados Unidos.",
+          "native": {
+            "en": "She's from the United States.",
+            "es": "Ella es de Estados Unidos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "My sisters are teachers.",
+        "es": "Mis hermanas son profesoras."
+      },
+      "tokens": [
+        "Minhas",
+        "irmãs",
+        "são",
+        "professoras",
+        "Minha",
+        "é",
+        "professores"
+      ],
+      "accepted": [
+        "Minhas irmãs são professoras."
+      ],
+      "traps": [
+        {
+          "match": "Minha irmãs são professoras",
+          "note": {
+            "en": "Irmãs is plural: minhas.",
+            "es": "Irmãs es plural: minhas."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nationalities and jobs in -o change to -a for women: italiano, italiana. Those in -ês change to -esa: inglês, inglesa. Those in -e or -ista stay the same.",
+          "es": "Las nacionalidades y profesiones en -o cambian a -a: italiano, italiana. Las en -ês cambian a -esa: inglês, inglesa. Las en -e o -ista no cambian."
+        },
+        "example": {
+          "target": "John é inglês.",
+          "native": {
+            "en": "John is English.",
+            "es": "John es inglés."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "I'm fine, thank you.",
+        "es": "Estoy bien, gracias."
+      },
+      "tokens": [
+        "Eu",
+        "estou",
+        "bem",
+        "obrigado",
+        "sou",
+        "bom",
+        "são"
+      ],
+      "accepted": [
+        "Eu estou bem, obrigado."
+      ],
+      "traps": [
+        {
+          "match": "Eu sou bem, obrigado",
+          "note": {
+            "en": "How you feel uses estar: estou.",
+            "es": "Cómo te sientes usa estar: estou."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "“Tudo bem?” is both the question and the answer: “Tudo bem? Tudo bem!”. Oi is the everyday hello.",
+          "es": "“Tudo bem?” es la pregunta y también la respuesta: “Tudo bem? Tudo bem!”. Oi es el saludo de todos los días."
+        },
+        "example": {
+          "target": "Tudo ótimo!",
+          "native": {
+            "en": "Everything's great!",
+            "es": "¡Todo genial!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Are you a teacher? (talking to a woman, informal)",
+        "es": "¿Eres profesora? (informal)"
+      },
+      "accepted": [
+        "{Você é|Tu é|Tu és} professora"
+      ],
+      "traps": [
+        {
+          "match": "Você é uma professora",
+          "note": {
+            "en": "Jobs take no article: é professora.",
+            "es": "Las profesiones van sin artículo: é professora."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Você is the usual “you” in most of Brazil. Some regions prefer tu. With older people or in formal settings, use o senhor or a senhora.",
+          "es": "Você es el “tú” de casi todo Brasil. En algunas regiones prefieren tu. Con personas mayores o en situaciones formales, usa o senhor o a senhora."
+        },
+        "example": {
+          "target": "Você é muito legal!",
+          "native": {
+            "en": "You're really cool!",
+            "es": "¡Eres muy simpático!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "My husband is from Japan.",
+        "es": "Mi marido es de Japón."
+      },
+      "accepted": [
+        "{O |}meu {marido|esposo} é do Japão"
+      ],
+      "traps": [
+        {
+          "match": "{O |}meu marido é de Japão",
+          "note": {
+            "en": "Japão takes the article: do.",
+            "es": "Japão lleva artículo: do."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: de + o = do, de + a = da. Countries have gender: do Japão, da França. Most cities take only de: de Lisboa.",
+          "es": "De se une al artículo: de + o = do, de + a = da. Los países tienen género: do Japão, da França. La mayoría de las ciudades lleva solo de: de Lisboa."
+        },
+        "example": {
+          "target": "Eu sou da Alemanha.",
+          "native": {
+            "en": "I'm from Germany.",
+            "es": "Soy de Alemania."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Good evening, sir.",
+        "es": "Buenas noches, señor."
+      },
+      "accepted": [
+        "Boa noite{,|} senhor"
+      ],
+      "traps": [
+        {
+          "match": "Bom noite, senhor",
+          "note": {
+            "en": "Noite is feminine: boa.",
+            "es": "Noite es femenino: boa."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Use bom dia until noon, boa tarde until sunset and boa noite after that. Boa noite works both for arriving and for leaving.",
+          "es": "Usa bom dia hasta el mediodía, boa tarde hasta que anochece y boa noite después. Boa noite sirve para llegar y para irse."
+        },
+        "example": {
+          "target": "Bom dia, dona Rita.",
+          "native": {
+            "en": "Good morning, Dona Rita.",
+            "es": "Buenos días, doña Rita."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Oi, tudo bem? Eu sou o novo vizinho.",
+      "native": {
+        "en": "Hi, how are you? I'm the new neighbour.",
+        "es": "Hola, ¿qué tal? Soy el nuevo vecino."
+      },
+      "why": {
+        "rule": {
+          "en": "“Tudo bem?” is both the question and the answer: “Tudo bem? Tudo bem!”. Oi is the everyday hello.",
+          "es": "“Tudo bem?” es la pregunta y también la respuesta: “Tudo bem? Tudo bem!”. Oi es el saludo de todos los días."
+        },
+        "example": {
+          "target": "Tudo bem, e você?",
+          "native": {
+            "en": "I'm fine, and you?",
+            "es": "Bien, ¿y tú?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Eu sou do Equador e sou cozinheiro.",
+      "native": {
+        "en": "I'm from Ecuador, and I'm a cook.",
+        "es": "Soy de Ecuador y soy cocinero."
+      },
+      "why": {
+        "rule": {
+          "en": "Jobs take no article: sou médica. The usual question is “O que você faz?”.",
+          "es": "Las profesiones van sin artículo: sou médica. La pregunta habitual es “O que você faz?”."
+        },
+        "example": {
+          "target": "Eu trabalho em casa.",
+          "native": {
+            "en": "I work from home.",
+            "es": "Trabajo en casa."
+          }
+        }
+      }
+    }
+  ]
+}

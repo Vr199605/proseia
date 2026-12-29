@@ -1,0 +1,831 @@
+{
+  "id": "es-b1-p1",
+  "lang": "es",
+  "level": "b1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "es-b1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Parte del seguro",
+      "text": "El coche estaba aparcado, las ventanillas estaban cerradas y yo no estaba dentro. El árbol se cayó igualmente.",
+      "question": "O que o motorista quer deixar claro?",
+      "answer": "Que não teve culpa",
+      "wrong": [
+        {
+          "text": "Que estava dirigindo",
+          "note": "Não estava dentro."
+        },
+        {
+          "text": "Que o vidro estava aberto",
+          "note": "Estavam fechados."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Llovía y salí sin paraguas.",
+          "native": "Chovia e saí sem guarda-chuva."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Diario",
+      "text": "Hoy he encontrado la carta que me había escrito a mí mismo hace diez años. Me pedía que no la perdiera.",
+      "question": "O que a pessoa tinha pedido a si mesma?",
+      "answer": "Que não perdesse a carta",
+      "wrong": [
+        {
+          "text": "Que escrevesse um livro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Que mudasse de cidade",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "Ya había salido.",
+          "native": "Já tinha saído."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reseña",
+      "text": "El camarero tardó tanto que, mientras esperábamos, decidimos casarnos. Al final la sopa llegó antes que la boda, pero por poco.",
+      "question": "O que a resenha critica?",
+      "answer": "A demora do serviço",
+      "wrong": [
+        {
+          "text": "A sopa fria",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O preço do casamento",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Para ligar a história: de repente, mientras, al cabo de un rato, así que, al final.",
+        "example": {
+          "target": "De repente se fue la luz.",
+          "native": "De repente a luz acabou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Quise llamarte, pero no pude. Luego pude, pero no quise. Perdona el orden.",
+      "question": "O que aconteceu na segunda vez?",
+      "answer": "Dava para ligar, mas a pessoa não quis",
+      "wrong": [
+        {
+          "text": "O telefone quebrou",
+          "note": "Pôde ligar."
+        },
+        {
+          "text": "Ligou e ninguém atendeu",
+          "note": "Não ligou."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos mudam de sentido no indefinido: conocí (conheci), supe (fiquei sabendo), quise (tentei), no quise (recusei).",
+        "example": {
+          "target": "Ayer conocí a tu jefe.",
+          "native": "Ontem conheci seu chefe."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O professor pergunta pelo trabalho.",
+      "lines": [
+        {
+          "who": "Profesor",
+          "text": "¿No trajiste el trabajo?"
+        }
+      ],
+      "answer": "Lo había terminado, pero lo dejé en casa.",
+      "wrong": [
+        {
+          "text": "Lo tenía terminado había en casa.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Lo habré terminé y lo dejé.",
+          "note": "Havia terminado."
+        }
+      ],
+      "followUp": {
+        "who": "Profesor",
+        "text": "Ya, el perro."
+      },
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "No habíamos comido.",
+          "native": "Não tínhamos comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém conta uma perda.",
+      "lines": [
+        {
+          "who": "Prima",
+          "text": "Me han robado la bici esta mañana."
+        }
+      ],
+      "answer": "¡Qué mala suerte! ¿Cómo fue?",
+      "wrong": [
+        {
+          "text": "¡Qué bien! ¿Cómo fue?",
+          "note": "Reação errada."
+        },
+        {
+          "text": "¡No me digas nada de tu bici!",
+          "note": "Soa rude."
+        }
+      ],
+      "followUp": {
+        "who": "Prima",
+        "text": "Fui a comprar pan y adiós."
+      },
+      "why": {
+        "rule": "Para reagir: ¿En serio?, ¡No me digas!, ¡Qué fuerte!, ¿Y qué pasó?",
+        "example": {
+          "target": "¿En serio?",
+          "native": "Sério?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mientras hablábamos, se cortó la llamada.",
+      "accepted": [
+        "Enquanto {nós |}{conversávamos|falávamos}, a ligação caiu"
+      ],
+      "traps": [
+        {
+          "match": "Enquanto conversamos, cortou a chamada de ontem",
+          "note": "Hablábamos é “conversávamos”."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Dormía cuando sonó el móvil.",
+          "native": "Eu dormia quando o celular tocou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Hubo un apagón en todo el barrio.",
+      "accepted": [
+        "{Houve|Teve} um apagão no bairro {todo|inteiro}",
+        "{Houve|Teve} um apagão em todo o bairro"
+      ],
+      "traps": [
+        {
+          "match": "Teve um pagão no barro",
+          "note": "Apagón é “apagão”."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: depois de haber o particípio não muda, e “ter” composto é haber.",
+        "example": {
+          "target": "Habían vuelto.",
+          "native": "Tinham voltado."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Estábamos a punto de cenar cuando se fue la luz. Cenamos con la linterna del móvil, hasta que el móvil también se fue.",
+      "question": "Como terminou o jantar?",
+      "answer": "Sem nenhuma luz",
+      "wrong": [
+        {
+          "text": "Com a luz de volta",
+          "note": "Não voltou na história."
+        },
+        {
+          "text": "Num restaurante",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Era tarde, así que volví.",
+          "native": "Era tarde, então voltei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Cuando por fin conseguí las entradas, el grupo ya se había separado.",
+      "question": "Qual é o problema?",
+      "answer": "A banda já não existia",
+      "wrong": [
+        {
+          "text": "Os ingressos acabaram",
+          "note": "A pessoa conseguiu."
+        },
+        {
+          "text": "O show atrasou",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "Nunca había visto nieve.",
+          "native": "Nunca tinha visto neve."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Conocí a mi mujer en un atasco. Yo quería pasar y ella no quiso dejarme.",
+      "question": "O que ela fez?",
+      "answer": "Não deixou que ele passasse",
+      "wrong": [
+        {
+          "text": "Deu passagem",
+          "note": "No quiso."
+        },
+        {
+          "text": "Pediu carona",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos mudam de sentido no indefinido: conocí (conheci), supe (fiquei sabendo), quise (tentei), no quise (recusei).",
+        "example": {
+          "target": "Supe la verdad.",
+          "native": "Fiquei sabendo a verdade."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "El sol se ponía cuando llegamos al pueblo.",
+      "native": "O sol se punha quando chegamos ao povoado.",
+      "accepted": [
+        "El sol se ponía cuando llegamos al pueblo."
+      ],
+      "traps": [
+        {
+          "match": "El sol se puso cuando llegábamos al pueblo ayer",
+          "note": "Sem ayer; ponía é o cenário."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Llovía y salí sin paraguas.",
+          "native": "Chovia e saí sem guarda-chuva."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me dijo que nunca había volado.",
+      "native": "Me disse que nunca tinha voado.",
+      "accepted": [
+        "Me dijo que nunca había volado."
+      ],
+      "traps": [
+        {
+          "match": "Me dijo que nunca había volada",
+          "note": "Volado."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "Ya había salido.",
+          "native": "Já tinha saído."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Al cabo de un rato nos quedamos dormidos.",
+      "native": "Depois de um tempo pegamos no sono.",
+      "accepted": [
+        "Al cabo de un rato nos quedamos dormidos."
+      ],
+      "traps": [
+        {
+          "match": "Al cabo de un rato nos quedamos dormido",
+          "note": "Plural: dormidos."
+        }
+      ],
+      "why": {
+        "rule": "Para ligar a história: de repente, mientras, al cabo de un rato, así que, al final.",
+        "example": {
+          "target": "Al cabo de un rato volvió.",
+          "native": "Depois de um tempo voltou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "De pequeño, mi padre ___ en un circo.",
+      "native": "Quando pequeno, meu pai trabalhava num circo.",
+      "options": [
+        "trabajaba",
+        "trabaja",
+        "trabajando"
+      ],
+      "accepted": [
+        "trabajaba"
+      ],
+      "traps": [
+        {
+          "match": "trabaja",
+          "note": "Passado."
+        },
+        {
+          "match": "trabajando",
+          "note": "Precisa de um verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Dormía cuando sonó el móvil.",
+          "native": "Eu dormia quando o celular tocou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No quise ver la película porque ya la ___ visto.",
+      "native": "Não quis ver o filme porque já tinha visto.",
+      "options": [
+        "había",
+        "he",
+        "hube"
+      ],
+      "accepted": [
+        "había"
+      ],
+      "traps": [
+        {
+          "match": "he",
+          "note": "Passado anterior: había."
+        },
+        {
+          "match": "hube",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "No habíamos comido.",
+          "native": "Não tínhamos comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Yo cocinaba ___ él ponía la mesa.",
+      "native": "Eu cozinhava enquanto ele punha a mesa.",
+      "options": [
+        "mientras",
+        "durante",
+        "así que"
+      ],
+      "accepted": [
+        "mientras"
+      ],
+      "traps": [
+        {
+          "match": "durante",
+          "note": "Durante pede substantivo."
+        },
+        {
+          "match": "así que",
+          "note": "Indica consequência."
+        }
+      ],
+      "why": {
+        "rule": "Para ligar a história: de repente, mientras, al cabo de un rato, así que, al final.",
+        "example": {
+          "target": "Así que me fui.",
+          "native": "Então fui embora."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En la fiesta ___ más de cien personas.",
+      "native": "Na festa havia mais de cem pessoas.",
+      "options": [
+        "había",
+        "habían",
+        "tenía"
+      ],
+      "accepted": [
+        "había"
+      ],
+      "traps": [
+        {
+          "match": "habían",
+          "note": "Existencial no singular."
+        },
+        {
+          "match": "tenía",
+          "note": "Para existir: haber."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: depois de haber o particípio não muda, e “ter” composto é haber.",
+        "example": {
+          "target": "Tenía dos hermanos.",
+          "native": "Tinha dois irmãos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Cuando entré, se reían.” Isso quer dizer que:",
+      "answer": "já estavam rindo quando entrei",
+      "wrong": [
+        {
+          "text": "começaram a rir quando entrei",
+          "note": "Seria se rieron."
+        },
+        {
+          "text": "riram antes e pararam",
+          "note": "Seria se habían reído."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Era tarde, así que volví.",
+          "native": "Era tarde, então voltei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“¿En serio?” expressa:",
+      "answer": "surpresa ou dúvida",
+      "wrong": [
+        {
+          "text": "seriedade do falante",
+          "note": "É uma reação."
+        },
+        {
+          "text": "concordância total",
+          "note": "Seria claro."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir: ¿En serio?, ¡No me digas!, ¡Qué fuerte!, ¿Y qué pasó?",
+        "example": {
+          "target": "¡No me digas!",
+          "native": "Não me diga!"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Havia dois lugares” se diz:",
+      "answer": "Había dos sitios.",
+      "wrong": [
+        {
+          "text": "Habían dos sitios.",
+          "note": "Singular."
+        },
+        {
+          "text": "Tenía dos sitios.",
+          "note": "Seria posse."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: depois de haber o particípio não muda, e “ter” composto é haber.",
+        "example": {
+          "target": "Había hecho la cena.",
+          "native": "Tinha feito o jantar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Cuando llamaste, yo ya tenía salido.",
+      "native": "Quando você ligou, eu já tinha saído.",
+      "accepted": [
+        "Cuando llamaste, yo ya había salido"
+      ],
+      "traps": [
+        {
+          "match": "Cuando llamaste, yo ya habría salí",
+          "note": "Había salido."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "Nunca había visto nieve.",
+          "native": "Nunca tinha visto neve."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ayer, mientras estudié, mi hermano tocaba de repente un gol.",
+      "native": "Ontem, enquanto eu estudava, meu irmão gritou gol de repente.",
+      "accepted": [
+        "Ayer, mientras estudiaba, mi hermano gritó gol de repente"
+      ],
+      "traps": [
+        {
+          "match": "Ayer, mientras estudiaba, mi hermano gritaba gol de repente",
+          "note": "Fato pontual: gritó."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Llovía y salí sin paraguas.",
+          "native": "Chovia e saí sem guarda-chuva."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ayer sabía que mi amigo se va.",
+      "native": "Ontem fiquei sabendo que meu amigo vai embora.",
+      "accepted": [
+        "Ayer supe que mi amigo se va"
+      ],
+      "traps": [
+        {
+          "match": "Ayer conocí que mi amigo se va",
+          "note": "Notícia: saber."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos mudam de sentido no indefinido: conocí (conheci), supe (fiquei sabendo), quise (tentei), no quise (recusei).",
+        "example": {
+          "target": "No quiso venir.",
+          "native": "Recusou-se a vir."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Saímos quando parou de chover.",
+      "tokens": [
+        "Salimos",
+        "cuando",
+        "dejó",
+        "de",
+        "llover",
+        "dejaba",
+        "para"
+      ],
+      "accepted": [
+        "Salimos cuando dejó de llover"
+      ],
+      "traps": [
+        {
+          "match": "Salimos cuando dejó para llover",
+          "note": "Dejar de."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Dormía cuando sonó el móvil.",
+          "native": "Eu dormia quando o celular tocou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles tinham vendido a casa.",
+      "tokens": [
+        "Habían",
+        "vendido",
+        "la",
+        "casa",
+        "tenían",
+        "vendida"
+      ],
+      "accepted": [
+        "Habían vendido la casa"
+      ],
+      "traps": [
+        {
+          "match": "Tenían vendido la casa",
+          "note": "Habían."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "Ya había salido.",
+          "native": "Já tinha saído."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estava tarde, então ficamos.",
+      "tokens": [
+        "Era",
+        "tarde",
+        "así",
+        "que",
+        "nos",
+        "quedamos",
+        "estaba",
+        "como"
+      ],
+      "accepted": [
+        "Era tarde así que nos quedamos"
+      ],
+      "traps": [
+        {
+          "match": "Era tarde así como nos quedamos",
+          "note": "Así que."
+        }
+      ],
+      "why": {
+        "rule": "Para ligar a história: de repente, mientras, al cabo de un rato, así que, al final.",
+        "example": {
+          "target": "De repente se fue la luz.",
+          "native": "De repente a luz acabou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Enquanto eu dormia, alguém comeu meu bolo.",
+      "accepted": [
+        "Mientras {yo |}dormía, alguien se comió mi {tarta|pastel|bizcocho}",
+        "Mientras {yo |}dormía, alguien comió mi {tarta|pastel|bizcocho}"
+      ],
+      "traps": [
+        {
+          "match": "Mientras dormí, alguien comía mi tarta",
+          "note": "Cenário: dormía."
+        }
+      ],
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Era tarde, así que volví.",
+          "native": "Era tarde, então voltei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nunca tínhamos provado isso.",
+      "accepted": [
+        "Nunca habíamos probado {esto|eso}"
+      ],
+      "traps": [
+        {
+          "match": "Nunca teníamos probado eso",
+          "note": "Habíamos."
+        }
+      ],
+      "why": {
+        "rule": "Pluscuamperfecto: había + particípio. É o passado anterior a outro passado.",
+        "example": {
+          "target": "No habíamos comido.",
+          "native": "Não tínhamos comido."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não me diga! E o que você fez?",
+      "accepted": [
+        "¡No me digas! ¿Y qué hiciste"
+      ],
+      "traps": [
+        {
+          "match": "¡No me diga! ¿Y qué hiciste",
+          "note": "Com tú: no me digas."
+        }
+      ],
+      "why": {
+        "rule": "Para reagir: ¿En serio?, ¡No me digas!, ¡Qué fuerte!, ¿Y qué pasó?",
+        "example": {
+          "target": "¿En serio?",
+          "native": "Sério?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Era tarde y todos dormían.",
+      "native": "Era tarde e todos dormiam.",
+      "why": {
+        "rule": "Na narração, o imperfeito pinta o cenário e o indefinido conta o que aconteceu.",
+        "example": {
+          "target": "Llovía y salí sin paraguas.",
+          "native": "Chovia e saí sem guarda-chuva."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿En serio? ¿Y qué pasó después?",
+      "native": "Sério? E o que aconteceu depois?",
+      "why": {
+        "rule": "Para reagir: ¿En serio?, ¡No me digas!, ¡Qué fuerte!, ¿Y qué pasó?",
+        "example": {
+          "target": "¡No me digas!",
+          "native": "Não me diga!"
+        }
+      }
+    }
+  ]
+}

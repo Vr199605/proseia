@@ -1,0 +1,828 @@
+{
+  "id": "es-c1-p1",
+  "lang": "es",
+  "level": "c1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "es-c1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Convocatoria",
+      "text": "Huelga recordar que la asistencia es voluntaria. Cabe añadir que se pasará lista.",
+      "question": "O que se depreende?",
+      "answer": "A presença “voluntária” é vigiada",
+      "wrong": [
+        {
+          "text": "Ninguém precisa ir sem consequência",
+          "note": "Haverá chamada."
+        },
+        {
+          "text": "A reunião foi cancelada",
+          "note": "Há convocação."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabe señalar que no hay datos.",
+          "native": "Cabe assinalar que não há dados."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crítica gastronómica",
+      "text": "No diría que la sopa estuviera fría. Diría que conservaba un recuerdo muy lejano del fuego.",
+      "question": "Como estava a sopa?",
+      "answer": "Fria",
+      "wrong": [
+        {
+          "text": "Muito quente",
+          "note": "A lembrança do fogo é distante."
+        },
+        {
+          "text": "Queimada",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua: diría, me atrevería a, podría pensarse.",
+        "example": {
+          "target": "Podría pensarse lo contrario.",
+          "native": "Poder-se-ia pensar o contrário."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "El hecho de que la puerta esté abierta no constituye una invitación. De ahí que hayamos puesto al perro.",
+      "question": "Para que serve o cão?",
+      "answer": "Impedir a entrada",
+      "wrong": [
+        {
+          "text": "Receber os visitantes",
+          "note": "A porta aberta não convida."
+        },
+        {
+          "text": "Fechar a porta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "De ahí que dude.",
+          "native": "Daí que eu duvide."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Folleto",
+      "text": "Ofrecemos la desconexión total. Traducción técnica: no hay cobertura.",
+      "question": "O que é a “desconexão total”?",
+      "answer": "Falta de sinal",
+      "wrong": [
+        {
+          "text": "Um serviço de descanso pago",
+          "note": "É ausência de cobertura."
+        },
+        {
+          "text": "Falta de luz elétrica",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O texto formal prefere o substantivo: la subida de los precios, em vez de que los precios suban.",
+        "example": {
+          "target": "La aprobación de la ley llevó un año.",
+          "native": "A aprovação da lei levou um ano."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa assembleia.",
+      "lines": [
+        {
+          "who": "Presidente",
+          "text": "Se ha roto la caldera."
+        }
+      ],
+      "answer": "De ahí que propongamos una cuota extraordinaria.",
+      "wrong": [
+        {
+          "text": "De ahí que proponemos cuota.",
+          "note": "De ahí que pede subjuntivo."
+        },
+        {
+          "text": "De modo proponga de ahí cuota.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Presidente",
+        "text": "Silencio, por favor."
+      },
+      "why": {
+        "rule": "Consequência culta: por consiguiente, de ahí que + subjuntivo, de modo que + indicativo.",
+        "example": {
+          "target": "No hay fondos, de modo que no se hará.",
+          "native": "Não há verba, de modo que não se fará."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunta incômoda numa coletiva.",
+      "lines": [
+        {
+          "who": "Periodista",
+          "text": "¿Va a dimitir?"
+        }
+      ],
+      "answer": "No cabe esa posibilidad.",
+      "wrong": [
+        {
+          "text": "No cabe de posibilidad ya.",
+          "note": "No cabe + substantivo, sem de."
+        },
+        {
+          "text": "No cabo en posibilidad.",
+          "note": "Impessoal: cabe."
+        }
+      ],
+      "followUp": {
+        "who": "Periodista",
+        "text": "¿Y mañana?"
+      },
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Conviene recordar el contexto.",
+          "native": "Convém lembrar o contexto."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Me inclino a pensar que no vendrá.",
+      "accepted": [
+        "{Eu |}{me inclino a|tendo a|estou inclinado a|estou propenso a|estou inclinada a} {pensar|achar|acreditar|crer} que {ele |ela |}não {virá|vem|vai vir}"
+      ],
+      "traps": [
+        {
+          "match": "Me inclino para pensar que não veio",
+          "note": "Vendrá é futuro."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua: diría, me atrevería a, podría pensarse.",
+        "example": {
+          "target": "Yo diría que no.",
+          "native": "Eu diria que não."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "En rigor, no es una novedad.",
+      "accepted": [
+        "{A rigor|Rigorosamente|Estritamente falando|Na verdade|A bem da verdade|Para ser exato}, {isso |}não é {uma |}novidade"
+      ],
+      "traps": [
+        {
+          "match": "Em rigor morto, não é novidade",
+          "note": "En rigor é “a rigor”."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabría preguntarse por qué.",
+          "native": "Caberia perguntar por quê."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Acepto encantado la invitación. Ahora bien, no bailo, no canto y me voy a las diez.",
+      "question": "Que tipo de aceitação é?",
+      "answer": "Com muitas condições",
+      "wrong": [
+        {
+          "text": "Entusiasmada e sem limites",
+          "note": "Há três restrições."
+        },
+        {
+          "text": "É uma recusa",
+          "note": "Aceita."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: sin embargo é “no entanto”; por lo tanto, “portanto”; en tanto que, “enquanto”; asimismo, “do mesmo modo”; eso sí, “agora, é verdade”.",
+        "example": {
+          "target": "Es barato; eso sí, dura poco.",
+          "native": "É barato; agora, dura pouco."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "A raíz del incidente con la paella, mi cuñado ya no cocina en las reuniones. No hay mal que por bien no venga.",
+      "question": "Como a família vê a consequência?",
+      "answer": "Como algo positivo",
+      "wrong": [
+        {
+          "text": "Como uma grande perda",
+          "note": "O ditado indica alívio."
+        },
+        {
+          "text": "Com raiva do cunhado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "El hecho de que sea legal no lo hace justo.",
+          "native": "O fato de ser legal não o torna justo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La duración estimada de la espera es de cinco minutos. La duración estimada de esos cinco minutos es de cuarenta.",
+      "question": "Quanto se espera de fato?",
+      "answer": "Cerca de quarenta minutos",
+      "wrong": [
+        {
+          "text": "Cinco minutos",
+          "note": "A segunda frase corrige."
+        },
+        {
+          "text": "Cinco horas",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O texto formal prefere o substantivo: la subida de los precios, em vez de que los precios suban.",
+        "example": {
+          "target": "El aumento de la demanda es evidente.",
+          "native": "O aumento da demanda é evidente."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dicho sea de paso, el café era pésimo.",
+      "native": "Diga-se de passagem, o café era péssimo.",
+      "accepted": [
+        "Dicho sea de paso, el café era pésimo."
+      ],
+      "traps": [
+        {
+          "match": "Dicho sea de paseo, el café era pésimo",
+          "note": "De paso."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabe señalar que no hay datos.",
+          "native": "Cabe assinalar que não há dados."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se ruega la máxima colaboración ciudadana.",
+      "native": "Pede-se a máxima colaboração dos cidadãos.",
+      "accepted": [
+        "Se ruega la máxima colaboración ciudadana."
+      ],
+      "traps": [
+        {
+          "match": "Se ruega la máxima colaboración ciudadanas",
+          "note": "Ciudadana."
+        }
+      ],
+      "why": {
+        "rule": "O texto formal prefere o substantivo: la subida de los precios, em vez de que los precios suban.",
+        "example": {
+          "target": "La falta de acuerdo lo retrasa.",
+          "native": "A falta de acordo o atrasa."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Diríase que nadie ha leído el contrato.",
+      "native": "Dir-se-ia que ninguém leu o contrato.",
+      "accepted": [
+        "Diríase que nadie ha leído el contrato."
+      ],
+      "traps": [
+        {
+          "match": "Diría sé que nadie ha leído el contrato",
+          "note": "Diríase."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua: diría, me atrevería a, podría pensarse.",
+        "example": {
+          "target": "Me atrevería a afirmar que es falso.",
+          "native": "Eu me arriscaria a afirmar que é falso."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Urge ___ una solución antes del invierno.",
+      "native": "É urgente encontrar uma solução antes do inverno.",
+      "options": [
+        "encontrar",
+        "de encontrar",
+        "encontrando"
+      ],
+      "accepted": [
+        "encontrar"
+      ],
+      "traps": [
+        {
+          "match": "de encontrar",
+          "note": "Sem preposição."
+        },
+        {
+          "match": "encontrando",
+          "note": "Infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Conviene recordar el contexto.",
+          "native": "Convém lembrar o contexto."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me sorprende el hecho de que nadie lo ___ antes. (ver)",
+      "native": "Surpreende-me o fato de ninguém ter visto antes.",
+      "options": [
+        "haya visto",
+        "ha visto",
+        "habrá visto"
+      ],
+      "accepted": [
+        "haya visto"
+      ],
+      "traps": [
+        {
+          "match": "ha visto",
+          "note": "Avaliação pede subjuntivo."
+        },
+        {
+          "match": "habrá visto",
+          "note": "Subjuntivo: haya."
+        }
+      ],
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "Me preocupa el hecho de que no respondan.",
+          "native": "Preocupa-me o fato de não responderem."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Explícalo de modo que todos lo ___. (entender)",
+      "native": "Explique de modo que todos entendam.",
+      "options": [
+        "entiendan",
+        "entienden",
+        "entender"
+      ],
+      "accepted": [
+        "entiendan"
+      ],
+      "traps": [
+        {
+          "match": "entienden",
+          "note": "Finalidade: subjuntivo."
+        },
+        {
+          "match": "entender",
+          "note": "Há sujeito: conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Consequência culta: por consiguiente, de ahí que + subjuntivo, de modo que + indicativo.",
+        "example": {
+          "target": "Llovió; por consiguiente, se canceló.",
+          "native": "Choveu; por conseguinte, cancelou-se."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El ___ de los idiomas lleva tiempo. (aprender)",
+      "native": "O aprendizado de línguas leva tempo.",
+      "options": [
+        "aprendizaje",
+        "aprendizado",
+        "aprendimiento"
+      ],
+      "accepted": [
+        "aprendizaje"
+      ],
+      "traps": [
+        {
+          "match": "aprendizado",
+          "note": "Em espanhol: aprendizaje."
+        },
+        {
+          "match": "aprendimiento",
+          "note": "Forma inexistente."
+        }
+      ],
+      "why": {
+        "rule": "O texto formal prefere o substantivo: la subida de los precios, em vez de que los precios suban.",
+        "example": {
+          "target": "La aprobación de la ley llevó un año.",
+          "native": "A aprovação da lei levou um ano."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Urge” significa:",
+      "answer": "é urgente",
+      "wrong": [
+        {
+          "text": "surge",
+          "note": "Surge é aparece."
+        },
+        {
+          "text": "é suficiente",
+          "note": "Seria basta."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabría preguntarse por qué.",
+          "native": "Caberia perguntar por quê."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Por ende” equivale a:",
+      "answer": "por lo tanto",
+      "wrong": [
+        {
+          "text": "sin embargo",
+          "note": "É oposição."
+        },
+        {
+          "text": "por cierto",
+          "note": "Muda o assunto."
+        }
+      ],
+      "why": {
+        "rule": "Consequência culta: por consiguiente, de ahí que + subjuntivo, de modo que + indicativo.",
+        "example": {
+          "target": "De ahí que protesten.",
+          "native": "Por isso protestam."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“En tanto que médico, no opino” quer dizer:",
+      "answer": "como médico, não opino",
+      "wrong": [
+        {
+          "text": "enquanto o médico não chega, não opino",
+          "note": "Indica a função."
+        },
+        {
+          "text": "tanto o médico quanto eu",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: sin embargo é “no entanto”; por lo tanto, “portanto”; en tanto que, “enquanto”; asimismo, “do mesmo modo”; eso sí, “agora, é verdade”.",
+        "example": {
+          "target": "En tanto que juez, debe callar.",
+          "native": "Enquanto juiz, deve calar."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "No cabe duda que tiene razón.",
+      "native": "Não há dúvida de que tem razão.",
+      "accepted": [
+        "No cabe duda de que tiene razón"
+      ],
+      "traps": [
+        {
+          "match": "No cabe duda en que tiene razón",
+          "note": "Duda de que."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabe señalar que no hay datos.",
+          "native": "Cabe assinalar que não há dados."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El hecho de que es verdad no lo hace agradable.",
+      "native": "O fato de ser verdade não o torna agradável.",
+      "accepted": [
+        "El hecho de que sea verdad no lo hace agradable"
+      ],
+      "traps": [
+        {
+          "match": "El hecho de que será verdad no lo hace agradable",
+          "note": "Sea."
+        }
+      ],
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "De ahí que dude.",
+          "native": "Daí que eu duvide."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Es pequeño; en embargo, basta.",
+      "native": "É pequeno; no entanto, basta.",
+      "accepted": [
+        "Es pequeño; sin embargo, basta"
+      ],
+      "traps": [
+        {
+          "match": "Es pequeño; no embargo, basta",
+          "note": "Sin embargo."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: sin embargo é “no entanto”; por lo tanto, “portanto”; en tanto que, “enquanto”; asimismo, “do mesmo modo”; eso sí, “agora, é verdade”.",
+        "example": {
+          "target": "Acepto; ahora bien, con condiciones.",
+          "native": "Aceito; porém, com condições."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vale destacar um detalhe.",
+      "tokens": [
+        "Cabe",
+        "destacar",
+        "un",
+        "detalle",
+        "vale",
+        "detalhe"
+      ],
+      "accepted": [
+        "Cabe destacar un detalle"
+      ],
+      "traps": [
+        {
+          "match": "Cabe destacar un detalhe",
+          "note": "Detalle."
+        }
+      ],
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Conviene recordar el contexto.",
+          "native": "Convém lembrar o contexto."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Daí que todos reclamem.",
+      "tokens": [
+        "De",
+        "ahí",
+        "que",
+        "todos",
+        "se",
+        "quejen",
+        "quejan",
+        "quejarán"
+      ],
+      "accepted": [
+        "De ahí que todos se quejen"
+      ],
+      "traps": [
+        {
+          "match": "De ahí que todos se quejan",
+          "note": "Se quejen."
+        }
+      ],
+      "why": {
+        "rule": "Consequência culta: por consiguiente, de ahí que + subjuntivo, de modo que + indicativo.",
+        "example": {
+          "target": "No hay fondos, de modo que no se hará.",
+          "native": "Não há verba, de modo que não se fará."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quem sabe eu esteja enganado.",
+      "tokens": [
+        "Quizá",
+        "esté",
+        "equivocado",
+        "soy",
+        "equivocando"
+      ],
+      "accepted": [
+        "Quizá esté equivocado"
+      ],
+      "traps": [
+        {
+          "match": "Quizá sea equivocado",
+          "note": "Estar equivocado."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua: diría, me atrevería a, podría pensarse.",
+        "example": {
+          "target": "Podría pensarse lo contrario.",
+          "native": "Poder-se-ia pensar o contrário."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O atraso das obras é inaceitável.",
+      "accepted": [
+        "El retraso {de|en} las obras es inaceptable"
+      ],
+      "traps": [
+        {
+          "match": "El atraso de las obras es inaceitable",
+          "note": "Retraso, inaceptable."
+        }
+      ],
+      "why": {
+        "rule": "O texto formal prefere o substantivo: la subida de los precios, em vez de que los precios suban.",
+        "example": {
+          "target": "El aumento de la demanda es evidente.",
+          "native": "O aumento da demanda é evidente."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Levando em conta os custos, não convém.",
+      "accepted": [
+        "{Habida cuenta de|Teniendo en cuenta|Dados} los costes, no conviene",
+        "{Habida cuenta de|Teniendo en cuenta|Dados} los costos, no conviene"
+      ],
+      "traps": [
+        {
+          "match": "Llevando en cuenta los costes, no conviene",
+          "note": "Teniendo en cuenta."
+        }
+      ],
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "El hecho de que sea legal no lo hace justo.",
+          "native": "O fato de ser legal não o torna justo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Portanto, não há nada a fazer.",
+      "accepted": [
+        "{Por lo tanto|Por consiguiente|Por tanto|Así pues}, no hay nada que hacer"
+      ],
+      "traps": [
+        {
+          "match": "Portanto, no hay nada a hacer",
+          "note": "Por lo tanto."
+        }
+      ],
+      "why": {
+        "rule": "Consequência culta: por consiguiente, de ahí que + subjuntivo, de modo que + indicativo.",
+        "example": {
+          "target": "Llovió; por consiguiente, se canceló.",
+          "native": "Choveu; por conseguinte, cancelou-se."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No me corresponde a mí juzgarlo.",
+      "native": "Não cabe a mim julgar.",
+      "why": {
+        "rule": "Cabe e conviene + infinitivo apresentam uma ideia com elegância: cabe señalar, conviene recordar.",
+        "example": {
+          "target": "Cabría preguntarse por qué.",
+          "native": "Caberia perguntar por quê."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "A raíz de eso, dejamos de hablarnos.",
+      "native": "A partir disso, paramos de nos falar.",
+      "why": {
+        "rule": "El hecho de que costuma levar subjuntivo, sobretudo quando se avalia o fato.",
+        "example": {
+          "target": "Me preocupa el hecho de que no respondan.",
+          "native": "Preocupa-me o fato de não responderem."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "id": "es-c2-p4",
+  "lang": "es",
+  "level": "c2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "es-c2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Informe",
+      "text": "La desaparición de las sillas ha propiciado una notable disminución de la duración de las reuniones.",
+      "question": "O que aconteceu?",
+      "answer": "Sem cadeiras, as reuniões encurtaram",
+      "wrong": [
+        {
+          "text": "Compraram mais cadeiras",
+          "note": "Desapareceram."
+        },
+        {
+          "text": "As reuniões aumentaram",
+          "note": "Diminuíram."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "Tras la implantación del sistema.",
+          "native": "Após a implantação do sistema."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Prospecto",
+      "text": "En algunos casos, este libro podría provocar somnolencia. En los demás, también.",
+      "question": "O que o aviso diz de fato?",
+      "answer": "Que o livro sempre dá sono",
+      "wrong": [
+        {
+          "text": "Que raramente dá sono",
+          "note": "Também nos demais."
+        },
+        {
+          "text": "Que é um remédio",
+          "note": "É um livro."
+        }
+      ],
+      "why": {
+        "rule": "Atenuar afirmações: parece apuntar a, cabría pensar, podría deberse a.",
+        "example": {
+          "target": "Cabría matizar la conclusión.",
+          "native": "Caberia matizar a conclusão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Errata",
+      "text": "Donde se dijo que el premio fue concedido al autor, debe decirse que fue pedido por el autor.",
+      "question": "O que a errata corrige?",
+      "answer": "O prêmio foi solicitado, não concedido",
+      "wrong": [
+        {
+          "text": "O nome do autor",
+          "note": "Não muda."
+        },
+        {
+          "text": "O valor do prêmio",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "La hipótesis ha sido rechazada.",
+          "native": "A hipótese foi rejeitada."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Prólogo",
+      "text": "Agradezco a quienes leyeron el manuscrito. Suscribo sus elogios y soslayo, por falta de espacio, el resto.",
+      "question": "O que o autor omite?",
+      "answer": "As críticas",
+      "wrong": [
+        {
+          "text": "Os elogios",
+          "note": "Endossa."
+        },
+        {
+          "text": "Os nomes dos leitores",
+          "note": "Não é o ponto."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Según la autora, no hay relación.",
+          "native": "Segundo a autora, não há relação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Reescrevendo um resumo.",
+      "lines": [
+        {
+          "who": "Coautor",
+          "text": "Esta frase tiene seis nombres seguidos."
+        }
+      ],
+      "answer": "La partiré en dos, con sus verbos.",
+      "wrong": [
+        {
+          "text": "Partiré en dos verbos de los con.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "La parto nombres más añadiendo.",
+          "note": "Piora."
+        }
+      ],
+      "followUp": {
+        "who": "Coautor",
+        "text": "Se agradece."
+      },
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "El descenso de la natalidad.",
+          "native": "A queda da natalidade."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma fonte.",
+      "lines": [
+        {
+          "who": "Alumno",
+          "text": "Lo leí en una red social."
+        }
+      ],
+      "answer": "Entonces no basta para sostener la tesis.",
+      "wrong": [
+        {
+          "text": "Entonces no basta sosteniendo tesis de.",
+          "note": "Para sostener."
+        },
+        {
+          "text": "Sí basta, red social es artículo.",
+          "note": "Não."
+        }
+      ],
+      "followUp": {
+        "who": "Alumno",
+        "text": "Tiene muchos corazones."
+      },
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Como señala el informe.",
+          "native": "Como aponta o relatório."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "En suma, sabemos menos de lo que creíamos.",
+      "accepted": [
+        "{Em suma|Em resumo|Resumindo|Enfim}, sabemos menos do que {pensávamos|acreditávamos|achávamos|críamos|imaginávamos}"
+      ],
+      "traps": [
+        {
+          "match": "Em soma sabemos menos que criávamos",
+          "note": "En suma é “em resumo”."
+        }
+      ],
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Máxime cuando no hay control.",
+          "native": "Sobretudo quando não há controle."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Quedan por resolver dos cuestiones.",
+      "accepted": [
+        "{Restam|Faltam|Ficam} {por resolver |}duas {questões|perguntas}{ por resolver| a resolver|}"
+      ],
+      "traps": [
+        {
+          "match": "Ficam por dissolver duas cozinhas",
+          "note": "Cuestiones são questões."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "Los datos se recogieron en mayo.",
+          "native": "Os dados foram coletados em maio."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tras la retirada de la subvención, procedimos a la reducción del entusiasmo.",
+      "question": "O que aconteceu?",
+      "answer": "Perderam verba e ânimo",
+      "wrong": [
+        {
+          "text": "Ganharam um prêmio",
+          "note": "Retirada de verba."
+        },
+        {
+          "text": "Contrataram pessoal",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "El análisis de los datos revela un sesgo.",
+          "native": "A análise dos dados revela um viés."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Según mi abuela, fuente que considero irrefutable, el frío entra por los pies.",
+      "question": "Como a pessoa trata a fonte?",
+      "answer": "Com humor, como se fosse científica",
+      "wrong": [
+        {
+          "text": "Refuta a avó",
+          "note": "Diz irrefutável."
+        },
+        {
+          "text": "Não cita ninguém",
+          "note": "Cita a avó."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Otros sostienen lo contrario.",
+          "native": "Outros sustentam o contrário."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El proyecto es inviable, inútil y carísimo. Con todo, se aprobó.",
+      "question": "O que o conector marca?",
+      "answer": "Que foi aprovado apesar dos defeitos",
+      "wrong": [
+        {
+          "text": "Que foi rejeitado",
+          "note": "Aprovado."
+        },
+        {
+          "text": "Que foi aprovado por ser barato",
+          "note": "É caríssimo."
+        }
+      ],
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Ahora bien, la muestra es pequeña.",
+          "native": "Porém, a amostra é pequena."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Presumiblemente, se trate de un error.",
+      "native": "Presumivelmente, trata-se de um erro.",
+      "accepted": [
+        "Presumiblemente, se trate de un error."
+      ],
+      "traps": [
+        {
+          "match": "Presumiblemente, se trate de un herror",
+          "note": "Error."
+        }
+      ],
+      "why": {
+        "rule": "Atenuar afirmações: parece apuntar a, cabría pensar, podría deberse a.",
+        "example": {
+          "target": "Podría deberse al azar.",
+          "native": "Poderia dever-se ao acaso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "El informe aduce motivos presupuestarios.",
+      "native": "O relatório alega motivos orçamentários.",
+      "accepted": [
+        "El informe aduce motivos presupuestarios."
+      ],
+      "traps": [
+        {
+          "match": "El informe aduse motivos presupuestarios",
+          "note": "Aduce."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Según la autora, no hay relación.",
+          "native": "Segundo a autora, não há relação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A saber: tiempo, dinero y paciencia.",
+      "native": "A saber: tempo, dinheiro e paciência.",
+      "accepted": [
+        "A saber: tiempo, dinero y paciencia."
+      ],
+      "traps": [
+        {
+          "match": "A saver: tiempo, dinero y paciencia",
+          "note": "Saber."
+        }
+      ],
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Con todo, el efecto existe.",
+          "native": "Mesmo assim, o efeito existe."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El ___ de los precios no da tregua. (crecer)",
+      "native": "O crescimento dos preços não dá trégua.",
+      "options": [
+        "crecimiento",
+        "crecida",
+        "creciente"
+      ],
+      "accepted": [
+        "crecimiento"
+      ],
+      "traps": [
+        {
+          "match": "crecida",
+          "note": "É cheia de rio."
+        },
+        {
+          "match": "creciente",
+          "note": "É adjetivo."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "Tras la implantación del sistema.",
+          "native": "Após a implantação do sistema."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No se ___ que influya el clima. (descartar)",
+      "native": "Não se descarta que o clima influencie.",
+      "options": [
+        "descarta",
+        "descarte",
+        "descartan"
+      ],
+      "accepted": [
+        "descarta"
+      ],
+      "traps": [
+        {
+          "match": "descarte",
+          "note": "Na principal: indicativo."
+        },
+        {
+          "match": "descartan",
+          "note": "Sujeito é a oração: singular."
+        }
+      ],
+      "why": {
+        "rule": "Atenuar afirmações: parece apuntar a, cabría pensar, podría deberse a.",
+        "example": {
+          "target": "Los datos parecen apuntar a ello.",
+          "native": "Os dados parecem apontar para isso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Es un caso aislado; por ___, no permite generalizar.",
+      "native": "É um caso isolado; portanto, não permite generalizar.",
+      "options": [
+        "ende",
+        "donde",
+        "fin"
+      ],
+      "accepted": [
+        "ende"
+      ],
+      "traps": [
+        {
+          "match": "donde",
+          "note": "A locução é por ende."
+        },
+        {
+          "match": "fin",
+          "note": "Por fin é “finalmente”."
+        }
+      ],
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Máxime cuando no hay control.",
+          "native": "Sobretudo quando não há controle."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Las conclusiones serán ___ en otoño. (revisar)",
+      "native": "As conclusões serão revisadas no outono.",
+      "options": [
+        "revisadas",
+        "revisados",
+        "revisando"
+      ],
+      "accepted": [
+        "revisadas"
+      ],
+      "traps": [
+        {
+          "match": "revisados",
+          "note": "Conclusiones é feminino."
+        },
+        {
+          "match": "revisando",
+          "note": "Particípio."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "El fenómeno fue descrito en 1950.",
+          "native": "O fenômeno foi descrito em 1950."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é o nome de “hallar”?",
+      "answer": "el hallazgo",
+      "wrong": [
+        {
+          "text": "la halla",
+          "note": "Não existe nesse sentido."
+        },
+        {
+          "text": "el hallado",
+          "note": "É particípio."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "El descenso de la natalidad.",
+          "native": "A queda da natalidade."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Soslayar” é:",
+      "answer": "evitar tratar um ponto",
+      "wrong": [
+        {
+          "text": "sublinhar",
+          "note": "O contrário."
+        },
+        {
+          "text": "sustentar",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Como señala el informe.",
+          "native": "Como aponta o relatório."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Se ha comprobado” é:",
+      "answer": "uma passiva com se",
+      "wrong": [
+        {
+          "text": "uma ação reflexiva de alguém sobre si",
+          "note": "Não há sujeito agente."
+        },
+        {
+          "text": "um condicional",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "La hipótesis ha sido rechazada.",
+          "native": "A hipótese foi rejeitada."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La aumento de la demanda sorprende.",
+      "native": "O aumento da demanda surpreende.",
+      "accepted": [
+        "El aumento de la demanda sorprende"
+      ],
+      "traps": [
+        {
+          "match": "El aumentación de la demanda sorprende",
+          "note": "El aumento."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "El análisis de los datos revela un sesgo.",
+          "native": "A análise dos dados revela um viés."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "En palabras por el autor, es un borrador.",
+      "native": "Nas palavras do autor, é um rascunho.",
+      "accepted": [
+        "En palabras del autor, es un borrador"
+      ],
+      "traps": [
+        {
+          "match": "En las palabras por el autor, es un borrador",
+          "note": "En palabras de."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Otros sostienen lo contrario.",
+          "native": "Outros sustentam o contrário."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La tesis ha estado aprobada por unanimidad.",
+      "native": "A tese foi aprovada por unanimidade.",
+      "accepted": [
+        "La tesis ha sido aprobada por unanimidad"
+      ],
+      "traps": [
+        {
+          "match": "La tesis ha sida aprobada por unanimidad",
+          "note": "Ha sido."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "Los datos se recogieron en mayo.",
+          "native": "Os dados foram coletados em maio."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "No máximo, há um indício.",
+      "tokens": [
+        "A",
+        "lo",
+        "sumo",
+        "hay",
+        "un",
+        "indicio",
+        "en",
+        "el"
+      ],
+      "accepted": [
+        "A lo sumo hay un indicio"
+      ],
+      "traps": [
+        {
+          "match": "En lo sumo hay un indicio",
+          "note": "A lo sumo."
+        }
+      ],
+      "why": {
+        "rule": "Atenuar afirmações: parece apuntar a, cabría pensar, podría deberse a.",
+        "example": {
+          "target": "Cabría matizar la conclusión.",
+          "native": "Caberia matizar a conclusão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "A falta de recursos é evidente.",
+      "tokens": [
+        "La",
+        "carencia",
+        "de",
+        "recursos",
+        "es",
+        "evidente",
+        "el",
+        "carecer"
+      ],
+      "accepted": [
+        "La carencia de recursos es evidente"
+      ],
+      "traps": [
+        {
+          "match": "El carencia de recursos es evidente",
+          "note": "La carencia."
+        }
+      ],
+      "why": {
+        "rule": "O texto acadêmico transforma verbos em nomes: analizar → el análisis.",
+        "example": {
+          "target": "Tras la implantación del sistema.",
+          "native": "Após a implantação do sistema."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Outros sustentam o contrário.",
+      "tokens": [
+        "Otros",
+        "sostienen",
+        "lo",
+        "contrario",
+        "sostenen",
+        "el"
+      ],
+      "accepted": [
+        "Otros sostienen lo contrario"
+      ],
+      "traps": [
+        {
+          "match": "Otros sostenen lo contrario",
+          "note": "Sostienen."
+        }
+      ],
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Según la autora, no hay relación.",
+          "native": "Segundo a autora, não há relação."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ou seja, não sabemos.",
+      "accepted": [
+        "{Es decir|O sea}, no lo sabemos",
+        "{Es decir|O sea}, no sabemos"
+      ],
+      "traps": [
+        {
+          "match": "Ou sea no sabemos",
+          "note": "O sea."
+        }
+      ],
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Ahora bien, la muestra es pequeña.",
+          "native": "Porém, a amostra é pequena."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É possível que influencie.",
+      "accepted": [
+        "{Es posible que|Puede que|Quizá} influya"
+      ],
+      "traps": [
+        {
+          "match": "Es posible que influie",
+          "note": "Influya."
+        }
+      ],
+      "why": {
+        "rule": "Atenuar afirmações: parece apuntar a, cabría pensar, podría deberse a.",
+        "example": {
+          "target": "Podría deberse al azar.",
+          "native": "Poderia dever-se ao acaso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O artigo foi muito citado.",
+      "accepted": [
+        "El artículo {ha sido|fue} muy citado"
+      ],
+      "traps": [
+        {
+          "match": "El artículo ha sido mucho citado",
+          "note": "Muy citado."
+        }
+      ],
+      "why": {
+        "rule": "Pasiva com ser e complemento agente, própria da escrita: fue descrito por.",
+        "example": {
+          "target": "El fenómeno fue descrito en 1950.",
+          "native": "O fenômeno foi descrito em 1950."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ello no obsta para que sigamos investigando.",
+      "native": "Isso não impede que continuemos pesquisando.",
+      "why": {
+        "rule": "Conectores de argumentação: ahora bien, por ende, en cambio, con todo, máxime cuando.",
+        "example": {
+          "target": "Con todo, el efecto existe.",
+          "native": "Mesmo assim, o efeito existe."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Permítanme discrepar de esa lectura.",
+      "native": "Permitam-me discordar dessa leitura.",
+      "why": {
+        "rule": "Para citar: según, de acuerdo con, en palabras de, sostener, señalar, refutar.",
+        "example": {
+          "target": "Como señala el informe.",
+          "native": "Como aponta o relatório."
+        }
+      }
+    }
+  ]
+}

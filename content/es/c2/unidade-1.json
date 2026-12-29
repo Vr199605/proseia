@@ -1,0 +1,2356 @@
+{
+  "id": "es-c2-u1",
+  "lang": "es",
+  "level": "c2",
+  "number": 1,
+  "title": "No es lo mismo",
+  "objective": "Escolher a palavra exata e perceber matizes de sentido",
+  "vocabulary": [
+    {
+      "term": "parco",
+      "native": "lacônico",
+      "example": {
+        "target": "Es parco en palabras.",
+        "native": "É de poucas palavras."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "cuñado",
+      "native": "cunhado",
+      "example": {
+        "target": "Mi cuñado cocina.",
+        "native": "Meu cunhado cozinha."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "molesto",
+      "native": "aborrecido",
+      "example": {
+        "target": "Está molesto.",
+        "native": "Está aborrecido."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "delicado",
+      "native": "melindroso, delicado",
+      "example": {
+        "target": "Es muy delicado.",
+        "native": "É muito melindroso."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "tropiezo",
+      "native": "tropeço",
+      "example": {
+        "target": "Tuvo un tropiezo.",
+        "native": "Teve um tropeço."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "sapo",
+      "native": "sapo",
+      "example": {
+        "target": "Un sapo serio.",
+        "native": "Um sapo sério."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "insoportable",
+      "native": "insuportável",
+      "example": {
+        "target": "Está insoportable.",
+        "native": "Está insuportável."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "carta",
+      "native": "cardápio, carta",
+      "example": {
+        "target": "Pide la carta.",
+        "native": "Peça o cardápio."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "hincapié",
+      "native": "ênfase",
+      "example": {
+        "target": "Hace hincapié.",
+        "native": "Dá ênfase."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "sopesar",
+      "native": "ponderar",
+      "example": {
+        "target": "Hay que sopesarlo.",
+        "native": "É preciso ponderar."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "orador",
+      "native": "orador",
+      "example": {
+        "target": "El orador calla.",
+        "native": "O orador se cala."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "parada",
+      "native": "ponto de ônibus",
+      "example": {
+        "target": "Me bajo en esta parada.",
+        "native": "Desço neste ponto."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "rincón",
+      "native": "canto",
+      "example": {
+        "target": "Un rincón tranquilo.",
+        "native": "Um canto tranquilo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "orilla",
+      "native": "margem",
+      "example": {
+        "target": "En la orilla.",
+        "native": "Na margem."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "otorgar",
+      "native": "conceder",
+      "example": {
+        "target": "Quien calla otorga.",
+        "native": "Quem cala consente."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "borde",
+      "native": "borda",
+      "example": {
+        "target": "El borde del vaso.",
+        "native": "A borda do copo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "dietas",
+      "native": "diárias",
+      "example": {
+        "target": "Cobran dietas.",
+        "native": "Recebem diárias."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "fundamento",
+      "native": "fundamento",
+      "example": {
+        "target": "Sin fundamento.",
+        "native": "Sem fundamento."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "hechos",
+      "native": "fatos",
+      "example": {
+        "target": "Son hechos.",
+        "native": "São fatos."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "dueño",
+      "native": "dono",
+      "example": {
+        "target": "Sin dueño.",
+        "native": "Sem dono."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "serestar",
+      "title": "Adjetivos que cambian",
+      "explanation": [
+        "O verbo escolhe o sentido."
+      ],
+      "table": {
+        "head": [
+          "Adjetivo",
+          "Con ser",
+          "Con estar"
+        ],
+        "rows": [
+          [
+            "listo",
+            "esperto",
+            "pronto"
+          ],
+          [
+            "rico",
+            "endinheirado",
+            "saboroso"
+          ],
+          [
+            "verde",
+            "de cor verde ou ecológico",
+            "imaturo"
+          ],
+          [
+            "malo",
+            "mau",
+            "doente"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Es malo.",
+          "native": "É mau."
+        },
+        {
+          "target": "Está malo.",
+          "native": "Está doente."
+        }
+      ],
+      "watchOut": "Eventos usam ser: la fiesta es aquí."
+    },
+    {
+      "id": "cambio",
+      "title": "Verbos de cambio",
+      "explanation": [
+        "Cada um olha a mudança de um jeito."
+      ],
+      "table": {
+        "head": [
+          "Verbo",
+          "Tipo"
+        ],
+        "rows": [
+          [
+            "ponerse",
+            "estado passageiro"
+          ],
+          [
+            "volverse",
+            "caráter"
+          ],
+          [
+            "hacerse",
+            "processo voluntário"
+          ],
+          [
+            "quedarse",
+            "resultado ou perda"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Se hizo rico.",
+          "native": "Ficou rico."
+        },
+        {
+          "target": "Se quedó solo.",
+          "native": "Ficou sozinho."
+        }
+      ],
+      "watchOut": "Convertirse en pede substantivo."
+    },
+    {
+      "id": "colocaciones",
+      "title": "Colocaciones",
+      "explanation": [
+        "O nome pede um verbo próprio."
+      ],
+      "table": {
+        "head": [
+          "Nombre",
+          "Verbo"
+        ],
+        "rows": [
+          [
+            "una duda",
+            "plantear"
+          ],
+          [
+            "una deuda",
+            "saldar"
+          ],
+          [
+            "el sueño",
+            "conciliar"
+          ],
+          [
+            "un golpe",
+            "asestar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Dar un paseo.",
+          "native": "Dar um passeio."
+        },
+        {
+          "target": "Prestar atención.",
+          "native": "Prestar atenção."
+        }
+      ],
+      "watchOut": "Traduzir o verbo do português costuma falhar."
+    },
+    {
+      "id": "regimen",
+      "title": "Régimen preposicional",
+      "explanation": [
+        "A preposição vem com o verbo."
+      ],
+      "table": {
+        "head": [
+          "Verbo",
+          "Preposición"
+        ],
+        "rows": [
+          [
+            "carecer",
+            "de"
+          ],
+          [
+            "incurrir",
+            "en"
+          ],
+          [
+            "abogar",
+            "por"
+          ],
+          [
+            "atenerse",
+            "a"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Se acordó de mí.",
+          "native": "Lembrou-se de mim."
+        },
+        {
+          "target": "Sueña con volver.",
+          "native": "Sonha em voltar."
+        }
+      ],
+      "watchOut": "Antes de que, mantém-se a preposição: se acordó de que."
+    }
+  ],
+  "dialogue": {
+    "title": "La corrección",
+    "setting": "Uma editora, Berta, revisa o texto de um autor, Mauro.",
+    "lines": [
+      {
+        "who": "Berta",
+        "text": "Aquí dice que el héroe «se volvió colorado».",
+        "native": "Aqui diz que o herói “se volvió colorado”."
+      },
+      {
+        "who": "Mauro",
+        "text": "Del susto.",
+        "native": "Do susto."
+      },
+      {
+        "who": "Berta",
+        "text": "Entonces se puso. No va a vivir rojo.",
+        "native": "Então é “se puso”. Ele não vai viver vermelho."
+      },
+      {
+        "who": "Mauro",
+        "text": "Es un personaje muy intenso.",
+        "native": "É um personagem muito intenso."
+      },
+      {
+        "who": "Berta",
+        "text": "Y «levantó una duda». ¿Pesaba mucho?",
+        "native": "E “levantó una duda”. Pesava muito?"
+      },
+      {
+        "who": "Mauro",
+        "text": "Planteó, de acuerdo.",
+        "native": "Planteó, certo."
+      },
+      {
+        "who": "Berta",
+        "text": "El villano «está malo». ¿Malvado o enfermo?",
+        "native": "O vilão “está malo”. Malvado ou doente?"
+      },
+      {
+        "who": "Mauro",
+        "text": "Tiene gripe.",
+        "native": "Está gripado."
+      },
+      {
+        "who": "Berta",
+        "text": "Pues da muy poco miedo.",
+        "native": "Então dá muito pouco medo."
+      },
+      {
+        "who": "Mauro",
+        "text": "Lo curo en el capítulo tres.",
+        "native": "Eu o curo no capítulo três."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-c2-u1-l1",
+      "kind": "lesson",
+      "title": "Ser listo, estar listo",
+      "goal": "Distinguir ser e estar",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "El niño ___ muy despierto: entiende todo a la primera. (cualidad)",
+          "native": "O menino é muito esperto: entende tudo de primeira.",
+          "options": [
+            "es",
+            "está",
+            "hay"
+          ],
+          "accepted": [
+            "es"
+          ],
+          "traps": [
+            {
+              "match": "está",
+              "note": "Estar despierto é estar acordado."
+            },
+            {
+              "match": "hay",
+              "note": "Hay não descreve."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Es muy listo.",
+              "native": "É muito esperto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Está muy molesto” quer dizer:",
+          "answer": "está aborrecido",
+          "wrong": [
+            {
+              "text": "é um chato",
+              "note": "Isso seria es molesto."
+            },
+            {
+              "text": "está doente",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Ya estoy listo.",
+              "native": "Já estou pronto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "ser atento",
+              "b": "ser gentil"
+            },
+            {
+              "a": "estar atento",
+              "b": "prestar atenção"
+            },
+            {
+              "a": "ser orgulloso",
+              "b": "ser soberbo"
+            },
+            {
+              "a": "estar orgulloso",
+              "b": "sentir orgulho"
+            },
+            {
+              "a": "estar verde",
+              "b": "estar imaturo"
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Está muy vivo para su edad.",
+              "native": "Está muito ativo para a idade."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A sopa está rica, mas eu não sou.",
+          "tokens": [
+            "La",
+            "sopa",
+            "está",
+            "rica",
+            "pero",
+            "yo",
+            "no",
+            "lo",
+            "soy",
+            "es",
+            "estoy"
+          ],
+          "accepted": [
+            "La sopa está rica pero yo no lo soy"
+          ],
+          "traps": [
+            {
+              "match": "La sopa es rica pero yo no lo soy",
+              "note": "Sabor no momento: está rica."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Es muy listo.",
+              "native": "É muito esperto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi cuñado dice que es muy delicado. Lo confirmo: se ofende si el café está a una temperatura que no ha aprobado personalmente.",
+          "question": "Que sentido tem “delicado” aqui?",
+          "answer": "Melindroso",
+          "wrong": [
+            {
+              "text": "Cuidadoso com os outros",
+              "note": "Ele se ofende."
+            },
+            {
+              "text": "Doente",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Ya estoy listo.",
+              "native": "Já estou pronto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ele é muito vivo, mas hoje está apagado.",
+          "accepted": [
+            "{Él |}es muy {vivo|listo|despierto}, pero hoy está apagado"
+          ],
+          "traps": [
+            {
+              "match": "Él está muy vivo pero hoy es apagado",
+              "note": "Caráter: es; estado: está."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Está muy vivo para su edad.",
+              "native": "Está muito ativo para a idade."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "No estoy católico desde el almuerzo.",
+          "native": "Não estou bem desde o almoço.",
+          "accepted": [
+            "No estoy católico desde el almuerzo."
+          ],
+          "traps": [
+            {
+              "match": "No soy católico desde el almuerzo",
+              "note": "Estar católico é sentir-se bem."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Es muy listo.",
+              "native": "É muito esperto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "La reunión está en la sala dos a las cinco.",
+          "native": "A reunião é na sala dois às cinco.",
+          "accepted": [
+            "La reunión es en la sala dos a las cinco"
+          ],
+          "traps": [
+            {
+              "match": "La reunión hay en la sala dos a las cinco",
+              "note": "Evento: ser."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Ya estoy listo.",
+              "native": "Já estou pronto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na casa de um amigo.",
+          "lines": [
+            {
+              "who": "Amigo",
+              "text": "¿Vienes o qué?"
+            }
+          ],
+          "answer": "Un momento, que aún no estoy listo.",
+          "wrong": [
+            {
+              "text": "Un momento, aún no soy listo.",
+              "note": "Ser listo é ser esperto."
+            },
+            {
+              "text": "Momento, no estoy listando aún.",
+              "note": "Listo."
+            }
+          ],
+          "followUp": {
+            "who": "Amigo",
+            "text": "Ni lo uno ni lo otro."
+          },
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Está muy vivo para su edad.",
+              "native": "Está muito ativo para a idade."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Ficha del alumno",
+          "text": "Es atento, pero nunca está atento. Saluda a todos, sujeta la puerta y no ha oído una sola explicación desde octubre.",
+          "question": "Como é o aluno?",
+          "answer": "Educado, porém distraído",
+          "wrong": [
+            {
+              "text": "Atento às aulas",
+              "note": "Nunca está atento."
+            },
+            {
+              "text": "Grosseiro",
+              "note": "Saluda a todos."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Es muy listo.",
+              "native": "É muito esperto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "No es que sea parco, es que está cansado.",
+          "native": "Não é que seja calado, é que está cansado.",
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Ya estoy listo.",
+              "native": "Já estou pronto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Con ese jefe hay que estar muy vivo.",
+          "accepted": [
+            "Com {esse|um} chefe {desses|assim|} é preciso {estar|ficar} {muito |bem |}{esperto|atento|ligado|alerta}"
+          ],
+          "traps": [
+            {
+              "match": "Com esse chefe tem de ser muito vivo de vivente",
+              "note": "Estar vivo aqui é “ficar esperto”."
+            }
+          ],
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Está muy vivo para su edad.",
+              "native": "Está muito ativo para a idade."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u1-l2",
+      "kind": "lesson",
+      "title": "Se puso, se volvió",
+      "goal": "Escolher o verbo de mudança",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Desde que ganó el premio, se ha ___ insoportable.",
+          "native": "Desde que ganhou o prêmio, ficou insuportável.",
+          "options": [
+            "vuelto",
+            "puesto",
+            "quedado"
+          ],
+          "accepted": [
+            "vuelto"
+          ],
+          "traps": [
+            {
+              "match": "puesto",
+              "note": "Mudança de caráter: volverse."
+            },
+            {
+              "match": "quedado",
+              "note": "Quedarse indica resultado de algo."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se puso rojo.",
+              "native": "Ficou vermelho."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa?",
+          "answer": "Se puso nervioso.",
+          "wrong": [
+            {
+              "text": "Se hizo nervioso.",
+              "note": "Estado passageiro pede ponerse."
+            },
+            {
+              "text": "Se convirtió nervioso.",
+              "note": "Convertirse pede en."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se ha vuelto desconfiado.",
+              "native": "Ficou desconfiado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "se puso pálido",
+              "b": "empalideceu"
+            },
+            {
+              "a": "se volvió loco",
+              "b": "enlouqueceu"
+            },
+            {
+              "a": "se hizo médico",
+              "b": "formou-se médico"
+            },
+            {
+              "a": "se quedó sordo",
+              "b": "ficou surdo"
+            },
+            {
+              "a": "llegó a ser juez",
+              "b": "chegou a juiz"
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se quedó mudo.",
+              "native": "Ficou mudo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A rã se transformou em príncipe.",
+          "tokens": [
+            "La",
+            "rana",
+            "se",
+            "convirtió",
+            "en",
+            "príncipe",
+            "volvió",
+            "puso"
+          ],
+          "accepted": [
+            "La rana se convirtió en príncipe"
+          ],
+          "traps": [
+            {
+              "match": "La rana se volvió en príncipe",
+              "note": "Convertirse en."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se puso rojo.",
+              "native": "Ficou vermelho."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Al principio se puso contento. Luego se quedó pensativo. Finalmente se volvió prudente: había leído la letra pequeña.",
+          "question": "O que causou a mudança?",
+          "answer": "A leitura das condições",
+          "wrong": [
+            {
+              "text": "Um prêmio maior",
+              "note": "Não se diz."
+            },
+            {
+              "text": "Uma doença",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se ha vuelto desconfiado.",
+              "native": "Ficou desconfiado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ele ficou viúvo muito jovem.",
+          "accepted": [
+            "{Él |}{se quedó|quedó} viudo muy joven"
+          ],
+          "traps": [
+            {
+              "match": "Se puso viudo muy joven",
+              "note": "Quedarse viudo."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se quedó mudo.",
+              "native": "Ficou mudo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 90 palavras, como alguém mudou ao longo dos anos.",
+          "minWords": 90,
+          "model": "Mi amigo Tomás era de los que se ponían rojos al pedir la cuenta. Con los años se fue haciendo un hombre seguro, aunque no sin tropiezos. Primero se quedó sin trabajo y se puso muy triste; después se hizo cocinero casi por casualidad, y con el primer restaurante se volvió exigente hasta lo insoportable. Llegó a ser un nombre conocido en la ciudad. Un día, sin embargo, se quedó mirando su propia carta, con platos que no entendía ni él, y se convirtió en otra persona. Hoy tiene un bar pequeño y se pone contento cuando alguien pide tortilla.",
+          "checklist": [
+            "Usei ponerse e volverse",
+            "Usei quedarse ou hacerse",
+            "Usei convertirse en ou llegar a ser",
+            "Há uma sequência clara no tempo"
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se puso rojo.",
+              "native": "Ficou vermelho."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Cuando lo vio, se volvió rojo como un tomate.",
+          "native": "Quando o viu, ficou vermelho como um tomate.",
+          "accepted": [
+            "Cuando lo vio, se puso rojo como un tomate"
+          ],
+          "traps": [
+            {
+              "match": "Cuando lo vio, se hizo rojo como un tomate",
+              "note": "Ponerse."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se ha vuelto desconfiado.",
+              "native": "Ficou desconfiado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sobre um vizinho.",
+          "lines": [
+            {
+              "who": "Vecina",
+              "text": "¿Qué le pasa a Ramiro?"
+            }
+          ],
+          "answer": "Se ha vuelto muy reservado desde la mudanza.",
+          "wrong": [
+            {
+              "text": "Se ha puesto en reservado de él.",
+              "note": "Se ha vuelto."
+            },
+            {
+              "text": "Ha hecho reservado mucho.",
+              "note": "Volverse para caráter."
+            }
+          ],
+          "followUp": {
+            "who": "Vecina",
+            "text": "Antes contaba hasta lo mío."
+          },
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se quedó mudo.",
+              "native": "Ficou mudo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Fábula",
+          "text": "El sapo no quiso convertirse en príncipe. Se había informado sobre las obligaciones, se puso muy serio y pidió seguir siendo sapo.",
+          "question": "Por que o sapo recusou?",
+          "answer": "Conheceu as obrigações do cargo",
+          "wrong": [
+            {
+              "text": "Já era príncipe",
+              "note": "Quer seguir sapo."
+            },
+            {
+              "text": "Não gostava da princesa",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se puso rojo.",
+              "native": "Ficou vermelho."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Nos quedamos de piedra al oírlo.",
+          "native": "Ficamos pasmos ao ouvir.",
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se ha vuelto desconfiado.",
+              "native": "Ficou desconfiado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Se ha hecho a sí mismo.",
+          "accepted": [
+            "{Ele |}se fez {sozinho|por si mesmo|por si só|por conta própria}"
+          ],
+          "traps": [
+            {
+              "match": "Se há feito a si mesmo ontem",
+              "note": "É “fez-se sozinho”."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se quedó mudo.",
+              "native": "Ficou mudo."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u1-l3",
+      "kind": "lesson",
+      "title": "Plantear una duda",
+      "goal": "Dominar colocações",
+      "icon": "tools",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Los novios ___ matrimonio en abril. (contraer)",
+          "native": "Os noivos se casaram em abril.",
+          "options": [
+            "contrajeron",
+            "contrayeron",
+            "contraerán ayer"
+          ],
+          "accepted": [
+            "contrajeron"
+          ],
+          "traps": [
+            {
+              "match": "contrayeron",
+              "note": "Irregular: contrajeron."
+            },
+            {
+              "match": "contraerán ayer",
+              "note": "É passado."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Entabló conversación.",
+              "native": "Puxou conversa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Que verbo combina com “una duda”?",
+          "answer": "plantear",
+          "wrong": [
+            {
+              "text": "asestar",
+              "note": "Asesta-se um golpe."
+            },
+            {
+              "text": "contraer",
+              "note": "Contrai-se matrimônio ou dívida."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Planteó una objeción.",
+              "native": "Levantou uma objeção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "asestar un golpe",
+              "b": "desferir um golpe"
+            },
+            {
+              "a": "entablar conversación",
+              "b": "puxar conversa"
+            },
+            {
+              "a": "conciliar el sueño",
+              "b": "pegar no sono"
+            },
+            {
+              "a": "saldar una deuda",
+              "b": "quitar uma dívida"
+            },
+            {
+              "a": "rendir cuentas",
+              "b": "prestar contas"
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Guardan silencio.",
+              "native": "Guardam silêncio."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Não consigo pegar no sono.",
+          "tokens": [
+            "No",
+            "consigo",
+            "conciliar",
+            "el",
+            "sueño",
+            "agarrar",
+            "coger"
+          ],
+          "accepted": [
+            "No consigo conciliar el sueño"
+          ],
+          "traps": [
+            {
+              "match": "No consigo agarrar el sueño",
+              "note": "Conciliar el sueño."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Entabló conversación.",
+              "native": "Puxou conversa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El orador tomó la palabra, guardó un minuto de silencio por la puntualidad y, acto seguido, faltó a ella otros cuarenta.",
+          "question": "O que o texto ironiza?",
+          "answer": "Um orador que se alonga",
+          "wrong": [
+            {
+              "text": "Um luto real",
+              "note": "É pela pontualidade."
+            },
+            {
+              "text": "Um público atrasado",
+              "note": "É o orador."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Planteó una objeción.",
+              "native": "Levantou uma objeção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eles quitaram a dívida ontem.",
+          "accepted": [
+            "{Ellos |}saldaron la deuda ayer",
+            "Ayer saldaron la deuda"
+          ],
+          "traps": [
+            {
+              "match": "Quitaron la deuda ayer",
+              "note": "Saldar."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Guardan silencio.",
+              "native": "Guardam silêncio."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Hay que sopesar los pros y los contras.",
+          "native": "É preciso pesar os prós e os contras.",
+          "accepted": [
+            "Hay que sopesar los pros y los contras."
+          ],
+          "traps": [
+            {
+              "match": "Hay que sopezar los pros y los contras",
+              "note": "Sopesar."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Entabló conversación.",
+              "native": "Puxou conversa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Quiero hacer una pregunta y levantar una duda.",
+          "native": "Quero fazer uma pergunta e levantar uma dúvida.",
+          "accepted": [
+            "Quiero hacer una pregunta y plantear una duda"
+          ],
+          "traps": [
+            {
+              "match": "Quiero hacer una pregunta y alzar una duda",
+              "note": "Plantear."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Planteó una objeción.",
+              "native": "Levantou uma objeção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa conferência.",
+          "lines": [
+            {
+              "who": "Moderadora",
+              "text": "¿Alguna cuestión?"
+            }
+          ],
+          "answer": "Sí, quisiera plantear una objeción.",
+          "wrong": [
+            {
+              "text": "Sí, quiero contraer una objeción.",
+              "note": "Plantear."
+            },
+            {
+              "text": "Sí, entablo una duda de.",
+              "note": "Plantear."
+            }
+          ],
+          "followUp": {
+            "who": "Moderadora",
+            "text": "Adelante."
+          },
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Guardan silencio.",
+              "native": "Guardam silêncio."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Memorias de un tímido",
+          "text": "Tardé tres paradas en entablar conversación con ella. Cuando por fin rompí el hielo, me informó de que se bajaba en la siguiente.",
+          "question": "Qual foi o resultado?",
+          "answer": "A conversa quase não teve tempo",
+          "wrong": [
+            {
+              "text": "Casaram-se",
+              "note": "Não se diz."
+            },
+            {
+              "text": "Ele desceu antes",
+              "note": "Ela é que desce."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Entabló conversación.",
+              "native": "Puxou conversa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Conviene hacer hincapié en este punto.",
+          "native": "Convém enfatizar este ponto.",
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Planteó una objeción.",
+              "native": "Levantou uma objeção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Nadie quiso dar el brazo a torcer.",
+          "accepted": [
+            "Ninguém {quis|queria} {dar o braço a torcer|ceder|recuar}"
+          ],
+          "traps": [
+            {
+              "match": "Ninguém quis dar o braço torcido de médico",
+              "note": "É “dar o braço a torcer”."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Guardan silencio.",
+              "native": "Guardam silêncio."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u1-l4",
+      "kind": "lesson",
+      "title": "Oír no es escuchar",
+      "goal": "Separar sinônimos",
+      "icon": "phone",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Habla más alto, que no te ___. (yo)",
+          "native": "Fale mais alto, que não estou ouvindo você.",
+          "options": [
+            "oigo",
+            "escucho a",
+            "oyo"
+          ],
+          "accepted": [
+            "oigo"
+          ],
+          "traps": [
+            {
+              "match": "escucho a",
+              "note": "Volume é captar: oír."
+            },
+            {
+              "match": "oyo",
+              "note": "Irregular: oigo."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Te oigo, pero no te escucho.",
+              "native": "Ouço você, mas não presto atenção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Pedir” e “preguntar” diferem porque:",
+          "answer": "pedir solicita algo; preguntar quer saber",
+          "wrong": [
+            {
+              "text": "são sinônimos",
+              "note": "Não em espanhol."
+            },
+            {
+              "text": "preguntar só se usa por escrito",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Mira sin ver.",
+              "native": "Olha sem ver."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "un rincón",
+              "b": "um canto interno"
+            },
+            {
+              "a": "una esquina",
+              "b": "uma esquina externa"
+            },
+            {
+              "a": "una orilla",
+              "b": "uma margem"
+            },
+            {
+              "a": "un borde",
+              "b": "uma borda"
+            },
+            {
+              "a": "un extremo",
+              "b": "uma ponta"
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Sabe cocinar y conoce Lima.",
+              "native": "Sabe cozinhar e conhece Lima."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Perguntei a hora e pedi um copo de água.",
+          "tokens": [
+            "Pregunté",
+            "la",
+            "hora",
+            "y",
+            "pedí",
+            "un",
+            "vaso",
+            "de",
+            "agua",
+            "preguntó",
+            "pido"
+          ],
+          "accepted": [
+            "Pregunté la hora y pedí un vaso de agua"
+          ],
+          "traps": [
+            {
+              "match": "Pedí la hora y pedí un vaso de agua",
+              "note": "Saber algo: preguntar."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Te oigo, pero no te escucho.",
+              "native": "Ouço você, mas não presto atenção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "No es que no sepa quién es. Lo sé perfectamente. Lo que no quiero es conocerlo.",
+          "question": "Qual é a posição?",
+          "answer": "Sabe quem é e evita contato",
+          "wrong": [
+            {
+              "text": "Não sabe quem é",
+              "note": "Lo sé."
+            },
+            {
+              "text": "Já é amigo dele",
+              "note": "Não quer conhecê-lo."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Mira sin ver.",
+              "native": "Olha sem ver."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Fiquei sentado num canto, na esquina da praça.",
+          "accepted": [
+            "{Me quedé sentado|Estuve sentado} en un rincón, en la esquina de la plaza"
+          ],
+          "traps": [
+            {
+              "match": "Me quedé sentado en una esquina en el rincón de la plaza",
+              "note": "Canto interno: rincón."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Sabe cocinar y conoce Lima.",
+              "native": "Sabe cozinhar e conhece Lima."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Oyó voces, pero no escuchó nada.",
+          "native": "Ouviu vozes, mas não prestou atenção em nada.",
+          "accepted": [
+            "Oyó voces, pero no escuchó nada."
+          ],
+          "traps": [
+            {
+              "match": "Oyó voces pero no escuchó naa",
+              "note": "Nada."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Te oigo, pero no te escucho.",
+              "native": "Ouço você, mas não presto atenção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Voy a pedir a Juan si viene.",
+          "native": "Vou perguntar ao Juan se ele vem.",
+          "accepted": [
+            "Voy a preguntar a Juan si viene",
+            "Voy a preguntarle a Juan si viene"
+          ],
+          "traps": [
+            {
+              "match": "Voy a preguntar de Juan si viene",
+              "note": "Preguntar a."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Mira sin ver.",
+              "native": "Olha sem ver."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa ligação ruim.",
+          "lines": [
+            {
+              "who": "Abuelo",
+              "text": "¿Me estás escuchando?"
+            }
+          ],
+          "answer": "Te escucho, pero no te oigo bien.",
+          "wrong": [
+            {
+              "text": "Te oigo pero no te oigo.",
+              "note": "Contrasta escuchar e oír."
+            },
+            {
+              "text": "Escucho tú no oyendo.",
+              "note": "Frase mal formada."
+            }
+          ],
+          "followUp": {
+            "who": "Abuelo",
+            "text": "Pues acércate al teléfono."
+          },
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Sabe cocinar y conoce Lima.",
+              "native": "Sabe cozinhar e conhece Lima."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Diario de una reunión",
+          "text": "Oí la primera frase, escuché la segunda y, a partir de la tercera, miré por la ventana sin ver nada en particular.",
+          "question": "Até quando houve atenção?",
+          "answer": "Até a segunda frase",
+          "wrong": [
+            {
+              "text": "A reunião toda",
+              "note": "Depois olhou pela janela."
+            },
+            {
+              "text": "Nunca",
+              "note": "Escutou a segunda."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Te oigo, pero no te escucho.",
+              "native": "Ouço você, mas não presto atenção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "No confundas callar con otorgar.",
+          "native": "Não confunda calar com consentir.",
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Mira sin ver.",
+              "native": "Olha sem ver."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Sé de sobra lo que digo.",
+          "accepted": [
+            "{Eu |}sei {muito bem|perfeitamente|de sobra|bem demais} o que {estou dizendo|digo|estou falando|falo}"
+          ],
+          "traps": [
+            {
+              "match": "Sei de sobra de comida o que digo",
+              "note": "De sobra é “muito bem”."
+            }
+          ],
+          "why": {
+            "rule": "Sinônimos não são iguais: oír é captar; escuchar, prestar atenção.",
+            "example": {
+              "target": "Sabe cocinar y conoce Lima.",
+              "native": "Sabe cozinhar e conhece Lima."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u1-l5",
+      "kind": "lesson",
+      "title": "Carecer de",
+      "goal": "Acertar a preposição",
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "El informe carece ___ fundamento.",
+          "native": "O relatório carece de fundamento.",
+          "options": [
+            "de",
+            "en",
+            "a"
+          ],
+          "accepted": [
+            "de"
+          ],
+          "traps": [
+            {
+              "match": "en",
+              "note": "Carecer de."
+            },
+            {
+              "match": "a",
+              "note": "Carecer de."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Carece de sentido.",
+              "native": "Carece de sentido."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Atenerse a las consecuencias” significa:",
+          "answer": "arcar com o que vier",
+          "wrong": [
+            {
+              "text": "evitar os efeitos",
+              "note": "É assumir."
+            },
+            {
+              "text": "prestar atenção apenas",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Incurrió en un error.",
+              "native": "Cometeu um erro."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "incurrir en",
+              "b": "cometer"
+            },
+            {
+              "a": "abogar por",
+              "b": "defender"
+            },
+            {
+              "a": "prescindir de",
+              "b": "dispensar"
+            },
+            {
+              "a": "consistir en",
+              "b": "consistir em"
+            },
+            {
+              "a": "aspirar a",
+              "b": "aspirar a"
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Aboga por el diálogo.",
+              "native": "Defende o diálogo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Não podemos dispensar os seus serviços.",
+          "tokens": [
+            "No",
+            "podemos",
+            "prescindir",
+            "de",
+            "sus",
+            "servicios",
+            "en",
+            "a"
+          ],
+          "accepted": [
+            "No podemos prescindir de sus servicios"
+          ],
+          "traps": [
+            {
+              "match": "No podemos prescindir sus servicios de",
+              "note": "Prescindir de."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Carece de sentido.",
+              "native": "Carece de sentido."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El candidato abogó por la austeridad, insistió en ella y, para celebrarlo, se atuvo a un menú de nueve platos.",
+          "question": "Onde está a contradição?",
+          "answer": "Defende austeridade e come muito",
+          "wrong": [
+            {
+              "text": "Recusou o jantar",
+              "note": "Comeu nove pratos."
+            },
+            {
+              "text": "Não falou de austeridade",
+              "note": "Falou."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Incurrió en un error.",
+              "native": "Cometeu um erro."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ele cometeu um erro grave. (incurrir)",
+          "accepted": [
+            "{Él |}incurrió en un {grave error|error grave}"
+          ],
+          "traps": [
+            {
+              "match": "Incurrió un error grave",
+              "note": "Incurrir en."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Aboga por el diálogo.",
+              "native": "Defende o diálogo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Me atengo a los hechos.",
+          "native": "Eu me atenho aos fatos.",
+          "accepted": [
+            "Me atengo a los hechos."
+          ],
+          "traps": [
+            {
+              "match": "Me atengo a los echos",
+              "note": "Hechos."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Carece de sentido.",
+              "native": "Carece de sentido."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Todo depende en cómo se mire.",
+          "native": "Tudo depende de como se olha.",
+          "accepted": [
+            "Todo depende de cómo se mire"
+          ],
+          "traps": [
+            {
+              "match": "Todo depende a cómo se mire",
+              "note": "Depender de."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Incurrió en un error.",
+              "native": "Cometeu um erro."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Num comitê.",
+          "lines": [
+            {
+              "who": "Vocal",
+              "text": "¿Seguimos sin presupuesto?"
+            }
+          ],
+          "answer": "Habrá que prescindir de algunos gastos.",
+          "wrong": [
+            {
+              "text": "Habrá prescindir en gasto.",
+              "note": "Que prescindir de."
+            },
+            {
+              "text": "Prescindimos a gasto de.",
+              "note": "Prescindir de."
+            }
+          ],
+          "followUp": {
+            "who": "Vocal",
+            "text": "Empecemos por las dietas."
+          },
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Aboga por el diálogo.",
+              "native": "Defende o diálogo."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Aviso",
+          "text": "La dirección no se responsabiliza de los objetos perdidos ni de los encontrados que sus dueños nieguen conocer.",
+          "question": "Do que a direção se exime?",
+          "answer": "Dos perdidos e dos renegados",
+          "wrong": [
+            {
+              "text": "Só dos perdidos",
+              "note": "Inclui outros."
+            },
+            {
+              "text": "De nada",
+              "note": "Exime-se."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Carece de sentido.",
+              "native": "Carece de sentido."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Aspiran a quedarse con todo.",
+          "native": "Aspiram a ficar com tudo.",
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Incurrió en un error.",
+              "native": "Cometeu um erro."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "No reparó en gastos.",
+          "accepted": [
+            "{Ele |Ela |}não {poupou|economizou|mediu|olhou} {gastos|despesas|esforços}"
+          ],
+          "traps": [
+            {
+              "match": "Não reparou nos gastos",
+              "note": "Reparar en gastos é “poupar”."
+            }
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Aboga por el diálogo.",
+              "native": "Defende o diálogo."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-c2-u1-l6",
+      "kind": "review",
+      "title": "Repaso",
+      "goal": "A palavra exata",
+      "icon": "bag",
+      "exercises": [
+        {
+          "id": "es-c2-u1-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Se me olvidó su nombre delante de él: fue muy ___.",
+          "native": "Esqueci o nome na frente dele: foi muito constrangedor.",
+          "options": [
+            "embarazoso",
+            "embarazado",
+            "constreñido"
+          ],
+          "accepted": [
+            "embarazoso"
+          ],
+          "traps": [
+            {
+              "match": "embarazado",
+              "note": "Isso é grávido."
+            },
+            {
+              "match": "constreñido",
+              "note": "Significa obrigado ou apertado."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: exquisito é requintado; embarazoso, constrangedor; apurado, em apuros; rato, momento.",
+            "example": {
+              "target": "La sopa está exquisita.",
+              "native": "A sopa está deliciosa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Una cena exquisita” é:",
+          "answer": "um jantar requintado",
+          "wrong": [
+            {
+              "text": "um jantar estranho",
+              "note": "Esquisito é raro em espanhol."
+            },
+            {
+              "text": "um jantar pequeno",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: exquisito é requintado; embarazoso, constrangedor; apurado, em apuros; rato, momento.",
+            "example": {
+              "target": "Fue una situación embarazosa.",
+              "native": "Foi uma situação constrangedora."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "exquisito",
+              "b": "requintado"
+            },
+            {
+              "a": "raro",
+              "b": "esquisito"
+            },
+            {
+              "a": "apurado",
+              "b": "em apuros"
+            },
+            {
+              "a": "polvo",
+              "b": "poeira"
+            },
+            {
+              "a": "oso",
+              "b": "urso"
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: exquisito é requintado; embarazoso, constrangedor; apurado, em apuros; rato, momento.",
+            "example": {
+              "target": "Se vio apurado.",
+              "native": "Viu-se em apuros."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Fiquei sem palavras.",
+          "tokens": [
+            "Me",
+            "quedé",
+            "sin",
+            "palabras",
+            "puse",
+            "volví"
+          ],
+          "accepted": [
+            "Me quedé sin palabras"
+          ],
+          "traps": [
+            {
+              "match": "Me puse sin palabras",
+              "note": "Quedarse sin."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se puso rojo.",
+              "native": "Ficou vermelho."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Espere un rato, me dijo. Me asusté hasta que entendí que no iba a soltar ningún roedor.",
+          "question": "O que se pediu?",
+          "answer": "Que esperasse um momento",
+          "wrong": [
+            {
+              "text": "Que esperasse um rato",
+              "note": "Rato é momento."
+            },
+            {
+              "text": "Que fosse embora",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: exquisito é requintado; embarazoso, constrangedor; apurado, em apuros; rato, momento.",
+            "example": {
+              "target": "La sopa está exquisita.",
+              "native": "A sopa está deliciosa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela se tornou muito exigente.",
+          "accepted": [
+            "{Ella |}se {ha vuelto|volvió} muy exigente"
+          ],
+          "traps": [
+            {
+              "match": "Se puso muy exigente para siempre",
+              "note": "Mudança de caráter: volverse."
+            }
+          ],
+          "why": {
+            "rule": "Verbos de mudança: ponerse (passageiro), volverse (de caráter), hacerse (esforço), quedarse (resultado).",
+            "example": {
+              "target": "Se ha vuelto desconfiado.",
+              "native": "Ficou desconfiado."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Hay mucho pelo en los muebles y hace falta quitar la poeira.",
+          "native": "Há muito pelo nos móveis e é preciso tirar o pó.",
+          "accepted": [
+            "Hay mucho pelo en los muebles y hace falta quitar el polvo"
+          ],
+          "traps": [
+            {
+              "match": "Hay mucho pelo en los muebles y hace falta quitar la polvo",
+              "note": "El polvo."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: exquisito é requintado; embarazoso, constrangedor; apurado, em apuros; rato, momento.",
+            "example": {
+              "target": "Fue una situación embarazosa.",
+              "native": "Foi uma situação constrangedora."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tarde o temprano habrá que rendir cuentas.",
+          "native": "Cedo ou tarde será preciso prestar contas.",
+          "accepted": [
+            "Tarde o temprano habrá que rendir cuentas."
+          ],
+          "traps": [
+            {
+              "match": "Tarde o temprano abrá que rendir cuentas",
+              "note": "Habrá."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Entabló conversación.",
+              "native": "Puxou conversa."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Antes de uma prova.",
+          "lines": [
+            {
+              "who": "Compañero",
+              "text": "¿Tienes nervios?"
+            }
+          ],
+          "answer": "Estoy muy seguro, aunque no sea seguro que apruebe.",
+          "wrong": [
+            {
+              "text": "Soy muy seguro que no está aprobar.",
+              "note": "Frase mal formada."
+            },
+            {
+              "text": "Estoy seguro pero no está seguro de aprobar yo.",
+              "note": "No es seguro que apruebe."
+            }
+          ],
+          "followUp": {
+            "who": "Compañero",
+            "text": "Qué filósofo."
+          },
+          "why": {
+            "rule": "Ser ou estar muda o adjetivo: ser listo é esperto; estar listo, pronto.",
+            "example": {
+              "target": "Es muy listo.",
+              "native": "É muito esperto."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Balance anual",
+          "text": "Saldamos la deuda, rendimos cuentas y conciliamos el sueño por primera vez desde enero. Luego llegó Hacienda.",
+          "question": "O que sugere a última frase?",
+          "answer": "Que a tranquilidade durou pouco",
+          "wrong": [
+            {
+              "text": "Que tudo terminou bem",
+              "note": "Chega a Receita."
+            },
+            {
+              "text": "Que a dívida foi perdoada",
+              "note": "Foi paga."
+            }
+          ],
+          "why": {
+            "rule": "Colocações fixas: plantear una duda, contraer matrimonio, asestar un golpe, entablar conversación.",
+            "example": {
+              "target": "Planteó una objeción.",
+              "native": "Levantou uma objeção."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e11",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 120 palavras, uma crítica precisa a uma proposta mal fundamentada.",
+          "minWords": 120,
+          "model": "La propuesta de cerrar el centro a los coches los fines de semana merece atención, pero, tal como está redactada, carece de fundamento suficiente. Sus autores abogan por una ciudad más habitable, objetivo al que difícilmente se puede uno oponer. Sin embargo, incurren en un error frecuente: confunden el deseo con el plan. No plantean cómo llegarán los vecinos mayores a sus casas ni aportan un solo dato sobre el comercio. Tampoco parecen haber reparado en que el transporte público deja de funcionar a medianoche. No propongo prescindir de la idea, sino aplazarla hasta que alguien se siente a sopesar sus consecuencias. Entablar un diálogo con los afectados sería, a mi juicio, un buen comienzo. De lo contrario, habrá que atenerse a las protestas, que no serán pocas.",
+          "checklist": [
+            "Usei verbos com preposição própria",
+            "Usei pelo menos duas colocações",
+            "Reconheci um ponto positivo",
+            "Fechei com uma alternativa"
+          ],
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Carece de sentido.",
+              "native": "Carece de sentido."
+            }
+          }
+        },
+        {
+          "id": "es-c2-u1-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Me remito a las pruebas.",
+          "native": "Eu me atenho às provas.",
+          "why": {
+            "rule": "O verbo pede preposição própria: carecer de, incurrir en, atenerse a, abogar por.",
+            "example": {
+              "target": "Incurrió en un error.",
+              "native": "Cometeu um erro."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

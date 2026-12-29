@@ -1,0 +1,853 @@
+{
+  "id": "en-a1-p1",
+  "lang": "en",
+  "level": "a1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "en-a1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crachá do evento",
+      "text": "Name: Omar Haddad. Job: driver. From: Egypt.",
+      "question": "Qual é a profissão de Omar?",
+      "answer": "Motorista",
+      "wrong": [
+        {
+          "text": "Cozinheiro",
+          "note": "Cozinheiro é cook."
+        },
+        {
+          "text": "Professor",
+          "note": "Professor é teacher."
+        }
+      ],
+      "why": {
+        "rule": "Job é “trabalho, profissão”. Driver é “motorista”.",
+        "example": {
+          "target": "Job: teacher.",
+          "native": "Profissão: professor."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete do hotel",
+      "text": "Good evening, Ms. Prado. Your room is number nine. Thank you!",
+      "question": "Qual é o número do quarto?",
+      "answer": "9",
+      "wrong": [
+        {
+          "text": "5",
+          "note": "Cinco é five. Compare: five e nine."
+        },
+        {
+          "text": "8",
+          "note": "Oito é eight."
+        }
+      ],
+      "why": {
+        "rule": "Room number é o número do quarto. Nine é 9.",
+        "example": {
+          "target": "Room number five, please.",
+          "native": "Quarto número cinco, por favor."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Legenda de foto",
+      "text": "Hi! I'm Nina, and this is Paul. He is not my brother. He is my friend, and he's a nurse.",
+      "question": "Quem é Paul?",
+      "answer": "Um amigo de Nina",
+      "wrong": [
+        {
+          "text": "O irmão de Nina",
+          "note": "O texto diz not my brother: ele não é irmão dela."
+        },
+        {
+          "text": "O médico de Nina",
+          "note": "Nurse é “enfermeiro”. Médico é doctor."
+        }
+      ],
+      "why": {
+        "rule": "Not nega a frase. Depois do not, procure a informação certa: he is my friend.",
+        "example": {
+          "target": "She is not my sister. She is my friend.",
+          "native": "Ela não é minha irmã. Ela é minha amiga."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Apresentação na aula",
+      "text": "My name is Igor. I'm from Brazil, but my father is from Germany, and my mother is from Spain.",
+      "question": "De onde é a mãe de Igor?",
+      "answer": "Da Espanha",
+      "wrong": [
+        {
+          "text": "Da Alemanha",
+          "note": "Da Alemanha é o pai: my father is from Germany."
+        },
+        {
+          "text": "Do Brasil",
+          "note": "Do Brasil é o próprio Igor."
+        }
+      ],
+      "why": {
+        "rule": "Father é “pai” e mother é “mãe”. Origem se diz com from: I'm from + lugar.",
+        "example": {
+          "target": "My mother is from Italy.",
+          "native": "Minha mãe é da Itália."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Fim do expediente. Um colega que você conhece há anos se despede.",
+      "lines": [
+        {
+          "who": "Mike",
+          "text": "Goodbye, Luís!"
+        }
+      ],
+      "answer": "Goodbye! See you tomorrow.",
+      "wrong": [
+        {
+          "text": "Hello! Nice to meet you.",
+          "note": "Nice to meet you é só para o primeiro encontro."
+        },
+        {
+          "text": "Good morning! Thank you.",
+          "note": "Good morning é para cumprimentar de manhã, não para se despedir."
+        }
+      ],
+      "why": {
+        "rule": "Goodbye e see you servem para se despedir. Tomorrow é “amanhã”.",
+        "example": {
+          "target": "Goodbye, Kate. See you tomorrow!",
+          "native": "Tchau, Kate. Até amanhã!"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você liga para uma clínica. Seu primeiro nome é Lia.",
+      "lines": [
+        {
+          "who": "Atendente",
+          "text": "How do you spell your first name?"
+        }
+      ],
+      "answer": "L, I, A.",
+      "wrong": [
+        {
+          "text": "I'm from Lia.",
+          "note": "From indica origem, e Lia é seu nome."
+        },
+        {
+          "text": "I'm fine, thank you.",
+          "note": "Isso responde how are you?"
+        }
+      ],
+      "why": {
+        "rule": "How do you spell…? pede para soletrar. Diga letra por letra.",
+        "example": {
+          "target": "How do you spell Ana? A, N, A.",
+          "native": "Como se soletra Ana? A, N, A."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "What's your last name?",
+      "accepted": [
+        "Qual {é |}{o |}{seu|teu} {sobrenome|último nome}"
+      ],
+      "traps": [
+        {
+          "match": "Qual {é |}{o |}seu {nome|primeiro nome}",
+          "note": "Last name é o sobrenome. O primeiro nome é first name."
+        }
+      ],
+      "why": {
+        "rule": "Last name é “sobrenome” e first name é “primeiro nome”.",
+        "example": {
+          "target": "My last name is Reis.",
+          "native": "Meu sobrenome é Reis."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My sister is a nurse.",
+      "accepted": [
+        "{A |}minha irmã é {uma |}enfermeira"
+      ],
+      "traps": [
+        {
+          "match": "{A |}minha irmã é {uma |}médica",
+          "note": "Médica é doctor. Nurse é “enfermeira”."
+        },
+        {
+          "match": "{O |}meu irmão é {um |}enfermeiro",
+          "note": "Irmão é brother. Sister é “irmã”."
+        }
+      ],
+      "why": {
+        "rule": "Sister é “irmã” e nurse é “enfermeira”.",
+        "example": {
+          "target": "My brother is a nurse.",
+          "native": "Meu irmão é enfermeiro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Good morning! I'm Henry, and I'm a driver.",
+      "question": "O que Henry faz?",
+      "answer": "É motorista",
+      "wrong": [
+        {
+          "text": "É cozinheiro",
+          "note": "Cozinheiro é cook."
+        },
+        {
+          "text": "É engenheiro",
+          "note": "Engenheiro é engineer, e o artigo seria an."
+        }
+      ],
+      "why": {
+        "rule": "Depois de I'm a vem a profissão. Driver é “motorista”.",
+        "example": {
+          "target": "I'm a driver in London.",
+          "native": "Eu sou motorista em Londres."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "She's from the United States, and he's from England.",
+      "question": "De onde ele é?",
+      "answer": "Da Inglaterra",
+      "wrong": [
+        {
+          "text": "Dos Estados Unidos",
+          "note": "Dos Estados Unidos é ela: she's."
+        },
+        {
+          "text": "Da Espanha",
+          "note": "Espanha é Spain, e ela não aparece na frase."
+        }
+      ],
+      "why": {
+        "rule": "Preste atenção em she (ela) e he (ele): cada um vem de um lugar.",
+        "example": {
+          "target": "He's from Spain, and she's from Chile.",
+          "native": "Ele é da Espanha, e ela é do Chile."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "My phone number is two, zero, eight, three.",
+      "question": "Qual é o número?",
+      "answer": "2083",
+      "wrong": [
+        {
+          "text": "2038",
+          "note": "A ordem do fim é eight, three: 8 e depois 3."
+        },
+        {
+          "text": "2053",
+          "note": "Você ouviu eight (8), não five (5)."
+        }
+      ],
+      "why": {
+        "rule": "Telefone se diz algarismo por algarismo. Eight é 8 e three é 3.",
+        "example": {
+          "target": "It's three, eight, two.",
+          "native": "É 3, 8, 2."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "She's not a teacher.",
+      "native": "Ela não é professora.",
+      "accepted": [
+        "{She is|She's} not a teacher"
+      ],
+      "traps": [
+        {
+          "match": "{He is|He's} not a teacher",
+          "note": "He é “ele”. O áudio diz she, “ela”."
+        },
+        {
+          "match": "{She is|She's} not teacher",
+          "note": "Faltou o a antes da profissão."
+        }
+      ],
+      "why": {
+        "rule": "She's not e she isn't querem dizer o mesmo. O a antes da profissão é obrigatório.",
+        "example": {
+          "target": "He's not a cook.",
+          "native": "Ele não é cozinheiro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Where is your friend from?",
+      "native": "De onde é seu amigo?",
+      "accepted": [
+        "Where is your friend from?"
+      ],
+      "traps": [
+        {
+          "match": "Were is your friend from",
+          "note": "Were é o passado de are. “Onde” é where."
+        },
+        {
+          "match": "Where is you friend from",
+          "note": "You é “você”. “Seu” é your."
+        }
+      ],
+      "why": {
+        "rule": "Where (onde) leva h. A pergunta de origem termina com from.",
+        "example": {
+          "target": "Where is your teacher from?",
+          "native": "De onde é sua professora?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Good evening. What's your name?",
+      "native": "Boa noite. Qual é o seu nome?",
+      "accepted": [
+        "Good evening. {What is|What's} your name?"
+      ],
+      "traps": [
+        {
+          "match": "Good evening. {What is|What's} you name",
+          "note": "You é “você”. “Seu” é your."
+        }
+      ],
+      "why": {
+        "rule": "Good evening é o “boa noite” de quem chega. What's é a forma curta de what is.",
+        "example": {
+          "target": "Good evening. My name is Eva.",
+          "native": "Boa noite. Meu nome é Eva."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "They ___ from Spain.",
+      "native": "Eles são da Espanha.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "accepted": [
+        "are"
+      ],
+      "traps": [
+        {
+          "match": "is",
+          "note": "Is acompanha he, she e it. They é “eles”."
+        },
+        {
+          "match": "am",
+          "note": "Am só acompanha I."
+        }
+      ],
+      "why": {
+        "rule": "Com we, you e they, o verbo é are.",
+        "example": {
+          "target": "They are my friends.",
+          "native": "Eles são meus amigos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "He is ___ artist.",
+      "native": "Ele é artista.",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "accepted": [
+        "an"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "Artist começa com som de vogal, então é an."
+        },
+        {
+          "match": "the",
+          "note": "The aponta para alguém específico. Para dizer a ocupação, use a ou an."
+        }
+      ],
+      "why": {
+        "rule": "Use a antes de som de consoante e an antes de som de vogal.",
+        "example": {
+          "target": "She is an actor.",
+          "native": "Ela é atriz."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "What ___ your phone number?",
+      "native": "Qual é o seu telefone?",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "accepted": [
+        "is"
+      ],
+      "traps": [
+        {
+          "match": "are",
+          "note": "Are é para plural ou you. Phone number é uma coisa só."
+        },
+        {
+          "match": "am",
+          "note": "Am só acompanha I."
+        }
+      ],
+      "why": {
+        "rule": "Number é singular, então o verbo é is: what is, ou what's.",
+        "example": {
+          "target": "What is your address?",
+          "native": "Qual é o seu endereço?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ are you from?",
+      "native": "De onde você é?",
+      "options": [
+        "What",
+        "Where",
+        "How"
+      ],
+      "accepted": [
+        "Where"
+      ],
+      "traps": [
+        {
+          "match": "What",
+          "note": "What é “o que, qual”. Lugar se pergunta com where."
+        },
+        {
+          "match": "How",
+          "note": "How é “como”. Lugar se pergunta com where."
+        }
+      ],
+      "why": {
+        "rule": "Where é “onde”. Com from no fim, vira “de onde”.",
+        "example": {
+          "target": "Where are they from?",
+          "native": "De onde eles são?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como perguntar “Ela é sua irmã?”",
+      "answer": "Is she your sister?",
+      "wrong": [
+        {
+          "text": "Is she is your sister?",
+          "note": "O verbo aparece uma vez só, no começo."
+        },
+        {
+          "text": "Are she your sister?",
+          "note": "Com she o verbo é is."
+        }
+      ],
+      "why": {
+        "rule": "Na pergunta, o verbo be vem antes da pessoa, uma vez só.",
+        "example": {
+          "target": "Is he your brother?",
+          "native": "Ele é seu irmão?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a forma curta de “they are”?",
+      "answer": "they're",
+      "wrong": [
+        {
+          "text": "their",
+          "note": "Their é “deles, delas”. O som é parecido, mas o sentido é outro."
+        },
+        {
+          "text": "there",
+          "note": "There é “lá, ali”. O som é parecido, mas o sentido é outro."
+        }
+      ],
+      "why": {
+        "rule": "Na forma curta, o apóstrofo fica no lugar da letra que saiu: they are vira they're.",
+        "example": {
+          "target": "They're from Brazil.",
+          "native": "Eles são do Brasil."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eu não sou médico”?",
+      "answer": "I'm not a doctor.",
+      "wrong": [
+        {
+          "text": "I no am a doctor.",
+          "note": "A negação é not, e ela vem depois do verbo."
+        },
+        {
+          "text": "I not am a doctor.",
+          "note": "A palavra é not mesmo, mas ela vem depois de am."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, ponha not depois do verbo be: I am not, ou I'm not.",
+        "example": {
+          "target": "I'm not a student.",
+          "native": "Eu não sou estudante."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "She are German.",
+      "native": "Ela é alemã.",
+      "accepted": [
+        "{She is|She's} German"
+      ],
+      "traps": [
+        {
+          "match": "She am German",
+          "note": "Am só acompanha I. Com she use is."
+        }
+      ],
+      "why": {
+        "rule": "Com he, she e it, o verbo é is.",
+        "example": {
+          "target": "He is English.",
+          "native": "Ele é inglês."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I'm engineer.",
+      "native": "Eu sou engenheiro.",
+      "accepted": [
+        "{I am|I'm} an engineer"
+      ],
+      "traps": [
+        {
+          "match": "{I am|I'm} a engineer",
+          "note": "O artigo é necessário, mas antes de som de vogal ele é an."
+        }
+      ],
+      "why": {
+        "rule": "Profissão no singular leva a ou an em inglês. Use a antes de som de consoante e an antes de som de vogal.",
+        "example": {
+          "target": "I'm an architect.",
+          "native": "Eu sou arquiteto."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Are he from Mexico?",
+      "native": "Ele é do México?",
+      "accepted": [
+        "Is he from Mexico?"
+      ],
+      "traps": [
+        {
+          "match": "He is from Mexico",
+          "note": "Essa é a afirmação. Na pergunta, is vem primeiro."
+        }
+      ],
+      "why": {
+        "rule": "Com he, a pergunta começa com is.",
+        "example": {
+          "target": "Is she from Peru?",
+          "native": "Ela é do Peru?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles são meus amigos.",
+      "tokens": [
+        "They",
+        "are",
+        "my",
+        "friends",
+        "is",
+        "me"
+      ],
+      "accepted": [
+        "They are my friends."
+      ],
+      "traps": [
+        {
+          "match": "They is my friends",
+          "note": "Com they o verbo é are."
+        },
+        {
+          "match": "They are me friends",
+          "note": "Me é “me, mim”. “Meus” é my."
+        }
+      ],
+      "why": {
+        "rule": "They (eles, elas) pede are. “Meus” é my, igual no singular e no plural.",
+        "example": {
+          "target": "They are my sisters.",
+          "native": "Elas são minhas irmãs."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "De onde é a sua professora?",
+      "tokens": [
+        "Where",
+        "is",
+        "your",
+        "teacher",
+        "from",
+        "of",
+        "are"
+      ],
+      "accepted": [
+        "Where is your teacher from?"
+      ],
+      "traps": [
+        {
+          "match": "Where are your teacher from",
+          "note": "Teacher é uma pessoa só: is."
+        },
+        {
+          "match": "Where is your teacher of",
+          "note": "Origem se diz com from, não com of."
+        }
+      ],
+      "why": {
+        "rule": "Where + be + pessoa + from? A pessoa pode ser um nome ou uma expressão, como your teacher.",
+        "example": {
+          "target": "Where is your friend from?",
+          "native": "De onde é seu amigo?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "O nome do meu irmão é Caio.",
+      "tokens": [
+        "My",
+        "brother's",
+        "name",
+        "is",
+        "Caio",
+        "brother",
+        "are"
+      ],
+      "accepted": [
+        "My brother's name is Caio."
+      ],
+      "traps": [
+        {
+          "match": "My brother name is Caio",
+          "note": "Faltou o 's, que indica posse: my brother's name."
+        }
+      ],
+      "why": {
+        "rule": "Posse se forma com 's depois da pessoa: my brother's name é “o nome do meu irmão”.",
+        "example": {
+          "target": "My sister's name is Lara.",
+          "native": "O nome da minha irmã é Lara."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Boa tarde! Eu sou enfermeiro.",
+      "accepted": [
+        "Good afternoon. {I am|I'm} a nurse"
+      ],
+      "traps": [
+        {
+          "match": "Good afternoon. {I am|I'm} nurse",
+          "note": "Faltou o a antes da profissão: a nurse."
+        },
+        {
+          "match": "Good evening. {I am|I'm} a nurse",
+          "note": "Good evening é “boa noite”. Boa tarde é good afternoon."
+        }
+      ],
+      "why": {
+        "rule": "Boa tarde é good afternoon. Profissão no singular leva a ou an em inglês.",
+        "example": {
+          "target": "Good afternoon. I'm a driver.",
+          "native": "Boa tarde. Eu sou motorista."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela não é brasileira.",
+      "accepted": [
+        "{She is|She's} not {Brazilian|a Brazilian|from Brazil}"
+      ],
+      "traps": [
+        {
+          "match": "She no is Brazilian",
+          "note": "A negação é not e vem depois do verbo: she is not."
+        },
+        {
+          "match": "{She is|She's} no Brazilian",
+          "note": "Para negar aqui use not, não no."
+        }
+      ],
+      "why": {
+        "rule": "Para negar, use not depois do verbo: she is not ou she isn't.",
+        "example": {
+          "target": "He is not American.",
+          "native": "Ele não é americano."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que você faz? (para perguntar a profissão)",
+      "accepted": [
+        "What do you do{| for a living| for work}",
+        "{What is|What's} your {job|profession|occupation}"
+      ],
+      "traps": [
+        {
+          "match": "What you do",
+          "note": "Faltou o primeiro do, que forma a pergunta: what do you do?"
+        },
+        {
+          "match": "What are you do",
+          "note": "A pergunta usa do, não are: what do you do?"
+        }
+      ],
+      "why": {
+        "rule": "What do you do? é a pergunta natural sobre profissão. O primeiro do ajuda a perguntar, e o segundo é “fazer”.",
+        "example": {
+          "target": "What do you do? I'm a cook.",
+          "native": "O que você faz? Eu sou cozinheiro."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Good morning. My name is Julia.",
+      "native": "Bom dia. Meu nome é Julia.",
+      "why": {
+        "rule": "Em morning, o r é suave e o g final quase some.",
+        "example": {
+          "target": "Good morning, everyone.",
+          "native": "Bom dia, pessoal."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "He's from Brazil, and he's a teacher.",
+      "native": "Ele é do Brasil e é professor.",
+      "why": {
+        "rule": "Teacher tem i longo e termina em som fraco: “TÍ-tcher”.",
+        "example": {
+          "target": "She's a teacher.",
+          "native": "Ela é professora."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "id": "it-a1-p1",
+  "lang": "it",
+  "level": "a1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "it-a1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crachás",
+      "text": "Ingrid Holm, svedese, medico. Paco Ruiz, spagnolo, cuoco. Lea Martin, francese, studentessa.",
+      "question": "O que Paco faz?",
+      "answer": "É cozinheiro",
+      "wrong": [
+        {
+          "text": "É médico",
+          "note": "Médica é Ingrid."
+        },
+        {
+          "text": "É estudante",
+          "note": "Estudante é Lea."
+        }
+      ],
+      "why": {
+        "rule": "Palavras em -o viram -a no feminino: italiano, italiana. As em -e não mudam: francese, inglese. No plural, -o vira -i, -a vira -e.",
+        "example": {
+          "target": "Paul è inglese.",
+          "native": "Paul é inglês."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete na porta",
+      "text": "Ciao Teo! Non sono a casa. Sono da mia nonna. La chiave è sotto il vaso. Lia",
+      "question": "Onde está Lia?",
+      "answer": "Na casa da avó",
+      "wrong": [
+        {
+          "text": "Em casa",
+          "note": "Non sono a casa: ela não está em casa."
+        },
+        {
+          "text": "Na casa de Teo",
+          "note": "Teo é quem recebe o bilhete."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Sono Paola.",
+          "native": "Eu sou a Paola."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Mia madre è di Genova, mio padre è di Siena e io sono di Firenze. Mi chiamo Nadia.",
+      "question": "De onde é Nadia?",
+      "answer": "De Florença",
+      "wrong": [
+        {
+          "text": "De Gênova",
+          "note": "De Gênova é a mãe."
+        },
+        {
+          "text": "De Siena",
+          "note": "De Siena é o pai."
+        }
+      ],
+      "why": {
+        "rule": "Para a cidade, use essere di: sono di Roma. Para o país, o mais natural é a nacionalidade: sono brasiliano.",
+        "example": {
+          "target": "Di dove sei?",
+          "native": "De onde você é?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Camera dieci. Signora Galli. Tre valigie e un cane.",
+      "question": "Quantas malas há?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Dez",
+          "note": "Dez é o quarto: camera dieci."
+        },
+        {
+          "text": "Uma",
+          "note": "Um é o cachorro: un cane."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Cinque soa “tchínkue”, e dieci, “diétchi”.",
+        "example": {
+          "target": "Sono le dieci.",
+          "native": "São dez horas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você sai de uma loja em Roma.",
+      "lines": [
+        {
+          "who": "Commessa",
+          "text": "Grazie e arrivederci."
+        }
+      ],
+      "answer": "Arrivederci, buona giornata.",
+      "wrong": [
+        {
+          "text": "Piacere, buona giornata.",
+          "note": "Piacere é para quem você acabou de conhecer."
+        },
+        {
+          "text": "Buongiorno, benvenuta.",
+          "note": "Benvenuta é “bem-vinda”. Você está saindo."
+        }
+      ],
+      "why": {
+        "rule": "Ciao é informal e serve para “oi” e “tchau”. Buongiorno e buonasera são educados. Buonanotte é só para ir dormir.",
+        "example": {
+          "target": "Buonanotte, mamma.",
+          "native": "Boa noite, mamãe."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma senhora no parque pergunta seu nome.",
+      "lines": [
+        {
+          "who": "Signora",
+          "text": "Lei come si chiama?"
+        }
+      ],
+      "answer": "Mi chiamo Vera, e Lei?",
+      "wrong": [
+        {
+          "text": "Si chiama Vera, e Lei?",
+          "note": "Si chiama é “ela se chama”."
+        },
+        {
+          "text": "Mi chiamo Vera, e tu?",
+          "note": "Ela usou Lei. Responda também com Lei."
+        }
+      ],
+      "why": {
+        "rule": "Mi chiamo é “eu me chamo”. Em italiano, ch tem som de “k”: chiamo soa “quiamo”.",
+        "example": {
+          "target": "Come ti chiami?",
+          "native": "Como você se chama?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mio marito è inglese.",
+      "accepted": [
+        "{O |}meu marido é inglês"
+      ],
+      "traps": [
+        {
+          "match": "{A |}minha {esposa|mulher} é inglesa",
+          "note": "Marito é “marido”. Esposa é moglie."
+        }
+      ],
+      "why": {
+        "rule": "Palavras em -o viram -a no feminino: italiano, italiana. As em -e não mudam: francese, inglese. No plural, -o vira -i, -a vira -e.",
+        "example": {
+          "target": "Siamo brasiliani.",
+          "native": "Nós somos brasileiros."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Grazie mille e buonanotte.",
+      "accepted": [
+        "{Muito obrigado|Muito obrigada|Mil obrigados} e boa noite"
+      ],
+      "traps": [
+        {
+          "match": "{Muito obrigado|Muito obrigada} e bom dia",
+          "note": "Notte é “noite”. Bom dia é buongiorno."
+        }
+      ],
+      "why": {
+        "rule": "Ciao é informal e serve para “oi” e “tchau”. Buongiorno e buonasera são educados. Buonanotte é só para ir dormir.",
+        "example": {
+          "target": "Buonasera a tutti.",
+          "native": "Boa noite a todos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mio fratello fa il cameriere e io sono studentessa.",
+      "question": "O que o irmão faz?",
+      "answer": "É garçom",
+      "wrong": [
+        {
+          "text": "É estudante",
+          "note": "Estudante é quem fala: sono studentessa."
+        },
+        {
+          "text": "É cozinheiro",
+          "note": "Cozinheiro seria cuoco."
+        }
+      ],
+      "why": {
+        "rule": "Há dois jeitos de dizer a profissão: sono cuoco, sem artigo, ou faccio il cuoco, com artigo.",
+        "example": {
+          "target": "Sono insegnante.",
+          "native": "Eu sou professora."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il numero è sette, uno, quattro, nove.",
+      "question": "Qual é o número?",
+      "answer": "7149",
+      "wrong": [
+        {
+          "text": "6149",
+          "note": "Seis é sei. O áudio diz sette."
+        },
+        {
+          "text": "7194",
+          "note": "A ordem do fim é quattro, nove: 4 e 9."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Cinque soa “tchínkue”, e dieci, “diétchi”.",
+        "example": {
+          "target": "Camera otto, prego.",
+          "native": "Quarto oito, por favor."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Sono svizzera, ma mia madre è brasiliana.",
+      "question": "De onde é a pessoa?",
+      "answer": "Da Suíça",
+      "wrong": [
+        {
+          "text": "Do Brasil",
+          "note": "Do Brasil é a mãe."
+        },
+        {
+          "text": "Da Suécia",
+          "note": "Sueca é svedese. Svizzera é “suíça”."
+        }
+      ],
+      "why": {
+        "rule": "Palavras em -o viram -a no feminino: italiano, italiana. As em -e não mudam: francese, inglese. No plural, -o vira -i, -a vira -e.",
+        "example": {
+          "target": "Sofie è francese.",
+          "native": "Sofie é francesa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Noi siamo di Torino.",
+      "native": "Nós somos de Turim.",
+      "accepted": [
+        "Noi siamo di Torino."
+      ],
+      "traps": [
+        {
+          "match": "Noi sono di Torino",
+          "note": "Com noi, siamo."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Siamo fratelli.",
+          "native": "Nós somos irmãos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Piacere, signor Bianchi.",
+      "native": "Prazer, senhor Bianchi.",
+      "accepted": [
+        "Piacere, signor Bianchi."
+      ],
+      "traps": [
+        {
+          "match": "Piacere, signor Bianci",
+          "note": "O som de “k” antes de i se escreve ch: Bianchi."
+        }
+      ],
+      "why": {
+        "rule": "Piacere é “prazer” e serve para homem e mulher. A resposta comum é piacere mio.",
+        "example": {
+          "target": "Piacere, sono Aldo.",
+          "native": "Prazer, sou o Aldo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mia figlia si chiama Giada.",
+      "native": "Minha filha se chama Giada.",
+      "accepted": [
+        "Mia figlia si chiama Giada."
+      ],
+      "traps": [
+        {
+          "match": "Mia figlia si chiamo Giada",
+          "note": "Chiamo é “eu chamo”. Com ela, chiama."
+        }
+      ],
+      "why": {
+        "rule": "Mi chiamo é “eu me chamo”. Em italiano, ch tem som de “k”: chiamo soa “quiamo”.",
+        "example": {
+          "target": "Si chiama Elisa.",
+          "native": "Ela se chama Elisa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Voi ___ molto gentili.",
+      "native": "Vocês são muito gentis.",
+      "options": [
+        "siete",
+        "siamo",
+        "sono"
+      ],
+      "accepted": [
+        "siete"
+      ],
+      "traps": [
+        {
+          "match": "siamo",
+          "note": "Siamo é com noi."
+        },
+        {
+          "match": "sono",
+          "note": "Sono é com io ou loro."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Lei è mia sorella.",
+          "native": "Ela é minha irmã."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Signor Riva, Lei ___ medico?",
+      "native": "Senhor Riva, o senhor é médico?",
+      "options": [
+        "è",
+        "sei",
+        "e"
+      ],
+      "accepted": [
+        "è"
+      ],
+      "traps": [
+        {
+          "match": "sei",
+          "note": "Sei é com tu, informal."
+        },
+        {
+          "match": "e",
+          "note": "Sem acento, e é só a palavra “e”."
+        }
+      ],
+      "why": {
+        "rule": "Tu é informal e pede sei. Lei, formal, serve para “o senhor” e “a senhora” e pede è, igual a “ela”.",
+        "example": {
+          "target": "Lei è il dottor Neri?",
+          "native": "O senhor é o doutor Neri?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le mie sorelle sono ___.",
+      "native": "Minhas irmãs são brasileiras.",
+      "options": [
+        "brasiliane",
+        "brasiliani",
+        "brasiliana"
+      ],
+      "accepted": [
+        "brasiliane"
+      ],
+      "traps": [
+        {
+          "match": "brasiliani",
+          "note": "Brasiliani é masculino plural."
+        },
+        {
+          "match": "brasiliana",
+          "note": "Brasiliana é uma só."
+        }
+      ],
+      "why": {
+        "rule": "Palavras em -o viram -a no feminino: italiano, italiana. As em -e não mudam: francese, inglese. No plural, -o vira -i, -a vira -e.",
+        "example": {
+          "target": "Anna è italiana.",
+          "native": "Anna é italiana."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Io ___ in una scuola.",
+      "native": "Eu trabalho em uma escola.",
+      "options": [
+        "lavoro",
+        "lavora",
+        "faccio"
+      ],
+      "accepted": [
+        "lavoro"
+      ],
+      "traps": [
+        {
+          "match": "lavora",
+          "note": "Lavora é “ele, ela trabalha”."
+        },
+        {
+          "match": "faccio",
+          "note": "Faccio precisa da profissão: faccio il cuoco."
+        }
+      ],
+      "why": {
+        "rule": "Há dois jeitos de dizer a profissão: sono cuoco, sem artigo, ou faccio il cuoco, com artigo.",
+        "example": {
+          "target": "Faccio il cameriere.",
+          "native": "Eu sou garçom."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Eu sou de Nápoles”?",
+      "answer": "Sono di Napoli.",
+      "wrong": [
+        {
+          "text": "Sono da Napoli.",
+          "note": "Com essere, cidade usa di."
+        },
+        {
+          "text": "Sono in Napoli.",
+          "note": "In e a dizem onde você está, não a origem."
+        }
+      ],
+      "why": {
+        "rule": "Para a cidade, use essere di: sono di Roma. Para o país, o mais natural é a nacionalidade: sono brasiliano.",
+        "example": {
+          "target": "Marta è di Milano.",
+          "native": "Marta é de Milão."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O que é “soprannome”?",
+      "answer": "Apelido",
+      "wrong": [
+        {
+          "text": "Sobrenome",
+          "note": "É um falso amigo. Sobrenome é cognome."
+        },
+        {
+          "text": "Nome do meio",
+          "note": "Seria secondo nome."
+        }
+      ],
+      "why": {
+        "rule": "Nome é o primeiro nome, e cognome é “sobrenome”. O gn soa como “nh”: “conhome”.",
+        "example": {
+          "target": "Come si scrive?",
+          "native": "Como se escreve?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Você se despede do chefe no fim do dia. O que diz?",
+      "answer": "Arrivederci, a domani.",
+      "wrong": [
+        {
+          "text": "Buonanotte, a domani.",
+          "note": "Buonanotte é só para quem vai dormir."
+        },
+        {
+          "text": "Piacere, a domani.",
+          "note": "Piacere é “prazer”."
+        }
+      ],
+      "why": {
+        "rule": "Ciao é informal e serve para “oi” e “tchau”. Buongiorno e buonasera são educados. Buonanotte é só para ir dormir.",
+        "example": {
+          "target": "Buongiorno, signora Conti.",
+          "native": "Bom dia, senhora Conti."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu è in ritardo.",
+      "native": "Você está atrasado.",
+      "accepted": [
+        "{Tu sei|Sei} in ritardo",
+        "Lei è in ritardo"
+      ],
+      "traps": [
+        {
+          "match": "Tu sono in ritardo",
+          "note": "Sono é com io ou loro. Com tu, sei."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Sei pronto?",
+          "native": "Você está pronto?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mio zio fa medico.",
+      "native": "Meu tio é médico.",
+      "accepted": [
+        "Mio zio fa il medico",
+        "Mio zio è {un |}medico"
+      ],
+      "traps": [
+        {
+          "match": "Mio zio faccio il medico",
+          "note": "Faccio é “eu faço”. Com ele, fa."
+        }
+      ],
+      "why": {
+        "rule": "Há dois jeitos de dizer a profissão: sono cuoco, sem artigo, ou faccio il cuoco, com artigo.",
+        "example": {
+          "target": "Mio padre è medico.",
+          "native": "Meu pai é médico."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Come si chiami?",
+      "native": "Como você se chama?",
+      "accepted": [
+        "Come ti chiami?",
+        "Come si chiama?"
+      ],
+      "traps": [
+        {
+          "match": "Come mi chiami",
+          "note": "Mi chiami é “você me chama”."
+        }
+      ],
+      "why": {
+        "rule": "Mi chiamo é “eu me chamo”. Em italiano, ch tem som de “k”: chiamo soa “quiamo”.",
+        "example": {
+          "target": "Mi chiamo Franco.",
+          "native": "Eu me chamo Franco."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "De onde são seus amigos?",
+      "tokens": [
+        "Di",
+        "dove",
+        "sono",
+        "i",
+        "tuoi",
+        "amici",
+        "è",
+        "tuo",
+        "De"
+      ],
+      "accepted": [
+        "Di dove sono i tuoi amici?"
+      ],
+      "traps": [
+        {
+          "match": "Di dove è i tuoi amici",
+          "note": "Amici é plural: sono."
+        }
+      ],
+      "why": {
+        "rule": "Para a cidade, use essere di: sono di Roma. Para o país, o mais natural é a nacionalidade: sono brasiliano.",
+        "example": {
+          "target": "Di dov'è Lei?",
+          "native": "De onde a senhora é?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela é a professora de italiano.",
+      "tokens": [
+        "Lei",
+        "è",
+        "l'insegnante",
+        "di",
+        "italiano",
+        "sei",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "Lei è l'insegnante di italiano."
+      ],
+      "traps": [
+        {
+          "match": "Lei sei l'insegnante di italiano",
+          "note": "Com ela, use è."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Sono Paola.",
+          "native": "Eu sou a Paola."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu tenho duas irmãs.",
+      "tokens": [
+        "Ho",
+        "due",
+        "sorelle",
+        "sono",
+        "duas",
+        "sorella"
+      ],
+      "accepted": [
+        "Ho due sorelle."
+      ],
+      "traps": [
+        {
+          "match": "Ho due sorella",
+          "note": "Duas irmãs: sorelle, no plural."
+        }
+      ],
+      "why": {
+        "rule": "De 0 a 10: zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Cinque soa “tchínkue”, e dieci, “diétchi”.",
+        "example": {
+          "target": "Ho due valigie.",
+          "native": "Eu tenho duas malas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles são meus pais.",
+      "accepted": [
+        "{Loro sono|Sono} i miei genitori"
+      ],
+      "traps": [
+        {
+          "match": "{Loro sono|Sono} i miei parenti",
+          "note": "Parenti é “parentes”. Pais é genitori."
+        }
+      ],
+      "why": {
+        "rule": "Essere (ser e estar): io sono, tu sei, lui ou lei è, noi siamo, voi siete, loro sono. O pronome costuma sumir.",
+        "example": {
+          "target": "Siamo fratelli.",
+          "native": "Nós somos irmãos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Minha amiga é espanhola.",
+      "accepted": [
+        "La mia amica è spagnola"
+      ],
+      "traps": [
+        {
+          "match": "La mia amica è spagnolo",
+          "note": "Amica é feminino: spagnola."
+        },
+        {
+          "match": "Mia amica è spagnola",
+          "note": "Só parentes no singular dispensam o artigo: la mia amica."
+        }
+      ],
+      "why": {
+        "rule": "Palavras em -o viram -a no feminino: italiano, italiana. As em -e não mudam: francese, inglese. No plural, -o vira -i, -a vira -e.",
+        "example": {
+          "target": "Paul è inglese.",
+          "native": "Paul é inglês."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Bom dia, senhora. Prazer.",
+      "accepted": [
+        "Buongiorno{,|} signora{,|} {Piacere|Molto piacere}"
+      ],
+      "traps": [
+        {
+          "match": "Bongiorno, signora. Piacere",
+          "note": "Se escreve com u: buongiorno."
+        }
+      ],
+      "why": {
+        "rule": "Ciao é informal e serve para “oi” e “tchau”. Buongiorno e buonasera são educados. Buonanotte é só para ir dormir.",
+        "example": {
+          "target": "Ciao, Luca!",
+          "native": "Oi, Luca!"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Buongiorno, signora. Come si chiama?",
+      "native": "Bom dia, senhora. Como a senhora se chama?",
+      "why": {
+        "rule": "Ciao é informal e serve para “oi” e “tchau”. Buongiorno e buonasera são educados. Buonanotte é só para ir dormir.",
+        "example": {
+          "target": "Buonanotte, mamma.",
+          "native": "Boa noite, mamãe."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sono brasiliana e lavoro in un ristorante.",
+      "native": "Eu sou brasileira e trabalho em um restaurante.",
+      "why": {
+        "rule": "Há dois jeitos de dizer a profissão: sono cuoco, sem artigo, ou faccio il cuoco, com artigo.",
+        "example": {
+          "target": "Che lavoro fai?",
+          "native": "O que você faz?"
+        }
+      }
+    }
+  ]
+}

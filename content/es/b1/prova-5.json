@@ -1,0 +1,827 @@
+{
+  "id": "es-b1-p5",
+  "lang": "es",
+  "level": "b1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "es-b1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "¿Te gustaría ganar dinero desde el sofá? A nosotros también. Si sabes cómo, llámanos.",
+      "question": "O que o anúncio oferece de fato?",
+      "answer": "Nada: eles também querem saber como",
+      "wrong": [
+        {
+          "text": "Um emprego remoto",
+          "note": "Não oferecem."
+        },
+        {
+          "text": "Um sofá",
+          "note": "Não se vende."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Yo viviría allí.",
+          "native": "Eu moraria ali."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Haría la compra, pondría la mesa y sacaría al perro, pero tengo que terminar este capítulo.",
+      "question": "O que a pessoa vai fazer agora?",
+      "answer": "Continuar lendo",
+      "wrong": [
+        {
+          "text": "Ir ao mercado",
+          "note": "Haría indica que não vai."
+        },
+        {
+          "text": "Passear com o cachorro",
+          "note": "Fica na hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "¿Qué harías?",
+          "native": "O que você faria?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Misterio",
+      "text": "La nevera estaba abierta y faltaba la tarta. El perro dormía con nata en la nariz. Sería casualidad.",
+      "question": "A última frase é:",
+      "answer": "irônica",
+      "wrong": [
+        {
+          "text": "uma conclusão séria",
+          "note": "A nata denuncia."
+        },
+        {
+          "text": "uma pergunta",
+          "note": "Não é."
+        }
+      ],
+      "why": {
+        "rule": "O condicional também supõe algo sobre o passado: serían las dos = deviam ser duas.",
+        "example": {
+          "target": "Estaría cansado.",
+          "native": "Devia estar cansado."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "Me dijiste que estarías en la puerta. Hay tres puertas y en ninguna estás.",
+      "question": "Qual é a queixa?",
+      "answer": "A pessoa não está onde disse",
+      "wrong": [
+        {
+          "text": "O lugar está fechado",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Chegou cedo demais",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Depois de dijo que, o futuro vira condicional.",
+        "example": {
+          "target": "Pensé que no llegarías.",
+          "native": "Pensei que você não chegaria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o trabalho dos sonhos.",
+      "lines": [
+        {
+          "who": "Primo",
+          "text": "¿Qué trabajo te gustaría tener?"
+        }
+      ],
+      "answer": "Uno en el que no hubiera que madrugar.",
+      "wrong": [
+        {
+          "text": "Uno que me gustaría de no madrugar.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Gustaría uno trabajo.",
+          "note": "Um: un trabajo."
+        }
+      ],
+      "followUp": {
+        "who": "Primo",
+        "text": "Avísame si lo encuentras."
+      },
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Me gustaría viajar.",
+          "native": "Eu gostaria de viajar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ligando para um consultório.",
+      "lines": [
+        {
+          "who": "Recepción",
+          "text": "Consulta del doctor Peña."
+        }
+      ],
+      "answer": "Buenos días, querría pedir cita.",
+      "wrong": [
+        {
+          "text": "Buenos días, querría pedir citación policial.",
+          "note": "Cita é hora marcada."
+        },
+        {
+          "text": "Buenos días, gustaría yo cita.",
+          "note": "Querría ou me gustaría."
+        }
+      ],
+      "followUp": {
+        "who": "Recepción",
+        "text": "¿Para cuándo?"
+      },
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "Querría una mesa.",
+          "native": "Eu queria uma mesa."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "No tendría ni veinte años.",
+      "accepted": [
+        "{Ele |Ela |}não {devia|deveria} ter nem vinte anos"
+      ],
+      "traps": [
+        {
+          "match": "Não teria nem vinte anos se quisesse",
+          "note": "É suposição: “devia”."
+        }
+      ],
+      "why": {
+        "rule": "O condicional também supõe algo sobre o passado: serían las dos = deviam ser duas.",
+        "example": {
+          "target": "Serían las diez.",
+          "native": "Deviam ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si no es molestia, ¿me acerca la sal?",
+      "accepted": [
+        "Se não for {incômodo|muito incômodo|incomodar}, {pode|poderia} me passar o sal",
+        "{Se não se incomodar|Se não for incômodo}, me passa o sal"
+      ],
+      "traps": [
+        {
+          "match": "Se não és molestado, fecha a sala",
+          "note": "Acercar é “aproximar, passar”."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "¿Podría traerme la cuenta?",
+          "native": "Poderia me trazer a conta?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Yo que tú no le diría que ha engordado. Le diría que la ropa de ahora encoge mucho.",
+      "question": "O que se aconselha?",
+      "answer": "Ser diplomático",
+      "wrong": [
+        {
+          "text": "Dizer a verdade direta",
+          "note": "Aconselha o contrário."
+        },
+        {
+          "text": "Comprar roupa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Yo que tú e en tu lugar pedem condicional.",
+        "example": {
+          "target": "Yo no lo haría.",
+          "native": "Eu não faria isso."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Viviría en el campo, con gallinas y huerto, a diez minutos de un centro comercial y con buena conexión.",
+      "question": "Que tipo de vida no campo a pessoa quer?",
+      "answer": "Com as comodidades da cidade",
+      "wrong": [
+        {
+          "text": "Isolada de tudo",
+          "note": "Quer shopping e internet."
+        },
+        {
+          "text": "Sem animais",
+          "note": "Quer galinhas."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "¿Podrías ayudarme?",
+          "native": "Você poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "¿Le importaría dejar de cantar? No es por usted, es por los demás. Bueno, también es por usted.",
+      "question": "O que o pedido revela?",
+      "answer": "Que o canto incomoda",
+      "wrong": [
+        {
+          "text": "Que a voz é bonita",
+          "note": "Pedem que pare."
+        },
+        {
+          "text": "Que outros querem cantar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "¿Le importaría esperar?",
+          "native": "Incomodaria esperar?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Serían las siete cuando salió.",
+      "native": "Deviam ser sete quando saiu.",
+      "accepted": [
+        "Serían las siete cuando salió."
+      ],
+      "traps": [
+        {
+          "match": "Serán las siete cuando salió",
+          "note": "Serían."
+        }
+      ],
+      "why": {
+        "rule": "O condicional também supõe algo sobre o passado: serían las dos = deviam ser duas.",
+        "example": {
+          "target": "Tendría unos veinte años.",
+          "native": "Devia ter uns vinte anos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "No cabría ni una maleta más.",
+      "native": "Não caberia nem mais uma mala.",
+      "accepted": [
+        "No cabría ni una maleta más."
+      ],
+      "traps": [
+        {
+          "match": "No cabería ni una maleta más",
+          "note": "Cabría."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "Tendría más tiempo.",
+          "native": "Teria mais tempo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Aseguraron que habría trabajo para todos.",
+      "native": "Garantiram que haveria trabalho para todos.",
+      "accepted": [
+        "Aseguraron que habría trabajo para todos."
+      ],
+      "traps": [
+        {
+          "match": "Aseguraron que habrá trabajo para todos ayer",
+          "note": "Habría."
+        }
+      ],
+      "why": {
+        "rule": "Depois de dijo que, o futuro vira condicional.",
+        "example": {
+          "target": "Dijo que vendría.",
+          "native": "Disse que viria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Tú ___ en otro país? (vivir)",
+      "native": "Você moraria em outro país?",
+      "options": [
+        "vivirías",
+        "viverías",
+        "vives de"
+      ],
+      "accepted": [
+        "vivirías"
+      ],
+      "traps": [
+        {
+          "match": "viverías",
+          "note": "É vivirías, com i."
+        },
+        {
+          "match": "vives de",
+          "note": "É hipótese: condicional."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Yo viviría allí.",
+          "native": "Eu moraria ali."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Con un poco de ayuda, ellos ___ terminarlo. (poder)",
+      "native": "Com um pouco de ajuda, eles conseguiriam terminar.",
+      "options": [
+        "podrían",
+        "poderían",
+        "puedan"
+      ],
+      "accepted": [
+        "podrían"
+      ],
+      "traps": [
+        {
+          "match": "poderían",
+          "note": "Irregular: podrían."
+        },
+        {
+          "match": "puedan",
+          "note": "É condicional."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "No sabría decirlo.",
+          "native": "Não saberia dizer."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Perdone, ¿___ decirme la hora? (usted, poder)",
+      "native": "Desculpe, poderia me dizer as horas?",
+      "options": [
+        "podría",
+        "podrías",
+        "puede ser"
+      ],
+      "accepted": [
+        "podría"
+      ],
+      "traps": [
+        {
+          "match": "podrías",
+          "note": "Usted: podría."
+        },
+        {
+          "match": "puede ser",
+          "note": "Só o verbo poder."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "Querría una mesa.",
+          "native": "Eu queria uma mesa."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me aseguró que ___ antes de las ocho. (él, salir)",
+      "native": "Garantiu que sairia antes das oito.",
+      "options": [
+        "saldría",
+        "salirá",
+        "salga"
+      ],
+      "accepted": [
+        "saldría"
+      ],
+      "traps": [
+        {
+          "match": "salirá",
+          "note": "Irregular e condicional: saldría."
+        },
+        {
+          "match": "salga",
+          "note": "Depois de aseguró que: condicional."
+        }
+      ],
+      "why": {
+        "rule": "Depois de dijo que, o futuro vira condicional.",
+        "example": {
+          "target": "Prometió que llamaría.",
+          "native": "Prometeu que ligaria."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Me gustaría hablar contigo.",
+      "wrong": [
+        {
+          "text": "Me gustaría de hablar contigo.",
+          "note": "Sem de."
+        },
+        {
+          "text": "Gustaría hablar con tú.",
+          "note": "Contigo."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Me gustaría viajar.",
+          "native": "Eu gostaria de viajar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O condicional de “venir” é:",
+      "answer": "vendría",
+      "wrong": [
+        {
+          "text": "veniría",
+          "note": "É irregular."
+        },
+        {
+          "text": "vendrá",
+          "note": "É futuro."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "¿Qué harías?",
+          "native": "O que você faria?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Tendría hambre” (ontem) quer dizer:",
+      "answer": "Devia estar com fome",
+      "wrong": [
+        {
+          "text": "Teria fome amanhã",
+          "note": "Fala de ontem."
+        },
+        {
+          "text": "Com certeza estava com fome",
+          "note": "É suposição."
+        }
+      ],
+      "why": {
+        "rule": "O condicional também supõe algo sobre o passado: serían las dos = deviam ser duas.",
+        "example": {
+          "target": "Estaría cansado.",
+          "native": "Devia estar cansado."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Yo no podería vivir sin música.",
+      "native": "Eu não poderia viver sem música.",
+      "accepted": [
+        "{Yo |}no podría vivir sin música"
+      ],
+      "traps": [
+        {
+          "match": "Yo no puedría vivir sin música",
+          "note": "Podría."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "Tendría más tiempo.",
+          "native": "Teria mais tempo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "¿Podrías usted repetir, por favor?",
+      "native": "O senhor poderia repetir, por favor?",
+      "accepted": [
+        "¿Podría usted repetir, por favor"
+      ],
+      "traps": [
+        {
+          "match": "¿Puede usted repetir podría, por favor",
+          "note": "Basta podría."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "¿Podría traerme la cuenta?",
+          "native": "Poderia me trazer a conta?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me gustaría de aprender a bailar.",
+      "native": "Gostaria de aprender a dançar.",
+      "accepted": [
+        "Me gustaría aprender a bailar"
+      ],
+      "traps": [
+        {
+          "match": "Me gustaría aprender de bailar",
+          "note": "Aprender a."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: gostar de é me gustaría + infinitivo (sem de); eu faria é haría, não “faría”.",
+        "example": {
+          "target": "Lo haría mañana.",
+          "native": "Eu faria amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você viria conosco?",
+      "tokens": [
+        "Vendrías",
+        "con",
+        "nosotros",
+        "venirías",
+        "nos"
+      ],
+      "accepted": [
+        "Vendrías con nosotros"
+      ],
+      "traps": [
+        {
+          "match": "Venirías con nosotros",
+          "note": "Vendrías."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "¿Podrías ayudarme?",
+          "native": "Você poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Poderia me trazer a conta?",
+      "tokens": [
+        "Podría",
+        "traerme",
+        "la",
+        "cuenta",
+        "trae",
+        "cuento"
+      ],
+      "accepted": [
+        "Podría traerme la cuenta"
+      ],
+      "traps": [
+        {
+          "match": "Podría me traer la cuenta",
+          "note": "Traerme."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "¿Le importaría esperar?",
+          "native": "Incomodaria esperar?"
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Teríamos que sair cedo.",
+      "tokens": [
+        "Tendríamos",
+        "que",
+        "salir",
+        "temprano",
+        "teneríamos",
+        "de"
+      ],
+      "accepted": [
+        "Tendríamos que salir temprano"
+      ],
+      "traps": [
+        {
+          "match": "Tendríamos de salir temprano",
+          "note": "Tener que."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "No sabría decirlo.",
+          "native": "Não saberia dizer."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Seria ótimo.",
+      "accepted": [
+        "Sería {estupendo|genial|fantástico|magnífico|buenísimo}"
+      ],
+      "traps": [
+        {
+          "match": "Sería ótimo",
+          "note": "Ótimo é estupendo ou genial."
+        }
+      ],
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Yo viviría allí.",
+          "native": "Eu moraria ali."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Deviam ser duas horas.",
+      "accepted": [
+        "Serían las dos"
+      ],
+      "traps": [
+        {
+          "match": "Deberían ser las dos horas y media",
+          "note": "Só duas: serían las dos."
+        }
+      ],
+      "why": {
+        "rule": "O condicional também supõe algo sobre o passado: serían las dos = deviam ser duas.",
+        "example": {
+          "target": "Serían las diez.",
+          "native": "Deviam ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Gostaria de falar com o gerente.",
+      "accepted": [
+        "Me gustaría {hablar con el {gerente|encargado|responsable}}",
+        "Querría hablar con el {gerente|encargado|responsable}"
+      ],
+      "traps": [
+        {
+          "match": "Gustaría hablar con el gerente",
+          "note": "Falta me."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com delicadeza: ¿podría…?, ¿le importaría…?, querría, me gustaría.",
+        "example": {
+          "target": "Querría una mesa.",
+          "native": "Eu queria uma mesa."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Yo viajaría ligero de equipaje.",
+      "native": "Eu viajaria com pouca bagagem.",
+      "why": {
+        "rule": "Condicional regular: infinitivo + ía, ías, ía, íamos, ían.",
+        "example": {
+          "target": "Me gustaría viajar.",
+          "native": "Eu gostaria de viajar."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Tendríamos que hablar con calma.",
+      "native": "Teríamos que conversar com calma.",
+      "why": {
+        "rule": "Irregulares: tendría, haría, diría, podría, pondría, saldría, vendría, sabría, querría, habría.",
+        "example": {
+          "target": "¿Qué harías?",
+          "native": "O que você faria?"
+        }
+      }
+    }
+  ]
+}

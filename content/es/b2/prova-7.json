@@ -1,0 +1,829 @@
+{
+  "id": "es-b2-p7",
+  "lang": "es",
+  "level": "b2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "es-b2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Excusas",
+      "text": "Profesor, no es que no haya hecho la redacción: se me ha comido el tiempo. Antes tenía perro, pero ya no resulta creíble.",
+      "question": "Que desculpa antiga a pessoa descarta?",
+      "answer": "Que o cachorro comeu o trabalho",
+      "wrong": [
+        {
+          "text": "Que perdeu a caneta",
+          "note": "Cita o cachorro."
+        },
+        {
+          "text": "Que estava doente",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se nos ha estropeado el coche.",
+          "native": "O carro quebrou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Placa",
+      "text": "En este edificio no nació, no vivió ni fue visto ningún personaje ilustre. Se ha puesto esta placa para que no se sienta menos.",
+      "question": "Por que há uma placa?",
+      "answer": "Para o prédio não se sentir inferior",
+      "wrong": [
+        {
+          "text": "Porque um famoso morou ali",
+          "note": "Nega isso."
+        },
+        {
+          "text": "Porque foi restaurado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Passiva com ser + particípio, comum em notícias; o particípio concorda.",
+        "example": {
+          "target": "El acusado ha sido absuelto.",
+          "native": "O acusado foi absolvido."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Se regala gato cariñoso. Se entrega con su sofá, del que no hay forma de separarlo.",
+      "question": "O que acompanha o gato?",
+      "answer": "O sofá",
+      "wrong": [
+        {
+          "text": "Um brinquedo",
+          "note": "É o sofá."
+        },
+        {
+          "text": "Dinheiro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Se busca a los responsables.",
+          "native": "Procuram-se os responsáveis."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta",
+      "text": "Desde que te hiciste famoso no contestas. No digo que te hayas vuelto antipático. Digo que antes, por lo menos, se te notaba.",
+      "question": "Qual é a alfinetada final?",
+      "answer": "Que a pessoa já era um pouco antipática",
+      "wrong": [
+        {
+          "text": "Que ela continua simpática",
+          "note": "A frase ironiza."
+        },
+        {
+          "text": "Que nunca ficou famosa",
+          "note": "Ficou."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se hizo médica.",
+          "native": "Tornou-se médica."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Atraso para o trabalho.",
+      "lines": [
+        {
+          "who": "Jefa",
+          "text": "Son las diez."
+        }
+      ],
+      "answer": "Perdón, se me ha escapado el tren.",
+      "wrong": [
+        {
+          "text": "Perdón, me se ha escapado tren.",
+          "note": "Se me."
+        },
+        {
+          "text": "Perdón, se me he escapado el tren.",
+          "note": "Se me ha."
+        }
+      ],
+      "followUp": {
+        "who": "Jefa",
+        "text": "Usted viene andando."
+      },
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se me ha caído el vaso.",
+          "native": "Deixei o copo cair."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Vendo fotos antigas.",
+      "lines": [
+        {
+          "who": "Nieta",
+          "text": "Abuela, ¡qué guapa!"
+        }
+      ],
+      "answer": "Me ponía colorada solo de posar.",
+      "wrong": [
+        {
+          "text": "Me volvía colorada solo posar mañana.",
+          "note": "Ponerse colorada."
+        },
+        {
+          "text": "Me hacía de colorada.",
+          "note": "Me ponía."
+        }
+      ],
+      "followUp": {
+        "who": "Nieta",
+        "text": "Pues no se nota."
+      },
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Se puso rojo.",
+          "native": "Ficou vermelho."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se me fue la mano con la sal.",
+      "accepted": [
+        "{Eu |}{exagerei no sal|exagerei na hora de pôr sal|passei da conta no sal|errei a mão no sal|coloquei sal demais|botei sal demais}"
+      ],
+      "traps": [
+        {
+          "match": "Me foi a mão com a sala",
+          "note": "Irse la mano é “exagerar”."
+        }
+      ],
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se me olvidaron las llaves.",
+          "native": "Esqueci as chaves."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se ha quedado en nada.",
+      "accepted": [
+        "{Deu em nada|Não deu em nada|Acabou em nada|Ficou em nada|Não deu certo}"
+      ],
+      "traps": [
+        {
+          "match": "Se calou em nada",
+          "note": "Quedarse en nada é “dar em nada”."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se quedó sin voz.",
+          "native": "Ficou sem voz."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se nos ha averiado el coche en mitad del campo. Las vacas han venido a ayudar, pero solo miran.",
+      "question": "Qual é o papel das vacas?",
+      "answer": "Apenas observar",
+      "wrong": [
+        {
+          "text": "Empurrar o carro",
+          "note": "Só olham."
+        },
+        {
+          "text": "Bloquear a estrada",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se nos ha estropeado el coche.",
+          "native": "O carro quebrou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se informa a los señores pasajeros de que el tren llega con retraso. No se sabe cuánto. No se sabe si llega.",
+      "question": "O que se garante?",
+      "answer": "Nada",
+      "wrong": [
+        {
+          "text": "Chega em uma hora",
+          "note": "Não se sabe quanto."
+        },
+        {
+          "text": "Há ônibus substituto",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Se venden pisos.",
+          "native": "Vendem-se apartamentos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Cada vez que anuncio que voy a cantar, mi familia se pone de pie. Antes creía que era respeto. Es que se van.",
+      "question": "Por que a família se levanta?",
+      "answer": "Para ir embora",
+      "wrong": [
+        {
+          "text": "Para aplaudir",
+          "note": "A última frase desmente."
+        },
+        {
+          "text": "Para cantar junto",
+          "note": "Saem."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Me pongo nervioso.",
+          "native": "Fico nervoso."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A ver si no se te olvida otra vez.",
+      "native": "Vê se não esquece de novo.",
+      "accepted": [
+        "A ver si no se te olvida otra vez."
+      ],
+      "traps": [
+        {
+          "match": "Haber si no se te olvida otra vez",
+          "note": "A ver."
+        }
+      ],
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se me ha caído el vaso.",
+          "native": "Deixei o copo cair."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Con el tiempo se hizo imprescindible.",
+      "native": "Com o tempo se tornou indispensável.",
+      "accepted": [
+        "Con el tiempo se hizo imprescindible."
+      ],
+      "traps": [
+        {
+          "match": "Con el tiempo se izo imprescindible",
+          "note": "Hizo."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se ha vuelto desconfiado.",
+          "native": "Ficou desconfiado."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se ha puesto a la cabeza de la clasificación.",
+      "native": "Assumiu a liderança da classificação.",
+      "accepted": [
+        "Se ha puesto a la cabeza de la clasificación."
+      ],
+      "traps": [
+        {
+          "match": "Se a puesto a la cabeza de la clasificación",
+          "note": "Ha."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Se ha puesto enferma.",
+          "native": "Ela adoeceu."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A Marcos se ___ cayeron todas las monedas.",
+      "native": "Marcos deixou cair todas as moedas.",
+      "options": [
+        "le",
+        "lo",
+        "les"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "traps": [
+        {
+          "match": "lo",
+          "note": "Pronome indireto: le."
+        },
+        {
+          "match": "les",
+          "note": "Marcos é singular."
+        }
+      ],
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se me olvidaron las llaves.",
+          "native": "Esqueci as chaves."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se ___ camareros con experiencia. (necesitar)",
+      "native": "Precisa-se de garçons com experiência.",
+      "options": [
+        "necesitan",
+        "necesita",
+        "necesitar"
+      ],
+      "accepted": [
+        "necesitan"
+      ],
+      "traps": [
+        {
+          "match": "necesita",
+          "note": "Camareros: plural."
+        },
+        {
+          "match": "necesitar",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Aquí se vive bien.",
+          "native": "Aqui se vive bem."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Al oír la noticia, mi madre se ___ muy contenta. (poner)",
+      "native": "Ao ouvir a notícia, minha mãe ficou muito contente.",
+      "options": [
+        "puso",
+        "hizo",
+        "volvió"
+      ],
+      "accepted": [
+        "puso"
+      ],
+      "traps": [
+        {
+          "match": "hizo",
+          "note": "Emoção: ponerse."
+        },
+        {
+          "match": "volvió",
+          "note": "Volverse muda o caráter."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Se puso rojo.",
+          "native": "Ficou vermelho."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Con tanta lectura, don Quijote se ___ loco. (volver)",
+      "native": "De tanto ler, Dom Quixote ficou louco.",
+      "options": [
+        "volvió",
+        "puso",
+        "hizo"
+      ],
+      "accepted": [
+        "volvió"
+      ],
+      "traps": [
+        {
+          "match": "puso",
+          "note": "Loucura de caráter: volverse."
+        },
+        {
+          "match": "hizo",
+          "note": "Hacerse não combina com loco."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se hizo médica.",
+          "native": "Tornou-se médica."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com “enfermo”, para quem adoeceu ontem, usa-se:",
+      "answer": "ponerse",
+      "wrong": [
+        {
+          "text": "hacerse",
+          "note": "Não é escolha."
+        },
+        {
+          "text": "llegar a ser",
+          "note": "Não é conquista."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Me pongo nervioso.",
+          "native": "Fico nervoso."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na passiva com ser, o particípio:",
+      "answer": "concorda em gênero e número",
+      "wrong": [
+        {
+          "text": "fica sempre no masculino",
+          "note": "Concorda."
+        },
+        {
+          "text": "vai para o infinitivo",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Passiva com ser + particípio, comum em notícias; o particípio concorda.",
+        "example": {
+          "target": "La ciudad fue fundada en 1540.",
+          "native": "A cidade foi fundada em 1540."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ese vestido te queda muy bien” quer dizer:",
+      "answer": "o vestido fica muito bem em você",
+      "wrong": [
+        {
+          "text": "você ficou muito bem",
+          "note": "Fala da roupa."
+        },
+        {
+          "text": "o vestido sobrou",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Sem portunhol: não se diz “ficou” com um só verbo, e quedar sem se é marcar ou restar.",
+        "example": {
+          "target": "Me he quedado dormido.",
+          "native": "Peguei no sono."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La carta fue escribida a mano.",
+      "native": "A carta foi escrita à mão.",
+      "accepted": [
+        "La carta fue escrita a mano"
+      ],
+      "traps": [
+        {
+          "match": "La carta fue escrito a mano",
+          "note": "Feminino."
+        }
+      ],
+      "why": {
+        "rule": "Passiva com ser + particípio, comum em notícias; o particípio concorda.",
+        "example": {
+          "target": "Las obras fueron aprobadas.",
+          "native": "As obras foram aprovadas."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "En mi casa se cenan tarde.",
+      "native": "Na minha casa se janta tarde.",
+      "accepted": [
+        "En mi casa se cena tarde"
+      ],
+      "traps": [
+        {
+          "match": "En mi casa se cenar tarde",
+          "note": "Se cena."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Se busca a los responsables.",
+          "native": "Procuram-se os responsáveis."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se hizo muy colorado al verla.",
+      "native": "Ficou muito vermelho ao vê-la.",
+      "accepted": [
+        "Se puso muy colorado al verla"
+      ],
+      "traps": [
+        {
+          "match": "Se volvió muy colorado al verla",
+          "note": "Momentâneo: ponerse."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Se ha puesto enferma.",
+          "native": "Ela adoeceu."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Os resultados serão publicados amanhã.",
+      "tokens": [
+        "Los",
+        "resultados",
+        "serán",
+        "publicados",
+        "mañana",
+        "publicado",
+        "sido"
+      ],
+      "accepted": [
+        "Los resultados serán publicados mañana"
+      ],
+      "traps": [
+        {
+          "match": "Los resultados serán publicado mañana",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Passiva com ser + particípio, comum em notícias; o particípio concorda.",
+        "example": {
+          "target": "El acusado ha sido absuelto.",
+          "native": "O acusado foi absolvido."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Procura-se um gato branco.",
+      "tokens": [
+        "Se",
+        "busca",
+        "un",
+        "gato",
+        "blanco",
+        "buscan",
+        "él"
+      ],
+      "accepted": [
+        "Se busca un gato blanco"
+      ],
+      "traps": [
+        {
+          "match": "Se buscan un gato blanco",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Se venden pisos.",
+          "native": "Vendem-se apartamentos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele ficou sem emprego.",
+      "tokens": [
+        "Se",
+        "quedó",
+        "sin",
+        "trabajo",
+        "puso",
+        "volvió"
+      ],
+      "accepted": [
+        "Se quedó sin trabajo"
+      ],
+      "traps": [
+        {
+          "match": "Se puso sin trabajo",
+          "note": "Quedarse sin."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se quedó sin voz.",
+          "native": "Ficou sem voz."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não fique triste.",
+      "accepted": [
+        "No te pongas triste",
+        "No se ponga triste"
+      ],
+      "traps": [
+        {
+          "match": "No te quedes a triste",
+          "note": "No te pongas triste."
+        }
+      ],
+      "why": {
+        "rule": "Ponerse + adjetivo: mudança rápida de estado ou humor.",
+        "example": {
+          "target": "Se puso rojo.",
+          "native": "Ficou vermelho."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O sapo virou príncipe.",
+      "accepted": [
+        "El sapo se convirtió en {príncipe|un príncipe}"
+      ],
+      "traps": [
+        {
+          "match": "El sapo se volvió príncipe ya",
+          "note": "Com substantivo: convertirse en."
+        }
+      ],
+      "why": {
+        "rule": "Volverse muda o caráter; hacerse é processo ou escolha; quedarse é o resultado; llegar a ser é conquista.",
+        "example": {
+          "target": "Se ha vuelto desconfiado.",
+          "native": "Ficou desconfiado."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Alugam-se bicicletas.",
+      "accepted": [
+        "Se alquilan bicicletas"
+      ],
+      "traps": [
+        {
+          "match": "Se alquila bicicletas",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Aquí se vive bien.",
+          "native": "Aqui se vive bem."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "No sé cómo se me pudo pasar.",
+      "native": "Não sei como pude deixar passar.",
+      "why": {
+        "rule": "Se + me, te, le + verbo: acontecimento involuntário. O verbo concorda com a coisa.",
+        "example": {
+          "target": "Se nos ha estropeado el coche.",
+          "native": "O carro quebrou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Aquí no se habla de trabajo.",
+      "native": "Aqui não se fala de trabalho.",
+      "why": {
+        "rule": "Se + verbo: ninguém em especial. Com coisas no plural, verbo no plural.",
+        "example": {
+          "target": "Se busca a los responsables.",
+          "native": "Procuram-se os responsáveis."
+        }
+      }
+    }
+  ]
+}

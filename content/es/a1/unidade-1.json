@@ -1,0 +1,2373 @@
+{
+  "id": "es-a1-u1",
+  "lang": "es",
+  "level": "a1",
+  "number": 1,
+  "title": "Mucho gusto",
+  "objective": "Cumprimentar, dizer seu nome, de onde você é e o que você faz",
+  "vocabulary": [
+    {
+      "term": "hola",
+      "native": "oi, olá",
+      "example": {
+        "target": "¡Hola, Marta!",
+        "native": "Oi, Marta!"
+      },
+      "lesson": 1
+    },
+    {
+      "term": "buenos días",
+      "native": "bom dia",
+      "example": {
+        "target": "Buenos días a todos.",
+        "native": "Bom dia a todos."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "buenas tardes",
+      "native": "boa tarde",
+      "example": {
+        "target": "Buenas tardes, doctor.",
+        "native": "Boa tarde, doutor."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "buenas noches",
+      "native": "boa noite",
+      "example": {
+        "target": "Buenas noches, hijo.",
+        "native": "Boa noite, filho."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "adiós",
+      "native": "tchau, adeus",
+      "example": {
+        "target": "¡Adiós, amigos!",
+        "native": "Tchau, amigos!"
+      },
+      "lesson": 1
+    },
+    {
+      "term": "hasta luego",
+      "native": "até logo",
+      "example": {
+        "target": "Hasta luego, Pedro.",
+        "native": "Até logo, Pedro."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "gracias",
+      "native": "obrigado, obrigada",
+      "example": {
+        "target": "Muchas gracias.",
+        "native": "Muito obrigado."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "mucho gusto",
+      "native": "prazer em conhecer",
+      "example": {
+        "target": "Mucho gusto, señora.",
+        "native": "Prazer, senhora."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "hermano, hermana",
+      "native": "irmão, irmã",
+      "example": {
+        "target": "Mi hermana es Eva.",
+        "native": "Minha irmã é a Eva."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "amigo, amiga",
+      "native": "amigo, amiga",
+      "example": {
+        "target": "Es un buen amigo.",
+        "native": "É um bom amigo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "padres",
+      "native": "pais",
+      "example": {
+        "target": "Mis padres están bien.",
+        "native": "Meus pais estão bem."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "España",
+      "native": "Espanha",
+      "example": {
+        "target": "España es bonita.",
+        "native": "A Espanha é bonita."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "Estados Unidos",
+      "native": "Estados Unidos",
+      "example": {
+        "target": "Es de Estados Unidos.",
+        "native": "Ele é dos Estados Unidos."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "brasileño, brasileña",
+      "native": "brasileiro, brasileira",
+      "example": {
+        "target": "Somos brasileños.",
+        "native": "Nós somos brasileiros."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "dónde",
+      "native": "onde",
+      "example": {
+        "target": "¿Dónde está el hotel?",
+        "native": "Onde fica o hotel?"
+      },
+      "lesson": 3
+    },
+    {
+      "term": "profesor, profesora",
+      "native": "professor, professora",
+      "example": {
+        "target": "Es mi profesora.",
+        "native": "É minha professora."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "abogado, abogada",
+      "native": "advogado, advogada",
+      "example": {
+        "target": "Necesito un abogado.",
+        "native": "Preciso de um advogado."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "camarero, camarera",
+      "native": "garçom, garçonete",
+      "example": {
+        "target": "¡Camarero, por favor!",
+        "native": "Garçom, por favor!"
+      },
+      "lesson": 4
+    },
+    {
+      "term": "cocinero, cocinera",
+      "native": "cozinheiro, cozinheira",
+      "example": {
+        "target": "El cocinero es italiano.",
+        "native": "O cozinheiro é italiano."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "oficina",
+      "native": "escritório",
+      "example": {
+        "target": "Trabajo en una oficina.",
+        "native": "Trabalho em um escritório."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "nombre",
+      "native": "nome",
+      "example": {
+        "target": "¿Cuál es tu nombre?",
+        "native": "Qual é o seu nome?"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "apellido",
+      "native": "sobrenome",
+      "example": {
+        "target": "Mi apellido es Silva.",
+        "native": "Meu sobrenome é Silva."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "habitación",
+      "native": "quarto",
+      "example": {
+        "target": "La habitación es grande.",
+        "native": "O quarto é grande."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "maleta",
+      "native": "mala",
+      "example": {
+        "target": "¿Es tu maleta?",
+        "native": "É a sua mala?"
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "ser",
+      "title": "O verbo ser",
+      "explanation": [
+        "Ser funciona como em português: nome, origem, profissão e características.",
+        "O pronome (yo, tú) costuma sumir. Use-o só para dar destaque ou comparar."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Ser"
+        ],
+        "rows": [
+          [
+            "yo",
+            "soy"
+          ],
+          [
+            "tú",
+            "eres"
+          ],
+          [
+            "él / ella / usted",
+            "es"
+          ],
+          [
+            "nosotros",
+            "somos"
+          ],
+          [
+            "ustedes / ellos",
+            "son"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Soy brasileño.",
+          "native": "Eu sou brasileiro."
+        },
+        {
+          "target": "¿Ustedes son hermanos?",
+          "native": "Vocês são irmãos?"
+        }
+      ],
+      "watchOut": "Na Espanha, “vocês” informal é vosotros sois. Na América Latina, só ustedes son."
+    },
+    {
+      "id": "tu-usted",
+      "title": "Tú ou usted?",
+      "explanation": [
+        "Tú é para amigos, família e pessoas da sua idade. Usted é para desconhecidos mais velhos e situações formais.",
+        "Usted usa o verbo de él e ella: usted es, usted se llama."
+      ],
+      "examples": [
+        {
+          "target": "¿Cómo te llamas tú?",
+          "native": "Como você se chama?"
+        },
+        {
+          "target": "¿Cómo se llama usted?",
+          "native": "Como o senhor se chama?"
+        }
+      ],
+      "watchOut": "Na Argentina e no Uruguai se usa vos no lugar de tú: vos sos."
+    },
+    {
+      "id": "genero",
+      "title": "Masculino e feminino",
+      "explanation": [
+        "Nacionalidades e profissões em -o viram -a: argentino, argentina. As terminadas em consoante ganham -a: español, española.",
+        "As terminadas em -e, -ista ou -ense não mudam: estudiante, taxista, estadounidense."
+      ],
+      "examples": [
+        {
+          "target": "Ella es alemana.",
+          "native": "Ela é alemã."
+        },
+        {
+          "target": "Él es dentista.",
+          "native": "Ele é dentista."
+        }
+      ],
+      "watchOut": "Francés e alemán perdem o acento no feminino: francesa, alemana."
+    },
+    {
+      "id": "falsos-amigos",
+      "title": "Falsos amigos deste começo",
+      "explanation": [
+        "Algumas palavras parecem português, mas enganam."
+      ],
+      "table": {
+        "head": [
+          "Espanhol",
+          "Português"
+        ],
+        "rows": [
+          [
+            "apellido",
+            "sobrenome"
+          ],
+          [
+            "apodo",
+            "apelido"
+          ],
+          [
+            "oficina",
+            "escritório"
+          ],
+          [
+            "malas",
+            "más"
+          ],
+          [
+            "padres",
+            "pais"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Mi oficina está cerca.",
+          "native": "Meu escritório fica perto."
+        },
+        {
+          "target": "Su apellido es Vargas.",
+          "native": "O sobrenome dela é Vargas."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "En la recepción",
+    "setting": "Bruno chega a um hotel em Madri no fim da tarde.",
+    "lines": [
+      {
+        "who": "Recepcionista",
+        "text": "Buenas tardes. Bienvenido.",
+        "native": "Boa tarde. Bem-vindo."
+      },
+      {
+        "who": "Bruno",
+        "text": "Buenas tardes. Me llamo Bruno Teixeira.",
+        "native": "Boa tarde. Eu me chamo Bruno Teixeira."
+      },
+      {
+        "who": "Recepcionista",
+        "text": "¿Cómo se escribe su apellido?",
+        "native": "Como se escreve seu sobrenome?"
+      },
+      {
+        "who": "Bruno",
+        "text": "T, E, I, X, E, I, R, A.",
+        "native": "T, E, I, X, E, I, R, A."
+      },
+      {
+        "who": "Recepcionista",
+        "text": "Gracias. ¿De dónde es usted?",
+        "native": "Obrigada. De onde o senhor é?"
+      },
+      {
+        "who": "Bruno",
+        "text": "Soy de Brasil, de Recife.",
+        "native": "Sou do Brasil, de Recife."
+      },
+      {
+        "who": "Recepcionista",
+        "text": "¡Qué bien! ¿Y a qué se dedica?",
+        "native": "Que legal! E o que o senhor faz?"
+      },
+      {
+        "who": "Bruno",
+        "text": "Soy ingeniero. Estoy aquí por trabajo.",
+        "native": "Sou engenheiro. Estou aqui a trabalho."
+      },
+      {
+        "who": "Recepcionista",
+        "text": "Muy bien. Su habitación es la número ocho.",
+        "native": "Muito bem. Seu quarto é o número oito."
+      },
+      {
+        "who": "Bruno",
+        "text": "Muchas gracias. Hasta luego.",
+        "native": "Muito obrigado. Até logo."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-a1-u1-l1",
+      "kind": "lesson",
+      "title": "¡Hola!",
+      "goal": "Cumprimentar e dizer seu nome",
+      "icon": "sun",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "buenos días",
+              "b": "bom dia"
+            },
+            {
+              "a": "buenas tardes",
+              "b": "boa tarde"
+            },
+            {
+              "a": "buenas noches",
+              "b": "boa noite"
+            },
+            {
+              "a": "hasta luego",
+              "b": "até logo"
+            },
+            {
+              "a": "adiós",
+              "b": "tchau"
+            }
+          ],
+          "why": {
+            "rule": "Em espanhol os cumprimentos são plurais: buenos días, buenas tardes, buenas noches.",
+            "example": {
+              "target": "Buenos días, señora Ruiz.",
+              "native": "Bom dia, senhora Ruiz."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "São 10h da manhã. Como você cumprimenta?",
+          "answer": "Buenos días.",
+          "wrong": [
+            {
+              "text": "Buen día tarde.",
+              "note": "Misturou manhã e tarde. De manhã é buenos días."
+            },
+            {
+              "text": "Buenas noches.",
+              "note": "Isso é para a noite."
+            }
+          ],
+          "why": {
+            "rule": "Em espanhol os cumprimentos são plurais: buenos días, buenas tardes, buenas noches.",
+            "example": {
+              "target": "Buenas tardes a todos.",
+              "native": "Boa tarde a todos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e03",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ tardes, señor.",
+          "native": "Boa tarde, senhor.",
+          "options": [
+            "Buenas",
+            "Buenos",
+            "Buena"
+          ],
+          "accepted": [
+            "Buenas"
+          ],
+          "traps": [
+            {
+              "match": "Buenos",
+              "note": "Tarde é feminino: buenas tardes. Buenos vai com días."
+            },
+            {
+              "match": "Buena",
+              "note": "O cumprimento é plural: buenas tardes."
+            }
+          ],
+          "why": {
+            "rule": "Em espanhol os cumprimentos são plurais: buenos días, buenas tardes, buenas noches.",
+            "example": {
+              "target": "Buenas noches, mamá.",
+              "native": "Boa noite, mamãe."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu me chamo Carla.",
+          "tokens": [
+            "Me",
+            "llamo",
+            "Carla",
+            "llama",
+            "soy",
+            "es"
+          ],
+          "accepted": [
+            "Me llamo Carla."
+          ],
+          "traps": [
+            {
+              "match": "Me llama Carla",
+              "note": "Llama é “ele, ela chama”. Com “eu”, llamo."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Me llamo Andrés.",
+              "native": "Eu me chamo Andrés."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "¡Hola! Buenas noches. ¿Qué tal?",
+          "question": "Em que parte do dia a pessoa fala?",
+          "answer": "À noite",
+          "wrong": [
+            {
+              "text": "De manhã",
+              "note": "De manhã seria buenos días."
+            },
+            {
+              "text": "À tarde",
+              "note": "À tarde seria buenas tardes."
+            }
+          ],
+          "why": {
+            "rule": "Em espanhol os cumprimentos são plurais: buenos días, buenas tardes, buenas noches.",
+            "example": {
+              "target": "Buenos días, señora Ruiz.",
+              "native": "Bom dia, senhora Ruiz."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Prazer em conhecer.",
+          "accepted": [
+            "{Mucho|Un} gusto",
+            "{Encantado|Encantada}{| de conocerte| de conocerlo| de conocerla}"
+          ],
+          "traps": [
+            {
+              "match": "Mucho placer",
+              "note": "Dá para entender, mas o natural é mucho gusto ou encantado."
+            }
+          ],
+          "why": {
+            "rule": "Mucho gusto e encantado querem dizer “prazer em conhecer”. Mulher diz encantada.",
+            "example": {
+              "target": "Mucho gusto, Diego.",
+              "native": "Prazer, Diego."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Cómo te llamas?",
+          "native": "Como você se chama?",
+          "accepted": [
+            "¿Cómo te llamas?"
+          ],
+          "traps": [
+            {
+              "match": "Cómo te yamas",
+              "note": "O som é parecido, mas se escreve com ll: llamas."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Se llama Pilar.",
+              "native": "Ela se chama Pilar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Me chamo Tomás.",
+          "native": "Eu me chamo Tomás.",
+          "accepted": [
+            "{Yo me|Me} llamo Tomás",
+            "{Yo soy|Soy} Tomás"
+          ],
+          "traps": [
+            {
+              "match": "Mi llamo Tomás",
+              "note": "Mi é “meu”. O certo é me llamo."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Me llamo Andrés.",
+              "native": "Eu me chamo Andrés."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa festa em Madri, você conhece uma pessoa.",
+          "lines": [
+            {
+              "who": "Elena",
+              "text": "Hola, soy Elena."
+            }
+          ],
+          "answer": "Hola, Elena. Mucho gusto.",
+          "wrong": [
+            {
+              "text": "Hola, Elena. Hasta luego.",
+              "note": "Hasta luego é “até logo”, e vocês acabaram de se conhecer."
+            },
+            {
+              "text": "Hola, Elena. De nada.",
+              "note": "De nada responde a gracias."
+            }
+          ],
+          "followUp": {
+            "who": "Elena",
+            "text": "¡Igualmente!"
+          },
+          "why": {
+            "rule": "Mucho gusto e encantado querem dizer “prazer em conhecer”. Mulher diz encantada.",
+            "example": {
+              "target": "Encantada de conocerte.",
+              "native": "Prazer em conhecer você."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensagem no grupo",
+          "text": "¡Hola a todos! Me llamo Iván y soy el nuevo vecino. ¡Hasta mañana!",
+          "question": "Quem é Iván?",
+          "answer": "O novo vizinho",
+          "wrong": [
+            {
+              "text": "O novo professor",
+              "note": "Vecino é “vizinho”."
+            },
+            {
+              "text": "Um amigo antigo",
+              "note": "Nuevo é “novo”: ele acabou de chegar."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "¿Cómo te llamas?",
+              "native": "Como você se chama?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Hola, me llamo Ana. Mucho gusto.",
+          "native": "Oi, eu me chamo Ana. Prazer.",
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Se llama Pilar.",
+              "native": "Ela se chama Pilar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Hasta mañana.",
+          "accepted": [
+            "Até amanhã"
+          ],
+          "traps": [
+            {
+              "match": "Até {logo|mais}",
+              "note": "Isso seria hasta luego. Mañana é “amanhã”."
+            }
+          ],
+          "why": {
+            "rule": "Em espanhol os cumprimentos são plurais: buenos días, buenas tardes, buenas noches.",
+            "example": {
+              "target": "Buenas tardes a todos.",
+              "native": "Boa tarde a todos."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u1-l2",
+      "kind": "lesson",
+      "title": "Yo soy, tú eres",
+      "goal": "Falar quem é quem",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l2-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "yo",
+              "b": "soy"
+            },
+            {
+              "a": "tú",
+              "b": "eres"
+            },
+            {
+              "a": "ella",
+              "b": "es"
+            },
+            {
+              "a": "nosotros",
+              "b": "somos"
+            },
+            {
+              "a": "ellos",
+              "b": "son"
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Soy Marta.",
+              "native": "Eu sou a Marta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Yo ___ Mateo.",
+          "native": "Eu sou o Mateo.",
+          "options": [
+            "soy",
+            "eres",
+            "es"
+          ],
+          "accepted": [
+            "soy"
+          ],
+          "traps": [
+            {
+              "match": "eres",
+              "note": "Eres acompanha tú."
+            },
+            {
+              "match": "es",
+              "note": "Es acompanha él, ella e usted."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Ella es mi hermana.",
+              "native": "Ela é minha irmã."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Você fala com um senhor de 80 anos. Como pergunta se ele é o senhor López?",
+          "answer": "¿Es usted el señor López?",
+          "wrong": [
+            {
+              "text": "¿Eres tú el señor López?",
+              "note": "Tú é informal. Com um senhor desconhecido, use usted."
+            },
+            {
+              "text": "¿Eres usted el señor López?",
+              "note": "Usted pede es, não eres."
+            }
+          ],
+          "why": {
+            "rule": "Tú é informal e pede eres. Usted é formal e pede es, como “o senhor, a senhora”.",
+            "example": {
+              "target": "¿Es usted la profesora?",
+              "native": "A senhora é a professora?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ela é minha amiga.",
+          "tokens": [
+            "Ella",
+            "es",
+            "mi",
+            "amiga",
+            "eres",
+            "mía",
+            "Él"
+          ],
+          "accepted": [
+            "Ella es mi amiga."
+          ],
+          "traps": [
+            {
+              "match": "Ella es mía amiga",
+              "note": "Antes do substantivo use mi. Mía vem sozinho: es mía."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "¿Eres Pablo?",
+              "native": "Você é o Pablo?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Él es Raúl y ella es Inés. Son hermanos.",
+          "question": "O que eles são um do outro?",
+          "answer": "Irmãos",
+          "wrong": [
+            {
+              "text": "Marido e mulher",
+              "note": "Hermanos é “irmãos”."
+            },
+            {
+              "text": "Colegas",
+              "note": "Colegas seria compañeros."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Somos amigos.",
+              "native": "Nós somos amigos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Nós somos amigos.",
+          "accepted": [
+            "{Nosotros |}somos amigos",
+            "{Nosotras |}somos amigas"
+          ],
+          "traps": [
+            {
+              "match": "Nosotros son amigos",
+              "note": "Son acompanha ellos. Com nosotros, somos."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Soy Marta.",
+              "native": "Eu sou a Marta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Eres la hermana de Luis?",
+          "native": "Você é a irmã do Luis?",
+          "accepted": [
+            "¿Eres la hermana de Luis?"
+          ],
+          "traps": [
+            {
+              "match": "Eres la hermana del Luis",
+              "note": "Nome próprio não leva artigo: de Luis."
+            }
+          ],
+          "why": {
+            "rule": "Tú é informal e pede eres. Usted é formal e pede es, como “o senhor, a senhora”.",
+            "example": {
+              "target": "¿Tú eres de aquí?",
+              "native": "Você é daqui?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Tú es muy simpática.",
+          "native": "Você é muito simpática.",
+          "accepted": [
+            "{Tú |}eres muy simpática",
+            "Usted es muy simpática"
+          ],
+          "traps": [
+            {
+              "match": "Tú soy muy simpática",
+              "note": "Soy é “eu sou”. Com tú, eres."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Ella es mi hermana.",
+              "native": "Ela é minha irmã."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na recepção do hotel, você confirma que é a pessoa da reserva.",
+          "lines": [
+            {
+              "who": "Recepcionista",
+              "text": "Buenos días. ¿Es usted Marcos Lima?"
+            }
+          ],
+          "answer": "Sí, soy yo.",
+          "wrong": [
+            {
+              "text": "Sí, es usted.",
+              "note": "Assim você diz que é o recepcionista."
+            },
+            {
+              "text": "Sí, eres yo.",
+              "note": "Com yo, use soy."
+            }
+          ],
+          "followUp": {
+            "who": "Recepcionista",
+            "text": "Bienvenido."
+          },
+          "why": {
+            "rule": "Tú é informal e pede eres. Usted é formal e pede es, como “o senhor, a senhora”.",
+            "example": {
+              "target": "Usted es muy amable.",
+              "native": "O senhor é muito gentil."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Legenda de foto",
+          "text": "Esta es mi familia: mi madre, Rosa, y mis hermanos, Leo y Nico. El perro se llama Sol.",
+          "question": "Quem é Sol?",
+          "answer": "O cachorro",
+          "wrong": [
+            {
+              "text": "Um irmão",
+              "note": "Os irmãos são Leo e Nico."
+            },
+            {
+              "text": "A mãe",
+              "note": "A mãe é Rosa."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "¿Eres Pablo?",
+              "native": "Você é o Pablo?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Ella es mi amiga y él es mi hermano.",
+          "native": "Ela é minha amiga, e ele é meu irmão.",
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Somos amigos.",
+              "native": "Nós somos amigos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Ellos no son mis padres.",
+          "accepted": [
+            "Eles não são {os |}meus pais"
+          ],
+          "traps": [
+            {
+              "match": "Eles não são {os |}meus {padres|parentes}",
+              "note": "Padres, aqui, é “pais”. Parentes é parientes."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Soy Marta.",
+              "native": "Eu sou a Marta."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u1-l3",
+      "kind": "lesson",
+      "title": "¿De dónde eres?",
+      "goal": "Dizer seu país e sua cidade",
+      "icon": "globe",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l3-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "Alemania",
+              "b": "Alemanha"
+            },
+            {
+              "a": "Francia",
+              "b": "França"
+            },
+            {
+              "a": "Japón",
+              "b": "Japão"
+            },
+            {
+              "a": "Suiza",
+              "b": "Suíça"
+            },
+            {
+              "a": "Suecia",
+              "b": "Suécia"
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Soy de Colombia.",
+              "native": "Eu sou da Colômbia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como perguntar “De onde você é?”",
+          "answer": "¿De dónde eres?",
+          "wrong": [
+            {
+              "text": "¿Dónde eres de?",
+              "note": "Em espanhol o de vem no começo, como em português."
+            },
+            {
+              "text": "¿De donde está?",
+              "note": "Origem usa ser: eres, não está."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "¿De dónde es usted?",
+              "native": "De onde o senhor é?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e03",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Soy ___ Brasil.",
+          "native": "Eu sou do Brasil.",
+          "options": [
+            "de",
+            "do",
+            "en"
+          ],
+          "accepted": [
+            "de"
+          ],
+          "traps": [
+            {
+              "match": "do",
+              "note": "Em espanhol é de Brasil, sem juntar com o artigo."
+            },
+            {
+              "match": "en",
+              "note": "En é “em”. Origem usa de."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Mis padres son de Cuba.",
+              "native": "Meus pais são de Cuba."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eles são do México.",
+          "tokens": [
+            "Ellos",
+            "son",
+            "de",
+            "México",
+            "do",
+            "somos",
+            "es"
+          ],
+          "accepted": [
+            "Ellos son de México."
+          ],
+          "traps": [
+            {
+              "match": "Ellos somos de México",
+              "note": "Somos acompanha nosotros. Com ellos, son."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Soy de Colombia.",
+              "native": "Eu sou da Colômbia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me llamo Sofía. Soy de Uruguay, pero vivo en Chile.",
+          "question": "De onde é Sofía?",
+          "answer": "Do Uruguai",
+          "wrong": [
+            {
+              "text": "Do Chile",
+              "note": "No Chile ela mora: vivo en Chile."
+            },
+            {
+              "text": "Do Paraguai",
+              "note": "O áudio diz Uruguay."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "¿De dónde es usted?",
+              "native": "De onde o senhor é?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu sou brasileira.",
+          "accepted": [
+            "{Yo soy|Soy} brasileña",
+            "{Yo soy|Soy} de Brasil"
+          ],
+          "traps": [
+            {
+              "match": "{Yo soy|Soy} brasilera",
+              "note": "Brasilera se usa em alguns países, mas a forma geral é brasileña."
+            },
+            {
+              "match": "{Yo soy|Soy} brasileira",
+              "note": "Isso é português. Em espanhol, brasileña, com ñ."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Lucía es argentina.",
+              "native": "Lucía é argentina."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e07",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "Brasil",
+              "b": "brasileño"
+            },
+            {
+              "a": "Argentina",
+              "b": "argentino"
+            },
+            {
+              "a": "Alemania",
+              "b": "alemán"
+            },
+            {
+              "a": "Francia",
+              "b": "francés"
+            },
+            {
+              "a": "Estados Unidos",
+              "b": "estadounidense"
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Mi padre es taxista.",
+              "native": "Meu pai é taxista."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "María es español.",
+          "native": "María é espanhola.",
+          "accepted": [
+            "María es española",
+            "María es de España"
+          ],
+          "traps": [
+            {
+              "match": "María es españolo",
+              "note": "O feminino leva -a: española."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Él es español.",
+              "native": "Ele é espanhol."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e09",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿De dónde son ustedes?",
+          "native": "De onde vocês são?",
+          "accepted": [
+            "¿De dónde son ustedes?"
+          ],
+          "traps": [
+            {
+              "match": "De dónde son usted",
+              "note": "O verbo son pede ustedes, no plural."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Mis padres son de Cuba.",
+              "native": "Meus pais são de Cuba."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e10",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No ônibus em Buenos Aires, alguém nota seu sotaque.",
+          "lines": [
+            {
+              "who": "Señora",
+              "text": "¡Qué acento tan lindo! ¿De dónde eres?"
+            }
+          ],
+          "answer": "Soy de Brasil, de Salvador.",
+          "wrong": [
+            {
+              "text": "Estoy de Brasil, de Salvador.",
+              "note": "Origem usa ser: soy."
+            },
+            {
+              "text": "Soy en Brasil, en Salvador.",
+              "note": "Origem usa de, não en."
+            }
+          ],
+          "followUp": {
+            "who": "Señora",
+            "text": "¡Me encanta Salvador!"
+          },
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Soy de Colombia.",
+              "native": "Eu sou da Colômbia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e11",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Crachás do congresso",
+          "text": "Dra. Marie Dubois, francesa. Dr. Hans Weber, alemán. Dra. Lucía Paz, peruana.",
+          "question": "De onde é o Dr. Weber?",
+          "answer": "Da Alemanha",
+          "wrong": [
+            {
+              "text": "Da França",
+              "note": "Da França é a Dra. Dubois."
+            },
+            {
+              "text": "Do Peru",
+              "note": "Do Peru é a Dra. Paz."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Ana es médica.",
+              "native": "Ana é médica."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l3-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Soy de Brasil. ¿Y tú, de dónde eres?",
+          "native": "Eu sou do Brasil. E você, de onde é?",
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "¿De dónde es usted?",
+              "native": "De onde o senhor é?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u1-l4",
+      "kind": "lesson",
+      "title": "¿A qué te dedicas?",
+      "goal": "Contar sua profissão",
+      "icon": "tools",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "cocinero",
+              "b": "cozinheiro"
+            },
+            {
+              "a": "abogado",
+              "b": "advogado"
+            },
+            {
+              "a": "camarero",
+              "b": "garçom"
+            },
+            {
+              "a": "enfermera",
+              "b": "enfermeira"
+            },
+            {
+              "a": "ingeniera",
+              "b": "engenheira"
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Soy cocinero.",
+              "native": "Eu sou cozinheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "O que quer dizer “¿A qué te dedicas?”",
+          "answer": "Qual é a sua profissão?",
+          "wrong": [
+            {
+              "text": "O que você está fazendo agora?",
+              "note": "Isso seria ¿qué estás haciendo?"
+            },
+            {
+              "text": "De que você gosta?",
+              "note": "Isso seria ¿qué te gusta?"
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "¿A qué se dedica tu madre?",
+              "native": "O que sua mãe faz?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e03",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi madre es ___.",
+          "native": "Minha mãe é advogada.",
+          "options": [
+            "abogada",
+            "abogado",
+            "advogada"
+          ],
+          "accepted": [
+            "abogada"
+          ],
+          "traps": [
+            {
+              "match": "abogado",
+              "note": "Com mi madre, use o feminino."
+            },
+            {
+              "match": "advogada",
+              "note": "Isso é português. Em espanhol, abogada."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Lucía es argentina.",
+              "native": "Lucía é argentina."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Meu irmão trabalha em um hospital.",
+          "tokens": [
+            "Mi",
+            "hermano",
+            "trabaja",
+            "en",
+            "un",
+            "hospital",
+            "em",
+            "irmão",
+            "trabajo"
+          ],
+          "accepted": [
+            "Mi hermano trabaja en un hospital."
+          ],
+          "traps": [
+            {
+              "match": "Mi hermano trabajo en un hospital",
+              "note": "Trabajo é “eu trabalho”. Com él, trabaja."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Trabajo en un banco.",
+              "native": "Eu trabalho em um banco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Soy estudiante y trabajo en un restaurante. Soy camarera.",
+          "question": "Em que a pessoa trabalha?",
+          "answer": "É garçonete",
+          "wrong": [
+            {
+              "text": "É cozinheira",
+              "note": "Cozinheira seria cocinera."
+            },
+            {
+              "text": "É professora",
+              "note": "Ela é estudante (estudiante), não professora."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Mi padre es taxista.",
+              "native": "Meu pai é taxista."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu sou professor.",
+          "accepted": [
+            "{Yo soy|Soy} {profesor|maestro}"
+          ],
+          "traps": [
+            {
+              "match": "{Yo soy|Soy} un profesor",
+              "note": "Profissão vai sem artigo: soy profesor."
+            },
+            {
+              "match": "{Yo soy|Soy} professor",
+              "note": "Em espanhol se escreve com um s só: profesor."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Soy cocinero.",
+              "native": "Eu sou cozinheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mi hija es ingeniera.",
+          "native": "Minha filha é engenheira.",
+          "accepted": [
+            "Mi hija es ingeniera."
+          ],
+          "traps": [
+            {
+              "match": "Mi hija es engeniera",
+              "note": "Se escreve com i: ingeniera."
+            },
+            {
+              "match": "Mi hijo es ingeniera",
+              "note": "Hijo é “filho”. O áudio diz hija."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Él es español.",
+              "native": "Ele é espanhol."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Él es un enfermero.",
+          "native": "Ele é enfermeiro.",
+          "accepted": [
+            "{Él es|Es} enfermero"
+          ],
+          "traps": [
+            {
+              "match": "Él es enfermera",
+              "note": "Enfermera é feminino. Com él, enfermero."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "¿A qué se dedica tu madre?",
+              "native": "O que sua mãe faz?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Num jantar, alguém puxa conversa. Você é médica.",
+          "lines": [
+            {
+              "who": "Jorge",
+              "text": "¿A qué te dedicas?"
+            }
+          ],
+          "answer": "Soy médica. ¿Y tú?",
+          "wrong": [
+            {
+              "text": "Me llamo médica. ¿Y tú?",
+              "note": "Me llamo é para o nome. Profissão é soy."
+            },
+            {
+              "text": "Soy de médica. ¿Y tú?",
+              "note": "De indica origem. Profissão vai direto: soy médica."
+            }
+          ],
+          "followUp": {
+            "who": "Jorge",
+            "text": "Soy abogado."
+          },
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Trabajo en un banco.",
+              "native": "Eu trabalho em um banco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Anúncio",
+          "text": "Buscamos cocinero o cocinera para restaurante en el centro. Trabajo de martes a sábado. Llamar a Carmen.",
+          "question": "Quem o restaurante procura?",
+          "answer": "Quem cozinhe",
+          "wrong": [
+            {
+              "text": "Quem atenda as mesas",
+              "note": "Garçom seria camarero."
+            },
+            {
+              "text": "Carmen",
+              "note": "Carmen é quem atende o telefone: llamar a Carmen."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Soy cocinero.",
+              "native": "Eu sou cozinheiro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Soy estudiante, y mi padre es taxista.",
+          "native": "Eu sou estudante, e meu pai é taxista.",
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "¿A qué se dedica tu madre?",
+              "native": "O que sua mãe faz?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Trabajo en una escuela.",
+          "accepted": [
+            "{Eu |}trabalho {em uma|numa} escola"
+          ],
+          "traps": [
+            {
+              "match": "{Eu |}trabalho {em um|num} escritório",
+              "note": "Escuela é “escola”. Escritório é oficina."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "Trabajo en un banco.",
+              "native": "Eu trabalho em um banco."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u1-l5",
+      "kind": "lesson",
+      "title": "¿Cómo se escribe?",
+      "goal": "Dar nome e telefone no hotel",
+      "icon": "key",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "dos",
+              "b": "2"
+            },
+            {
+              "a": "cuatro",
+              "b": "4"
+            },
+            {
+              "a": "siete",
+              "b": "7"
+            },
+            {
+              "a": "nueve",
+              "b": "9"
+            },
+            {
+              "a": "diez",
+              "b": "10"
+            }
+          ],
+          "why": {
+            "rule": "De 0 a 10: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Repare nos ditongos: siete, nueve.",
+            "example": {
+              "target": "La habitación siete, por favor.",
+              "native": "O quarto sete, por favor."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "No hotel, pedem “su apellido”. O que você informa?",
+          "answer": "Seu sobrenome",
+          "wrong": [
+            {
+              "text": "Seu apelido",
+              "note": "É um falso amigo. Apelido em espanhol é apodo."
+            },
+            {
+              "text": "Seu endereço",
+              "note": "Endereço é dirección."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "Mi apellido es García.",
+              "native": "Meu sobrenome é García."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e03",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi ___ es Rita y mi apellido es Alves.",
+          "native": "Meu nome é Rita, e meu sobrenome é Alves.",
+          "options": [
+            "nombre",
+            "nome",
+            "apodo"
+          ],
+          "accepted": [
+            "nombre"
+          ],
+          "traps": [
+            {
+              "match": "nome",
+              "note": "Isso é português. Em espanhol, nombre."
+            },
+            {
+              "match": "apodo",
+              "note": "Apodo é “apelido”."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "Su apodo es Pepe.",
+              "native": "O apelido dele é Pepe."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Como se escreve seu nome?",
+          "tokens": [
+            "Cómo",
+            "se",
+            "escribe",
+            "tu",
+            "nombre",
+            "nome",
+            "escrive",
+            "su"
+          ],
+          "accepted": [
+            "¿Cómo se escribe tu nombre?"
+          ],
+          "traps": [
+            {
+              "match": "Cómo se escribe tu nome",
+              "note": "“Nome” em espanhol é nombre."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Me llamo Andrés.",
+              "native": "Eu me chamo Andrés."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Su habitación es la número ocho. El desayuno es a las siete.",
+          "question": "Qual é o número do quarto?",
+          "answer": "8",
+          "wrong": [
+            {
+              "text": "7",
+              "note": "Sete é a hora do café da manhã."
+            },
+            {
+              "text": "18",
+              "note": "Dezoito é dieciocho. O áudio diz ocho."
+            }
+          ],
+          "why": {
+            "rule": "De 0 a 10: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Repare nos ditongos: siete, nueve.",
+            "example": {
+              "target": "Tengo dos maletas.",
+              "native": "Eu tenho duas malas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Meu telefone é 5 5 5, 0 2 9. (escreva os números por extenso)",
+          "accepted": [
+            "Mi {teléfono|número|número de teléfono} es {el |}cinco cinco cinco{,|} cero dos nueve"
+          ],
+          "traps": [
+            {
+              "match": "Mi teléfono es cinco cinco cinco cero dos nove",
+              "note": "Nove em espanhol é nueve."
+            }
+          ],
+          "why": {
+            "rule": "De 0 a 10: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Repare nos ditongos: siete, nueve.",
+            "example": {
+              "target": "Son las nueve.",
+              "native": "São nove horas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Cuál es su apellido?",
+          "native": "Qual é o seu sobrenome?",
+          "accepted": [
+            "¿Cuál es su apellido?"
+          ],
+          "traps": [
+            {
+              "match": "Cuál es su apelido",
+              "note": "Se escreve com ll e d: apellido."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "¿Cuál es tu apellido?",
+              "native": "Qual é o seu sobrenome?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Tengo sete maletas.",
+          "native": "Eu tenho sete malas.",
+          "accepted": [
+            "{Yo tengo|Tengo} siete maletas"
+          ],
+          "traps": [
+            {
+              "match": "Tengo siete malas",
+              "note": "Malas em espanhol quer dizer “más”. Bagagem é maletas."
+            }
+          ],
+          "why": {
+            "rule": "De 0 a 10: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Repare nos ditongos: siete, nueve.",
+            "example": {
+              "target": "La habitación siete, por favor.",
+              "native": "O quarto sete, por favor."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Check-in no hotel. Seu sobrenome é Dias.",
+          "lines": [
+            {
+              "who": "Recepcionista",
+              "text": "¿Me dice su apellido, por favor?"
+            }
+          ],
+          "answer": "Dias. Se escribe D, I, A, S.",
+          "wrong": [
+            {
+              "text": "Mi apodo es Dias.",
+              "note": "Apodo é “apelido”."
+            },
+            {
+              "text": "Son tres días.",
+              "note": "Isso é “são três dias”. Ele pediu o sobrenome."
+            }
+          ],
+          "followUp": {
+            "who": "Recepcionista",
+            "text": "Gracias. Habitación cinco."
+          },
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "Mi apellido es García.",
+              "native": "Meu sobrenome é García."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Ficha de hóspede",
+          "text": "Nombre: Paula. Apellidos: Nunes Rocha. País: Brasil. Teléfono: seis, uno, cuatro, tres.",
+          "question": "O que é Nunes Rocha?",
+          "answer": "O sobrenome",
+          "wrong": [
+            {
+              "text": "O apelido",
+              "note": "Apellidos são os sobrenomes."
+            },
+            {
+              "text": "O país",
+              "note": "O país é Brasil."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "Su apodo es Pepe.",
+              "native": "O apelido dele é Pepe."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Mi apellido es Costa.",
+          "native": "Meu sobrenome é Costa.",
+          "why": {
+            "rule": "Cuidado com os falsos amigos: apellido é “sobrenome”, e “apelido” é apodo.",
+            "example": {
+              "target": "¿Cuál es tu apellido?",
+              "native": "Qual é o seu sobrenome?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "¿Puede repetir, por favor?",
+          "accepted": [
+            "{Pode|O senhor pode|A senhora pode|Você pode|Poderia} repetir{,|} por favor"
+          ],
+          "traps": [
+            {
+              "match": "{Pode|Você pode} soletrar{,|} por favor",
+              "note": "Soletrar é deletrear. Repetir é igual nas duas línguas."
+            }
+          ],
+          "why": {
+            "rule": "De 0 a 10: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Repare nos ditongos: siete, nueve.",
+            "example": {
+              "target": "Tengo dos maletas.",
+              "native": "Eu tenho duas malas."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u1-l6",
+      "kind": "review",
+      "title": "En la frontera",
+      "goal": "Usar tudo ao chegar a um país",
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "es-a1-u1-l6-e01",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na imigração em Santiago, às 15h.",
+          "lines": [
+            {
+              "who": "Agente",
+              "text": "Buenas tardes. ¿De dónde es usted?"
+            }
+          ],
+          "answer": "Buenas tardes. Soy de Brasil.",
+          "wrong": [
+            {
+              "text": "Buenos días. Soy de Brasil.",
+              "note": "São 15h: buenas tardes."
+            },
+            {
+              "text": "Buenas tardes. Es de Brasil.",
+              "note": "Es é “ele é”. Para falar de si, soy."
+            }
+          ],
+          "followUp": {
+            "who": "Agente",
+            "text": "¿Y a qué se dedica?"
+          },
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Mis padres son de Cuba.",
+              "native": "Meus pais são de Cuba."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mis amigos ___ de Perú.",
+          "native": "Meus amigos são do Peru.",
+          "options": [
+            "son",
+            "somos",
+            "es"
+          ],
+          "accepted": [
+            "son"
+          ],
+          "traps": [
+            {
+              "match": "somos",
+              "note": "Somos inclui você: “nós somos”."
+            },
+            {
+              "match": "es",
+              "note": "Amigos é plural: son."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "Ella es mi hermana.",
+              "native": "Ela é minha irmã."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e03",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Buenas tardes, soy el doctor Vega. ¿Cómo se llama usted?",
+          "question": "O que ele quer saber?",
+          "answer": "Seu nome",
+          "wrong": [
+            {
+              "text": "Sua profissão",
+              "note": "Seria ¿a qué se dedica?"
+            },
+            {
+              "text": "Seu país",
+              "note": "Seria ¿de dónde es?"
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "¿Cómo te llamas?",
+              "native": "Como você se chama?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e04",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ela é argentina e é engenheira.",
+          "accepted": [
+            "{Ella es|Es} argentina y {es |}ingeniera"
+          ],
+          "traps": [
+            {
+              "match": "Ella es argentina e es ingeniera",
+              "note": "“E” em espanhol é y."
+            },
+            {
+              "match": "Ella es argentina y es una ingeniera",
+              "note": "Profissão vai sem artigo."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Ana es médica.",
+              "native": "Ana é médica."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e05",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "¿Cómo te llamas?",
+              "b": "Me llamo Bruno."
+            },
+            {
+              "a": "¿De dónde eres?",
+              "b": "Soy de Brasil."
+            },
+            {
+              "a": "¿A qué te dedicas?",
+              "b": "Soy abogado."
+            },
+            {
+              "a": "¿Cómo se escribe?",
+              "b": "B, R, U, N, O."
+            }
+          ],
+          "why": {
+            "rule": "Me llamo é “eu me chamo”. O ll soa como “lh” ou “j”, conforme o país.",
+            "example": {
+              "target": "Se llama Pilar.",
+              "native": "Ela se chama Pilar."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e06",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "¿Dónde eres?",
+          "native": "De onde você é?",
+          "accepted": [
+            "¿De dónde eres {tú|}?"
+          ],
+          "traps": [
+            {
+              "match": "De dónde estás",
+              "note": "Origem usa ser: eres."
+            }
+          ],
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "Soy de Colombia.",
+              "native": "Eu sou da Colômbia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e07",
+          "type": "build",
+          "skill": "writing",
+          "native": "Nós não somos espanhóis.",
+          "tokens": [
+            "Nosotros",
+            "no",
+            "somos",
+            "españoles",
+            "não",
+            "son",
+            "españols"
+          ],
+          "accepted": [
+            "Nosotros no somos españoles."
+          ],
+          "traps": [
+            {
+              "match": "Nosotros no son españoles",
+              "note": "Son acompanha ellos. Com nosotros, somos."
+            }
+          ],
+          "why": {
+            "rule": "Ser: yo soy, tú eres, él ou ella es, nosotros somos, ellos son. O pronome quase sempre some, porque o verbo já mostra a pessoa.",
+            "example": {
+              "target": "¿Eres Pablo?",
+              "native": "Você é o Pablo?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Es una estudiante francesa.",
+          "native": "É uma estudante francesa.",
+          "accepted": [
+            "Es una estudiante francesa."
+          ],
+          "traps": [
+            {
+              "match": "Es una estudianta francesa",
+              "note": "Estudiante não muda no feminino."
+            }
+          ],
+          "why": {
+            "rule": "Nacionalidade e profissão mudam com o gênero: brasileño e brasileña, profesor e profesora. Terminadas em -e ou -ista não mudam: estudiante, taxista.",
+            "example": {
+              "target": "Lucía es argentina.",
+              "native": "Lucía é argentina."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e09",
+          "type": "reading",
+          "skill": "reading",
+          "title": "E-mail à escola",
+          "text": "Hola, me llamo Tiago Ramos. Soy brasileño y soy cocinero. Mi teléfono es dos, cero, ocho, uno. ¡Hasta luego!",
+          "question": "O que Tiago não informa?",
+          "answer": "A idade",
+          "wrong": [
+            {
+              "text": "A profissão",
+              "note": "Ele informa: soy cocinero."
+            },
+            {
+              "text": "O telefone",
+              "note": "Ele informa: dos, cero, ocho, uno."
+            }
+          ],
+          "why": {
+            "rule": "Profissão vai sem artigo, como em português: soy enfermera. A pergunta é ¿a qué te dedicas?",
+            "example": {
+              "target": "¿A qué se dedica tu madre?",
+              "native": "O que sua mãe faz?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e10",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Uma mulher acaba de conhecer você. O que ela pode dizer?",
+          "answer": "Encantada.",
+          "wrong": [
+            {
+              "text": "Encantado.",
+              "note": "Encantado é dito por homem."
+            },
+            {
+              "text": "Encantadora.",
+              "note": "Encantadora é elogio: “encantadora”."
+            }
+          ],
+          "why": {
+            "rule": "Mucho gusto e encantado querem dizer “prazer em conhecer”. Mulher diz encantada.",
+            "example": {
+              "target": "Mucho gusto, Diego.",
+              "native": "Prazer, Diego."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Buenos días. Me llamo Rui y soy de Brasil.",
+          "native": "Bom dia. Eu me chamo Rui e sou do Brasil.",
+          "why": {
+            "rule": "Origem é ser de + lugar. A pergunta começa com o de: ¿De dónde eres?",
+            "example": {
+              "target": "¿De dónde es usted?",
+              "native": "De onde o senhor é?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u1-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "¿Usted es el camarero?",
+          "accepted": [
+            "{O senhor|Você} é o garçom"
+          ],
+          "traps": [
+            {
+              "match": "{O senhor|Você} é o cozinheiro",
+              "note": "Camarero é “garçom”. Cozinheiro é cocinero."
+            }
+          ],
+          "why": {
+            "rule": "Tú é informal e pede eres. Usted é formal e pede es, como “o senhor, a senhora”.",
+            "example": {
+              "target": "¿Es usted la profesora?",
+              "native": "A senhora é a professora?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

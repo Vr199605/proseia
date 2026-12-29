@@ -1,0 +1,835 @@
+{
+  "id": "es-c1-p2",
+  "lang": "es",
+  "level": "c1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "es-c1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reseña",
+      "text": "Una película cuyo final se adivina en el cartel, cuyos actores parecen haberlo visto y cuya duración supera las tres horas.",
+      "question": "Qual é a avaliação?",
+      "answer": "Muito negativa: previsível e longa",
+      "wrong": [
+        {
+          "text": "Um filme surpreendente",
+          "note": "O final se adivinha."
+        },
+        {
+          "text": "Curto e divertido",
+          "note": "Dura mais de três horas."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "La mujer en cuya casa dormí.",
+          "native": "A mulher em cuja casa dormi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "He limpiado la nevera, con lo cual no queda nada que cenar, lo cual explica que haya pedido pizza, por lo que no me riñas.",
+      "question": "Por que pediu pizza?",
+      "answer": "A limpeza deixou a geladeira vazia",
+      "wrong": [
+        {
+          "text": "A geladeira quebrou",
+          "note": "Foi limpa."
+        },
+        {
+          "text": "Para comemorar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Lo cual e lo que retomam a frase inteira.",
+        "example": {
+          "target": "No dijo nada, con lo cual me quedé igual.",
+          "native": "Não disse nada, com o que fiquei na mesma."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Quien haya tomado mi paraguas puede devolverlo. Quien lo necesite más que yo, también, pero que lo diga.",
+      "question": "O que o autor do aviso aceita?",
+      "answer": "Emprestar, se lhe disserem",
+      "wrong": [
+        {
+          "text": "Perder o guarda-chuva sem saber",
+          "note": "Quer que avisem."
+        },
+        {
+          "text": "Vender o guarda-chuva",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Fue ella quien lo dijo.",
+          "native": "Foi ela quem disse."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Buscamos a alguien que sepa arreglar ordenadores. Los que creen saber, que no llamen: ya tenemos tres en la oficina.",
+      "question": "Quem não deve ligar?",
+      "answer": "Quem só acha que sabe consertar",
+      "wrong": [
+        {
+          "text": "Quem sabe consertar",
+          "note": "É quem procuram."
+        },
+        {
+          "text": "Quem trabalha em escritório",
+          "note": "Não é o critério."
+        }
+      ],
+      "why": {
+        "rule": "Antecedente desconhecido ou negado pede subjuntivo.",
+        "example": {
+          "target": "No hay nada que me guste más.",
+          "native": "Não há nada de que eu goste mais."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na delegacia de achados.",
+      "lines": [
+        {
+          "who": "Empleado",
+          "text": "¿Cómo era el bolso?"
+        }
+      ],
+      "answer": "Uno cuya cremallera no cierra.",
+      "wrong": [
+        {
+          "text": "Uno que su cremallera no cierra cuyo.",
+          "note": "Cuya sozinho."
+        },
+        {
+          "text": "Uno cuyo cremallera no cierra.",
+          "note": "Cremallera é feminino."
+        }
+      ],
+      "followUp": {
+        "who": "Empleado",
+        "text": "Tengo cuarenta así."
+      },
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "El autor cuya obra admiro.",
+          "native": "O autor cuja obra admiro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Elogiando um prato.",
+      "lines": [
+        {
+          "who": "Invitado",
+          "text": "¡Qué tortilla!"
+        }
+      ],
+      "answer": "Felicite a mi marido, que es quien la ha hecho.",
+      "wrong": [
+        {
+          "text": "Felicite mi marido, quienes ha hecho.",
+          "note": "Quien, singular."
+        },
+        {
+          "text": "Felicita a quien mi marido hecho.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Invitado",
+        "text": "Que salga a saludar."
+      },
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Los amigos con quienes viajo.",
+          "native": "Os amigos com quem viajo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Un invento cuya utilidad desconozco.",
+      "accepted": [
+        "Um{a|} invenção cuja utilidade {eu |}{desconheço|não conheço|ignoro}",
+        "Um invento cuja utilidade {eu |}{desconheço|não conheço|ignoro}"
+      ],
+      "traps": [
+        {
+          "match": "Um invento cujo utilidade desconheço",
+          "note": "Utilidade é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "Un pueblo cuyos habitantes emigran.",
+          "native": "Um povoado cujos habitantes emigram."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "De ahí es de donde viene el ruido.",
+      "accepted": [
+        "{É daí|É de lá} que {vem|está vindo} o {barulho|ruído}",
+        "É de onde {vem|está vindo} o {barulho|ruído}",
+        "Daí é {que|de onde} {vem|está vindo} o {barulho|ruído}"
+      ],
+      "traps": [
+        {
+          "match": "De aí é de donde vem o ruído",
+          "note": "Em português: “é daí que”."
+        }
+      ],
+      "why": {
+        "rule": "Donde, como e cuando também são relativos.",
+        "example": {
+          "target": "Fue entonces cuando lo entendí.",
+          "native": "Foi então que entendi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quien me conoce sabe que no soy rencoroso. Quien me debe veinte euros desde mayo sabe que tengo buena memoria.",
+      "question": "O que a segunda frase sugere?",
+      "answer": "Que se lembra bem da dívida",
+      "wrong": [
+        {
+          "text": "Que perdoou a dívida",
+          "note": "Cita a memória."
+        },
+        {
+          "text": "Que deve dinheiro",
+          "note": "Devem a ele."
+        }
+      ],
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Quien avisa no es traidor.",
+          "native": "Quem avisa amigo é."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El tren salió a su hora, lo cual nadie esperaba, con lo que el andén se quedó lleno de gente puntualmente tarde.",
+      "question": "Por que muitos perderam o trem?",
+      "answer": "Contavam com o atraso habitual",
+      "wrong": [
+        {
+          "text": "O trem saiu atrasado",
+          "note": "Saiu na hora."
+        },
+        {
+          "text": "A plataforma fechou",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Lo cual e lo que retomam a frase inteira.",
+        "example": {
+          "target": "Lo que más valoro es la calma.",
+          "native": "O que mais valorizo é a calma."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Hay una puerta en mi oficina detrás de la cual, según la leyenda, hay una impresora que funciona.",
+      "question": "O que é lendário?",
+      "answer": "Uma impressora que funcione",
+      "wrong": [
+        {
+          "text": "A porta",
+          "note": "A porta existe."
+        },
+        {
+          "text": "O escritório",
+          "note": "Existe."
+        }
+      ],
+      "why": {
+        "rule": "El cual, la cual, los cuales: formais, úteis depois de preposição longa.",
+        "example": {
+          "target": "Había tres puertas, detrás de las cuales no había nada.",
+          "native": "Havia três portas, atrás das quais não havia nada."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Personas en cuyo criterio confío.",
+      "native": "Pessoas em cujo critério confio.",
+      "accepted": [
+        "Personas en cuyo criterio confío."
+      ],
+      "traps": [
+        {
+          "match": "Personas en cullo criterio confío",
+          "note": "Cuyo."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "La mujer en cuya casa dormí.",
+          "native": "A mulher em cuja casa dormi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Un plazo pasado el cual no se admiten reclamaciones.",
+      "native": "Um prazo após o qual não se aceitam reclamações.",
+      "accepted": [
+        "Un plazo pasado el cual no se admiten reclamaciones."
+      ],
+      "traps": [
+        {
+          "match": "Un plazo pasado el cual no se admite reclamaciones",
+          "note": "Admiten."
+        }
+      ],
+      "why": {
+        "rule": "El cual, la cual, los cuales: formais, úteis depois de preposição longa.",
+        "example": {
+          "target": "La razón por la cual me voy.",
+          "native": "A razão pela qual vou."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Haremos lo que sea menester.",
+      "native": "Faremos o que for preciso.",
+      "accepted": [
+        "Haremos lo que sea menester."
+      ],
+      "traps": [
+        {
+          "match": "Haremos lo que sea mester",
+          "note": "Menester."
+        }
+      ],
+      "why": {
+        "rule": "Antecedente desconhecido ou negado pede subjuntivo.",
+        "example": {
+          "target": "Haz lo que quieras.",
+          "native": "Faça o que quiser."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Un país ___ fronteras cambian a menudo.",
+      "native": "Um país cujas fronteiras mudam com frequência.",
+      "options": [
+        "cuyas",
+        "cuyo",
+        "cuya"
+      ],
+      "accepted": [
+        "cuyas"
+      ],
+      "traps": [
+        {
+          "match": "cuyo",
+          "note": "Fronteras: cuyas."
+        },
+        {
+          "match": "cuya",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "El autor cuya obra admiro.",
+          "native": "O autor cuja obra admiro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Las normas según las ___ se juzga han cambiado.",
+      "native": "As normas segundo as quais se julga mudaram.",
+      "options": [
+        "cuales",
+        "cual",
+        "que"
+      ],
+      "accepted": [
+        "cuales"
+      ],
+      "traps": [
+        {
+          "match": "cual",
+          "note": "Plural: cuales."
+        },
+        {
+          "match": "que",
+          "note": "Depois de según, el cual."
+        }
+      ],
+      "why": {
+        "rule": "El cual, la cual, los cuales: formais, úteis depois de preposição longa.",
+        "example": {
+          "target": "Los papeles sin los cuales no puedo.",
+          "native": "Os papéis sem os quais não posso."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Fuiste tú ___ insistió en venir.",
+      "native": "Foi você quem insistiu em vir.",
+      "options": [
+        "quien",
+        "que",
+        "cual"
+      ],
+      "accepted": [
+        "quien"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Com tú destacado: quien."
+        },
+        {
+          "match": "cual",
+          "note": "Falta artigo."
+        }
+      ],
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Fue ella quien lo dijo.",
+          "native": "Foi ela quem disse."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No existe aparato que ___ eso. (hacer)",
+      "native": "Não existe aparelho que faça isso.",
+      "options": [
+        "haga",
+        "hace",
+        "hará"
+      ],
+      "accepted": [
+        "haga"
+      ],
+      "traps": [
+        {
+          "match": "hace",
+          "note": "Existência negada: subjuntivo."
+        },
+        {
+          "match": "hará",
+          "note": "Subjuntivo: haga."
+        }
+      ],
+      "why": {
+        "rule": "Antecedente desconhecido ou negado pede subjuntivo.",
+        "example": {
+          "target": "Busco a alguien que sepa ruso.",
+          "native": "Procuro alguém que saiba russo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Con lo cual” equivale a:",
+      "answer": "de modo que",
+      "wrong": [
+        {
+          "text": "com o qual homem",
+          "note": "É neutro."
+        },
+        {
+          "text": "no entanto",
+          "note": "É consequência."
+        }
+      ],
+      "why": {
+        "rule": "Lo cual e lo que retomam a frase inteira.",
+        "example": {
+          "target": "Llegó tarde, lo cual no me sorprende.",
+          "native": "Chegou tarde, o que não me surpreende."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "El niño cuyos zapatos faltan.",
+      "wrong": [
+        {
+          "text": "El niño cuyo zapatos faltan.",
+          "note": "Plural: cuyos."
+        },
+        {
+          "text": "El niño cuyos los zapatos faltan.",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "Un pueblo cuyos habitantes emigran.",
+          "native": "Um povoado cujos habitantes emigram."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“De donde se deduce que miente” significa:",
+      "answer": "de onde se conclui que mente",
+      "wrong": [
+        {
+          "text": "de que lugar é o mentiroso",
+          "note": "É conclusão."
+        },
+        {
+          "text": "quando se descobre onde está",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Donde, como e cuando também são relativos.",
+        "example": {
+          "target": "El barrio donde crecí.",
+          "native": "O bairro onde cresci."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Es un autor que sus libros se venden solos.",
+      "native": "É um autor cujos livros se vendem sozinhos.",
+      "accepted": [
+        "Es un autor cuyos libros se venden solos"
+      ],
+      "traps": [
+        {
+          "match": "Es un autor cuyo libros se venden solos",
+          "note": "Cuyos."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "La mujer en cuya casa dormí.",
+          "native": "A mulher em cuja casa dormi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vi a tu primo y a su novia, la cual me contaron la noticia.",
+      "native": "Vi seu primo e a namorada, os quais me contaram a novidade.",
+      "accepted": [
+        "Vi a tu primo y a su novia, los cuales me contaron la noticia",
+        "Vi a tu primo y a su novia, quienes me contaron la noticia"
+      ],
+      "traps": [
+        {
+          "match": "Vi a tu primo y a su novia, el cual me contaron la noticia",
+          "note": "Plural: los cuales."
+        }
+      ],
+      "why": {
+        "rule": "El cual, la cual, los cuales: formais, úteis depois de preposição longa.",
+        "example": {
+          "target": "Había tres puertas, detrás de las cuales no había nada.",
+          "native": "Havia três portas, atrás das quais não havia nada."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Es el ordenador quien falla.",
+      "native": "É o computador que falha.",
+      "accepted": [
+        "Es el ordenador el que falla"
+      ],
+      "traps": [
+        {
+          "match": "Es el ordenador los que falla",
+          "note": "El que."
+        }
+      ],
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Los amigos con quienes viajo.",
+          "native": "Os amigos com quem viajo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Uma família cujos filhos viajam.",
+      "tokens": [
+        "Una",
+        "familia",
+        "cuyos",
+        "hijos",
+        "viajan",
+        "cuyas",
+        "los"
+      ],
+      "accepted": [
+        "Una familia cuyos hijos viajan"
+      ],
+      "traps": [
+        {
+          "match": "Una familia cuyos los hijos viajan",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "El autor cuya obra admiro.",
+          "native": "O autor cuja obra admiro."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Tudo o que você disse é verdade.",
+      "tokens": [
+        "Todo",
+        "lo",
+        "que",
+        "dijiste",
+        "es",
+        "verdad",
+        "el",
+        "cual"
+      ],
+      "accepted": [
+        "Todo lo que dijiste es verdad"
+      ],
+      "traps": [
+        {
+          "match": "Todo que dijiste es verdad",
+          "note": "Todo lo que."
+        }
+      ],
+      "why": {
+        "rule": "Lo cual e lo que retomam a frase inteira.",
+        "example": {
+          "target": "No dijo nada, con lo cual me quedé igual.",
+          "native": "Não disse nada, com o que fiquei na mesma."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Os que quiserem podem ficar.",
+      "tokens": [
+        "Los",
+        "que",
+        "quieran",
+        "pueden",
+        "quedarse",
+        "quieren",
+        "querrán"
+      ],
+      "accepted": [
+        "Los que quieran pueden quedarse"
+      ],
+      "traps": [
+        {
+          "match": "Los que querrán pueden quedarse",
+          "note": "Quieran."
+        }
+      ],
+      "why": {
+        "rule": "Antecedente desconhecido ou negado pede subjuntivo.",
+        "example": {
+          "target": "No hay nada que me guste más.",
+          "native": "Não há nada de que eu goste mais."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A empresa para a qual trabalho vai fechar.",
+      "accepted": [
+        "La empresa para la {cual|que} trabajo {va a cerrar|cerrará}"
+      ],
+      "traps": [
+        {
+          "match": "La empresa para lo cual trabajo va a cerrar",
+          "note": "La cual."
+        }
+      ],
+      "why": {
+        "rule": "El cual, la cual, los cuales: formais, úteis depois de preposição longa.",
+        "example": {
+          "target": "La razón por la cual me voy.",
+          "native": "A razão pela qual vou."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quem quiser café, que levante a mão.",
+      "accepted": [
+        "Quien quiera café, que levante la mano",
+        "El que quiera café, que levante la mano"
+      ],
+      "traps": [
+        {
+          "match": "Quien quiere café, que levanta la mano",
+          "note": "Quiera, levante."
+        }
+      ],
+      "why": {
+        "rule": "Quien e quienes: só pessoas. Quien no início vale por “aquele que”.",
+        "example": {
+          "target": "Quien avisa no es traidor.",
+          "native": "Quem avisa amigo é."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A cidade onde nasci mudou muito.",
+      "accepted": [
+        "La ciudad {donde|en la que|en que} nací ha cambiado mucho"
+      ],
+      "traps": [
+        {
+          "match": "La ciudad onde nací ha cambiado mucho",
+          "note": "Donde."
+        }
+      ],
+      "why": {
+        "rule": "Donde, como e cuando também são relativos.",
+        "example": {
+          "target": "La forma como mira.",
+          "native": "O jeito como olha."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ese hombre, cuyo nombre no recuerdo, me saluda siempre.",
+      "native": "Esse homem, cujo nome não lembro, sempre me cumprimenta.",
+      "why": {
+        "rule": "Cuyo = “cujo”. Concorda com a coisa possuída, não com o dono, e dispensa artigo.",
+        "example": {
+          "target": "Un pueblo cuyos habitantes emigran.",
+          "native": "Um povoado cujos habitantes emigram."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Y eso fue todo lo que pasó.",
+      "native": "E foi tudo o que aconteceu.",
+      "why": {
+        "rule": "Lo cual e lo que retomam a frase inteira.",
+        "example": {
+          "target": "Lo que más valoro es la calma.",
+          "native": "O que mais valorizo é a calma."
+        }
+      }
+    }
+  ]
+}

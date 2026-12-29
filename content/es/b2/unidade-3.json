@@ -1,0 +1,2351 @@
+{
+  "id": "es-b2-u3",
+  "lang": "es",
+  "level": "b2",
+  "number": 3,
+  "title": "Algo habrá pasado",
+  "objective": "Fazer suposições e reagir a novidades",
+  "vocabulary": [
+    {
+      "term": "sartén",
+      "native": "frigideira",
+      "example": {
+        "target": "Devuélveme la sartén.",
+        "native": "Devolva-me a frigideira."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "presupuesto",
+      "native": "orçamento",
+      "example": {
+        "target": "Poco presupuesto.",
+        "native": "Pouco orçamento."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "gafas",
+      "native": "óculos",
+      "example": {
+        "target": "No veo mis gafas.",
+        "native": "Não acho meus óculos."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "agotado",
+      "native": "exausto",
+      "example": {
+        "target": "Estoy agotado.",
+        "native": "Estou exausto."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "miga",
+      "native": "migalha",
+      "example": {
+        "target": "Hay migas.",
+        "native": "Há migalhas."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "ceja",
+      "native": "sobrancelha",
+      "example": {
+        "target": "Levanta la ceja.",
+        "native": "Levanta a sobrancelha."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "grúa",
+      "native": "guincho",
+      "example": {
+        "target": "Se lo llevó la grúa.",
+        "native": "O guincho levou."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "liado",
+      "native": "enrolado",
+      "example": {
+        "target": "He estado liado.",
+        "native": "Andei enrolado."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "calcetín",
+      "native": "meia",
+      "example": {
+        "target": "Falta un calcetín.",
+        "native": "Falta uma meia."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "planta",
+      "native": "andar",
+      "example": {
+        "target": "La tercera planta.",
+        "native": "O terceiro andar."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "encender",
+      "native": "ligar",
+      "example": {
+        "target": "Enciende la luz.",
+        "native": "Acenda a luz."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "culpar",
+      "native": "culpar",
+      "example": {
+        "target": "No me culpes.",
+        "native": "Não me culpe."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "gemelos",
+      "native": "gêmeos",
+      "example": {
+        "target": "Tienen gemelos.",
+        "native": "Têm gêmeos."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "falta",
+      "native": "erro",
+      "example": {
+        "target": "La misma falta.",
+        "native": "O mesmo erro."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "silla",
+      "native": "cadeira",
+      "example": {
+        "target": "Traed sillas.",
+        "native": "Tragam cadeiras."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "beca",
+      "native": "bolsa de estudos",
+      "example": {
+        "target": "Me dan una beca.",
+        "native": "Ganho uma bolsa."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "refrescar",
+      "native": "esfriar",
+      "example": {
+        "target": "Va a refrescar.",
+        "native": "Vai esfriar."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "congelador",
+      "native": "congelador",
+      "example": {
+        "target": "En el congelador.",
+        "native": "No congelador."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "extranjero",
+      "native": "estrangeiro",
+      "example": {
+        "target": "Son extranjeros.",
+        "native": "São estrangeiros."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "descartar",
+      "native": "descartar",
+      "example": {
+        "target": "No lo descarto.",
+        "native": "Não descarto."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "futuroprob",
+      "title": "Futuro de probabilidad",
+      "explanation": [
+        "Os tempos futuros e condicionais fazem suposições."
+      ],
+      "table": {
+        "head": [
+          "Quando",
+          "Forma"
+        ],
+        "rows": [
+          [
+            "agora",
+            "estará"
+          ],
+          [
+            "já concluído",
+            "habrá estado"
+          ],
+          [
+            "passado",
+            "estaría"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Serán las ocho.",
+          "native": "Devem ser oito."
+        },
+        {
+          "target": "Serían las ocho.",
+          "native": "Deviam ser oito."
+        }
+      ],
+      "watchOut": "Não use puede que junto com o futuro."
+    },
+    {
+      "id": "perfsubj",
+      "title": "Perfecto de subjuntivo",
+      "explanation": [
+        "Haya mais particípio."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Forma"
+        ],
+        "rows": [
+          [
+            "yo",
+            "haya visto"
+          ],
+          [
+            "tú",
+            "hayas visto"
+          ],
+          [
+            "él ella",
+            "haya visto"
+          ],
+          [
+            "nosotros",
+            "hayamos visto"
+          ],
+          [
+            "ellos",
+            "hayan visto"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Cuando hayas terminado.",
+          "native": "Quando tiver terminado."
+        },
+        {
+          "target": "No conozco a nadie que haya ido.",
+          "native": "Não conheço ninguém que tenha ido."
+        }
+      ],
+      "watchOut": "Haya é do verbo haber; halla é de hallar."
+    },
+    {
+      "id": "posibilidad",
+      "title": "Posibilidad",
+      "explanation": [
+        "O marcador decide o modo."
+      ],
+      "table": {
+        "head": [
+          "Marcador",
+          "Modo"
+        ],
+        "rows": [
+          [
+            "puede que",
+            "subjuntivo"
+          ],
+          [
+            "es posible que",
+            "subjuntivo"
+          ],
+          [
+            "a lo mejor",
+            "indicativo"
+          ],
+          [
+            "quizá",
+            "os dois"
+          ],
+          [
+            "seguro que",
+            "indicativo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Igual viene.",
+          "native": "Vai ver ele vem."
+        },
+        {
+          "target": "Lo mismo no abre.",
+          "native": "Vai ver não abre."
+        }
+      ],
+      "watchOut": "Depois do verbo, quizá leva indicativo."
+    },
+    {
+      "id": "debede",
+      "title": "Deber e deber de",
+      "explanation": [
+        "Obrigação ou palpite."
+      ],
+      "table": {
+        "head": [
+          "Estrutura",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "deber + infinitivo",
+            "obrigação"
+          ],
+          [
+            "deber de + infinitivo",
+            "suposição"
+          ],
+          [
+            "tener que + infinitivo",
+            "necessidade"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Debe de tener frío.",
+          "native": "Deve estar com frio."
+        },
+        {
+          "target": "Tienes que probarlo.",
+          "native": "Você tem que provar."
+        }
+      ],
+      "watchOut": "Na fala muita gente mistura, mas na escrita a diferença é cuidada."
+    }
+  ],
+  "dialogue": {
+    "title": "El portal",
+    "setting": "Dois vizinhos, Charo e Benito, investigam um pacote misterioso no hall do prédio.",
+    "lines": [
+      {
+        "who": "Charo",
+        "text": "¿Has visto esa caja?",
+        "native": "Você viu essa caixa?"
+      },
+      {
+        "who": "Benito",
+        "text": "Será del cartero.",
+        "native": "Deve ser do carteiro."
+      },
+      {
+        "who": "Charo",
+        "text": "Lleva dos días ahí. Qué raro que no la haya recogido nadie.",
+        "native": "Está há dois dias aí. Estranho ninguém ter pegado."
+      },
+      {
+        "who": "Benito",
+        "text": "A lo mejor están de viaje.",
+        "native": "Vai ver estão viajando."
+      },
+      {
+        "who": "Charo",
+        "text": "Hace un ruido.",
+        "native": "Está fazendo um barulho."
+      },
+      {
+        "who": "Benito",
+        "text": "Puede que sea un reloj.",
+        "native": "Pode ser um relógio."
+      },
+      {
+        "who": "Charo",
+        "text": "O un animal. Habrá que abrirla.",
+        "native": "Ou um bicho. Vai ser preciso abrir."
+      },
+      {
+        "who": "Benito",
+        "text": "No vaya a ser que sea de la del quinto.",
+        "native": "Vai que é da mulher do quinto."
+      },
+      {
+        "who": "Charo",
+        "text": "Es un cepillo eléctrico.",
+        "native": "É uma escova elétrica."
+      },
+      {
+        "who": "Benito",
+        "text": "Que se habrá encendido de la emoción.",
+        "native": "Que deve ter ligado de emoção."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-b2-u3-l1",
+      "kind": "lesson",
+      "title": "Serán las dos",
+      "goal": "Supor sobre o agora",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "No contesta: ___ en una reunión.",
+          "native": "Não atende: deve estar numa reunião.",
+          "options": [
+            "estará",
+            "estaría",
+            "esté"
+          ],
+          "accepted": [
+            "estará"
+          ],
+          "traps": [
+            {
+              "match": "estaría",
+              "note": "Sobre o agora: futuro."
+            },
+            {
+              "match": "esté",
+              "note": "Falta um verbo que peça subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Estará en casa.",
+              "native": "Deve estar em casa."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Tendrá hambre”, dito agora sobre um bebê que chora, indica:",
+          "answer": "uma suposição sobre o presente",
+          "wrong": [
+            {
+              "text": "uma previsão para o ano que vem",
+              "note": "Aqui fala do agora."
+            },
+            {
+              "text": "uma ordem",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Tendrá unos treinta.",
+              "native": "Deve ter uns trinta."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "será",
+              "b": "deve ser"
+            },
+            {
+              "a": "habrá",
+              "b": "deve haver"
+            },
+            {
+              "a": "sabrá",
+              "b": "deve saber"
+            },
+            {
+              "a": "querrá",
+              "b": "deve querer"
+            },
+            {
+              "a": "vendrá de",
+              "b": "deve estar vindo de"
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "¿Quién será?",
+              "native": "Quem será?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Que horas devem ser?",
+          "tokens": [
+            "Qué",
+            "hora",
+            "será",
+            "es",
+            "hay"
+          ],
+          "accepted": [
+            "Qué hora será"
+          ],
+          "traps": [
+            {
+              "match": "Qué horas serán",
+              "note": "Em espanhol: qué hora."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Estará en casa.",
+              "native": "Deve estar em casa."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Llaman al timbre a las once de la noche. Será el vecino, que querrá sal, o será mi ex, que querrá la sartén. No abro a ninguno de los dos.",
+          "question": "Quem fala sabe quem está à porta?",
+          "answer": "Não, está supondo",
+          "wrong": [
+            {
+              "text": "Sim, é o vizinho",
+              "note": "Será indica hipótese."
+            },
+            {
+              "text": "Sim, é o ex",
+              "note": "Também é hipótese."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Tendrá unos treinta.",
+              "native": "Deve ter uns trinta."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Deve ter uns cinquenta anos.",
+          "accepted": [
+            "Tendrá unos cincuenta años",
+            "Debe de tener unos cincuenta años"
+          ],
+          "traps": [
+            {
+              "match": "Tendrá unos cincuenta anos",
+              "note": "Años, com ñ."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "¿Quién será?",
+              "native": "Quem será?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Qué estará haciendo ahora?",
+          "native": "O que será que está fazendo agora?",
+          "accepted": [
+            "¿Qué estará haciendo ahora?"
+          ],
+          "traps": [
+            {
+              "match": "¿Qué estará asiendo ahora",
+              "note": "Haciendo."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Estará en casa.",
+              "native": "Deve estar em casa."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "No ha venido; estaría enfermo ahora.",
+          "native": "Não veio; deve estar doente.",
+          "accepted": [
+            "No ha venido; estará enfermo"
+          ],
+          "traps": [
+            {
+              "match": "No ha venido; esté enfermo",
+              "note": "Estará."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Tendrá unos treinta.",
+              "native": "Deve ter uns trinta."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um pacote sem remetente.",
+          "lines": [
+            {
+              "who": "Compañera",
+              "text": "¿Quién te manda esto?"
+            }
+          ],
+          "answer": "Será algún admirador con poco presupuesto.",
+          "wrong": [
+            {
+              "text": "Sea algún admirador con poco presupuesto.",
+              "note": "Suposição: futuro."
+            },
+            {
+              "text": "Fuera algún admirador mañana.",
+              "note": "Frase sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Compañera",
+            "text": "Es una factura."
+          },
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "¿Quién será?",
+              "native": "Quem será?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Teorías en el portal",
+          "text": "El del segundo lleva tres noches encendiendo la luz a las cuatro. Tendrá un bebé, dice la portera. Estudiará oposiciones, opina el cartero. Yo creo que ha comprado un sofá demasiado cómodo y se despierta en él.",
+          "question": "O que têm em comum as três explicações?",
+          "answer": "São palpites sem confirmação",
+          "wrong": [
+            {
+              "text": "São fatos confirmados pelo morador",
+              "note": "Ninguém perguntou a ele."
+            },
+            {
+              "text": "Todas falam de um bebê",
+              "note": "Só a da porteira."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Estará en casa.",
+              "native": "Deve estar em casa."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "No sé dónde estarán mis gafas.",
+          "native": "Não sei onde devem estar os meus óculos.",
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Tendrá unos treinta.",
+              "native": "Deve ter uns trinta."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Estarás agotado después del viaje.",
+          "accepted": [
+            "{Você |}{deve estar|deve estar muito} {exausto|esgotado|acabado|cansadíssimo}{ depois| após} da viagem",
+            "{Você |}deve estar {exausto|esgotado} {depois|após} da viagem"
+          ],
+          "traps": [
+            {
+              "match": "Estarás agotado no depósito",
+              "note": "Agotado aqui é “exausto”."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "¿Quién será?",
+              "native": "Quem será?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-b2-u3-l2",
+      "kind": "lesson",
+      "title": "Se habrá perdido",
+      "goal": "Supor o que aconteceu",
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Qué raro que no esté: ___ salido a comprar.",
+          "native": "Que estranho não estar: deve ter saído para comprar.",
+          "options": [
+            "habrá",
+            "haya",
+            "habría de"
+          ],
+          "accepted": [
+            "habrá"
+          ],
+          "traps": [
+            {
+              "match": "haya",
+              "note": "Sem “que”, usa-se o futuro."
+            },
+            {
+              "match": "habría de",
+              "note": "Suposição sobre algo recente: habrá."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Se le habrá olvidado” quer dizer:",
+          "answer": "ele deve ter esquecido",
+          "wrong": [
+            {
+              "text": "ele vai esquecer amanhã",
+              "note": "Fala de algo já passado."
+            },
+            {
+              "text": "ele pediu para esquecer",
+              "note": "Não."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "habrá llegado",
+              "b": "já deve ter chegado"
+            },
+            {
+              "a": "habrá visto",
+              "b": "deve ter visto"
+            },
+            {
+              "a": "habrán cerrado",
+              "b": "devem ter fechado"
+            },
+            {
+              "a": "habrás dicho",
+              "b": "você deve ter dito"
+            },
+            {
+              "a": "habremos pasado",
+              "b": "devemos ter passado"
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "¿Dónde lo habré puesto?",
+              "native": "Onde será que coloquei?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Onde será que deixei as chaves?",
+          "tokens": [
+            "Dónde",
+            "habré",
+            "dejado",
+            "las",
+            "llaves",
+            "haya",
+            "que"
+          ],
+          "accepted": [
+            "Dónde habré dejado las llaves"
+          ],
+          "traps": [
+            {
+              "match": "Dónde haya dejado las llaves",
+              "note": "Habré."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi hijo dice que no ha tocado el bizcocho. Lo dirá en serio, pero lleva migas en las cejas. Se habrá acercado mucho a mirarlo.",
+          "question": "Em que quem fala acredita?",
+          "answer": "Que o filho comeu o bolo",
+          "wrong": [
+            {
+              "text": "Que o filho só olhou",
+              "note": "É ironia."
+            },
+            {
+              "text": "Que o bolo sumiu sozinho",
+              "note": "Há migalhas nele."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eles já devem ter jantado.",
+          "accepted": [
+            "{Ya habrán cenado|Habrán cenado ya}"
+          ],
+          "traps": [
+            {
+              "match": "Ya habrán cenando",
+              "note": "Cenado."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "¿Dónde lo habré puesto?",
+              "native": "Onde será que coloquei?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Se habrá quedado sin batería.",
+          "native": "Deve ter ficado sem bateria.",
+          "accepted": [
+            "Se habrá quedado sin batería."
+          ],
+          "traps": [
+            {
+              "match": "Se abrá quedado sin batería",
+              "note": "Habrá, com h."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "No coge el teléfono; se habrá durmiendo.",
+          "native": "Não atende; deve ter pegado no sono.",
+          "accepted": [
+            "No coge el teléfono; se habrá dormido"
+          ],
+          "traps": [
+            {
+              "match": "No coge el teléfono; se haya dormido",
+              "note": "Habrá."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "O carro não está onde ficou.",
+          "lines": [
+            {
+              "who": "Pareja",
+              "text": "Aquí aparcamos, ¿no?"
+            }
+          ],
+          "answer": "Sí. Se lo habrá llevado la grúa.",
+          "wrong": [
+            {
+              "text": "Sí. Se lo haya llevado la grúa.",
+              "note": "Suposição sem “que”: futuro perfeito."
+            },
+            {
+              "text": "Sí. La grúa habrá lo llevando.",
+              "note": "Se lo habrá llevado."
+            }
+          ],
+          "followUp": {
+            "who": "Pareja",
+            "text": "O el anterior dueño, por nostalgia."
+          },
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "¿Dónde lo habré puesto?",
+              "native": "Onde será que coloquei?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensaje sin respuesta",
+          "text": "Le escribí el lunes. Habrá estado liada, pensé. El miércoles supuse que habría cambiado de número. Hoy he visto que ha subido doce fotos de su desayuno. Habrá desayunado muy ocupada.",
+          "question": "Com que tom termina o texto?",
+          "answer": "Irônico: ela não parece tão ocupada",
+          "wrong": [
+            {
+              "text": "Preocupado com a saúde dela",
+              "note": "Ela publica fotos."
+            },
+            {
+              "text": "Compreensivo, sem reservas",
+              "note": "A última frase ironiza."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Ya habrás oído lo de Marta.",
+          "native": "Você já deve ter ouvido sobre a Marta.",
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Se habrán equivocado de piso.",
+          "accepted": [
+            "{Eles |}{devem ter se enganado|devem ter errado} {de|o} {andar|apartamento}"
+          ],
+          "traps": [
+            {
+              "match": "Vão se equivocar do piso",
+              "note": "Habrán fala do que já houve."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "¿Dónde lo habré puesto?",
+              "native": "Onde será que coloquei?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-b2-u3-l3",
+      "kind": "lesson",
+      "title": "Puede que haya…",
+      "goal": "Falar de possibilidades",
+      "icon": "cloud",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Puede que ya ___ cerrado la farmacia.",
+          "native": "Pode ser que a farmácia já tenha fechado.",
+          "options": [
+            "haya",
+            "habrá",
+            "ha"
+          ],
+          "accepted": [
+            "haya"
+          ],
+          "traps": [
+            {
+              "match": "habrá",
+              "note": "Depois de puede que: subjuntivo."
+            },
+            {
+              "match": "ha",
+              "note": "Puede que pede haya."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Me alegro de que hayas venido.",
+              "native": "Que bom que você veio."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa?",
+          "answer": "A lo mejor viene mañana.",
+          "wrong": [
+            {
+              "text": "A lo mejor venga mañana.",
+              "note": "A lo mejor pede indicativo."
+            },
+            {
+              "text": "Puede que viene mañana.",
+              "note": "Puede que pede venga."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Puede que venga.",
+              "native": "Pode ser que venha."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "puede que",
+              "b": "pode ser que"
+            },
+            {
+              "a": "a lo mejor",
+              "b": "talvez, quem sabe"
+            },
+            {
+              "a": "seguro que",
+              "b": "com certeza"
+            },
+            {
+              "a": "lo más probable es que",
+              "b": "o mais provável é que"
+            },
+            {
+              "a": "vete tú a saber",
+              "b": "vai saber"
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Es posible que lo sepa.",
+              "native": "É possível que saiba."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "É possível que eles não tenham visto.",
+          "tokens": [
+            "Es",
+            "posible",
+            "que",
+            "no",
+            "lo",
+            "hayan",
+            "visto",
+            "han",
+            "habrán"
+          ],
+          "accepted": [
+            "Es posible que no lo hayan visto"
+          ],
+          "traps": [
+            {
+              "match": "Es posible que no lo han visto",
+              "note": "Hayan."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "A lo mejor viene.",
+              "native": "Talvez venha."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Quizá el problema sea la impresora. Quizá sea el cable. A lo mejor, y lo digo con cariño, es que no la has encendido.",
+          "question": "Qual é a terceira hipótese?",
+          "answer": "Que o aparelho está desligado",
+          "wrong": [
+            {
+              "text": "Que o cabo está quebrado",
+              "note": "É a segunda."
+            },
+            {
+              "text": "Que falta papel",
+              "note": "Não se cita."
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Quizá tengas razón.",
+              "native": "Talvez você tenha razão."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Talvez ele não saiba.",
+          "accepted": [
+            "{Quizá|Quizás|Tal vez} {él |}no {lo |}sepa",
+            "A lo mejor {él |}no {lo |}sabe",
+            "Puede que {él |}no {lo |}sepa"
+          ],
+          "traps": [
+            {
+              "match": "A lo mejor no lo sepa",
+              "note": "A lo mejor + indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Puede que venga.",
+              "native": "Pode ser que venha."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e07",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 60 palavras, três explicações possíveis para um mistério da sua casa ou do trabalho.",
+          "minWords": 60,
+          "model": "En mi casa desaparecen los calcetines, siempre de uno en uno. La primera teoría es que se habrán quedado dentro de las fundas del edredón. También puede que el gato los haya escondido debajo del sofá, porque lo he visto muy satisfecho. La tercera, y la más probable, es que yo los deje por ahí y luego prefiera culpar al gato.",
+          "checklist": [
+            "Descrevi o mistério",
+            "Usei habrá + particípio",
+            "Usei puede que com subjuntivo",
+            "Disse qual hipótese acho mais provável"
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Puede ser que ha perdido el tren.",
+          "native": "Pode ser que tenha perdido o trem.",
+          "accepted": [
+            "Puede {ser |}que haya perdido el tren"
+          ],
+          "traps": [
+            {
+              "match": "Puede ser que habrá perdido el tren",
+              "note": "Haya."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Es posible que lo sepa.",
+              "native": "É possível que saiba."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Uma luz acesa no escritório.",
+          "lines": [
+            {
+              "who": "Vigilante",
+              "text": "Hay alguien en la tercera planta."
+            }
+          ],
+          "answer": "A lo mejor es el equipo de limpieza.",
+          "wrong": [
+            {
+              "text": "A lo mejor sea el equipo de limpieza.",
+              "note": "A lo mejor + indicativo."
+            },
+            {
+              "text": "Puede el equipo que limpia sea.",
+              "note": "Puede que sea."
+            }
+          ],
+          "followUp": {
+            "who": "Vigilante",
+            "text": "Vienen por la mañana."
+          },
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "A lo mejor viene.",
+              "native": "Talvez venha."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Columna",
+          "text": "Dicen que dentro de veinte años quizá trabajemos cuatro días. Es posible. También es posible que trabajemos cuatro días cada tres, gracias a una aplicación muy útil que nos permitirá contestar correos en la ducha.",
+          "question": "Qual é o receio do autor?",
+          "answer": "Que a tecnologia aumente o trabalho",
+          "wrong": [
+            {
+              "text": "Que se trabalhe pouco demais",
+              "note": "É o contrário."
+            },
+            {
+              "text": "Que acabem os chuveiros",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Tal vez es tarde.",
+              "native": "Talvez seja tarde."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Espero que no te hayas enfadado.",
+          "native": "Espero que você não tenha se irritado.",
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "No creo que haya salido.",
+              "native": "Não acho que tenha saído."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Vete tú a saber dónde estará.",
+          "accepted": [
+            "Vai saber {onde |por onde }{está|ele está|ela está|anda|estará}"
+          ],
+          "traps": [
+            {
+              "match": "Vá tu a saber onde",
+              "note": "É a expressão “vai saber”."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Puede que venga.",
+              "native": "Pode ser que venha."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-b2-u3-l4",
+      "kind": "lesson",
+      "title": "Me alegro de que hayas venido",
+      "goal": "Reagir ao que já aconteceu",
+      "icon": "heart",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Siento mucho que ___ perdido el empleo. (tú)",
+          "native": "Sinto muito que você tenha perdido o emprego.",
+          "options": [
+            "hayas",
+            "has",
+            "habrás"
+          ],
+          "accepted": [
+            "hayas"
+          ],
+          "traps": [
+            {
+              "match": "has",
+              "note": "Reação pede subjuntivo."
+            },
+            {
+              "match": "habrás",
+              "note": "Depois de siento que: hayas."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Espero que hayáis comido.",
+              "native": "Espero que vocês tenham comido."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“No me creo que hayan ganado” expressa:",
+          "answer": "surpresa com uma vitória",
+          "wrong": [
+            {
+              "text": "certeza de que perderam",
+              "note": "A vitória é dada, mas surpreende."
+            },
+            {
+              "text": "um desejo de que ganhem",
+              "note": "Já aconteceu."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Me alegro de que hayas venido.",
+              "native": "Que bom que você veio."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "qué bien que",
+              "b": "que bom que"
+            },
+            {
+              "a": "qué raro que",
+              "b": "que estranho que"
+            },
+            {
+              "a": "me extraña que",
+              "b": "estranho que"
+            },
+            {
+              "a": "no me creo que",
+              "b": "não acredito que"
+            },
+            {
+              "a": "menos mal que",
+              "b": "ainda bem que"
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "No creo que haya salido.",
+              "native": "Não acho que tenha saído."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Que estranho ela não ter ligado.",
+          "tokens": [
+            "Qué",
+            "raro",
+            "que",
+            "no",
+            "haya",
+            "llamado",
+            "ha",
+            "habrá"
+          ],
+          "accepted": [
+            "Qué raro que no haya llamado"
+          ],
+          "traps": [
+            {
+              "match": "Qué raro que no ha llamado",
+              "note": "Haya."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Espero que hayáis comido.",
+              "native": "Espero que vocês tenham comido."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me alegro de que hayáis venido los doce. Me alegro un poco menos de que no hayáis traído sillas.",
+          "question": "Qual é o problema da anfitriã?",
+          "answer": "Faltam lugares para sentar",
+          "wrong": [
+            {
+              "text": "Faltam convidados",
+              "note": "Vieram os doze."
+            },
+            {
+              "text": "Trouxeram cadeiras demais",
+              "note": "Não trouxeram."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Me alegro de que hayas venido.",
+              "native": "Que bom que você veio."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Não acredito que você tenha feito isso.",
+          "accepted": [
+            "No {me |}{creo|puedo creer} que hayas hecho {eso|esto}"
+          ],
+          "traps": [
+            {
+              "match": "No creo que has hecho eso",
+              "note": "Hayas."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "No creo que haya salido.",
+              "native": "Não acho que tenha saído."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Ojalá no haya pasado nada grave.",
+          "native": "Tomara que não tenha acontecido nada grave.",
+          "accepted": [
+            "Ojalá no haya pasado nada grave."
+          ],
+          "traps": [
+            {
+              "match": "Ojalá no haya pasado nada grabe",
+              "note": "Grave."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Espero que hayáis comido.",
+              "native": "Espero que vocês tenham comido."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Me alegro de que has aprobado.",
+          "native": "Que bom que você passou.",
+          "accepted": [
+            "Me alegro de que hayas aprobado"
+          ],
+          "traps": [
+            {
+              "match": "Me alegro que habrás aprobado",
+              "note": "Hayas."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Me alegro de que hayas venido.",
+              "native": "Que bom que você veio."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um amigo conta que vai ser pai.",
+          "lines": [
+            {
+              "who": "Amigo",
+              "text": "Vamos a tener gemelos."
+            }
+          ],
+          "answer": "¡Qué alegría! Espero que hayáis dormido mucho antes.",
+          "wrong": [
+            {
+              "text": "¡Qué alegría! Espero que habéis dormido mucho.",
+              "note": "Hayáis."
+            },
+            {
+              "text": "¡Qué pena que habéis!",
+              "note": "Reação e forma erradas."
+            }
+          ],
+          "followUp": {
+            "who": "Amigo",
+            "text": "No lo suficiente."
+          },
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "No creo que haya salido.",
+              "native": "Não acho que tenha saído."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Carta de un profesor",
+          "text": "Me extraña que treinta alumnos hayan escrito la misma frase, con la misma falta. Me alegra, eso sí, que hayáis colaborado. Ahora colaboraréis repitiendo el trabajo.",
+          "question": "O que o professor descobriu?",
+          "answer": "Que copiaram uns dos outros",
+          "wrong": [
+            {
+              "text": "Que ninguém entregou",
+              "note": "Entregaram o mesmo."
+            },
+            {
+              "text": "Que trabalharam muito bem",
+              "note": "A colaboração é irônica."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Espero que hayáis comido.",
+              "native": "Espero que vocês tenham comido."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Menos mal que no nos ha visto nadie.",
+          "native": "Ainda bem que ninguém nos viu.",
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Me alegro de que hayas venido.",
+              "native": "Que bom que você veio."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Me extraña que no os hayan avisado.",
+          "accepted": [
+            "{Estranho|Acho estranho|Me estranha} que não {tenham avisado vocês|tenham avisado a vocês|tenham lhes avisado|avisaram vocês|os tenham avisado}"
+          ],
+          "traps": [
+            {
+              "match": "Sinto falta de que não avisem",
+              "note": "Extrañar aqui é “estranhar”."
+            }
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "No creo que haya salido.",
+              "native": "Não acho que tenha saído."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-b2-u3-l5",
+      "kind": "lesson",
+      "title": "no vaya a ser que",
+      "goal": "Matizar a dúvida e precaver-se",
+      "icon": "key",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "No han dormido nada: ___ de estar agotados.",
+          "native": "Não dormiram nada: devem estar exaustos.",
+          "options": [
+            "deben",
+            "debían",
+            "deban"
+          ],
+          "accepted": [
+            "deben"
+          ],
+          "traps": [
+            {
+              "match": "debían",
+              "note": "A suposição é sobre agora."
+            },
+            {
+              "match": "deban",
+              "note": "Falta um verbo que peça subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Debe de estar fuera.",
+              "native": "Deve estar fora."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Leva o casaco, vai que esfria.”",
+          "answer": "Lleva el abrigo, no vaya a ser que refresque.",
+          "wrong": [
+            {
+              "text": "Lleva el abrigo, va que refresca.",
+              "note": "É decalque do português."
+            },
+            {
+              "text": "Lleva el abrigo, no va ser que refrescará.",
+              "note": "No vaya a ser que + subjuntivo."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: “talvez” com indicativo depois do verbo; “vai que” é no vaya a ser que; “será que” costuma virar o futuro.",
+            "example": {
+              "target": "Llévalo, no vaya a ser que llueva.",
+              "native": "Leve, vai que chove."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "debe de ser",
+              "b": "deve ser (suponho)"
+            },
+            {
+              "a": "debe ser",
+              "b": "tem de ser"
+            },
+            {
+              "a": "tiene que haber",
+              "b": "tem de haver"
+            },
+            {
+              "a": "parece que",
+              "b": "parece que"
+            },
+            {
+              "a": "por si acaso",
+              "b": "por via das dúvidas"
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Debes estudiar.",
+              "native": "Você deve estudar."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Anote, vai que você esquece.",
+          "tokens": [
+            "Apúntalo",
+            "no",
+            "vaya",
+            "a",
+            "ser",
+            "que",
+            "se",
+            "te",
+            "olvide",
+            "va",
+            "olvida"
+          ],
+          "accepted": [
+            "Apúntalo no vaya a ser que se te olvide"
+          ],
+          "traps": [
+            {
+              "match": "Apúntalo no vaya a ser que se te olvida",
+              "note": "Olvide."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: “talvez” com indicativo depois do verbo; “vai que” é no vaya a ser que; “será que” costuma virar o futuro.",
+            "example": {
+              "target": "¿Será verdad?",
+              "native": "Será que é verdade?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Deben de ser extranjeros: cenan a las siete y dan las gracias al autobús.",
+          "question": "Por que se supõe que são estrangeiros?",
+          "answer": "Por hábitos diferentes dos locais",
+          "wrong": [
+            {
+              "text": "Pelo sotaque",
+              "note": "Não se menciona."
+            },
+            {
+              "text": "Porque mostraram o passaporte",
+              "note": "É suposição."
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Deben de ser primos.",
+              "native": "Devem ser primos."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Será que vai chover?",
+          "accepted": [
+            "¿{Lloverá|Irá a llover}"
+          ],
+          "traps": [
+            {
+              "match": "¿Será que va llover",
+              "note": "¿Lloverá?"
+            }
+          ],
+          "why": {
+            "rule": "Cuidado: “talvez” com indicativo depois do verbo; “vai que” é no vaya a ser que; “será que” costuma virar o futuro.",
+            "example": {
+              "target": "Está enfermo, quizá.",
+              "native": "Está doente, talvez."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Tal vez no sea tan mala idea.",
+          "native": "Talvez não seja uma ideia tão ruim.",
+          "accepted": [
+            "Tal vez no sea tan mala idea."
+          ],
+          "traps": [
+            {
+              "match": "Tal ves no sea tan mala idea",
+              "note": "Vez, com z."
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Probablemente llueva.",
+              "native": "Provavelmente vai chover."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Quizá sea un poco enfadado hoy.",
+          "native": "Talvez esteja um pouco bravo hoje.",
+          "accepted": [
+            "Quizá esté un poco enfadado hoy",
+            "Tal vez esté un poco enfadado hoy",
+            "Quizá está un poco enfadado hoy"
+          ],
+          "traps": [
+            {
+              "match": "Quizá es un poco enfadado hoy",
+              "note": "Estado passageiro: estar."
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Quizá tengas razón.",
+              "native": "Talvez você tenha razão."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Antes de sair de casa.",
+          "lines": [
+            {
+              "who": "Madre",
+              "text": "Dicen que hoy hace calor."
+            }
+          ],
+          "answer": "Coge algo, por si acaso.",
+          "wrong": [
+            {
+              "text": "Coge algo, por si caso.",
+              "note": "Por si acaso."
+            },
+            {
+              "text": "Coge algo, va que enfría.",
+              "note": "No vaya a ser que."
+            }
+          ],
+          "followUp": {
+            "who": "Madre",
+            "text": "Pesas más tú que la maleta."
+          },
+          "why": {
+            "rule": "Cuidado: “talvez” com indicativo depois do verbo; “vai que” é no vaya a ser que; “será que” costuma virar o futuro.",
+            "example": {
+              "target": "Llévalo, no vaya a ser que llueva.",
+              "native": "Leve, vai que chove."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Consulta",
+          "text": "Doctor, creo que debo de tener algo raro: me duermo en las reuniones. Probablemente no sea usted, respondió el médico; probablemente sean las reuniones.",
+          "question": "O que o médico sugere?",
+          "answer": "Que o problema são as reuniões",
+          "wrong": [
+            {
+              "text": "Que o paciente está gravemente doente",
+              "note": "Descarta isso."
+            },
+            {
+              "text": "Que mude de médico",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Tal vez es tarde.",
+              "native": "Talvez seja tarde."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Llama antes, no vaya a ser que no estén.",
+          "native": "Ligue antes, vai que não estão.",
+          "why": {
+            "rule": "Cuidado: “talvez” com indicativo depois do verbo; “vai que” é no vaya a ser que; “será que” costuma virar o futuro.",
+            "example": {
+              "target": "¿Será verdad?",
+              "native": "Será que é verdade?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Ese debe de ser el hermano de Julia.",
+          "accepted": [
+            "{Esse|Aquele|Este} {deve ser|deve de ser} o irmão da {Julia|Júlia}"
+          ],
+          "traps": [
+            {
+              "match": "Esse tem que ser o irmão",
+              "note": "Debe de é suposição."
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Debe de estar fuera.",
+              "native": "Deve estar fora."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-b2-u3-l6",
+      "kind": "review",
+      "title": "Repaso",
+      "goal": "Resolver o mistério",
+      "icon": "bag",
+      "exercises": [
+        {
+          "id": "es-b2-u3-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "¿Cuánto ___ un piso así? Ni idea. (costar)",
+          "native": "Quanto será que custa um apartamento assim? Nem ideia.",
+          "options": [
+            "costará",
+            "cueste",
+            "cuesten"
+          ],
+          "accepted": [
+            "costará"
+          ],
+          "traps": [
+            {
+              "match": "cueste",
+              "note": "Pergunta de suposição: futuro."
+            },
+            {
+              "match": "cuesten",
+              "note": "Pergunta de suposição, no singular: costará."
+            }
+          ],
+          "why": {
+            "rule": "O futuro serve para supor sobre o presente: serán las dos = devem ser duas.",
+            "example": {
+              "target": "Estará en casa.",
+              "native": "Deve estar em casa."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual expressa obrigação?",
+          "answer": "Debes llegar a las ocho.",
+          "wrong": [
+            {
+              "text": "Debes de llegar a las ocho.",
+              "note": "Com de é suposição."
+            },
+            {
+              "text": "Llegarás a las ocho, supongo.",
+              "note": "É previsão."
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Debes estudiar.",
+              "native": "Você deve estudar."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "quizá",
+              "b": "talvez"
+            },
+            {
+              "a": "sin duda",
+              "b": "sem dúvida"
+            },
+            {
+              "a": "por lo visto",
+              "b": "pelo visto"
+            },
+            {
+              "a": "que yo sepa",
+              "b": "que eu saiba"
+            },
+            {
+              "a": "a saber",
+              "b": "sabe-se lá"
+            }
+          ],
+          "why": {
+            "rule": "Quizá, tal vez e probablemente antes do verbo aceitam os dois modos; o subjuntivo mostra mais dúvida.",
+            "example": {
+              "target": "Probablemente llueva.",
+              "native": "Provavelmente vai chover."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Deve ter havido um engano.",
+          "tokens": [
+            "Habrá",
+            "habido",
+            "un",
+            "error",
+            "haya",
+            "tenido"
+          ],
+          "accepted": [
+            "Habrá habido un error"
+          ],
+          "traps": [
+            {
+              "match": "Habrá tenido un error",
+              "note": "Existir: habido."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Lo más probable es que el vuelo salga tarde. Puede que salga muy tarde. A lo mejor hasta sale a la hora, y entonces lo perderemos, porque estamos comiendo.",
+          "question": "Que ironia há no final?",
+          "answer": "Se o voo for pontual, eles perdem",
+          "wrong": [
+            {
+              "text": "O voo foi cancelado",
+              "note": "Não se diz."
+            },
+            {
+              "text": "Já estão no avião",
+              "note": "Estão comendo."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Es posible que lo sepa.",
+              "native": "É possível que saiba."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Deve ter esquecido.",
+          "accepted": [
+            "{Se le habrá olvidado|Se habrá olvidado|Lo habrá olvidado}"
+          ],
+          "traps": [
+            {
+              "match": "Debe haber olvidando",
+              "note": "Olvidado."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "¿Dónde lo habré puesto?",
+              "native": "Onde será que coloquei?"
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Deben que ser las doce.",
+          "native": "Devem ser doze horas.",
+          "accepted": [
+            "Deben de ser las doce",
+            "Serán las doce"
+          ],
+          "traps": [
+            {
+              "match": "Debe de ser las doce",
+              "note": "Plural: deben."
+            }
+          ],
+          "why": {
+            "rule": "Deber de + infinitivo é suposição; deber + infinitivo é obrigação.",
+            "example": {
+              "target": "Deben de ser primos.",
+              "native": "Devem ser primos."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "A lo mejor se han ido sin nosotros.",
+          "native": "Talvez tenham ido sem nós.",
+          "accepted": [
+            "A lo mejor se han ido sin nosotros."
+          ],
+          "traps": [
+            {
+              "match": "A lo mejor se han ido sin vosotros",
+              "note": "Nosotros."
+            }
+          ],
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "A lo mejor viene.",
+              "native": "Talvez venha."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "A sala está vazia.",
+          "lines": [
+            {
+              "who": "Profesor",
+              "text": "¿Dónde está todo el mundo?"
+            }
+          ],
+          "answer": "Habrán pensado que hoy no había clase.",
+          "wrong": [
+            {
+              "text": "Hayan pensado que hoy no había clase.",
+              "note": "Sem “que”: habrán."
+            },
+            {
+              "text": "Habrán pensando que no hay ayer.",
+              "note": "Pensado."
+            }
+          ],
+          "followUp": {
+            "who": "Profesor",
+            "text": "Es la tercera vez."
+          },
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Se habrá dormido.",
+              "native": "Deve ter pegado no sono."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Arqueología doméstica",
+          "text": "Al fondo del congelador ha aparecido una bolsa sin fecha. Habrá sido sopa. Puede que haya sido salsa. No descartamos que fuera una intención de cocinar.",
+          "question": "O que se sabe sobre o conteúdo?",
+          "answer": "Nada com certeza",
+          "wrong": [
+            {
+              "text": "Que é sopa",
+              "note": "Habrá sido é suposição."
+            },
+            {
+              "text": "Que é molho",
+              "note": "Puede que é possibilidade."
+            }
+          ],
+          "why": {
+            "rule": "Para supor sobre o que já aconteceu: habrá + particípio.",
+            "example": {
+              "target": "Habrás oído la noticia.",
+              "native": "Você deve ter ouvido a notícia."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e11",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em espanhol, com pelo menos 80 palavras, uma resposta a um amigo que mandou duas notícias: uma boa e uma ruim.",
+          "minWords": 80,
+          "model": "Querido Pablo: ¡qué alegría que te hayan concedido la beca! Me alegro muchísimo de que por fin hayan visto lo que vales. Ya habrás empezado a mirar pisos, supongo, y estarás nervioso. Siento, en cambio, que tu abuela se haya caído. Espero que no se haya roto nada y que esté en buenas manos. Puede que tarde un poco en recuperarse, pero con lo cabezota que es, seguro que en un mes está bailando. Un abrazo enorme y llámame cuando puedas.",
+          "checklist": [
+            "Reagi à boa notícia com que + haya",
+            "Reagi à má notícia com empatia",
+            "Fiz uma suposição com o futuro",
+            "Terminei com uma despedida pessoal"
+          ],
+          "why": {
+            "rule": "Perfeito do subjuntivo: haya + particípio. Para reações e dúvidas sobre o que já passou.",
+            "example": {
+              "target": "Espero que hayáis comido.",
+              "native": "Espero que vocês tenham comido."
+            }
+          }
+        },
+        {
+          "id": "es-b2-u3-l6-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Puede que tengas razón, pero lo dudo.",
+          "native": "Pode ser que você tenha razão, mas duvido.",
+          "why": {
+            "rule": "Puede que, es posible que e a lo mejor: os dois primeiros com subjuntivo; a lo mejor com indicativo.",
+            "example": {
+              "target": "Puede que venga.",
+              "native": "Pode ser que venha."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

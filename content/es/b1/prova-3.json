@@ -1,0 +1,829 @@
+{
+  "id": "es-b1-p3",
+  "lang": "es",
+  "level": "b1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "es-b1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reseña",
+      "text": "Me parece que el hotel está bien. Digo “me parece” porque pasé la noche buscándolo y solo vi la puerta al salir.",
+      "question": "Por que a opinião é insegura?",
+      "answer": "Quase não ficou no hotel",
+      "wrong": [
+        {
+          "text": "O hotel estava fechado",
+          "note": "Saiu por ele."
+        },
+        {
+          "text": "O preço era alto",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Pienso que es tarde.",
+          "native": "Penso que é tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Columna",
+      "text": "No creo que los móviles nos hagan peores. Nos permiten ser impacientes a una velocidad que antes era imposible.",
+      "question": "Qual é o tom do texto?",
+      "answer": "Irônico",
+      "wrong": [
+        {
+          "text": "De pura defesa do celular",
+          "note": "A segunda frase ironiza."
+        },
+        {
+          "text": "De instrução técnica",
+          "note": "Não ensina nada."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "Dudo que venga.",
+          "native": "Duvido que ele venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Aunque me duela decirlo, tu tortilla está mejor que la mía. No volveré a decirlo.",
+      "question": "O que é difícil admitir?",
+      "answer": "Que a tortilha do outro é melhor",
+      "wrong": [
+        {
+          "text": "Que não sabe cozinhar nada",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Que está com dor de dente",
+          "note": "Me duela é figurado."
+        }
+      ],
+      "why": {
+        "rule": "Aunque + indicativo admite um fato; aunque + subjuntivo supõe: “mesmo que”.",
+        "example": {
+          "target": "Aunque es caro, lo compro.",
+          "native": "Embora seja caro, compro."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "La fuente no es decorativa, sino para beber. Los patos opinan otra cosa.",
+      "question": "Para que serve a fonte oficialmente?",
+      "answer": "Para beber",
+      "wrong": [
+        {
+          "text": "Para enfeitar",
+          "note": "Não é decorativa."
+        },
+        {
+          "text": "Para os patos nadarem",
+          "note": "É a opinião deles."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pero, sin embargo, en cambio, sino (depois de negativa).",
+        "example": {
+          "target": "Él madruga; yo, en cambio, no.",
+          "native": "Ele acorda cedo; já eu, não."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo propõe pizza.",
+      "lines": [
+        {
+          "who": "Amigo",
+          "text": "Pedimos pizza otra vez, ¿no?"
+        }
+      ],
+      "answer": "Por mí, perfecto.",
+      "wrong": [
+        {
+          "text": "Por mí, perfectamente de soy.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Para mí perfecto no, sí.",
+          "note": "Contraditório."
+        }
+      ],
+      "followUp": {
+        "who": "Amigo",
+        "text": "Esa es la actitud."
+      },
+      "why": {
+        "rule": "Estoy de acuerdo, tienes razón, depende, para nada, yo no lo veo así.",
+        "example": {
+          "target": "Estoy de acuerdo contigo.",
+          "native": "Concordo com você."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você não foi.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "¿Por qué no viniste?"
+        }
+      ],
+      "answer": "Porque tenía que cuidar a mi sobrino.",
+      "wrong": [
+        {
+          "text": "Por qué tenía que cuidar a mi sobrino.",
+          "note": "Na resposta: porque."
+        },
+        {
+          "text": "Como tenía que cuidar a mi sobrino ayer no.",
+          "note": "Como vai no começo e pede a consequência."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Excusa aceptada."
+      },
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Por eso no vine.",
+          "native": "Por isso não vim."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Como no había pan, hicimos arroz.",
+      "accepted": [
+        "Como não {havia|tinha} pão, {nós |}fizemos arroz"
+      ],
+      "traps": [
+        {
+          "match": "Comemos pão porque não havia arroz",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Como era tarde, me fui.",
+          "native": "Como era tarde, fui embora."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Yo no lo tengo tan claro.",
+      "accepted": [
+        "{Eu |}não {tenho tanta certeza|estou tão certo|vejo isso tão claro}"
+      ],
+      "traps": [
+        {
+          "match": "Não o tenho tão claro de cor",
+          "note": "É falta de certeza."
+        }
+      ],
+      "why": {
+        "rule": "Estoy de acuerdo, tienes razón, depende, para nada, yo no lo veo así.",
+        "example": {
+          "target": "Para nada.",
+          "native": "De jeito nenhum."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Creo que he aprendido a cocinar. Mi familia cree que deberíamos pedir comida.",
+      "question": "A família concorda com o progresso?",
+      "answer": "Não, prefere comida de fora",
+      "wrong": [
+        {
+          "text": "Sim, adora",
+          "note": "Sugere pedir comida."
+        },
+        {
+          "text": "Quer que abra um restaurante",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Creo que tienes razón.",
+          "native": "Acho que você tem razão."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No creo que pueda ir a la cena: tengo que lavar el pelo al gato, y no tengo gato.",
+      "question": "O que se conclui da desculpa?",
+      "answer": "Que é inventada",
+      "wrong": [
+        {
+          "text": "Que o gato está sujo",
+          "note": "Não há gato."
+        },
+        {
+          "text": "Que a pessoa vai à cena",
+          "note": "Acha que não pode."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "No creo que sea así.",
+          "native": "Não acho que seja assim."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No me gusta el deporte, sino la ropa de deporte.",
+      "question": "Do que a pessoa gosta?",
+      "answer": "Das roupas esportivas",
+      "wrong": [
+        {
+          "text": "Do esporte",
+          "note": "Ela nega."
+        },
+        {
+          "text": "De nenhuma das duas",
+          "note": "Gosta da roupa."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pero, sin embargo, en cambio, sino (depois de negativa).",
+        "example": {
+          "target": "Sin embargo, funciona.",
+          "native": "No entanto, funciona."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A mí me parece que exageras.",
+      "native": "Parece-me que você está exagerando.",
+      "accepted": [
+        "A mí me parece que exageras."
+      ],
+      "traps": [
+        {
+          "match": "A mí me parece que exageres",
+          "note": "Indicativo: exageras."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Me parece que va a llover.",
+          "native": "Parece-me que vai chover."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Es posible que cambien la fecha.",
+      "native": "É possível que mudem a data.",
+      "accepted": [
+        "Es posible que cambien la fecha."
+      ],
+      "traps": [
+        {
+          "match": "Es posible que cambian la fecha",
+          "note": "Cambien."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "No pienso que tengan razón.",
+          "native": "Não penso que tenham razão."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tienes toda la razón del mundo.",
+      "native": "Você tem toda a razão do mundo.",
+      "accepted": [
+        "Tienes toda la razón del mundo."
+      ],
+      "traps": [
+        {
+          "match": "Tienes todo la razón del mundo",
+          "note": "Toda la razón."
+        }
+      ],
+      "why": {
+        "rule": "Estoy de acuerdo, tienes razón, depende, para nada, yo no lo veo así.",
+        "example": {
+          "target": "Depende de cómo se mire.",
+          "native": "Depende de como se olhe."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me parece que esa tienda ya ___ cerrado.",
+      "native": "Acho que essa loja já fechou.",
+      "options": [
+        "ha",
+        "haya",
+        "he"
+      ],
+      "accepted": [
+        "ha"
+      ],
+      "traps": [
+        {
+          "match": "haya",
+          "note": "Afirmação: indicativo."
+        },
+        {
+          "match": "he",
+          "note": "A loja: ha."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Pienso que es tarde.",
+          "native": "Penso que é tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dudo que ellos ___ la dirección. (saber)",
+      "native": "Duvido que eles saibam o endereço.",
+      "options": [
+        "sepan",
+        "saben",
+        "sabrán"
+      ],
+      "accepted": [
+        "sepan"
+      ],
+      "traps": [
+        {
+          "match": "saben",
+          "note": "Dúvida: subjuntivo."
+        },
+        {
+          "match": "sabrán",
+          "note": "Sem futuro."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "Dudo que venga.",
+          "native": "Duvido que ele venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aunque ___ mil veces, no te creeré. (tú, jurarlo)",
+      "native": "Mesmo que você jure mil vezes, não vou acreditar.",
+      "options": [
+        "lo jures",
+        "lo juras",
+        "jurarlo"
+      ],
+      "accepted": [
+        "lo jures"
+      ],
+      "traps": [
+        {
+          "match": "lo juras",
+          "note": "Hipótese: subjuntivo."
+        },
+        {
+          "match": "jurarlo",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Aunque + indicativo admite um fato; aunque + subjuntivo supõe: “mesmo que”.",
+        "example": {
+          "target": "Aunque llueve, salgo.",
+          "native": "Embora esteja chovendo, saio."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ no tenía batería, no pude avisar.",
+      "native": "Como estava sem bateria, não pude avisar.",
+      "options": [
+        "Como",
+        "Porque",
+        "Así que"
+      ],
+      "accepted": [
+        "Como"
+      ],
+      "traps": [
+        {
+          "match": "Porque",
+          "note": "No começo da frase, usa-se como."
+        },
+        {
+          "match": "Así que",
+          "note": "Indica consequência."
+        }
+      ],
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Me fui porque era tarde.",
+          "native": "Fui embora porque era tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Si no” separado significa:",
+      "answer": "se não",
+      "wrong": [
+        {
+          "text": "e sim",
+          "note": "Isso é sino."
+        },
+        {
+          "text": "mas",
+          "note": "É pero."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pero, sin embargo, en cambio, sino (depois de negativa).",
+        "example": {
+          "target": "No es rojo, sino azul.",
+          "native": "Não é vermelho, e sim azul."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Aun así” quer dizer:",
+      "answer": "mesmo assim",
+      "wrong": [
+        {
+          "text": "ainda não",
+          "note": "É todavía no."
+        },
+        {
+          "text": "assim que",
+          "note": "É en cuanto."
+        }
+      ],
+      "why": {
+        "rule": "Aunque + indicativo admite um fato; aunque + subjuntivo supõe: “mesmo que”.",
+        "example": {
+          "target": "Aunque llueva, saldré.",
+          "native": "Mesmo que chova, sairei."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para começar a frase dando a causa:",
+      "answer": "Como…",
+      "wrong": [
+        {
+          "text": "Porque…",
+          "note": "Em geral não abre a frase."
+        },
+        {
+          "text": "Por eso…",
+          "note": "Introduz consequência."
+        }
+      ],
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Por eso no vine.",
+          "native": "Por isso não vim."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Me parece que sea tarde.",
+      "native": "Parece-me que é tarde.",
+      "accepted": [
+        "Me parece que es tarde"
+      ],
+      "traps": [
+        {
+          "match": "Me parece que está de tarde",
+          "note": "Es tarde."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Creo que tienes razón.",
+          "native": "Acho que você tem razão."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "No creo que él está en casa.",
+      "native": "Não acho que ele esteja em casa.",
+      "accepted": [
+        "No creo que {él |}esté en casa"
+      ],
+      "traps": [
+        {
+          "match": "No creo que él es en casa",
+          "note": "Esté."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "No creo que sea así.",
+          "native": "Não acho que seja assim."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "No solo estudia, pero trabaja.",
+      "native": "Não só estuda como trabalha.",
+      "accepted": [
+        "No solo estudia, sino que trabaja"
+      ],
+      "traps": [
+        {
+          "match": "No solo estudia, si no trabaja",
+          "note": "Sino que."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pero, sin embargo, en cambio, sino (depois de negativa).",
+        "example": {
+          "target": "Él madruga; yo, en cambio, no.",
+          "native": "Ele acorda cedo; já eu, não."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Penso que vale a pena.",
+      "tokens": [
+        "Pienso",
+        "que",
+        "merece",
+        "la",
+        "pena",
+        "vale",
+        "por"
+      ],
+      "accepted": [
+        "Pienso que merece la pena"
+      ],
+      "traps": [
+        {
+          "match": "Pienso que merezca la pena",
+          "note": "Indicativo: merece."
+        }
+      ],
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Me parece que va a llover.",
+          "native": "Parece-me que vai chover."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estava chovendo, por isso não saí.",
+      "tokens": [
+        "Llovía",
+        "por",
+        "eso",
+        "no",
+        "salí",
+        "porque",
+        "salgo"
+      ],
+      "accepted": [
+        "Llovía por eso no salí"
+      ],
+      "traps": [
+        {
+          "match": "Llovía porque no salí",
+          "note": "Consequência: por eso."
+        }
+      ],
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Como era tarde, me fui.",
+          "native": "Como era tarde, fui embora."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Concordo plenamente.",
+      "tokens": [
+        "Estoy",
+        "totalmente",
+        "de",
+        "acuerdo",
+        "soy",
+        "con"
+      ],
+      "accepted": [
+        "Estoy totalmente de acuerdo"
+      ],
+      "traps": [
+        {
+          "match": "Soy totalmente de acuerdo",
+          "note": "Estar."
+        }
+      ],
+      "why": {
+        "rule": "Estoy de acuerdo, tienes razón, depende, para nada, yo no lo veo así.",
+        "example": {
+          "target": "Estoy de acuerdo contigo.",
+          "native": "Concordo com você."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não acho que seja verdade.",
+      "accepted": [
+        "No creo que sea verdad"
+      ],
+      "traps": [
+        {
+          "match": "No creo que es verdad",
+          "note": "Sea."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "No pienso que tengan razón.",
+          "native": "Não penso que tenham razão."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mesmo que chova, iremos.",
+      "accepted": [
+        "Aunque llueva, iremos",
+        "Iremos aunque llueva"
+      ],
+      "traps": [
+        {
+          "match": "Aunque lloverá, iremos",
+          "note": "Llueva."
+        }
+      ],
+      "why": {
+        "rule": "Aunque + indicativo admite um fato; aunque + subjuntivo supõe: “mesmo que”.",
+        "example": {
+          "target": "Aunque es caro, lo compro.",
+          "native": "Embora seja caro, compro."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Como era tarde, pegamos um táxi.",
+      "accepted": [
+        "Como era tarde, {cogimos|tomamos} un taxi"
+      ],
+      "traps": [
+        {
+          "match": "Como era tarde, cojimos un taxi",
+          "note": "Cogimos, com g."
+        }
+      ],
+      "why": {
+        "rule": "Para causa e consequência: porque, como (no começo), ya que, por eso, así que.",
+        "example": {
+          "target": "Me fui porque era tarde.",
+          "native": "Fui embora porque era tarde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Dudo que nos hayan entendido.",
+      "native": "Duvido que tenham nos entendido.",
+      "why": {
+        "rule": "Na negativa, no creo que e no me parece que levam subjuntivo.",
+        "example": {
+          "target": "Dudo que venga.",
+          "native": "Duvido que ele venha."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "A mí me parece una buena solución.",
+      "native": "Acho uma boa solução.",
+      "why": {
+        "rule": "Creo que, pienso que e me parece que afirmam: levam indicativo.",
+        "example": {
+          "target": "Pienso que es tarde.",
+          "native": "Penso que é tarde."
+        }
+      }
+    }
+  ]
+}

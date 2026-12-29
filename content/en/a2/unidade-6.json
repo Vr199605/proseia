@@ -1,0 +1,2375 @@
+{
+  "id": "en-a2-u6",
+  "lang": "en",
+  "level": "a2",
+  "number": 6,
+  "title": "Gente e lugares",
+  "objective": "Descrever pessoas, dizer de quem você está falando e lembrar como era antes",
+  "vocabulary": [
+    {
+      "term": "kind",
+      "native": "gentil",
+      "example": {
+        "target": "That's very kind of you.",
+        "native": "É muita gentileza sua."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "friendly",
+      "native": "simpático",
+      "example": {
+        "target": "The dog is friendly.",
+        "native": "O cachorro é bonzinho."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "shy",
+      "native": "tímido",
+      "example": {
+        "target": "Don't be shy!",
+        "native": "Não seja tímido!"
+      },
+      "lesson": 1
+    },
+    {
+      "term": "lazy",
+      "native": "preguiçoso",
+      "example": {
+        "target": "I feel lazy today.",
+        "native": "Estou com preguiça hoje."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "sensible",
+      "native": "sensato",
+      "example": {
+        "target": "Be sensible.",
+        "native": "Seja sensato."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "beard",
+      "native": "barba",
+      "example": {
+        "target": "He has a gray beard.",
+        "native": "Ele tem barba grisalha."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "who, which, that",
+      "native": "que",
+      "example": {
+        "target": "The dog that bit me is big.",
+        "native": "O cachorro que me mordeu é grande."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "whose",
+      "native": "cujo, de quem",
+      "example": {
+        "target": "Whose coat is this?",
+        "native": "De quem é este casaco?"
+      },
+      "lesson": 2
+    },
+    {
+      "term": "upstairs",
+      "native": "no andar de cima",
+      "example": {
+        "target": "My office is upstairs.",
+        "native": "Meu escritório é no andar de cima."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "own",
+      "native": "possuir",
+      "example": {
+        "target": "They own two shops.",
+        "native": "Eles têm duas lojas."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "mine",
+      "native": "meu, minha",
+      "example": {
+        "target": "That bag is mine.",
+        "native": "Aquela bolsa é minha."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "lend, lent",
+      "native": "emprestar",
+      "example": {
+        "target": "Lend me your pen.",
+        "native": "Me empreste sua caneta."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "delicious",
+      "native": "delicioso",
+      "example": {
+        "target": "Dinner was delicious.",
+        "native": "O jantar estava delicioso."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "sold out",
+      "native": "esgotado",
+      "example": {
+        "target": "The tickets are sold out.",
+        "native": "Os ingressos estão esgotados."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "used to",
+      "native": "costumava",
+      "example": {
+        "target": "I used to be a dancer.",
+        "native": "Eu era dançarino."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "childhood",
+      "native": "infância",
+      "example": {
+        "target": "I had a happy childhood.",
+        "native": "Tive uma infância feliz."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "high school",
+      "native": "ensino médio",
+      "example": {
+        "target": "She's in high school.",
+        "native": "Ela está no ensino médio."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "grow up, grew up",
+      "native": "crescer",
+      "example": {
+        "target": "I grew up on a farm.",
+        "native": "Cresci numa fazenda."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "look like",
+      "native": "parecer-se com",
+      "example": {
+        "target": "You look like your mom.",
+        "native": "Você se parece com sua mãe."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "everybody",
+      "native": "todo mundo",
+      "example": {
+        "target": "Hello, everybody!",
+        "native": "Olá, pessoal!"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "nobody",
+      "native": "ninguém",
+      "example": {
+        "target": "Nobody's perfect.",
+        "native": "Ninguém é perfeito."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "smell",
+      "native": "cheirar, cheiro",
+      "example": {
+        "target": "It smells good.",
+        "native": "Está cheiroso."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "taste",
+      "native": "ter gosto, provar",
+      "example": {
+        "target": "Taste this!",
+        "native": "Prove isto!"
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "relative-clauses",
+      "title": "Juntar frases com who, which, that, where",
+      "explanation": [
+        "Em vez de “I have a friend. She lives in Italy.”, diga I have a friend who lives in Italy.",
+        "Depois de who ou that, não repita o sujeito: the man who called, nunca the man who he called."
+      ],
+      "table": {
+        "head": [
+          "Fala de",
+          "Palavra"
+        ],
+        "rows": [
+          [
+            "pessoas",
+            "who / that"
+          ],
+          [
+            "coisas",
+            "which / that"
+          ],
+          [
+            "lugares",
+            "where"
+          ],
+          [
+            "posse",
+            "whose"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "I know someone who can help.",
+          "native": "Conheço alguém que pode ajudar."
+        },
+        {
+          "target": "This is the app that I use.",
+          "native": "Este é o aplicativo que eu uso."
+        }
+      ],
+      "watchOut": "“Que” em português serve para tudo. Em inglês, separe pessoas (who) e coisas (which)."
+    },
+    {
+      "id": "omission",
+      "title": "Quando that pode sumir",
+      "explanation": [
+        "Se depois vem outra pessoa fazendo a ação, that é opcional: the movie (that) we saw.",
+        "Se depois vem direto o verbo, ele fica: the movie that won."
+      ],
+      "examples": [
+        {
+          "target": "The coffee I like is Brazilian.",
+          "native": "O café de que eu gosto é brasileiro."
+        },
+        {
+          "target": "The coffee that costs $2 is good.",
+          "native": "O café que custa 2 dólares é bom."
+        }
+      ]
+    },
+    {
+      "id": "used-to",
+      "title": "Used to: como era antes",
+      "explanation": [
+        "Serve para hábitos e situações que não existem mais. Só fala do passado."
+      ],
+      "table": {
+        "head": [
+          "Forma",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "afirmativa",
+            "I used to swim."
+          ],
+          [
+            "negativa",
+            "I didn't use to swim."
+          ],
+          [
+            "pergunta",
+            "Did you use to swim?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "They used to be rich.",
+          "native": "Eles eram ricos."
+        },
+        {
+          "target": "My hair used to be blond.",
+          "native": "Meu cabelo era loiro."
+        }
+      ],
+      "watchOut": "Para o que você costuma fazer hoje, use usually: I usually swim on Fridays."
+    },
+    {
+      "id": "like-questions",
+      "title": "Três perguntas com like",
+      "explanation": [
+        "Mudam só uma ou duas palavras, mas o sentido é outro."
+      ],
+      "table": {
+        "head": [
+          "Pergunta",
+          "Resposta"
+        ],
+        "rows": [
+          [
+            "What is she like?",
+            "She's funny."
+          ],
+          [
+            "What does she look like?",
+            "She's tall."
+          ],
+          [
+            "What does she like?",
+            "She likes jazz."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "What's the weather like?",
+          "native": "Como está o tempo?"
+        },
+        {
+          "target": "What was the party like?",
+          "native": "Como foi a festa?"
+        }
+      ],
+      "watchOut": "How is she? pergunta se ela está bem."
+    }
+  ],
+  "dialogue": {
+    "title": "Foto da turma",
+    "setting": "Vera mostra uma foto antiga da escola para Theo.",
+    "lines": [
+      {
+        "who": "Theo",
+        "text": "Who's the boy with the big glasses?",
+        "native": "Quem é o menino de óculos grandes?"
+      },
+      {
+        "who": "Vera",
+        "text": "That's Rui, the guy who fixed my computer last week.",
+        "native": "É o Rui, o cara que consertou meu computador semana passada."
+      },
+      {
+        "who": "Theo",
+        "text": "No! He looks so different now!",
+        "native": "Não! Ele está tão diferente agora!"
+      },
+      {
+        "who": "Vera",
+        "text": "I know. He used to be the shyest boy in school.",
+        "native": "Pois é. Ele era o menino mais tímido da escola."
+      },
+      {
+        "who": "Theo",
+        "text": "And what were you like?",
+        "native": "E como você era?"
+      },
+      {
+        "who": "Vera",
+        "text": "Me? I used to talk all the time. Nobody could stop me.",
+        "native": "Eu? Eu falava o tempo todo. Ninguém conseguia me parar."
+      },
+      {
+        "who": "Theo",
+        "text": "So nothing has changed!",
+        "native": "Então nada mudou!"
+      },
+      {
+        "who": "Vera",
+        "text": "Very funny. Look, this is the teacher whose car we painted pink.",
+        "native": "Muito engraçado. Olhe, esta é a professora cujo carro nós pintamos de rosa."
+      },
+      {
+        "who": "Theo",
+        "text": "You did what?",
+        "native": "Vocês fizeram o quê?"
+      },
+      {
+        "who": "Vera",
+        "text": "She was angry for a week. Then she kept the color!",
+        "native": "Ela ficou brava por uma semana. Depois, deixou o carro daquela cor!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en-a2-u6-l1",
+      "kind": "lesson",
+      "title": "Como ela é?",
+      "goal": "Descrever o jeito de ser",
+      "icon": "face",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "friendly",
+              "b": "simpático"
+            },
+            {
+              "a": "shy",
+              "b": "tímido"
+            },
+            {
+              "a": "lazy",
+              "b": "preguiçoso"
+            },
+            {
+              "a": "generous",
+              "b": "generoso"
+            },
+            {
+              "a": "honest",
+              "b": "honesto"
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "He's a sensible man.",
+              "native": "Ele é um homem sensato."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Alguém pergunta: “What's your sister like?”. O que a pessoa quer saber?",
+          "answer": "Como ela é",
+          "wrong": [
+            {
+              "text": "Do que ela gosta",
+              "note": "Isso seria what does your sister like?"
+            },
+            {
+              "text": "Onde ela está",
+              "note": "Isso seria where is your sister?"
+            }
+          ],
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "What's your boss like?",
+              "native": "Como é o seu chefe?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e03",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "What ___ he look like?",
+          "native": "Como ele é fisicamente?",
+          "options": [
+            "does",
+            "is",
+            "do"
+          ],
+          "accepted": [
+            "does"
+          ],
+          "traps": [
+            {
+              "match": "is",
+              "note": "Is vai com what is he like, sobre o jeito. Com look, use does."
+            },
+            {
+              "match": "do",
+              "note": "Com he, does."
+            }
+          ],
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "She looks like her aunt.",
+              "native": "Ela se parece com a tia."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Meu avô era um homem muito gentil.",
+          "tokens": [
+            "My",
+            "grandfather",
+            "was",
+            "a",
+            "very",
+            "kind",
+            "man",
+            "were",
+            "man's",
+            "gentle's"
+          ],
+          "accepted": [
+            "My grandfather was a very kind man."
+          ],
+          "traps": [
+            {
+              "match": "My grandfather was a man very kind",
+              "note": "O adjetivo vem antes: a very kind man."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "Your neighbor is very friendly.",
+              "native": "Seu vizinho é muito simpático."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "My roommate is a bit messy, but he's really funny, and he always helps me with math.",
+          "question": "Qual é o defeito do colega?",
+          "answer": "É bagunceiro",
+          "wrong": [
+            {
+              "text": "É mal-humorado",
+              "note": "O áudio diz funny, “engraçado”."
+            },
+            {
+              "text": "Não ajuda ninguém",
+              "note": "He always helps me: ele ajuda, sim."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "She's shy but funny.",
+              "native": "Ela é tímida, mas engraçada."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Como é o seu novo professor? (o jeito dele)",
+          "accepted": [
+            "{What's|What is} your new teacher like"
+          ],
+          "traps": [
+            {
+              "match": "How is your new teacher",
+              "note": "How is pergunta se ele está bem. Para o jeito de ser, what is… like."
+            },
+            {
+              "match": "What does your new teacher like",
+              "note": "Assim você pergunta do que ele gosta."
+            }
+          ],
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "What do they look like?",
+              "native": "Como eles são fisicamente?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "She's quiet, but she's not shy.",
+          "native": "Ela é calada, mas não é tímida.",
+          "accepted": [
+            "She's quiet, but she's not shy."
+          ],
+          "traps": [
+            {
+              "match": "She's quite, but she's not shy",
+              "note": "Quite é “bastante”. “Calada” é quiet."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "He's a sensible man.",
+              "native": "Ele é um homem sensato."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "How is your boss like?",
+          "native": "Como é o seu chefe?",
+          "accepted": [
+            "{What is|What's} your boss like?"
+          ],
+          "traps": [
+            {
+              "match": "What does your boss like",
+              "note": "Assim você pergunta do que ele gosta."
+            }
+          ],
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "She looks like her aunt.",
+              "native": "Ela se parece com a tia."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Uma amiga vai buscar seu primo na rodoviária.",
+          "lines": [
+            {
+              "who": "Fay",
+              "text": "What does he look like?"
+            }
+          ],
+          "answer": "He's tall, with curly hair and a beard.",
+          "wrong": [
+            {
+              "text": "He's kind, funny, and a bit shy.",
+              "note": "Isso é o jeito dele. Ela perguntou da aparência."
+            },
+            {
+              "text": "He likes music and soccer.",
+              "note": "Isso é do que ele gosta."
+            }
+          ],
+          "followUp": {
+            "who": "Fay",
+            "text": "Got it!"
+          },
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "What do they look like?",
+              "native": "Como eles são fisicamente?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Anúncio de vaga",
+          "text": "We're looking for someone patient and organized to work with children. You must be friendly, but you don't need experience. Shy people are welcome too!",
+          "question": "Que qualidade é obrigatória?",
+          "answer": "Ser paciente",
+          "wrong": [
+            {
+              "text": "Ter experiência",
+              "note": "You don't need experience."
+            },
+            {
+              "text": "Ser extrovertido",
+              "note": "Shy people are welcome: tímidos também podem."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "Your neighbor is very friendly.",
+              "native": "Seu vizinho é muito simpático."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "What are your new neighbors like?",
+          "native": "Como são seus novos vizinhos?",
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "What's your boss like?",
+              "native": "Como é o seu chefe?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "My sister is very sensible.",
+          "accepted": [
+            "{A |}minha irmã é muito {sensata|ajuizada}"
+          ],
+          "traps": [
+            {
+              "match": "{A |}minha irmã é muito sensível",
+              "note": "É um falso amigo: sensível é sensitive."
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "She's shy but funny.",
+              "native": "Ela é tímida, mas engraçada."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u6-l2",
+      "kind": "lesson",
+      "title": "O homem que ligou",
+      "goal": "Dizer de quem ou do que você está falando",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The boy ___ won the race is my cousin.",
+          "native": "O menino que ganhou a corrida é meu primo.",
+          "options": [
+            "who",
+            "which",
+            "he"
+          ],
+          "accepted": [
+            "who"
+          ],
+          "traps": [
+            {
+              "match": "which",
+              "note": "Which é para coisas. Pessoas pedem who ou that."
+            },
+            {
+              "match": "he",
+              "note": "He repetiria o sujeito. Para ligar, use who."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "The woman who lives here is a doctor.",
+              "native": "A mulher que mora aqui é médica."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "a person",
+              "b": "who"
+            },
+            {
+              "a": "a thing",
+              "b": "which"
+            },
+            {
+              "a": "a place",
+              "b": "where"
+            },
+            {
+              "a": "a possession",
+              "b": "whose"
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "That's the café where we met.",
+              "native": "Aquele é o café onde nos conhecemos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "O que é “a corkscrew”?",
+          "answer": "It's a thing that opens wine bottles.",
+          "wrong": [
+            {
+              "text": "It's a thing who opens wine bottles.",
+              "note": "Who é para pessoas. Coisas pedem that ou which."
+            },
+            {
+              "text": "It's a thing that it opens wine bottles.",
+              "note": "O it sobra: that já é o sujeito."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "This is the bus that goes downtown.",
+              "native": "Este é o ônibus que vai ao centro."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu conheço uma mulher que tem dez gatos.",
+          "tokens": [
+            "I",
+            "know",
+            "a",
+            "woman",
+            "who",
+            "has",
+            "ten",
+            "cats",
+            "which",
+            "have",
+            "she"
+          ],
+          "accepted": [
+            "I know a woman who has ten cats."
+          ],
+          "traps": [
+            {
+              "match": "I know a woman who have ten cats",
+              "note": "Woman é uma só: has."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "I like movies which make me think.",
+              "native": "Gosto de filmes que me fazem pensar."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "No, not the man with the hat. I mean the one who's talking to the waiter. He's my old boss!",
+          "question": "Quem é o antigo chefe?",
+          "answer": "O homem que fala com o garçom",
+          "wrong": [
+            {
+              "text": "O homem de chapéu",
+              "note": "Not the man with the hat: não é ele."
+            },
+            {
+              "text": "O garçom",
+              "note": "O garçom está ouvindo o antigo chefe."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "The woman who lives here is a doctor.",
+              "native": "A mulher que mora aqui é médica."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Este é o livro que mudou minha vida.",
+          "accepted": [
+            "This is the book {that|which} changed my life"
+          ],
+          "traps": [
+            {
+              "match": "This is the book who changed my life",
+              "note": "Who é para pessoas."
+            },
+            {
+              "match": "This is the book changed my life",
+              "note": "Antes do verbo, that não pode sumir."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "This is the bus that goes downtown.",
+              "native": "Este é o ônibus que vai ao centro."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "This is the house where my mother was born.",
+          "native": "Esta é a casa onde minha mãe nasceu.",
+          "accepted": [
+            "This is the house where my mother was born."
+          ],
+          "traps": [
+            {
+              "match": "This is the house were my mother was born",
+              "note": "Were é “eram”. “Onde” é where."
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "I have a friend whose sister is famous.",
+              "native": "Tenho uma amiga cuja irmã é famosa."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "The people which live upstairs are noisy.",
+          "native": "As pessoas que moram em cima são barulhentas.",
+          "accepted": [
+            "The people {who|that} live upstairs are noisy"
+          ],
+          "traps": [
+            {
+              "match": "The people who lives upstairs are noisy",
+              "note": "People é plural: live."
+            }
+          ],
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "I like movies which make me think.",
+              "native": "Gosto de filmes que me fazem pensar."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No escritório, você não lembra o nome de uma colega.",
+          "lines": [
+            {
+              "who": "Colega",
+              "text": "Who did you talk to?"
+            }
+          ],
+          "answer": "The woman who works at the front desk.",
+          "wrong": [
+            {
+              "text": "The woman works at the front desk.",
+              "note": "Assim é só uma frase solta, “a mulher trabalha…”. Falta who para identificar."
+            },
+            {
+              "text": "The woman which works at the front desk.",
+              "note": "Which é para coisas."
+            }
+          ],
+          "followUp": {
+            "who": "Colega",
+            "text": "Oh, that's Marcy!"
+          },
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "The woman who lives here is a doctor.",
+              "native": "A mulher que mora aqui é médica."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Guia do bairro",
+          "text": "Start at the square where the market is on Saturdays. Then visit the shop that sells handmade toys. The man who owns it is 90 and still works every day!",
+          "question": "Quem tem 90 anos?",
+          "answer": "O dono da loja",
+          "wrong": [
+            {
+              "text": "O mercado",
+              "note": "O mercado só acontece aos sábados na praça."
+            },
+            {
+              "text": "Um cliente",
+              "note": "The man who owns it: o dono."
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "This is the school where I study.",
+              "native": "Esta é a escola onde estudo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "I have a friend who speaks five languages.",
+          "native": "Tenho um amigo que fala cinco línguas.",
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "This is the bus that goes downtown.",
+              "native": "Este é o ônibus que vai ao centro."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "I met a man whose dog can skate!",
+          "accepted": [
+            "{Eu |}conheci um homem cujo {cachorro|cão} {sabe andar|anda|consegue andar} de skate"
+          ],
+          "traps": [
+            {
+              "match": "{Eu |}conheci um homem que {sabe andar|anda} de skate",
+              "note": "Whose dog: quem anda de skate é o cachorro dele."
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "That's the café where we met.",
+              "native": "Aquele é o café onde nos conhecemos."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u6-l3",
+      "kind": "lesson",
+      "title": "O bolo que você fez",
+      "goal": "Juntar frases como um nativo",
+      "icon": "heart",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l3-e01",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Em qual frase o that pode sumir?",
+          "answer": "The movie that we saw was sad.",
+          "wrong": [
+            {
+              "text": "The movie that won was sad.",
+              "note": "Logo depois de that vem o verbo won. Aí ele é obrigatório."
+            },
+            {
+              "text": "The bus that goes there is late.",
+              "note": "Logo depois de that vem o verbo goes. Aí ele é obrigatório."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The cake you made was great.",
+              "native": "O bolo que você fez estava ótimo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "The soup ___ made was delicious.",
+          "native": "A sopa que você fez estava deliciosa.",
+          "options": [
+            "you",
+            "who",
+            "that"
+          ],
+          "accepted": [
+            "you"
+          ],
+          "traps": [
+            {
+              "match": "who",
+              "note": "Who é para pessoas, e falta dizer quem fez."
+            },
+            {
+              "match": "that",
+              "note": "Só com that, falta quem fez a sopa: that you made ou you made."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "Is this the key you lost?",
+              "native": "Esta é a chave que você perdeu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "the song I love",
+              "b": "a música que eu amo"
+            },
+            {
+              "a": "the people I met",
+              "b": "as pessoas que eu conheci"
+            },
+            {
+              "a": "the shoes I bought",
+              "b": "os sapatos que eu comprei"
+            },
+            {
+              "a": "the city I visited",
+              "b": "a cidade que eu visitei"
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The people I work with are fun.",
+              "native": "As pessoas com quem trabalho são divertidas."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "As chaves que você achou são minhas.",
+          "tokens": [
+            "The",
+            "keys",
+            "you",
+            "found",
+            "are",
+            "mine",
+            "who",
+            "my",
+            "is"
+          ],
+          "accepted": [
+            "The keys you found are mine."
+          ],
+          "traps": [
+            {
+              "match": "The keys you found is mine",
+              "note": "Keys é plural: are."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The cake you made was great.",
+              "native": "O bolo que você fez estava ótimo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "The jacket I wanted was sold out, so I bought the one my sister liked.",
+          "question": "Que jaqueta a pessoa comprou?",
+          "answer": "A que a irmã gostou",
+          "wrong": [
+            {
+              "text": "A que ela queria",
+              "note": "A que ela queria estava esgotada: sold out."
+            },
+            {
+              "text": "Nenhuma",
+              "note": "I bought the one my sister liked."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "Is this the key you lost?",
+              "native": "Esta é a chave que você perdeu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O homem que eu vi era alto.",
+          "accepted": [
+            "The man {who |that |whom |}I saw was tall"
+          ],
+          "traps": [
+            {
+              "match": "The man which I saw was tall",
+              "note": "Which é para coisas."
+            },
+            {
+              "match": "The man that I saw he was tall",
+              "note": "O he sobra: the man já é o sujeito."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The people I work with are fun.",
+              "native": "As pessoas com quem trabalho são divertidas."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "That's the girl I was telling you about.",
+          "native": "Aquela é a garota de quem eu estava te falando.",
+          "accepted": [
+            "That's the girl I was telling you about."
+          ],
+          "traps": [
+            {
+              "match": "That's the girl I was telling about you",
+              "note": "A ordem muda o sentido: about vai no fim."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The cake you made was great.",
+              "native": "O bolo que você fez estava ótimo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "The hotel we stayed it was cheap.",
+          "native": "O hotel onde ficamos era barato.",
+          "accepted": [
+            "The hotel {where |}we stayed {at |in |}was cheap",
+            "The hotel {that |which |}we stayed {at|in} was cheap"
+          ],
+          "traps": [
+            {
+              "match": "The hotel who we stayed at was cheap",
+              "note": "Who é para pessoas."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "Is this the key you lost?",
+              "native": "Esta é a chave que você perdeu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua amiga devolve um livro que você emprestou.",
+          "lines": [
+            {
+              "who": "Tara",
+              "text": "Here's the book you lent me."
+            }
+          ],
+          "answer": "Did you like it?",
+          "wrong": [
+            {
+              "text": "Did you like it the book?",
+              "note": "Escolha um: it ou the book."
+            },
+            {
+              "text": "Who lent it?",
+              "note": "Ela acabou de dizer que foi você: you lent me."
+            }
+          ],
+          "followUp": {
+            "who": "Tara",
+            "text": "I loved it!"
+          },
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The people I work with are fun.",
+              "native": "As pessoas com quem trabalho são divertidas."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Resenha de hotel",
+          "text": "The room we got had no window, and the breakfast they promised never came. The only thing I liked was the cat that slept in the lobby!",
+          "question": "Do que a pessoa gostou?",
+          "answer": "Do gato",
+          "wrong": [
+            {
+              "text": "Do quarto",
+              "note": "O quarto não tinha janela."
+            },
+            {
+              "text": "Do café da manhã",
+              "note": "O café da manhã nunca chegou."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The cake you made was great.",
+              "native": "O bolo que você fez estava ótimo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "The movie we watched last night was great.",
+          "native": "O filme que vimos ontem à noite foi ótimo.",
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "Is this the key you lost?",
+              "native": "Esta é a chave que você perdeu?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l3-e12",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ likes to wait in line.",
+          "native": "Ninguém gosta de esperar na fila.",
+          "options": [
+            "Nobody",
+            "Anybody",
+            "Not anybody"
+          ],
+          "accepted": [
+            "Nobody"
+          ],
+          "traps": [
+            {
+              "match": "Anybody",
+              "note": "Anybody não abre uma frase com sentido de “ninguém”."
+            },
+            {
+              "match": "Not anybody",
+              "note": "Para “ninguém” no começo, use nobody."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Everybody knows him.",
+              "native": "Todos o conhecem."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u6-l4",
+      "kind": "lesson",
+      "title": "Antigamente",
+      "goal": "Contar como era a vida antes",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "There ___ to be a cinema here.",
+          "native": "Antigamente havia um cinema aqui.",
+          "options": [
+            "used",
+            "use",
+            "was used"
+          ],
+          "accepted": [
+            "used"
+          ],
+          "traps": [
+            {
+              "match": "use",
+              "note": "Na afirmativa, o certo é used to, com d."
+            },
+            {
+              "match": "was used",
+              "note": "Was used to tem outro sentido: “estava acostumado”."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "We used to live in Santos.",
+              "native": "Nós morávamos em Santos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e02",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“I used to have a motorcycle.” O que isso quer dizer?",
+          "answer": "Eu tinha moto, mas não tenho mais.",
+          "wrong": [
+            {
+              "text": "Eu tenho moto e costumo usar.",
+              "note": "Used to fala de algo que acabou."
+            },
+            {
+              "text": "Eu usei uma moto uma vez.",
+              "note": "Used to é situação ou hábito, não uma vez só."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "Did you use to play soccer?",
+              "native": "Você jogava futebol?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "I used to run.",
+              "b": "Eu corria, mas parei."
+            },
+            {
+              "a": "I run every day.",
+              "b": "Eu corro todo dia."
+            },
+            {
+              "a": "I'm going to run.",
+              "b": "Eu vou correr."
+            },
+            {
+              "a": "I'm running.",
+              "b": "Eu estou correndo."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "I didn't use to like coffee.",
+              "native": "Eu não gostava de café."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Você morava perto do mar?",
+          "tokens": [
+            "Did",
+            "you",
+            "use",
+            "to",
+            "live",
+            "near",
+            "the",
+            "sea",
+            "used",
+            "do",
+            "lived"
+          ],
+          "accepted": [
+            "Did you use to live near the sea?"
+          ],
+          "traps": [
+            {
+              "match": "Did you used to live near the sea",
+              "note": "Depois de did, a forma é use to, sem d."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "We used to live in Santos.",
+              "native": "Nós morávamos em Santos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "When I was a kid, we didn't use to have a TV, so my grandpa used to tell us stories every night.",
+          "question": "O que o avô fazia?",
+          "answer": "Contava histórias",
+          "wrong": [
+            {
+              "text": "Via TV com eles",
+              "note": "We didn't use to have a TV: não tinham TV."
+            },
+            {
+              "text": "Lia o jornal",
+              "note": "Jornal não aparece no áudio."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "Did you use to play soccer?",
+              "native": "Você jogava futebol?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Meu pai fumava, mas ele parou.",
+          "accepted": [
+            "My {father|dad} used to smoke{,|} but {he |}{stopped|quit|gave up}"
+          ],
+          "traps": [
+            {
+              "match": "My father use to smoke, but he stopped",
+              "note": "Na afirmativa, used to, com d."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "I didn't use to like coffee.",
+              "native": "Eu não gostava de café."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "I didn't use to like vegetables.",
+          "native": "Eu não gostava de verduras.",
+          "accepted": [
+            "I didn't use to like vegetables."
+          ],
+          "traps": [
+            {
+              "match": "I didn't use to likes vegetables",
+              "note": "Depois de use to, a forma simples: like."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "We used to live in Santos.",
+              "native": "Nós morávamos em Santos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "She used to working in a bank.",
+          "native": "Ela trabalhava em um banco.",
+          "accepted": [
+            "She used to work {in|at} a bank"
+          ],
+          "traps": [
+            {
+              "match": "She use to work in a bank",
+              "note": "Na afirmativa, used to, com d."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "Did you use to play soccer?",
+              "native": "Você jogava futebol?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Olhando fotos antigas com um amigo.",
+          "lines": [
+            {
+              "who": "Joel",
+              "text": "Is this you? You had long hair!"
+            }
+          ],
+          "answer": "Yes, I used to have a band too!",
+          "wrong": [
+            {
+              "text": "Yes, I use to having a band too!",
+              "note": "A forma é used to have."
+            },
+            {
+              "text": "Yes, I'll have a band too!",
+              "note": "Vocês estão falando do passado, não do futuro."
+            }
+          ],
+          "followUp": {
+            "who": "Joel",
+            "text": "No way!"
+          },
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "I didn't use to like coffee.",
+              "native": "Eu não gostava de café."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Memórias da cidade",
+          "text": "Our town used to be very small. Everybody knew everybody. There didn't use to be any traffic lights, and children used to play in the street. Now we have a mall and three highways.",
+          "question": "O que mudou na cidade?",
+          "answer": "Ela cresceu",
+          "wrong": [
+            {
+              "text": "Ela ficou menor",
+              "note": "Used to be very small: era pequena, e hoje não é."
+            },
+            {
+              "text": "As crianças passaram a brincar na rua",
+              "note": "Isso acontecia antes: used to play."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "We used to live in Santos.",
+              "native": "Nós morávamos em Santos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "I used to play the guitar in high school.",
+          "native": "Eu tocava violão no ensino médio.",
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "Did you use to play soccer?",
+              "native": "Você jogava futebol?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "We used to be neighbors.",
+          "accepted": [
+            "{Nós |}éramos vizinhos",
+            "A gente era vizinho",
+            "{Nós |}éramos vizinhas"
+          ],
+          "traps": [
+            {
+              "match": "{Nós |}somos vizinhos",
+              "note": "Used to indica que isso acabou: éramos."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "I didn't use to like coffee.",
+              "native": "Eu não gostava de café."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u6-l5",
+      "kind": "lesson",
+      "title": "Parece que…",
+      "goal": "Dar impressões e falar de todos e de ninguém",
+      "icon": "camera",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l5-e01",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Sua amiga não dormiu bem. O que você diz?",
+          "answer": "You look tired.",
+          "wrong": [
+            {
+              "text": "You look like tired.",
+              "note": "Look like pede substantivo. Com adjetivo, só look."
+            },
+            {
+              "text": "You are look tired.",
+              "note": "Look já é o verbo. Não leva are."
+            }
+          ],
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "That cake looks delicious.",
+              "native": "Aquele bolo parece delicioso."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "He looks ___ his father.",
+          "native": "Ele se parece com o pai.",
+          "options": [
+            "like",
+            "as",
+            "at"
+          ],
+          "accepted": [
+            "like"
+          ],
+          "traps": [
+            {
+              "match": "as",
+              "note": "“Parecer-se com” é look like."
+            },
+            {
+              "match": "at",
+              "note": "Look at é “olhar para”."
+            }
+          ],
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "It looks like rain.",
+              "native": "Parece que vai chover."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e03",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "somebody",
+              "b": "alguém"
+            },
+            {
+              "a": "nobody",
+              "b": "ninguém"
+            },
+            {
+              "a": "everybody",
+              "b": "todo mundo"
+            },
+            {
+              "a": "something",
+              "b": "alguma coisa"
+            },
+            {
+              "a": "nothing",
+              "b": "nada"
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Nobody was at home.",
+              "native": "Ninguém estava em casa."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Todo mundo gosta da minha avó.",
+          "tokens": [
+            "Everybody",
+            "likes",
+            "my",
+            "grandmother",
+            "like",
+            "people",
+            "of"
+          ],
+          "accepted": [
+            "Everybody likes my grandmother."
+          ],
+          "traps": [
+            {
+              "match": "Everybody like my grandmother",
+              "note": "Everybody pede verbo no singular: likes."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Is anybody there?",
+              "native": "Tem alguém aí?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "This soup looks strange, but it smells great. Mmm! And it tastes even better!",
+          "question": "O que há de ruim na sopa?",
+          "answer": "A aparência",
+          "wrong": [
+            {
+              "text": "O gosto",
+              "note": "It tastes even better: o gosto é ótimo."
+            },
+            {
+              "text": "O cheiro",
+              "note": "It smells great: o cheiro é ótimo."
+            }
+          ],
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "You look happy!",
+              "native": "Você parece feliz!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Tem alguém em casa?",
+          "accepted": [
+            "Is {anybody|anyone|somebody|someone} {at home|home}"
+          ],
+          "traps": [
+            {
+              "match": "Is there nobody at home",
+              "note": "Nobody é “ninguém”. Na pergunta, use anybody."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Everybody knows him.",
+              "native": "Todos o conhecem."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "There's nothing in the fridge.",
+          "native": "Não tem nada na geladeira.",
+          "accepted": [
+            "There's nothing in the fridge."
+          ],
+          "traps": [
+            {
+              "match": "There isn't nothing in the fridge",
+              "note": "Nothing já nega. O áudio diz there's nothing."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Nobody was at home.",
+              "native": "Ninguém estava em casa."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "I don't know nobody here.",
+          "native": "Eu não conheço ninguém aqui.",
+          "accepted": [
+            "I {don't|do not} know {anybody|anyone} here",
+            "I know {nobody|no one} here"
+          ],
+          "traps": [
+            {
+              "match": "I not know anybody here",
+              "note": "Anybody está certo, mas a negação é don't know."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Is anybody there?",
+              "native": "Tem alguém aí?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Você prova um casaco e pergunta a opinião de uma amiga.",
+          "lines": [
+            {
+              "who": "Você",
+              "text": "What do you think?"
+            },
+            {
+              "who": "Lia",
+              "text": "It looks great on you!"
+            }
+          ],
+          "answer": "Really? I'll take it.",
+          "wrong": [
+            {
+              "text": "Really? I look like great.",
+              "note": "Look like pede substantivo, e ela falava do casaco."
+            },
+            {
+              "text": "Really? It's like you.",
+              "note": "Isso quer dizer “é parecido com você”."
+            }
+          ],
+          "followUp": {
+            "who": "Lia",
+            "text": "You should!"
+          },
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "That cake looks delicious.",
+              "native": "Aquele bolo parece delicioso."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mistério no escritório",
+          "text": "Somebody has eaten my yogurt again! It had my name on it. Nobody wants to tell me who did it, but everybody was laughing at lunch. I'm not angry, just hungry. Paul",
+          "question": "Como Paul está?",
+          "answer": "Com fome, mas não bravo",
+          "wrong": [
+            {
+              "text": "Muito bravo",
+              "note": "I'm not angry, just hungry."
+            },
+            {
+              "text": "Satisfeito",
+              "note": "Alguém comeu o iogurte dele."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Everybody knows him.",
+              "native": "Todos o conhecem."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Everybody was dancing, and nobody wanted to leave.",
+          "native": "Todo mundo estava dançando, e ninguém queria ir embora.",
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Nobody was at home.",
+              "native": "Ninguém estava em casa."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "It looks like a good place to live.",
+          "accepted": [
+            "Parece {ser |}um bom lugar para {morar|viver}"
+          ],
+          "traps": [
+            {
+              "match": "Eu gosto deste lugar para morar",
+              "note": "Look like é “parecer”. Gostar é like, sozinho."
+            }
+          ],
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "It looks like rain.",
+              "native": "Parece que vai chover."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-a2-u6-l6",
+      "kind": "review",
+      "title": "Lembra dele?",
+      "goal": "Falar de velhos conhecidos",
+      "icon": "cup",
+      "exercises": [
+        {
+          "id": "en-a2-u6-l6-e01",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa reunião de ex-alunos, alguém aponta para uma mulher.",
+          "lines": [
+            {
+              "who": "Kurt",
+              "text": "Do you remember her?"
+            }
+          ],
+          "answer": "Isn't she the girl who used to sing in the hall?",
+          "wrong": [
+            {
+              "text": "Isn't she the girl which used to sing in the hall?",
+              "note": "Which é para coisas."
+            },
+            {
+              "text": "Isn't she the girl who use to sings in the hall?",
+              "note": "A forma é used to sing."
+            }
+          ],
+          "followUp": {
+            "who": "Kurt",
+            "text": "Yes! That's Molly!"
+          },
+          "why": {
+            "rule": "Who fala de pessoas, which fala de coisas, e that serve para os dois: the man who called, the car that I bought.",
+            "example": {
+              "target": "I like movies which make me think.",
+              "native": "Gosto de filmes que me fazem pensar."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "I found the box ___ I keep my old letters.",
+          "native": "Achei a caixa onde guardo minhas cartas antigas.",
+          "options": [
+            "where",
+            "who",
+            "whose"
+          ],
+          "accepted": [
+            "where"
+          ],
+          "traps": [
+            {
+              "match": "who",
+              "note": "Who é para pessoas."
+            },
+            {
+              "match": "whose",
+              "note": "Whose indica posse e pede um substantivo depois."
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "I have a friend whose sister is famous.",
+              "native": "Tenho uma amiga cuja irmã é famosa."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e03",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "My new boss? She looks serious, but she's actually very funny. She's nothing like the old one, who was always angry.",
+          "question": "Como é a nova chefe?",
+          "answer": "Engraçada",
+          "wrong": [
+            {
+              "text": "Brava",
+              "note": "Brava era a antiga: always angry."
+            },
+            {
+              "text": "Séria",
+              "note": "She looks serious: só parece."
+            }
+          ],
+          "why": {
+            "rule": "What is he like? pergunta como a pessoa é. What does he look like? pergunta a aparência. What does he like? pergunta do que ela gosta.",
+            "example": {
+              "target": "She looks like her aunt.",
+              "native": "Ela se parece com a tia."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Este prédio era uma escola.",
+          "tokens": [
+            "This",
+            "building",
+            "used",
+            "to",
+            "be",
+            "a",
+            "school",
+            "use",
+            "was",
+            "being"
+          ],
+          "accepted": [
+            "This building used to be a school."
+          ],
+          "traps": [
+            {
+              "match": "This building use to be a school",
+              "note": "Na afirmativa, used to, com d."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "We used to live in Santos.",
+              "native": "Nós morávamos em Santos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e05",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "She never tells lies.",
+              "b": "honest"
+            },
+            {
+              "a": "He never wants to work.",
+              "b": "lazy"
+            },
+            {
+              "a": "She gives a lot of presents.",
+              "b": "generous"
+            },
+            {
+              "a": "He makes everybody laugh.",
+              "b": "funny"
+            },
+            {
+              "a": "She can wait for hours.",
+              "b": "patient"
+            }
+          ],
+          "why": {
+            "rule": "Cuidado com os falsos amigos: sensible é “sensato”, e “sensível” é sensitive. Sympathetic é “compreensivo”, e “simpático” é nice ou friendly.",
+            "example": {
+              "target": "He's a sensible man.",
+              "native": "Ele é um homem sensato."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Aquele é o restaurante onde nós nos conhecemos.",
+          "accepted": [
+            "{That's|That is} the restaurant where we met",
+            "{That's|That is} the restaurant {that |which |}we met {in|at}"
+          ],
+          "traps": [
+            {
+              "match": "That's the restaurant which we met",
+              "note": "Com lugar, use where, ou deixe a preposição no fim: we met at."
+            }
+          ],
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "This is the school where I study.",
+              "native": "Esta é a escola onde estudo."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e07",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Your sister looks as an actress.",
+          "native": "Sua irmã parece uma atriz.",
+          "accepted": [
+            "Your sister looks like an actress"
+          ],
+          "traps": [
+            {
+              "match": "Your sister look like an actress",
+              "note": "Like está certo, mas com your sister o verbo é looks."
+            }
+          ],
+          "why": {
+            "rule": "Look + adjetivo diz a impressão: you look tired. Look like + substantivo compara: you look like a movie star.",
+            "example": {
+              "target": "You look happy!",
+              "native": "Você parece feliz!"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e08",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "The people we met on the trip were lovely.",
+          "native": "As pessoas que conhecemos na viagem eram adoráveis.",
+          "accepted": [
+            "The people we met on the trip were lovely."
+          ],
+          "traps": [
+            {
+              "match": "The people we met on the trip was lovely",
+              "note": "People é plural: were."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The people I work with are fun.",
+              "native": "As pessoas com quem trabalho são divertidas."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e09",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Carta de uma amiga",
+          "text": "I saw Greg yesterday! He used to be so shy, remember? Now he's an actor, and he looks like a different person. He still has that old bike that you gave him!",
+          "question": "O que não mudou em Greg?",
+          "answer": "Ele ainda tem a bicicleta",
+          "wrong": [
+            {
+              "text": "Ele ainda é tímido",
+              "note": "He used to be so shy: não é mais."
+            },
+            {
+              "text": "Ele ainda tem a mesma aparência",
+              "note": "He looks like a different person."
+            }
+          ],
+          "why": {
+            "rule": "Used to conta um hábito ou situação do passado que acabou: I used to smoke. Na pergunta e na negativa, vira use to, com did.",
+            "example": {
+              "target": "Did you use to play soccer?",
+              "native": "Você jogava futebol?"
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e10",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Você bate numa porta e quer saber se há alguém. O que diz?",
+          "answer": "Is anybody there?",
+          "wrong": [
+            {
+              "text": "Is everybody there?",
+              "note": "Isso pergunta se estão todos."
+            },
+            {
+              "text": "Is nobody there?",
+              "note": "Isso já supõe que não há ninguém."
+            }
+          ],
+          "why": {
+            "rule": "Somebody é “alguém”, anybody aparece em perguntas e negativas, nobody é “ninguém” e everybody é “todos”. Todos pedem verbo no singular.",
+            "example": {
+              "target": "Everybody knows him.",
+              "native": "Todos o conhecem."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "This is the park where I used to play.",
+          "native": "Este é o parque onde eu brincava.",
+          "why": {
+            "rule": "Where fala de lugares: the town where I was born. Whose fala de posse: the girl whose dad is a pilot.",
+            "example": {
+              "target": "That's the café where we met.",
+              "native": "Aquele é o café onde nos conhecemos."
+            }
+          }
+        },
+        {
+          "id": "en-a2-u6-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Who's the man you were talking to?",
+          "accepted": [
+            "Quem é o homem com quem você estava {falando|conversando}",
+            "Quem é o homem que você estava {falando|conversando}{ com ele|}"
+          ],
+          "traps": [
+            {
+              "match": "Quem é o homem que estava {falando|conversando} com você",
+              "note": "You were talking: quem falava era você."
+            }
+          ],
+          "why": {
+            "rule": "Quando depois de that, who ou which vem outra pessoa, eles podem sumir: the book (that) I read. Se vem direto o verbo, não podem.",
+            "example": {
+              "target": "The cake you made was great.",
+              "native": "O bolo que você fez estava ótimo."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

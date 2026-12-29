@@ -1,0 +1,833 @@
+{
+  "id": "es-c1-p3",
+  "lang": "es",
+  "level": "c1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "es-c1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regla",
+      "text": "El último trozo de tarta es de quien lo pida, siempre y cuando no sea yo quien ya lo tenga en la boca.",
+      "question": "O que a regra protege?",
+      "answer": "O direito de quem escreve",
+      "wrong": [
+        {
+          "text": "O direito de todos igualmente",
+          "note": "A exceção favorece quem fala."
+        },
+        {
+          "text": "A proibição de comer torta",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Siempre que, siempre y cuando, con tal de que, a condición de que: todos com subjuntivo.",
+        "example": {
+          "target": "Te lo presto siempre y cuando lo cuides.",
+          "native": "Empresto desde que cuide."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Pronóstico",
+      "text": "Hará sol, salvo que no lo haga, en cuyo caso no lo habrá.",
+      "question": "O que a previsão informa?",
+      "answer": "Nada de útil",
+      "wrong": [
+        {
+          "text": "Sol garantido",
+          "note": "Há exceção que anula."
+        },
+        {
+          "text": "Chuva certa",
+          "note": "Não se afirma."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "Salvo que haya sorpresas, ganan.",
+          "native": "Salvo surpresas, ganham."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comunicado",
+      "text": "De persistir los ruidos, la comunidad se verá obligada a contratar a un afinador para el violinista del cuarto.",
+      "question": "Qual é a ameaça velada?",
+      "answer": "Que o violinista toca mal",
+      "wrong": [
+        {
+          "text": "Que vão expulsá-lo",
+          "note": "Falam em afinador."
+        },
+        {
+          "text": "Que o prédio cairá",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "De + infinitivo vale por “se”: de seguir así; de haberlo sabido.",
+        "example": {
+          "target": "De seguir así, perderemos.",
+          "native": "Se continuar assim, perderemos."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Manual",
+      "text": "En caso de que el aparato emita humo, desenchúfelo. En caso de que emita música, no preguntamos: disfrute.",
+      "question": "O que fazer se sair fumaça?",
+      "answer": "Desligar da tomada",
+      "wrong": [
+        {
+          "text": "Aproveitar",
+          "note": "Isso é para música."
+        },
+        {
+          "text": "Ligar para a fábrica",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Precaução: en caso de que, por si e no sea que. Por si leva indicativo; os outros, subjuntivo.",
+        "example": {
+          "target": "Llévalo por si llueve.",
+          "native": "Leve caso chova."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre um segredo.",
+      "lines": [
+        {
+          "who": "Primo",
+          "text": "No se lo digas a la abuela."
+        }
+      ],
+      "answer": "Como se entere por otro, será peor.",
+      "wrong": [
+        {
+          "text": "Como se entera otro, será.",
+          "note": "Entere."
+        },
+        {
+          "text": "Como enterará peor.",
+          "note": "Se entere."
+        }
+      ],
+      "followUp": {
+        "who": "Primo",
+        "text": "Díselo tú."
+      },
+      "why": {
+        "rule": "Como + subjuntivo abre uma condição com tom de ameaça ou receio.",
+        "example": {
+          "target": "Como llegues tarde, me voy.",
+          "native": "Se você chegar tarde, eu vou embora."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na saída.",
+      "lines": [
+        {
+          "who": "Pareja",
+          "text": "Hace sol."
+        }
+      ],
+      "answer": "Coge la chaqueta, no sea que refresque.",
+      "wrong": [
+        {
+          "text": "Coge chaqueta, no sea que refresca.",
+          "note": "Refresque."
+        },
+        {
+          "text": "Coge, por si refresque chaqueta.",
+          "note": "Por si + indicativo."
+        }
+      ],
+      "followUp": {
+        "who": "Pareja",
+        "text": "Sí, mamá."
+      },
+      "why": {
+        "rule": "Precaução: en caso de que, por si e no sea que. Por si leva indicativo; os outros, subjuntivo.",
+        "example": {
+          "target": "Anótalo, no sea que se olvide.",
+          "native": "Anote, para não esquecer."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "En la medida en que pueda, colaboraré.",
+      "accepted": [
+        "{Na medida em que|Na medida do que|Conforme} {eu |}{puder|possa}, {eu |}{vou colaborar|colaborarei}"
+      ],
+      "traps": [
+        {
+          "match": "Na medida que posso, colaboraria",
+          "note": "Pueda é “puder”."
+        }
+      ],
+      "why": {
+        "rule": "Siempre que, siempre y cuando, con tal de que, a condición de que: todos com subjuntivo.",
+        "example": {
+          "target": "Voy con tal de que no llueva.",
+          "native": "Vou contanto que não chova."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Por increíble que parezca, funciona.",
+      "accepted": [
+        "Por {mais |}incrível que {pareça|possa parecer}, {isso |}funciona"
+      ],
+      "traps": [
+        {
+          "match": "Por incrível que parece, funcionará",
+          "note": "Parezca é “pareça”."
+        }
+      ],
+      "why": {
+        "rule": "Concessão refinada: aun + gerundio, con + infinitivo, por poco que, y eso que + indicativo.",
+        "example": {
+          "target": "Aun sabiéndolo, fue.",
+          "native": "Mesmo sabendo, foi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "De haber sabido que la cena era de disfraces, habría venido igual, pero no con este traje de pingüino que ahora parece elegante.",
+      "question": "Qual é a situação?",
+      "answer": "Veio a uma festa à fantasia com traje que passa por normal",
+      "wrong": [
+        {
+          "text": "Sabia e veio fantasiado",
+          "note": "Não sabia."
+        },
+        {
+          "text": "Não veio",
+          "note": "Está lá."
+        }
+      ],
+      "why": {
+        "rule": "De + infinitivo vale por “se”: de seguir así; de haberlo sabido.",
+        "example": {
+          "target": "De ser cierto, es grave.",
+          "native": "Se for verdade, é grave."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Como sigas regando así, al cactus le van a salir branquias.",
+      "question": "Qual é o exagero?",
+      "answer": "Regar tanto que o cacto vire peixe",
+      "wrong": [
+        {
+          "text": "O cacto precisa de mais água",
+          "note": "É o contrário."
+        },
+        {
+          "text": "O cacto morreu seco",
+          "note": "Fala de excesso."
+        }
+      ],
+      "why": {
+        "rule": "Como + subjuntivo abre uma condição com tom de ameaça ou receio.",
+        "example": {
+          "target": "Como se entere, nos mata.",
+          "native": "Se souber, nos mata."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Te cuento el final, con tal de que me dejes dormir.",
+      "question": "O que a pessoa oferece?",
+      "answer": "Um spoiler em troca de sossego",
+      "wrong": [
+        {
+          "text": "Um livro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ficar acordada",
+          "note": "Quer dormir."
+        }
+      ],
+      "why": {
+        "rule": "Siempre que, siempre y cuando, con tal de que, a condición de que: todos com subjuntivo.",
+        "example": {
+          "target": "Acepto a condición de que se firme.",
+          "native": "Aceito com a condição de que se assine."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nadie se mueve, a no ser que yo lo diga.",
+      "native": "Ninguém se mexe, a não ser que eu mande.",
+      "accepted": [
+        "Nadie se mueve, a no ser que yo lo diga."
+      ],
+      "traps": [
+        {
+          "match": "Nadie se mueve, a no ser que yo lo diga ya",
+          "note": "Sem “ya”."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "Iré a menos que me lo prohíban.",
+          "native": "Irei a menos que me proíbam."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Así y todo, hemos salido ganando.",
+      "native": "Ainda assim, saímos ganhando.",
+      "accepted": [
+        "Así y todo, hemos salido ganando."
+      ],
+      "traps": [
+        {
+          "match": "Así y todo, hemos salido ganado",
+          "note": "Ganando."
+        }
+      ],
+      "why": {
+        "rule": "Concessão refinada: aun + gerundio, con + infinitivo, por poco que, y eso que + indicativo.",
+        "example": {
+          "target": "Con ser tan listo, no lo vio.",
+          "native": "Apesar de tão esperto, não viu."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "De no mediar acuerdo, habrá huelga.",
+      "native": "Se não houver acordo, haverá greve.",
+      "accepted": [
+        "De no mediar acuerdo, habrá huelga."
+      ],
+      "traps": [
+        {
+          "match": "De no mediar acuerdo, abrá huelga",
+          "note": "Habrá."
+        }
+      ],
+      "why": {
+        "rule": "De + infinitivo vale por “se”: de seguir así; de haberlo sabido.",
+        "example": {
+          "target": "De haber avisado, habría ido.",
+          "native": "Se tivesse avisado, eu teria ido."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Te ayudaré a condición de que tú ___ lo mismo. (hacer)",
+      "native": "Ajudo com a condição de que você faça o mesmo.",
+      "options": [
+        "hagas",
+        "harás",
+        "haces"
+      ],
+      "accepted": [
+        "hagas"
+      ],
+      "traps": [
+        {
+          "match": "harás",
+          "note": "Subjuntivo: hagas."
+        },
+        {
+          "match": "haces",
+          "note": "Condição pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Siempre que, siempre y cuando, con tal de que, a condición de que: todos com subjuntivo.",
+        "example": {
+          "target": "Te lo presto siempre y cuando lo cuides.",
+          "native": "Empresto desde que cuide."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No lo sabrán, a menos que alguien se lo ___. (decir)",
+      "native": "Não saberão, a menos que alguém conte.",
+      "options": [
+        "diga",
+        "dirá",
+        "dice"
+      ],
+      "accepted": [
+        "diga"
+      ],
+      "traps": [
+        {
+          "match": "dirá",
+          "note": "Subjuntivo: diga."
+        },
+        {
+          "match": "dice",
+          "note": "A menos que pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "No firmo a no ser que cambie.",
+          "native": "Não assino a não ser que mude."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Como no ___ ahora, perdemos el vuelo. (nosotros, salir)",
+      "native": "Se não sairmos agora, perdemos o voo.",
+      "options": [
+        "salgamos",
+        "salimos",
+        "saldremos"
+      ],
+      "accepted": [
+        "salgamos"
+      ],
+      "traps": [
+        {
+          "match": "salimos",
+          "note": "Como condicional: subjuntivo."
+        },
+        {
+          "match": "saldremos",
+          "note": "Subjuntivo: salgamos."
+        }
+      ],
+      "why": {
+        "rule": "Como + subjuntivo abre uma condição com tom de ameaça ou receio.",
+        "example": {
+          "target": "Como no llames, me enfado.",
+          "native": "Se não ligar, fico bravo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Por muy caro que ___, lo compraría. (ser)",
+      "native": "Por mais caro que fosse, eu compraria.",
+      "options": [
+        "fuera",
+        "sería",
+        "es"
+      ],
+      "accepted": [
+        "fuera"
+      ],
+      "traps": [
+        {
+          "match": "sería",
+          "note": "Depois de que: subjuntivo."
+        },
+        {
+          "match": "es",
+          "note": "Com compraría: fuera."
+        }
+      ],
+      "why": {
+        "rule": "Concessão refinada: aun + gerundio, con + infinitivo, por poco que, y eso que + indicativo.",
+        "example": {
+          "target": "Está cansado, y eso que durmió.",
+          "native": "Está cansado, e olha que dormiu."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Por si fuera poco” introduz:",
+      "answer": "algo que agrava a situação",
+      "wrong": [
+        {
+          "text": "uma dúvida sobre a quantidade",
+          "note": "É fórmula."
+        },
+        {
+          "text": "uma desculpa",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Precaução: en caso de que, por si e no sea que. Por si leva indicativo; os outros, subjuntivo.",
+        "example": {
+          "target": "En caso de que falle, avise.",
+          "native": "Caso falhe, avise."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“De lo contrario” quer dizer:",
+      "answer": "caso contrário",
+      "wrong": [
+        {
+          "text": "ao contrário do que penso",
+          "note": "É condicional."
+        },
+        {
+          "text": "de modo oposto ao anterior",
+          "note": "Aqui é “senão”."
+        }
+      ],
+      "why": {
+        "rule": "De + infinitivo vale por “se”: de seguir así; de haberlo sabido.",
+        "example": {
+          "target": "De seguir así, perderemos.",
+          "native": "Se continuar assim, perderemos."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual conector pede subjuntivo?",
+      "answer": "con tal de que",
+      "wrong": [
+        {
+          "text": "ya que",
+          "note": "É causa: indicativo."
+        },
+        {
+          "text": "puesto que",
+          "note": "É causa."
+        }
+      ],
+      "why": {
+        "rule": "Siempre que, siempre y cuando, con tal de que, a condición de que: todos com subjuntivo.",
+        "example": {
+          "target": "Voy con tal de que no llueva.",
+          "native": "Vou contanto que não chova."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Salvo que habrá huelga, viajo.",
+      "native": "A menos que haja greve, viajo.",
+      "accepted": [
+        "Salvo que haya huelga, viajo"
+      ],
+      "traps": [
+        {
+          "match": "Salvo que hay huelga, viajo",
+          "note": "Haya."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "Salvo que haya sorpresas, ganan.",
+          "native": "Salvo surpresas, ganham."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "De habiendo sabido, no voy.",
+      "native": "Se eu soubesse, não teria ido.",
+      "accepted": [
+        "De haberlo sabido, no habría ido",
+        "De haberlo sabido, no voy",
+        "De haber sabido, no habría ido"
+      ],
+      "traps": [
+        {
+          "match": "De hubiera sabido, no voy",
+          "note": "De + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "De + infinitivo vale por “se”: de seguir así; de haberlo sabido.",
+        "example": {
+          "target": "De ser cierto, es grave.",
+          "native": "Se for verdade, é grave."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Te llamo por si estés despierto.",
+      "native": "Te ligo caso esteja acordado.",
+      "accepted": [
+        "Te llamo por si estás despierto"
+      ],
+      "traps": [
+        {
+          "match": "Te llamo por si estarás despierto",
+          "note": "Por si + indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Precaução: en caso de que, por si e no sea que. Por si leva indicativo; os outros, subjuntivo.",
+        "example": {
+          "target": "Llévalo por si llueve.",
+          "native": "Leve caso chova."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "A não ser que você tenha outra ideia.",
+      "tokens": [
+        "A",
+        "no",
+        "ser",
+        "que",
+        "tengas",
+        "otra",
+        "idea",
+        "tienes",
+        "tendrás"
+      ],
+      "accepted": [
+        "A no ser que tengas otra idea"
+      ],
+      "traps": [
+        {
+          "match": "A no ser que tienes otra idea",
+          "note": "Tengas."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "Iré a menos que me lo prohíban.",
+          "native": "Irei a menos que me proíbam."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se ele aparecer, vou embora.",
+      "tokens": [
+        "Como",
+        "aparezca",
+        "él",
+        "me",
+        "voy",
+        "aparece",
+        "vaya"
+      ],
+      "accepted": [
+        "Como aparezca él me voy"
+      ],
+      "traps": [
+        {
+          "match": "Como aparece él me voy",
+          "note": "Aparezca."
+        }
+      ],
+      "why": {
+        "rule": "Como + subjuntivo abre uma condição com tom de ameaça ou receio.",
+        "example": {
+          "target": "Como llegues tarde, me voy.",
+          "native": "Se você chegar tarde, eu vou embora."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Mesmo assim, obrigado.",
+      "tokens": [
+        "Aun",
+        "así",
+        "gracias",
+        "aún",
+        "tal"
+      ],
+      "accepted": [
+        "Aun así gracias"
+      ],
+      "traps": [
+        {
+          "match": "Aun tal gracias",
+          "note": "A expressão é aun así."
+        }
+      ],
+      "why": {
+        "rule": "Concessão refinada: aun + gerundio, con + infinitivo, por poco que, y eso que + indicativo.",
+        "example": {
+          "target": "Aun sabiéndolo, fue.",
+          "native": "Mesmo sabendo, foi."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Salvo se houver novidades, nos vemos na segunda.",
+      "accepted": [
+        "{Salvo que|A menos que|A no ser que} haya novedades, nos vemos el lunes"
+      ],
+      "traps": [
+        {
+          "match": "Salvo si haya novedades, nos vemos el lunes",
+          "note": "Salvo que."
+        }
+      ],
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "No firmo a no ser que cambie.",
+          "native": "Não assino a não ser que mude."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Caso precise de algo, avise.",
+      "accepted": [
+        "En caso de que necesite{s|} algo, {avise|avisa|avísame|avíseme}"
+      ],
+      "traps": [
+        {
+          "match": "Caso necesites algo, avisa",
+          "note": "En caso de que."
+        }
+      ],
+      "why": {
+        "rule": "Precaução: en caso de que, por si e no sea que. Por si leva indicativo; os outros, subjuntivo.",
+        "example": {
+          "target": "Anótalo, no sea que se olvide.",
+          "native": "Anote, para não esquecer."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se você contar, te mato.",
+      "accepted": [
+        "Como lo cuentes, te mato",
+        "Como se lo cuentes, te mato",
+        "Si lo cuentas, te mato"
+      ],
+      "traps": [
+        {
+          "match": "Como lo cuentas, te mato",
+          "note": "Cuentes."
+        }
+      ],
+      "why": {
+        "rule": "Como + subjuntivo abre uma condição com tom de ameaça ou receio.",
+        "example": {
+          "target": "Como se entere, nos mata.",
+          "native": "Se souber, nos mata."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "A menos que cambien las cosas, no volveré.",
+      "native": "A menos que as coisas mudem, não voltarei.",
+      "why": {
+        "rule": "A no ser que, a menos que, salvo que: “a não ser que”, com subjuntivo.",
+        "example": {
+          "target": "Salvo que haya sorpresas, ganan.",
+          "native": "Salvo surpresas, ganham."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Por poco que te guste, pruébalo.",
+      "native": "Por menos que você goste, experimente.",
+      "why": {
+        "rule": "Concessão refinada: aun + gerundio, con + infinitivo, por poco que, y eso que + indicativo.",
+        "example": {
+          "target": "Con ser tan listo, no lo vio.",
+          "native": "Apesar de tão esperto, não viu."
+        }
+      }
+    }
+  ]
+}

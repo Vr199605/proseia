@@ -1,0 +1,2343 @@
+{
+  "id": "es-a1-u6",
+  "lang": "es",
+  "level": "a1",
+  "number": 6,
+  "title": "A comer",
+  "objective": "Pedir comida, perguntar preços e falar do que se come",
+  "vocabulary": [
+    {
+      "term": "zumo",
+      "native": "suco",
+      "example": {
+        "target": "Un zumo de piña.",
+        "native": "Um suco de abacaxi."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "taza",
+      "native": "xícara",
+      "example": {
+        "target": "Una taza de té.",
+        "native": "Uma xícara de chá."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "vaso",
+      "native": "copo",
+      "example": {
+        "target": "Un vaso limpio.",
+        "native": "Um copo limpo."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "carta",
+      "native": "cardápio",
+      "example": {
+        "target": "Traiga la carta.",
+        "native": "Traga o cardápio."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "cuenta",
+      "native": "conta",
+      "example": {
+        "target": "La cuenta, por favor.",
+        "native": "A conta, por favor."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "postre",
+      "native": "sobremesa",
+      "example": {
+        "target": "¿Y de postre?",
+        "native": "E de sobremesa?"
+      },
+      "lesson": 2
+    },
+    {
+      "term": "propina",
+      "native": "gorjeta",
+      "example": {
+        "target": "Dejo propina.",
+        "native": "Deixo gorjeta."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "pollo",
+      "native": "frango",
+      "example": {
+        "target": "Pollo asado.",
+        "native": "Frango assado."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "costar",
+      "native": "custar",
+      "example": {
+        "target": "Cuesta poco.",
+        "native": "Custa pouco."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "descuento",
+      "native": "desconto",
+      "example": {
+        "target": "Hay descuento.",
+        "native": "Há desconto."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "jamón",
+      "native": "presunto",
+      "example": {
+        "target": "Un poco de jamón.",
+        "native": "Um pouco de presunto."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "cuchillo",
+      "native": "faca",
+      "example": {
+        "target": "El cuchillo corta.",
+        "native": "A faca corta."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "botella",
+      "native": "garrafa",
+      "example": {
+        "target": "Una botella vacía.",
+        "native": "Uma garrafa vazia."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "huevo",
+      "native": "ovo",
+      "example": {
+        "target": "Un huevo frito.",
+        "native": "Um ovo frito."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "cebolla",
+      "native": "cebola",
+      "example": {
+        "target": "Sin cebolla.",
+        "native": "Sem cebola."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "cola",
+      "native": "fila",
+      "example": {
+        "target": "Hay mucha cola.",
+        "native": "Há muita fila."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "salsa",
+      "native": "molho",
+      "example": {
+        "target": "Salsa de tomate.",
+        "native": "Molho de tomate."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "hielo",
+      "native": "gelo",
+      "example": {
+        "target": "Sin hielo.",
+        "native": "Sem gelo."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "rico",
+      "native": "gostoso",
+      "example": {
+        "target": "¡Qué rico!",
+        "native": "Que gostoso!"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "pulpo",
+      "native": "polvo",
+      "example": {
+        "target": "Pulpo a la gallega.",
+        "native": "Polvo à galega."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "pedir-cortesia",
+      "title": "Pedir com educação",
+      "explanation": [
+        "Fórmulas prontas para bar e loja."
+      ],
+      "table": {
+        "head": [
+          "Fórmula",
+          "Uso"
+        ],
+        "rows": [
+          [
+            "Quisiera…",
+            "pedido educado"
+          ],
+          [
+            "¿Me pone…?",
+            "no balcão"
+          ],
+          [
+            "Para mí…",
+            "na mesa"
+          ],
+          [
+            "¿Me trae…?",
+            "ao garçom"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "¿Me trae pan?",
+          "native": "Pode me trazer pão?"
+        },
+        {
+          "target": "Póngame dos.",
+          "native": "Me dê dois."
+        }
+      ],
+      "watchOut": "Some por favor e está perfeito."
+    },
+    {
+      "id": "precios",
+      "title": "Preços",
+      "explanation": [
+        "O verbo costar concorda com o que se compra."
+      ],
+      "table": {
+        "head": [
+          "Pergunta",
+          "Para"
+        ],
+        "rows": [
+          [
+            "¿Cuánto cuesta?",
+            "uma coisa"
+          ],
+          [
+            "¿Cuánto cuestan?",
+            "várias"
+          ],
+          [
+            "¿Cuánto es?",
+            "a conta"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Cuesta dos euros.",
+          "native": "Custa dois euros."
+        },
+        {
+          "target": "Son diez.",
+          "native": "São dez."
+        }
+      ]
+    },
+    {
+      "id": "objeto-directo",
+      "title": "Lo, la, los, las",
+      "explanation": [
+        "Substituem a coisa já citada e vêm antes do verbo conjugado."
+      ],
+      "table": {
+        "head": [
+          "Nome",
+          "Pronome"
+        ],
+        "rows": [
+          [
+            "masculino singular",
+            "lo"
+          ],
+          [
+            "feminino singular",
+            "la"
+          ],
+          [
+            "masculino plural",
+            "los"
+          ],
+          [
+            "feminino plural",
+            "las"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Lo tengo.",
+          "native": "Tenho (isso)."
+        },
+        {
+          "target": "Las veo.",
+          "native": "Vejo-as."
+        }
+      ],
+      "watchOut": "Com infinitivo pode ir no fim: quiero verlo."
+    },
+    {
+      "id": "numeros",
+      "title": "Centenas",
+      "explanation": [
+        "Cien sozinho; ciento antes de outro número."
+      ],
+      "table": {
+        "head": [
+          "Número",
+          "Palavra"
+        ],
+        "rows": [
+          [
+            "100",
+            "cien"
+          ],
+          [
+            "200",
+            "doscientos"
+          ],
+          [
+            "500",
+            "quinientos"
+          ],
+          [
+            "700",
+            "setecientos"
+          ],
+          [
+            "900",
+            "novecientos"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Cien gramos.",
+          "native": "Cem gramas."
+        },
+        {
+          "target": "Ciento uno.",
+          "native": "Cento e um."
+        }
+      ],
+      "watchOut": "Doscientas concorda no feminino: doscientas personas."
+    }
+  ],
+  "dialogue": {
+    "title": "En el restaurante",
+    "setting": "Don Fermín tenta pedir algo leve.",
+    "lines": [
+      {
+        "who": "Camarera",
+        "text": "Buenas tardes. ¿Ya saben qué van a pedir?",
+        "native": "Boa tarde. Já sabem o que vão pedir?"
+      },
+      {
+        "who": "Fermín",
+        "text": "Algo ligero. Estoy a dieta.",
+        "native": "Algo leve. Estou de dieta."
+      },
+      {
+        "who": "Camarera",
+        "text": "Tenemos ensalada.",
+        "native": "Temos salada."
+      },
+      {
+        "who": "Fermín",
+        "text": "Perfecto. De primero, ensalada.",
+        "native": "Perfeito. De entrada, salada."
+      },
+      {
+        "who": "Camarera",
+        "text": "¿Y de segundo?",
+        "native": "E de prato principal?"
+      },
+      {
+        "who": "Fermín",
+        "text": "El cochinillo.",
+        "native": "O leitão."
+      },
+      {
+        "who": "Camarera",
+        "text": "¿Ligero?",
+        "native": "Leve?"
+      },
+      {
+        "who": "Fermín",
+        "text": "Era un cerdo muy pequeño.",
+        "native": "Era um porco muito pequeno."
+      },
+      {
+        "who": "Camarera",
+        "text": "¿Para beber?",
+        "native": "Para beber?"
+      },
+      {
+        "who": "Fermín",
+        "text": "Agua. Por la dieta.",
+        "native": "Água. Por causa da dieta."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-a1-u6-l1",
+      "kind": "lesson",
+      "title": "En el bar",
+      "goal": "Pedir com educação",
+      "icon": "cup",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ un café con leche, por favor.",
+          "native": "Eu queria um café com leite, por favor.",
+          "options": [
+            "Quisiera",
+            "Gustaría",
+            "Queria de"
+          ],
+          "accepted": [
+            "Quisiera"
+          ],
+          "traps": [
+            {
+              "match": "Gustaría",
+              "note": "Seria me gustaría."
+            },
+            {
+              "match": "Queria de",
+              "note": "Sem de, e em espanhol: quisiera."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Para mí, la sopa.",
+              "native": "Para mim, a sopa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "vaso",
+              "b": "copo"
+            },
+            {
+              "a": "taza",
+              "b": "xícara"
+            },
+            {
+              "a": "copa",
+              "b": "taça"
+            },
+            {
+              "a": "cuchara",
+              "b": "colher"
+            },
+            {
+              "a": "tenedor",
+              "b": "garfo"
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "Un vaso de agua.",
+              "native": "Um copo de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual pedido é o mais educado?",
+          "answer": "Quisiera un agua, por favor.",
+          "wrong": [
+            {
+              "text": "Dame agua.",
+              "note": "Soa como ordem."
+            },
+            {
+              "text": "Agua. Ya.",
+              "note": "Grosseiro."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "¿Me pone una caña?",
+              "native": "Me vê um chope?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Para mim, um suco de laranja.",
+          "tokens": [
+            "Para",
+            "mí",
+            "un",
+            "zumo",
+            "de",
+            "naranja",
+            "mim",
+            "la",
+            "suco"
+          ],
+          "accepted": [
+            "Para mí un zumo de naranja"
+          ],
+          "traps": [
+            {
+              "match": "Para yo un zumo de naranja",
+              "note": "Depois de para: mí."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Quisiera un café.",
+              "native": "Queria um café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Quisiera un café solo. Muy solo. Sin leche, sin azúcar y sin el señor que habla a mi lado.",
+          "question": "O que a pessoa dispensa?",
+          "answer": "Leite, açúcar e o vizinho de balcão",
+          "wrong": [
+            {
+              "text": "O café",
+              "note": "Ela o pede."
+            },
+            {
+              "text": "Só o açúcar",
+              "note": "Também leite e o senhor."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Para mí, la sopa.",
+              "native": "Para mim, a sopa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Queria um chá, por favor.",
+          "accepted": [
+            "{Quisiera|Quiero|Querría} un té{ por favor|}"
+          ],
+          "traps": [
+            {
+              "match": "Quiero un tea por favor",
+              "note": "Chá é té."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "¿Me pone una caña?",
+              "native": "Me vê um chope?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Una taza de chocolate, por favor.",
+          "native": "Uma xícara de chocolate, por favor.",
+          "accepted": [
+            "Una taza de chocolate, por favor."
+          ],
+          "traps": [
+            {
+              "match": "Una tasa de chocolate por favor",
+              "note": "Tasa é taxa; taza é xícara."
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "Una copa de vino.",
+              "native": "Uma taça de vinho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Para yo, una cerveza.",
+          "native": "Para mim, uma cerveja.",
+          "accepted": [
+            "Para mí, una cerveza"
+          ],
+          "traps": [
+            {
+              "match": "Para mi, una cerveza",
+              "note": "Pronome tônico: mí, com acento."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Quisiera un café.",
+              "native": "Queria um café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "O garçom chega à mesa.",
+          "lines": [
+            {
+              "who": "Camarero",
+              "text": "¿Qué van a tomar?"
+            }
+          ],
+          "answer": "Para mí, un zumo, por favor.",
+          "wrong": [
+            {
+              "text": "Para me, un zumo, por favor.",
+              "note": "Depois de para: mí."
+            },
+            {
+              "text": "Voy a tomar el camarero.",
+              "note": "Não se “toma” o garçom."
+            }
+          ],
+          "followUp": {
+            "who": "Camarero",
+            "text": "Muy bien."
+          },
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Para mí, la sopa.",
+              "native": "Para mim, a sopa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cartel",
+          "text": "Hoy: vaso de vino, un euro. Copa de vino, tres euros. Es el mismo vino. La diferencia es la elegancia.",
+          "question": "O que muda entre os dois preços?",
+          "answer": "O recipiente",
+          "wrong": [
+            {
+              "text": "A qualidade do vinho",
+              "note": "Es el mismo vino."
+            },
+            {
+              "text": "A quantidade de vasos de flores",
+              "note": "Vaso é copo."
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "La salsa está rica.",
+              "native": "O molho está gostoso."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Quisiera la carta, por favor.",
+          "native": "Queria o cardápio, por favor.",
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "¿Me pone una caña?",
+              "native": "Me vê um chope?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "¿Me pone un bocadillo de queso?",
+          "accepted": [
+            "{Me vê|Pode me trazer|Me traz|Me dá} um {sanduíche|lanche} de queijo"
+          ],
+          "traps": [
+            {
+              "match": "Me põe um bocadinho de queijo",
+              "note": "Bocadillo é “sanduíche”."
+            }
+          ],
+          "why": {
+            "rule": "Para pedir com educação: quisiera, me pone, para mí. Quiero soa direto, mas é comum com por favor.",
+            "example": {
+              "target": "Quisiera un café.",
+              "native": "Queria um café."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u6-l2",
+      "kind": "lesson",
+      "title": "De primero y de postre",
+      "goal": "Ler o cardápio e pedir a conta",
+      "icon": "plate",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "De ___, una ensalada.",
+          "native": "De entrada, uma salada.",
+          "options": [
+            "primero",
+            "entrada de",
+            "antes"
+          ],
+          "accepted": [
+            "primero"
+          ],
+          "traps": [
+            {
+              "match": "entrada de",
+              "note": "No menu do dia diz-se de primero."
+            },
+            {
+              "match": "antes",
+              "note": "A fórmula é de primero."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De primero, ensalada.",
+              "native": "De entrada, salada."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "la cuenta",
+              "b": "a conta"
+            },
+            {
+              "a": "la propina",
+              "b": "a gorjeta"
+            },
+            {
+              "a": "el postre",
+              "b": "a sobremesa"
+            },
+            {
+              "a": "la carta",
+              "b": "o cardápio"
+            },
+            {
+              "a": "el camarero",
+              "b": "o garçom"
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De postre, flan.",
+              "native": "De sobremesa, pudim."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Para pedir a conta:",
+          "answer": "La cuenta, por favor.",
+          "wrong": [
+            {
+              "text": "La conta, por favor.",
+              "note": "Cuenta."
+            },
+            {
+              "text": "La propina, por favor.",
+              "note": "Propina é gorjeta."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De primero, ensalada.",
+              "native": "De entrada, salada."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "De sobremesa, quero fruta.",
+          "tokens": [
+            "De",
+            "postre",
+            "quiero",
+            "fruta",
+            "sobremesa",
+            "la",
+            "quero"
+          ],
+          "accepted": [
+            "De postre quiero fruta"
+          ],
+          "traps": [
+            {
+              "match": "De sobremesa quiero fruta",
+              "note": "Sobremesa é a conversa. O doce é postre."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De postre, flan.",
+              "native": "De sobremesa, pudim."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "De primero hay sopa. De segundo, pollo. De postre, lo que sobre de la sopa, dice el camarero, y creo que es broma.",
+          "question": "O que há de segundo prato?",
+          "answer": "Frango",
+          "wrong": [
+            {
+              "text": "Sopa",
+              "note": "É o primeiro."
+            },
+            {
+              "text": "Sobremesa",
+              "note": "É o postre."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "La cuenta, por favor.",
+              "native": "A conta, por favor."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "A conta, por favor.",
+          "accepted": [
+            "La cuenta{ por favor|}"
+          ],
+          "traps": [
+            {
+              "match": "La cuenta por favore",
+              "note": "Favor."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De primero, ensalada.",
+              "native": "De entrada, salada."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "¿Está incluida la propina?",
+          "native": "A gorjeta está incluída?",
+          "accepted": [
+            "¿Está incluida la propina?"
+          ],
+          "traps": [
+            {
+              "match": "¿Está incluido la propina",
+              "note": "Propina é feminino."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De postre, flan.",
+              "native": "De sobremesa, pudim."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "De segundo quiero el pollo y de poste flan.",
+          "native": "De segundo quero o frango e de sobremesa pudim.",
+          "accepted": [
+            "De segundo quiero el pollo y de postre flan"
+          ],
+          "traps": [
+            {
+              "match": "De segundo quiero el pollo y de sobremesa flan",
+              "note": "Postre."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "La cuenta, por favor.",
+              "native": "A conta, por favor."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No fim da refeição.",
+          "lines": [
+            {
+              "who": "Camarero",
+              "text": "¿Algo más?"
+            }
+          ],
+          "answer": "No, gracias. La cuenta, cuando pueda.",
+          "wrong": [
+            {
+              "text": "No, gracias. La cuenta, cuando puede.",
+              "note": "Depois de cuando, no futuro: pueda."
+            },
+            {
+              "text": "No, gracias. El cuento, cuando pueda.",
+              "note": "Cuento é história."
+            }
+          ],
+          "followUp": {
+            "who": "Camarero",
+            "text": "Enseguida."
+          },
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De primero, ensalada.",
+              "native": "De entrada, salada."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Menú del día",
+          "text": "Primero, segundo, postre, pan y bebida: doce euros. La sonrisa del camarero no está incluida los lunes.",
+          "question": "O que não vem na segunda-feira?",
+          "answer": "O sorriso do garçom",
+          "wrong": [
+            {
+              "text": "A bebida",
+              "note": "Está incluída."
+            },
+            {
+              "text": "O pão",
+              "note": "Também."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De postre, flan.",
+              "native": "De sobremesa, pudim."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "¿Qué hay de postre?",
+          "native": "O que tem de sobremesa?",
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "La cuenta, por favor.",
+              "native": "A conta, por favor."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "El menú incluye pan y bebida.",
+          "accepted": [
+            "O {menu|cardápio} inclui pão e bebida"
+          ],
+          "traps": [
+            {
+              "match": "O menu inclui pano e bebida",
+              "note": "Pan é “pão”."
+            }
+          ],
+          "why": {
+            "rule": "Refeições: de primero, de segundo, de postre. A conta é la cuenta; a gorjeta, la propina.",
+            "example": {
+              "target": "De primero, ensalada.",
+              "native": "De entrada, salada."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u6-l3",
+      "kind": "lesson",
+      "title": "¿Cuánto cuesta?",
+      "goal": "Perguntar preços e entender números grandes",
+      "icon": "coin",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "¿Cuánto ___ las naranjas?",
+          "native": "Quanto custam as laranjas?",
+          "options": [
+            "cuestan",
+            "cuesta",
+            "costan"
+          ],
+          "accepted": [
+            "cuestan"
+          ],
+          "traps": [
+            {
+              "match": "cuesta",
+              "note": "Várias laranjas: cuestan."
+            },
+            {
+              "match": "costan",
+              "note": "A vogal muda: cuestan."
+            }
+          ],
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuesta el pan?",
+              "native": "Quanto custa o pão?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "cien",
+              "b": "100"
+            },
+            {
+              "a": "doscientos",
+              "b": "200"
+            },
+            {
+              "a": "quinientos",
+              "b": "500"
+            },
+            {
+              "a": "setecientos",
+              "b": "700"
+            },
+            {
+              "a": "novecientos",
+              "b": "900"
+            }
+          ],
+          "why": {
+            "rule": "Números grandes: cien, ciento dos, doscientos, quinientos, setecientos, novecientos, mil.",
+            "example": {
+              "target": "Son cien euros.",
+              "native": "São cem euros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como se diz 500?",
+          "answer": "quinientos",
+          "wrong": [
+            {
+              "text": "cincocientos",
+              "note": "Forma irregular: quinientos."
+            },
+            {
+              "text": "quinhentos",
+              "note": "É português."
+            }
+          ],
+          "why": {
+            "rule": "Números grandes: cien, ciento dos, doscientos, quinientos, setecientos, novecientos, mil.",
+            "example": {
+              "target": "Cuesta quinientos.",
+              "native": "Custa quinhentos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Quanto custa este queijo?",
+          "tokens": [
+            "Cuánto",
+            "cuesta",
+            "este",
+            "queso",
+            "costa",
+            "esta",
+            "quijo"
+          ],
+          "accepted": [
+            "¿Cuánto cuesta este queso?"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuánto cuestan este queso?",
+              "note": "Um queijo: cuesta."
+            }
+          ],
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuestan las peras?",
+              "native": "Quanto custam as peras?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El jamón cuesta doscientos euros. El cuchillo para cortarlo, cien. Las tiritas, aparte.",
+          "question": "Quanto custam presunto e faca juntos?",
+          "answer": "300 euros",
+          "wrong": [
+            {
+              "text": "200 euros",
+              "note": "Falta a faca."
+            },
+            {
+              "text": "102 euros",
+              "note": "Doscientos é 200."
+            }
+          ],
+          "why": {
+            "rule": "Números grandes: cien, ciento dos, doscientos, quinientos, setecientos, novecientos, mil.",
+            "example": {
+              "target": "Ciento veinte gramos.",
+              "native": "Cento e vinte gramas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Quanto é tudo?",
+          "accepted": [
+            "¿Cuánto es {todo|en total}"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuánto es tudo",
+              "note": "Todo."
+            }
+          ],
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuesta el pan?",
+              "native": "Quanto custa o pão?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Son setecientos cincuenta pesos.",
+          "native": "São setecentos e cinquenta pesos.",
+          "accepted": [
+            "Son setecientos cincuenta pesos@@Son 750 pesos"
+          ],
+          "traps": [
+            {
+              "match": "Son setecientos cincoenta pesos",
+              "note": "Cincuenta."
+            }
+          ],
+          "why": {
+            "rule": "Números grandes: cien, ciento dos, doscientos, quinientos, setecientos, novecientos, mil.",
+            "example": {
+              "target": "Son cien euros.",
+              "native": "São cem euros."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "¿Cuánto cuestan el billete?",
+          "native": "Quanto custa o bilhete?",
+          "accepted": [
+            "¿Cuánto cuesta el billete"
+          ],
+          "traps": [
+            {
+              "match": "¿Cuánto costa el billete",
+              "note": "Cuesta."
+            }
+          ],
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuestan las peras?",
+              "native": "Quanto custam as peras?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na feira.",
+          "lines": [
+            {
+              "who": "Frutera",
+              "text": "¿Algo más, cariño?"
+            }
+          ],
+          "answer": "No, nada más. ¿Cuánto es?",
+          "wrong": [
+            {
+              "text": "No, nada más. ¿Cuánto son los años?",
+              "note": "Pergunta-se cuánto es."
+            },
+            {
+              "text": "No, nada más. ¿Cuántos es?",
+              "note": "Cuánto es."
+            }
+          ],
+          "followUp": {
+            "who": "Frutera",
+            "text": "Cuatro con veinte."
+          },
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto es todo?",
+              "native": "Quanto é tudo?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Oferta",
+          "text": "Antes: novecientos euros. Ahora: ochocientos noventa y nueve. ¡Aprovecha, que se acaba! El descuento, no el sofá.",
+          "question": "De quanto é o desconto?",
+          "answer": "Um euro",
+          "wrong": [
+            {
+              "text": "Cem euros",
+              "note": "900 menos 899."
+            },
+            {
+              "text": "Metade",
+              "note": "Quase nada."
+            }
+          ],
+          "why": {
+            "rule": "Números grandes: cien, ciento dos, doscientos, quinientos, setecientos, novecientos, mil.",
+            "example": {
+              "target": "Cuesta quinientos.",
+              "native": "Custa quinhentos."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Perdone, ¿cuánto cuesta esto?",
+          "native": "Com licença, quanto custa isto?",
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuesta el pan?",
+              "native": "Quanto custa o pão?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Cuesta tres euros con cincuenta.",
+          "accepted": [
+            "Custa {três|3} euros e {cinquenta|50}"
+          ],
+          "traps": [
+            {
+              "match": "Custa três euros sem cinquenta",
+              "note": "Con, aqui, soma os centavos."
+            }
+          ],
+          "why": {
+            "rule": "Preço: ¿cuánto cuesta? para uma coisa, ¿cuánto cuestan? para várias, ¿cuánto es? para a conta.",
+            "example": {
+              "target": "¿Cuánto cuestan las peras?",
+              "native": "Quanto custam as peras?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u6-l4",
+      "kind": "lesson",
+      "title": "En el mercado",
+      "goal": "Comprar quantidades",
+      "icon": "bag",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Un kilo ___ patatas.",
+          "native": "Um quilo de batatas.",
+          "options": [
+            "de",
+            "da",
+            "del"
+          ],
+          "accepted": [
+            "de"
+          ],
+          "traps": [
+            {
+              "match": "da",
+              "note": "Da é português."
+            },
+            {
+              "match": "del",
+              "note": "Sem artigo: de patatas."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un kilo de tomates.",
+              "native": "Um quilo de tomates."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "una barra de pan",
+              "b": "uma baguete"
+            },
+            {
+              "a": "una docena de huevos",
+              "b": "uma dúzia de ovos"
+            },
+            {
+              "a": "una lata de atún",
+              "b": "uma lata de atum"
+            },
+            {
+              "a": "una loncha de queso",
+              "b": "uma fatia de queijo"
+            },
+            {
+              "a": "un diente de ajo",
+              "b": "um dente de alho"
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Una botella de agua.",
+              "native": "Uma garrafa de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa?",
+          "answer": "un poco de leche",
+          "wrong": [
+            {
+              "text": "un poco leche",
+              "note": "Falta o de."
+            },
+            {
+              "text": "una poca de la leche",
+              "note": "Forma: un poco de."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un poco de sal.",
+              "native": "Um pouco de sal."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Uma garrafa de água sem gás.",
+          "tokens": [
+            "Una",
+            "botella",
+            "de",
+            "agua",
+            "sin",
+            "gas",
+            "garrafa",
+            "sen",
+            "la"
+          ],
+          "accepted": [
+            "Una botella de agua sin gas"
+          ],
+          "traps": [
+            {
+              "match": "Una garrafa de agua sin gas",
+              "note": "Botella. Garrafa é um garrafão."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un kilo de tomates.",
+              "native": "Um quilo de tomates."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me pone un kilo de tomates, medio kilo de cebollas y un poco de paciencia, que hay cola.",
+          "question": "Por que pede paciência?",
+          "answer": "Há fila",
+          "wrong": [
+            {
+              "text": "Os tomates acabaram",
+              "note": "Há cola, fila."
+            },
+            {
+              "text": "Quer cola",
+              "note": "Cola é fila."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Una botella de agua.",
+              "native": "Uma garrafa de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Um pouco de sal, por favor.",
+          "accepted": [
+            "Un poco de sal{ por favor|}"
+          ],
+          "traps": [
+            {
+              "match": "Un poco de la sal por favor",
+              "note": "Sem artigo."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un kilo de tomates.",
+              "native": "Um quilo de tomates."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Una docena de huevos frescos.",
+          "native": "Uma dúzia de ovos frescos.",
+          "accepted": [
+            "Una docena de huevos frescos."
+          ],
+          "traps": [
+            {
+              "match": "Una docena de juevos frescos",
+              "note": "Huevos, com h."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Una botella de agua.",
+              "native": "Uma garrafa de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Quiero un kilo tomates.",
+          "native": "Quero um quilo de tomates.",
+          "accepted": [
+            "Quiero un kilo de tomates"
+          ],
+          "traps": [
+            {
+              "match": "Quiero un kilo de los tomate",
+              "note": "De tomates."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un poco de sal.",
+              "native": "Um pouco de sal."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na padaria.",
+          "lines": [
+            {
+              "who": "Panadero",
+              "text": "¿Qué le pongo?"
+            }
+          ],
+          "answer": "Dos barras de pan, por favor.",
+          "wrong": [
+            {
+              "text": "Dos barras del pan, por favor.",
+              "note": "Sem artigo: de pan."
+            },
+            {
+              "text": "Dos barras de pão, por favor.",
+              "note": "Pão é pan."
+            }
+          ],
+          "followUp": {
+            "who": "Panadero",
+            "text": "Calentitas."
+          },
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un kilo de tomates.",
+              "native": "Um quilo de tomates."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Lista",
+          "text": "Leche, pan, una docena de huevos y chocolate. Debajo, con otra letra: más chocolate. Debajo: ¡más!",
+          "question": "O que a lista revela?",
+          "answer": "Alguém quer muito chocolate",
+          "wrong": [
+            {
+              "text": "Faltam ovos apenas",
+              "note": "A insistência é no chocolate."
+            },
+            {
+              "text": "A geladeira quebrou",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Una botella de agua.",
+              "native": "Uma garrafa de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Póngame una lata de tomate.",
+          "native": "Me dê uma lata de tomate.",
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un poco de sal.",
+              "native": "Um pouco de sal."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Dos lonchas de jamón.",
+          "accepted": [
+            "{Duas|2} fatias de {presunto|jamón}"
+          ],
+          "traps": [
+            {
+              "match": "Duas lanchas de jamão",
+              "note": "Loncha é “fatia”."
+            }
+          ],
+          "why": {
+            "rule": "Quantidades levam de: un kilo de, una botella de, un poco de, una barra de.",
+            "example": {
+              "target": "Un kilo de tomates.",
+              "native": "Um quilo de tomates."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u6-l5",
+      "kind": "lesson",
+      "title": "¿El pan? Lo traigo yo",
+      "goal": "Evitar repetições com lo e la",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "¿La cuenta? Ya ___ pago yo.",
+          "native": "A conta? Eu já pago.",
+          "options": [
+            "la",
+            "lo",
+            "le"
+          ],
+          "accepted": [
+            "la"
+          ],
+          "traps": [
+            {
+              "match": "lo",
+              "note": "Cuenta é feminino: la."
+            },
+            {
+              "match": "le",
+              "note": "Objeto direto: la."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿El pan? Lo compro yo.",
+              "native": "O pão? Eu compro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "el pan",
+              "b": "lo"
+            },
+            {
+              "a": "la leche",
+              "b": "la"
+            },
+            {
+              "a": "los huevos",
+              "b": "los"
+            },
+            {
+              "a": "las uvas",
+              "b": "las"
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "La sopa la hago hoy.",
+              "native": "A sopa eu faço hoje."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“¿Tienes las llaves?” “Sí, ___ tengo.”",
+          "answer": "las",
+          "wrong": [
+            {
+              "text": "los",
+              "note": "Llaves é feminino."
+            },
+            {
+              "text": "les",
+              "note": "Objeto direto: las."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿Las quieres?",
+              "native": "Você as quer?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A salada? Eu como depois.",
+          "tokens": [
+            "La",
+            "ensalada",
+            "la",
+            "como",
+            "luego",
+            "lo",
+            "le",
+            "depois"
+          ],
+          "accepted": [
+            "La ensalada la como luego"
+          ],
+          "traps": [
+            {
+              "match": "La ensalada lo como luego",
+              "note": "Feminino: la."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿El pan? Lo compro yo.",
+              "native": "O pão? Eu compro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "El pastel de la abuela lo hice yo. Bueno, lo compré yo. Lo importante es que la abuela no lo sepa.",
+          "question": "Como o bolo foi obtido?",
+          "answer": "Comprado",
+          "wrong": [
+            {
+              "text": "Feito pela avó",
+              "note": "A avó não pode saber."
+            },
+            {
+              "text": "Feito em casa",
+              "note": "Corrige-se: lo compré."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "La sopa la hago hoy.",
+              "native": "A sopa eu faço hoje."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O café? Tomo sem açúcar.",
+          "accepted": [
+            "El café lo {tomo|bebo} sin azúcar"
+          ],
+          "traps": [
+            {
+              "match": "El café la tomo sin azúcar",
+              "note": "Café é masculino."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿Las quieres?",
+              "native": "Você as quer?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Los tomates los lavo ahora.",
+          "native": "Os tomates eu lavo agora.",
+          "accepted": [
+            "Los tomates los lavo ahora."
+          ],
+          "traps": [
+            {
+              "match": "Los tomates los llevo ahora",
+              "note": "Lavar, não llevar."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿El pan? Lo compro yo.",
+              "native": "O pão? Eu compro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "¿La sopa? Le quiero caliente.",
+          "native": "A sopa? Quero quente.",
+          "accepted": [
+            "{¿La sopa? |}La quiero caliente"
+          ],
+          "traps": [
+            {
+              "match": "¿La sopa? Lo quiero caliente",
+              "note": "Sopa é feminino."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "La sopa la hago hoy.",
+              "native": "A sopa eu faço hoje."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na cozinha, antes do jantar.",
+          "lines": [
+            {
+              "who": "Pareja",
+              "text": "¿Y el vino?"
+            }
+          ],
+          "answer": "Lo he dejado en la nevera.",
+          "wrong": [
+            {
+              "text": "La he dejado en la nevera.",
+              "note": "Vino é masculino."
+            },
+            {
+              "text": "He dejado lo en la nevera.",
+              "note": "O pronome vem antes: lo he."
+            }
+          ],
+          "followUp": {
+            "who": "Pareja",
+            "text": "Perfecto."
+          },
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿Las quieres?",
+              "native": "Você as quer?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Turnos",
+          "text": "Los platos los friega Ana. Los vasos los seca Luis. La basura la saca quien pierde al parchís, casi siempre el abuelo.",
+          "question": "Quem costuma levar o lixo?",
+          "answer": "O avô",
+          "wrong": [
+            {
+              "text": "Ana",
+              "note": "Ela lava os pratos."
+            },
+            {
+              "text": "Luis",
+              "note": "Ele seca os copos."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿El pan? Lo compro yo.",
+              "native": "O pão? Eu compro."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "El postre lo elijo yo.",
+          "native": "A sobremesa quem escolhe sou eu.",
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "La sopa la hago hoy.",
+              "native": "A sopa eu faço hoje."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "¿Lo quieres con hielo?",
+          "accepted": [
+            "{Você |}{quer|o quer|quer ele} com gelo"
+          ],
+          "traps": [
+            {
+              "match": "Você quer com fio",
+              "note": "Hielo é “gelo”."
+            }
+          ],
+          "why": {
+            "rule": "Para não repetir: lo, la, los, las antes do verbo conjugado.",
+            "example": {
+              "target": "¿Las quieres?",
+              "native": "Você as quer?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u6-l6",
+      "kind": "review",
+      "title": "La cena está servida",
+      "goal": "Juntar tudo num jantar",
+      "icon": "heart",
+      "exercises": [
+        {
+          "id": "es-a1-u6-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Yo siempre ___ la misma pizza.",
+          "native": "Eu sempre peço a mesma pizza.",
+          "options": [
+            "pido",
+            "pedo",
+            "pide"
+          ],
+          "accepted": [
+            "pido"
+          ],
+          "traps": [
+            {
+              "match": "pedo",
+              "note": "A vogal muda: pido."
+            },
+            {
+              "match": "pide",
+              "note": "Pide é él, ella."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "Pido la cuenta.",
+              "native": "Peço a conta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "pido",
+              "b": "peço"
+            },
+            {
+              "a": "pides",
+              "b": "você pede"
+            },
+            {
+              "a": "pedimos",
+              "b": "pedimos"
+            },
+            {
+              "a": "piden",
+              "b": "eles pedem"
+            },
+            {
+              "a": "pide",
+              "b": "ele pede"
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "¿Qué pides tú?",
+              "native": "O que você pede?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“La comida está exquisita” é:",
+          "answer": "um elogio",
+          "wrong": [
+            {
+              "text": "uma reclamação",
+              "note": "Exquisito é delicioso."
+            },
+            {
+              "text": "um aviso de que estragou",
+              "note": "Não é isso."
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "Un vaso de agua.",
+              "native": "Um copo de água."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Pedimos a conta.",
+          "tokens": [
+            "Pedimos",
+            "la",
+            "cuenta",
+            "pidimos",
+            "el",
+            "conta"
+          ],
+          "accepted": [
+            "Pedimos la cuenta"
+          ],
+          "traps": [
+            {
+              "match": "Pidimos la cuenta",
+              "note": "Com nosotros, no presente: pedimos."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "Siempre piden paella.",
+              "native": "Sempre pedem paella."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Mi tío pide una copa, luego un vaso, luego otra copa. Mi tía pide un taxi.",
+          "question": "Por que a tia pede um táxi?",
+          "answer": "O tio está bebendo demais",
+          "wrong": [
+            {
+              "text": "Quebraram os copos",
+              "note": "São drinques."
+            },
+            {
+              "text": "Ela vai ao mercado",
+              "note": "A situação é a bebida."
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "Una copa de vino.",
+              "native": "Uma taça de vinho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "O que você vai pedir?",
+          "accepted": [
+            "¿Qué {vas a pedir|va a pedir{ usted|}|pides}"
+          ],
+          "traps": [
+            {
+              "match": "¿Qué vas pedir",
+              "note": "Ir a + infinitivo."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "Pido la cuenta.",
+              "native": "Peço a conta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mis hijos piden siempre patatas fritas.",
+          "native": "Meus filhos sempre pedem batata frita.",
+          "accepted": [
+            "Mis hijos piden siempre patatas fritas."
+          ],
+          "traps": [
+            {
+              "match": "Mis hijos pide siempre patatas fritas",
+              "note": "Plural: piden."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "¿Qué pides tú?",
+              "native": "O que você pede?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Él pede una ensalada.",
+          "native": "Ele pede uma salada.",
+          "accepted": [
+            "{Él |}pide una ensalada"
+          ],
+          "traps": [
+            {
+              "match": "Él pido una ensalada",
+              "note": "Él: pide."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "Siempre piden paella.",
+              "native": "Sempre pedem paella."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "A anfitriã pergunta pela comida.",
+          "lines": [
+            {
+              "who": "Anfitriona",
+              "text": "¿Qué tal la salsa?"
+            }
+          ],
+          "answer": "Está riquísima, ¿me das la receta?",
+          "wrong": [
+            {
+              "text": "Está borracha, ¿me das la receta?",
+              "note": "Borracha é bêbada."
+            },
+            {
+              "text": "No sé bailar.",
+              "note": "Aqui salsa é o molho."
+            }
+          ],
+          "followUp": {
+            "who": "Anfitriona",
+            "text": "Es de bote."
+          },
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "La salsa está rica.",
+              "native": "O molho está gostoso."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cena",
+          "text": "Pedimos pulpo, nos traen calamares. Pedimos agua, nos traen vino. No protestamos: hemos salido ganando.",
+          "question": "Como o grupo reage aos erros?",
+          "answer": "Gosta do resultado",
+          "wrong": [
+            {
+              "text": "Reclama com o gerente",
+              "note": "No protestamos."
+            },
+            {
+              "text": "Vai embora",
+              "note": "Ficam satisfeitos."
+            }
+          ],
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "Pido la cuenta.",
+              "native": "Peço a conta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Siempre pido lo mismo.",
+          "native": "Sempre peço a mesma coisa.",
+          "why": {
+            "rule": "Pedir muda e em i: pido, pides, pide, pedimos, piden. É “pedir” no restaurante e em geral.",
+            "example": {
+              "target": "¿Qué pides tú?",
+              "native": "O que você pede?"
+            }
+          }
+        },
+        {
+          "id": "es-a1-u6-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "El niño quiere un vaso de leche.",
+          "accepted": [
+            "{O menino|A criança} quer um copo de leite"
+          ],
+          "traps": [
+            {
+              "match": "O menino quer um vaso de leite",
+              "note": "Vaso é “copo”."
+            }
+          ],
+          "why": {
+            "rule": "Na mesa: exquisito é delicioso, salsa é molho, taza é xícara, vaso é copo, copa é taça, postre é sobremesa, borracha é bêbada.",
+            "example": {
+              "target": "Un vaso de agua.",
+              "native": "Um copo de água."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

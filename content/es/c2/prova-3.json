@@ -1,0 +1,834 @@
+{
+  "id": "es-c2-p3",
+  "lang": "es",
+  "level": "c2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "es-c2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Se suspenden las clases de puntualidad hasta que llegue el profesor.",
+      "question": "Por que há ironia?",
+      "answer": "O professor de pontualidade está atrasado",
+      "wrong": [
+        {
+          "text": "As aulas foram canceladas para sempre",
+          "note": "Só até chegar."
+        },
+        {
+          "text": "Os alunos faltaram",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se hace saber a los vecinos.",
+          "native": "Faz-se saber aos moradores."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bando",
+      "text": "Quien hallare un loro que insulta al alcalde, devuélvalo sin enseñarle palabras nuevas.",
+      "question": "O que se pede?",
+      "answer": "Devolver o papagaio sem ensinar mais nada",
+      "wrong": [
+        {
+          "text": "Ensiná-lo a elogiar",
+          "note": "Não se pede."
+        },
+        {
+          "text": "Ficar com ele",
+          "note": "Devolver."
+        }
+      ],
+      "why": {
+        "rule": "O futuro do subjuntivo sobrevive em leis: el que infringiere; si hubiere.",
+        "example": {
+          "target": "Sea cual fuere el motivo.",
+          "native": "Seja qual for o motivo."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Acta",
+      "text": "Aprobado por unanimidad el orden del día y agotado el tiempo en aprobarlo, se levantó la sesión.",
+      "question": "O que se tratou de fato?",
+      "answer": "Nada além de aprovar a pauta",
+      "wrong": [
+        {
+          "text": "Todos os pontos",
+          "note": "O tempo acabou."
+        },
+        {
+          "text": "A eleição do presidente",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Una vez firmada el acta.",
+          "native": "Uma vez assinada a ata."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Contrato",
+      "text": "El cliente podrá darse de baja en cualquier momento, con arreglo al procedimiento que la empresa no facilitará.",
+      "question": "Qual é a armadilha?",
+      "answer": "O cancelamento é inviável na prática",
+      "wrong": [
+        {
+          "text": "É livre e simples",
+          "note": "Falta o procedimento."
+        },
+        {
+          "text": "Há taxa única",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "Habida cuenta de los hechos.",
+          "native": "Tendo em conta os fatos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma reforma.",
+      "lines": [
+        {
+          "who": "Propietaria",
+          "text": "¿Cuándo me cobra?"
+        }
+      ],
+      "answer": "Acabada la obra, ni un día antes.",
+      "wrong": [
+        {
+          "text": "Acabado la obra ni antes.",
+          "note": "La obra: acabada."
+        },
+        {
+          "text": "Acabando obra cobrar yo de.",
+          "note": "Particípio."
+        }
+      ],
+      "followUp": {
+        "who": "Propietaria",
+        "text": "Entonces nunca."
+      },
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Transcurrido el plazo, se cerrará.",
+          "native": "Transcorrido o prazo, será encerrado."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Aviso ao inquilino.",
+      "lines": [
+        {
+          "who": "Casero",
+          "text": "Le subo el alquiler."
+        }
+      ],
+      "answer": "No procede, con arreglo al contrato firmado.",
+      "wrong": [
+        {
+          "text": "No procede con arreglo del contrato.",
+          "note": "Con arreglo a."
+        },
+        {
+          "text": "Procede no arreglando el contrato de.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Casero",
+        "text": "Lo leeré por primera vez."
+      },
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "A tenor del artículo 3.",
+          "native": "Nos termos do artigo 3."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ruego acusen recibo de la presente.",
+      "accepted": [
+        "{Peço|Solicito|Pede-se} que {confirmem|acusem} o recebimento {desta|da presente}{ carta| mensagem|}"
+      ],
+      "traps": [
+        {
+          "match": "Rogo acusem o presente de crime",
+          "note": "Acusar recibo é confirmar recebimento."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Solicito que se admita.",
+          "native": "Requeiro que seja admitido."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Queda terminantemente prohibido.",
+      "accepted": [
+        "{É|Fica|Está} {terminantemente|expressamente|rigorosamente|estritamente} proibido"
+      ],
+      "traps": [
+        {
+          "match": "Queda terminantemente proibida de cair",
+          "note": "Queda é “fica”."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Procede archivar el caso.",
+          "native": "Cabe arquivar o caso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se busca al responsable de que aquí no haya responsables. Razón: en este mismo despacho.",
+      "question": "O que se procura?",
+      "answer": "Quem responda pela falta de responsáveis",
+      "wrong": [
+        {
+          "text": "Um escritório novo",
+          "note": "O escritório é o contato."
+        },
+        {
+          "text": "Um funcionário exemplar",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se resuelve desestimar el recurso.",
+          "native": "Resolve-se indeferir o recurso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si alguno de los presentes tuviere algo que objetar, que hable ahora o calle para siempre. Habló la suegra cuarenta minutos.",
+      "question": "Em que cerimônia se está?",
+      "answer": "Um casamento",
+      "wrong": [
+        {
+          "text": "Um julgamento de trânsito",
+          "note": "A fórmula é nupcial."
+        },
+        {
+          "text": "Uma reunião de banco",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O futuro do subjuntivo sobrevive em leis: el que infringiere; si hubiere.",
+        "example": {
+          "target": "El que infringiere la norma pagará.",
+          "native": "Quem infringir a norma pagará."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Revisado el equipaje, descubierto el queso y explicada su procedencia, me dejaron pasar sin el queso.",
+      "question": "O que aconteceu com o queijo?",
+      "answer": "Ficou retido",
+      "wrong": [
+        {
+          "text": "Passou com a pessoa",
+          "note": "Passou sem ele."
+        },
+        {
+          "text": "Foi comido na fila",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Vistas las alegaciones, se acuerda.",
+          "native": "Vistas as alegações, decide-se."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Adjunto la documentación requerida.",
+      "native": "Anexo a documentação exigida.",
+      "accepted": [
+        "Adjunto la documentación requerida."
+      ],
+      "traps": [
+        {
+          "match": "Adjunto la documentación requirida",
+          "note": "Requerida."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Lo que le comunico a los efectos oportunos.",
+          "native": "O que lhe comunico para os devidos fins."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se les emplaza para comparecer el lunes.",
+      "native": "Ficam intimados a comparecer na segunda.",
+      "accepted": [
+        "Se les emplaza para comparecer el lunes."
+      ],
+      "traps": [
+        {
+          "match": "Se les enplaza para comparecer el lunes",
+          "note": "Emplaza."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se hace saber a los vecinos.",
+          "native": "Faz-se saber aos moradores."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "En su defecto, bastará una declaración jurada.",
+      "native": "Na falta disso, bastará uma declaração juramentada.",
+      "accepted": [
+        "En su defecto, bastará una declaración jurada."
+      ],
+      "traps": [
+        {
+          "match": "En su defeto bastará una declaración jurada",
+          "note": "Defecto."
+        }
+      ],
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "Sin perjuicio de otras sanciones.",
+          "native": "Sem prejuízo de outras sanções."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se ___ los recursos presentados fuera de plazo. (inadmitir)",
+      "native": "Não se admitem os recursos apresentados fora do prazo.",
+      "options": [
+        "inadmiten",
+        "inadmite",
+        "inadmitan"
+      ],
+      "accepted": [
+        "inadmiten"
+      ],
+      "traps": [
+        {
+          "match": "inadmite",
+          "note": "Plural: inadmiten."
+        },
+        {
+          "match": "inadmitan",
+          "note": "Declaração: indicativo."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Procede archivar el caso.",
+          "native": "Cabe arquivar o caso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sea como ___, el daño está hecho.",
+      "native": "Seja como for, o dano está feito.",
+      "options": [
+        "fuere",
+        "será",
+        "es"
+      ],
+      "accepted": [
+        "fuere"
+      ],
+      "traps": [
+        {
+          "match": "será",
+          "note": "A fórmula é sea como fuere."
+        },
+        {
+          "match": "es",
+          "note": "Fórmula: fuere."
+        }
+      ],
+      "why": {
+        "rule": "O futuro do subjuntivo sobrevive em leis: el que infringiere; si hubiere.",
+        "example": {
+          "target": "Si hubiere dudas, se consultará.",
+          "native": "Se houver dúvidas, consultar-se-á."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ las circunstancias, aceptamos el retraso. (dar)",
+      "native": "Dadas as circunstâncias, aceitamos o atraso.",
+      "options": [
+        "Dadas",
+        "Dados",
+        "Dando"
+      ],
+      "accepted": [
+        "Dadas"
+      ],
+      "traps": [
+        {
+          "match": "Dados",
+          "note": "Circunstancias é feminino."
+        },
+        {
+          "match": "Dando",
+          "note": "Particípio."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Una vez firmada el acta.",
+          "native": "Uma vez assinada a ata."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se le requiere el pago, so ___ de embargo.",
+      "native": "Exige-se o pagamento, sob pena de penhora.",
+      "options": [
+        "pena",
+        "riesgo",
+        "penar"
+      ],
+      "accepted": [
+        "pena"
+      ],
+      "traps": [
+        {
+          "match": "riesgo",
+          "note": "A locução é so pena de."
+        },
+        {
+          "match": "penar",
+          "note": "Substantivo pena."
+        }
+      ],
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "Habida cuenta de los hechos.",
+          "native": "Tendo em conta os fatos."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Se estima el recurso” quer dizer:",
+      "answer": "o recurso é deferido",
+      "wrong": [
+        {
+          "text": "calcula-se o valor do recurso",
+          "note": "Em direito, estimar é acolher."
+        },
+        {
+          "text": "o recurso é apreciado com carinho",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se resuelve desestimar el recurso.",
+          "native": "Resolve-se indeferir o recurso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Llegado el caso” significa:",
+      "answer": "se for necessário",
+      "wrong": [
+        {
+          "text": "o processo chegou pelo correio",
+          "note": "É condicional."
+        },
+        {
+          "text": "o caso está encerrado",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Transcurrido el plazo, se cerrará.",
+          "native": "Transcorrido o prazo, será encerrado."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Dar traslado” é:",
+      "answer": "encaminhar o documento a quem de direito",
+      "wrong": [
+        {
+          "text": "fazer uma mudança de casa",
+          "note": "Em direito é remeter."
+        },
+        {
+          "text": "traduzir",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Por la presente, comunico mi baja.",
+          "native": "Venho por meio desta comunicar minha saída."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "A los efectos oportunistas, lo comunico.",
+      "native": "Comunico para os devidos fins.",
+      "accepted": [
+        "Lo comunico a los efectos oportunos",
+        "A los efectos oportunos, lo comunico"
+      ],
+      "traps": [
+        {
+          "match": "Lo comunico a los efectos oportunas",
+          "note": "Efectos oportunos."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Solicito que se admita.",
+          "native": "Requeiro que seja admitido."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se avisan a los propietarios.",
+      "native": "Avisam-se os proprietários.",
+      "accepted": [
+        "Se avisa a los propietarios"
+      ],
+      "traps": [
+        {
+          "match": "Se avisas a los propietarios",
+          "note": "Com a: singular."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se hace saber a los vecinos.",
+          "native": "Faz-se saber aos moradores."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sea quien sería, no pasa.",
+      "native": "Seja quem for, não entra.",
+      "accepted": [
+        "Sea quien fuere, no pasa",
+        "Sea quien sea, no pasa"
+      ],
+      "traps": [
+        {
+          "match": "Sea quien será, no pasa",
+          "note": "Sea quien sea."
+        }
+      ],
+      "why": {
+        "rule": "O futuro do subjuntivo sobrevive em leis: el que infringiere; si hubiere.",
+        "example": {
+          "target": "Sea cual fuere el motivo.",
+          "native": "Seja qual for o motivo."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Feita a ressalva, concordo.",
+      "tokens": [
+        "Hecha",
+        "la",
+        "salvedad",
+        "estoy",
+        "de",
+        "acuerdo",
+        "hecho",
+        "el"
+      ],
+      "accepted": [
+        "Hecha la salvedad estoy de acuerdo"
+      ],
+      "traps": [
+        {
+          "match": "Hecho la salvedad estoy de acuerdo",
+          "note": "Hecha."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Vistas las alegaciones, se acuerda.",
+          "native": "Vistas as alegações, decide-se."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fico no aguardo de sua resposta.",
+      "tokens": [
+        "Quedo",
+        "a",
+        "la",
+        "espera",
+        "de",
+        "su",
+        "respuesta",
+        "aguardo",
+        "en"
+      ],
+      "accepted": [
+        "Quedo a la espera de su respuesta"
+      ],
+      "traps": [
+        {
+          "match": "Quedo en la espera de su respuesta",
+          "note": "A la espera."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Lo que le comunico a los efectos oportunos.",
+          "native": "O que lhe comunico para os devidos fins."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fica proibido entrar com animais.",
+      "tokens": [
+        "Queda",
+        "prohibido",
+        "entrar",
+        "con",
+        "animales",
+        "quede",
+        "prohibida"
+      ],
+      "accepted": [
+        "Queda prohibido entrar con animales"
+      ],
+      "traps": [
+        {
+          "match": "Queda prohibida entrar con animales",
+          "note": "Com infinitivo: prohibido."
+        }
+      ],
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Procede archivar el caso.",
+          "native": "Cabe arquivar o caso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ouvido o réu, decidiu-se.",
+      "accepted": [
+        "Oído el acusado, se {decidió|resolvió|acordó}"
+      ],
+      "traps": [
+        {
+          "match": "Oída el acusado se decidió",
+          "note": "El acusado: oído."
+        }
+      ],
+      "why": {
+        "rule": "Particípio absoluto abre a frase e concorda: transcurrido el plazo; vistas las pruebas.",
+        "example": {
+          "target": "Una vez firmada el acta.",
+          "native": "Uma vez assinada a ata."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Na falta de acordo, decidirá o juiz.",
+      "accepted": [
+        "{En defecto de acuerdo|A falta de acuerdo}, {decidirá el juez|el juez decidirá}"
+      ],
+      "traps": [
+        {
+          "match": "En falta de acuerdo decidirá el juez",
+          "note": "A falta de."
+        }
+      ],
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "A tenor del artículo 3.",
+          "native": "Nos termos do artigo 3."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Sem outro particular, despeço-me.",
+      "accepted": [
+        "Sin otro particular, {me despido|le saluda atentamente|le saludo atentamente}"
+      ],
+      "traps": [
+        {
+          "match": "Sin otro particular despido",
+          "note": "Me despido."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas fixas: por la presente, ante usted comparezco, solicito que.",
+        "example": {
+          "target": "Por la presente, comunico mi baja.",
+          "native": "Venho por meio desta comunicar minha saída."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Se procederá conforme a derecho.",
+      "native": "Proceder-se-á nos termos da lei.",
+      "why": {
+        "rule": "A administração apaga o agente: se resuelve, se hace saber, procede archivar.",
+        "example": {
+          "target": "Se resuelve desestimar el recurso.",
+          "native": "Resolve-se indeferir o recurso."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Por todo lo expuesto, solicito la nulidad.",
+      "native": "Por todo o exposto, peço a anulação.",
+      "why": {
+        "rule": "Conectores jurídicos: a tenor de, en virtud de, sin perjuicio de, habida cuenta de.",
+        "example": {
+          "target": "Sin perjuicio de otras sanciones.",
+          "native": "Sem prejuízo de outras sanções."
+        }
+      }
+    }
+  ]
+}

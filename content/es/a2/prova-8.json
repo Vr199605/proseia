@@ -1,0 +1,830 @@
+{
+  "id": "es-a2-p8",
+  "lang": "es",
+  "level": "a2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "es-a2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "La tienda abrirá el lunes. Qué lunes, lo decidiremos pronto.",
+      "question": "O que ainda não se sabe?",
+      "answer": "Em qual segunda vai abrir",
+      "wrong": [
+        {
+          "text": "Se é uma loja",
+          "note": "É uma loja."
+        },
+        {
+          "text": "O dia da semana",
+          "note": "É segunda."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simple: infinitivo + é, ás, á, emos, éis, án. Vale para os três grupos.",
+        "example": {
+          "target": "Mañana hablaré con él.",
+          "native": "Amanhã falarei com ele."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "No podré regar tus plantas. Vendrá mi vecino, que tampoco sabrá hacerlo.",
+      "question": "Quem vai cuidar das plantas?",
+      "answer": "O vizinho de quem escreve",
+      "wrong": [
+        {
+          "text": "Quem escreve",
+          "note": "No podré."
+        },
+        {
+          "text": "O dono",
+          "note": "Está fora."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "Tendré tiempo.",
+          "native": "Terei tempo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Condiciones",
+      "text": "Si le gusta nuestro café, díganselo a todos. Si no, díganoslo bajito.",
+      "question": "O que se pede a quem não gostar?",
+      "answer": "Que diga baixinho",
+      "wrong": [
+        {
+          "text": "Que conte a todos",
+          "note": "Isso é se gostar."
+        },
+        {
+          "text": "Que não volte",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Condição provável: si + presente, e depois presente, futuro ou imperativo.",
+        "example": {
+          "target": "Si quieres, vamos.",
+          "native": "Se quiser, vamos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensaje",
+      "text": "¿Te apetece cenar en casa? Trae la cena.",
+      "question": "Quem leva a comida?",
+      "answer": "O convidado",
+      "wrong": [
+        {
+          "text": "O anfitrião",
+          "note": "Trae la cena."
+        },
+        {
+          "text": "Um restaurante",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Quieres venir conmigo?",
+          "native": "Quer vir comigo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convidam para correr.",
+      "lines": [
+        {
+          "who": "Compañero",
+          "text": "¿Vienes a correr mañana a las seis?"
+        }
+      ],
+      "answer": "Lo siento, a esa hora estaré durmiendo.",
+      "wrong": [
+        {
+          "text": "Lo siento, a esa hora estaré dormir.",
+          "note": "Gerúndio."
+        },
+        {
+          "text": "Lo siento, a esa hora estuve durmiendo.",
+          "note": "Futuro."
+        }
+      ],
+      "followUp": {
+        "who": "Compañero",
+        "text": "Cobarde."
+      },
+      "why": {
+        "rule": "Aceitar e recusar: vale, con mucho gusto, lo siento, es que…, otro día.",
+        "example": {
+          "target": "Es que tengo clase.",
+          "native": "É que tenho aula."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Antes de viajar.",
+      "lines": [
+        {
+          "who": "Padre",
+          "text": "¿Cuándo harás la maleta?"
+        }
+      ],
+      "answer": "Después de cenar la hago.",
+      "wrong": [
+        {
+          "text": "Después de ceno la hago.",
+          "note": "De + infinitivo."
+        },
+        {
+          "text": "Después que cenar lo hago.",
+          "note": "Maleta: la; después de."
+        }
+      ],
+      "followUp": {
+        "who": "Padre",
+        "text": "Eso espero."
+      },
+      "why": {
+        "rule": "Antes de, después de, mientras: antes de salir, después de cenar.",
+        "example": {
+          "target": "Después de comer voy.",
+          "native": "Depois de comer eu vou."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Algún día viviremos cerca del mar.",
+      "accepted": [
+        "{Um dia|Algum dia} {nós |}{moraremos|vamos morar|viveremos|vamos viver} perto do mar"
+      ],
+      "traps": [
+        {
+          "match": "Algum dia vivemos no mar",
+          "note": "Viviremos é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simple: infinitivo + é, ás, á, emos, éis, án. Vale para os três grupos.",
+        "example": {
+          "target": "Llegaremos a las ocho.",
+          "native": "Chegaremos às oito."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "¿Quién se apunta a la excursión?",
+      "accepted": [
+        "Quem {quer participar da|topa a|vai na|vai à|se inscreve na|quer ir à|quer ir na} excursão"
+      ],
+      "traps": [
+        {
+          "match": "Quem aponta a excursão",
+          "note": "Apuntarse é “participar”."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Quedamos el viernes?",
+          "native": "Marcamos sexta?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si vienes, trae hielo. Si no vienes, manda el hielo.",
+      "question": "O que é indispensável?",
+      "answer": "O gelo",
+      "wrong": [
+        {
+          "text": "A presença",
+          "note": "Pode não vir."
+        },
+        {
+          "text": "Nada",
+          "note": "Pede gelo."
+        }
+      ],
+      "why": {
+        "rule": "Condição provável: si + presente, e depois presente, futuro ou imperativo.",
+        "example": {
+          "target": "Si llueve, no iremos.",
+          "native": "Se chover, não iremos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "A lo mejor me caso, quizá tenga hijos. Seguro que hoy ceno pizza.",
+      "question": "De que a pessoa tem certeza?",
+      "answer": "Do jantar de hoje",
+      "wrong": [
+        {
+          "text": "Do casamento",
+          "note": "A lo mejor."
+        },
+        {
+          "text": "Dos filhos",
+          "note": "Quizá."
+        }
+      ],
+      "why": {
+        "rule": "Quizá, a lo mejor, seguro que e creo que mostram o grau de certeza.",
+        "example": {
+          "target": "A lo mejor voy.",
+          "native": "Talvez eu vá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Te invito a la boda. Es el sábado, hay que ir de azul y no, no puedes llevar al perro.",
+      "question": "O que não é permitido?",
+      "answer": "Levar o cachorro",
+      "wrong": [
+        {
+          "text": "Ir de azul",
+          "note": "É obrigatório."
+        },
+        {
+          "text": "Ir sábado",
+          "note": "É o dia."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Te apetece un café?",
+          "native": "Está a fim de um café?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Te lo diré cuando llegue.",
+      "native": "Eu te conto quando chegar.",
+      "accepted": [
+        "Te lo diré cuando llegue."
+      ],
+      "traps": [
+        {
+          "match": "Te lo diré cuando llego ayer",
+          "note": "Sem ayer."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "¿Qué harás?",
+          "native": "O que você fará?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A lo mejor nieva esta noche.",
+      "native": "Talvez neve hoje à noite.",
+      "accepted": [
+        "A lo mejor nieva esta noche."
+      ],
+      "traps": [
+        {
+          "match": "A lo mejor llueva esta nochebuena",
+          "note": "Nieva, esta noche."
+        }
+      ],
+      "why": {
+        "rule": "Quizá, a lo mejor, seguro que e creo que mostram o grau de certeza.",
+        "example": {
+          "target": "Seguro que llega tarde.",
+          "native": "Com certeza chega tarde."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mientras tú cocinas, yo pongo la mesa.",
+      "native": "Enquanto você cozinha, eu ponho a mesa.",
+      "accepted": [
+        "Mientras tú cocinas, yo pongo la mesa."
+      ],
+      "traps": [
+        {
+          "match": "Mientras tú cocinas, yo pongo la misa",
+          "note": "Mesa."
+        }
+      ],
+      "why": {
+        "rule": "Antes de, después de, mientras: antes de salir, después de cenar.",
+        "example": {
+          "target": "Mientras tanto.",
+          "native": "Enquanto isso."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vosotros ___ a las diez.",
+      "native": "Vocês voltarão às dez.",
+      "options": [
+        "volveréis",
+        "volverán",
+        "volvisteis"
+      ],
+      "accepted": [
+        "volveréis"
+      ],
+      "traps": [
+        {
+          "match": "volverán",
+          "note": "Com vosotros: volveréis."
+        },
+        {
+          "match": "volvisteis",
+          "note": "É passado."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simple: infinitivo + é, ás, á, emos, éis, án. Vale para os três grupos.",
+        "example": {
+          "target": "¿Me llamarás?",
+          "native": "Você vai me ligar?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mañana ___ calor.",
+      "native": "Amanhã vai fazer calor.",
+      "options": [
+        "hará",
+        "hacerá",
+        "haré"
+      ],
+      "accepted": [
+        "hará"
+      ],
+      "traps": [
+        {
+          "match": "hacerá",
+          "note": "Irregular: hará."
+        },
+        {
+          "match": "haré",
+          "note": "Clima é terceira pessoa."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "Vendrán mañana.",
+          "native": "Virão amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si no estudias, no ___.",
+      "native": "Se não estudar, não vai passar.",
+      "options": [
+        "aprobarás",
+        "aprobaste",
+        "aprobarías"
+      ],
+      "accepted": [
+        "aprobarás"
+      ],
+      "traps": [
+        {
+          "match": "aprobaste",
+          "note": "É passado."
+        },
+        {
+          "match": "aprobarías",
+          "note": "Pede outra condição."
+        }
+      ],
+      "why": {
+        "rule": "Condição provável: si + presente, e depois presente, futuro ou imperativo.",
+        "example": {
+          "target": "Si puedes, ven.",
+          "native": "Se puder, venha."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Por qué no ___ esta tarde? (nosotros)",
+      "native": "Por que não nos encontramos esta tarde?",
+      "options": [
+        "quedamos",
+        "quedan",
+        "quedar"
+      ],
+      "accepted": [
+        "quedamos"
+      ],
+      "traps": [
+        {
+          "match": "quedan",
+          "note": "Com nosotros: quedamos."
+        },
+        {
+          "match": "quedar",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Quieres venir conmigo?",
+          "native": "Quer vir comigo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O futuro de “salir” (él) é:",
+      "answer": "saldrá",
+      "wrong": [
+        {
+          "text": "salirá",
+          "note": "Irregular: saldrá."
+        },
+        {
+          "text": "salió",
+          "note": "É passado."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "Tendré tiempo.",
+          "native": "Terei tempo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Es que” serve para:",
+      "answer": "dar uma justificativa",
+      "wrong": [
+        {
+          "text": "fazer um convite",
+          "note": "Explica o motivo."
+        },
+        {
+          "text": "despedir-se",
+          "note": "Não é despedida."
+        }
+      ],
+      "why": {
+        "rule": "Aceitar e recusar: vale, con mucho gusto, lo siento, es que…, otro día.",
+        "example": {
+          "target": "Vale, de acuerdo.",
+          "native": "Tá, combinado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Pronto” em “llego pronto” quer dizer:",
+      "answer": "logo ou cedo",
+      "wrong": [
+        {
+          "text": "preparado",
+          "note": "Preparado é listo."
+        },
+        {
+          "text": "acabado",
+          "note": "Acabado é terminado."
+        }
+      ],
+      "why": {
+        "rule": "Quedar é combinar; latir é bater (coração); pronto é logo ou cedo; todavía é ainda; embromar é zombar; apetecer é ter vontade.",
+        "example": {
+          "target": "No me apetece.",
+          "native": "Não estou a fim."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El sábado venirán mis primos.",
+      "native": "Sábado meus primos virão.",
+      "accepted": [
+        "El sábado vendrán mis primos"
+      ],
+      "traps": [
+        {
+          "match": "El sábado vendrá mis primos",
+          "note": "Plural: vendrán."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "¿Qué harás?",
+          "native": "O que você fará?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Si tendré dinero, viajaré.",
+      "native": "Se eu tiver dinheiro, viajarei.",
+      "accepted": [
+        "Si tengo dinero, viajaré"
+      ],
+      "traps": [
+        {
+          "match": "Si tengo dinero, viajé",
+          "note": "Futuro: viajaré."
+        }
+      ],
+      "why": {
+        "rule": "Condição provável: si + presente, e depois presente, futuro ou imperativo.",
+        "example": {
+          "target": "Si quieres, vamos.",
+          "native": "Se quiser, vamos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "¿Quieres a venir con nosotros?",
+      "native": "Quer vir conosco?",
+      "accepted": [
+        "¿Quieres venir con nosotros"
+      ],
+      "traps": [
+        {
+          "match": "¿Quiere venir con nosotros tú",
+          "note": "Com tú: quieres."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Quedamos el viernes?",
+          "native": "Marcamos sexta?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Falarei com ela amanhã.",
+      "tokens": [
+        "Hablaré",
+        "con",
+        "ella",
+        "mañana",
+        "hablé",
+        "la"
+      ],
+      "accepted": [
+        "Hablaré con ella mañana"
+      ],
+      "traps": [
+        {
+          "match": "Hablé con ella mañana",
+          "note": "Futuro: hablaré."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simple: infinitivo + é, ás, á, emos, éis, án. Vale para os três grupos.",
+        "example": {
+          "target": "Mañana hablaré con él.",
+          "native": "Amanhã falarei com ele."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sinto muito, não posso.",
+      "tokens": [
+        "Lo",
+        "siento",
+        "no",
+        "puedo",
+        "siente",
+        "podo"
+      ],
+      "accepted": [
+        "Lo siento no puedo"
+      ],
+      "traps": [
+        {
+          "match": "Lo siente no puedo",
+          "note": "Lo siento."
+        }
+      ],
+      "why": {
+        "rule": "Aceitar e recusar: vale, con mucho gusto, lo siento, es que…, otro día.",
+        "example": {
+          "target": "Es que tengo clase.",
+          "native": "É que tenho aula."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Depois de estudar, vou sair.",
+      "tokens": [
+        "Después",
+        "de",
+        "estudiar",
+        "voy",
+        "a",
+        "salir",
+        "que",
+        "estudio"
+      ],
+      "accepted": [
+        "Después de estudiar voy a salir"
+      ],
+      "traps": [
+        {
+          "match": "Después estudiar voy a salir",
+          "note": "Después de."
+        }
+      ],
+      "why": {
+        "rule": "Antes de, después de, mientras: antes de salir, después de cenar.",
+        "example": {
+          "target": "Antes de salir, llama.",
+          "native": "Antes de sair, ligue."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não terei tempo.",
+      "accepted": [
+        "No tendré tiempo"
+      ],
+      "traps": [
+        {
+          "match": "No teneré tiempo",
+          "note": "Tendré."
+        }
+      ],
+      "why": {
+        "rule": "Futuros irregulares: tendré, saldré, vendré, podré, haré, diré, querré, sabré.",
+        "example": {
+          "target": "Vendrán mañana.",
+          "native": "Virão amanhã."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se puder, venha. (tú)",
+      "accepted": [
+        "Si puedes, ven",
+        "Ven si puedes"
+      ],
+      "traps": [
+        {
+          "match": "Si pudieres, ven",
+          "note": "Si puedes."
+        }
+      ],
+      "why": {
+        "rule": "Condição provável: si + presente, e depois presente, futuro ou imperativo.",
+        "example": {
+          "target": "Si llueve, no iremos.",
+          "native": "Se chover, não iremos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quer um café? (está a fim)",
+      "accepted": [
+        "¿Te apetece un café",
+        "¿Quieres un café"
+      ],
+      "traps": [
+        {
+          "match": "¿Te apeteces un café",
+          "note": "Te apetece."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ¿te apetece…?, ¿quieres venir a…?, ¿por qué no quedamos?",
+        "example": {
+          "target": "¿Quieres venir conmigo?",
+          "native": "Quer vir comigo?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mañana llegaré un poco tarde.",
+      "native": "Amanhã vou chegar um pouco tarde.",
+      "why": {
+        "rule": "Futuro simple: infinitivo + é, ás, á, emos, éis, án. Vale para os três grupos.",
+        "example": {
+          "target": "Llegaremos a las ocho.",
+          "native": "Chegaremos às oito."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Con mucho gusto, allí estaré.",
+      "native": "Com muito prazer, estarei lá.",
+      "why": {
+        "rule": "Aceitar e recusar: vale, con mucho gusto, lo siento, es que…, otro día.",
+        "example": {
+          "target": "Vale, de acuerdo.",
+          "native": "Tá, combinado."
+        }
+      }
+    }
+  ]
+}

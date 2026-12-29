@@ -1,0 +1,834 @@
+{
+  "id": "es-c1-p8",
+  "lang": "es",
+  "level": "c1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "es-c1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Parte",
+      "text": "Marzo de 2020. Mi vecino compra una flauta. Abril: la toca. Mayo: se funda la asociación de afectados.",
+      "question": "O que motivou a associação?",
+      "answer": "O incômodo com a flauta",
+      "wrong": [
+        {
+          "text": "O amor à música",
+          "note": "São afetados."
+        },
+        {
+          "text": "A falta de flautas",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "De repente se apaga todo.",
+          "native": "De repente tudo se apaga."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Cuando plantó el árbol, ignoraba que treinta años después le caería encima de su propio coche.",
+      "question": "O que o futuro reservava?",
+      "answer": "A árvore cairia no carro dele",
+      "wrong": [
+        {
+          "text": "A árvore daria frutos",
+          "note": "Caiu."
+        },
+        {
+          "text": "Ele venderia o carro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O condicional anuncia o futuro visto do passado: años después sería ministro.",
+        "example": {
+          "target": "Nunca volvería a verla.",
+          "native": "Nunca mais voltaria a vê-la."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reseña",
+      "text": "La película avanza como una tortuga con muletas y termina como si al director se le hubiera acabado la merienda.",
+      "question": "Como é o filme?",
+      "answer": "Lento e com final abrupto",
+      "wrong": [
+        {
+          "text": "Ágil e bem fechado",
+          "note": "Tartaruga de muletas."
+        },
+        {
+          "text": "Sobre animais",
+          "note": "É comparação."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "El mar parecía plomo.",
+          "native": "O mar parecia chumbo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lema",
+      "text": "Pobre hombre el hombre pobre, dijo el rico, y siguió andando, que es más barato que ayudar.",
+      "question": "O que o texto critica?",
+      "answer": "A compaixão sem ação",
+      "wrong": [
+        {
+          "text": "A generosidade do rico",
+          "note": "Segue sem ajudar."
+        },
+        {
+          "text": "O hábito de caminhar",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "A ordem literária antecipa o adjetivo ou o complemento: la blanca nieve; largo fue el viaje.",
+        "example": {
+          "target": "De aquel jardín nada queda.",
+          "native": "Daquele jardim nada resta."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma entrevista.",
+      "lines": [
+        {
+          "who": "Pareja",
+          "text": "¿Cómo te ha ido?"
+        }
+      ],
+      "answer": "Me he quedado en blanco, como un folio.",
+      "wrong": [
+        {
+          "text": "Quedado blanco como folio de yo.",
+          "note": "Me he quedado."
+        },
+        {
+          "text": "Me he quedado blanca como si folio es.",
+          "note": "Como un folio."
+        }
+      ],
+      "followUp": {
+        "who": "Pareja",
+        "text": "¿Hasta el nombre?"
+      },
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "Callado como una tumba.",
+          "native": "Calado como um túmulo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na editora.",
+      "lines": [
+        {
+          "who": "Autor",
+          "text": "¿Han leído mi novela?"
+        }
+      ],
+      "answer": "Apenas la primera página, pero ya tengo preguntas.",
+      "wrong": [
+        {
+          "text": "Apenas primera página, si no preguntas tengo de.",
+          "note": "Pero ya tengo."
+        },
+        {
+          "text": "A penas leyendo la página primero.",
+          "note": "Apenas, junto."
+        }
+      ],
+      "followUp": {
+        "who": "Autor",
+        "text": "Es la dedicatoria."
+      },
+      "why": {
+        "rule": "Cuidado: apenas pode ser “mal” ou “assim que”; todavía é “ainda”; sino não é si no.",
+        "example": {
+          "target": "Apenas se oía.",
+          "native": "Mal se ouvia."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Tiene la cabeza llena de pájaros.",
+      "accepted": [
+        "{Ele |Ela |}{vive no mundo da lua|está no mundo da lua|tem a cabeça nas nuvens|vive com a cabeça nas nuvens}"
+      ],
+      "traps": [
+        {
+          "match": "Tem a cabeça cheia de pássaros de gaiola",
+          "note": "É figurado: vive no mundo da lua."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "Ruge como si tuviera hambre.",
+          "native": "Ruge como se tivesse fome."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ya no es lo que era, ni falta que le hace.",
+      "accepted": [
+        "{Já não|Não} é {mais |}o que era,{ e| mas|} {nem precisa|nem precisa ser|não precisa|nem faz falta}"
+      ],
+      "traps": [
+        {
+          "match": "Já é o que era e faz falta",
+          "note": "Ya no é “já não”."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: apenas pode ser “mal” ou “assim que”; todavía é “ainda”; sino não é si no.",
+        "example": {
+          "target": "No llora, sino que ríe.",
+          "native": "Não chora, mas ri."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Su habitación parecía el escenario de una batalla que habían perdido los calcetines.",
+      "question": "Como está o quarto?",
+      "answer": "Muito bagunçado",
+      "wrong": [
+        {
+          "text": "Vazio",
+          "note": "Há meias espalhadas."
+        },
+        {
+          "text": "Arrumado para uma peça",
+          "note": "É figura."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "El mar parecía plomo.",
+          "native": "O mar parecia chumbo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dijo que sería un momento. Fue el momento más largo de la historia de la peluquería.",
+      "question": "O que aconteceu?",
+      "answer": "Demorou muito",
+      "wrong": [
+        {
+          "text": "Durou um instante",
+          "note": "Foi o mais longo."
+        },
+        {
+          "text": "Não foi atendido",
+          "note": "Foi."
+        }
+      ],
+      "why": {
+        "rule": "O condicional anuncia o futuro visto do passado: años después sería ministro.",
+        "example": {
+          "target": "Aquel niño sería pintor.",
+          "native": "Aquele menino seria pintor."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El sofá que antaño fuera blanco guarda hoy el recuerdo de tres hijos, dos perros y una salsa de tomate.",
+      "question": "Como está o sofá?",
+      "answer": "Manchado pelo uso",
+      "wrong": [
+        {
+          "text": "Branco como novo",
+          "note": "Fora branco."
+        },
+        {
+          "text": "Foi vendido",
+          "note": "Guarda lembranças em casa."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "El que fuera alcalde volvió.",
+          "native": "Aquele que fora prefeito voltou."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Llovía como si se hubiera roto el cielo.",
+      "native": "Chovia como se o céu tivesse se rompido.",
+      "accepted": [
+        "Llovía como si se hubiera roto el cielo."
+      ],
+      "traps": [
+        {
+          "match": "Llovía como si se ubiera roto el cielo",
+          "note": "Hubiera."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "Callado como una tumba.",
+          "native": "Calado como um túmulo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La que fuera su alumna dirige hoy la orquesta.",
+      "native": "Aquela que fora sua aluna hoje rege a orquestra.",
+      "accepted": [
+        "La que fuera su alumna dirige hoy la orquesta."
+      ],
+      "traps": [
+        {
+          "match": "La que fuera su alumna dirije hoy la orquesta",
+          "note": "Dirige."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "La casa que antaño habitara.",
+          "native": "A casa que outrora habitara."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Llega el invierno y se vacían las calles.",
+      "native": "Chega o inverno e as ruas se esvaziam.",
+      "accepted": [
+        "Llega el invierno y se vacían las calles."
+      ],
+      "traps": [
+        {
+          "match": "Llega el invierno y se basían las calles",
+          "note": "Vacían."
+        }
+      ],
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "En 1920 nace mi abuela.",
+          "native": "Em 1920 nasce minha avó."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En 1914 ___ la guerra y todo cambia. (estallar)",
+      "native": "Em 1914 estoura a guerra e tudo muda.",
+      "options": [
+        "estalla",
+        "estallará",
+        "estalle"
+      ],
+      "accepted": [
+        "estalla"
+      ],
+      "traps": [
+        {
+          "match": "estallará",
+          "note": "Presente histórico."
+        },
+        {
+          "match": "estalle",
+          "note": "Indicativo."
+        }
+      ],
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "Ayer voy y me lo encuentro.",
+          "native": "Ontem vou e dou de cara com ele."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aquel verano empezó a pintar; con el tiempo ___ famoso. (hacerse)",
+      "native": "Naquele verão começou a pintar; com o tempo ficaria famoso.",
+      "options": [
+        "se haría",
+        "se hará",
+        "se hiciera"
+      ],
+      "accepted": [
+        "se haría"
+      ],
+      "traps": [
+        {
+          "match": "se hará",
+          "note": "Visto do passado: condicional."
+        },
+        {
+          "match": "se hiciera",
+          "note": "Futuro do passado: se haría."
+        }
+      ],
+      "why": {
+        "rule": "O condicional anuncia o futuro visto do passado: años después sería ministro.",
+        "example": {
+          "target": "Esa noche lo cambiaría todo.",
+          "native": "Aquela noite mudaria tudo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Hablaba como si lo ___ todo. (saber)",
+      "native": "Falava como se soubesse tudo.",
+      "options": [
+        "supiera",
+        "sabía",
+        "sabría"
+      ],
+      "accepted": [
+        "supiera"
+      ],
+      "traps": [
+        {
+          "match": "sabía",
+          "note": "Como si + subjuntivo."
+        },
+        {
+          "match": "sabría",
+          "note": "Imperfeito do subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "Ruge como si tuviera hambre.",
+          "native": "Ruge como se tivesse fome."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No lo dijo por maldad, sino ___ por despiste.",
+      "native": "Não disse por maldade, mas por distração.",
+      "options": [
+        "más bien",
+        "mejor que",
+        "si no"
+      ],
+      "accepted": [
+        "más bien"
+      ],
+      "traps": [
+        {
+          "match": "mejor que",
+          "note": "A locução é más bien."
+        },
+        {
+          "match": "si no",
+          "note": "Não se aplica."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: apenas pode ser “mal” ou “assim que”; todavía é “ainda”; sino não é si no.",
+        "example": {
+          "target": "Si no llueve, salimos.",
+          "native": "Se não chover, saímos."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em “Ayer voy y le digo”, o presente:",
+      "answer": "narra com vivacidade um fato de ontem",
+      "wrong": [
+        {
+          "text": "está errado, pois há “ayer”",
+          "note": "É presente histórico coloquial."
+        },
+        {
+          "text": "indica futuro",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "De repente se apaga todo.",
+          "native": "De repente tudo se apaga."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Habitara” em prosa culta pode valer:",
+      "answer": "había habitado",
+      "wrong": [
+        {
+          "text": "habitará",
+          "note": "Sem acento é passado ou subjuntivo."
+        },
+        {
+          "text": "está habitando",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "El mismo que escribiera el himno.",
+          "native": "O mesmo que escrevera o hino."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“El sino” como substantivo é:",
+      "answer": "o destino",
+      "wrong": [
+        {
+          "text": "o sino da igreja",
+          "note": "Sino de igreja é campana."
+        },
+        {
+          "text": "um sinal de trânsito",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: apenas pode ser “mal” ou “assim que”; todavía é “ainda”; sino não é si no.",
+        "example": {
+          "target": "Apenas se oía.",
+          "native": "Mal se ouvia."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Brillaba como si fue de oro.",
+      "native": "Brilhava como se fosse de ouro.",
+      "accepted": [
+        "Brillaba como si fuera de oro",
+        "Brillaba como si fuese de oro"
+      ],
+      "traps": [
+        {
+          "match": "Brillaba como si sería de oro",
+          "note": "Fuera."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "El mar parecía plomo.",
+          "native": "O mar parecia chumbo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Es un grande escritor.",
+      "native": "É um grande escritor.",
+      "accepted": [
+        "Es un gran escritor"
+      ],
+      "traps": [
+        {
+          "match": "Es un grandísimo de escritor",
+          "note": "Gran escritor."
+        }
+      ],
+      "why": {
+        "rule": "A ordem literária antecipa o adjetivo ou o complemento: la blanca nieve; largo fue el viaje.",
+        "example": {
+          "target": "La lenta tarde moría.",
+          "native": "A lenta tarde morria."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "El que fuere rey ayer hoy vende pan.",
+      "native": "Aquele que fora rei ontem hoje vende pão.",
+      "accepted": [
+        "El que fuera rey ayer hoy vende pan",
+        "El que había sido rey ayer hoy vende pan"
+      ],
+      "traps": [
+        {
+          "match": "El que será rey ayer hoy vende pan",
+          "note": "Fuera."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "El que fuera alcalde volvió.",
+          "native": "Aquele que fora prefeito voltou."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Então o menino abre a caixa.",
+      "tokens": [
+        "Entonces",
+        "el",
+        "niño",
+        "abre",
+        "la",
+        "caja",
+        "abra",
+        "abrirá"
+      ],
+      "accepted": [
+        "Entonces el niño abre la caja"
+      ],
+      "traps": [
+        {
+          "match": "Entonces el niño abra la caja",
+          "note": "Abre."
+        }
+      ],
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "En 1920 nace mi abuela.",
+          "native": "Em 1920 nasce minha avó."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Chorava como se fosse criança.",
+      "tokens": [
+        "Lloraba",
+        "como",
+        "si",
+        "fuera",
+        "un",
+        "niño",
+        "era",
+        "sería"
+      ],
+      "accepted": [
+        "Lloraba como si fuera un niño"
+      ],
+      "traps": [
+        {
+          "match": "Lloraba como si era un niño",
+          "note": "Fuera."
+        }
+      ],
+      "why": {
+        "rule": "Comparações: como, cual, como si + subjuntivo, parecer.",
+        "example": {
+          "target": "Callado como una tumba.",
+          "native": "Calado como um túmulo."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Muito se falou daquele dia.",
+      "tokens": [
+        "Mucho",
+        "se",
+        "habló",
+        "de",
+        "aquel",
+        "día",
+        "muy",
+        "hablado"
+      ],
+      "accepted": [
+        "Mucho se habló de aquel día"
+      ],
+      "traps": [
+        {
+          "match": "Muy se habló de aquel día",
+          "note": "Mucho."
+        }
+      ],
+      "why": {
+        "rule": "A ordem literária antecipa o adjetivo ou o complemento: la blanca nieve; largo fue el viaje.",
+        "example": {
+          "target": "Largo fue el camino.",
+          "native": "Longo foi o caminho."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mais tarde saberíamos a verdade.",
+      "accepted": [
+        "{Más tarde|Luego|Después} {sabríamos la verdad|conoceríamos la verdad}"
+      ],
+      "traps": [
+        {
+          "match": "Más tarde saberíamos la verdad",
+          "note": "Irregular: sabríamos."
+        }
+      ],
+      "why": {
+        "rule": "O condicional anuncia o futuro visto do passado: años después sería ministro.",
+        "example": {
+          "target": "Nunca volvería a verla.",
+          "native": "Nunca mais voltaria a vê-la."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vendeu a casa que seu pai construíra.",
+      "accepted": [
+        "Vendió la casa que su padre {construyera|había construido}"
+      ],
+      "traps": [
+        {
+          "match": "Vendió la casa que su padre construirá",
+          "note": "Había construido ou construyera."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "La casa que antaño habitara.",
+          "native": "A casa que outrora habitara."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mal se via o caminho.",
+      "accepted": [
+        "Apenas se veía el camino"
+      ],
+      "traps": [
+        {
+          "match": "Mal se veía el camino",
+          "note": "Em espanhol: apenas."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: apenas pode ser “mal” ou “assim que”; todavía é “ainda”; sino não é si no.",
+        "example": {
+          "target": "No llora, sino que ríe.",
+          "native": "Não chora, mas ri."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Y ahí estoy yo, sin llaves y en pijama.",
+      "native": "E lá estou eu, sem chaves e de pijama.",
+      "why": {
+        "rule": "O presente histórico aproxima o passado: en 1492 llega; de pronto abre la puerta.",
+        "example": {
+          "target": "Ayer voy y me lo encuentro.",
+          "native": "Ontem vou e dou de cara com ele."
+        }
+      }
+    },
+    {
+      "id": "es-c1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Murió en la ciudad que tanto amara.",
+      "native": "Morreu na cidade que tanto amara.",
+      "why": {
+        "rule": "Na escrita cuidada, a forma em -ra pode valer por mais-que-perfeito: el que fuera alcalde.",
+        "example": {
+          "target": "El mismo que escribiera el himno.",
+          "native": "O mesmo que escrevera o hino."
+        }
+      }
+    }
+  ]
+}

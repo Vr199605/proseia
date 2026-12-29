@@ -1,0 +1,832 @@
+{
+  "id": "en-a1-p8",
+  "lang": "en",
+  "level": "a1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "en-a1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avaliação de restaurante",
+      "text": "We went there on Friday. The fish was cold, and the waiter forgot our drinks. But the dessert was wonderful!",
+      "question": "O que foi bom?",
+      "answer": "A sobremesa",
+      "wrong": [
+        {
+          "text": "O peixe",
+          "note": "O peixe estava frio: cold."
+        },
+        {
+          "text": "O garçom",
+          "note": "O garçom esqueceu as bebidas: forgot."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "We went to the beach.",
+          "native": "Nós fomos à praia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Programa do passeio",
+      "text": "Tomorrow we're going to leave the hotel at eight, visit the old town, and have lunch by the lake. We're not going to visit the museum.",
+      "question": "O que não está no plano?",
+      "answer": "O museu",
+      "wrong": [
+        {
+          "text": "O centro antigo",
+          "note": "The old town está no plano."
+        },
+        {
+          "text": "O almoço no lago",
+          "note": "Lunch by the lake está no plano."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "She's going to study medicine.",
+          "native": "Ela vai estudar medicina."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete da babá",
+      "text": "The kids ate all their dinner, but they didn't brush their teeth. Leo slept at eight. Mia didn't want to sleep before you came!",
+      "question": "O que as crianças não fizeram?",
+      "answer": "Escovar os dentes",
+      "wrong": [
+        {
+          "text": "Jantar",
+          "note": "They ate all their dinner: jantaram tudo."
+        },
+        {
+          "text": "Ver TV",
+          "note": "TV não aparece no bilhete."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "What did she say?",
+          "native": "O que ela disse?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Placa no café",
+      "text": "Rosa and Pietro opened this café in 1962. Their son worked here for forty years. Today, their granddaughter makes the coffee.",
+      "question": "Quem trabalha no café hoje?",
+      "answer": "A neta",
+      "wrong": [
+        {
+          "text": "O filho",
+          "note": "O filho trabalhou por quarenta anos: worked, passado."
+        },
+        {
+          "text": "Rosa e Pietro",
+          "note": "Eles abriram o café em 1962."
+        }
+      ],
+      "why": {
+        "rule": "Last é “passado, anterior”: last week. Ago é “atrás” e vem no fim: two days ago. Nenhum dos dois leva the.",
+        "example": {
+          "target": "I was sick last month.",
+          "native": "Eu estive doente mês passado."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você chega ao hotel, e a recepcionista pergunta da viagem.",
+      "lines": [
+        {
+          "who": "Recepcionista",
+          "text": "Did you have a good flight?"
+        }
+      ],
+      "answer": "Yes, I did, thank you.",
+      "wrong": [
+        {
+          "text": "Yes, I had, thank you.",
+          "note": "À pergunta com did, responda com did."
+        },
+        {
+          "text": "Yes, I do, thank you.",
+          "note": "O voo já passou: did."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "They didn't come.",
+          "native": "Eles não vieram."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma amiga convida você para o cinema, mas você já tem um plano.",
+      "lines": [
+        {
+          "who": "Iris",
+          "text": "Do you want to see a movie tonight?"
+        }
+      ],
+      "answer": "Sorry, I'm going to study tonight.",
+      "wrong": [
+        {
+          "text": "Sorry, I studied tonight.",
+          "note": "Tonight ainda vai acontecer: I'm going to study."
+        },
+        {
+          "text": "Sorry, I'm going study tonight.",
+          "note": "Faltou to: going to study."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "Are you going to call him?",
+          "native": "Você vai ligar para ele?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "She bought a new car last month.",
+      "accepted": [
+        "Ela comprou um carro novo {no |}mês passado"
+      ],
+      "traps": [
+        {
+          "match": "Ela vai comprar um carro novo mês que vem",
+          "note": "Bought é passado, e last month é mês passado."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "I had a good day.",
+          "native": "Eu tive um bom dia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My father was a teacher.",
+      "accepted": [
+        "{O |}meu pai {era|foi} professor"
+      ],
+      "traps": [
+        {
+          "match": "{O |}meu pai é professor",
+          "note": "Was é passado: era, foi."
+        }
+      ],
+      "why": {
+        "rule": "O passado de be é was com I, he, she e it, e were com you, we e they.",
+        "example": {
+          "target": "I was tired last night.",
+          "native": "Eu estava cansado ontem à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I was in Paris in April, and my brother was there in August.",
+      "question": "Quando o irmão esteve em Paris?",
+      "answer": "Agosto",
+      "wrong": [
+        {
+          "text": "Abril",
+          "note": "Abril é quem fala: I was in April."
+        },
+        {
+          "text": "Outubro",
+          "note": "Outubro é October. O áudio diz August."
+        }
+      ],
+      "why": {
+        "rule": "O passado de be é was com I, he, she e it, e were com you, we e they.",
+        "example": {
+          "target": "They were at home.",
+          "native": "Eles estavam em casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "She didn't take the bus. She came by bike.",
+      "question": "Como ela veio?",
+      "answer": "De bicicleta",
+      "wrong": [
+        {
+          "text": "De ônibus",
+          "note": "She didn't take the bus: não foi de ônibus."
+        },
+        {
+          "text": "De carro",
+          "note": "Carro (car) não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "She bought a new phone.",
+          "native": "Ela comprou um celular novo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I'm going to wash the dishes, and Dan is going to clean the bathroom.",
+      "question": "O que Dan vai fazer?",
+      "answer": "Limpar o banheiro",
+      "wrong": [
+        {
+          "text": "Lavar a louça",
+          "note": "A louça é de quem fala: I'm going to wash."
+        },
+        {
+          "text": "Cozinhar",
+          "note": "Cozinhar (cook) não aparece no áudio."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "It isn't going to rain.",
+          "native": "Não vai chover."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "What time did you get home?",
+      "native": "A que horas você chegou em casa?",
+      "accepted": [
+        "What time did you get home?"
+      ],
+      "traps": [
+        {
+          "match": "What time did you got home",
+          "note": "Depois de did, o verbo fica get."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "Did you sleep well?",
+          "native": "Você dormiu bem?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "We waited for an hour.",
+      "native": "Nós esperamos por uma hora.",
+      "accepted": [
+        "We waited for an hour."
+      ],
+      "traps": [
+        {
+          "match": "We wait for an hour",
+          "note": "O áudio diz waited, com uma sílaba a mais."
+        }
+      ],
+      "why": {
+        "rule": "No passado, muitos verbos ganham -ed, igual para todas as pessoas: I worked, she worked. Study vira studied, e stop vira stopped.",
+        "example": {
+          "target": "We watched a movie.",
+          "native": "Nós vimos um filme."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "They're going to arrive next Friday.",
+      "native": "Eles vão chegar sexta que vem.",
+      "accepted": [
+        "They're going to arrive next Friday."
+      ],
+      "traps": [
+        {
+          "match": "Their going to arrive next Friday",
+          "note": "Their é “deles”. “Eles vão” é they're going to."
+        }
+      ],
+      "why": {
+        "rule": "Tomorrow é “amanhã”, e next é “que vem”: next week. Next, assim como last, não leva the nem on.",
+        "example": {
+          "target": "I start next Monday.",
+          "native": "Eu começo na segunda que vem."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I ___ a lot of coffee yesterday.",
+      "native": "Eu tomei muito café ontem.",
+      "options": [
+        "drank",
+        "drinked",
+        "drink"
+      ],
+      "accepted": [
+        "drank"
+      ],
+      "traps": [
+        {
+          "match": "drinked",
+          "note": "Drink é irregular: drank."
+        },
+        {
+          "match": "drink",
+          "note": "Drink é presente. O passado é drank."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "He ate two sandwiches.",
+          "native": "Ele comeu dois sanduíches."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We ___ like the hotel.",
+      "native": "Nós não gostamos do hotel onde ficamos.",
+      "options": [
+        "didn't",
+        "weren't",
+        "doesn't"
+      ],
+      "accepted": [
+        "didn't"
+      ],
+      "traps": [
+        {
+          "match": "weren't",
+          "note": "Weren't nega be. Like pede didn't."
+        },
+        {
+          "match": "doesn't",
+          "note": "Doesn't é presente e só combina com he, she e it."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "I didn't see him.",
+          "native": "Eu não o vi."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Where ___ your keys?",
+      "native": "Onde estavam suas chaves?",
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "accepted": [
+        "were"
+      ],
+      "traps": [
+        {
+          "match": "was",
+          "note": "Keys é plural: were."
+        },
+        {
+          "match": "did",
+          "note": "Para “estavam”, use o passado de be: were."
+        }
+      ],
+      "why": {
+        "rule": "O passado de be é was com I, he, she e it, e were com you, we e they.",
+        "example": {
+          "target": "It was a great party.",
+          "native": "Foi uma ótima festa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "My parents ___ going to sell their house.",
+      "native": "Meus pais vão vender a casa deles.",
+      "options": [
+        "are",
+        "is",
+        "do"
+      ],
+      "accepted": [
+        "are"
+      ],
+      "traps": [
+        {
+          "match": "is",
+          "note": "Parents é plural: are."
+        },
+        {
+          "match": "do",
+          "note": "Com going to, use be: are."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "We're going to buy a house.",
+          "native": "Nós vamos comprar uma casa."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “há três dias”?",
+      "answer": "three days ago",
+      "wrong": [
+        {
+          "text": "ago three days",
+          "note": "Ago vem no fim."
+        },
+        {
+          "text": "three last days",
+          "note": "Para contar o tempo até agora, use ago."
+        }
+      ],
+      "why": {
+        "rule": "Last é “passado, anterior”: last week. Ago é “atrás” e vem no fim: two days ago. Nenhum dos dois leva the.",
+        "example": {
+          "target": "I moved here three years ago.",
+          "native": "Eu me mudei para cá há três anos."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é o passado de “come”?",
+      "answer": "came",
+      "wrong": [
+        {
+          "text": "comed",
+          "note": "Come é irregular: came."
+        },
+        {
+          "text": "comes",
+          "note": "Comes é presente, com he ou she."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "We went to the beach.",
+          "native": "Nós fomos à praia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase fala de um plano?",
+      "answer": "He's going to open a store.",
+      "wrong": [
+        {
+          "text": "He opened a store.",
+          "note": "Opened é passado."
+        },
+        {
+          "text": "He opens the store at nine.",
+          "note": "Isso é rotina."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "She's going to study medicine.",
+          "native": "Ela vai estudar medicina."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "She didn't came to work.",
+      "native": "Ela não veio trabalhar.",
+      "accepted": [
+        "She didn't come to work"
+      ],
+      "traps": [
+        {
+          "match": "She doesn't come to work",
+          "note": "Doesn't é presente. O passado é didn't come."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "What did she say?",
+          "native": "O que ela disse?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "You was right.",
+      "native": "Você estava certo.",
+      "accepted": [
+        "You were right"
+      ],
+      "traps": [
+        {
+          "match": "You are right",
+          "note": "Are é presente. O passado é were."
+        }
+      ],
+      "why": {
+        "rule": "O passado de be é was com I, he, she e it, e were com you, we e they.",
+        "example": {
+          "target": "Were you busy?",
+          "native": "Você estava ocupado?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He studyed law in Recife.",
+      "native": "Ele estudou direito em Recife.",
+      "accepted": [
+        "He studied law in Recife"
+      ],
+      "traps": [
+        {
+          "match": "He studies law in Recife",
+          "note": "Studies é presente. O passado é studied."
+        }
+      ],
+      "why": {
+        "rule": "No passado, muitos verbos ganham -ed, igual para todas as pessoas: I worked, she worked. Study vira studied, e stop vira stopped.",
+        "example": {
+          "target": "She studied all day.",
+          "native": "Ela estudou o dia todo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Os ingressos eram muito caros.",
+      "tokens": [
+        "The",
+        "tickets",
+        "were",
+        "very",
+        "expensive",
+        "was",
+        "did",
+        "had"
+      ],
+      "accepted": [
+        "The tickets were very expensive."
+      ],
+      "traps": [
+        {
+          "match": "The tickets was very expensive",
+          "note": "Tickets é plural: were."
+        }
+      ],
+      "why": {
+        "rule": "O passado de be é was com I, he, she e it, e were com you, we e they.",
+        "example": {
+          "target": "I was tired last night.",
+          "native": "Eu estava cansado ontem à noite."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nós fizemos um bolo ontem.",
+      "tokens": [
+        "We",
+        "made",
+        "a",
+        "cake",
+        "yesterday",
+        "maked",
+        "did",
+        "make"
+      ],
+      "accepted": [
+        "We made a cake yesterday."
+      ],
+      "traps": [
+        {
+          "match": "We maked a cake yesterday",
+          "note": "Make é irregular: made."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "I had a good day.",
+          "native": "Eu tive um bom dia."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu não vou trabalhar amanhã.",
+      "tokens": [
+        "I",
+        "am",
+        "not",
+        "going",
+        "to",
+        "work",
+        "tomorrow",
+        "don't",
+        "worked",
+        "no"
+      ],
+      "accepted": [
+        "I am not going to work tomorrow."
+      ],
+      "traps": [
+        {
+          "match": "I don't going to work tomorrow",
+          "note": "Com going to, negue o be: I am not."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "Are you going to call him?",
+          "native": "Você vai ligar para ele?"
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você viu minhas chaves?",
+      "accepted": [
+        "Did you see my keys",
+        "Have you seen my keys"
+      ],
+      "traps": [
+        {
+          "match": "Did you saw my keys",
+          "note": "Depois de did, o verbo fica see."
+        }
+      ],
+      "why": {
+        "rule": "No passado, a pergunta usa did, e a negação usa didn't. O verbo principal volta à forma simples: did you go?",
+        "example": {
+          "target": "They didn't come.",
+          "native": "Eles não vieram."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nós vamos viajar semana que vem.",
+      "accepted": [
+        "{We are|We're} going to travel next week",
+        "{We are|We're} traveling next week"
+      ],
+      "traps": [
+        {
+          "match": "We go to travel next week",
+          "note": "Plano usa be going to: we're going to travel."
+        }
+      ],
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "It isn't going to rain.",
+          "native": "Não vai chover."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu tive um dia longo.",
+      "accepted": [
+        "I had a long day"
+      ],
+      "traps": [
+        {
+          "match": "I have a long day",
+          "note": "Have é presente. O passado é had."
+        },
+        {
+          "match": "I had a day long",
+          "note": "O adjetivo vem antes: a long day."
+        }
+      ],
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "She bought a new phone.",
+          "native": "Ela comprou um celular novo."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "We went to the beach and ate fish.",
+      "native": "Nós fomos à praia e comemos peixe.",
+      "why": {
+        "rule": "Alguns verbos muito comuns são irregulares no passado: go vira went, have vira had, eat vira ate, e buy vira bought.",
+        "example": {
+          "target": "He ate two sandwiches.",
+          "native": "Ele comeu dois sanduíches."
+        }
+      }
+    },
+    {
+      "id": "en-a1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "She's going to start a new job tomorrow.",
+      "native": "Ela vai começar num emprego novo amanhã.",
+      "why": {
+        "rule": "Planos usam be + going to + verbo: I'm going to travel.",
+        "example": {
+          "target": "We're going to buy a house.",
+          "native": "Nós vamos comprar uma casa."
+        }
+      }
+    }
+  ]
+}

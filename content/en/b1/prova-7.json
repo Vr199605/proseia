@@ -1,0 +1,831 @@
+{
+  "id": "en-b1-p7",
+  "lang": "en",
+  "level": "b1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "en-b1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anúncio de achados",
+      "text": "FOUND in the park: one red glove, a book about bees with notes on every page, and half a honey sandwich. The owner must be worried about the notes. Ask for Mina at the kiosk. (The sandwich is no longer available.)",
+      "question": "Qual deve ser a ocupação do dono do livro?",
+      "answer": "Estuda ou cria abelhas",
+      "wrong": [
+        {
+          "text": "Vende luvas",
+          "note": "A luva é só outro objeto achado. As notas estão no livro sobre abelhas."
+        },
+        {
+          "text": "Trabalha no quiosque",
+          "note": "No quiosque trabalha Mina, que achou as coisas."
+        }
+      ],
+      "why": {
+        "rule": "Must + verbo mostra uma conclusão quase certa: You must be tired. A negativa dessa conclusão é can't, não mustn't.",
+        "example": {
+          "target": "They must be twins!",
+          "native": "Eles só podem ser gêmeos!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Placa em um prédio histórico",
+      "text": "This house was built in 1820 by a sea captain. It has been used as a school, a bank and, for one strange winter, a circus. It is now being restored and will be opened to the public in June. Please do not feed the peacocks.",
+      "question": "Qual é a situação da casa hoje?",
+      "answer": "Em restauração",
+      "wrong": [
+        {
+          "text": "Aberta ao público",
+          "note": "Will be opened in June: ainda vai abrir."
+        },
+        {
+          "text": "Usada como banco",
+          "note": "Has been used as a bank: isso é passado."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The road is being repaired.",
+          "native": "A estrada está sendo consertada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem de um vizinho",
+      "text": "Hi! A package for you was left at my door. The box is making a noise. It can't be a clock, because it stops when I talk to it. I might have heard a “meow”. Please come soon. We've already become friends.",
+      "question": "O que deve haver na caixa?",
+      "answer": "Um gato",
+      "wrong": [
+        {
+          "text": "Um relógio",
+          "note": "It can't be a clock: o som para quando ele fala."
+        },
+        {
+          "text": "Um brinquedo quebrado",
+          "note": "O “meow” e a amizade apontam para um gato de verdade."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "You must have worked hard.",
+          "native": "Você deve ter trabalhado muito."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Crônica esportiva",
+      "text": "Our goalkeeper got injured, our captain got sent off, and our bus got stuck in the mud. We were being beaten 4–0 when the lights went out. The game will be played again next Sunday. Some people believe in luck. We believe in old electric cables.",
+      "question": "Por que o time teve sorte?",
+      "answer": "O jogo será refeito",
+      "wrong": [
+        {
+          "text": "O time virou o placar",
+          "note": "O time perdia de 4 a 0 quando a luz acabou."
+        },
+        {
+          "text": "O goleiro voltou a jogar",
+          "note": "O goleiro se machucou: got injured."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, get + particípio também faz passiva, quase sempre de algo inesperado: He got fired.",
+        "example": {
+          "target": "I got invited to the party!",
+          "native": "Fui convidado para a festa!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Seu irmão jura que viu sua professora numa montanha-russa.",
+      "lines": [
+        {
+          "who": "Irmão",
+          "text": "It was her, I promise!"
+        }
+      ],
+      "answer": "It can't have been her. She's afraid of heights.",
+      "wrong": [
+        {
+          "text": "It mustn't have been her. She's afraid of heights.",
+          "note": "Dedução negativa é can't have been."
+        },
+        {
+          "text": "It can't had been her. She's afraid of heights.",
+          "note": "Depois de can't, sempre have."
+        }
+      ],
+      "why": {
+        "rule": "Can't + verbo diz que algo é impossível, pela lógica: That can't be true.",
+        "example": {
+          "target": "He can't be the boss. He's twelve!",
+          "native": "Ele não pode ser o chefe. Tem doze anos!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você liga para saber do conserto do seu notebook.",
+      "lines": [
+        {
+          "who": "Atendente",
+          "text": "Your laptop is being repaired as we speak."
+        }
+      ],
+      "answer": "Great. When will it be ready?",
+      "wrong": [
+        {
+          "text": "Great. When will it be repair?",
+          "note": "Falta o particípio: repaired."
+        },
+        {
+          "text": "Great. When was it ready?",
+          "note": "O conserto ainda não acabou. A pergunta é sobre o futuro."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The winner will be announced tomorrow.",
+          "native": "O vencedor será anunciado amanhã."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "You may be right.",
+      "accepted": [
+        "Talvez você {tenha razão|esteja certo|esteja certa}",
+        "{Você |}pode {ter razão|estar certo|estar certa}",
+        "Pode ser que você {tenha razão|esteja certo|esteja certa}"
+      ],
+      "traps": [
+        {
+          "match": "{Você |}{tem razão|está certo}",
+          "note": "May mostra dúvida: talvez."
+        }
+      ],
+      "why": {
+        "rule": "Might, may e could mostram possibilidade: She might be at home. Na negativa, might not ou may not.",
+        "example": {
+          "target": "They may be lost.",
+          "native": "Talvez estejam perdidos."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "My flight got canceled at the last minute.",
+      "accepted": [
+        "{O |}meu voo foi cancelado {em cima da hora|na última hora|no último minuto|de última hora}"
+      ],
+      "traps": [
+        {
+          "match": "{Eu |}cancelei {o |}meu voo {em cima da hora|na última hora}",
+          "note": "Got canceled é passiva: ele foi cancelado."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, get + particípio também faz passiva, quase sempre de algo inesperado: He got fired.",
+        "example": {
+          "target": "Nobody got hurt.",
+          "native": "Ninguém se machucou."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "This can't be my suitcase. Mine doesn't have a sticker of a flamingo. Or a flamingo. Is that a real flamingo?",
+      "question": "Por que a mala não é da pessoa?",
+      "answer": "Tem coisas que não são dela",
+      "wrong": [
+        {
+          "text": "Está quebrada",
+          "note": "O áudio não fala de defeito."
+        },
+        {
+          "text": "É pequena demais",
+          "note": "Tamanho não aparece no áudio. O flamingo é que denuncia."
+        }
+      ],
+      "why": {
+        "rule": "Can't + verbo diz que algo é impossível, pela lógica: That can't be true.",
+        "example": {
+          "target": "This can't be the right address.",
+          "native": "Este não pode ser o endereço certo."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "She didn't answer the door, but I could hear music, and there were two plates on the table. She must have had company. I left the flowers and went home.",
+      "question": "O que a pessoa concluiu?",
+      "answer": "Que ela não estava sozinha",
+      "wrong": [
+        {
+          "text": "Que ela tinha saído",
+          "note": "I could hear music: havia gente em casa."
+        },
+        {
+          "text": "Que ela não gostava de flores",
+          "note": "Ele deixou as flores e foi embora por causa da visita."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "She might have forgotten.",
+          "native": "Ela talvez tenha esquecido."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "This chair was made by my father, painted by my mother and broken by my brother. It's the most honest family portrait we have.",
+      "question": "Quem fez a cadeira?",
+      "answer": "O pai",
+      "wrong": [
+        {
+          "text": "A mãe",
+          "note": "A mãe pintou: painted by my mother."
+        },
+        {
+          "text": "O irmão",
+          "note": "O irmão quebrou: broken by my brother."
+        }
+      ],
+      "why": {
+        "rule": "By diz quem fez. Só use quando isso importa. With diz com que ferramenta.",
+        "example": {
+          "target": "It was opened with a knife.",
+          "native": "Foi aberto com uma faca."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "You must be very proud of your daughter.",
+      "native": "Você deve ter muito orgulho da sua filha.",
+      "accepted": [
+        "You must be very proud of your daughter."
+      ],
+      "traps": [
+        {
+          "match": "You must be very pride of your daughter",
+          "note": "Pride é o substantivo “orgulho”. O adjetivo é proud."
+        }
+      ],
+      "why": {
+        "rule": "Must + verbo mostra uma conclusão quase certa: You must be tired. A negativa dessa conclusão é can't, não mustn't.",
+        "example": {
+          "target": "She must be at work.",
+          "native": "Ela deve estar no trabalho."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "He might have been sleeping when you called.",
+      "native": "Talvez ele estivesse dormindo quando você ligou.",
+      "accepted": [
+        "He might have been sleeping when you called."
+      ],
+      "traps": [
+        {
+          "match": "He might have being sleeping when you called",
+          "note": "Depois de have, o particípio been."
+        }
+      ],
+      "why": {
+        "rule": "Might, may e could mostram possibilidade: She might be at home. Na negativa, might not ou may not.",
+        "example": {
+          "target": "He might not know yet.",
+          "native": "Talvez ele ainda não saiba."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "All the tickets had been sold before noon.",
+      "native": "Todos os ingressos tinham sido vendidos antes do meio-dia.",
+      "accepted": [
+        "All the tickets had been sold before noon."
+      ],
+      "traps": [
+        {
+          "match": "All the tickets had been sale before noon",
+          "note": "Sale é o substantivo “venda”. O particípio é sold."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The bridge has been closed.",
+          "native": "A ponte foi fechada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "She ___ be Spanish. She doesn't speak a word of it!",
+      "native": "Ela não pode ser espanhola. Não fala uma palavra!",
+      "options": [
+        "can't",
+        "mustn't",
+        "must"
+      ],
+      "accepted": [
+        "can't"
+      ],
+      "traps": [
+        {
+          "match": "mustn't",
+          "note": "Mustn't é proibição. Dedução negativa é can't."
+        },
+        {
+          "match": "must",
+          "note": "A pista aponta para o contrário: can't."
+        }
+      ],
+      "why": {
+        "rule": "Can't + verbo diz que algo é impossível, pela lógica: That can't be true.",
+        "example": {
+          "target": "You can't be serious!",
+          "native": "Você não pode estar falando sério!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I can't find my glasses. I ___ them at the office.",
+      "native": "Não acho meus óculos. Devo tê-los deixado no escritório.",
+      "options": [
+        "must have left",
+        "must leave",
+        "must have leave"
+      ],
+      "accepted": [
+        "must have left"
+      ],
+      "traps": [
+        {
+          "match": "must leave",
+          "note": "Isso seria uma obrigação. Para o passado, must have left."
+        },
+        {
+          "match": "must have leave",
+          "note": "Depois de have, o particípio: left."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "They can't have left already!",
+          "native": "Eles não podem ter saído já!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Be quiet! The interview is ___ recorded.",
+      "native": "Silêncio! A entrevista está sendo gravada.",
+      "options": [
+        "being",
+        "been",
+        "be"
+      ],
+      "accepted": [
+        "being"
+      ],
+      "traps": [
+        {
+          "match": "been",
+          "note": "Been vem depois de have. Depois de is, being."
+        },
+        {
+          "match": "be",
+          "note": "Depois de is, being."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The road is being repaired.",
+          "native": "A estrada está sendo consertada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "It ___ like nobody has lived here for years.",
+      "native": "Parece que ninguém mora aqui há anos.",
+      "options": [
+        "looks",
+        "seems to",
+        "watches"
+      ],
+      "accepted": [
+        "looks"
+      ],
+      "traps": [
+        {
+          "match": "seems to",
+          "note": "Seems to pede um verbo. Antes de like, looks ou seems."
+        },
+        {
+          "match": "watches",
+          "note": "Watch é “assistir”. A impressão é looks like."
+        }
+      ],
+      "why": {
+        "rule": "Look, sound, smell e seem + adjetivo dão a impressão. Com substantivo ou frase, like: it looks like rain, it sounds like a plan.",
+        "example": {
+          "target": "It looks like they've left.",
+          "native": "Parece que eles foram embora."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Meu guarda-chuva quebrou com o vento”?",
+      "answer": "My umbrella got broken by the wind.",
+      "wrong": [
+        {
+          "text": "My umbrella got broke by the wind.",
+          "note": "Broke, aqui, precisa ser o particípio: broken."
+        },
+        {
+          "text": "My umbrella has broken the wind.",
+          "note": "Assim o guarda-chuva quebrou o vento!"
+        }
+      ],
+      "why": {
+        "rule": "Na fala, get + particípio também faz passiva, quase sempre de algo inesperado: He got fired.",
+        "example": {
+          "target": "My bag got stolen.",
+          "native": "Minha bolsa foi roubada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“The house had been painted.” O que isso quer dizer?",
+      "answer": "A casa tinha sido pintada.",
+      "wrong": [
+        {
+          "text": "A casa estava sendo pintada.",
+          "note": "Isso seria was being painted."
+        },
+        {
+          "text": "Alguém devia pintar a casa.",
+          "note": "Isso seria should be painted."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The winner will be announced tomorrow.",
+          "native": "O vencedor será anunciado amanhã."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "You sound tired on the phone.",
+      "wrong": [
+        {
+          "text": "You sound like tired on the phone.",
+          "note": "Like pede substantivo ou frase. Com tired, só sound."
+        },
+        {
+          "text": "You sound tiredly on the phone.",
+          "note": "Depois de sound, o adjetivo: tired."
+        }
+      ],
+      "why": {
+        "rule": "Look, sound, smell e seem + adjetivo dão a impressão. Com substantivo ou frase, like: it looks like rain, it sounds like a plan.",
+        "example": {
+          "target": "You seem worried.",
+          "native": "Você parece preocupado."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "You must being the new teacher.",
+      "native": "Você deve ser o novo professor.",
+      "accepted": [
+        "You must be the new teacher"
+      ],
+      "traps": [
+        {
+          "match": "You must are the new teacher",
+          "note": "Depois de must, a forma simples: be."
+        }
+      ],
+      "why": {
+        "rule": "Must + verbo mostra uma conclusão quase certa: You must be tired. A negativa dessa conclusão é can't, não mustn't.",
+        "example": {
+          "target": "He must know the answer.",
+          "native": "Ele deve saber a resposta."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "English is speaking in many countries.",
+      "native": "Fala-se inglês em muitos países.",
+      "accepted": [
+        "English is spoken in many countries",
+        "{People speak English|They speak English} in many countries"
+      ],
+      "traps": [
+        {
+          "match": "English is spoke in many countries",
+          "note": "O particípio é spoken."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The bridge has been closed.",
+          "native": "A ponte foi fechada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "She can't have say that!",
+      "native": "Ela não pode ter dito isso!",
+      "accepted": [
+        "She {can't|cannot|couldn't} have said that!"
+      ],
+      "traps": [
+        {
+          "match": "She can't has said that",
+          "note": "Depois de can't, sempre have."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "You must have worked hard.",
+          "native": "Você deve ter trabalhado muito."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "O remédio pode deixar você com sono.",
+      "tokens": [
+        "The",
+        "medicine",
+        "may",
+        "make",
+        "you",
+        "sleepy",
+        "maybe",
+        "makes",
+        "to"
+      ],
+      "accepted": [
+        "The medicine may make you sleepy."
+      ],
+      "traps": [
+        {
+          "match": "The medicine may makes you sleepy",
+          "note": "Depois de may, a forma simples: make."
+        }
+      ],
+      "why": {
+        "rule": "Might, may e could mostram possibilidade: She might be at home. Na negativa, might not ou may not.",
+        "example": {
+          "target": "It could be a mistake.",
+          "native": "Pode ser um engano."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles não podem ter visto a placa.",
+      "tokens": [
+        "They",
+        "can't",
+        "have",
+        "seen",
+        "the",
+        "sign",
+        "has",
+        "saw",
+        "mustn't"
+      ],
+      "accepted": [
+        "They can't have seen the sign."
+      ],
+      "traps": [
+        {
+          "match": "They can't have saw the sign",
+          "note": "O particípio é seen."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "She might have forgotten.",
+          "native": "Ela talvez tenha esquecido."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Foi escrito por um adolescente.",
+      "tokens": [
+        "It",
+        "was",
+        "written",
+        "by",
+        "a",
+        "teenager",
+        "wrote",
+        "for",
+        "with"
+      ],
+      "accepted": [
+        "It was written by a teenager."
+      ],
+      "traps": [
+        {
+          "match": "It was wrote by a teenager",
+          "note": "O particípio é written."
+        }
+      ],
+      "why": {
+        "rule": "By diz quem fez. Só use quando isso importa. With diz com que ferramenta.",
+        "example": {
+          "target": "My car has been stolen.",
+          "native": "Meu carro foi roubado."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Isso não pode ser verdade!",
+      "accepted": [
+        "{That|This|It} {can't|cannot|couldn't} be true"
+      ],
+      "traps": [
+        {
+          "match": "That mustn't be true",
+          "note": "Mustn't é proibição. O impossível é can't."
+        }
+      ],
+      "why": {
+        "rule": "Can't + verbo diz que algo é impossível, pela lógica: That can't be true.",
+        "example": {
+          "target": "He can't be the boss. He's twelve!",
+          "native": "Ele não pode ser o chefe. Tem doze anos!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O jantar será servido às oito.",
+      "accepted": [
+        "Dinner will be served at {eight|8}",
+        "Dinner is going to be served at {eight|8}"
+      ],
+      "traps": [
+        {
+          "match": "Dinner will served at eight",
+          "note": "Falta be: will be served."
+        }
+      ],
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The road is being repaired.",
+          "native": "A estrada está sendo consertada."
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles devem ter se perdido.",
+      "accepted": [
+        "They must have {gotten|got} lost"
+      ],
+      "traps": [
+        {
+          "match": "They must have lost",
+          "note": "Sem get, parece que eles perderam o jogo. “Perder-se” é get lost."
+        }
+      ],
+      "why": {
+        "rule": "Para deduzir algo do passado: must have, might have ou can't have + particípio.",
+        "example": {
+          "target": "They can't have left already!",
+          "native": "Eles não podem ter saído já!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "You must be exhausted after that trip.",
+      "native": "Você deve estar exausto depois dessa viagem.",
+      "why": {
+        "rule": "Must + verbo mostra uma conclusão quase certa: You must be tired. A negativa dessa conclusão é can't, não mustn't.",
+        "example": {
+          "target": "They must be twins!",
+          "native": "Eles só podem ser gêmeos!"
+        }
+      }
+    },
+    {
+      "id": "en-b1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "My phone is being repaired.",
+      "native": "Meu celular está sendo consertado.",
+      "why": {
+        "rule": "A passiva muda só o verbo be: is made, was made, has been made, will be made, is being made, must be made.",
+        "example": {
+          "target": "The winner will be announced tomorrow.",
+          "native": "O vencedor será anunciado amanhã."
+        }
+      }
+    }
+  ]
+}

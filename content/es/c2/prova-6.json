@@ -1,0 +1,837 @@
+{
+  "id": "es-c2-p6",
+  "lang": "es",
+  "level": "c2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "es-c2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Titular",
+      "text": "El banco de alimentos pide más bancos: los voluntarios llevan semanas clasificando de pie.",
+      "question": "O que se pede?",
+      "answer": "Assentos para os voluntários",
+      "wrong": [
+        {
+          "text": "Mais instituições financeiras",
+          "note": "É para sentar."
+        },
+        {
+          "text": "Mais comida",
+          "note": "Pede bancos."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "El cura no cura.",
+          "native": "O padre não cura."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "El cura de mi pueblo busca la cura del insomnio. Sus feligreses dicen que la tiene en el sermón.",
+      "question": "O que os fiéis insinuam?",
+      "answer": "Que o sermão dá sono",
+      "wrong": [
+        {
+          "text": "Que o padre é médico",
+          "note": "Cura é sacerdote."
+        },
+        {
+          "text": "Que ele não dorme",
+          "note": "Buscam a cura."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "El niño vuela la cometa.",
+          "native": "O menino solta a pipa."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Currículum",
+      "text": "Hablo tan bien los idiomas que ya me han pedido silencio en cuatro.",
+      "question": "O que o autor revela?",
+      "answer": "Que fala demais em várias línguas",
+      "wrong": [
+        {
+          "text": "Que é tradutor premiado",
+          "note": "Pedem silêncio."
+        },
+        {
+          "text": "Que não fala idiomas",
+          "note": "Fala."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Es más largo que un día sin pan.",
+          "native": "É mais comprido que um dia sem pão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Letrero corregido",
+      "text": "Donde ponía «se hacen fotocopias al echo», léase «al acto». El echo ya lo hacemos nosotros con la hache.",
+      "question": "O que se corrige?",
+      "answer": "A confusão entre echo e hecho",
+      "wrong": [
+        {
+          "text": "O preço das cópias",
+          "note": "Não se cita."
+        },
+        {
+          "text": "O horário",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "Su actitud no demuestra aptitud.",
+          "native": "Sua atitude não mostra aptidão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre a fila.",
+      "lines": [
+        {
+          "who": "Señor",
+          "text": "¿Lleva mucho esperando?"
+        }
+      ],
+      "answer": "Entré con pelo, con eso se lo digo todo.",
+      "wrong": [
+        {
+          "text": "Entré pelo decir todo de eso.",
+          "note": "Frase mal formada."
+        },
+        {
+          "text": "Espero mucho no, poco siglo.",
+          "note": "Contradiz."
+        }
+      ],
+      "followUp": {
+        "who": "Señor",
+        "text": "Yo entré de niño."
+      },
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Estoy muerto de sueño.",
+          "native": "Estou morto de sono."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convite.",
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "¿Te vienes de cañas?"
+        }
+      ],
+      "answer": "Venga, pero solo una.",
+      "wrong": [
+        {
+          "text": "Venir pero solo uno caña.",
+          "note": "Venga, una caña."
+        },
+        {
+          "text": "Voy de cañar solo uno.",
+          "note": "Não existe."
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Eso dijiste el jueves hasta el sábado."
+      },
+      "why": {
+        "rule": "Gíria comum na Espanha: molar, flipar, currar, pasta, marrón.",
+        "example": {
+          "target": "Me mola tu chaqueta.",
+          "native": "Curto sua jaqueta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Está hecho un lío.",
+      "accepted": [
+        "{Ele |}está {todo |}{confuso|enrolado|atrapalhado|perdido}"
+      ],
+      "traps": [
+        {
+          "match": "Está feito um lixo",
+          "note": "Lío é confusão."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "Se sentó en el banco del banco.",
+          "native": "Sentou no banco do banco."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Tiene un don de gentes.",
+      "accepted": [
+        "{Ele |Ela |}{tem jeito com as pessoas|sabe lidar com gente|sabe lidar com as pessoas|tem traquejo social}"
+      ],
+      "traps": [
+        {
+          "match": "Tem um dom de agentes",
+          "note": "É “jeito com as pessoas”."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "Cumplió la orden en orden.",
+          "native": "Cumpriu a ordem em ordem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Eran tan educados que se quedaron media hora en la puerta diciéndose pase usted. La puerta era giratoria.",
+      "question": "Por que é cômico?",
+      "answer": "Numa porta giratória ninguém precisa ceder passagem",
+      "wrong": [
+        {
+          "text": "A porta estava trancada",
+          "note": "É giratória."
+        },
+        {
+          "text": "Eles eram mal-educados",
+          "note": "O contrário."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Tiene más cara que espalda.",
+          "native": "É o maior cara de pau."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pedí una baca para el coche y el vecino me ofreció leche.",
+      "question": "O que o vizinho entendeu?",
+      "answer": "Uma vaca",
+      "wrong": [
+        {
+          "text": "Um bagageiro",
+          "note": "Foi o pedido."
+        },
+        {
+          "text": "Uma carona",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "Que hierva la hierba.",
+          "native": "Que ferva a erva."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "El profe es un hueso, pero un hueso majo: suspende con una sonrisa.",
+      "question": "Como é o professor?",
+      "answer": "Exigente, porém simpático",
+      "wrong": [
+        {
+          "text": "Fácil e generoso",
+          "note": "Ser un hueso é difícil."
+        },
+        {
+          "text": "Antipático",
+          "note": "Majo é simpático."
+        }
+      ],
+      "why": {
+        "rule": "Gíria comum na Espanha: molar, flipar, currar, pasta, marrón.",
+        "example": {
+          "target": "Flipé con la factura.",
+          "native": "Fiquei bobo com a conta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Le faltan dos hervores.",
+      "native": "É meio bobo.",
+      "accepted": [
+        "Le faltan dos hervores."
+      ],
+      "traps": [
+        {
+          "match": "Le faltan dos herbores",
+          "note": "Hervores."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "La cola del cine era larga.",
+          "native": "A fila do cinema era longa."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Estoy hecho polvo.",
+      "native": "Estou acabado.",
+      "accepted": [
+        "Estoy hecho polvo."
+      ],
+      "traps": [
+        {
+          "match": "Estoy echo polvo",
+          "note": "Hecho."
+        }
+      ],
+      "why": {
+        "rule": "Gíria comum na Espanha: molar, flipar, currar, pasta, marrón.",
+        "example": {
+          "target": "Me ha caído un marrón.",
+          "native": "Sobrou um abacaxi para mim."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Hace un calor que se derriten las piedras.",
+      "native": "Faz um calor de derreter pedra.",
+      "accepted": [
+        "Hace un calor que se derriten las piedras."
+      ],
+      "traps": [
+        {
+          "match": "Hace un calor que se derriten las pierdas",
+          "note": "Piedras."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Es más largo que un día sin pan.",
+          "native": "É mais comprido que um dia sem pão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me he quedado sin ___ en el mando. (baterías pequeñas)",
+      "native": "Fiquei sem pilha no controle.",
+      "options": [
+        "pilas",
+        "pilares",
+        "pelas"
+      ],
+      "accepted": [
+        "pilas"
+      ],
+      "traps": [
+        {
+          "match": "pilares",
+          "note": "São colunas."
+        },
+        {
+          "match": "pelas",
+          "note": "Gíria antiga de dinheiro."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "El cura no cura.",
+          "native": "O padre não cura."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "El soldado cumplió ___ orden sin preguntar.",
+      "native": "O soldado cumpriu a ordem sem perguntar.",
+      "options": [
+        "la",
+        "el",
+        "lo"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "traps": [
+        {
+          "match": "el",
+          "note": "Mandato: la orden."
+        },
+        {
+          "match": "lo",
+          "note": "Orden é substantivo."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "Sin capital no vivo en la capital.",
+          "native": "Sem capital não vivo na capital."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No creo que ___ sitio para todos. (haber)",
+      "native": "Não acho que haja lugar para todos.",
+      "options": [
+        "haya",
+        "halla",
+        "allá"
+      ],
+      "accepted": [
+        "haya"
+      ],
+      "traps": [
+        {
+          "match": "halla",
+          "note": "É de hallar."
+        },
+        {
+          "match": "allá",
+          "note": "É advérbio de lugar."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "La maleta va en la baca.",
+          "native": "A mala vai no bagageiro do teto."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Me lo sé de ___ a rabo.",
+      "native": "Sei de cabo a rabo.",
+      "options": [
+        "cabo",
+        "cavo",
+        "caba"
+      ],
+      "accepted": [
+        "cabo"
+      ],
+      "traps": [
+        {
+          "match": "cavo",
+          "note": "Com b."
+        },
+        {
+          "match": "caba",
+          "note": "Forma fixa: de cabo a rabo."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Estoy muerto de sueño.",
+          "native": "Estou morto de sono."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“La pila” pode ser:",
+      "answer": "a pilha ou a pia batismal",
+      "wrong": [
+        {
+          "text": "apenas uma bateria de carro",
+          "note": "Tem outros sentidos."
+        },
+        {
+          "text": "um pé de móvel",
+          "note": "Não."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "Se sentó en el banco del banco.",
+          "native": "Sentou no banco do banco."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“La editorial” é:",
+      "answer": "a editora",
+      "wrong": [
+        {
+          "text": "o artigo de opinião",
+          "note": "Esse é el editorial."
+        },
+        {
+          "text": "o editor",
+          "note": "É el editor."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "El niño vuela la cometa.",
+          "native": "O menino solta a pipa."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Echo de menos” quer dizer:",
+      "answer": "sinto falta",
+      "wrong": [
+        {
+          "text": "fiz menos",
+          "note": "Echar não é hacer."
+        },
+        {
+          "text": "jogo fora",
+          "note": "É outra construção."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "Su actitud no demuestra aptitud.",
+          "native": "Sua atitude não mostra aptidão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La cólera era una epidemia terrible.",
+      "native": "O cólera era uma epidemia terrível.",
+      "accepted": [
+        "El cólera era una epidemia terrible"
+      ],
+      "traps": [
+        {
+          "match": "Lo cólera era una epidemia terrible",
+          "note": "Doença: el cólera."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "Cumplió la orden en orden.",
+          "native": "Cumpriu a ordem em ordem."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Te hecho de menos.",
+      "native": "Sinto sua falta.",
+      "accepted": [
+        "Te echo de menos",
+        "Te extraño"
+      ],
+      "traps": [
+        {
+          "match": "Te echo en menos",
+          "note": "Echar de menos."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "Que hierva la hierba.",
+          "native": "Que ferva a erva."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Estoy muriendo de la risa de morir.",
+      "native": "Estou morrendo de rir.",
+      "accepted": [
+        "Me muero de risa",
+        "Me estoy muriendo de risa",
+        "Estoy muerto de risa"
+      ],
+      "traps": [
+        {
+          "match": "Estoy muriendo de la riso",
+          "note": "Me muero de risa."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Tiene más cara que espalda.",
+          "native": "É o maior cara de pau."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sinto falta do mar.",
+      "tokens": [
+        "Echo",
+        "de",
+        "menos",
+        "el",
+        "mar",
+        "hecho",
+        "la"
+      ],
+      "accepted": [
+        "Echo de menos el mar"
+      ],
+      "traps": [
+        {
+          "match": "Hecho de menos el mar",
+          "note": "Sem h."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "La maleta va en la baca.",
+          "native": "A mala vai no bagageiro do teto."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "É mais comprido que um dia sem pão.",
+      "tokens": [
+        "Es",
+        "más",
+        "largo",
+        "que",
+        "un",
+        "día",
+        "sin",
+        "pan",
+        "una",
+        "pon"
+      ],
+      "accepted": [
+        "Es más largo que un día sin pan"
+      ],
+      "traps": [
+        {
+          "match": "Es más largo como un día sin pan",
+          "note": "Más… que."
+        }
+      ],
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Estoy muerto de sueño.",
+          "native": "Estou morto de sono."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Trabalha numa editora da capital.",
+      "tokens": [
+        "Trabaja",
+        "en",
+        "una",
+        "editorial",
+        "de",
+        "la",
+        "capital",
+        "un",
+        "el"
+      ],
+      "accepted": [
+        "Trabaja en una editorial de la capital"
+      ],
+      "traps": [
+        {
+          "match": "Trabaja en un editorial de la capital",
+          "note": "Empresa: una editorial."
+        }
+      ],
+      "why": {
+        "rule": "O gênero muda o sentido: el capital e la capital; el cometa e la cometa; el orden e la orden.",
+        "example": {
+          "target": "Sin capital no vivo en la capital.",
+          "native": "Sem capital não vivo na capital."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tem coisa aqui. (suspeita)",
+      "accepted": [
+        "{Aquí hay gato encerrado|Hay gato encerrado}"
+      ],
+      "traps": [
+        {
+          "match": "Hay cosa aquí",
+          "note": "Gato encerrado."
+        }
+      ],
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "La cola del cine era larga.",
+          "native": "A fila do cinema era longa."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que chatice.",
+      "accepted": [
+        "{Qué rollo|Qué lata|Qué pesadez|Qué aburrimiento}"
+      ],
+      "traps": [
+        {
+          "match": "Qué chatice",
+          "note": "Qué rollo."
+        }
+      ],
+      "why": {
+        "rule": "Gíria comum na Espanha: molar, flipar, currar, pasta, marrón.",
+        "example": {
+          "target": "Me mola tu chaqueta.",
+          "native": "Curto sua jaqueta."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Talvez ele ache a saída.",
+      "accepted": [
+        "{Quizá|Tal vez|Quizás} halle la salida"
+      ],
+      "traps": [
+        {
+          "match": "Quizá haya la salida",
+          "note": "Achar: halle."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos enganam: actitud e aptitud; hierba e hierva; vaca e baca.",
+        "example": {
+          "target": "Su actitud no demuestra aptitud.",
+          "native": "Sua atitude não mostra aptidão."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "A ver quién es el guapo que lo arregla.",
+      "native": "Quero ver quem é o corajoso que conserta.",
+      "why": {
+        "rule": "Muitas palavras têm dois sentidos: banco, cura, cola, muñeca, sierra.",
+        "example": {
+          "target": "El cura no cura.",
+          "native": "O padre não cura."
+        }
+      }
+    },
+    {
+      "id": "es-c2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Me parto de risa contigo.",
+      "native": "Morro de rir com você.",
+      "why": {
+        "rule": "O humor exagera: más largo que un día sin pan; tener más cuento que Calleja.",
+        "example": {
+          "target": "Tiene más cara que espalda.",
+          "native": "É o maior cara de pau."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2373 @@
+{
+  "id": "es-a1-u4",
+  "lang": "es",
+  "level": "a1",
+  "number": 4,
+  "title": "Un día normal",
+  "objective": "Contar a rotina e dizer as horas",
+  "vocabulary": [
+    {
+      "term": "trabajar",
+      "native": "trabalhar",
+      "example": {
+        "target": "Trabajo hoy.",
+        "native": "Trabalho hoje."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "vivir",
+      "native": "morar, viver",
+      "example": {
+        "target": "Vivo aquí.",
+        "native": "Moro aqui."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "comer",
+      "native": "comer",
+      "example": {
+        "target": "Comemos pan.",
+        "native": "Comemos pão."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "correo",
+      "native": "e-mail, correio",
+      "example": {
+        "target": "Mando un correo.",
+        "native": "Mando um e-mail."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "levantarse",
+      "native": "levantar-se",
+      "example": {
+        "target": "Me levanto ya.",
+        "native": "Já me levanto."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "ducharse",
+      "native": "tomar banho",
+      "example": {
+        "target": "Me ducho luego.",
+        "native": "Tomo banho depois."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "acostarse",
+      "native": "deitar-se",
+      "example": {
+        "target": "Me acuesto pronto.",
+        "native": "Deito cedo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "temprano",
+      "native": "cedo",
+      "example": {
+        "target": "Es temprano.",
+        "native": "É cedo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "hora",
+      "native": "hora",
+      "example": {
+        "target": "¿Qué hora es?",
+        "native": "Que horas são?"
+      },
+      "lesson": 3
+    },
+    {
+      "term": "mediodía",
+      "native": "meio-dia",
+      "example": {
+        "target": "Al mediodía.",
+        "native": "Ao meio-dia."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "película",
+      "native": "filme",
+      "example": {
+        "target": "Una buena película.",
+        "native": "Um bom filme."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "siesta",
+      "native": "soneca após o almoço",
+      "example": {
+        "target": "Duermo la siesta.",
+        "native": "Tiro a sesta."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "salir",
+      "native": "sair",
+      "example": {
+        "target": "Salgo ya.",
+        "native": "Já saio."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "volver",
+      "native": "voltar",
+      "example": {
+        "target": "Vuelvo pronto.",
+        "native": "Volto logo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "empezar",
+      "native": "começar",
+      "example": {
+        "target": "Empieza hoy.",
+        "native": "Começa hoje."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "jugar",
+      "native": "jogar, brincar",
+      "example": {
+        "target": "Juegan fuera.",
+        "native": "Brincam lá fora."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "siempre",
+      "native": "sempre",
+      "example": {
+        "target": "Siempre igual.",
+        "native": "Sempre igual."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "lunes",
+      "native": "segunda-feira",
+      "example": {
+        "target": "El lunes no.",
+        "native": "Segunda não."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a veces",
+      "native": "às vezes",
+      "example": {
+        "target": "A veces sí.",
+        "native": "Às vezes sim."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "taller",
+      "native": "oficina",
+      "example": {
+        "target": "Está en el taller.",
+        "native": "Está na oficina."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "presente",
+      "title": "Presente regular",
+      "explanation": [
+        "A vogal do infinitivo decide as terminações."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "hablar",
+          "comer",
+          "vivir"
+        ],
+        "rows": [
+          [
+            "yo",
+            "hablo",
+            "como",
+            "vivo"
+          ],
+          [
+            "tú",
+            "hablas",
+            "comes",
+            "vives"
+          ],
+          [
+            "él ella",
+            "habla",
+            "come",
+            "vive"
+          ],
+          [
+            "nosotros",
+            "hablamos",
+            "comemos",
+            "vivimos"
+          ],
+          [
+            "ellos",
+            "hablan",
+            "comen",
+            "viven"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Hablas rápido.",
+          "native": "Você fala rápido."
+        },
+        {
+          "target": "Viven lejos.",
+          "native": "Moram longe."
+        }
+      ],
+      "watchOut": "O pronome quase sempre some."
+    },
+    {
+      "id": "reflexivos",
+      "title": "Verbos reflexivos",
+      "explanation": [
+        "O pronome vem antes do verbo conjugado."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "levantarse"
+        ],
+        "rows": [
+          [
+            "yo",
+            "me levanto"
+          ],
+          [
+            "tú",
+            "te levantas"
+          ],
+          [
+            "él ella",
+            "se levanta"
+          ],
+          [
+            "nosotros",
+            "nos levantamos"
+          ],
+          [
+            "ellos",
+            "se levantan"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Me llamo Ana.",
+          "native": "Eu me chamo Ana."
+        },
+        {
+          "target": "Se sienta aquí.",
+          "native": "Senta-se aqui."
+        }
+      ],
+      "watchOut": "No espanhol falado, o pronome não se omite."
+    },
+    {
+      "id": "horas",
+      "title": "As horas",
+      "explanation": [
+        "Es só com a uma hora; o resto é son."
+      ],
+      "table": {
+        "head": [
+          "Hora",
+          "Espanhol"
+        ],
+        "rows": [
+          [
+            "1h00",
+            "Es la una."
+          ],
+          [
+            "3h15",
+            "Son las tres y cuarto."
+          ],
+          [
+            "5h30",
+            "Son las cinco y media."
+          ],
+          [
+            "7h45",
+            "Son las ocho menos cuarto."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "A las seis.",
+          "native": "Às seis."
+        },
+        {
+          "target": "Al mediodía.",
+          "native": "Ao meio-dia."
+        }
+      ]
+    },
+    {
+      "id": "irregulares",
+      "title": "Mudança de vogal e yo irregular",
+      "explanation": [
+        "A vogal muda em todas as pessoas menos nosotros e vosotros."
+      ],
+      "table": {
+        "head": [
+          "Infinitivo",
+          "yo"
+        ],
+        "rows": [
+          [
+            "dormir",
+            "duermo"
+          ],
+          [
+            "empezar",
+            "empiezo"
+          ],
+          [
+            "volver",
+            "vuelvo"
+          ],
+          [
+            "hacer",
+            "hago"
+          ],
+          [
+            "salir",
+            "salgo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Dormimos bien.",
+          "native": "Dormimos bem."
+        },
+        {
+          "target": "Duermen mal.",
+          "native": "Dormem mal."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "La mañana",
+    "setting": "Lola e o marido, Paco, discutem quem levanta primeiro.",
+    "lines": [
+      {
+        "who": "Lola",
+        "text": "Paco, son las siete.",
+        "native": "Paco, são sete horas."
+      },
+      {
+        "who": "Paco",
+        "text": "Yo me levanto a las siete y media.",
+        "native": "Eu me levanto às sete e meia."
+      },
+      {
+        "who": "Lola",
+        "text": "Hoy es lunes.",
+        "native": "Hoje é segunda."
+      },
+      {
+        "who": "Paco",
+        "text": "Los lunes me levanto a las ocho.",
+        "native": "Às segundas me levanto às oito."
+      },
+      {
+        "who": "Lola",
+        "text": "El niño entra en la escuela a las ocho.",
+        "native": "O menino entra na escola às oito."
+      },
+      {
+        "who": "Paco",
+        "text": "¿Qué niño?",
+        "native": "Que menino?"
+      },
+      {
+        "who": "Lola",
+        "text": "El nuestro.",
+        "native": "O nosso."
+      },
+      {
+        "who": "Paco",
+        "text": "Ah. Ya me ducho.",
+        "native": "Ah. Já vou tomar banho."
+      },
+      {
+        "who": "Lola",
+        "text": "No hay agua caliente.",
+        "native": "Não tem água quente."
+      },
+      {
+        "who": "Paco",
+        "text": "Entonces me ducho el martes.",
+        "native": "Então tomo banho na terça."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "es-a1-u4-l1",
+      "kind": "lesson",
+      "title": "Trabajo, como, vivo",
+      "goal": "Conjugar os verbos regulares",
+      "icon": "key",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi madre ___ en un hospital.",
+          "native": "Minha mãe trabalha num hospital.",
+          "options": [
+            "trabaja",
+            "trabajo",
+            "trabajas"
+          ],
+          "accepted": [
+            "trabaja"
+          ],
+          "traps": [
+            {
+              "match": "trabajo",
+              "note": "Trabajo é “eu trabalho”."
+            },
+            {
+              "match": "trabajas",
+              "note": "Trabajas é “você (tú) trabalha”."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Trabajo en un hotel.",
+              "native": "Trabalho num hotel."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "comer",
+              "b": "comer"
+            },
+            {
+              "a": "beber",
+              "b": "beber"
+            },
+            {
+              "a": "vivir",
+              "b": "morar"
+            },
+            {
+              "a": "escribir",
+              "b": "escrever"
+            },
+            {
+              "a": "leer",
+              "b": "ler"
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Como en casa.",
+              "native": "Como em casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Nosotros” + hablar:",
+          "answer": "hablamos",
+          "wrong": [
+            {
+              "text": "habláis",
+              "note": "Habláis é vosotros."
+            },
+            {
+              "text": "hablan",
+              "note": "Hablan é eles."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Ella estudia mucho.",
+              "native": "Ela estuda muito."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Nós moramos em Madri.",
+          "tokens": [
+            "Vivimos",
+            "en",
+            "Madrid",
+            "vivemos",
+            "vivem",
+            "a"
+          ],
+          "accepted": [
+            "Vivimos en Madrid"
+          ],
+          "traps": [
+            {
+              "match": "Vivemos en Madrid",
+              "note": "Em espanhol: vivimos."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Vivimos en Lima.",
+              "native": "Moramos em Lima."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Yo cocino, mi marido canta y mi hija baila. Nadie friega los platos.",
+          "question": "Quem lava a louça?",
+          "answer": "Ninguém",
+          "wrong": [
+            {
+              "text": "A filha",
+              "note": "Ela dança."
+            },
+            {
+              "text": "O marido",
+              "note": "Ele canta."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Cenamos tarde.",
+              "native": "Jantamos tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu estudo espanhol.",
+          "accepted": [
+            "{Yo |}estudio español"
+          ],
+          "traps": [
+            {
+              "match": "Yo estudo español",
+              "note": "A forma é estudio."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Trabajo en un hotel.",
+              "native": "Trabalho num hotel."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mis padres comen a las dos.",
+          "native": "Meus pais comem às duas.",
+          "accepted": [
+            "Mis padres comen a las dos."
+          ],
+          "traps": [
+            {
+              "match": "Mis padres come a las dos",
+              "note": "Plural: comen."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Lee el periódico.",
+              "native": "Lê o jornal."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Tú bebe mucho café.",
+          "native": "Você bebe muito café.",
+          "accepted": [
+            "{Tú |}bebes mucho café"
+          ],
+          "traps": [
+            {
+              "match": "Tú bebes muy café",
+              "note": "Com substantivo, mucho."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Como en casa.",
+              "native": "Como em casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Numa entrevista.",
+          "lines": [
+            {
+              "who": "Jefa",
+              "text": "¿Habla usted inglés?"
+            }
+          ],
+          "answer": "Sí, hablo un poco de inglés.",
+          "wrong": [
+            {
+              "text": "Sí, habla un poco de inglés.",
+              "note": "Falando de si: hablo."
+            },
+            {
+              "text": "Sí, hablo un poco inglés de.",
+              "note": "A ordem é un poco de inglés."
+            }
+          ],
+          "followUp": {
+            "who": "Jefa",
+            "text": "Perfecto."
+          },
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Ella estudia mucho.",
+              "native": "Ela estuda muito."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "El vecino",
+          "text": "Mi vecino vive solo, pero compra pan para seis. Come un poco y da el resto a las palomas, que ya lo esperan en la puerta.",
+          "question": "Para quem vai o resto do pão?",
+          "answer": "Para os pombos",
+          "wrong": [
+            {
+              "text": "Para seis pessoas",
+              "note": "Ele mora só."
+            },
+            {
+              "text": "Para o padeiro",
+              "note": "Ele compra do padeiro."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Vivimos en Lima.",
+              "native": "Moramos em Lima."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Trabajo mucho y descanso poco.",
+          "native": "Trabalho muito e descanso pouco.",
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Cenamos tarde.",
+              "native": "Jantamos tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Escribo correos todo el día.",
+          "accepted": [
+            "{Eu |}escrevo e-mails o dia {todo|inteiro}",
+            "{Eu |}escrevo e-mails todo o dia"
+          ],
+          "traps": [
+            {
+              "match": "Escrevo cartas todo o dia",
+              "note": "Correos, aqui, são e-mails."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -er e -ir: como, comes, come, comemos, coméis, comen; vivo, vives, vive, vivimos, vivís, viven.",
+            "example": {
+              "target": "Lee el periódico.",
+              "native": "Lê o jornal."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u4-l2",
+      "kind": "lesson",
+      "title": "Me levanto y me ducho",
+      "goal": "Falar da rotina com reflexivos",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Yo ___ levanto a las seis.",
+          "native": "Eu me levanto às seis.",
+          "options": [
+            "me",
+            "se",
+            "te"
+          ],
+          "accepted": [
+            "me"
+          ],
+          "traps": [
+            {
+              "match": "se",
+              "note": "Se é de él, ella, usted."
+            },
+            {
+              "match": "te",
+              "note": "Te é de tú."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Me levanto a las siete.",
+              "native": "Levanto-me às sete."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "levantarse",
+              "b": "levantar-se"
+            },
+            {
+              "a": "ducharse",
+              "b": "tomar banho"
+            },
+            {
+              "a": "acostarse",
+              "b": "deitar-se"
+            },
+            {
+              "a": "vestirse",
+              "b": "vestir-se"
+            },
+            {
+              "a": "despertarse",
+              "b": "acordar"
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Se ducha rápido.",
+              "native": "Toma banho rápido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Ella ___ acuesta tarde.”",
+          "answer": "se",
+          "wrong": [
+            {
+              "text": "me",
+              "note": "Me é para yo."
+            },
+            {
+              "text": "lo",
+              "note": "O reflexivo de ella é se."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Nos acostamos tarde.",
+              "native": "Deitamo-nos tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Nós acordamos cedo.",
+          "tokens": [
+            "Nos",
+            "despertamos",
+            "temprano",
+            "se",
+            "me",
+            "cedo"
+          ],
+          "accepted": [
+            "Nos despertamos temprano"
+          ],
+          "traps": [
+            {
+              "match": "Se despertamos temprano",
+              "note": "Nosotros: nos."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Me levanto a las siete.",
+              "native": "Levanto-me às sete."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Me despierto a las siete, me levanto a las ocho. La hora en medio es para pensar en levantarme.",
+          "question": "O que a pessoa faz entre sete e oito?",
+          "answer": "Fica na cama pensando em levantar",
+          "wrong": [
+            {
+              "text": "Toma banho",
+              "note": "Nada se diz de banho."
+            },
+            {
+              "text": "Trabalha",
+              "note": "Ela ainda está na cama."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Se ducha rápido.",
+              "native": "Toma banho rápido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Ele toma banho de manhã.",
+          "accepted": [
+            "{Él |}se ducha {por|en} la mañana"
+          ],
+          "traps": [
+            {
+              "match": "Él ducha por la mañana",
+              "note": "Falta o se."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Nos acostamos tarde.",
+              "native": "Deitamo-nos tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mi hijo se viste solo, más o menos.",
+          "native": "Meu filho se veste sozinho, mais ou menos.",
+          "accepted": [
+            "Mi hijo se viste solo, más o menos."
+          ],
+          "traps": [
+            {
+              "match": "Mi hijo se veste solo más o menos",
+              "note": "Vestir muda a vogal: se viste."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Me levanto a las siete.",
+              "native": "Levanto-me às sete."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Yo levanto me a las seis.",
+          "native": "Eu me levanto às seis.",
+          "accepted": [
+            "{Yo |}me levanto a las {seis|6}"
+          ],
+          "traps": [
+            {
+              "match": "Yo se levanto a las seis",
+              "note": "Com yo: me."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Se ducha rápido.",
+              "native": "Toma banho rápido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um colega pergunta por que o bocejo.",
+          "lines": [
+            {
+              "who": "Compañero",
+              "text": "¿A qué hora te acuestas?"
+            }
+          ],
+          "answer": "Me acuesto a la una, más o menos.",
+          "wrong": [
+            {
+              "text": "Me acosto a la una, más o menos.",
+              "note": "Acostarse muda o o em ue: me acuesto."
+            },
+            {
+              "text": "Te acuestas a la una.",
+              "note": "Falando de si: me acuesto."
+            }
+          ],
+          "followUp": {
+            "who": "Compañero",
+            "text": "Ahora lo entiendo."
+          },
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Nos acostamos tarde.",
+              "native": "Deitamo-nos tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Gato",
+          "text": "Mi gato no se levanta: se traslada. De la cama al sofá, del sofá a la silla. A las diez de la noche se despierta y quiere jugar.",
+          "question": "Quando o gato fica ativo?",
+          "answer": "Às dez da noite",
+          "wrong": [
+            {
+              "text": "De manhã cedo",
+              "note": "Ele só muda de lugar."
+            },
+            {
+              "text": "Nunca",
+              "note": "Às dez ele quer brincar."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Me levanto a las siete.",
+              "native": "Levanto-me às sete."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Normalmente me acuesto tarde.",
+          "native": "Normalmente me deito tarde.",
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Se ducha rápido.",
+              "native": "Toma banho rápido."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Nos levantamos sin ganas.",
+          "accepted": [
+            "{Nós |}{nos levantamos|levantamos} sem {vontade|ânimo}"
+          ],
+          "traps": [
+            {
+              "match": "Nos levantamos sem ganhar",
+              "note": "Ganas é “vontade”."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Nos acostamos tarde.",
+              "native": "Deitamo-nos tarde."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u4-l3",
+      "kind": "lesson",
+      "title": "¿Qué hora es?",
+      "goal": "Perguntar e dizer as horas",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ las cinco.",
+          "native": "São cinco horas.",
+          "options": [
+            "Son",
+            "Es",
+            "Están"
+          ],
+          "accepted": [
+            "Son"
+          ],
+          "traps": [
+            {
+              "match": "Es",
+              "note": "Es só com la una."
+            },
+            {
+              "match": "Están",
+              "note": "Horas usam ser."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Son las tres.",
+              "native": "São três horas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "y cuarto",
+              "b": "e quinze"
+            },
+            {
+              "a": "y media",
+              "b": "e meia"
+            },
+            {
+              "a": "menos cuarto",
+              "b": "quinze para"
+            },
+            {
+              "a": "en punto",
+              "b": "em ponto"
+            },
+            {
+              "a": "mediodía",
+              "b": "meio-dia"
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "A las ocho desayuno.",
+              "native": "Às oito tomo café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Que horas são 1:30?",
+          "answer": "Es la una y media.",
+          "wrong": [
+            {
+              "text": "Son la una y media.",
+              "note": "Com la una, es."
+            },
+            {
+              "text": "Es el una y media.",
+              "note": "Hora é feminino: la una."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Son las tres.",
+              "native": "São três horas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O filme começa às oito.",
+          "tokens": [
+            "La",
+            "película",
+            "empieza",
+            "a",
+            "las",
+            "ocho",
+            "en",
+            "unas",
+            "empeza"
+          ],
+          "accepted": [
+            "La película empieza a las ocho"
+          ],
+          "traps": [
+            {
+              "match": "La película empieza en las ocho",
+              "note": "Com horas, a."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "A las ocho desayuno.",
+              "native": "Às oito tomo café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "La reunión es a las nueve. Son las nueve menos cuarto y el jefe todavía duerme. Lo sé porque soy su marido.",
+          "question": "Que horas são?",
+          "answer": "8:45",
+          "wrong": [
+            {
+              "text": "9:15",
+              "note": "Menos cuarto é antes das nove."
+            },
+            {
+              "text": "9:00",
+              "note": "A reunião é às nove; agora é antes."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Es la una y media.",
+              "native": "É uma e meia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "São duas e quinze.",
+          "accepted": [
+            "Son las dos y {cuarto|quince}"
+          ],
+          "traps": [
+            {
+              "match": "Es las dos y cuarto",
+              "note": "Plural: son."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Son las tres.",
+              "native": "São três horas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Son las doce en punto.",
+          "native": "São doze horas em ponto.",
+          "accepted": [
+            "Son las doce en punto@@Son las 12 en punto"
+          ],
+          "traps": [
+            {
+              "match": "Son las dos en punto",
+              "note": "Doce é doze; dos é dois."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "A las ocho desayuno.",
+              "native": "Às oito tomo café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Es las siete de la tarde.",
+          "native": "São sete da noite.",
+          "accepted": [
+            "Son las siete de la tarde"
+          ],
+          "traps": [
+            {
+              "match": "Son las siete de tarde",
+              "note": "De la tarde."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Es la una y media.",
+              "native": "É uma e meia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na rua, alguém pergunta as horas.",
+          "lines": [
+            {
+              "who": "Señora",
+              "text": "Perdone, ¿qué hora es?"
+            }
+          ],
+          "answer": "Son las cuatro menos diez.",
+          "wrong": [
+            {
+              "text": "Es las cuatro menos diez.",
+              "note": "Son las."
+            },
+            {
+              "text": "Son cuatro horas menos diez.",
+              "note": "Diz-se las cuatro, sem “horas”."
+            }
+          ],
+          "followUp": {
+            "who": "Señora",
+            "text": "¡Uy, qué tarde!"
+          },
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Son las tres.",
+              "native": "São três horas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Horario",
+          "text": "La panadería abre a las siete y cierra a las dos. Por la tarde abre otra vez a las cinco. A las tres, el panadero duerme la siesta y el pan descansa.",
+          "question": "Às três, a padaria está:",
+          "answer": "fechada",
+          "wrong": [
+            {
+              "text": "aberta",
+              "note": "Fecha às duas e reabre às cinco."
+            },
+            {
+              "text": "lotada",
+              "note": "Está fechada."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "A las ocho desayuno.",
+              "native": "Às oito tomo café."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "¿A qué hora empieza la clase?",
+          "native": "A que horas começa a aula?",
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Es la una y media.",
+              "native": "É uma e meia."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Son las ocho menos cuarto.",
+          "accepted": [
+            "São {quinze|um quarto} para as {oito|8}",
+            "São {sete|7} e {quarenta e cinco|45}",
+            "São {oito|8} menos um quarto"
+          ],
+          "traps": [
+            {
+              "match": "São oito e quinze",
+              "note": "Menos cuarto é antes da hora."
+            }
+          ],
+          "why": {
+            "rule": "Horas: es la una, son las dos. Para o compromisso, a la una, a las dos.",
+            "example": {
+              "target": "Son las tres.",
+              "native": "São três horas."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u4-l4",
+      "kind": "lesson",
+      "title": "Duermo poco, salgo tarde",
+      "goal": "Usar verbos irregulares comuns",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Yo ___ la cena a las nueve. (hacer)",
+          "native": "Eu faço o jantar às nove.",
+          "options": [
+            "hago",
+            "hazo",
+            "hace"
+          ],
+          "accepted": [
+            "hago"
+          ],
+          "traps": [
+            {
+              "match": "hazo",
+              "note": "A forma é hago."
+            },
+            {
+              "match": "hace",
+              "note": "Hace é él, ella."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Duermo poco.",
+              "native": "Durmo pouco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "duermo",
+              "b": "durmo"
+            },
+            {
+              "a": "hago",
+              "b": "faço"
+            },
+            {
+              "a": "salgo",
+              "b": "saio"
+            },
+            {
+              "a": "vuelvo",
+              "b": "volto"
+            },
+            {
+              "a": "empiezo",
+              "b": "começo"
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Empiezo a las nueve.",
+              "native": "Começo às nove."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Él ___ al fútbol los domingos.”",
+          "answer": "juega",
+          "wrong": [
+            {
+              "text": "joga",
+              "note": "Joga é português."
+            },
+            {
+              "text": "juga",
+              "note": "Jugar muda u em ue: juega."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Salgo de casa.",
+              "native": "Saio de casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Eu volto para casa às seis.",
+          "tokens": [
+            "Vuelvo",
+            "a",
+            "casa",
+            "a",
+            "las",
+            "seis",
+            "volvo",
+            "para",
+            "en"
+          ],
+          "accepted": [
+            "Vuelvo a casa a las seis"
+          ],
+          "traps": [
+            {
+              "match": "Volvo a casa a las seis",
+              "note": "A vogal muda: vuelvo."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Duermo poco.",
+              "native": "Durmo pouco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Salgo de casa a las ocho. Vuelvo a las ocho y cinco, por las llaves. Salgo otra vez. Vuelvo por el móvil.",
+          "question": "Por que a pessoa volta?",
+          "answer": "Esquece coisas",
+          "wrong": [
+            {
+              "text": "Está doente",
+              "note": "Volta pelas chaves e pelo celular."
+            },
+            {
+              "text": "O trabalho acabou",
+              "note": "Mal saiu."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Empiezo a las nueve.",
+              "native": "Começo às nove."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu durmo oito horas.",
+          "accepted": [
+            "{Yo |}duermo {ocho|8} horas"
+          ],
+          "traps": [
+            {
+              "match": "Yo durmo ocho horas",
+              "note": "A forma é duermo."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Salgo de casa.",
+              "native": "Saio de casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Las clases empiezan en marzo.",
+          "native": "As aulas começam em março.",
+          "accepted": [
+            "Las clases empiezan en marzo."
+          ],
+          "traps": [
+            {
+              "match": "Las clases empezan en marzo",
+              "note": "Empezar muda a vogal: empiezan."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Duermo poco.",
+              "native": "Durmo pouco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Yo salo con mis amigos.",
+          "native": "Eu saio com meus amigos.",
+          "accepted": [
+            "{Yo |}salgo con mis amigos"
+          ],
+          "traps": [
+            {
+              "match": "Yo saio con mis amigos",
+              "note": "A forma é salgo."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Empiezo a las nueve.",
+              "native": "Começo às nove."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um amigo liga no sábado.",
+          "lines": [
+            {
+              "who": "Amigo",
+              "text": "¿Qué haces esta noche?"
+            }
+          ],
+          "answer": "No hago nada, me quedo en casa.",
+          "wrong": [
+            {
+              "text": "No faço nada, me quedo en casa.",
+              "note": "A forma é hago."
+            },
+            {
+              "text": "No hace nada, me quedo en casa.",
+              "note": "Falando de si: hago."
+            }
+          ],
+          "followUp": {
+            "who": "Amigo",
+            "text": "Voy con pizza."
+          },
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Salgo de casa.",
+              "native": "Saio de casa."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mi perro",
+          "text": "Mi perro duerme catorce horas. Cuando vuelvo del trabajo, hace como si no duerme nunca y pone cara de héroe cansado.",
+          "question": "O que o cachorro finge?",
+          "answer": "Que não dormiu",
+          "wrong": [
+            {
+              "text": "Que trabalhou fora",
+              "note": "Quem volta do trabalho é o dono."
+            },
+            {
+              "text": "Que está doente",
+              "note": "Nada se diz."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Duermo poco.",
+              "native": "Durmo pouco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Los sábados juego al tenis.",
+          "native": "Aos sábados jogo tênis.",
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Empiezo a las nueve.",
+              "native": "Começo às nove."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Pongo la mesa y mi hermano la quita.",
+          "accepted": [
+            "{Eu |}{ponho|arrumo} a mesa e {o meu|meu} irmão a {tira|retira}",
+            "{Eu |}{ponho|arrumo} a mesa e {o meu|meu} irmão {tira|retira}"
+          ],
+          "traps": [
+            {
+              "match": "Ponho a mesa e meu irmão quita",
+              "note": "Quitar é “tirar”."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Salgo de casa.",
+              "native": "Saio de casa."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u4-l5",
+      "kind": "lesson",
+      "title": "Siempre, a veces, nunca",
+      "goal": "Dizer com que frequência",
+      "icon": "moon",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ desayuno: no tengo tiempo.",
+          "native": "Nunca tomo café: não tenho tempo.",
+          "options": [
+            "Nunca",
+            "Siempre",
+            "Jamás no"
+          ],
+          "accepted": [
+            "Nunca"
+          ],
+          "traps": [
+            {
+              "match": "Siempre",
+              "note": "A explicação diz que falta tempo."
+            },
+            {
+              "match": "Jamás no",
+              "note": "Antes do verbo, só a palavra negativa, sem no."
+            }
+          ],
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "Siempre llego tarde.",
+              "native": "Sempre chego tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "siempre",
+              "b": "sempre"
+            },
+            {
+              "a": "a veces",
+              "b": "às vezes"
+            },
+            {
+              "a": "nunca",
+              "b": "nunca"
+            },
+            {
+              "a": "todos los días",
+              "b": "todos os dias"
+            },
+            {
+              "a": "casi nunca",
+              "b": "quase nunca"
+            }
+          ],
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "A veces cocino.",
+              "native": "Às vezes cozinho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa?",
+          "answer": "No como nunca carne.",
+          "wrong": [
+            {
+              "text": "Nunca no como carne.",
+              "note": "Com nunca antes, não se usa no."
+            },
+            {
+              "text": "Como nunca no carne.",
+              "note": "Ordem impossível."
+            }
+          ],
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "Nunca desayuno.",
+              "native": "Nunca tomo café da manhã."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Na segunda eu tenho aula.",
+          "tokens": [
+            "El",
+            "lunes",
+            "tengo",
+            "clase",
+            "en",
+            "na",
+            "la"
+          ],
+          "accepted": [
+            "El lunes tengo clase"
+          ],
+          "traps": [
+            {
+              "match": "En el lunes tengo clase",
+              "note": "Sem en antes do dia."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "El lunes trabajo.",
+              "native": "Segunda eu trabalho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Los lunes odio al mundo. Los martes, un poco menos. El viernes somos amigos otra vez.",
+          "question": "Quando a pessoa está de bem com o mundo?",
+          "answer": "Na sexta",
+          "wrong": [
+            {
+              "text": "Na segunda",
+              "note": "É o pior dia."
+            },
+            {
+              "text": "Na terça",
+              "note": "Ainda não somos amigos."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "Los sábados descanso.",
+              "native": "Aos sábados descanso."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Aos domingos não trabalho.",
+          "accepted": [
+            "Los domingos no trabajo",
+            "No trabajo los domingos"
+          ],
+          "traps": [
+            {
+              "match": "En los domingos no trabajo",
+              "note": "Sem en."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "Hoy es viernes.",
+              "native": "Hoje é sexta."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "A veces ceno cereales.",
+          "native": "Às vezes janto cereais.",
+          "accepted": [
+            "A veces ceno cereales."
+          ],
+          "traps": [
+            {
+              "match": "Aveces ceno cereales",
+              "note": "Escreve-se separado: a veces."
+            }
+          ],
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "Siempre llego tarde.",
+              "native": "Sempre chego tarde."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "En el sábado juego al fútbol.",
+          "native": "No sábado jogo futebol.",
+          "accepted": [
+            "El sábado juego al fútbol"
+          ],
+          "traps": [
+            {
+              "match": "En sábado juego al fútbol",
+              "note": "Use el, sem en."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "El lunes trabajo.",
+              "native": "Segunda eu trabalho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "O médico pergunta sobre exercício.",
+          "lines": [
+            {
+              "who": "Médico",
+              "text": "¿Hace usted deporte?"
+            }
+          ],
+          "answer": "A veces camino hasta la panadería.",
+          "wrong": [
+            {
+              "text": "A veces camino hasta a la panadería.",
+              "note": "Hasta la, sem “a”."
+            },
+            {
+              "text": "Nunca no hago deporte.",
+              "note": "Com nunca antes, sem no."
+            }
+          ],
+          "followUp": {
+            "who": "Médico",
+            "text": "¿Está lejos?"
+          },
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "A veces cocino.",
+              "native": "Às vezes cozinho."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Agenda",
+          "text": "Lunes: gimnasio. Martes: gimnasio. Miércoles: pensar en el gimnasio. Jueves: explicar por qué no voy al gimnasio.",
+          "question": "O que acontece na quarta?",
+          "answer": "A pessoa só pensa na academia",
+          "wrong": [
+            {
+              "text": "Vai à academia",
+              "note": "Só segunda e terça."
+            },
+            {
+              "text": "Explica por que não vai",
+              "note": "Isso é na quinta."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "Los sábados descanso.",
+              "native": "Aos sábados descanso."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Todos los días camino al trabajo.",
+          "native": "Todos os dias vou a pé para o trabalho.",
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "Nunca desayuno.",
+              "native": "Nunca tomo café da manhã."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Hoy es miércoles.",
+          "accepted": [
+            "Hoje é quarta{-feira| feira|}"
+          ],
+          "traps": [
+            {
+              "match": "Hoje é sexta-feira",
+              "note": "Miércoles é quarta."
+            }
+          ],
+          "why": {
+            "rule": "Os dias são masculinos e levam artigo: el lunes (na segunda), los lunes (às segundas). Não se usa en.",
+            "example": {
+              "target": "Hoy es viernes.",
+              "native": "Hoje é sexta."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "es-a1-u4-l6",
+      "kind": "review",
+      "title": "Mi jornada",
+      "goal": "Juntar tudo num dia inteiro",
+      "icon": "calendar",
+      "exercises": [
+        {
+          "id": "es-a1-u4-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Mi coche está en el ___.",
+          "native": "Meu carro está na oficina.",
+          "options": [
+            "taller",
+            "oficina",
+            "rato"
+          ],
+          "accepted": [
+            "taller"
+          ],
+          "traps": [
+            {
+              "match": "oficina",
+              "note": "Oficina é escritório."
+            },
+            {
+              "match": "rato",
+              "note": "Rato é momento."
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "Espera un rato.",
+              "native": "Espere um momento."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "almorzar",
+              "b": "almoçar"
+            },
+            {
+              "a": "desayunar",
+              "b": "tomar café da manhã"
+            },
+            {
+              "a": "cenar",
+              "b": "jantar"
+            },
+            {
+              "a": "oficina",
+              "b": "escritório"
+            },
+            {
+              "a": "taller",
+              "b": "oficina"
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "El coche está en el taller.",
+              "native": "O carro está na oficina."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Te llamo en un rato” quer dizer:",
+          "answer": "Ligo daqui a pouco",
+          "wrong": [
+            {
+              "text": "Ligo para um rato",
+              "note": "Rato é “momento”."
+            },
+            {
+              "text": "Ligo daqui a muito tempo",
+              "note": "Um rato é curto."
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "Almuerzo a las dos.",
+              "native": "Almoço às duas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Almoço no escritório.",
+          "tokens": [
+            "Almuerzo",
+            "en",
+            "la",
+            "oficina",
+            "almorzo",
+            "taller",
+            "al"
+          ],
+          "accepted": [
+            "Almuerzo en la oficina"
+          ],
+          "traps": [
+            {
+              "match": "Almuerzo en el escritorio",
+              "note": "Escritorio é o móvel."
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "Espera un rato.",
+              "native": "Espere um momento."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Trabajo de nueve a cinco. De nueve a diez tomo café, y de cuatro a cinco miro el reloj.",
+          "question": "O que a pessoa faz das quatro às cinco?",
+          "answer": "Olha o relógio",
+          "wrong": [
+            {
+              "text": "Toma café",
+              "note": "Isso é das nove às dez."
+            },
+            {
+              "text": "Almoça",
+              "note": "Nada se diz."
+            }
+          ],
+          "why": {
+            "rule": "Verbos em -ar: hablo, hablas, habla, hablamos, habláis, hablan.",
+            "example": {
+              "target": "Trabajo en un hotel.",
+              "native": "Trabalho num hotel."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Tomo café da manhã às sete.",
+          "accepted": [
+            "Desayuno a las {siete|7}"
+          ],
+          "traps": [
+            {
+              "match": "Tomo café de la mañana a las siete",
+              "note": "O verbo é desayunar."
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "El coche está en el taller.",
+              "native": "O carro está na oficina."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Vuelvo a casa en autobús.",
+          "native": "Volto para casa de ônibus.",
+          "accepted": [
+            "Vuelvo a casa en autobús."
+          ],
+          "traps": [
+            {
+              "match": "Vuelvo a casa en auto bus",
+              "note": "Autobús, uma palavra."
+            }
+          ],
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Duermo poco.",
+              "native": "Durmo pouco."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Mi padre nos levanta a las cinco y se acuesto a las nueve.",
+          "native": "Meu pai nos acorda às cinco e se deita às nove.",
+          "accepted": [
+            "Mi padre nos levanta a las cinco y se acuesta a las nueve"
+          ],
+          "traps": [
+            {
+              "match": "Mi padre nos levanta a las cinco y acuesta a las nueve",
+              "note": "Falta o se."
+            }
+          ],
+          "why": {
+            "rule": "Verbos reflexivos levam me, te, se, nos, os, se antes do verbo: me levanto, te duchas, se acuesta.",
+            "example": {
+              "target": "Me levanto a las siete.",
+              "native": "Levanto-me às sete."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Sua chefe pede um documento.",
+          "lines": [
+            {
+              "who": "Jefa",
+              "text": "¿Tienes un rato?"
+            }
+          ],
+          "answer": "Sí, ahora voy a su oficina.",
+          "wrong": [
+            {
+              "text": "Sí, no tengo rato en la oficina, hay gato.",
+              "note": "Rato é “momento”."
+            },
+            {
+              "text": "Sí, ahora voy a su taller.",
+              "note": "Taller é oficina mecânica."
+            }
+          ],
+          "followUp": {
+            "who": "Jefa",
+            "text": "Gracias."
+          },
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "Almuerzo a las dos.",
+              "native": "Almoço às duas."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensaje",
+          "text": "Llego tarde a la cena. El coche está en el taller y yo estoy en la parada, con un señor que me cuenta su vida desde 1975.",
+          "question": "Onde está o carro?",
+          "answer": "Na oficina mecânica",
+          "wrong": [
+            {
+              "text": "No escritório",
+              "note": "Taller é oficina."
+            },
+            {
+              "text": "No ponto de ônibus",
+              "note": "Ali está quem escreve."
+            }
+          ],
+          "why": {
+            "rule": "Na rotina: almorzar é almoçar, desayunar é tomar café da manhã, oficina é escritório, taller é oficina, rato é momento.",
+            "example": {
+              "target": "Espera un rato.",
+              "native": "Espere um momento."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Empiezo a trabajar a las nueve.",
+          "native": "Começo a trabalhar às nove.",
+          "why": {
+            "rule": "Alguns mudam a vogal: duermo, empiezo, vuelvo, juego. Outros mudam só no yo: hago, salgo, pongo.",
+            "example": {
+              "target": "Empiezo a las nueve.",
+              "native": "Começo às nove."
+            }
+          }
+        },
+        {
+          "id": "es-a1-u4-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Siempre ceno tarde.",
+          "accepted": [
+            "{Eu |}sempre janto tarde"
+          ],
+          "traps": [
+            {
+              "match": "Sempre ceno à tarde",
+              "note": "Cenar é “jantar”, e tarde, aqui, é “tarde da noite”."
+            }
+          ],
+          "why": {
+            "rule": "Frequência: siempre, normalmente, a veces, casi nunca, nunca. Todos los días é “todos os dias”.",
+            "example": {
+              "target": "Siempre llego tarde.",
+              "native": "Sempre chego tarde."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

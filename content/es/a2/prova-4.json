@@ -1,0 +1,824 @@
+{
+  "id": "es-a2-p4",
+  "lang": "es",
+  "level": "a2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "es-a2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Memoria",
+      "text": "En mi casa nadie cerraba la puerta. El perro tampoco cerraba nada, pero él tenía excusa.",
+      "question": "Como ficava a porta?",
+      "answer": "Aberta",
+      "wrong": [
+        {
+          "text": "Trancada",
+          "note": "Ninguém fechava."
+        },
+        {
+          "text": "Quebrada",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Jugaba en la calle.",
+          "native": "Eu brincava na rua."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carta",
+      "text": "Cuando vivíamos allí, queríamos irnos. Ahora que vivimos lejos, queremos volver.",
+      "question": "O que a família queria quando morava lá?",
+      "answer": "Ir embora",
+      "wrong": [
+        {
+          "text": "Voltar",
+          "note": "Isso é agora."
+        },
+        {
+          "text": "Comprar a casa",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -er e -ir: -ía, -ías, -ía, -íamos, -ían.",
+        "example": {
+          "target": "Comía poco.",
+          "native": "Eu comia pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anécdota",
+      "text": "Mi tío era tan despistado que iba a la oficina en domingo y no veía nada raro.",
+      "question": "Que erro o tio cometia?",
+      "answer": "Ir trabalhar no domingo",
+      "wrong": [
+        {
+          "text": "Faltar ao trabalho",
+          "note": "Ia a mais."
+        },
+        {
+          "text": "Ir sem óculos",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Era muy tímido.",
+          "native": "Eu era muito tímido."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Solía correr diez kilómetros. Ahora suelo mirar cómo corren otros.",
+      "question": "O que faz hoje?",
+      "answer": "Assiste os outros correrem",
+      "wrong": [
+        {
+          "text": "Corre dez quilômetros",
+          "note": "Isso era antes."
+        },
+        {
+          "text": "Treina atletas",
+          "note": "Só olha."
+        }
+      ],
+      "why": {
+        "rule": "Soler + infinitivo = costumar. No passado: solía.",
+        "example": {
+          "target": "Suelo madrugar.",
+          "native": "Costumo madrugar."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam o que seu pai fazia.",
+      "lines": [
+        {
+          "who": "Compañero",
+          "text": "¿En qué trabajaba tu padre?"
+        }
+      ],
+      "answer": "Trabajaba en una panadería.",
+      "wrong": [
+        {
+          "text": "Trabaja en una panadería cuando era antes.",
+          "note": "Imperfeito: trabajaba."
+        },
+        {
+          "text": "Trabajaban en una panadería.",
+          "note": "Singular."
+        }
+      ],
+      "followUp": {
+        "who": "Compañero",
+        "text": "¡Qué rico!"
+      },
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Mi padre trabajaba mucho.",
+          "native": "Meu pai trabalhava muito."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falando de férias antigas.",
+      "lines": [
+        {
+          "who": "Prima",
+          "text": "¿Te acuerdas de los veranos?"
+        }
+      ],
+      "answer": "Sí, íbamos siempre al río.",
+      "wrong": [
+        {
+          "text": "Sí, iremos siempre al río.",
+          "note": "Lembrança: íbamos."
+        },
+        {
+          "text": "Sí, íbamos siempre en el río.",
+          "note": "Ir a."
+        }
+      ],
+      "followUp": {
+        "who": "Prima",
+        "text": "Qué tiempos."
+      },
+      "why": {
+        "rule": "Antes, de pequeño, siempre, a menudo, todos los veranos pedem o imperfeito.",
+        "example": {
+          "target": "De pequeña lloraba mucho.",
+          "native": "Quando pequena eu chorava muito."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ya no vivimos en ese barrio.",
+      "accepted": [
+        "{Nós |}não {moramos|vivemos} mais {nesse|naquele} bairro"
+      ],
+      "traps": [
+        {
+          "match": "Já não vivemos nesse barro",
+          "note": "Barrio é “bairro”."
+        }
+      ],
+      "why": {
+        "rule": "Antes + imperfeito; ahora + presente; ya no = não mais.",
+        "example": {
+          "target": "Ya no juego.",
+          "native": "Não jogo mais."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Era una noche muy oscura.",
+      "accepted": [
+        "Era uma noite muito escura"
+      ],
+      "traps": [
+        {
+          "match": "Era uma noite muito oculta",
+          "note": "Oscura é “escura”."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito descreve: idade, aparência, tempo e cenário.",
+        "example": {
+          "target": "Hacía frío.",
+          "native": "Fazia frio."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi hermana practicaba el violín todas las noches. Los vecinos se mudaron en marzo.",
+      "question": "O que a segunda frase sugere?",
+      "answer": "Que o violino incomodava",
+      "wrong": [
+        {
+          "text": "Que a irmã mudou",
+          "note": "Foram os vizinhos."
+        },
+        {
+          "text": "Que os vizinhos gostavam",
+          "note": "Mudaram-se."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Cantábamos juntos.",
+          "native": "Cantávamos juntos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Teníamos una sola bicicleta para tres. Yo tenía el timbre.",
+      "question": "O que cabia a quem fala?",
+      "answer": "Só a campainha",
+      "wrong": [
+        {
+          "text": "A bicicleta toda",
+          "note": "Eram três."
+        },
+        {
+          "text": "Nada",
+          "note": "Tinha o timbre."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -er e -ir: -ía, -ías, -ía, -íamos, -ían.",
+        "example": {
+          "target": "Vivíamos allí.",
+          "native": "Morávamos lá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Solíamos llegar tarde. Con los años hemos mejorado: ahora ni vamos.",
+      "question": "Qual é a solução atual?",
+      "answer": "Não ir",
+      "wrong": [
+        {
+          "text": "Chegar cedo",
+          "note": "Ni vamos."
+        },
+        {
+          "text": "Chegar tarde como antes",
+          "note": "Não vão mais."
+        }
+      ],
+      "why": {
+        "rule": "Soler + infinitivo = costumar. No passado: solía.",
+        "example": {
+          "target": "¿Qué solías hacer?",
+          "native": "O que você costumava fazer?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Siempre me quedaba dormido en el sofá.",
+      "native": "Eu sempre pegava no sono no sofá.",
+      "accepted": [
+        "Siempre me quedaba dormido en el sofá."
+      ],
+      "traps": [
+        {
+          "match": "Siempre me quedé dormido en el sofá",
+          "note": "Hábito: quedaba."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Jugaba en la calle.",
+          "native": "Eu brincava na rua."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Éramos muy felices con muy poco.",
+      "native": "Éramos muito felizes com muito pouco.",
+      "accepted": [
+        "Éramos muy felices con muy poco."
+      ],
+      "traps": [
+        {
+          "match": "Eramos muy felices con muy pocos",
+          "note": "Poco, sem plural."
+        }
+      ],
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Iba a pie.",
+          "native": "Eu ia a pé."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "El río estaba cerca de la escuela.",
+      "native": "O rio ficava perto da escola.",
+      "accepted": [
+        "El río estaba cerca de la escuela."
+      ],
+      "traps": [
+        {
+          "match": "El río estaba cerca de la escuadra",
+          "note": "Escuela."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito descreve: idade, aparência, tempo e cenário.",
+        "example": {
+          "target": "Tenía ocho años.",
+          "native": "Eu tinha oito anos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mi abuela siempre me ___ chocolate.",
+      "native": "Minha avó sempre me dava chocolate.",
+      "options": [
+        "daba",
+        "dio",
+        "daban"
+      ],
+      "accepted": [
+        "daba"
+      ],
+      "traps": [
+        {
+          "match": "dio",
+          "note": "Siempre no passado: daba."
+        },
+        {
+          "match": "daban",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Mi padre trabajaba mucho.",
+          "native": "Meu pai trabalhava muito."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tú ___ muchos libros de aventuras.",
+      "native": "Você lia muitos livros de aventura.",
+      "options": [
+        "leías",
+        "leía",
+        "lees"
+      ],
+      "accepted": [
+        "leías"
+      ],
+      "traps": [
+        {
+          "match": "leía",
+          "note": "Com tú: leías."
+        },
+        {
+          "match": "lees",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -er e -ir: -ía, -ías, -ía, -íamos, -ían.",
+        "example": {
+          "target": "¿Tenías perro?",
+          "native": "Você tinha cachorro?"
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mis padres ___ muy estrictos.",
+      "native": "Meus pais eram muito rígidos.",
+      "options": [
+        "eran",
+        "era",
+        "son"
+      ],
+      "accepted": [
+        "eran"
+      ],
+      "traps": [
+        {
+          "match": "era",
+          "note": "Plural: eran."
+        },
+        {
+          "match": "son",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Veíamos dibujos.",
+          "native": "Víamos desenhos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Antes no me gustaba el café; ahora me ___.",
+      "native": "Antes eu não gostava de café; agora gosto.",
+      "options": [
+        "encanta",
+        "encantaba",
+        "encanto"
+      ],
+      "accepted": [
+        "encanta"
+      ],
+      "traps": [
+        {
+          "match": "encantaba",
+          "note": "Com ahora, presente."
+        },
+        {
+          "match": "encanto",
+          "note": "Seria “eu encanto”."
+        }
+      ],
+      "why": {
+        "rule": "Antes + imperfeito; ahora + presente; ya no = não mais.",
+        "example": {
+          "target": "Ahora como verdura.",
+          "native": "Agora como verdura."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual leva acento certo?",
+      "answer": "vivíamos",
+      "wrong": [
+        {
+          "text": "viviámos",
+          "note": "O acento vai no i."
+        },
+        {
+          "text": "vivíamos ahora",
+          "note": "Não combina com agora."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -er e -ir: -ía, -ías, -ía, -íamos, -ían.",
+        "example": {
+          "target": "Comía poco.",
+          "native": "Eu comia pouco."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para dizer a idade no passado:",
+      "answer": "tenía diez años",
+      "wrong": [
+        {
+          "text": "era diez años",
+          "note": "Idade usa tener."
+        },
+        {
+          "text": "hacía diez años",
+          "note": "Significa “há dez anos”."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito descreve: idade, aparência, tempo e cenário.",
+        "example": {
+          "target": "La casa era blanca.",
+          "native": "A casa era branca."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Los niños brincan” quer dizer que eles:",
+      "answer": "pulam",
+      "wrong": [
+        {
+          "text": "brincam",
+          "note": "Brincar de algo é jugar."
+        },
+        {
+          "text": "brigam",
+          "note": "Brigar é pelear."
+        }
+      ],
+      "why": {
+        "rule": "Niño é criança ou menino; travieso é levado; crianza é criação; jubilado é aposentado; exitoso é bem-sucedido.",
+        "example": {
+          "target": "Mi abuelo está jubilado.",
+          "native": "Meu avô está aposentado."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mi madre fue muy joven en esa foto de cada día.",
+      "native": "Minha mãe era muito jovem nessa foto.",
+      "accepted": [
+        "Mi madre era muy joven en esa foto"
+      ],
+      "traps": [
+        {
+          "match": "Mi madre estaba joven en esa foto de cada",
+          "note": "Era."
+        }
+      ],
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Era muy tímido.",
+          "native": "Eu era muito tímido."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Yo suelía desayunar tarde.",
+      "native": "Eu costumava tomar café tarde.",
+      "accepted": [
+        "{Yo |}solía desayunar tarde"
+      ],
+      "traps": [
+        {
+          "match": "Yo solaba desayunar tarde",
+          "note": "Solía."
+        }
+      ],
+      "why": {
+        "rule": "Soler + infinitivo = costumar. No passado: solía.",
+        "example": {
+          "target": "Solía leer de noche.",
+          "native": "Eu costumava ler à noite."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Hacía yo quince años y era muy tímido.",
+      "native": "Eu tinha quinze anos e era muito tímido.",
+      "accepted": [
+        "Tenía quince años y era muy tímido"
+      ],
+      "traps": [
+        {
+          "match": "Era quince años y era muy tímido",
+          "note": "Tener."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito descreve: idade, aparência, tempo e cenário.",
+        "example": {
+          "target": "Hacía frío.",
+          "native": "Fazia frio."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Falávamos por horas.",
+      "tokens": [
+        "Hablábamos",
+        "durante",
+        "horas",
+        "hablamos",
+        "en"
+      ],
+      "accepted": [
+        "Hablábamos durante horas"
+      ],
+      "traps": [
+        {
+          "match": "Hablamos durante horas",
+          "note": "Imperfeito."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -ar: -aba, -abas, -aba, -ábamos, -aban. Descreve hábitos no passado.",
+        "example": {
+          "target": "Cantábamos juntos.",
+          "native": "Cantávamos juntos."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você via muita televisão?",
+      "tokens": [
+        "Veías",
+        "mucha",
+        "televisión",
+        "veía",
+        "mucho"
+      ],
+      "accepted": [
+        "¿Veías mucha televisión?"
+      ],
+      "traps": [
+        {
+          "match": "¿Veías mucho televisión?",
+          "note": "Feminino: mucha."
+        }
+      ],
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Iba a pie.",
+          "native": "Eu ia a pé."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Antes eu morava sozinho.",
+      "tokens": [
+        "Antes",
+        "vivía",
+        "solo",
+        "viví",
+        "solos"
+      ],
+      "accepted": [
+        "Antes vivía solo"
+      ],
+      "traps": [
+        {
+          "match": "Antes vivo solo",
+          "note": "Vivía."
+        }
+      ],
+      "why": {
+        "rule": "Antes + imperfeito; ahora + presente; ya no = não mais.",
+        "example": {
+          "target": "Antes salía; ahora duermo.",
+          "native": "Antes eu saía; agora durmo."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tínhamos um jardim.",
+      "accepted": [
+        "{Nosotros |}teníamos un jardín"
+      ],
+      "traps": [
+        {
+          "match": "Tuvimos un jardín",
+          "note": "Descrição: teníamos."
+        }
+      ],
+      "why": {
+        "rule": "Imperfeito em -er e -ir: -ía, -ías, -ía, -íamos, -ían.",
+        "example": {
+          "target": "Vivíamos allí.",
+          "native": "Morávamos lá."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quando pequeno eu chorava muito.",
+      "accepted": [
+        "De pequeño lloraba mucho",
+        "Lloraba mucho de pequeño"
+      ],
+      "traps": [
+        {
+          "match": "Cuando pequeño lloraba mucho",
+          "note": "De pequeño."
+        }
+      ],
+      "why": {
+        "rule": "Antes, de pequeño, siempre, a menudo, todos los veranos pedem o imperfeito.",
+        "example": {
+          "target": "Todos los veranos íbamos.",
+          "native": "Íamos todo verão."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "As crianças brincavam no quintal.",
+      "accepted": [
+        "Los niños jugaban en el patio"
+      ],
+      "traps": [
+        {
+          "match": "Los niños brincaban en el patio",
+          "note": "Brincar é jugar."
+        }
+      ],
+      "why": {
+        "rule": "Niño é criança ou menino; travieso é levado; crianza é criação; jubilado é aposentado; exitoso é bem-sucedido.",
+        "example": {
+          "target": "Brincar es saltar.",
+          "native": "Brincar, em espanhol, é pular."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Antes todo era más barato.",
+      "native": "Antes tudo era mais barato.",
+      "why": {
+        "rule": "Antes, de pequeño, siempre, a menudo, todos los veranos pedem o imperfeito.",
+        "example": {
+          "target": "Antes fumaba.",
+          "native": "Antes eu fumava."
+        }
+      }
+    },
+    {
+      "id": "es-a2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "¿Cómo eras de pequeño?",
+      "native": "Como você era quando pequeno?",
+      "why": {
+        "rule": "Só três irregulares: ser (era), ir (iba), ver (veía).",
+        "example": {
+          "target": "Veíamos dibujos.",
+          "native": "Víamos desenhos."
+        }
+      }
+    }
+  ]
+}

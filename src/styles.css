@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+@import '@fontsource/caprasimo/latin.css';
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+
+/* Identidade: folhetos de cordel. Tinta escura, papéis de cor chapada e um barbante que liga tudo. */
+:root {
+  color-scheme: light;
+  --ground: #ffffff; --surface: #ffffff; --ink: #231a3d; --muted: #5d5575; --line: #cfc9dd;
+  --main: #231a3d; --on-main: #ffffff; --pick: #fff0c2; --pick-line: #231a3d;
+  --good: #0b6656; --good-bg: #d6f2e8; --bad: #a81f49; --bad-bg: #ffe1e8; --link: #1d4c9e; --string: #a9793f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --ground: #1b1430; --surface: #291f45; --ink: #f6f1ff; --muted: #bdb2d6; --line: #54477a;
+    --main: #ffc933; --on-main: #231a3d; --pick: #4a3a12; --pick-line: #ffc933;
+    --good: #7fe0c4; --good-bg: #123f3a; --bad: #ffa3b9; --bad-bg: #4d1a36; --link: #a9c8ff; --string: #c99a5e;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ground: #1b1430; --surface: #291f45; --ink: #f6f1ff; --muted: #bdb2d6; --line: #54477a;
+  --main: #ffc933; --on-main: #231a3d; --pick: #4a3a12; --pick-line: #ffc933;
+  --good: #7fe0c4; --good-bg: #123f3a; --bad: #ffa3b9; --bad-bg: #4d1a36; --link: #a9c8ff; --string: #c99a5e;
+}
+@theme inline {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Verdana', sans-serif;
+  --font-print: 'Caprasimo', 'Georgia', serif;
+  --color-ground: var(--ground); --color-surface: var(--surface); --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-line: var(--line); --color-main: var(--main); --color-on-main: var(--on-main); --color-pick: var(--pick);
+  --color-pick-line: var(--pick-line); --color-good: var(--good); --color-good-bg: var(--good-bg); --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg); --color-link: var(--link); --color-string: var(--string);
+  /* Papéis: iguais nos dois temas, sempre com tinta escura por cima. */
+  --color-print: #231a3d; --color-manga: #ffc933; --color-caju: #ff9a5c; --color-ceu: #9fd4f2; --color-rosa: #ffb3c7; --color-folha: #b5dd8b; --color-lilas: #cdbcf5; --color-agua: #93dfd2;
+}
+@layer base {
+  html { scroll-padding-top: 72px; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 1.5; overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; }
+  button, summary, select, label { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+  input, textarea, select { font: inherit; }
+}
+@keyframes sway { 25% { transform: rotate(-2deg) } 75% { transform: rotate(2deg) } }
+@keyframes unroll { from { transform: rotate(-200deg) scale(.7) } to { transform: none } }
+@keyframes rise { from { transform: translateY(16px); opacity: 0 } }
+.sway { transform-origin: 50% 0; animation: sway 1.3s ease-in-out 2; }
+.unroll { animation: unroll .6s cubic-bezier(.2,.9,.3,1.2); }
+.rise { animation: rise .2s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

@@ -1,0 +1,829 @@
+{
+  "id": "es-b2-p4",
+  "lang": "es",
+  "level": "b2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "es-b2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Aunque sé que no debo, he abierto tu regalo. Aunque lo niegue mañana, me ha encantado.",
+      "question": "O que a pessoa pretende fazer amanhã?",
+      "answer": "Fingir que não abriu",
+      "wrong": [
+        {
+          "text": "Devolver o presente",
+          "note": "Gostou."
+        },
+        {
+          "text": "Confessar de novo",
+          "note": "Vai negar."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "Aunque lo sabía, calló.",
+          "native": "Embora soubesse, calou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comunicado",
+      "text": "La piscina permanecerá abierta pese al frío. No obstante, se recomienda no entrar sin motivo.",
+      "question": "O que se depreende?",
+      "answer": "Está aberta, mas não convidativa",
+      "wrong": [
+        {
+          "text": "Está fechada por causa do frio",
+          "note": "Fica aberta."
+        },
+        {
+          "text": "É obrigatório nadar",
+          "note": "Recomenda cautela."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "Pese a saberlo, fue.",
+          "native": "Apesar de saber, foi."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Instrucciones",
+      "text": "En primer lugar, desenchufe el aparato. Por último, vuelva a enchufarlo. Lo de en medio puede ser cualquier cosa: casi siempre funciona igual.",
+      "question": "O que o texto sugere?",
+      "answer": "Que desligar e religar resolve quase tudo",
+      "wrong": [
+        {
+          "text": "Que o aparelho não tem conserto",
+          "note": "Funciona."
+        },
+        {
+          "text": "Que o meio é essencial",
+          "note": "Pode ser qualquer coisa."
+        }
+      ],
+      "why": {
+        "rule": "Para organizar: en primer lugar, por otra parte, además, por último, en resumen.",
+        "example": {
+          "target": "Por otra parte, es lento.",
+          "native": "Por outro lado, é lento."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Por mucho que busque, no encontrará un colchón mejor. Por poco que busque, encontrará muchos más baratos.",
+      "question": "O que o anúncio admite sem querer?",
+      "answer": "Que há opções bem mais baratas",
+      "wrong": [
+        {
+          "text": "Que o colchão é ruim",
+          "note": "Afirma que é o melhor."
+        },
+        {
+          "text": "Que não há outros colchões",
+          "note": "Há muitos."
+        }
+      ],
+      "why": {
+        "rule": "Por mucho que e por más que + subjuntivo ou indicativo: por mais que.",
+        "example": {
+          "target": "Por mucho que insistas, no.",
+          "native": "Por mais que insista, não."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Cobrança sobre uma ligação.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "Nunca me llamas."
+        }
+      ],
+      "answer": "No es que no quiera, es que me llamas tú antes.",
+      "wrong": [
+        {
+          "text": "No es que no quiero, es que me llames antes.",
+          "note": "Modos trocados."
+        },
+        {
+          "text": "No porque quiero, sino llames.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "Tengo buenos reflejos."
+      },
+      "why": {
+        "rule": "Para rebater: no es que + subjuntivo, sino que + indicativo.",
+        "example": {
+          "target": "No es que no quiera, sino que no puedo.",
+          "native": "Não é que eu não queira, é que não posso."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Discutindo o roteiro.",
+      "lines": [
+        {
+          "who": "Amigo",
+          "text": "Con coche vemos más pueblos."
+        }
+      ],
+      "answer": "No te falta razón, pero conducir cansa.",
+      "wrong": [
+        {
+          "text": "No te falta razón, pero conducir canse.",
+          "note": "Indicativo: cansa."
+        },
+        {
+          "text": "No te falta de la razón conducir.",
+          "note": "Frase mal formada."
+        }
+      ],
+      "followUp": {
+        "who": "Amigo",
+        "text": "Conduzco yo."
+      },
+      "why": {
+        "rule": "Para ceder: puede que + subjuntivo, pero…; es verdad que… ahora bien.",
+        "example": {
+          "target": "Puede que sea útil, pero cansa.",
+          "native": "Pode ser útil, mas cansa."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "No obstante lo anterior, se ruega puntualidad.",
+      "accepted": [
+        "{Apesar do exposto|Não obstante o exposto|Não obstante o anterior|Apesar do que foi dito|Ainda assim}, {pede-se|solicita-se} pontualidade"
+      ],
+      "traps": [
+        {
+          "match": "Não obstante, o anterior roga",
+          "note": "Se ruega é “pede-se”."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "No obstante, hay dudas.",
+          "native": "No entanto, há dúvidas."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si bien no soy experto, algo sé.",
+      "accepted": [
+        "{Embora|Se bem que|Ainda que} {eu |}não {seja|sou} {especialista|um especialista|perito|expert}, {eu |}{sei alguma coisa|algo sei|entendo um pouco}"
+      ],
+      "traps": [
+        {
+          "match": "Sim, bem, não sou experto",
+          "note": "Si bien é “embora”."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "A pesar de que llueve, salimos.",
+          "native": "Apesar de chover, saímos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Visto así, tienes razón. El problema es que no quiero verlo así.",
+      "question": "O que a pessoa faz?",
+      "answer": "Reconhece a lógica mas resiste",
+      "wrong": [
+        {
+          "text": "Muda totalmente de opinião",
+          "note": "Não quer ver assim."
+        },
+        {
+          "text": "Não entende o argumento",
+          "note": "Entende."
+        }
+      ],
+      "why": {
+        "rule": "Para ceder: puede que + subjuntivo, pero…; es verdad que… ahora bien.",
+        "example": {
+          "target": "Es cierto, ahora bien, falta algo.",
+          "native": "É verdade; porém, falta algo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No es que llegue tarde. Es que los demás llegan pronto, y eso crea un contraste muy desagradable.",
+      "question": "Como a pessoa apresenta o atraso?",
+      "answer": "Como culpa da pontualidade alheia",
+      "wrong": [
+        {
+          "text": "Como um erro a corrigir",
+          "note": "Não admite."
+        },
+        {
+          "text": "Como algo que não existe nunca",
+          "note": "Há contraste."
+        }
+      ],
+      "why": {
+        "rule": "Para rebater: no es que + subjuntivo, sino que + indicativo.",
+        "example": {
+          "target": "No porque sea nuevo es mejor.",
+          "native": "Não é por ser novo que é melhor."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Aunque hubiera salido a las seis, habría encontrado atasco. Lo sé porque salí a las cinco y estaba lleno de gente que pensó lo mismo.",
+      "question": "Sair mais cedo adiantaria?",
+      "answer": "Não: havia trânsito mesmo cedo",
+      "wrong": [
+        {
+          "text": "Sim, às seis estaria livre",
+          "note": "Às cinco já estava cheio."
+        },
+        {
+          "text": "Sim, saiu às quatro e chegou",
+          "note": "Saiu às cinco."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "Aunque fuera gratis, no iría.",
+          "native": "Mesmo que fosse de graça, eu não iria."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Pese a quien pese, habrá fiesta.",
+      "native": "Doa a quem doer, haverá festa.",
+      "accepted": [
+        "Pese a quien pese, habrá fiesta."
+      ],
+      "traps": [
+        {
+          "match": "Pese a quien pese, habrá siesta",
+          "note": "Fiesta."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "A pesar del ruido, dormí.",
+          "native": "Apesar do barulho, dormi."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Asimismo, les informamos de los nuevos horarios.",
+      "native": "Do mesmo modo, informamos os novos horários.",
+      "accepted": [
+        "Asimismo, les informamos de los nuevos horarios."
+      ],
+      "traps": [
+        {
+          "match": "Así mismo les informamos de los nuevos orarios",
+          "note": "Horarios."
+        }
+      ],
+      "why": {
+        "rule": "Para organizar: en primer lugar, por otra parte, además, por último, en resumen.",
+        "example": {
+          "target": "En definitiva, no.",
+          "native": "Em suma, não."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Apenas se oye lo que dices.",
+      "native": "Mal se ouve o que você diz.",
+      "accepted": [
+        "Apenas se oye lo que dices."
+      ],
+      "traps": [
+        {
+          "match": "Apenas se oye lo que dises",
+          "note": "Dices."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: aún é “ainda”, aun é “mesmo”; en cambio é “já, ao contrário”; acaso é “porventura”; discutir é debater; apenas é “mal”.",
+        "example": {
+          "target": "Discutimos el plan.",
+          "native": "Discutimos o plano."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aunque ___ salido antes, habríamos perdido el barco. (nosotros)",
+      "native": "Mesmo que tivéssemos saído antes, teríamos perdido o barco.",
+      "options": [
+        "hubiéramos",
+        "habríamos sí",
+        "hayamos"
+      ],
+      "accepted": [
+        "hubiéramos"
+      ],
+      "traps": [
+        {
+          "match": "habríamos sí",
+          "note": "Depois de aunque: hubiéramos."
+        },
+        {
+          "match": "hayamos",
+          "note": "Passado irreal: hubiéramos."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "Aunque lo sabía, calló.",
+          "native": "Embora soubesse, calou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Por más que se lo ___, no escucha. (yo, explicar)",
+      "native": "Por mais que eu explique, ele não escuta.",
+      "options": [
+        "explico",
+        "explicar",
+        "explicaré"
+      ],
+      "accepted": [
+        "explico"
+      ],
+      "traps": [
+        {
+          "match": "explicar",
+          "note": "Conjugue."
+        },
+        {
+          "match": "explicaré",
+          "note": "Sem futuro depois de por más que."
+        }
+      ],
+      "why": {
+        "rule": "Por mucho que e por más que + subjuntivo ou indicativo: por mais que.",
+        "example": {
+          "target": "Por más que lo intento, no puedo.",
+          "native": "Por mais que eu tente, não consigo."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No es que ___ poco, es que gasta mucho. (él, ganar)",
+      "native": "Não é que ganhe pouco, é que gasta muito.",
+      "options": [
+        "gane",
+        "gana",
+        "ganará"
+      ],
+      "accepted": [
+        "gane"
+      ],
+      "traps": [
+        {
+          "match": "gana",
+          "note": "No es que pede subjuntivo."
+        },
+        {
+          "match": "ganará",
+          "note": "Subjuntivo: gane."
+        }
+      ],
+      "why": {
+        "rule": "Para rebater: no es que + subjuntivo, sino que + indicativo.",
+        "example": {
+          "target": "No es que sea malo, es que es caro.",
+          "native": "Não é que seja ruim, é que é caro."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vinieron a pesar de ___ invitados a última hora. (ser)",
+      "native": "Vieram apesar de terem sido convidados de última hora.",
+      "options": [
+        "ser",
+        "sean",
+        "que"
+      ],
+      "accepted": [
+        "ser"
+      ],
+      "traps": [
+        {
+          "match": "sean",
+          "note": "Depois de de: infinitivo."
+        },
+        {
+          "match": "que",
+          "note": "Falta o verbo."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "Pese a saberlo, fue.",
+          "native": "Apesar de saber, foi."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Cueste lo que cueste” quer dizer:",
+      "answer": "custe o que custar",
+      "wrong": [
+        {
+          "text": "quanto custa?",
+          "note": "Não é pergunta."
+        },
+        {
+          "text": "custa caro",
+          "note": "É expressão de decisão."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "A pesar de que llueve, salimos.",
+          "native": "Apesar de chover, saímos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Por cierto” serve para:",
+      "answer": "introduzir outro assunto relacionado",
+      "wrong": [
+        {
+          "text": "confirmar uma certeza",
+          "note": "Seria ciertamente."
+        },
+        {
+          "text": "concluir o texto",
+          "note": "Seria en definitiva."
+        }
+      ],
+      "why": {
+        "rule": "Para organizar: en primer lugar, por otra parte, además, por último, en resumen.",
+        "example": {
+          "target": "En primer lugar, el precio.",
+          "native": "Em primeiro lugar, o preço."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“No obstante” equivale a:",
+      "answer": "sin embargo",
+      "wrong": [
+        {
+          "text": "por lo tanto",
+          "note": "É consequência."
+        },
+        {
+          "text": "es decir",
+          "note": "É explicação."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "No obstante, hay dudas.",
+          "native": "No entanto, há dúvidas."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Aunque me lo jures, no te habría creído.",
+      "native": "Mesmo que você tivesse jurado, eu não teria acreditado.",
+      "accepted": [
+        "Aunque me lo hubieras jurado, no te habría creído"
+      ],
+      "traps": [
+        {
+          "match": "Aunque me lo habrías jurado, no te habría creído",
+          "note": "Hubieras."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "Aunque fuera gratis, no iría.",
+          "native": "Mesmo que fosse de graça, eu não iria."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pase lo que pasa, estaré contigo.",
+      "native": "Aconteça o que acontecer, estarei com você.",
+      "accepted": [
+        "Pase lo que pase, estaré contigo"
+      ],
+      "traps": [
+        {
+          "match": "Pasa lo que pase, estaré contigo",
+          "note": "Pase lo que pase."
+        }
+      ],
+      "why": {
+        "rule": "Por mucho que e por más que + subjuntivo ou indicativo: por mais que.",
+        "example": {
+          "target": "Por muy caro que sea.",
+          "native": "Por mais caro que seja."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sin en cambio, hay un problema.",
+      "native": "No entanto, há um problema.",
+      "accepted": [
+        "Sin embargo, hay un problema"
+      ],
+      "traps": [
+        {
+          "match": "En sin embargo, hay un problema",
+          "note": "Sem “en”."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "A pesar del ruido, dormí.",
+          "native": "Apesar do barulho, dormi."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Mesmo que quisesse, não poderia.",
+      "tokens": [
+        "Aunque",
+        "quisiera",
+        "no",
+        "podría",
+        "querría",
+        "puedo"
+      ],
+      "accepted": [
+        "Aunque quisiera no podría"
+      ],
+      "traps": [
+        {
+          "match": "Aunque querría no podría",
+          "note": "Quisiera."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "Aunque lo sabía, calló.",
+          "native": "Embora soubesse, calou."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por mais que corramos, não chegaremos.",
+      "tokens": [
+        "Por",
+        "mucho",
+        "que",
+        "corramos",
+        "no",
+        "llegaremos",
+        "correremos",
+        "más"
+      ],
+      "accepted": [
+        "Por mucho que corramos no llegaremos"
+      ],
+      "traps": [
+        {
+          "match": "Por mucho que correremos no llegaremos",
+          "note": "Corramos."
+        }
+      ],
+      "why": {
+        "rule": "Por mucho que e por más que + subjuntivo ou indicativo: por mais que.",
+        "example": {
+          "target": "Por mucho que insistas, no.",
+          "native": "Por mais que insista, não."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Em resumo, todos ganham.",
+      "tokens": [
+        "En",
+        "resumen",
+        "todos",
+        "ganan",
+        "suma",
+        "ganas"
+      ],
+      "accepted": [
+        "En resumen todos ganan"
+      ],
+      "traps": [
+        {
+          "match": "En resumo todos ganan",
+          "note": "Resumen."
+        }
+      ],
+      "why": {
+        "rule": "Para organizar: en primer lugar, por otra parte, además, por último, en resumen.",
+        "example": {
+          "target": "Por otra parte, es lento.",
+          "native": "Por outro lado, é lento."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Embora não goste, vou.",
+      "accepted": [
+        "Aunque no me guste, {voy|iré|voy a ir}",
+        "Aunque no me gusta, {voy|iré|voy a ir}"
+      ],
+      "traps": [
+        {
+          "match": "Aunque no gusto, voy",
+          "note": "Me gusta."
+        }
+      ],
+      "why": {
+        "rule": "A pesar de que e aunque admitem um obstáculo; com indicativo se é fato, com subjuntivo se é suposto.",
+        "example": {
+          "target": "A pesar de que llueve, salimos.",
+          "native": "Apesar de chover, saímos."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não é que eu não possa, é que não quero.",
+      "accepted": [
+        "No es que no pueda, {es que|sino que} no quiero"
+      ],
+      "traps": [
+        {
+          "match": "No es que no puedo, es que no quiero",
+          "note": "Pueda."
+        }
+      ],
+      "why": {
+        "rule": "Para rebater: no es que + subjuntivo, sino que + indicativo.",
+        "example": {
+          "target": "No es que no quiera, sino que no puedo.",
+          "native": "Não é que eu não queira, é que não posso."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Até certo ponto, você tem razão.",
+      "accepted": [
+        "Hasta cierto punto, {tienes|tiene usted|tiene} razón"
+      ],
+      "traps": [
+        {
+          "match": "Hasta cierto punto, tiene la raza",
+          "note": "Razón."
+        }
+      ],
+      "why": {
+        "rule": "Para ceder: puede que + subjuntivo, pero…; es verdad que… ahora bien.",
+        "example": {
+          "target": "Por una parte sí; por otra, no.",
+          "native": "Por um lado sim; por outro, não."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sin embargo, todavía quedan dudas.",
+      "native": "No entanto, ainda restam dúvidas.",
+      "why": {
+        "rule": "A pesar de e pese a + infinitivo ou substantivo; sin embargo e no obstante ligam frases.",
+        "example": {
+          "target": "Pese a saberlo, fue.",
+          "native": "Apesar de saber, foi."
+        }
+      }
+    },
+    {
+      "id": "es-b2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sea como sea, lo vamos a intentar.",
+      "native": "Seja como for, vamos tentar.",
+      "why": {
+        "rule": "Por mucho que e por más que + subjuntivo ou indicativo: por mais que.",
+        "example": {
+          "target": "Por más que lo intento, no puedo.",
+          "native": "Por mais que eu tente, não consigo."
+        }
+      }
+    }
+  ]
+}

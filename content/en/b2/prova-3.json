@@ -1,0 +1,836 @@
+{
+  "id": "en-b2-p3",
+  "lang": "en",
+  "level": "b2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "en-b2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Boletim da cidade",
+      "text": "According to the council, 80% of residents support the new bike path. The survey, however, was carried out in a bicycle shop. A second survey, organized by the taxi drivers' association at an airport, found that 91% were against it. A third is being planned for a place with neither wheels nor wings.",
+      "question": "Qual é o problema das pesquisas?",
+      "answer": "O lugar influenciou as respostas",
+      "wrong": [
+        {
+          "text": "Poucas pessoas votaram",
+          "note": "O texto não dá o número de participantes."
+        },
+        {
+          "text": "Os números foram inventados",
+          "note": "As pesquisas existiram. O defeito é onde foram feitas."
+        }
+      ],
+      "why": {
+        "rule": "According to cita a fonte: According to the police, the road is safe. Não junte com says: a fonte já foi dada.",
+        "example": {
+          "target": "According to a new study, tea is good for you.",
+          "native": "Segundo um novo estudo, chá faz bem."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbete de um guia",
+      "text": "The bridge is believed to have been built in a single night by a farmer who had made a deal with the devil. Engineers point out that the stones were cut over a period of at least thirty years. In the village, both versions are respected, though only one of them has a festival.",
+      "question": "Que versão tem uma festa?",
+      "answer": "Provavelmente a do diabo",
+      "wrong": [
+        {
+          "text": "A dos engenheiros",
+          "note": "Only one of them has a festival: a graça é que seja a lenda."
+        },
+        {
+          "text": "As duas",
+          "note": "Only one: só uma delas."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia com a pessoa como sujeito: He is said to be rich. Se é algo do passado, to have + particípio: He is said to have lived here.",
+        "example": {
+          "target": "The ship is believed to be lost.",
+          "native": "Acredita-se que o navio esteja perdido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Diário de um tribunal",
+      "text": "The defendant denied taking the bicycle. He admitted being near the bicycle. He confirmed that he was found on the bicycle. He insisted, however, that he had only wanted to test the bell. The judge pointed out that the bell was in a different town.",
+      "question": "O que a última frase sugere?",
+      "answer": "A história do réu não convence",
+      "wrong": [
+        {
+          "text": "O sino foi roubado também",
+          "note": "O juiz mostra que a bicicleta foi levada para longe."
+        },
+        {
+          "text": "O réu é inocente",
+          "note": "A observação do juiz derruba a desculpa dele."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "The bank denied losing the data.",
+          "native": "O banco negou ter perdido os dados."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dois comentários sobre um filme",
+      "text": "A: “It lasts 180 minutes, it was shot in Morocco, and it cost 90 million dollars.” B: “It lasts three endless hours, wastes the beauty of Morocco, and cost more than several hospitals.” Both are telling the truth. Only one of them is telling you what to think.",
+      "question": "Quem mistura opinião aos dados?",
+      "answer": "B",
+      "wrong": [
+        {
+          "text": "A",
+          "note": "A só dá números e o local."
+        },
+        {
+          "text": "Os dois",
+          "note": "Only one of them is telling you what to think."
+        }
+      ],
+      "why": {
+        "rule": "Fato pode ser verificado. Opinião traz avaliação: shocking, surprisingly, sadly. Fonte vaga, como experts say, pede desconfiança.",
+        "example": {
+          "target": "Which experts? Where?",
+          "native": "Quais especialistas? Onde?"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma repórter faz uma pergunta delicada ao diretor da fábrica.",
+      "lines": [
+        {
+          "who": "Repórter",
+          "text": "Is it true that the river was polluted by your company?"
+        }
+      ],
+      "answer": "We are looking into it and will share all the evidence.",
+      "wrong": [
+        {
+          "text": "We are looking into it and will share all the evidences.",
+          "note": "Evidence não tem plural."
+        },
+        {
+          "text": "We are looking after it and will share all the evidence.",
+          "note": "Look after é “cuidar de”. Investigar é look into."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "She pointed out that the date was wrong.",
+          "native": "Ela apontou que a data estava errada."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O médico volta com os resultados dos exames do seu pai.",
+      "lines": [
+        {
+          "who": "Médico",
+          "text": "I have some good news."
+        }
+      ],
+      "answer": "Oh, that's a relief! What did the tests show?",
+      "wrong": [
+        {
+          "text": "Oh, that's a relief! What did the tests showed?",
+          "note": "Depois de did, show."
+        },
+        {
+          "text": "Oh, those are a relief! What are the news?",
+          "note": "News pede singular: what is the news?"
+        }
+      ],
+      "why": {
+        "rule": "News não se conta e pede singular: the news is good. Uma notícia é a piece of news. Information e evidence também não têm plural.",
+        "example": {
+          "target": "I need some information.",
+          "native": "Preciso de algumas informações."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "The company is allegedly close to bankruptcy.",
+      "accepted": [
+        "A empresa {estaria|supostamente está|está supostamente} {perto da|próxima da|à beira da} falência",
+        "Supostamente{,|} a empresa está {perto da|próxima da|à beira da} falência"
+      ],
+      "traps": [
+        {
+          "match": "A empresa {faliu|está falida}",
+          "note": "Allegedly close to: é só uma suspeita de que ela esteja perto disso."
+        }
+      ],
+      "why": {
+        "rule": "Allegedly, reportedly, apparently e supposedly avisam que a informação não foi confirmada.",
+        "example": {
+          "target": "Apparently, they're getting divorced.",
+          "native": "Parece que vão se divorciar."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "It turned out that the photo had been edited.",
+      "accepted": [
+        "{Descobriu-se|Descobriram|Verificou-se|No fim, descobriu-se|Acabou-se descobrindo} que a foto {tinha|havia} sido {editada|manipulada|alterada}"
+      ],
+      "traps": [
+        {
+          "match": "{Dizem|Acredita-se} que a foto {vai ser|será} editada",
+          "note": "It turned out é “descobriu-se”: um fato."
+        }
+      ],
+      "why": {
+        "rule": "It is said that, it is believed that e it is reported that passam a informação adiante sem dizer quem afirma.",
+        "example": {
+          "target": "It is said that the house is haunted.",
+          "native": "Dizem que a casa é assombrada."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "The recipe is thought to be over three hundred years old. My grandmother insists that she invented it. My grandmother is ninety-four, so somebody is exaggerating.",
+      "question": "Por que alguém está exagerando?",
+      "answer": "As idades não batem",
+      "wrong": [
+        {
+          "text": "A receita é ruim",
+          "note": "Ninguém avalia o sabor."
+        },
+        {
+          "text": "A avó não sabe cozinhar",
+          "note": "O problema é a data: 94 anos contra 300."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia com a pessoa como sujeito: He is said to be rich. Se é algo do passado, to have + particípio: He is said to have lived here.",
+        "example": {
+          "target": "She is known to be honest.",
+          "native": "Sabe-se que ela é honesta."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "“Man survives fall from tenth floor.” I read the whole story. It was a dollhouse.",
+      "question": "Por que a manchete enganava?",
+      "answer": "Não contava que era uma casa de bonecas",
+      "wrong": [
+        {
+          "text": "O homem não sobreviveu",
+          "note": "Ele sobreviveu. O tamanho da queda é que era ridículo."
+        },
+        {
+          "text": "Foi do nono andar",
+          "note": "O andar não foi corrigido: era uma casa de bonecas."
+        }
+      ],
+      "why": {
+        "rule": "Manchetes cortam artigos e o verbo be, usam o presente para o passado e to + verbo para o futuro: Mayor to resign.",
+        "example": {
+          "target": "Schools to close early",
+          "native": "Escolas vão fechar mais cedo"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I have good news and bad news. The good news is that we found the source of the smell. The bad news is that it's Grandpa's special cheese, and he wants to share it.",
+      "question": "Qual é a má notícia?",
+      "answer": "O avô quer dividir o queijo",
+      "wrong": [
+        {
+          "text": "Não acharam a origem do cheiro",
+          "note": "We found the source of the smell: essa é a boa."
+        },
+        {
+          "text": "O queijo acabou",
+          "note": "Ainda há queijo, e esse é o problema."
+        }
+      ],
+      "why": {
+        "rule": "News não se conta e pede singular: the news is good. Uma notícia é a piece of news. Information e evidence também não têm plural.",
+        "example": {
+          "target": "That's great news!",
+          "native": "Que ótima notícia!"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "The witness refused to give her name.",
+      "native": "A testemunha se recusou a dizer o nome.",
+      "accepted": [
+        "The witness refused to give her name."
+      ],
+      "traps": [
+        {
+          "match": "The witness refused to gave her name",
+          "note": "Depois de to, give."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "He claims to have seen a UFO.",
+          "native": "Ele alega ter visto um óvni."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "It was announced that the factory would close.",
+      "native": "Foi anunciado que a fábrica fecharia.",
+      "accepted": [
+        "It was announced that the factory would close."
+      ],
+      "traps": [
+        {
+          "match": "It was announced that the factory wood close",
+          "note": "Wood é “madeira”. Aqui é would."
+        }
+      ],
+      "why": {
+        "rule": "It is said that, it is believed that e it is reported that passam a informação adiante sem dizer quem afirma.",
+        "example": {
+          "target": "It is believed that he left the country.",
+          "native": "Acredita-se que ele deixou o país."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "There's no proof that it actually works.",
+      "native": "Não há prova de que isso funcione de verdade.",
+      "accepted": [
+        "There's no proof that it actually works."
+      ],
+      "traps": [
+        {
+          "match": "There's no prove that it actually works",
+          "note": "Prove é o verbo. O substantivo é proof."
+        }
+      ],
+      "why": {
+        "rule": "Fato pode ser verificado. Opinião traz avaliação: shocking, surprisingly, sadly. Fonte vaga, como experts say, pede desconfiança.",
+        "example": {
+          "target": "The film lasts three hours.",
+          "native": "O filme dura três horas."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "The dog is ___ to have walked two hundred miles to find its owner.",
+      "native": "Dizem que o cachorro andou trezentos quilômetros para achar o dono.",
+      "options": [
+        "said",
+        "told",
+        "saying"
+      ],
+      "accepted": [
+        "said"
+      ],
+      "traps": [
+        {
+          "match": "told",
+          "note": "Told precisa de uma pessoa que ouve. Nessa estrutura, said."
+        },
+        {
+          "match": "saying",
+          "note": "A estrutura é passiva: is said to."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia com a pessoa como sujeito: He is said to be rich. Se é algo do passado, to have + particípio: He is said to have lived here.",
+        "example": {
+          "target": "They are thought to have escaped.",
+          "native": "Acredita-se que tenham fugido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "We didn't have ___ evidence to accuse him.",
+      "native": "Não tínhamos provas suficientes para acusá-lo.",
+      "options": [
+        "enough",
+        "many",
+        "an"
+      ],
+      "accepted": [
+        "enough"
+      ],
+      "traps": [
+        {
+          "match": "many",
+          "note": "Evidence não se conta e não vai com many."
+        },
+        {
+          "match": "an",
+          "note": "Evidence não se conta e não leva an."
+        }
+      ],
+      "why": {
+        "rule": "News não se conta e pede singular: the news is good. Uma notícia é a piece of news. Information e evidence também não têm plural.",
+        "example": {
+          "target": "There isn't enough evidence.",
+          "native": "Não há provas suficientes."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Manchete sobre a semana que vem: “Trains ___ stop for 24 hours”",
+      "native": "Trens vão parar por 24 horas.",
+      "options": [
+        "to",
+        "did",
+        "are"
+      ],
+      "accepted": [
+        "to"
+      ],
+      "traps": [
+        {
+          "match": "did",
+          "note": "Did fala do passado. Em manchete, o futuro é to + verbo."
+        },
+        {
+          "match": "are",
+          "note": "Are stop não existe. Em manchete, o futuro é to + verbo."
+        }
+      ],
+      "why": {
+        "rule": "Manchetes cortam artigos e o verbo be, usam o presente para o passado e to + verbo para o futuro: Mayor to resign.",
+        "example": {
+          "target": "Man bites dog",
+          "native": "Homem morde cachorro"
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___, the king never slept in this bed. The sign is just for tourists.",
+      "native": "Ao que parece, o rei nunca dormiu nesta cama. A placa é só para turistas.",
+      "options": [
+        "Apparently",
+        "Apparent",
+        "Appear"
+      ],
+      "accepted": [
+        "Apparently"
+      ],
+      "traps": [
+        {
+          "match": "Apparent",
+          "note": "Apparent é adjetivo. No começo da frase, apparently."
+        },
+        {
+          "match": "Appear",
+          "note": "Appear é verbo. No começo da frase, apparently."
+        }
+      ],
+      "why": {
+        "rule": "Allegedly, reportedly, apparently e supposedly avisam que a informação não foi confirmada.",
+        "example": {
+          "target": "The actor is reportedly ill.",
+          "native": "O ator estaria doente."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “Espera-se que a inflação caia”, no estilo de jornal?",
+      "answer": "Inflation is expected to fall.",
+      "wrong": [
+        {
+          "text": "Inflation is expecting to fall.",
+          "note": "A inflação não espera nada. Passiva: is expected."
+        },
+        {
+          "text": "Inflation is expected that it falls.",
+          "note": "Com a coisa como sujeito, is expected to + verbo."
+        }
+      ],
+      "why": {
+        "rule": "It is said that, it is believed that e it is reported that passam a informação adiante sem dizer quem afirma.",
+        "example": {
+          "target": "It was reported that nobody was hurt.",
+          "native": "Foi noticiado que ninguém se feriu."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“She pointed out that the bill was wrong.” Quem escreve acha que a conta estava errada?",
+      "answer": "Sim",
+      "wrong": [
+        {
+          "text": "Não",
+          "note": "Point out trata a informação como verdadeira. Para duvidar, usaria claimed."
+        },
+        {
+          "text": "Quem escreve desconfia dela",
+          "note": "Para desconfiar, claimed seria o verbo."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "The bank denied losing the data.",
+          "native": "O banco negou ter perdido os dados."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual uso de according to está certo?",
+      "answer": "According to the guide, the park closes at six.",
+      "wrong": [
+        {
+          "text": "According to the guide says the park closes at six.",
+          "note": "According to já cita a fonte. Says sobra."
+        },
+        {
+          "text": "According to the guide that the park closes at six.",
+          "note": "That sobra."
+        }
+      ],
+      "why": {
+        "rule": "According to cita a fonte: According to the police, the road is safe. Não junte com says: a fonte já foi dada.",
+        "example": {
+          "target": "According to my sister, he's shy.",
+          "native": "Segundo minha irmã, ele é tímido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "He is said to has two million fans.",
+      "native": "Dizem que ele tem dois milhões de fãs.",
+      "accepted": [
+        "He is said to have two million fans",
+        "It is said that he has two million fans"
+      ],
+      "traps": [
+        {
+          "match": "He said to have two million fans",
+          "note": "Sem is, ele é que teria dito isso."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia com a pessoa como sujeito: He is said to be rich. Se é algo do passado, to have + particípio: He is said to have lived here.",
+        "example": {
+          "target": "The ship is believed to be lost.",
+          "native": "Acredita-se que o navio esteja perdido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The woman reported stole a crown.",
+      "native": "A mulher teria roubado uma coroa.",
+      "accepted": [
+        "The woman {reportedly|allegedly} stole a crown",
+        "{Reportedly|Allegedly}{,|} the woman stole a crown"
+      ],
+      "traps": [
+        {
+          "match": "The woman reportedly stolen a crown",
+          "note": "O passado de steal é stole."
+        }
+      ],
+      "why": {
+        "rule": "Allegedly, reportedly, apparently e supposedly avisam que a informação não foi confirmada.",
+        "example": {
+          "target": "He allegedly stole the painting.",
+          "native": "Ele teria roubado o quadro."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "The police confirmed to find the car.",
+      "native": "A polícia confirmou que achou o carro.",
+      "accepted": [
+        "The police confirmed {that |}they {had found|found|have found} the car",
+        "The police confirmed finding the car"
+      ],
+      "traps": [
+        {
+          "match": "The police confirmed that they had find the car",
+          "note": "Depois de had, o particípio: found."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "She pointed out that the date was wrong.",
+          "native": "Ela apontou que a data estava errada."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Segundo os médicos, ela vai se recuperar.",
+      "tokens": [
+        "According",
+        "to",
+        "doctors",
+        "she",
+        "will",
+        "recover",
+        "say",
+        "second",
+        "be"
+      ],
+      "accepted": [
+        "According to doctors, she will recover."
+      ],
+      "traps": [
+        {
+          "match": "According doctors, she will recover",
+          "note": "É according to."
+        }
+      ],
+      "why": {
+        "rule": "According to cita a fonte: According to the police, the road is safe. Não junte com says: a fonte já foi dada.",
+        "example": {
+          "target": "According to the map, we're in a lake.",
+          "native": "Segundo o mapa, estamos num lago."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Acredita-se que o ladrão conhecia a casa.",
+      "tokens": [
+        "The",
+        "thief",
+        "is",
+        "believed",
+        "to",
+        "have",
+        "known",
+        "the",
+        "house",
+        "that",
+        "knew",
+        "has"
+      ],
+      "accepted": [
+        "The thief is believed to have known the house."
+      ],
+      "traps": [
+        {
+          "match": "The thief is believed to has known the house",
+          "note": "Depois de to, have."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia com a pessoa como sujeito: He is said to be rich. Se é algo do passado, to have + particípio: He is said to have lived here.",
+        "example": {
+          "target": "She is known to be honest.",
+          "native": "Sabe-se que ela é honesta."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você tem alguma informação sobre o voo?",
+      "tokens": [
+        "Do",
+        "you",
+        "have",
+        "any",
+        "information",
+        "about",
+        "the",
+        "flight",
+        "informations",
+        "an",
+        "some"
+      ],
+      "accepted": [
+        "Do you have any information about the flight?"
+      ],
+      "traps": [
+        {
+          "match": "Do you have an information about the flight",
+          "note": "Information não se conta: any information."
+        }
+      ],
+      "why": {
+        "rule": "News não se conta e pede singular: the news is good. Uma notícia é a piece of news. Information e evidence também não têm plural.",
+        "example": {
+          "target": "I need some information.",
+          "native": "Preciso de algumas informações."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Segundo meu médico, eu preciso descansar.",
+      "accepted": [
+        "According to my doctor{,|} I {need to|have to|must|should} {rest|get some rest}"
+      ],
+      "traps": [
+        {
+          "match": "According my doctor, I need to rest",
+          "note": "É according to."
+        }
+      ],
+      "why": {
+        "rule": "According to cita a fonte: According to the police, the road is safe. Não junte com says: a fonte já foi dada.",
+        "example": {
+          "target": "According to a new study, tea is good for you.",
+          "native": "Segundo um novo estudo, chá faz bem."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela admitiu ter cometido um erro.",
+      "accepted": [
+        "She admitted {making|having made|to making|that she made|that she had made} a mistake"
+      ],
+      "traps": [
+        {
+          "match": "She admitted to make a mistake",
+          "note": "Admit pede -ing: admitted making."
+        }
+      ],
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "He claims to have seen a UFO.",
+          "native": "Ele alega ter visto um óvni."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Foi noticiado que o aeroporto está fechado.",
+      "accepted": [
+        "It {was|has been} reported that the airport {is|was} closed"
+      ],
+      "traps": [
+        {
+          "match": "It reported that the airport is closed",
+          "note": "A estrutura é passiva: it was reported."
+        }
+      ],
+      "why": {
+        "rule": "It is said that, it is believed that e it is reported that passam a informação adiante sem dizer quem afirma.",
+        "example": {
+          "target": "It is said that the house is haunted.",
+          "native": "Dizem que a casa é assombrada."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "According to the witness, there were two cars.",
+      "native": "Segundo a testemunha, havia dois carros.",
+      "why": {
+        "rule": "According to cita a fonte: According to the police, the road is safe. Não junte com says: a fonte já foi dada.",
+        "example": {
+          "target": "According to my sister, he's shy.",
+          "native": "Segundo minha irmã, ele é tímido."
+        }
+      }
+    },
+    {
+      "id": "en-b2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "He admitted that he had made a mistake.",
+      "native": "Ele admitiu que tinha cometido um erro.",
+      "why": {
+        "rule": "Verbos que mostram a atitude de quem fala: claim (alegar), admit, deny, insist, confirm, warn, point out.",
+        "example": {
+          "target": "The bank denied losing the data.",
+          "native": "O banco negou ter perdido os dados."
+        }
+      }
+    }
+  ]
+}

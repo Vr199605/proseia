@@ -1,0 +1,834 @@
+{
+  "id": "es-b1-p8",
+  "lang": "es",
+  "level": "b1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "es-b1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Se regalan muebles. Se recogen hoy. Si no se recogen hoy, se recoge mi pareja y me deja.",
+      "question": "Por que há pressa?",
+      "answer": "Há tensão em casa por causa dos móveis",
+      "wrong": [
+        {
+          "text": "Os móveis são caros",
+          "note": "São doados."
+        },
+        {
+          "text": "A loja fecha",
+          "note": "Não há loja."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se venden coches.",
+          "native": "Vendem-se carros."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comunicado",
+      "text": "El concierto ha sido cancelado. El cantante ha sido visto cantando en otro.",
+      "question": "O que se suspeita?",
+      "answer": "O cantor preferiu outro show",
+      "wrong": [
+        {
+          "text": "O cantor está doente",
+          "note": "Foi visto cantando."
+        },
+        {
+          "text": "O show mudou de hora",
+          "note": "Foi cancelado."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "Las obras fueron aprobadas.",
+          "native": "As obras foram aprovadas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Es un hombre que madruga, que corre diez kilómetros y que te lo cuenta. Esto último es lo que nadie soporta.",
+      "question": "O que incomoda as pessoas?",
+      "answer": "Que ele fique contando",
+      "wrong": [
+        {
+          "text": "Que ele acorde cedo",
+          "note": "Esto último."
+        },
+        {
+          "text": "Que ele corra",
+          "note": "Esto último."
+        }
+      ],
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "El hombre que llamó.",
+          "native": "O homem que ligou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anuncio",
+      "text": "Se busca niñera que tenga paciencia, que sepa primeros auxilios y que no pregunte por qué hay un pato en la bañera.",
+      "question": "Que exigência revela algo incomum na casa?",
+      "answer": "Não perguntar sobre o pato",
+      "wrong": [
+        {
+          "text": "Ter paciência",
+          "note": "É comum."
+        },
+        {
+          "text": "Saber primeiros socorros",
+          "note": "É comum."
+        }
+      ],
+      "why": {
+        "rule": "Se não se sabe se existe: busco alguien que sepa. Se existe: tengo un amigo que sabe.",
+        "example": {
+          "target": "Busco un piso que tenga luz.",
+          "native": "Procuro um apartamento que tenha luz."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém procura um serviço.",
+      "lines": [
+        {
+          "who": "Vecino",
+          "text": "¿Dónde se hacen copias de llaves?"
+        }
+      ],
+      "answer": "Se hacen en la ferretería de la esquina.",
+      "wrong": [
+        {
+          "text": "Se hace en la ferretería las copias.",
+          "note": "Plural: se hacen."
+        },
+        {
+          "text": "Hacen se en la esquina.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Vecino",
+        "text": "Gracias."
+      },
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se buscan voluntarios.",
+          "native": "Procuram-se voluntários."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na biblioteca.",
+      "lines": [
+        {
+          "who": "Lectora",
+          "text": "¿Tienen algo que sea divertido?"
+        }
+      ],
+      "answer": "Tengo uno que le va a gustar.",
+      "wrong": [
+        {
+          "text": "Tengo uno que le vaya a gustar.",
+          "note": "Existe: indicativo."
+        },
+        {
+          "text": "Tengo uno quien le gusta leer él.",
+          "note": "Quien é para pessoas."
+        }
+      ],
+      "followUp": {
+        "who": "Lectora",
+        "text": "Me lo llevo."
+      },
+      "why": {
+        "rule": "Se não se sabe se existe: busco alguien que sepa. Se existe: tengo un amigo que sabe.",
+        "example": {
+          "target": "Tengo un piso que tiene luz.",
+          "native": "Tenho um apartamento que tem luz."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Haz lo que te dé la gana.",
+      "accepted": [
+        "Faça o que {você |}{quiser|bem entender|lhe der na telha|tiver vontade}"
+      ],
+      "traps": [
+        {
+          "match": "Faz o que te der o ganho",
+          "note": "Dar la gana é “querer”."
+        }
+      ],
+      "why": {
+        "rule": "Lo que é “o que”; lo + adjetivo é “o ... (da coisa)”.",
+        "example": {
+          "target": "Lo que importa es la salud.",
+          "native": "O que importa é a saúde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Los sospechosos han sido puestos en libertad.",
+      "accepted": [
+        "Os suspeitos {foram|foram colocados|foram postos} {soltos|em liberdade|libertados}"
+      ],
+      "traps": [
+        {
+          "match": "Os suspeitos postaram a liberdade",
+          "note": "Poner en libertad é “soltar”."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "Fue escrito por ella.",
+          "native": "Foi escrito por ela."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "En esta casa no se grita. Se avisa con calma, cinco veces, y luego se grita.",
+      "question": "Grita-se nessa casa?",
+      "answer": "Sim, depois de avisar várias vezes",
+      "wrong": [
+        {
+          "text": "Nunca",
+          "note": "Luego se grita."
+        },
+        {
+          "text": "Só na primeira vez",
+          "note": "Primeiro se avisa."
+        }
+      ],
+      "why": {
+        "rule": "Se impessoal, com pessoas ou sem objeto, fica no singular.",
+        "example": {
+          "target": "Aquí se vive bien.",
+          "native": "Aqui se vive bem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi coche ha sido elegido el más visto del barrio. Lleva tres meses sin moverse.",
+      "question": "Por que é o mais visto?",
+      "answer": "Está parado há meses no mesmo lugar",
+      "wrong": [
+        {
+          "text": "É o mais bonito",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ganhou um concurso de beleza",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "El museo fue inaugurado ayer.",
+          "native": "O museu foi inaugurado ontem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "No hay secretario que entienda mi letra. Hubo uno que la entendía, pero era farmacéutico y volvió a su oficio.",
+      "question": "Atualmente alguém entende a letra?",
+      "answer": "Nenhum secretário",
+      "wrong": [
+        {
+          "text": "Sim, o farmacêutico que trabalha lá",
+          "note": "Voltou ao ofício."
+        },
+        {
+          "text": "Todos entendem",
+          "note": "No hay."
+        }
+      ],
+      "why": {
+        "rule": "Se não se sabe se existe: busco alguien que sepa. Se existe: tengo un amigo que sabe.",
+        "example": {
+          "target": "No hay nadie que lo entienda.",
+          "native": "Não há ninguém que entenda."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se alquilan habitaciones a estudiantes.",
+      "native": "Alugam-se quartos para estudantes.",
+      "accepted": [
+        "Se alquilan habitaciones a estudiantes."
+      ],
+      "traps": [
+        {
+          "match": "Se alquilan habitaciones a estudiante",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se vende piso.",
+          "native": "Vende-se apartamento."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cuéntame lo que ha pasado.",
+      "native": "Conte-me o que aconteceu.",
+      "accepted": [
+        "Cuéntame lo que ha pasado."
+      ],
+      "traps": [
+        {
+          "match": "Cuéntame lo que ha pesado",
+          "note": "Pasado."
+        }
+      ],
+      "why": {
+        "rule": "Lo que é “o que”; lo + adjetivo é “o ... (da coisa)”.",
+        "example": {
+          "target": "Lo bueno es el precio.",
+          "native": "O bom é o preço."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La ciudad donde crecí ha cambiado mucho.",
+      "native": "A cidade onde cresci mudou muito.",
+      "accepted": [
+        "La ciudad donde crecí ha cambiado mucho."
+      ],
+      "traps": [
+        {
+          "match": "La ciudad donde crecí a cambiado mucho",
+          "note": "Ha, com h."
+        }
+      ],
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "La ciudad donde nací.",
+          "native": "A cidade onde nasci."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Desde aquí se ___ las montañas.",
+      "native": "Daqui veem-se as montanhas.",
+      "options": [
+        "ven",
+        "ve",
+        "ver"
+      ],
+      "accepted": [
+        "ven"
+      ],
+      "traps": [
+        {
+          "match": "ve",
+          "note": "Plural: ven."
+        },
+        {
+          "match": "ver",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se venden coches.",
+          "native": "Vendem-se carros."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Las dos propuestas fueron ___.",
+      "native": "As duas propostas foram rejeitadas.",
+      "options": [
+        "rechazadas",
+        "rechazados",
+        "rechazada"
+      ],
+      "accepted": [
+        "rechazadas"
+      ],
+      "traps": [
+        {
+          "match": "rechazados",
+          "note": "Feminino plural."
+        },
+        {
+          "match": "rechazada",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "Las obras fueron aprobadas.",
+          "native": "As obras foram aprovadas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "¿Hay alguien aquí que ___ conducir? (saber)",
+      "native": "Há alguém aqui que saiba dirigir?",
+      "options": [
+        "sepa",
+        "sabe de",
+        "saber"
+      ],
+      "accepted": [
+        "sepa"
+      ],
+      "traps": [
+        {
+          "match": "sabe de",
+          "note": "Pergunta sobre alguém desconhecido: sepa."
+        },
+        {
+          "match": "saber",
+          "note": "Conjugue."
+        }
+      ],
+      "why": {
+        "rule": "Se não se sabe se existe: busco alguien que sepa. Se existe: tengo un amigo que sabe.",
+        "example": {
+          "target": "Busco un piso que tenga luz.",
+          "native": "Procuro um apartamento que tenha luz."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Eso es justo ___ quería decir.",
+      "native": "É justamente o que eu queria dizer.",
+      "options": [
+        "lo que",
+        "que",
+        "el cual"
+      ],
+      "accepted": [
+        "lo que"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "“O que” é lo que."
+        },
+        {
+          "match": "el cual",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Lo que é “o que”; lo + adjetivo é “o ... (da coisa)”.",
+        "example": {
+          "target": "No entiendo lo que dices.",
+          "native": "Não entendo o que você diz."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“La casa cuya puerta es roja” quer dizer:",
+      "answer": "a casa cuja porta é vermelha",
+      "wrong": [
+        {
+          "text": "a casa da porta que era dela",
+          "note": "Cuyo indica posse."
+        },
+        {
+          "text": "qual casa tem porta vermelha",
+          "note": "Não é pergunta."
+        }
+      ],
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "La amiga con quien viajo.",
+          "native": "A amiga com quem viajo."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Asistir a una boda” é:",
+      "answer": "ir a um casamento",
+      "wrong": [
+        {
+          "text": "ajudar no casamento",
+          "note": "Asistir é comparecer."
+        },
+        {
+          "text": "assistir pela televisão",
+          "note": "É ver."
+        }
+      ],
+      "why": {
+        "rule": "Cuidado: suceso é acontecimento; éxito é sucesso; asistir é comparecer; actualmente é “hoje em dia”; aviso é alerta.",
+        "example": {
+          "target": "Un suceso extraño.",
+          "native": "Um acontecimento estranho."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“¿Cómo se va al centro?” quer dizer:",
+      "answer": "como se vai ao centro?",
+      "wrong": [
+        {
+          "text": "como ele vai embora do centro?",
+          "note": "Se é impessoal."
+        },
+        {
+          "text": "quando vai ao centro?",
+          "note": "Cómo é “como”."
+        }
+      ],
+      "why": {
+        "rule": "Se impessoal, com pessoas ou sem objeto, fica no singular.",
+        "example": {
+          "target": "Se busca a los dueños.",
+          "native": "Procuram-se os donos."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La carretera fue cerrado por la nieve.",
+      "native": "A estrada foi fechada por causa da neve.",
+      "accepted": [
+        "La carretera fue cerrada por la nieve"
+      ],
+      "traps": [
+        {
+          "match": "La carretera fueron cerradas por la nieve",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "Fue escrito por ella.",
+          "native": "Foi escrito por ela."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Esa es la chica que su padre es actor.",
+      "native": "Essa é a garota cujo pai é ator.",
+      "accepted": [
+        "Esa es la chica cuyo padre es actor"
+      ],
+      "traps": [
+        {
+          "match": "Esa es la chica cuya padre es actor",
+          "note": "Cuyo concorda com padre."
+        }
+      ],
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "El hombre que llamó.",
+          "native": "O homem que ligou."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "En verano se necesita socorristas.",
+      "native": "No verão precisa-se de salva-vidas.",
+      "accepted": [
+        "En verano se necesitan socorristas"
+      ],
+      "traps": [
+        {
+          "match": "En verano necesitan se socorristas",
+          "note": "Se antes."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se buscan voluntarios.",
+          "native": "Procuram-se voluntários."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "O ladrão foi preso pela polícia.",
+      "tokens": [
+        "El",
+        "ladrón",
+        "fue",
+        "detenido",
+        "por",
+        "la",
+        "policía",
+        "detenida",
+        "para"
+      ],
+      "accepted": [
+        "El ladrón fue detenido por la policía"
+      ],
+      "traps": [
+        {
+          "match": "El ladrón fue detenido para la policía",
+          "note": "Agente: por."
+        }
+      ],
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "El museo fue inaugurado ayer.",
+          "native": "O museu foi inaugurado ontem."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Este é o amigo de quem falei.",
+      "tokens": [
+        "Este",
+        "es",
+        "el",
+        "amigo",
+        "de",
+        "quien",
+        "hablé",
+        "que",
+        "cuyo"
+      ],
+      "accepted": [
+        "Este es el amigo de quien hablé"
+      ],
+      "traps": [
+        {
+          "match": "Este es el amigo quien hablé de",
+          "note": "De antes de quien."
+        }
+      ],
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "La ciudad donde nací.",
+          "native": "A cidade onde nasci."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Acredita-se que é falso.",
+      "tokens": [
+        "Se",
+        "cree",
+        "que",
+        "es",
+        "falso",
+        "creen",
+        "sea"
+      ],
+      "accepted": [
+        "Se cree que es falso"
+      ],
+      "traps": [
+        {
+          "match": "Se creen que es falso",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Se impessoal, com pessoas ou sem objeto, fica no singular.",
+        "example": {
+          "target": "Se dice que es caro.",
+          "native": "Dizem que é caro."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Aluga-se apartamento.",
+      "accepted": [
+        "Se alquila {piso|apartamento|un piso|un apartamento}"
+      ],
+      "traps": [
+        {
+          "match": "Se alquilan piso",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Se + verbo descreve sem dizer quem faz; o verbo concorda com a coisa.",
+        "example": {
+          "target": "Se vende piso.",
+          "native": "Vende-se apartamento."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Preciso de alguém que me ajude.",
+      "accepted": [
+        "Necesito a alguien que me ayude",
+        "Necesito alguien que me ayude"
+      ],
+      "traps": [
+        {
+          "match": "Necesito a alguien que me ayuda",
+          "note": "Ayude."
+        }
+      ],
+      "why": {
+        "rule": "Se não se sabe se existe: busco alguien que sepa. Se existe: tengo un amigo que sabe.",
+        "example": {
+          "target": "Tengo un piso que tiene luz.",
+          "native": "Tenho um apartamento que tem luz."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O bom é que é barato.",
+      "accepted": [
+        "Lo bueno es que es barato"
+      ],
+      "traps": [
+        {
+          "match": "El bueno es que es barato",
+          "note": "Lo bueno."
+        }
+      ],
+      "why": {
+        "rule": "Lo que é “o que”; lo + adjetivo é “o ... (da coisa)”.",
+        "example": {
+          "target": "Lo que importa es la salud.",
+          "native": "O que importa é a saúde."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "El nuevo centro será inaugurado en mayo.",
+      "native": "O novo centro será inaugurado em maio.",
+      "why": {
+        "rule": "Na notícia: ser + particípio, que concorda, e por para o agente.",
+        "example": {
+          "target": "Las obras fueron aprobadas.",
+          "native": "As obras foram aprovadas."
+        }
+      }
+    },
+    {
+      "id": "es-b1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ese es el lugar del que te hablé.",
+      "native": "Esse é o lugar de que falei para você.",
+      "why": {
+        "rule": "Que serve para pessoas e coisas; donde para lugares; quien depois de preposição, para pessoas.",
+        "example": {
+          "target": "La amiga con quien viajo.",
+          "native": "A amiga com quem viajo."
+        }
+      }
+    }
+  ]
+}
