@@ -11,6 +11,7 @@ import { countWords } from '../engine/grade'
 import { ExerciseView, instructionKey, needsAudio, needsMic } from '../exercises'
 import { go } from '../router'
 import { canRecognize, canSpeak, hush } from '../speech'
+import { CHEERS } from '../i18n/cheers'
 import { useStore } from '../store'
 import { ResultScreen } from './Result'
 
@@ -58,8 +59,6 @@ function StringProgress({ position, total }: { position: number; total: number }
   )
 }
 
-const CHEERS = ['right', 'right2', 'right3'] as const
-
 export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 'trilha' }: { ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
   const { t, native } = useStore()
   const [answer, setAnswer] = useState<Answer | null>(null)
@@ -97,7 +96,7 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
       </main>
       <footer className={`sticky bottom-0 ${grade ? 'max-h-[72dvh] overflow-y-auto' : ''}`}>
         {grade
-          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={t(CHEERS[position % 3]!)}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></Feedback>
+          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[lang][position % 3]!}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></Feedback>
           : ex.type !== 'match' && <div className="grid gap-1 border-t border-line bg-ground px-5 py-3">
               <Button key="check" type="submit" className="w-full" disabled={!answer || short}>{t(ex.type === 'write' ? 'checkText' : 'check')}</Button>
               {skippable && <Button look="plain" onClick={() => onStep('skipped', 0)}>{t(needsMic(ex) ? 'cantSpeak' : 'cantHear')}</Button>}
@@ -119,7 +118,7 @@ function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; 
     <section className={`rise grid gap-3 px-5 pt-4 pb-4 ${good ? 'bg-good-bg' : 'bg-bad-bg'}`}>
       <div className="flex items-center gap-3" role="status">
         <Tito mood={good ? 'open' : 'ball'} className={`${good ? 'unroll w-20 text-good [--cut:var(--good-bg)]' : 'w-11 text-bad [--cut:var(--bad-bg)]'}`} />
-        <p className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? t(grade.notice) : good ? cheer : t('wrong')}</p>
+        <p lang={good && !grade.notice && ex.type !== 'write' ? lang : undefined} className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? t(grade.notice) : good ? cheer : t('wrong')}</p>
       </div>
       {ex.type !== 'match' && ex.type !== 'write' && (!good || grade.notice || typed) && (
         <div>
