@@ -7,6 +7,7 @@ import { shuffle } from '../engine/shuffle'
 import { similarity } from '../engine/text'
 import type { Key } from '../i18n/strings'
 import { hush, record, say, type MicProblem, type Recording } from '../speech'
+import { REACT } from '../i18n/cheers'
 import { useStore } from '../store'
 import { asText, Bubble, Options, textOf, TypeBox, useYou, type ExProps } from './parts'
 
@@ -73,7 +74,6 @@ function Gap({ ex, lang, seed, locked, value, onChange }: P<'gap'>) {
 }
 
 function Match({ ex, lang, seed, locked, onSubmit }: P<'match'>) {
-  const { t } = useStore()
   const left = useMemo(() => shuffle(ex.pairs.map((p) => p.a), seed), [ex, seed])
   const right = useMemo(() => shuffle(ex.pairs.map((p) => p.b), seed + 'b'), [ex, seed])
   const [picked, setPicked] = useState<{ side: 'a' | 'b'; text: string } | null>(null)
@@ -103,7 +103,7 @@ function Match({ ex, lang, seed, locked, onSubmit }: P<'match'>) {
       })}
     </div>
   )
-  return <><div className="grid grid-cols-2 gap-2.5">{col('a', left)}{col('b', right)}</div><p role="status" className="min-h-6 text-bad">{bad && t('pairWrong')}</p></>
+  return <><div className="grid grid-cols-2 gap-2.5">{col('a', left)}{col('b', right)}</div><p role="status" className="min-h-6 text-bad" lang={lang}>{bad && REACT[lang].pairWrong}</p></>
 }
 
 function Audio({ text, lang, onAudioFail }: { text: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {

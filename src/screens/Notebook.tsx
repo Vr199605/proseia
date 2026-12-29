@@ -9,6 +9,7 @@ import { needsAudio, needsMic } from '../exercises'
 import { summary } from '../exercises/summary'
 import { go } from '../router'
 import { canRecognize, canSpeak } from '../speech'
+import { REACT } from '../i18n/cheers'
 import { useStore } from '../store'
 import { Step } from './Lesson'
 import { StreakBar } from './Trail'
@@ -86,7 +87,7 @@ export function ReviewScreen({ ids, lang }: { ids: string[]; lang: Lang }) {
       <main className="mx-auto min-h-dvh max-w-xl">
         <div className="relative overflow-hidden bg-caju px-5 pt-10 pb-6 text-print [--cut:var(--color-caju)]">
           <Tito mood="open" className="unroll absolute -right-6 bottom-0 w-44" />
-          <h1 className="max-w-[12ch] font-print text-3xl leading-tight">{t('revTitle')}</h1>
+          <h1 lang={lang} className="max-w-[12ch] font-print text-3xl leading-tight">{REACT[lang].reviewDone}</h1>
           <p className="mt-3 max-w-[22ch] text-lg">{r.score === null ? t('resNone') : t('resScore', { a: r.correct, b: r.graded })}</p>
         </div>
         <div className="grid gap-6 px-5 py-6"><StreakBar />

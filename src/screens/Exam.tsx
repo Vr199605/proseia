@@ -11,6 +11,7 @@ import { ExerciseView, instructionKey, needsAudio } from '../exercises'
 import { summary } from '../exercises/summary'
 import { go } from '../router'
 import { canRecognize, canSpeak, hush } from '../speech'
+import { REACT } from '../i18n/cheers'
 import { useStore, useUnitName } from '../store'
 import { Rule } from './Lesson'
 
@@ -208,7 +209,7 @@ export function ExamResultScreen({ record, index }: { record: ExamRecord; index:
     <div className="mx-auto min-h-dvh max-w-xl">
       <div className={`relative overflow-hidden px-5 pt-10 pb-6 text-print ${record.passed ? 'bg-manga [--cut:var(--color-manga)]' : 'bg-ceu [--cut:var(--color-ceu)]'}`}>
         <Tito mood={record.passed ? 'open' : 'ball'} className={`unroll absolute top-16 ${record.passed ? '-right-6 w-40' : 'top-20 right-5 w-24'}`} />
-        <h1 className="max-w-[13ch] font-print text-3xl leading-tight">{t(record.passed ? 'passedTitle' : 'failedTitle')}</h1>
+        <h1 lang={record.lang} className="max-w-[13ch] font-print text-3xl leading-tight">{REACT[record.lang][record.passed ? 'passed' : 'failed']}</h1>
         <p className="mt-3 font-print text-7xl leading-none tabular-nums">{percent(totalScore(record))}%</p>
         <p className="mt-4 text-lg">{t('examScore', { a: record.correct, b: record.total })}{record.bonus > 0 && `, ${t('examBonus', { n: record.bonus })}`}. {rules.passSkill ? t('needSkill', { p: rules.passTotal, s: rules.passSkill }) : t('needTotal', { p: rules.passTotal })}</p>
       </div>

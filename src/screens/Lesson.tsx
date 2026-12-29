@@ -11,7 +11,7 @@ import { countWords } from '../engine/grade'
 import { ExerciseView, instructionKey, needsAudio, needsMic } from '../exercises'
 import { go } from '../router'
 import { canRecognize, canSpeak, hush } from '../speech'
-import { CHEERS } from '../i18n/cheers'
+import { CHEERS, REACT } from '../i18n/cheers'
 import { useStore } from '../store'
 import { ResultScreen } from './Result'
 
@@ -88,7 +88,7 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
       </header>
       <main className="flex flex-1 flex-col gap-5 px-5 pt-5 pb-8">
         <div>
-          {retry && <p className="mb-1 font-bold text-link">{t('retryRound')}</p>}
+          {retry && <p lang={lang} className="mb-1 font-bold text-link">{REACT[lang].retry}</p>}
           <h1 ref={heading} tabIndex={-1} className="font-print text-xl text-ink outline-none">{t(instructionKey(ex), { lang: ex.type === 'translate' && ex.to === 'native' ? t(`lang_${native}`) : langName })}</h1>
         </div>
         {audioFail && !grade && <Notice tone="bad">{t('audioError')}</Notice>}
@@ -118,7 +118,7 @@ function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; 
     <section className={`rise grid gap-3 px-5 pt-4 pb-4 ${good ? 'bg-good-bg' : 'bg-bad-bg'}`}>
       <div className="flex items-center gap-3" role="status">
         <Tito mood={good ? 'open' : 'ball'} className={`${good ? 'unroll w-20 text-good [--cut:var(--good-bg)]' : 'w-11 text-bad [--cut:var(--bad-bg)]'}`} />
-        <p lang={good && !grade.notice && ex.type !== 'write' ? lang : undefined} className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? t(grade.notice) : good ? cheer : t('wrong')}</p>
+        <p lang={ex.type === 'write' && good ? undefined : lang} className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? REACT[lang][grade.notice] : good ? cheer : REACT[lang].wrong}</p>
       </div>
       {ex.type !== 'match' && ex.type !== 'write' && (!good || grade.notice || typed) && (
         <div>
