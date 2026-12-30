@@ -3,7 +3,7 @@ import { Icon } from '../components/Icons'
 import { Tito } from '../components/Tito'
 import { Button } from '../components/ui'
 import type { Unit } from '../content/schema'
-import { gradeExercise, type Answer } from '../engine/grade'
+import { gradeExercise, hasContent, type Answer } from '../engine/grade'
 import { answerPlacement, maxQuestions, placementDone, placementQuestion, startPlacement } from '../engine/placement'
 import { ExerciseView, instructionKey } from '../exercises'
 import { go } from '../router'
@@ -81,7 +81,7 @@ export function PlacementScreen({ units }: { units: Unit[] }) {
     window.scrollTo(0, 0)
   }
   return (
-    <form className="mx-auto flex min-h-dvh max-w-xl flex-col" onSubmit={(e) => { e.preventDefault(); if (answer) next(answer) }}>
+    <form className="mx-auto flex min-h-dvh max-w-xl flex-col" onSubmit={(e) => { e.preventDefault(); if (hasContent(answer)) next(answer) }}>
       <header className="flex items-center gap-3 border-b-3 border-string px-3 py-2">
         <button type="button" onClick={() => go(settings.course && placed[settings.course] !== undefined ? 'ajustes' : 'comecar')} aria-label={t('back')} className="grid size-11 place-items-center rounded-full hover:bg-pick"><Icon name="close" /></button>
         <p className="flex-1 font-bold">{t('placeName')}</p><p className="text-muted">{t('placeQ', { n: state.asked.length + 1 })}</p>
@@ -92,7 +92,7 @@ export function PlacementScreen({ units }: { units: Unit[] }) {
       </main>
       <footer className="sticky bottom-0 flex gap-3 border-t border-line bg-ground px-5 py-3">
         <Button look="soft" onClick={() => next(null)}>{t('dontKnow')}</Button>
-        <Button type="submit" className="flex-1" disabled={!answer}>{t('nextQ')}</Button>
+        <Button type="submit" className="flex-1" disabled={!hasContent(answer)}>{t('nextQ')}</Button>
       </footer>
     </form>
   )

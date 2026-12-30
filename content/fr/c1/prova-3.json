@@ -1,0 +1,833 @@
+{
+  "id": "fr-c1-p3",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-c1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Agenda",
+      "text": "Pour ce qui est de la pause, elle aura lieu à dix heures, quoi qu'il reste à débattre.",
+      "question": "A pausa depende do andamento?",
+      "answer": "Não, será às dez de qualquer forma",
+      "wrong": [
+        {
+          "text": "Sim, só ao fim do debate",
+          "note": "Quoi qu'il reste: seja o que for que falte."
+        },
+        {
+          "text": "Não haverá pausa",
+          "note": "Às dez."
+        }
+      ],
+      "why": {
+        "rule": "Pour ce qui est de + nome: quanto a.",
+        "example": {
+          "target": "Pour ce qui est du budget, rien n'est fixé.",
+          "native": "Quanto ao orçamento, nada está definido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "Remboursement intégral à condition que l'appareil soit rendu neuf, jamais déballé, avec le sourire.",
+      "question": "O que se ironiza?",
+      "answer": "Condições quase impossíveis",
+      "wrong": [
+        {
+          "text": "A facilidade da devolução",
+          "note": "É muito exigente."
+        },
+        {
+          "text": "O preço alto",
+          "note": "Não se fala em preço."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "J'accepte à condition que vous signiez.",
+          "native": "Aceito contanto que o senhor assine."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Actualité",
+      "text": "Faute de repreneur, le cinéma fermera en juin, à moins que les habitants ne réunissent la somme.",
+      "question": "O cinema ainda pode ser salvo?",
+      "answer": "Sim, se os moradores juntarem o dinheiro",
+      "wrong": [
+        {
+          "text": "Não, já fechou",
+          "note": "Fechará em junho."
+        },
+        {
+          "text": "Sim, já há comprador",
+          "note": "Falta comprador."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute d'accord, le projet est gelé.",
+          "native": "Sem acordo, o projeto está congelado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Tribune",
+      "text": "Supprimer le guichet et renvoyer au site revient à exclure ceux qui n'ont pas internet.",
+      "question": "Qual é a crítica?",
+      "answer": "A medida exclui pessoas sem internet",
+      "wrong": [
+        {
+          "text": "O site é lento",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "O guichê é caro",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Revenir à (equivaler), en venir à (chegar a), s'en tenir à (limitar-se a).",
+        "example": {
+          "target": "Cela revient à tout annuler.",
+          "native": "Isso equivale a cancelar tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pour ___ est de la sécurité, rien ne change.",
+      "native": "Quanto à segurança, nada muda.",
+      "options": [
+        "ce qui",
+        "ce que",
+        "qui"
+      ],
+      "accepted": [
+        "ce qui"
+      ],
+      "traps": [
+        {
+          "match": "ce que",
+          "note": "A expressão é pour ce qui est de."
+        },
+        {
+          "match": "qui",
+          "note": "Falta ce."
+        }
+      ],
+      "why": {
+        "rule": "Pour ce qui est de + nome: quanto a.",
+        "example": {
+          "target": "Pour ce qui est des délais, c'est serré.",
+          "native": "Quanto aos prazos, está apertado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "À moins qu'il ne ___ avant midi, on annule. (venir)",
+      "native": "A menos que ele venha antes do meio-dia, cancelamos.",
+      "options": [
+        "vienne",
+        "vient",
+        "viendra"
+      ],
+      "accepted": [
+        "vienne"
+      ],
+      "traps": [
+        {
+          "match": "vient",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "viendra",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "À moins qu'il ne refuse, c'est réglé.",
+          "native": "A menos que ele recuse, está resolvido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Veillez à ce que les portes ___ fermées. (être)",
+      "native": "Cuide para que as portas estejam fechadas.",
+      "options": [
+        "soient",
+        "sont",
+        "seront"
+      ],
+      "accepted": [
+        "soient"
+      ],
+      "traps": [
+        {
+          "match": "sont",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "seront",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "S'engager à, veiller à + infinitivo; veiller à ce que + subjuntivo.",
+        "example": {
+          "target": "Nous nous engageons à répondre.",
+          "native": "Comprometemo-nos a responder."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tant que vous ne ___ pas, nous attendrons. (signer)",
+      "native": "Enquanto o senhor não assinar, esperaremos.",
+      "options": [
+        "signerez",
+        "signiez",
+        "signeriez"
+      ],
+      "accepted": [
+        "signerez"
+      ],
+      "traps": [
+        {
+          "match": "signiez",
+          "note": "Tant que pede indicativo."
+        },
+        {
+          "match": "signeriez",
+          "note": "Condicional não serve."
+        }
+      ],
+      "why": {
+        "rule": "Tant que + indicativo (inclusive futuro): enquanto.",
+        "example": {
+          "target": "Tant que nous négocierons, personne ne part.",
+          "native": "Enquanto negociarmos, ninguém sai."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“À moins que” significa:",
+      "answer": "a menos que",
+      "wrong": [
+        {
+          "text": "pelo menos",
+          "note": "Seria au moins."
+        },
+        {
+          "text": "a não ser porque",
+          "note": "Introduz uma hipótese, não uma causa."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "Vous pouvez partir à condition de prévenir.",
+          "native": "Pode sair desde que avise."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Soit… soit” indica:",
+      "answer": "alternativa",
+      "wrong": [
+        {
+          "text": "concessão",
+          "note": "Seria bien que."
+        },
+        {
+          "text": "causa",
+          "note": "Seria parce que."
+        }
+      ],
+      "why": {
+        "rule": "Soit… soit: ou… ou. Autant… autant: se por um lado… por outro.",
+        "example": {
+          "target": "Soit demain, soit jamais.",
+          "native": "Ou amanhã ou nunca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Faute de mieux” quer dizer:",
+      "answer": "na falta de coisa melhor",
+      "wrong": [
+        {
+          "text": "por erro do melhor",
+          "note": "Faute aqui é falta, ausência."
+        },
+        {
+          "text": "cada vez melhor",
+          "note": "Seria de mieux en mieux."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de pouvoir venir, elle a écrit.",
+          "native": "Não podendo vir, ela escreveu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pour ce qui est les congés, voyez le service.",
+      "native": "Quanto às férias, fale com o setor.",
+      "accepted": [
+        "Pour ce qui est des congés voyez le service"
+      ],
+      "traps": [
+        {
+          "match": "Pour ce qui est de les congés voyez le service",
+          "note": "De + les = des."
+        }
+      ],
+      "why": {
+        "rule": "Pour ce qui est de + nome: quanto a.",
+        "example": {
+          "target": "Pour ce qui est de la forme, c'est parfait.",
+          "native": "Quanto à forma, está perfeito."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Faute des preuves, on classe l'affaire.",
+      "native": "Por falta de provas, o caso é arquivado.",
+      "accepted": [
+        "Faute de preuves on classe l'affaire"
+      ],
+      "traps": [
+        {
+          "match": "Faute d'les preuves on classe l'affaire",
+          "note": "Faute de, sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de temps, nous arrêtons là.",
+          "native": "Por falta de tempo, paramos aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il s'engage de payer en juin.",
+      "native": "Ele se compromete a pagar em junho.",
+      "accepted": [
+        "Il s'engage à payer en juin"
+      ],
+      "traps": [
+        {
+          "match": "Il s'engage pour payer en juin",
+          "note": "S'engager à."
+        }
+      ],
+      "why": {
+        "rule": "S'engager à, veiller à + infinitivo; veiller à ce que + subjuntivo.",
+        "example": {
+          "target": "Veillez à fermer la porte.",
+          "native": "Não deixe de fechar a porta."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aceito contanto que o senhor assine.",
+      "tokens": [
+        "J'accepte",
+        "à",
+        "condition",
+        "que",
+        "vous",
+        "signiez",
+        "de",
+        "signez",
+        "si"
+      ],
+      "accepted": [
+        "J'accepte à condition que vous signiez"
+      ],
+      "traps": [
+        {
+          "match": "J'accepte à condition que vous signez",
+          "note": "Subjuntivo: signiez."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "À moins qu'il ne refuse, c'est réglé.",
+          "native": "A menos que ele recuse, está resolvido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ou amanhã ou nunca.",
+      "tokens": [
+        "Soit",
+        "demain",
+        "soit",
+        "jamais",
+        "sois",
+        "toujours",
+        "que"
+      ],
+      "accepted": [
+        "Soit demain soit jamais"
+      ],
+      "traps": [
+        {
+          "match": "Sois demain sois jamais",
+          "note": "Escreve-se soit."
+        }
+      ],
+      "why": {
+        "rule": "Soit… soit: ou… ou. Autant… autant: se por um lado… por outro.",
+        "example": {
+          "target": "Soit vous payez, soit nous partons.",
+          "native": "Ou o senhor paga, ou vamos embora."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sem acordo, o projeto está congelado.",
+      "tokens": [
+        "Faute",
+        "d'accord",
+        "le",
+        "projet",
+        "est",
+        "gelé",
+        "de",
+        "a",
+        "gel"
+      ],
+      "accepted": [
+        "Faute d'accord le projet est gelé"
+      ],
+      "traps": [
+        {
+          "match": "Faute d'accord le projet est gelée",
+          "note": "Projet é masculino: gelé."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de pouvoir venir, elle a écrit.",
+          "native": "Não podendo vir, ela escreveu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quanto ao orçamento, nada está definido.",
+      "accepted": [
+        "{Pour ce qui est du|Quant au|En ce qui concerne le} {budget|devis} rien n'est {fixé|décidé|arrêté}"
+      ],
+      "traps": [
+        {
+          "match": "Pour ce qui est le budget rien n'est fixé",
+          "note": "Est du budget."
+        }
+      ],
+      "why": {
+        "rule": "Pour ce qui est de + nome: quanto a.",
+        "example": {
+          "target": "Pour ce qui est du budget, rien n'est fixé.",
+          "native": "Quanto ao orçamento, nada está definido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vou cuidar para que tudo esteja pronto.",
+      "accepted": [
+        "Je veillerai à ce que tout soit prêt"
+      ],
+      "traps": [
+        {
+          "match": "Je veillerai à ce que tout est prêt",
+          "note": "Subjuntivo: soit."
+        }
+      ],
+      "why": {
+        "rule": "S'engager à, veiller à + infinitivo; veiller à ce que + subjuntivo.",
+        "example": {
+          "target": "Nous nous engageons à répondre.",
+          "native": "Comprometemo-nos a responder."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Isso equivale a cancelar tudo.",
+      "accepted": [
+        "{Cela|Ça} {revient à|équivaut à} tout annuler"
+      ],
+      "traps": [
+        {
+          "match": "Cela revient de tout annuler",
+          "note": "Revenir à."
+        }
+      ],
+      "why": {
+        "rule": "Revenir à (equivaler), en venir à (chegar a), s'en tenir à (limitar-se a).",
+        "example": {
+          "target": "J'en viens au dernier point.",
+          "native": "Chego ao último ponto."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pedem um prazo maior.",
+      "lines": [
+        {
+          "who": "Fournisseur",
+          "text": "Pouvons-nous livrer en juillet ?"
+        }
+      ],
+      "answer": "Oui, à condition que la première moitié arrive en juin.",
+      "wrong": [
+        {
+          "text": "Oui, à condition que la moitié arrivera.",
+          "note": "Subjuntivo: arrive."
+        },
+        {
+          "text": "Oui, au cas où livrez.",
+          "note": "Au cas où pede condicional."
+        }
+      ],
+      "followUp": {
+        "who": "Fournisseur",
+        "text": "La moitié de quoi, exactement ?"
+      },
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "Vous pouvez partir à condition de prévenir.",
+          "native": "Pode sair desde que avise."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Alguém volta atrás.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Il avait dit oui lundi !"
+        }
+      ],
+      "answer": "Il est revenu sur sa parole, apparemment.",
+      "wrong": [
+        {
+          "text": "Il a revenu sur sa parole.",
+          "note": "Revenir usa être."
+        },
+        {
+          "text": "Il est devenu sur parole.",
+          "note": "Devenir não serve."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Charmant."
+      },
+      "why": {
+        "rule": "Revenir à (equivaler), en venir à (chegar a), s'en tenir à (limitar-se a).",
+        "example": {
+          "target": "Tenons-nous-en aux faits.",
+          "native": "Atenhamo-nos aos fatos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Tant que l'avenant n'est pas signé, nous ne livrons rien.",
+      "accepted": [
+        "Enquanto o aditivo não {for|estiver} assinado, não {entregamos|entregaremos|vamos entregar} nada"
+      ],
+      "traps": [
+        {
+          "match": "Já entregamos tudo sem assinatura",
+          "note": "Tant que ce n'est pas é “enquanto não”."
+        }
+      ],
+      "why": {
+        "rule": "Tant que + indicativo (inclusive futuro): enquanto.",
+        "example": {
+          "target": "Tant que ce n'est pas écrit, rien n'est dû.",
+          "native": "Enquanto não for escrito, nada é devido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ils sont revenus sur leur engagement.",
+      "accepted": [
+        "Eles {voltaram atrás|recuaram} {no|em seu|no seu} compromisso"
+      ],
+      "traps": [
+        {
+          "match": "Eles voltaram para cumprir o compromisso",
+          "note": "Revenir sur é voltar atrás."
+        }
+      ],
+      "why": {
+        "rule": "Revenir à (equivaler), en venir à (chegar a), s'en tenir à (limitar-se a).",
+        "example": {
+          "target": "Cela revient à tout annuler.",
+          "native": "Isso equivale a cancelar tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'accepte la prime à moins qu'elle ne soit payée en tickets de cantine.",
+      "question": "Quando a pessoa recusaria o bônus?",
+      "answer": "Se for pago em vale-refeição",
+      "wrong": [
+        {
+          "text": "Se for em dinheiro",
+          "note": "Em dinheiro ela aceita."
+        },
+        {
+          "text": "Nunca",
+          "note": "Há uma exceção."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "J'accepte à condition que vous signiez.",
+          "native": "Aceito contanto que o senhor assine."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Faute de salle libre, l'entretien a eu lieu dans l'ascenseur, et il a été très bref.",
+      "question": "Por que a entrevista foi no elevador?",
+      "answer": "Não havia sala livre",
+      "wrong": [
+        {
+          "text": "Para ser rápida",
+          "note": "Foi rápida por consequência."
+        },
+        {
+          "text": "Era um teste",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de temps, nous arrêtons là.",
+          "native": "Por falta de tempo, paramos aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dire que nous verrons plus tard revient à dire non avec politesse.",
+      "question": "O que significa “veremos depois”?",
+      "answer": "Um não educado",
+      "wrong": [
+        {
+          "text": "Um sim adiado",
+          "note": "Equivale a não."
+        },
+        {
+          "text": "Uma ordem",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Revenir à (equivaler), en venir à (chegar a), s'en tenir à (limitar-se a).",
+        "example": {
+          "target": "J'en viens au dernier point.",
+          "native": "Chego ao último ponto."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vous serez payé à condition de rendre le rapport.",
+      "native": "O senhor será pago desde que entregue o relatório.",
+      "accepted": [
+        "Vous serez payé à condition de rendre le rapport."
+      ],
+      "traps": [
+        {
+          "match": "Vous serez payé à condition de prendre le rapport",
+          "note": "Rendre é “entregar”; prendre, “pegar”."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "À moins qu'il ne refuse, c'est réglé.",
+          "native": "A menos que ele recuse, está resolvido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Soit ils acceptent, soit ils perdent le contrat.",
+      "native": "Ou eles aceitam, ou perdem o contrato.",
+      "accepted": [
+        "Soit ils acceptent, soit ils perdent le contrat."
+      ],
+      "traps": [
+        {
+          "match": "Soit ils acceptent, soit ils pendent le contrat",
+          "note": "Perdent é “perdem”."
+        }
+      ],
+      "why": {
+        "rule": "Soit… soit: ou… ou. Autant… autant: se por um lado… por outro.",
+        "example": {
+          "target": "Autant le prix me convient, autant le délai me gêne.",
+          "native": "Se o preço me agrada, já o prazo me incomoda."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je m'engage à ne rien divulguer.",
+      "native": "Comprometo-me a não divulgar nada.",
+      "accepted": [
+        "Je m'engage à ne rien divulguer."
+      ],
+      "traps": [
+        {
+          "match": "Je m'engage à ne rien divaguer",
+          "note": "Divulguer é “divulgar”."
+        }
+      ],
+      "why": {
+        "rule": "S'engager à, veiller à + infinitivo; veiller à ce que + subjuntivo.",
+        "example": {
+          "target": "Veillez à fermer la porte.",
+          "native": "Não deixe de fechar a porta."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je signe, à condition de relire.",
+      "native": "Assino, desde que possa reler.",
+      "why": {
+        "rule": "À condition que e à moins que pedem subjuntivo; à condition de pede infinitivo.",
+        "example": {
+          "target": "Vous pouvez partir à condition de prévenir.",
+          "native": "Pode sair desde que avise."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Tant qu'on parle, rien n'est perdu.",
+      "native": "Enquanto se conversa, nada está perdido.",
+      "why": {
+        "rule": "Tant que + indicativo (inclusive futuro): enquanto.",
+        "example": {
+          "target": "Tant qu'il y aura du café, on continuera.",
+          "native": "Enquanto houver café, continuaremos."
+        }
+      }
+    }
+  ]
+}

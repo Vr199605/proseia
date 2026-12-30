@@ -1,0 +1,842 @@
+{
+  "id": "fr-b1-p3",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-b1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Il faut que les inscriptions soient faites avant le 10. Après cette date, il faut payer le double.",
+      "question": "O que acontece depois do dia 10?",
+      "answer": "Paga-se o dobro",
+      "wrong": [
+        {
+          "text": "Não há inscrição",
+          "note": "Ela continua, mais cara."
+        },
+        {
+          "text": "É de graça",
+          "note": "Paga-se mais."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut qu'on parle.",
+          "native": "Precisamos conversar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Nous aimerions que vous participiez à la fête du quartier. Nous préférons que chacun apporte un plat plutôt que de l'argent.",
+      "question": "O que devem levar?",
+      "answer": "Um prato de comida",
+      "wrong": [
+        {
+          "text": "Dinheiro",
+          "note": "Preferem comida."
+        },
+        {
+          "text": "Cadeiras",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "Elle préfère qu'on attende.",
+          "native": "Ela prefere que esperemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Je suis triste que tu déménages, mais content que ce soit près de la boulangerie. J'aurai une bonne raison de venir.",
+      "question": "O que consola quem escreve?",
+      "answer": "A casa nova ser perto da padaria",
+      "wrong": [
+        {
+          "text": "O amigo não se mudar",
+          "note": "Ele vai se mudar."
+        },
+        {
+          "text": "A padaria fechar",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Sentimentos: je suis content, triste, surpris que + subjuntivo.",
+        "example": {
+          "target": "C'est dommage qu'il parte.",
+          "native": "Que pena que ele vá embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mode d'emploi",
+      "text": "Fermez bien la boîte pour que les biscuits restent secs. Cachez-la avant que les enfants rentrent.",
+      "question": "Quando esconder a caixa?",
+      "answer": "Antes de as crianças voltarem",
+      "wrong": [
+        {
+          "text": "Depois de comer",
+          "note": "O texto fala nas crianças."
+        },
+        {
+          "text": "Quando chover",
+          "note": "Não se fala em chuva."
+        }
+      ],
+      "why": {
+        "rule": "Pour que, bien que, avant que e sans que pedem o subjuntivo.",
+        "example": {
+          "target": "Pars avant qu'il pleuve.",
+          "native": "Vá antes que chova."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il faut que nous ___ le loyer. (payer)",
+      "native": "Precisamos pagar o aluguel.",
+      "options": [
+        "payions",
+        "payons",
+        "payer"
+      ],
+      "accepted": [
+        "payions"
+      ],
+      "traps": [
+        {
+          "match": "payons",
+          "note": "No subjuntivo: payions."
+        },
+        {
+          "match": "payer",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que je parte.",
+          "native": "Preciso ir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il faut qu'ils ___ du courage. (avoir)",
+      "native": "Eles precisam ter coragem.",
+      "options": [
+        "aient",
+        "ont",
+        "sont"
+      ],
+      "accepted": [
+        "aient"
+      ],
+      "traps": [
+        {
+          "match": "ont",
+          "note": "Falta o subjuntivo."
+        },
+        {
+          "match": "sont",
+          "note": "É o verbo être."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: être (sois), avoir (aie), aller (aille), faire (fasse), pouvoir (puisse), savoir (sache).",
+        "example": {
+          "target": "Il faut que j'aille au travail.",
+          "native": "Preciso ir ao trabalho."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Appelle-moi avant qu'il ___ trop tard. (être)",
+      "native": "Ligue antes que seja tarde demais.",
+      "options": [
+        "soit",
+        "est",
+        "sera"
+      ],
+      "accepted": [
+        "soit"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Avant que pede subjuntivo."
+        },
+        {
+          "match": "sera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Pour que, bien que, avant que e sans que pedem o subjuntivo.",
+        "example": {
+          "target": "Je parle fort pour que tu entendes.",
+          "native": "Falo alto para que você ouça."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "J'espère que tu ___ bientôt. (revenir, futuro)",
+      "native": "Espero que você volte logo.",
+      "options": [
+        "reviendras",
+        "reviennes",
+        "revenir"
+      ],
+      "accepted": [
+        "reviendras"
+      ],
+      "traps": [
+        {
+          "match": "reviennes",
+          "note": "Espérer pede indicativo."
+        },
+        {
+          "match": "revenir",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: espérer que pede o indicativo, ao contrário do português.",
+        "example": {
+          "target": "J'espère que tu vas bien.",
+          "native": "Espero que você esteja bem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“É preciso estudar” em geral:",
+      "answer": "Il faut étudier.",
+      "wrong": [
+        {
+          "text": "Il faut que étudier.",
+          "note": "Sem sujeito, sem que."
+        },
+        {
+          "text": "Il faut d'étudier.",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito, usa-se o infinitivo, sem que.",
+        "example": {
+          "target": "Il faut travailler.",
+          "native": "É preciso trabalhar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual expressão NÃO pede subjuntivo?",
+      "answer": "j'espère que",
+      "wrong": [
+        {
+          "text": "je veux que",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "text": "il faut que",
+          "note": "Pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: espérer que pede o indicativo, ao contrário do português.",
+        "example": {
+          "target": "J'espère qu'il viendra.",
+          "native": "Espero que ele venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Subjuntivo de “finir” com tu:",
+      "answer": "que tu finisses",
+      "wrong": [
+        {
+          "text": "que tu finis",
+          "note": "Isso é indicativo."
+        },
+        {
+          "text": "que tu finiras",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Regular: radical de ils no presente + -e, -es, -e, -ions, -iez, -ent.",
+        "example": {
+          "target": "Il faut qu'il attende.",
+          "native": "Ele precisa esperar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il faut qu'elle prend le train.",
+      "native": "Ela precisa pegar o trem.",
+      "accepted": [
+        "Il faut qu'elle prenne le train"
+      ],
+      "traps": [
+        {
+          "match": "Il faut qu'elle prendre le train",
+          "note": "Subjuntivo: prenne."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que tu dormes.",
+          "native": "Você precisa dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je suis triste que tu pars.",
+      "native": "Fico triste que você vá embora.",
+      "accepted": [
+        "Je suis triste que tu partes"
+      ],
+      "traps": [
+        {
+          "match": "Je suis triste que tu partir",
+          "note": "Subjuntivo: partes."
+        }
+      ],
+      "why": {
+        "rule": "Sentimentos: je suis content, triste, surpris que + subjuntivo.",
+        "example": {
+          "target": "J'ai peur qu'il soit tard.",
+          "native": "Receio que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "J'aimerais que vous venez dimanche.",
+      "native": "Gostaria que vocês viessem domingo.",
+      "accepted": [
+        "J'aimerais que vous veniez dimanche"
+      ],
+      "traps": [
+        {
+          "match": "J'aimerais que vous venir dimanche",
+          "note": "Subjuntivo: veniez."
+        }
+      ],
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "Je veux que tu viennes.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Preciso fazer a faxina.",
+      "tokens": [
+        "Il",
+        "faut",
+        "que",
+        "je",
+        "fasse",
+        "le",
+        "ménage",
+        "fais",
+        "faire",
+        "la"
+      ],
+      "accepted": [
+        "Il faut que je fasse le ménage"
+      ],
+      "traps": [
+        {
+          "match": "Il faut que je fais le ménage",
+          "note": "Subjuntivo: fasse."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares: être (sois), avoir (aie), aller (aille), faire (fasse), pouvoir (puisse), savoir (sache).",
+        "example": {
+          "target": "Il faut qu'elle fasse attention.",
+          "native": "Ela precisa prestar atenção."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quero que você saiba isso.",
+      "tokens": [
+        "Je",
+        "veux",
+        "que",
+        "tu",
+        "saches",
+        "ça",
+        "sais",
+        "savoir",
+        "de"
+      ],
+      "accepted": [
+        "Je veux que tu saches ça"
+      ],
+      "traps": [
+        {
+          "match": "Je veux que tu sais ça",
+          "note": "Subjuntivo: saches."
+        }
+      ],
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "J'aimerais que vous restiez.",
+          "native": "Gostaria que vocês ficassem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espero que esteja tudo bem.",
+      "tokens": [
+        "J'espère",
+        "que",
+        "tout",
+        "va",
+        "bien",
+        "aille",
+        "soit",
+        "de"
+      ],
+      "accepted": [
+        "J'espère que tout va bien"
+      ],
+      "traps": [
+        {
+          "match": "J'espère que tout aille bien",
+          "note": "Espérer pede va."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: espérer que pede o indicativo, ao contrário do português.",
+        "example": {
+          "target": "Nous espérons que vous aimez la surprise.",
+          "native": "Esperamos que gostem da surpresa."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Precisamos conversar.",
+      "accepted": [
+        "Il faut qu'on parle",
+        "Il faut que nous parlions",
+        "Nous devons parler",
+        "On doit parler"
+      ],
+      "traps": [
+        {
+          "match": "Il faut que nous parlons",
+          "note": "A forma é parlions."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que je parte.",
+          "native": "Preciso ir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Fico feliz que você venha.",
+      "accepted": [
+        "Je suis {content|contente|heureux|heureuse} que tu viennes",
+        "Je suis {content|contente|heureux|heureuse} que vous veniez"
+      ],
+      "traps": [
+        {
+          "match": "Je suis content que tu viens",
+          "note": "Sentimento pede viennes."
+        }
+      ],
+      "why": {
+        "rule": "Sentimentos: je suis content, triste, surpris que + subjuntivo.",
+        "example": {
+          "target": "Je suis content que tu sois là.",
+          "native": "Fico feliz que você esteja aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Fale alto para que eu ouça.",
+      "accepted": [
+        "Parle fort pour que j'entende",
+        "Parlez fort pour que j'entende"
+      ],
+      "traps": [
+        {
+          "match": "Parle fort pour que j'entends",
+          "note": "Subjuntivo: entende."
+        }
+      ],
+      "why": {
+        "rule": "Pour que, bien que, avant que e sans que pedem o subjuntivo.",
+        "example": {
+          "target": "Bien qu'il soit tard, je reste.",
+          "native": "Embora seja tarde, eu fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "É tarde e há prova amanhã.",
+      "lines": [
+        {
+          "who": "Père",
+          "text": "Tu joues encore à cette heure ?"
+        }
+      ],
+      "answer": "Tu as raison, il faut que je dorme.",
+      "wrong": [
+        {
+          "text": "Tu as raison, il faut que je dors.",
+          "note": "Subjuntivo: dorme."
+        },
+        {
+          "text": "Tu as raison, il faut que dormir.",
+          "note": "Falta o sujeito."
+        }
+      ],
+      "followUp": {
+        "who": "Père",
+        "text": "Bonne nuit."
+      },
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que tu dormes.",
+          "native": "Você precisa dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo oferece ajuda na mudança.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Tu veux que je t'aide samedi ?"
+        }
+      ],
+      "answer": "Oui, j'aimerais bien que tu viennes avec ta voiture.",
+      "wrong": [
+        {
+          "text": "Oui, j'aimerais que tu viens avec ta voiture.",
+          "note": "Subjuntivo: viennes."
+        },
+        {
+          "text": "Oui, j'aimerais toi venir.",
+          "note": "Use que tu viennes."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Ma pauvre voiture."
+      },
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "Elle préfère qu'on attende.",
+          "native": "Ela prefere que esperemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je viendrai à condition qu'il y ait du gâteau.",
+      "accepted": [
+        "{Eu |}{vou|irei} {com a condição de que|contanto que|desde que|se} {haja|tenha|tiver|houver} bolo"
+      ],
+      "traps": [
+        {
+          "match": "Vou levar um bolo",
+          "note": "Il y ait é “haja”."
+        }
+      ],
+      "why": {
+        "rule": "Pour que, bien que, avant que e sans que pedem o subjuntivo.",
+        "example": {
+          "target": "Pars avant qu'il pleuve.",
+          "native": "Vá antes que chova."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il faut que tu rendes les clés demain.",
+      "accepted": [
+        "{Você precisa|Tu precisas|É preciso que você} {devolver|devolva|entregar|entregue} as chaves amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Você precisa fazer cópias das chaves",
+          "note": "Rendre é “devolver”."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut qu'on parle.",
+          "native": "Precisamos conversar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le chef exige que tout le monde arrive à huit heures.",
+      "question": "A que horas todos devem chegar?",
+      "answer": "Às oito",
+      "wrong": [
+        {
+          "text": "Às dez",
+          "note": "Ouça: huit."
+        },
+        {
+          "text": "Quando quiserem",
+          "note": "Ele exige."
+        }
+      ],
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "Je veux que tu viennes.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "C'est dommage que le concert soit annulé.",
+      "question": "O que aconteceu com o show?",
+      "answer": "Foi cancelado",
+      "wrong": [
+        {
+          "text": "Foi adiado",
+          "note": "Annulé é cancelado."
+        },
+        {
+          "text": "Lotou",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Sentimentos: je suis content, triste, surpris que + subjuntivo.",
+        "example": {
+          "target": "C'est dommage qu'il parte.",
+          "native": "Que pena que ele vá embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Bien qu'il fasse froid, nous mangeons dehors.",
+      "question": "Onde eles comem?",
+      "answer": "Do lado de fora",
+      "wrong": [
+        {
+          "text": "Na cozinha",
+          "note": "Dehors é fora."
+        },
+        {
+          "text": "Num restaurante fechado",
+          "note": "Contraria dehors."
+        }
+      ],
+      "why": {
+        "rule": "Pour que, bien que, avant que e sans que pedem o subjuntivo.",
+        "example": {
+          "target": "Je parle fort pour que tu entendes.",
+          "native": "Falo alto para que você ouça."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il faut que tu réfléchisses.",
+      "native": "Você precisa refletir.",
+      "accepted": [
+        "Il faut que tu réfléchisses."
+      ],
+      "traps": [
+        {
+          "match": "Il faut que tu rafraîchisses",
+          "note": "Réfléchir é “refletir”."
+        }
+      ],
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que je parte.",
+          "native": "Preciso ir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je voudrais que vous restiez assis.",
+      "native": "Gostaria que ficassem sentados.",
+      "accepted": [
+        "Je voudrais que vous restiez assis.",
+        "Je voudrais que vous restiez assise.",
+        "Je voudrais que vous restiez assises."
+      ],
+      "traps": [
+        {
+          "match": "Je voudrais que vous restez assis",
+          "note": "A forma é restiez."
+        }
+      ],
+      "why": {
+        "rule": "Desejo sobre outra pessoa: je veux que, j'aimerais que + subjuntivo.",
+        "example": {
+          "target": "J'aimerais que vous restiez.",
+          "native": "Gostaria que vocês ficassem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'espère que vous allez bien.",
+      "native": "Espero que o senhor esteja bem.",
+      "accepted": [
+        "J'espère que vous allez bien."
+      ],
+      "traps": [
+        {
+          "match": "J'espère que vous alliez bien",
+          "note": "Espérer pede indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: espérer que pede o indicativo, ao contrário do português.",
+        "example": {
+          "target": "J'espère que tu vas bien.",
+          "native": "Espero que você esteja bem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il faut que nous partions avant midi.",
+      "native": "Precisamos sair antes do meio-dia.",
+      "why": {
+        "rule": "Il faut que pede o subjuntivo quando há um sujeito definido.",
+        "example": {
+          "target": "Il faut que tu dormes.",
+          "native": "Você precisa dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'espère que tu viendras à ma fête.",
+      "native": "Espero que você venha à minha festa.",
+      "why": {
+        "rule": "Atenção: espérer que pede o indicativo, ao contrário do português.",
+        "example": {
+          "target": "J'espère qu'il viendra.",
+          "native": "Espero que ele venha."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { explainLang, loadCourse, type Course } from './content'
+import { explainLang, loadCourse, type Course, type ExplainLang } from './content'
 import type { Exercise, Lang, Unit } from './content/schema'
 import { buildExams, finishExam, type Attempt, type Banks, type Exam, type ExamRecord } from './engine/exam'
 import { addMistakes, reviewCard } from './engine/review'
@@ -70,7 +70,9 @@ export function StoreProvider({ children, fallback }: { children: ReactNode; fal
   }, [])
 
   const course = data?.settings.course ?? null
-  const native = course ? explainLang(course, data!.settings.explain) : 'pt'
+  // Prova de português em andamento segura o idioma em que começou: trocar no meio faria acerto virar erro.
+  const examNative = course === 'pt' ? Object.values(data!.attempts).find((a) => a.examId.startsWith('pt-'))?.native as ExplainLang | undefined : undefined
+  const native = examNative ?? (course ? explainLang(course, data!.settings.explain) : 'pt')
   const key = `${course}:${native}`
   useEffect(() => {
     if (!course) return
@@ -125,7 +127,7 @@ export function StoreProvider({ children, fallback }: { children: ReactNode; fal
       const record = finishExam(exam, attempt, now, native)
       const { [exam.id]: _, ...rest } = attempts
       // Erro de prova já pode ser revisto no mesmo dia.
-      if (!exams.some((r) => r.id === record.id)) update({ exams: [...exams, record], attempts: rest, days: withDay(days, today), cards: addMistakes(cards, record.wrong.map((w) => w.id), today, today) })
+      if (!exams.some((r) => r.id === record.id)) update({ exams: [...exams, record], attempts: rest, days: withDay(days, localDay(new Date(record.finishedAt))), cards: addMistakes(cards, record.wrong.map((w) => w.id), today, today) })
       return record
     },
     reviewed: (id, quality) => {

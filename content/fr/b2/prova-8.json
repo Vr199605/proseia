@@ -1,0 +1,831 @@
+{
+  "id": "fr-b2-p8",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-b2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "« Coucou mamie, j'ai eu le boulot ! On bouffe ensemble dimanche ? »",
+      "question": "O que a pessoa conta?",
+      "answer": "Que conseguiu o emprego",
+      "wrong": [
+        {
+          "text": "Que perdeu o emprego",
+          "note": "Ela diz que conseguiu."
+        },
+        {
+          "text": "Que viaja no domingo",
+          "note": "Propõe um almoço."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "J'ai pas le temps.",
+          "native": "Não tenho tempo (fala informal)."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Brève",
+      "text": "Le maire a affirmé que la piscine ouvrirait en juin. Il n'a pas précisé de quelle année.",
+      "question": "O que ficou em aberto?",
+      "answer": "O ano da abertura",
+      "wrong": [
+        {
+          "text": "O mês",
+          "note": "Foi dito junho."
+        },
+        {
+          "text": "O local",
+          "note": "Não se discute."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Elle a promis qu'elle viendrait.",
+          "native": "Ela prometeu que viria."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Votre réclamation a été étudiée. Par conséquent, un remboursement de la moitié du prix vous est accordé.",
+      "question": "Quanto será devolvido?",
+      "answer": "Metade do preço",
+      "wrong": [
+        {
+          "text": "O preço todo",
+          "note": "Ouça: la moitié."
+        },
+        {
+          "text": "Nada",
+          "note": "Há reembolso."
+        }
+      ],
+      "why": {
+        "rule": "Conectores formais: néanmoins, en outre, par conséquent, dès lors.",
+        "example": {
+          "target": "En outre, le coût est élevé.",
+          "native": "Além disso, o custo é alto."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note",
+      "text": "Fermez la porte avant que le chat ne découvre le bureau. Le précédent a supprimé trois dossiers.",
+      "question": "Por que fechar a porta?",
+      "answer": "Para o gato não entrar no escritório",
+      "wrong": [
+        {
+          "text": "Para o gato não sair de casa",
+          "note": "A preocupação é o escritório."
+        },
+        {
+          "text": "Por causa do frio",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Ne expletivo, sem sentido negativo, após avant que, de peur que e comparações.",
+        "example": {
+          "target": "Je crains qu'il ne refuse.",
+          "native": "Temo que ele recuse."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Au travail, « j'ai du boulot » devient à l'écrit « j'ai du ___ ».",
+      "native": "No trabalho, “tenho trampo” vira, na escrita, “tenho trabalho”.",
+      "options": [
+        "travail",
+        "taf",
+        "job"
+      ],
+      "accepted": [
+        "travail"
+      ],
+      "traps": [
+        {
+          "match": "taf",
+          "note": "Também é gíria."
+        },
+        {
+          "match": "job",
+          "note": "É informal."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "Je n'ai pas le temps.",
+          "native": "Não tenho tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle a promis qu'elle ___. (« Je viendrai. »)",
+      "native": "Ela prometeu que viria.",
+      "options": [
+        "viendrait",
+        "viendra",
+        "venait"
+      ],
+      "accepted": [
+        "viendrait"
+      ],
+      "traps": [
+        {
+          "match": "viendra",
+          "note": "Com introdutor no passado: condicional."
+        },
+        {
+          "match": "venait",
+          "note": "O futuro vira condicional."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Ils ont annoncé qu'ils avaient gagné.",
+          "native": "Anunciaram que tinham vencido."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "« Je pars demain. » Il a dit qu'il partait le ___.",
+      "native": "Ele disse que partia no dia seguinte.",
+      "options": [
+        "lendemain",
+        "demain",
+        "veille"
+      ],
+      "accepted": [
+        "lendemain"
+      ],
+      "traps": [
+        {
+          "match": "demain",
+          "note": "No relato, demain muda."
+        },
+        {
+          "match": "veille",
+          "note": "La veille é a véspera."
+        }
+      ],
+      "why": {
+        "rule": "No relato, hier vira la veille e demain vira le lendemain.",
+        "example": {
+          "target": "Il a dit qu'il était arrivé la veille.",
+          "native": "Disse que tinha chegado no dia anterior."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sauf ___ de ma part, la réunion est lundi.",
+      "native": "Salvo engano meu, a reunião é segunda.",
+      "options": [
+        "erreur",
+        "faute",
+        "tort"
+      ],
+      "accepted": [
+        "erreur"
+      ],
+      "traps": [
+        {
+          "match": "faute",
+          "note": "A expressão é sauf erreur."
+        },
+        {
+          "match": "tort",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar com tato: il me semble, je crains que, sauf erreur.",
+        "example": {
+          "target": "Il me semble qu'il y a une erreur.",
+          "native": "Parece-me que há um erro."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “peut-être” no início, sem “que”, o estilo formal:",
+      "answer": "inverte o sujeito",
+      "wrong": [
+        {
+          "text": "exige subjuntivo",
+          "note": "Não exige."
+        },
+        {
+          "text": "exige pas",
+          "note": "Não há negação."
+        }
+      ],
+      "why": {
+        "rule": "Peut-être, sans doute e aussi no início podem inverter o sujeito.",
+        "example": {
+          "target": "Il pleuvait, aussi sommes-nous restés.",
+          "native": "Chovia, por isso ficamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "« Est-ce que tu viens ? » No relato:",
+      "answer": "Il demande si je viens.",
+      "wrong": [
+        {
+          "text": "Il demande est-ce que je viens.",
+          "note": "Use si."
+        },
+        {
+          "text": "Il demande que je viens.",
+          "note": "Perguntas de sim ou não usam si."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Il a dit qu'il était malade.",
+          "native": "Ele disse que estava doente."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Entre “va” e “elle” na inversão entra:",
+      "answer": "-t-",
+      "wrong": [
+        {
+          "text": "-s-",
+          "note": "Não é essa letra."
+        },
+        {
+          "text": "nada",
+          "note": "Entre vogais entra o t."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta formal: inversão com hífen; a-t-il, va-t-elle.",
+        "example": {
+          "target": "Comment allez-vous ?",
+          "native": "Como vai o senhor?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Monsieur le Maire, j'vous écris pour une bagnole.",
+      "native": "Senhor prefeito, escrevo-lhe a respeito de um veículo.",
+      "accepted": [
+        "Monsieur le Maire je vous écris {pour|au sujet d'|à propos d'}un véhicule"
+      ],
+      "traps": [
+        {
+          "match": "Monsieur le Maire je vous écris pour une véhicule",
+          "note": "Véhicule é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "Je ne dispose pas du temps nécessaire.",
+          "native": "Não disponho do tempo necessário."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il a annoncé qu'il aura fini la veille.",
+      "native": "Ele anunciou que tinha terminado na véspera.",
+      "accepted": [
+        "Il a annoncé qu'il avait fini la veille"
+      ],
+      "traps": [
+        {
+          "match": "Il a annoncé qu'il a fini la veille",
+          "note": "Ação anterior no passado: avait fini."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Elle a promis qu'elle viendrait.",
+          "native": "Ela prometeu que viria."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle a dit qu'elle viendrait le lendemain jour.",
+      "native": "Ela disse que viria no dia seguinte.",
+      "accepted": [
+        "Elle a dit qu'elle viendrait le lendemain"
+      ],
+      "traps": [
+        {
+          "match": "Elle a dit qu'elle viendrait la lendemain",
+          "note": "Lendemain é masculino."
+        }
+      ],
+      "why": {
+        "rule": "No relato, hier vira la veille e demain vira le lendemain.",
+        "example": {
+          "target": "Elle a annoncé qu'elle partirait le lendemain.",
+          "native": "Avisou que partiria no dia seguinte."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não sei se ele vem.",
+      "tokens": [
+        "J'ignore",
+        "s'il",
+        "viendra",
+        "sais",
+        "que",
+        "pas"
+      ],
+      "accepted": [
+        "J'ignore s'il viendra"
+      ],
+      "traps": [
+        {
+          "match": "J'ignore qu'il si viendra",
+          "note": "Ignorer si."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "J'ai pas le temps.",
+          "native": "Não tenho tempo (fala informal)."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele vai aceitar a proposta?",
+      "tokens": [
+        "Va-t-il",
+        "accepter",
+        "la",
+        "proposition",
+        "va-il",
+        "accepte",
+        "le"
+      ],
+      "accepted": [
+        "Va-t-il accepter la proposition"
+      ],
+      "traps": [
+        {
+          "match": "Va-il accepter la proposition",
+          "note": "Falta o t."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta formal: inversão com hífen; a-t-il, va-t-elle.",
+        "example": {
+          "target": "Avez-vous reçu ma lettre ?",
+          "native": "O senhor recebeu minha carta?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela respondeu que já tinha pago.",
+      "tokens": [
+        "Elle",
+        "a",
+        "répondu",
+        "qu'elle",
+        "avait",
+        "déjà",
+        "payé",
+        "est",
+        "aurait",
+        "encore"
+      ],
+      "accepted": [
+        "Elle a répondu qu'elle avait déjà payé"
+      ],
+      "traps": [
+        {
+          "match": "Elle a répondu qu'elle a déjà avait payé",
+          "note": "Plus-que-parfait: avait déjà payé."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Ils ont annoncé qu'ils avaient gagné.",
+          "native": "Anunciaram que tinham vencido."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O senhor poderia confirmar a data?",
+      "accepted": [
+        "{Pourriez-vous|Pouvez-vous} confirmer la date"
+      ],
+      "traps": [
+        {
+          "match": "Pourriez-vous confirmez la date",
+          "note": "Infinitivo: confirmer."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta formal: inversão com hífen; a-t-il, va-t-elle.",
+        "example": {
+          "target": "A-t-il signé le contrat ?",
+          "native": "Ele assinou o contrato?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele disse que viria.",
+      "accepted": [
+        "Il a dit qu'il viendrait"
+      ],
+      "traps": [
+        {
+          "match": "Il a dit qu'il viendra hier",
+          "note": "Condicional: viendrait."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Il a dit qu'il était malade.",
+          "native": "Ele disse que estava doente."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Temo que seja um pouco caro.",
+      "accepted": [
+        "Je crains que ce {ne |}soit un peu cher"
+      ],
+      "traps": [
+        {
+          "match": "Je crains que c'est un peu cher",
+          "note": "Subjuntivo: ce soit."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar com tato: il me semble, je crains que, sauf erreur.",
+        "example": {
+          "target": "Sauf erreur de ma part, rien n'est signé.",
+          "native": "Salvo engano meu, nada está assinado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Defendendo um orçamento.",
+      "lines": [
+        {
+          "who": "Directrice",
+          "text": "Le projet est utile, mais cher."
+        }
+      ],
+      "answer": "Néanmoins, les bénéfices dépassent largement les coûts.",
+      "wrong": [
+        {
+          "text": "Du coup, c'est super, quoi.",
+          "note": "Muito informal."
+        },
+        {
+          "text": "En outre, mais non pas.",
+          "note": "Os conectores se atropelam."
+        }
+      ],
+      "followUp": {
+        "who": "Directrice",
+        "text": "Chiffrez-les."
+      },
+      "why": {
+        "rule": "Conectores formais: néanmoins, en outre, par conséquent, dès lors.",
+        "example": {
+          "target": "Par conséquent, la demande est rejetée.",
+          "native": "Por conseguinte, o pedido é negado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Reconstituem um incidente.",
+      "lines": [
+        {
+          "who": "Enquêteur",
+          "text": "Quand l'avez-vous vu ?"
+        }
+      ],
+      "answer": "Il m'a dit qu'il était passé la veille.",
+      "wrong": [
+        {
+          "text": "Il m'a dit qu'il passera la veille.",
+          "note": "Futuro não combina com a véspera."
+        },
+        {
+          "text": "Il m'a dit de passé hier demain.",
+          "note": "Frase sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Enquêteur",
+        "text": "C'est noté."
+      },
+      "why": {
+        "rule": "No relato, hier vira la veille e demain vira le lendemain.",
+        "example": {
+          "target": "Ce jour-là, tout a changé.",
+          "native": "Naquele dia, tudo mudou."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Nous vous prions de bien vouloir patienter.",
+      "accepted": [
+        "{Pedimos|Solicitamos|Rogamos} {que |}{o senhor|a senhora|você|que o senhor|que a senhora}{,|} {por favor, |}{aguarde|espere|que aguarde}"
+      ],
+      "traps": [
+        {
+          "match": "Pode ir embora",
+          "note": "Patienter é “aguardar”."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "Je n'ai pas le temps.",
+          "native": "Não tenho tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il a démenti avoir reçu de l'argent.",
+      "accepted": [
+        "{Ele |}{negou|desmentiu} {ter recebido|que tivesse recebido|que recebeu|que tenha recebido} dinheiro"
+      ],
+      "traps": [
+        {
+          "match": "Ele confirmou que recebeu",
+          "note": "Démentir é “negar”."
+        }
+      ],
+      "why": {
+        "rule": "Discurso indireto no passado: présent vira imparfait; futur vira conditionnel.",
+        "example": {
+          "target": "Elle a promis qu'elle viendrait.",
+          "native": "Ela prometeu que viria."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mesdames et messieurs, veuillez regagner vos véhicules : ta bagnole aussi, Didier.",
+      "question": "O que muda no fim do aviso?",
+      "answer": "O tom vira informal",
+      "wrong": [
+        {
+          "text": "O idioma",
+          "note": "Continua francês."
+        },
+        {
+          "text": "O local",
+          "note": "É o registro que muda."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "Je ne dispose pas du temps nécessaire.",
+          "native": "Não disponho do tempo necessário."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Accepteriez-vous de répondre à une seule question, en quarante parties ?",
+      "question": "O que há de irônico?",
+      "answer": "A única pergunta tem quarenta partes",
+      "wrong": [
+        {
+          "text": "Não há pergunta",
+          "note": "Há uma, muito longa."
+        },
+        {
+          "text": "São quarenta pessoas",
+          "note": "São partes."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta formal: inversão com hífen; a-t-il, va-t-elle.",
+        "example": {
+          "target": "Comment allez-vous ?",
+          "native": "Como vai o senhor?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il me semble que votre train est parti il y a deux jours.",
+      "question": "O que se informa com delicadeza?",
+      "answer": "Que o trem já foi há muito",
+      "wrong": [
+        {
+          "text": "Que o trem vai partir",
+          "note": "Ele partiu há dois dias."
+        },
+        {
+          "text": "Que o trem está atrasado",
+          "note": "Já partiu."
+        }
+      ],
+      "why": {
+        "rule": "Para discordar com tato: il me semble, je crains que, sauf erreur.",
+        "example": {
+          "target": "Je crains de ne pas partager cet avis.",
+          "native": "Receio não compartilhar essa opinião."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Néanmoins, nous maintenons notre position.",
+      "native": "Não obstante, mantemos nossa posição.",
+      "accepted": [
+        "Néanmoins, nous maintenons notre position."
+      ],
+      "traps": [
+        {
+          "match": "Néanmoins, nous maintenons notre pension",
+          "note": "Position é “posição”."
+        }
+      ],
+      "why": {
+        "rule": "Conectores formais: néanmoins, en outre, par conséquent, dès lors.",
+        "example": {
+          "target": "Néanmoins, des doutes subsistent.",
+          "native": "Não obstante, restam dúvidas."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je sollicite votre bienveillance.",
+      "native": "Peço sua compreensão.",
+      "accepted": [
+        "Je sollicite votre bienveillance."
+      ],
+      "traps": [
+        {
+          "match": "Je sollicite votre surveillance",
+          "note": "Bienveillance é boa vontade."
+        }
+      ],
+      "why": {
+        "rule": "Familiar, corrente e formal: bagnole, voiture, véhicule.",
+        "example": {
+          "target": "J'ai pas le temps.",
+          "native": "Não tenho tempo (fala informal)."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La veille, rien ne laissait prévoir l'orage.",
+      "native": "Na véspera, nada anunciava a tempestade.",
+      "accepted": [
+        "La veille, rien ne laissait prévoir l'orage."
+      ],
+      "traps": [
+        {
+          "match": "La ville, rien ne laissait prévoir l'orage",
+          "note": "Veille é “véspera”."
+        }
+      ],
+      "why": {
+        "rule": "No relato, hier vira la veille e demain vira le lendemain.",
+        "example": {
+          "target": "Il a dit qu'il était arrivé la veille.",
+          "native": "Disse que tinha chegado no dia anterior."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Permettez-moi de ne pas être tout à fait d'accord.",
+      "native": "Permita-me não concordar inteiramente.",
+      "why": {
+        "rule": "Para discordar com tato: il me semble, je crains que, sauf erreur.",
+        "example": {
+          "target": "Il me semble qu'il y a une erreur.",
+          "native": "Parece-me que há um erro."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Auriez-vous l'amabilité de fermer la porte ?",
+      "native": "O senhor teria a gentileza de fechar a porta?",
+      "why": {
+        "rule": "Pergunta formal: inversão com hífen; a-t-il, va-t-elle.",
+        "example": {
+          "target": "Avez-vous reçu ma lettre ?",
+          "native": "O senhor recebeu minha carta?"
+        }
+      }
+    }
+  ]
+}

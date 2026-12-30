@@ -1,0 +1,826 @@
+{
+  "id": "fr-a1-p8",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-a1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Soldes",
+      "text": "Pantalons à soixante-dix euros. Pulls à soixante euros. Le deuxième pull est gratuit.",
+      "question": "Quanto custam dois suéteres?",
+      "answer": "60 €",
+      "wrong": [
+        {
+          "text": "120 €",
+          "note": "O segundo é de graça."
+        },
+        {
+          "text": "70 €",
+          "note": "Esse é o preço da calça."
+        }
+      ],
+      "why": {
+        "rule": "60 soixante, 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix, 100 cent.",
+        "example": {
+          "target": "Soixante-quinze euros.",
+          "native": "Setenta e cinco euros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Étiquette",
+      "text": "Cette chemise est pour l'été. Ce pull est pour l'hiver. Ce chapeau est pour les photos.",
+      "question": "Qual peça é para o inverno?",
+      "answer": "O suéter",
+      "wrong": [
+        {
+          "text": "A camisa",
+          "note": "A camisa é para o verão."
+        },
+        {
+          "text": "O chapéu",
+          "note": "É para fotos."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Cette robe est chère.",
+          "native": "Este vestido é caro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Agenda",
+      "text": "Demain matin : acheter des chaussures. Demain soir : essayer de marcher avec. Après-demain : acheter des pantoufles.",
+      "question": "O que a pessoa vai fazer primeiro?",
+      "answer": "Comprar sapatos",
+      "wrong": [
+        {
+          "text": "Comprar pantufas",
+          "note": "Isso é depois de amanhã."
+        },
+        {
+          "text": "Andar com os sapatos",
+          "note": "Isso é à noite."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Nous allons partir.",
+          "native": "Vamos partir."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Panneau",
+      "text": "Vous pouvez regarder. Vous pouvez essayer. Vous ne pouvez pas manger ici.",
+      "question": "O que é proibido?",
+      "answer": "Comer",
+      "wrong": [
+        {
+          "text": "Experimentar",
+          "note": "Pode experimentar."
+        },
+        {
+          "text": "Olhar",
+          "note": "Pode olhar."
+        }
+      ],
+      "why": {
+        "rule": "Pouvoir e vouloir + infinitivo: je peux, tu peux, il peut; je veux, tu veux, il veut.",
+        "example": {
+          "target": "Je peux essayer ?",
+          "native": "Posso experimentar?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O vendedor quer saber seu tamanho.",
+      "lines": [
+        {
+          "who": "Vendeur",
+          "text": "Vous faites quelle taille ?"
+        }
+      ],
+      "answer": "Je fais du quarante.",
+      "wrong": [
+        {
+          "text": "J'ai quarante ans.",
+          "note": "A pergunta é sobre o tamanho."
+        },
+        {
+          "text": "Je suis quarante.",
+          "note": "Diga je fais du quarante."
+        }
+      ],
+      "followUp": {
+        "who": "Vendeur",
+        "text": "Voilà."
+      },
+      "why": {
+        "rule": "Quel, quelle, quels, quelles (qual, quais) concordam com o nome.",
+        "example": {
+          "target": "Quelle taille ?",
+          "native": "Que tamanho?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se o casaco está bom.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Ça va, le manteau ?"
+        }
+      ],
+      "answer": "Il est joli, mais trop grand.",
+      "wrong": [
+        {
+          "text": "Il est joli, mais très cher grand.",
+          "note": "Isso mistura caro e grande."
+        },
+        {
+          "text": "Elle est jolie, mais trop grande.",
+          "note": "Manteau é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Essaie l'autre."
+      },
+      "why": {
+        "rule": "Trop é “demais”; très é “muito”; assez é “bastante, o suficiente”.",
+        "example": {
+          "target": "C'est trop cher.",
+          "native": "É caro demais."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ma grand-mère a quatre-vingt-dix ans.",
+      "accepted": [
+        "{A minha|Minha} avó tem {noventa|90} anos"
+      ],
+      "traps": [
+        {
+          "match": "Minha avó tem oitenta anos",
+          "note": "Quatre-vingt-dix é 90."
+        }
+      ],
+      "why": {
+        "rule": "60 soixante, 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix, 100 cent.",
+        "example": {
+          "target": "Quatre-vingts ans.",
+          "native": "Oitenta anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je ne veux pas partir.",
+      "accepted": [
+        "{Eu |}não quero {partir|ir embora|viajar|ir}"
+      ],
+      "traps": [
+        {
+          "match": "Não posso partir",
+          "note": "Vouloir é “querer”."
+        }
+      ],
+      "why": {
+        "rule": "Pouvoir e vouloir + infinitivo: je peux, tu peux, il peut; je veux, tu veux, il veut.",
+        "example": {
+          "target": "Tu veux venir ?",
+          "native": "Você quer vir?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ces chaussures coûtent cent euros.",
+      "question": "Quanto custam os sapatos?",
+      "answer": "100 €",
+      "wrong": [
+        {
+          "text": "5 €",
+          "note": "Cent é cem; cinq é cinco."
+        },
+        {
+          "text": "60 €",
+          "note": "Ouça: cent."
+        }
+      ],
+      "why": {
+        "rule": "60 soixante, 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix, 100 cent.",
+        "example": {
+          "target": "Quatre-vingt-douze.",
+          "native": "Noventa e dois."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je vais prendre cette robe et ce pull, mais pas ce pantalon.",
+      "question": "O que a pessoa não vai levar?",
+      "answer": "A calça",
+      "wrong": [
+        {
+          "text": "O vestido",
+          "note": "O vestido ela leva."
+        },
+        {
+          "text": "O suéter",
+          "note": "O suéter ela leva."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Cet été.",
+          "native": "Este verão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Demain, je ne vais pas travailler. Je vais nager.",
+      "question": "O que a pessoa vai fazer amanhã?",
+      "answer": "Nadar",
+      "wrong": [
+        {
+          "text": "Trabalhar",
+          "note": "Ela não vai trabalhar."
+        },
+        {
+          "text": "Dormir",
+          "note": "Ela vai nadar."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa do futuro próximo, ne… pas envolve o verbo aller.",
+        "example": {
+          "target": "Nous n'allons pas sortir.",
+          "native": "Não vamos sair."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous allons manger à midi.",
+      "native": "Vamos comer ao meio-dia.",
+      "accepted": [
+        "Nous allons manger à midi."
+      ],
+      "traps": [
+        {
+          "match": "Nous allons mangez à midi",
+          "note": "Depois de allons, infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Je vais travailler.",
+          "native": "Vou trabalhar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cet homme est très grand.",
+      "native": "Este homem é muito alto.",
+      "accepted": [
+        "Cet homme est très grand."
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Ce pull est joli.",
+          "native": "Este suéter é bonito."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est combien, cette chemise ?",
+      "native": "Quanto é esta camisa?",
+      "accepted": [
+        "C'est combien, cette chemise ?"
+      ],
+      "traps": [
+        {
+          "match": "C'est combien cette chemin",
+          "note": "Chemise é camisa; chemin é caminho."
+        }
+      ],
+      "why": {
+        "rule": "Preço: c'est combien ? ou ça coûte combien ? Resposta: ça coûte… euros.",
+        "example": {
+          "target": "Ça coûte dix euros.",
+          "native": "Custa dez euros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ils ___ partir en juin.",
+      "native": "Eles vão partir em junho.",
+      "options": [
+        "vont",
+        "va",
+        "allez"
+      ],
+      "accepted": [
+        "vont"
+      ],
+      "traps": [
+        {
+          "match": "va",
+          "note": "Va é singular."
+        },
+        {
+          "match": "allez",
+          "note": "Allez é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Tu vas aimer.",
+          "native": "Você vai gostar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ chaussures sont neuves.",
+      "native": "Estes sapatos são novos.",
+      "options": [
+        "Ces",
+        "Ses",
+        "Cette"
+      ],
+      "accepted": [
+        "Ces"
+      ],
+      "traps": [
+        {
+          "match": "Ses",
+          "note": "Ses é “os dele, os dela”."
+        },
+        {
+          "match": "Cette",
+          "note": "Plural: ces."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Cette robe est chère.",
+          "native": "Este vestido é caro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ___ essayer cette robe ? (poder)",
+      "native": "Posso experimentar este vestido?",
+      "options": [
+        "peux",
+        "peut",
+        "pouvez"
+      ],
+      "accepted": [
+        "peux"
+      ],
+      "traps": [
+        {
+          "match": "peut",
+          "note": "Peut é para il e elle."
+        },
+        {
+          "match": "pouvez",
+          "note": "Pouvez é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Pouvoir e vouloir + infinitivo: je peux, tu peux, il peut; je veux, tu veux, il veut.",
+        "example": {
+          "target": "Vous pouvez payer ici.",
+          "native": "Pode pagar aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cent euros ? C'est ___ cher !",
+      "native": "Cem euros? É caro demais!",
+      "options": [
+        "trop",
+        "beaucoup",
+        "assez de"
+      ],
+      "accepted": [
+        "trop"
+      ],
+      "traps": [
+        {
+          "match": "beaucoup",
+          "note": "Antes de adjetivo não se usa beaucoup."
+        },
+        {
+          "match": "assez de",
+          "note": "Assez de vem antes de nome."
+        }
+      ],
+      "why": {
+        "rule": "Trop é “demais”; très é “muito”; assez é “bastante, o suficiente”.",
+        "example": {
+          "target": "C'est très joli.",
+          "native": "É muito bonito."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Quatre-vingt-douze” é:",
+      "answer": "92",
+      "wrong": [
+        {
+          "text": "82",
+          "note": "Douze é 12: 80 + 12."
+        },
+        {
+          "text": "72",
+          "note": "72 é soixante-douze."
+        }
+      ],
+      "why": {
+        "rule": "60 soixante, 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix, 100 cent.",
+        "example": {
+          "target": "Soixante-quinze euros.",
+          "native": "Setenta e cinco euros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "cet appartement",
+      "wrong": [
+        {
+          "text": "ce appartement",
+          "note": "Antes de vogal: cet."
+        },
+        {
+          "text": "cette appartement",
+          "note": "Appartement é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Cet été.",
+          "native": "Este verão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A negativa certa é:",
+      "answer": "Nous n'allons pas sortir.",
+      "wrong": [
+        {
+          "text": "Nous allons n'pas sortir.",
+          "note": "Ne e pas envolvem allons."
+        },
+        {
+          "text": "Nous n'allons sortir.",
+          "note": "Falta o pas."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Nous allons partir.",
+          "native": "Vamos partir."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je vais à visiter Lyon.",
+      "native": "Vou visitar Lyon.",
+      "accepted": [
+        "Je vais visiter Lyon"
+      ],
+      "traps": [
+        {
+          "match": "Je vais visite Lyon",
+          "note": "Infinitivo: visiter."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Je vais travailler.",
+          "native": "Vou trabalhar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Cette pantalon est noir.",
+      "native": "Esta calça é preta.",
+      "accepted": [
+        "Ce pantalon est noir"
+      ],
+      "traps": [
+        {
+          "match": "Cet pantalon est noir",
+          "note": "Cet é só antes de vogal ou h mudo."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Ce pull est joli.",
+          "native": "Este suéter é bonito."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quel est votre taille ?",
+      "native": "Qual é o seu tamanho?",
+      "accepted": [
+        "Quelle est votre taille"
+      ],
+      "traps": [
+        {
+          "match": "Quelle est ton taille",
+          "note": "Taille é feminino: ta ou votre."
+        }
+      ],
+      "why": {
+        "rule": "Quel, quelle, quels, quelles (qual, quais) concordam com o nome.",
+        "example": {
+          "target": "Quelles chaussures ?",
+          "native": "Quais sapatos?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quanto custa este vestido?",
+      "tokens": [
+        "Cette",
+        "robe",
+        "coûte",
+        "combien",
+        "ce",
+        "comment",
+        "coûtent"
+      ],
+      "accepted": [
+        "Cette robe coûte combien"
+      ],
+      "traps": [
+        {
+          "match": "Ce robe coûte combien",
+          "note": "Robe é feminino: cette."
+        }
+      ],
+      "why": {
+        "rule": "Preço: c'est combien ? ou ça coûte combien ? Resposta: ça coûte… euros.",
+        "example": {
+          "target": "Ils coûtent cinq euros.",
+          "native": "Eles custam cinco euros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou pagar o café.",
+      "tokens": [
+        "Je",
+        "vais",
+        "payer",
+        "le",
+        "café",
+        "à",
+        "paye",
+        "vas"
+      ],
+      "accepted": [
+        "Je vais payer le café"
+      ],
+      "traps": [
+        {
+          "match": "Je vais paye le café",
+          "note": "Infinitivo: payer."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Tu vas aimer.",
+          "native": "Você vai gostar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você quer vir com a gente?",
+      "tokens": [
+        "Tu",
+        "veux",
+        "venir",
+        "avec",
+        "nous",
+        "veut",
+        "de",
+        "viens"
+      ],
+      "accepted": [
+        "Tu veux venir avec nous"
+      ],
+      "traps": [
+        {
+          "match": "Tu veux viens avec nous",
+          "note": "Infinitivo: venir."
+        }
+      ],
+      "why": {
+        "rule": "Pouvoir e vouloir + infinitivo: je peux, tu peux, il peut; je veux, tu veux, il veut.",
+        "example": {
+          "target": "Je peux essayer ?",
+          "native": "Posso experimentar?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Amanhã vou sair.",
+      "accepted": [
+        "Demain je vais sortir",
+        "Je vais sortir demain"
+      ],
+      "traps": [
+        {
+          "match": "Demain je vais à sortir",
+          "note": "Sem à."
+        }
+      ],
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Nous allons partir.",
+          "native": "Vamos partir."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Este vestido é bonito.",
+      "accepted": [
+        "Cette robe est jolie"
+      ],
+      "traps": [
+        {
+          "match": "Ce robe est joli",
+          "note": "Robe é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Este, esse: ce (masculino), cet (masculino antes de vogal ou h mudo), cette (feminino), ces (plural).",
+        "example": {
+          "target": "Cette robe est chère.",
+          "native": "Este vestido é caro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É caro demais.",
+      "accepted": [
+        "C'est trop cher"
+      ],
+      "traps": [
+        {
+          "match": "C'est beaucoup cher",
+          "note": "“Demais” é trop."
+        }
+      ],
+      "why": {
+        "rule": "Trop é “demais”; très é “muito”; assez é “bastante, o suficiente”.",
+        "example": {
+          "target": "C'est assez grand.",
+          "native": "É grande o bastante."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ça coûte combien, ce pull ?",
+      "native": "Quanto custa este suéter?",
+      "why": {
+        "rule": "Preço: c'est combien ? ou ça coûte combien ? Resposta: ça coûte… euros.",
+        "example": {
+          "target": "C'est combien ?",
+          "native": "Quanto é?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Demain, nous allons visiter le musée.",
+      "native": "Amanhã vamos visitar o museu.",
+      "why": {
+        "rule": "Futuro próximo: aller no presente + infinitivo.",
+        "example": {
+          "target": "Je vais travailler.",
+          "native": "Vou trabalhar."
+        }
+      }
+    }
+  ]
+}

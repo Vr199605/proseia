@@ -37,6 +37,8 @@ export interface Attempt {
   position: number
   /** O aluno não pode ouvir: a escuta sai da prova inteira e aparece como não avaliada. */
   noListening: boolean
+  /** Idioma das explicações em que a prova começou. A correção e o texto ficam nele até a entrega. */
+  native?: Lang
 }
 
 export interface SkillScore { correct: number; total: number }
@@ -116,7 +118,8 @@ const given = (a: Answer | undefined) => (a?.kind === 'text' || a?.kind === 'wri
 /** Arredonda para baixo: 74,9% nunca aparece como 75% ao lado de "não passou". */
 export const percent = (s: SkillScore) => (s.total ? Math.floor((s.correct / s.total) * 100) : 0)
 
-export function finishExam(exam: Exam, a: Attempt, now: Date, native: Lang = 'pt'): ExamRecord {
+export function finishExam(exam: Exam, a: Attempt, now: Date, fallback: Lang = 'pt'): ExamRecord {
+  const native = a.native ?? fallback
   const rules = RULES[exam.kind]
   const bySkill: ExamRecord['bySkill'] = { reading: null, listening: null, grammar: null, writing: null }
   const wrong: ExamRecord['wrong'] = []

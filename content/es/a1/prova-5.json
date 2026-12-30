@@ -328,14 +328,10 @@
       "audio": "Qué película tan graciosa.",
       "native": "Que filme engraçado.",
       "accepted": [
-        "Qué película tan graciosa@@¡Qué película tan graciosa!"
+        "Qué película tan graciosa",
+        "¡Qué película tan graciosa!"
       ],
-      "traps": [
-        {
-          "match": "Que película tan graciosa",
-          "note": "Exclamação: qué, com acento."
-        }
-      ],
+      "traps": [],
       "why": {
         "rule": "No lazer: aburrido é entediado ou chato, divertido é divertido, gracioso é engraçado, ligar é paquerar, pelado é sem cabelo ou descascado.",
         "example": {

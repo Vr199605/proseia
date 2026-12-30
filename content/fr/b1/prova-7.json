@@ -1,0 +1,832 @@
+{
+  "id": "fr-b1-p7",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-b1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "Boulangerie cherche personne ponctuelle, capable de se lever à trois heures et de ne pas manger la marchandise.",
+      "question": "O que se exige?",
+      "answer": "Acordar muito cedo",
+      "wrong": [
+        {
+          "text": "Saber dirigir",
+          "note": "Não se pede isso."
+        },
+        {
+          "text": "Falar inglês",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Para falar de si: je suis capable de, j'ai l'habitude de, je m'occupe de.",
+        "example": {
+          "target": "Je m'occupe des commandes.",
+          "native": "Cuido dos pedidos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Réponse",
+      "text": "Nous avons lu votre candidature avec intérêt. Le poste est déjà pris, mais nous gardons votre dossier pendant six mois.",
+      "question": "Qual é a situação da vaga?",
+      "answer": "Já foi preenchida",
+      "wrong": [
+        {
+          "text": "Está aberta",
+          "note": "Le poste est pris."
+        },
+        {
+          "text": "Foi cancelada",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Na carta formal: Madame, Monsieur, je me permets de, je vous prie d'agréer.",
+        "example": {
+          "target": "Je me permets de vous écrire.",
+          "native": "Tomo a liberdade de lhe escrever."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courriel",
+      "text": "Je serai en congé dans une semaine, pour quinze jours. Envoyez-moi vos dossiers avant vendredi.",
+      "question": "Quanto duram as férias?",
+      "answer": "Quinze dias",
+      "wrong": [
+        {
+          "text": "Uma semana",
+          "note": "É quando começam."
+        },
+        {
+          "text": "Até sexta",
+          "note": "Sexta é o prazo dos processos."
+        }
+      ],
+      "why": {
+        "rule": "Il y a indica há quanto tempo; dans indica daqui a quanto; en, quanto leva.",
+        "example": {
+          "target": "Je finis dans une heure.",
+          "native": "Termino daqui a uma hora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Témoignage",
+      "text": "J'ai obtenu une augmentation en demandant simplement. Mon collègue a obtenu la même en pleurant.",
+      "question": "Como quem fala conseguiu o aumento?",
+      "answer": "Pedindo",
+      "wrong": [
+        {
+          "text": "Chorando",
+          "note": "Esse foi o colega."
+        },
+        {
+          "text": "Pedindo demissão",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "En arrivant, dis bonjour.",
+          "native": "Ao chegar, diga bom-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En ___ la porte, il a vu le patron. (ouvrir)",
+      "native": "Abrindo a porta, ele viu o chefe.",
+      "options": [
+        "ouvrant",
+        "ouvrir",
+        "ouvert"
+      ],
+      "accepted": [
+        "ouvrant"
+      ],
+      "traps": [
+        {
+          "match": "ouvrir",
+          "note": "En + forma em -ant."
+        },
+        {
+          "match": "ouvert",
+          "note": "Isso é particípio passado."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Elle a appris en regardant.",
+          "native": "Ela aprendeu olhando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cette lettre, je ___ leur ai envoyée.",
+      "native": "Essa carta, enviei a eles.",
+      "options": [
+        "la",
+        "lui",
+        "le"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "traps": [
+        {
+          "match": "lui",
+          "note": "Falta o objeto direto."
+        },
+        {
+          "match": "le",
+          "note": "Lettre é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Com lui e leur, le, la, les vêm primeiro.",
+        "example": {
+          "target": "Je le lui donne.",
+          "native": "Eu o dou a ele."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle habite ici ___ 2020.",
+      "native": "Ela mora aqui desde 2020.",
+      "options": [
+        "depuis",
+        "pendant",
+        "il y a"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "traps": [
+        {
+          "match": "pendant",
+          "note": "Pendant indica duração fechada."
+        },
+        {
+          "match": "il y a",
+          "note": "Il y a pede uma quantidade de tempo."
+        }
+      ],
+      "why": {
+        "rule": "Depuis para o que continua; pendant para duração fechada; pour para previsão.",
+        "example": {
+          "target": "Je travaille ici depuis deux ans.",
+          "native": "Trabalho aqui há dois anos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le train part ___ cinq minutes.",
+      "native": "O trem sai daqui a cinco minutos.",
+      "options": [
+        "dans",
+        "en",
+        "depuis"
+      ],
+      "accepted": [
+        "dans"
+      ],
+      "traps": [
+        {
+          "match": "en",
+          "note": "En é o tempo gasto."
+        },
+        {
+          "match": "depuis",
+          "note": "Depuis olha para o passado."
+        }
+      ],
+      "why": {
+        "rule": "Il y a indica há quanto tempo; dans indica daqui a quanto; en, quanto leva.",
+        "example": {
+          "target": "Je l'ai fait en dix minutes.",
+          "native": "Fiz em dez minutos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Cuidar de” é:",
+      "answer": "s'occuper de",
+      "wrong": [
+        {
+          "text": "occuper à",
+          "note": "Occuper à tem outro sentido."
+        },
+        {
+          "text": "soigner de",
+          "note": "Soigner é tratar e não leva de."
+        }
+      ],
+      "why": {
+        "rule": "Para falar de si: je suis capable de, j'ai l'habitude de, je m'occupe de.",
+        "example": {
+          "target": "Je suis capable de travailler en équipe.",
+          "native": "Sou capaz de trabalhar em equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual a ordem correta?",
+      "answer": "Il nous le dit.",
+      "wrong": [
+        {
+          "text": "Il le nous dit.",
+          "note": "Nous vem antes."
+        },
+        {
+          "text": "Il dit nous le.",
+          "note": "Os pronomes vêm antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Dois pronomes: me, te, nous, vous antes de le, la, les.",
+        "example": {
+          "target": "Je te les envoie.",
+          "native": "Eu os envio a você."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Gérondif de “être”:",
+      "answer": "en étant",
+      "wrong": [
+        {
+          "text": "en êtant",
+          "note": "A forma é étant, com é."
+        },
+        {
+          "text": "en soyant",
+          "note": "Não existe."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Il travaille en chantant.",
+          "native": "Ele trabalha cantando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il mange en regarde la télé.",
+      "native": "Ele come vendo televisão.",
+      "accepted": [
+        "Il mange en regardant la télé"
+      ],
+      "traps": [
+        {
+          "match": "Il mange en regarder la télé",
+          "note": "En + -ant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "En arrivant, dis bonjour.",
+          "native": "Ao chegar, diga bom-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je le te promets.",
+      "native": "Eu te prometo isso.",
+      "accepted": [
+        "Je te le promets"
+      ],
+      "traps": [
+        {
+          "match": "Je te lui promets",
+          "note": "Te antes de le."
+        }
+      ],
+      "why": {
+        "rule": "Dois pronomes: me, te, nous, vous antes de le, la, les.",
+        "example": {
+          "target": "On nous l'a dit.",
+          "native": "Disseram-nos isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il travaille là il y a un an.",
+      "native": "Ele trabalha lá há um ano.",
+      "accepted": [
+        "Il travaille là depuis un an"
+      ],
+      "traps": [
+        {
+          "match": "Il travaille là pendant un an depuis",
+          "note": "Ação em curso: depuis."
+        }
+      ],
+      "why": {
+        "rule": "Depuis para o que continua; pendant para duração fechada; pour para previsão.",
+        "example": {
+          "target": "J'ai travaillé pendant un an.",
+          "native": "Trabalhei durante um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele trabalha cantando.",
+      "tokens": [
+        "Il",
+        "travaille",
+        "en",
+        "chantant",
+        "chante",
+        "chanter",
+        "de"
+      ],
+      "accepted": [
+        "Il travaille en chantant"
+      ],
+      "traps": [
+        {
+          "match": "Il travaille en chanter",
+          "note": "En + chantant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Elle a appris en regardant.",
+          "native": "Ela aprendeu olhando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu os entreguei a ele.",
+      "tokens": [
+        "Je",
+        "les",
+        "lui",
+        "ai",
+        "donnés",
+        "leur",
+        "la",
+        "à"
+      ],
+      "accepted": [
+        "Je les lui ai donnés"
+      ],
+      "traps": [
+        {
+          "match": "Je lui les ai donnés",
+          "note": "Les antes de lui."
+        }
+      ],
+      "why": {
+        "rule": "Com lui e leur, le, la, les vêm primeiro.",
+        "example": {
+          "target": "Nous la leur expliquons.",
+          "native": "Nós a explicamos a eles."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estudo francês há um mês.",
+      "tokens": [
+        "J'étudie",
+        "le",
+        "français",
+        "depuis",
+        "un",
+        "mois",
+        "pendant",
+        "ai",
+        "moi"
+      ],
+      "accepted": [
+        "J'étudie le français depuis un mois"
+      ],
+      "traps": [
+        {
+          "match": "J'ai étudié le français depuis un mois",
+          "note": "Ação em curso: presente."
+        }
+      ],
+      "why": {
+        "rule": "Depuis para o que continua; pendant para duração fechada; pour para previsão.",
+        "example": {
+          "target": "Je pars pour six mois.",
+          "native": "Vou por seis meses."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ouço música trabalhando.",
+      "accepted": [
+        "J'écoute de la musique en travaillant"
+      ],
+      "traps": [
+        {
+          "match": "J'écoute de la musique en travailler",
+          "note": "En travaillant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Il travaille en chantant.",
+          "native": "Ele trabalha cantando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele me explicou isso.",
+      "accepted": [
+        "Il me l'a expliqué"
+      ],
+      "traps": [
+        {
+          "match": "Il m'a expliqué le",
+          "note": "O pronome vem antes: me l'a."
+        }
+      ],
+      "why": {
+        "rule": "Dois pronomes: me, te, nous, vous antes de le, la, les.",
+        "example": {
+          "target": "Il me le donne.",
+          "native": "Ele o dá a mim."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Cheguei há dez minutos.",
+      "accepted": [
+        "Je suis {arrivé|arrivée} il y a dix minutes"
+      ],
+      "traps": [
+        {
+          "match": "Je suis arrivé depuis dix minutes",
+          "note": "Momento passado: il y a."
+        }
+      ],
+      "why": {
+        "rule": "Il y a indica há quanto tempo; dans indica daqui a quanto; en, quanto leva.",
+        "example": {
+          "target": "J'ai commencé il y a un mois.",
+          "native": "Comecei há um mês."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam como você se machucou.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Comment tu t'es fait mal ?"
+        }
+      ],
+      "answer": "En portant tous les dossiers d'un coup.",
+      "wrong": [
+        {
+          "text": "En porter tous les dossiers.",
+          "note": "En + -ant."
+        },
+        {
+          "text": "En porté les dossiers demain.",
+          "note": "Precisa de portant."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Quel héros."
+      },
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "En arrivant, dis bonjour.",
+          "native": "Ao chegar, diga bom-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um cliente pergunta há quanto a loja existe.",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "Vous êtes ouverts depuis longtemps ?"
+        }
+      ],
+      "answer": "Depuis six ans, au mois de mars.",
+      "wrong": [
+        {
+          "text": "Pendant six ans, au mois de mars.",
+          "note": "Ainda aberto: depuis."
+        },
+        {
+          "text": "Dans six ans.",
+          "note": "Dans é “daqui a”."
+        }
+      ],
+      "followUp": {
+        "who": "Client",
+        "text": "Félicitations."
+      },
+      "why": {
+        "rule": "Depuis para o que continua; pendant para duração fechada; pour para previsão.",
+        "example": {
+          "target": "Je travaille ici depuis deux ans.",
+          "native": "Trabalho aqui há dois anos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je vous le confirme par courriel.",
+      "accepted": [
+        "{Eu |}{lhe |te |}{confirmo|confirmo-lhe} {isso |}por e-mail{ para você| para o senhor|}"
+      ],
+      "traps": [
+        {
+          "match": "Confirme para mim por e-mail",
+          "note": "Quem confirma é quem fala."
+        }
+      ],
+      "why": {
+        "rule": "Dois pronomes: me, te, nous, vous antes de le, la, les.",
+        "example": {
+          "target": "Je te les envoie.",
+          "native": "Eu os envio a você."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "On apprend en faisant des erreurs.",
+      "accepted": [
+        "{Aprende-se|A gente aprende|Aprendemos|Se aprende} {errando|cometendo erros|fazendo erros}"
+      ],
+      "traps": [
+        {
+          "match": "Quem aprende não erra",
+          "note": "En faisant des erreurs é “errando”."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Elle a appris en regardant.",
+          "native": "Ela aprendeu olhando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La photo ? Je la leur ai montrée pendant la réunion, par accident.",
+      "question": "O que aconteceu na reunião?",
+      "answer": "A foto foi mostrada sem querer",
+      "wrong": [
+        {
+          "text": "A foto sumiu",
+          "note": "Ouça: montrée."
+        },
+        {
+          "text": "A reunião foi cancelada",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Com lui e leur, le, la, les vêm primeiro.",
+        "example": {
+          "target": "Tu les lui as envoyés ?",
+          "native": "Você os enviou a ele?"
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle est capable de répondre au téléphone, d'écrire un courriel et de boire son café en même temps.",
+      "question": "O que ela consegue fazer?",
+      "answer": "Várias coisas ao mesmo tempo",
+      "wrong": [
+        {
+          "text": "Falar três línguas",
+          "note": "Não se fala em línguas."
+        },
+        {
+          "text": "Só atender o telefone",
+          "note": "São três ações."
+        }
+      ],
+      "why": {
+        "rule": "Para falar de si: je suis capable de, j'ai l'habitude de, je m'occupe de.",
+        "example": {
+          "target": "J'ai l'habitude de parler au public.",
+          "native": "Estou acostumado a falar em público."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Veuillez envoyer votre lettre de motivation avant le trente juin.",
+      "question": "Qual é o prazo?",
+      "answer": "Trinta de junho",
+      "wrong": [
+        {
+          "text": "Treze de junho",
+          "note": "Ouça: trente."
+        },
+        {
+          "text": "Três de junho",
+          "note": "Trente é 30."
+        }
+      ],
+      "why": {
+        "rule": "Na carta formal: Madame, Monsieur, je me permets de, je vous prie d'agréer.",
+        "example": {
+          "target": "Veuillez trouver mon CV ci-joint.",
+          "native": "Segue anexo meu currículo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "En attendant, asseyez-vous.",
+      "native": "Enquanto espera, sente-se.",
+      "accepted": [
+        "En attendant, asseyez-vous."
+      ],
+      "traps": [
+        {
+          "match": "En entendant, asseyez-vous",
+          "note": "Attendre é “esperar”; entendre é “ouvir”."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "Il travaille en chantant.",
+          "native": "Ele trabalha cantando."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je te le promets.",
+      "native": "Eu te prometo.",
+      "accepted": [
+        "Je te le promets."
+      ],
+      "traps": [
+        {
+          "match": "Je te le permets",
+          "note": "Promettre é “prometer”; permettre é “permitir”."
+        }
+      ],
+      "why": {
+        "rule": "Dois pronomes: me, te, nous, vous antes de le, la, les.",
+        "example": {
+          "target": "On nous l'a dit.",
+          "native": "Disseram-nos isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Veuillez patienter un instant.",
+      "native": "Queira aguardar um instante.",
+      "accepted": [
+        "Veuillez patienter un instant."
+      ],
+      "traps": [
+        {
+          "match": "Veuillez partir un instant",
+          "note": "Patienter é “aguardar”."
+        }
+      ],
+      "why": {
+        "rule": "Na carta formal: Madame, Monsieur, je me permets de, je vous prie d'agréer.",
+        "example": {
+          "target": "Dans l'attente de votre réponse.",
+          "native": "No aguardo de sua resposta."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "En arrivant, j'ai salué tout le monde.",
+      "native": "Ao chegar, cumprimentei todos.",
+      "why": {
+        "rule": "Gérondif: en + radical de nous no presente + -ant.",
+        "example": {
+          "target": "En arrivant, dis bonjour.",
+          "native": "Ao chegar, diga bom-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'ai un entretien dans deux jours.",
+      "native": "Tenho uma entrevista daqui a dois dias.",
+      "why": {
+        "rule": "Il y a indica há quanto tempo; dans indica daqui a quanto; en, quanto leva.",
+        "example": {
+          "target": "Je finis dans une heure.",
+          "native": "Termino daqui a uma hora."
+        }
+      }
+    }
+  ]
+}

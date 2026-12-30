@@ -1,0 +1,838 @@
+{
+  "id": "fr-b2-p3",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-b2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "Si la mairie avait réparé le trou en mars, mon vélo serait encore entier.",
+      "question": "O buraco foi consertado em março?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "A hipótese indica o contrário."
+        },
+        {
+          "text": "Era uma bicicleta nova",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si j'avais su, je serais venu.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Vous auriez dû rendre ces livres en mai. Nous sommes en décembre, et ils nous manquent.",
+      "question": "Quando deveriam ter sido devolvidos?",
+      "answer": "Em maio",
+      "wrong": [
+        {
+          "text": "Em dezembro",
+          "note": "Dezembro é agora."
+        },
+        {
+          "text": "Não há prazo",
+          "note": "Havia prazo."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "Tu n'aurais pas dû crier.",
+          "native": "Você não deveria ter gritado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Je regrette que nous n'ayons pas pu nous voir. J'ai gardé les chocolats, enfin, la boîte.",
+      "question": "O que aconteceu com os chocolates?",
+      "answer": "Foram comidos",
+      "wrong": [
+        {
+          "text": "Estão intactos",
+          "note": "Só restou a caixa."
+        },
+        {
+          "text": "Foram enviados",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Regretter de + infinitivo passado; regretter que + subjuntivo passado.",
+        "example": {
+          "target": "Je regrette d'avoir menti.",
+          "native": "Lamento ter mentido."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sport",
+      "text": "Le capitaine se serait blessé à l'entraînement. Le club refuse de commenter.",
+      "question": "A lesão está confirmada?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "O condicional e o silêncio indicam dúvida."
+        },
+        {
+          "text": "Ele não treina",
+          "note": "Teria se ferido no treino."
+        }
+      ],
+      "why": {
+        "rule": "Na imprensa, o condicional passado indica informação não confirmada.",
+        "example": {
+          "target": "L'accident aurait fait deux blessés.",
+          "native": "O acidente teria deixado dois feridos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle ___ restée plus longtemps avec plaisir.",
+      "native": "Ela teria ficado mais tempo com prazer.",
+      "options": [
+        "serait",
+        "aurait",
+        "sera"
+      ],
+      "accepted": [
+        "serait"
+      ],
+      "traps": [
+        {
+          "match": "aurait",
+          "note": "Rester usa être."
+        },
+        {
+          "match": "sera",
+          "note": "Condicional, não futuro."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel passé: aurais ou serais + particípio.",
+        "example": {
+          "target": "Nous aurions pu gagner.",
+          "native": "Poderíamos ter ganhado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si tu ___ venu, tu aurais ri.",
+      "native": "Se você tivesse vindo, teria rido.",
+      "options": [
+        "étais",
+        "serais",
+        "avais"
+      ],
+      "accepted": [
+        "étais"
+      ],
+      "traps": [
+        {
+          "match": "serais",
+          "note": "Depois de si não vai condicional."
+        },
+        {
+          "match": "avais",
+          "note": "Venir usa être."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si tu avais appelé, je t'aurais aidé.",
+          "native": "Se você tivesse ligado, eu teria ajudado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il aurait ___ se blesser.",
+      "native": "Ele poderia ter se machucado.",
+      "options": [
+        "pu",
+        "peut",
+        "pouvoir"
+      ],
+      "accepted": [
+        "pu"
+      ],
+      "traps": [
+        {
+          "match": "peut",
+          "note": "Precisa do particípio."
+        },
+        {
+          "match": "pouvoir",
+          "note": "Depois de aurait: particípio."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais pu + infinitivo: eu poderia ter.",
+        "example": {
+          "target": "Tu aurais pu m'écrire.",
+          "native": "Você poderia ter me escrito."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le musée ___ perdu trois tableaux, selon la radio.",
+      "native": "O museu teria perdido três quadros, segundo o rádio.",
+      "options": [
+        "aurait",
+        "serait",
+        "aura"
+      ],
+      "accepted": [
+        "aurait"
+      ],
+      "traps": [
+        {
+          "match": "serait",
+          "note": "Perdre usa avoir."
+        },
+        {
+          "match": "aura",
+          "note": "Para boato: condicional."
+        }
+      ],
+      "why": {
+        "rule": "Na imprensa, o condicional passado indica informação não confirmada.",
+        "example": {
+          "target": "Le ministre aurait démissionné.",
+          "native": "O ministro teria renunciado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Eu não deveria ter comido tanto” é:",
+      "answer": "Je n'aurais pas dû tant manger.",
+      "wrong": [
+        {
+          "text": "Je ne devrais pas tant manger.",
+          "note": "Isso é presente."
+        },
+        {
+          "text": "Je n'aurais pas dû tant mangé.",
+          "note": "Depois de dû: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "Ils auraient dû nous prévenir.",
+          "native": "Eles deveriam ter nos avisado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Si + plus-que-parfait pode vir com:",
+      "answer": "conditionnel présent ou passé",
+      "wrong": [
+        {
+          "text": "futur simple",
+          "note": "Não combina."
+        },
+        {
+          "text": "subjonctif",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait com condicional presente: passado que afeta o presente.",
+        "example": {
+          "target": "Si j'avais dormi, je ne serais pas fatigué.",
+          "native": "Se eu tivesse dormido, não estaria cansado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O particípio de “venir” no feminino:",
+      "answer": "venue",
+      "wrong": [
+        {
+          "text": "venu",
+          "note": "Falta o e do feminino."
+        },
+        {
+          "text": "venie",
+          "note": "Não existe."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel passé: aurais ou serais + particípio.",
+        "example": {
+          "target": "J'aurais aimé voir ça.",
+          "native": "Eu teria gostado de ver isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Si nous avions su, nous avions aidé.",
+      "native": "Se soubéssemos, teríamos ajudado.",
+      "accepted": [
+        "Si nous avions su nous aurions aidé"
+      ],
+      "traps": [
+        {
+          "match": "Si nous avions su nous aurons aidé",
+          "note": "Condicional: aurions."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "S'il était parti plus tôt, il aurait eu le train.",
+          "native": "Se tivesse saído mais cedo, teria pegado o trem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu aurais pu m'écrit.",
+      "native": "Você poderia ter me escrito.",
+      "accepted": [
+        "Tu aurais pu m'écrire"
+      ],
+      "traps": [
+        {
+          "match": "Tu aurais pu m'écrite",
+          "note": "Depois de pu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais pu + infinitivo: eu poderia ter.",
+        "example": {
+          "target": "On aurait pu éviter ça.",
+          "native": "Poderíamos ter evitado isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle aurait tombée sans la rampe.",
+      "native": "Ela teria caído sem o corrimão.",
+      "accepted": [
+        "Elle serait tombée sans la rampe"
+      ],
+      "traps": [
+        {
+          "match": "Elle serait tomber sans la rampe",
+          "note": "Particípio: tombée."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel passé: aurais ou serais + particípio.",
+        "example": {
+          "target": "Elle serait restée.",
+          "native": "Ela teria ficado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se eu soubesse, teria ficado.",
+      "tokens": [
+        "Si",
+        "j'avais",
+        "su",
+        "je",
+        "serais",
+        "resté",
+        "aurais",
+        "avais",
+        "su'il"
+      ],
+      "accepted": [
+        "Si j'avais su je serais resté"
+      ],
+      "traps": [
+        {
+          "match": "Si j'aurais su je serais resté",
+          "note": "Si j'avais su."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si j'avais su, je serais venu.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Poderíamos ter evitado isso.",
+      "tokens": [
+        "On",
+        "aurait",
+        "pu",
+        "éviter",
+        "ça",
+        "est",
+        "pouvoir",
+        "évité"
+      ],
+      "accepted": [
+        "On aurait pu éviter ça"
+      ],
+      "traps": [
+        {
+          "match": "On aurait pu évité ça",
+          "note": "Depois de pu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais pu + infinitivo: eu poderia ter.",
+        "example": {
+          "target": "Il aurait pu se blesser.",
+          "native": "Ele poderia ter se machucado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Lamento que ele não tenha vindo.",
+      "tokens": [
+        "Je",
+        "regrette",
+        "qu'il",
+        "ne",
+        "soit",
+        "pas",
+        "venu",
+        "ait",
+        "est",
+        "venir"
+      ],
+      "accepted": [
+        "Je regrette qu'il ne soit pas venu"
+      ],
+      "traps": [
+        {
+          "match": "Je regrette qu'il ne est pas venu",
+          "note": "Subjuntivo: ne soit pas venu."
+        }
+      ],
+      "why": {
+        "rule": "Regretter de + infinitivo passado; regretter que + subjuntivo passado.",
+        "example": {
+          "target": "Je regrette qu'il soit parti.",
+          "native": "Lamento que ele tenha ido embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu deveria ter ligado.",
+      "accepted": [
+        "J'aurais dû {appeler|téléphoner}"
+      ],
+      "traps": [
+        {
+          "match": "J'aurais dû appelé",
+          "note": "Infinitivo depois de dû."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "J'aurais dû réserver.",
+          "native": "Eu deveria ter reservado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você poderia ter me dito.",
+      "accepted": [
+        "Tu aurais pu me le dire",
+        "Vous auriez pu me le dire",
+        "Tu aurais pu me dire",
+        "Vous auriez pu me dire"
+      ],
+      "traps": [
+        {
+          "match": "Tu aurais pu me le dit",
+          "note": "Infinitivo: dire."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais pu + infinitivo: eu poderia ter.",
+        "example": {
+          "target": "Tu aurais pu m'écrire.",
+          "native": "Você poderia ter me escrito."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela teria ficado com a gente.",
+      "accepted": [
+        "Elle serait restée avec nous"
+      ],
+      "traps": [
+        {
+          "match": "Elle aurait restée avec nous",
+          "note": "Rester usa être."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel passé: aurais ou serais + particípio.",
+        "example": {
+          "target": "Nous aurions pu gagner.",
+          "native": "Poderíamos ter ganhado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você não trouxe guarda-chuva.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu es trempé !"
+        }
+      ],
+      "answer": "Si j'avais regardé la météo, j'aurais pris un parapluie.",
+      "wrong": [
+        {
+          "text": "Si je regardais demain, je prends.",
+          "note": "Fala-se do passado."
+        },
+        {
+          "text": "Si j'aurais regardé, je prenais.",
+          "note": "Si + plus-que-parfait."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Voilà une serviette."
+      },
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si tu avais appelé, je t'aurais aidé.",
+          "native": "Se você tivesse ligado, eu teria ajudado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um jantar quase deu errado.",
+      "lines": [
+        {
+          "who": "Invité",
+          "text": "C'était délicieux."
+        }
+      ],
+      "answer": "Merci, mais sans le traiteur, vous auriez mangé des pâtes.",
+      "wrong": [
+        {
+          "text": "Merci, sinon traiteur avez mangé.",
+          "note": "Faltam a estrutura e o condicional."
+        },
+        {
+          "text": "Merci, sans que le traiteur, vous mangez.",
+          "note": "Sans + nome."
+        }
+      ],
+      "followUp": {
+        "who": "Invité",
+        "text": "J'aime aussi les pâtes."
+      },
+      "why": {
+        "rule": "Sans, avec e sinon também expressam hipótese.",
+        "example": {
+          "target": "Sans toi, j'aurais abandonné.",
+          "native": "Sem você, eu teria desistido."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "S'il avait plu, nous serions restés à la maison.",
+      "accepted": [
+        "Se {tivesse chovido|chovesse}, {nós |a gente |}{teríamos ficado|ficaríamos|teria ficado|ficaria} em casa"
+      ],
+      "traps": [
+        {
+          "match": "Choveu e ficamos em casa",
+          "note": "É uma hipótese: não choveu."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "S'il était parti plus tôt, il aurait eu le train.",
+          "native": "Se tivesse saído mais cedo, teria pegado o trem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si tu m'avais écouté, tu n'aurais pas ce problème.",
+      "accepted": [
+        "Se você tivesse me {escutado|ouvido}, {você |}não {teria|estaria com|estaria tendo} {esse|este} problema"
+      ],
+      "traps": [
+        {
+          "match": "Você ouviu e está tudo bem",
+          "note": "A frase indica que não ouviu."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait com condicional presente: passado que afeta o presente.",
+        "example": {
+          "target": "Si elle avait étudié, elle aurait un autre poste.",
+          "native": "Se tivesse estudado, teria outro cargo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si les pompiers étaient arrivés dix minutes plus tard, la maison aurait brûlé.",
+      "question": "A casa queimou?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Eles chegaram a tempo."
+        },
+        {
+          "text": "Só em dez minutos",
+          "note": "É uma hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si j'avais su, je serais venu.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tu aurais dû me dire que ton chien n'aimait pas les chapeaux.",
+      "question": "Do que o cachorro não gosta?",
+      "answer": "De chapéus",
+      "wrong": [
+        {
+          "text": "De visitas",
+          "note": "Ouça: chapeaux."
+        },
+        {
+          "text": "De sapatos",
+          "note": "São chapéus."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "Tu n'aurais pas dû crier.",
+          "native": "Você não deveria ter gritado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si j'avais appris à cuisiner, je ne commanderais pas des pizzas tous les soirs.",
+      "question": "O que a pessoa faz toda noite?",
+      "answer": "Pede pizza",
+      "wrong": [
+        {
+          "text": "Cozinha",
+          "note": "Ela não aprendeu."
+        },
+        {
+          "text": "Aprende a cozinhar",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait com condicional presente: passado que afeta o presente.",
+        "example": {
+          "target": "Si nous étions partis hier, nous serions à Paris.",
+          "native": "Se tivéssemos saído ontem, estaríamos em Paris."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "S'il avait su nager, il aurait sauté.",
+      "native": "Se ele soubesse nadar, teria pulado.",
+      "accepted": [
+        "S'il avait su nager, il aurait sauté."
+      ],
+      "traps": [
+        {
+          "match": "S'il avait su nager, il aurait chanté",
+          "note": "Sauter é “pular”."
+        }
+      ],
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "Si tu avais appelé, je t'aurais aidé.",
+          "native": "Se você tivesse ligado, eu teria ajudado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous aurions dû partir avant la nuit.",
+      "native": "Deveríamos ter saído antes da noite.",
+      "accepted": [
+        "Nous aurions dû partir avant la nuit."
+      ],
+      "traps": [
+        {
+          "match": "Nous aurions dû partir avant la nuée",
+          "note": "Nuit é “noite”."
+        }
+      ],
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "Ils auraient dû nous prévenir.",
+          "native": "Eles deveriam ter nos avisado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Elle regrette d'avoir vendu sa maison.",
+      "native": "Ela lamenta ter vendido a casa.",
+      "accepted": [
+        "Elle regrette d'avoir vendu sa maison."
+      ],
+      "traps": [
+        {
+          "match": "Elle regrette d'avoir rendu sa maison",
+          "note": "Vendre é “vender”."
+        }
+      ],
+      "why": {
+        "rule": "Regretter de + infinitivo passado; regretter que + subjuntivo passado.",
+        "example": {
+          "target": "Elle regrette de ne pas être venue.",
+          "native": "Ela lamenta não ter vindo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Si c'était à refaire, je le referais.",
+      "native": "Se fosse para refazer, eu faria de novo.",
+      "why": {
+        "rule": "Si + plus-que-parfait, conditionnel passé: hipótese que não aconteceu.",
+        "example": {
+          "target": "S'il était parti plus tôt, il aurait eu le train.",
+          "native": "Se tivesse saído mais cedo, teria pegado o trem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'aurais dû me méfier.",
+      "native": "Eu deveria ter desconfiado.",
+      "why": {
+        "rule": "J'aurais dû + infinitivo: eu deveria ter.",
+        "example": {
+          "target": "J'aurais dû réserver.",
+          "native": "Eu deveria ter reservado."
+        }
+      }
+    }
+  ]
+}

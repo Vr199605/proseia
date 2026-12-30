@@ -1,0 +1,837 @@
+{
+  "id": "fr-b2-p4",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-b2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "La piscine sera fermée du 3 au 10 pour être nettoyée. Les maillots oubliés seront donnés.",
+      "question": "O que será feito com os maiôs esquecidos?",
+      "answer": "Serão doados",
+      "wrong": [
+        {
+          "text": "Serão lavados e guardados",
+          "note": "Ouça: donnés."
+        },
+        {
+          "text": "Serão vendidos",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "Les travaux seront terminés.",
+          "native": "As obras serão concluídas."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "On a repeint les bancs sans mettre d'affiche. Mon pantalon blanc est devenu vert.",
+      "question": "Qual foi a falha?",
+      "answer": "Não avisaram da tinta fresca",
+      "wrong": [
+        {
+          "text": "Não pintaram os bancos",
+          "note": "Pintaram, sim."
+        },
+        {
+          "text": "Venderam os bancos",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "On substitui o passivo quando o agente não importa.",
+        "example": {
+          "target": "On m'a invité.",
+          "native": "Fui convidado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Lancement d'un service de prêt d'outils. Retour obligatoire sous une semaine.",
+      "question": "Qual é o prazo de devolução?",
+      "answer": "Uma semana",
+      "wrong": [
+        {
+          "text": "Um mês",
+          "note": "Ouça: une semaine."
+        },
+        {
+          "text": "Sem prazo",
+          "note": "A devolução é obrigatória."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um verbo: ouvrir, l'ouverture; partir, le départ; augmenter, l'augmentation.",
+        "example": {
+          "target": "L'ouverture du musée est prévue lundi.",
+          "native": "A abertura do museu está prevista para segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Témoignage",
+      "text": "Je me suis fait couper les cheveux par ma fille de cinq ans. Je porte désormais un chapeau.",
+      "question": "Quem cortou o cabelo?",
+      "answer": "A filha",
+      "wrong": [
+        {
+          "text": "Um cabeleireiro",
+          "note": "Ouça: par ma fille."
+        },
+        {
+          "text": "A própria pessoa",
+          "note": "Ela mandou ou deixou a filha."
+        }
+      ],
+      "why": {
+        "rule": "Se faire + infinitivo: sofrer ou mandar fazer algo.",
+        "example": {
+          "target": "Elle se fait couper les cheveux.",
+          "native": "Ela corta o cabelo no salão."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Les arbres ont été ___ en mars. (planter)",
+      "native": "As árvores foram plantadas em março.",
+      "options": [
+        "plantés",
+        "planté",
+        "plantées"
+      ],
+      "accepted": [
+        "plantés"
+      ],
+      "traps": [
+        {
+          "match": "planté",
+          "note": "Arbres é plural."
+        },
+        {
+          "match": "plantées",
+          "note": "Arbre é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La ville était inondée.",
+          "native": "A cidade estava inundada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Comment ça ___ dit en français ?",
+      "native": "Como se diz isso em francês?",
+      "options": [
+        "se",
+        "on",
+        "est"
+      ],
+      "accepted": [
+        "se"
+      ],
+      "traps": [
+        {
+          "match": "on",
+          "note": "Seria: comment on dit ça."
+        },
+        {
+          "match": "est",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "Passivo pronominal: se vendre, se faire, se dire.",
+        "example": {
+          "target": "Ce produit se vend bien.",
+          "native": "Este produto vende bem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La ___ de ce patrimoine est unique. (riche)",
+      "native": "A riqueza deste patrimônio é única.",
+      "options": [
+        "richesse",
+        "riche",
+        "richement"
+      ],
+      "accepted": [
+        "richesse"
+      ],
+      "traps": [
+        {
+          "match": "riche",
+          "note": "É adjetivo."
+        },
+        {
+          "match": "richement",
+          "note": "É advérbio."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um adjetivo: beau, la beauté; long, la longueur; triste, la tristesse.",
+        "example": {
+          "target": "La beauté du lieu attire du monde.",
+          "native": "A beleza do lugar atrai gente."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il s'est fait ___ son portefeuille. (voler)",
+      "native": "Roubaram a carteira dele.",
+      "options": [
+        "voler",
+        "volé",
+        "volait"
+      ],
+      "accepted": [
+        "voler"
+      ],
+      "traps": [
+        {
+          "match": "volé",
+          "note": "Depois de fait: infinitivo."
+        },
+        {
+          "match": "volait",
+          "note": "Precisa do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Se faire + infinitivo: sofrer ou mandar fazer algo.",
+        "example": {
+          "target": "Je me suis fait gronder.",
+          "native": "Levei uma bronca."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “Le voleur a été vu ___ un témoin.”",
+      "answer": "par",
+      "wrong": [
+        {
+          "text": "de",
+          "note": "Ação concreta pede par."
+        },
+        {
+          "text": "à",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "O agente vem com par; com verbos de sentimento ou estado, com de.",
+        "example": {
+          "target": "Le jardin est entouré de murs.",
+          "native": "O jardim é cercado de muros."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O nome de “supprimer” é:",
+      "answer": "la suppression",
+      "wrong": [
+        {
+          "text": "le supplément",
+          "note": "É um acréscimo."
+        },
+        {
+          "text": "la supposition",
+          "note": "Vem de supposer."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um verbo: ouvrir, l'ouverture; partir, le départ; augmenter, l'augmentation.",
+        "example": {
+          "target": "Le départ du train est retardé.",
+          "native": "A partida do trem está atrasada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na passiva, o tempo aparece no verbo:",
+      "answer": "être",
+      "wrong": [
+        {
+          "text": "avoir apenas",
+          "note": "O passivo usa être."
+        },
+        {
+          "text": "do particípio",
+          "note": "O particípio não muda de tempo."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La loi a été votée.",
+          "native": "A lei foi votada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La départ est prévu à huit heures.",
+      "native": "A partida está prevista para as oito.",
+      "accepted": [
+        "Le départ est prévu à huit heures"
+      ],
+      "traps": [
+        {
+          "match": "Le départ est prévue à huit heures",
+          "note": "Masculino: prévu."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um verbo: ouvrir, l'ouverture; partir, le départ; augmenter, l'augmentation.",
+        "example": {
+          "target": "L'augmentation des prix continue.",
+          "native": "O aumento dos preços continua."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "On a volé à moi mon sac.",
+      "native": "Roubaram minha bolsa.",
+      "accepted": [
+        "On m'a volé mon sac"
+      ],
+      "traps": [
+        {
+          "match": "On m'a voler mon sac",
+          "note": "Particípio: volé."
+        }
+      ],
+      "why": {
+        "rule": "On substitui o passivo quando o agente não importa.",
+        "example": {
+          "target": "On construira une école.",
+          "native": "Construirão uma escola."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ces produits se vend bien.",
+      "native": "Esses produtos vendem bem.",
+      "accepted": [
+        "Ces produits se vendent bien"
+      ],
+      "traps": [
+        {
+          "match": "Ces produits se vendre bien",
+          "note": "Precisa conjugar no plural."
+        }
+      ],
+      "why": {
+        "rule": "Passivo pronominal: se vendre, se faire, se dire.",
+        "example": {
+          "target": "Ça ne se fait pas.",
+          "native": "Isso não se faz."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "O projeto precisa ser aprovado.",
+      "tokens": [
+        "Le",
+        "projet",
+        "doit",
+        "être",
+        "approuvé",
+        "est",
+        "avoir",
+        "approuver"
+      ],
+      "accepted": [
+        "Le projet doit être approuvé"
+      ],
+      "traps": [
+        {
+          "match": "Le projet doit être approuver",
+          "note": "Depois de être: particípio."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "Les travaux seront terminés.",
+          "native": "As obras serão concluídas."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Deram um crachá para mim.",
+      "tokens": [
+        "On",
+        "m'a",
+        "donné",
+        "un",
+        "badge",
+        "moi",
+        "été",
+        "à"
+      ],
+      "accepted": [
+        "On m'a donné un badge"
+      ],
+      "traps": [
+        {
+          "match": "On a donné moi un badge",
+          "note": "O pronome vem antes: m'a."
+        }
+      ],
+      "why": {
+        "rule": "On substitui o passivo quando o agente não importa.",
+        "example": {
+          "target": "On a volé mon vélo.",
+          "native": "Roubaram minha bicicleta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "A implantação levará um ano.",
+      "tokens": [
+        "La",
+        "mise",
+        "en",
+        "place",
+        "prendra",
+        "un",
+        "an",
+        "le",
+        "mettre",
+        "prend"
+      ],
+      "accepted": [
+        "La mise en place prendra un an"
+      ],
+      "traps": [
+        {
+          "match": "Le mise en place prendra un an",
+          "note": "Mise é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um verbo: ouvrir, l'ouverture; partir, le départ; augmenter, l'augmentation.",
+        "example": {
+          "target": "L'ouverture du musée est prévue lundi.",
+          "native": "A abertura do museu está prevista para segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Alta dos aluguéis na cidade.",
+      "accepted": [
+        "Hausse des loyers {en|dans la} ville"
+      ],
+      "traps": [
+        {
+          "match": "Haut des loyers en ville",
+          "note": "“Alta” aqui é hausse."
+        }
+      ],
+      "why": {
+        "rule": "Títulos de jornal usam o nome sem verbo.",
+        "example": {
+          "target": "Fermeture du pont dès lundi.",
+          "native": "Ponte fecha a partir de segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Roubaram a carteira dele.",
+      "accepted": [
+        "Il s'est fait voler son portefeuille",
+        "On lui a volé son portefeuille"
+      ],
+      "traps": [
+        {
+          "match": "Il s'est volé son portefeuille",
+          "note": "Faltou fait: ele sofreu a ação."
+        }
+      ],
+      "why": {
+        "rule": "Se faire + infinitivo: sofrer ou mandar fazer algo.",
+        "example": {
+          "target": "Il s'est fait voler son sac.",
+          "native": "Roubaram a bolsa dele."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Como se escreve isso?",
+      "accepted": [
+        "Comment ça s'écrit",
+        "Comment est-ce que ça s'écrit",
+        "Comment cela s'écrit-il"
+      ],
+      "traps": [
+        {
+          "match": "Comment ça écrit",
+          "note": "Falta o se."
+        }
+      ],
+      "why": {
+        "rule": "Passivo pronominal: se vendre, se faire, se dire.",
+        "example": {
+          "target": "Comment ça se dit ?",
+          "native": "Como se diz isso?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Num hotel, o hóspede reclama.",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "Ma chambre n'a pas été faite."
+        }
+      ],
+      "answer": "Toutes nos excuses, elle sera nettoyée tout de suite.",
+      "wrong": [
+        {
+          "text": "Pardon, elle sera nettoyer.",
+          "note": "Particípio: nettoyée."
+        },
+        {
+          "text": "Pardon, elle a été nettoyée demain.",
+          "note": "Demain pede futuro."
+        }
+      ],
+      "followUp": {
+        "who": "Client",
+        "text": "Merci."
+      },
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La ville était inondée.",
+          "native": "A cidade estava inundada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo chega com o braço engessado.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Qu'est-ce qui t'est arrivé ?"
+        }
+      ],
+      "answer": "Je me suis fait renverser par une trottinette.",
+      "wrong": [
+        {
+          "text": "Je me suis renversé une trottinette.",
+          "note": "Isso diria que você derrubou o patinete."
+        },
+        {
+          "text": "J'ai fait renversé la trottinette.",
+          "note": "A estrutura é se faire + infinitivo."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Le progrès a un prix."
+      },
+      "why": {
+        "rule": "Se faire + infinitivo: sofrer ou mandar fazer algo.",
+        "example": {
+          "target": "Elle se fait couper les cheveux.",
+          "native": "Ela corta o cabelo no salão."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Trois maisons ont été détruites par l'incendie.",
+      "accepted": [
+        "Três casas foram destruídas pelo {incêndio|fogo}"
+      ],
+      "traps": [
+        {
+          "match": "Três casas destruíram o incêndio",
+          "note": "As casas sofreram a ação."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La loi a été votée.",
+          "native": "A lei foi votada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Fermeture de l'école pour travaux.",
+      "accepted": [
+        "{Fechamento da escola|Escola fechada|Escola fecha|Escola será fechada|Escola vai fechar} {para|por causa de|devido a|por} obras"
+      ],
+      "traps": [
+        {
+          "match": "Abertura da escola",
+          "note": "Fermeture é “fechamento”."
+        }
+      ],
+      "why": {
+        "rule": "Títulos de jornal usam o nome sem verbo.",
+        "example": {
+          "target": "Hausse des loyers en ville.",
+          "native": "Aluguéis sobem na cidade."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le concert a été déplacé à l'intérieur à cause de la pluie.",
+      "question": "Onde será o show?",
+      "answer": "Em local fechado",
+      "wrong": [
+        {
+          "text": "Ao ar livre",
+          "note": "Ouça: à l'intérieur."
+        },
+        {
+          "text": "Foi cancelado",
+          "note": "Só mudou de lugar."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "Les travaux seront terminés.",
+          "native": "As obras serão concluídas."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "On m'a demandé de signer trois fois le même formulaire.",
+      "question": "Quantas vezes a pessoa assinou?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Uma",
+          "note": "Ouça: trois fois."
+        },
+        {
+          "text": "Treze",
+          "note": "Trois é três."
+        }
+      ],
+      "why": {
+        "rule": "On substitui o passivo quando o agente não importa.",
+        "example": {
+          "target": "On m'a invité.",
+          "native": "Fui convidado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La lenteur de mon ordinateur me permet de faire du café entre deux clics.",
+      "question": "Qual é o problema do computador?",
+      "answer": "É lento",
+      "wrong": [
+        {
+          "text": "Faz barulho",
+          "note": "Lenteur é lentidão."
+        },
+        {
+          "text": "Esquenta o café",
+          "note": "A pessoa faz café enquanto espera."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um adjetivo: beau, la beauté; long, la longueur; triste, la tristesse.",
+        "example": {
+          "target": "La longueur du film surprend.",
+          "native": "A duração do filme surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La route a été coupée par la neige.",
+      "native": "A estrada foi interditada pela neve.",
+      "accepted": [
+        "La route a été coupée par la neige."
+      ],
+      "traps": [
+        {
+          "match": "La route a été coupée par la neuve",
+          "note": "Neige é “neve”."
+        }
+      ],
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La ville était inondée.",
+          "native": "A cidade estava inundada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ils se sont fait expulser de la salle.",
+      "native": "Eles foram expulsos da sala.",
+      "accepted": [
+        "Ils se sont fait expulser de la salle."
+      ],
+      "traps": [
+        {
+          "match": "Ils se sont fait exposer de la salle",
+          "note": "Expulser é “expulsar”."
+        }
+      ],
+      "why": {
+        "rule": "Se faire + infinitivo: sofrer ou mandar fazer algo.",
+        "example": {
+          "target": "Je me suis fait gronder.",
+          "native": "Levei uma bronca."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'arrivée des coureurs est attendue à midi.",
+      "native": "A chegada dos corredores é esperada ao meio-dia.",
+      "accepted": [
+        "L'arrivée des coureurs est attendue à midi."
+      ],
+      "traps": [
+        {
+          "match": "L'arrivée des coureurs est attendue à minuit",
+          "note": "Midi é “meio-dia”."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar um verbo: ouvrir, l'ouverture; partir, le départ; augmenter, l'augmentation.",
+        "example": {
+          "target": "Le départ du train est retardé.",
+          "native": "A partida do trem está atrasada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Tout sera fait dans les meilleurs délais.",
+      "native": "Tudo será feito o mais rápido possível.",
+      "why": {
+        "rule": "Passivo: être no tempo desejado + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La loi a été votée.",
+          "native": "A lei foi votada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ça ne se refuse pas.",
+      "native": "Isso não se recusa.",
+      "why": {
+        "rule": "Passivo pronominal: se vendre, se faire, se dire.",
+        "example": {
+          "target": "Ce produit se vend bien.",
+          "native": "Este produto vende bem."
+        }
+      }
+    }
+  ]
+}

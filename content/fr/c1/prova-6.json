@@ -1,0 +1,835 @@
+{
+  "id": "fr-c1-p6",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "fr-c1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilan",
+      "text": "Force est de constater que le tri des déchets progresse : on jette désormais les bonnes intentions au bon endroit.",
+      "question": "Qual é o tom?",
+      "answer": "Irônico",
+      "wrong": [
+        {
+          "text": "Entusiasmado sem reservas",
+          "note": "Jogar boas intenções no lixo é ironia."
+        },
+        {
+          "text": "De luto",
+          "note": "Não há perda."
+        }
+      ],
+      "why": {
+        "rule": "Force est de constater que + indicativo: é preciso reconhecer.",
+        "example": {
+          "target": "Force est de constater que rien ne change.",
+          "native": "É forçoso constatar que nada muda."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Santé",
+      "text": "Marcher une heure par jour fait du bien. Encore faut-il disposer d'une heure.",
+      "question": "Qual é a ressalva?",
+      "answer": "Falta de tempo",
+      "wrong": [
+        {
+          "text": "Caminhar faz mal",
+          "note": "Faz bem."
+        },
+        {
+          "text": "O preço",
+          "note": "Não se fala em custo."
+        }
+      ],
+      "why": {
+        "rule": "Encore faut-il + infinitivo ou que + subjuntivo: ainda é preciso.",
+        "example": {
+          "target": "L'idée est bonne ; encore faut-il la financer.",
+          "native": "A ideia é boa; ainda falta financiá-la."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Voisinage",
+      "text": "Sous prétexte qu'il jardine, mon voisin observe tout. Il taille le même rosier depuis juillet.",
+      "question": "O que o vizinho faz de fato?",
+      "answer": "Espiona",
+      "wrong": [
+        {
+          "text": "Cuida de várias plantas",
+          "note": "Sempre a mesma roseira."
+        },
+        {
+          "text": "Viajou",
+          "note": "Está lá."
+        }
+      ],
+      "why": {
+        "rule": "Sous prétexte de + infinitivo, sous prétexte que + indicativo.",
+        "example": {
+          "target": "Sous couvert de progrès, on coupe les arbres.",
+          "native": "Sob a capa do progresso, cortam as árvores."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Culture",
+      "text": "Loin de vider les salles, la gratuité du musée les a remplies, surtout les jours de pluie.",
+      "question": "Qual foi o efeito da gratuidade?",
+      "answer": "Mais visitantes",
+      "wrong": [
+        {
+          "text": "Menos visitantes",
+          "note": "Loin de vider."
+        },
+        {
+          "text": "Museu fechado",
+          "note": "Continua aberto."
+        }
+      ],
+      "why": {
+        "rule": "Loin de + infinitivo e sans pour autant matizam.",
+        "example": {
+          "target": "Il critique sans pour autant rejeter.",
+          "native": "Ele critica sem, no entanto, rejeitar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Force est ___ admettre nos erreurs.",
+      "native": "É preciso admitir nossos erros.",
+      "options": [
+        "d'",
+        "à",
+        "qu'"
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "traps": [
+        {
+          "match": "à",
+          "note": "Force est de."
+        },
+        {
+          "match": "qu'",
+          "note": "Que pediria verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Force est de constater que + indicativo: é preciso reconhecer.",
+        "example": {
+          "target": "Force est d'admettre qu'il a raison.",
+          "native": "É preciso admitir que ele tem razão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Encore faudrait-il que le public ___ informé. (être)",
+      "native": "Seria preciso que o público fosse informado.",
+      "options": [
+        "soit",
+        "est",
+        "sera"
+      ],
+      "accepted": [
+        "soit"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "sera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Encore faut-il + infinitivo ou que + subjuntivo: ainda é preciso.",
+        "example": {
+          "target": "Encore faut-il que les gens le sachent.",
+          "native": "Ainda é preciso que as pessoas saibam."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tout en ___ les risques, il continue. (connaître)",
+      "native": "Embora conheça os riscos, ele continua.",
+      "options": [
+        "connaissant",
+        "connaître",
+        "connu"
+      ],
+      "accepted": [
+        "connaissant"
+      ],
+      "traps": [
+        {
+          "match": "connaître",
+          "note": "Tout en + gerúndio."
+        },
+        {
+          "match": "connu",
+          "note": "É particípio."
+        }
+      ],
+      "why": {
+        "rule": "Tout en + gerúndio: ao mesmo tempo que, ou embora.",
+        "example": {
+          "target": "Il protège la forêt tout en la vendant.",
+          "native": "Ele protege a floresta enquanto a vende."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ces produits se ___ dans toute la région. (vendre)",
+      "native": "Esses produtos são vendidos em toda a região.",
+      "options": [
+        "vendent",
+        "vend",
+        "vendus"
+      ],
+      "accepted": [
+        "vendent"
+      ],
+      "traps": [
+        {
+          "match": "vend",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "vendus",
+          "note": "Precisa de verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "La question se pose.",
+          "native": "A questão se coloca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Loin de là” quer dizer:",
+      "answer": "pelo contrário, de modo algum",
+      "wrong": [
+        {
+          "text": "a uma grande distância daqui",
+          "note": "No debate é uma negação enfática."
+        },
+        {
+          "text": "desde então",
+          "note": "Não se refere a tempo."
+        }
+      ],
+      "why": {
+        "rule": "Loin de + infinitivo e sans pour autant matizam.",
+        "example": {
+          "target": "Loin de moi l'idée de juger.",
+          "native": "Longe de mim julgar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sous prétexte de” sugere que:",
+      "answer": "a razão alegada não é a verdadeira",
+      "wrong": [
+        {
+          "text": "a razão é plenamente aceita",
+          "note": "Há desconfiança."
+        },
+        {
+          "text": "não há razão alguma dada",
+          "note": "Uma razão é alegada."
+        }
+      ],
+      "why": {
+        "rule": "Sous prétexte de + infinitivo, sous prétexte que + indicativo.",
+        "example": {
+          "target": "Sous prétexte d'économiser, on ferme tout.",
+          "native": "Sob o pretexto de economizar, fecham tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“À l'aune de” equivale a:",
+      "answer": "segundo o critério de",
+      "wrong": [
+        {
+          "text": "à sombra de",
+          "note": "Aune era uma medida."
+        },
+        {
+          "text": "à custa de",
+          "note": "Seria aux dépens de."
+        }
+      ],
+      "why": {
+        "rule": "Au regard de, à l'aune de e compte tenu de situam um julgamento.",
+        "example": {
+          "target": "Compte tenu des faits, c'est peu.",
+          "native": "Considerando os fatos, é pouco."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tout en disent non, il signe.",
+      "native": "Embora diga não, ele assina.",
+      "accepted": [
+        "Tout en disant non il signe"
+      ],
+      "traps": [
+        {
+          "match": "Tout en dire non il signe",
+          "note": "Gerúndio: disant."
+        }
+      ],
+      "why": {
+        "rule": "Tout en + gerúndio: ao mesmo tempo que, ou embora.",
+        "example": {
+          "target": "Tout en admettant le risque, je signe.",
+          "native": "Embora admita o risco, eu assino."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ça se comprendre.",
+      "native": "Dá para entender.",
+      "accepted": [
+        "Ça se comprend"
+      ],
+      "traps": [
+        {
+          "match": "Ça se comprennent",
+          "note": "Sujeito singular: comprend."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "Ce produit se vend bien.",
+          "native": "Este produto vende bem."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Loin d'aidant, il gêne.",
+      "native": "Longe de ajudar, ele atrapalha.",
+      "accepted": [
+        "Loin d'aider il gêne"
+      ],
+      "traps": [
+        {
+          "match": "Loin d'aide il gêne",
+          "note": "Loin de + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Loin de + infinitivo e sans pour autant matizam.",
+        "example": {
+          "target": "Loin de résoudre le problème, la loi l'aggrave.",
+          "native": "Longe de resolver o problema, a lei o agrava."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sob o pretexto de economizar, fecham tudo.",
+      "tokens": [
+        "Sous",
+        "prétexte",
+        "d'économiser",
+        "on",
+        "ferme",
+        "tout",
+        "que",
+        "pour",
+        "ferment"
+      ],
+      "accepted": [
+        "Sous prétexte d'économiser on ferme tout"
+      ],
+      "traps": [
+        {
+          "match": "Sous prétexte d'économise on ferme tout",
+          "note": "Infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Sous prétexte de + infinitivo, sous prétexte que + indicativo.",
+        "example": {
+          "target": "Il refuse sous prétexte qu'il est tard.",
+          "native": "Ele recusa sob o pretexto de que é tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Este produto vende bem.",
+      "tokens": [
+        "Ce",
+        "produit",
+        "se",
+        "vend",
+        "bien",
+        "est",
+        "vendre",
+        "bon"
+      ],
+      "accepted": [
+        "Ce produit se vend bien"
+      ],
+      "traps": [
+        {
+          "match": "Ce produit vend bien",
+          "note": "Falta se."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "Cela ne se dit pas.",
+          "native": "Isso não se diz."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Perante a lei, é proibido.",
+      "tokens": [
+        "Au",
+        "regard",
+        "de",
+        "la",
+        "loi",
+        "c'est",
+        "interdit",
+        "à",
+        "sous",
+        "interdite"
+      ],
+      "accepted": [
+        "Au regard de la loi c'est interdit"
+      ],
+      "traps": [
+        {
+          "match": "Au regard de la loi c'est interdite",
+          "note": "C'est pede masculino: interdit."
+        }
+      ],
+      "why": {
+        "rule": "Au regard de, à l'aune de e compte tenu de situam um julgamento.",
+        "example": {
+          "target": "Il faut le juger à l'aune de ses effets.",
+          "native": "É preciso julgá-lo pelos seus efeitos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "À medida que a cidade cresce, o ar piora.",
+      "accepted": [
+        "{À mesure que|Au fur et à mesure que} la ville {grandit|s'agrandit} l'air {se dégrade|devient plus mauvais}"
+      ],
+      "traps": [
+        {
+          "match": "À moins que la ville grandit l'air se dégrade",
+          "note": "À mesure que."
+        }
+      ],
+      "why": {
+        "rule": "À mesure que: à medida que. D'autant moins que: menos ainda porque.",
+        "example": {
+          "target": "À mesure que la ville grandit, l'air se dégrade.",
+          "native": "À medida que a cidade cresce, o ar piora."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Longe de mim julgar.",
+      "accepted": [
+        "Loin de moi l'idée de {juger|vous juger|te juger}"
+      ],
+      "traps": [
+        {
+          "match": "Loin de moi juger",
+          "note": "A fórmula é loin de moi l'idée de."
+        }
+      ],
+      "why": {
+        "rule": "Loin de + infinitivo e sans pour autant matizam.",
+        "example": {
+          "target": "Il critique sans pour autant rejeter.",
+          "native": "Ele critica sem, no entanto, rejeitar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele recusa sob o pretexto de que é tarde.",
+      "accepted": [
+        "Il refuse sous prétexte qu'il est tard"
+      ],
+      "traps": [
+        {
+          "match": "Il refuse sous prétexte de tard",
+          "note": "Sous prétexte que + oração."
+        }
+      ],
+      "why": {
+        "rule": "Sous prétexte de + infinitivo, sous prétexte que + indicativo.",
+        "example": {
+          "target": "Sous couvert de progrès, on coupe les arbres.",
+          "native": "Sob a capa do progresso, cortam as árvores."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre um projeto de horta.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Un jardin sur le toit, quelle belle idée !"
+        }
+      ],
+      "answer": "Encore faut-il que le toit la supporte.",
+      "wrong": [
+        {
+          "text": "Encore faut-il que le toit supporter.",
+          "note": "Que pede verbo conjugado."
+        },
+        {
+          "text": "Il encore faut toit.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Commençons par une tomate."
+      },
+      "why": {
+        "rule": "Encore faut-il + infinitivo ou que + subjuntivo: ainda é preciso.",
+        "example": {
+          "target": "Encore faudrait-il essayer.",
+          "native": "Seria preciso ao menos tentar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falando de hábitos.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Tu as tenu ta semaine sans téléphone ?"
+        }
+      ],
+      "answer": "Force m'est d'avouer que j'ai craqué mardi.",
+      "wrong": [
+        {
+          "text": "Force m'est avouer mardi craque.",
+          "note": "Falta de e a ordem está errada."
+        },
+        {
+          "text": "Je suis force avouer.",
+          "note": "A fórmula é force m'est de."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Tu as tenu une journée, donc."
+      },
+      "why": {
+        "rule": "Force est de constater que + indicativo: é preciso reconhecer.",
+        "example": {
+          "target": "Force m'est de reconnaître mon erreur.",
+          "native": "Sou obrigado a reconhecer meu erro."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ce genre de décision ne se prend pas à la légère.",
+      "accepted": [
+        "{Esse|Este} tipo de decisão não {se toma|é tomada|é tomado} {levianamente|de forma leviana|de qualquer jeito|sem pensar}"
+      ],
+      "traps": [
+        {
+          "match": "Essa decisão é tomada sem cuidado",
+          "note": "Há negação: não se toma levianamente."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "La question se pose.",
+          "native": "A questão se coloca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sous couvert de progrès, on a rasé le parc.",
+      "accepted": [
+        "{Sob a capa|Sob o pretexto|Em nome|Sob o disfarce} do progresso, {arrasaram|destruíram|derrubaram|demoliram} o parque"
+      ],
+      "traps": [
+        {
+          "match": "O progresso criou um parque",
+          "note": "Raser é arrasar."
+        }
+      ],
+      "why": {
+        "rule": "Sous prétexte de + infinitivo, sous prétexte que + indicativo.",
+        "example": {
+          "target": "Sous prétexte d'économiser, on ferme tout.",
+          "native": "Sob o pretexto de economizar, fecham tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Loin de réduire mes courriels, la nouvelle messagerie m'en envoie un pour m'annoncer les autres.",
+      "question": "O novo sistema reduziu os e-mails?",
+      "answer": "Não, aumentou",
+      "wrong": [
+        {
+          "text": "Sim, pela metade",
+          "note": "Longe de reduzir."
+        },
+        {
+          "text": "Acabou com eles",
+          "note": "Ele envia mais um."
+        }
+      ],
+      "why": {
+        "rule": "Loin de + infinitivo e sans pour autant matizam.",
+        "example": {
+          "target": "Loin de moi l'idée de juger.",
+          "native": "Longe de mim julgar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Vous pouvez contester l'amende en ligne, encore faut-il retrouver votre mot de passe de deux mille neuf.",
+      "question": "Qual é o obstáculo?",
+      "answer": "Uma senha antiga",
+      "wrong": [
+        {
+          "text": "A multa já foi paga",
+          "note": "Não se diz isso."
+        },
+        {
+          "text": "O site não existe",
+          "note": "Pode-se contestar on-line."
+        }
+      ],
+      "why": {
+        "rule": "Encore faut-il + infinitivo ou que + subjuntivo: ainda é preciso.",
+        "example": {
+          "target": "L'idée est bonne ; encore faut-il la financer.",
+          "native": "A ideia é boa; ainda falta financiá-la."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Chez nous, les décisions se prennent à table et se regrettent au dessert.",
+      "question": "Quando vem o arrependimento?",
+      "answer": "Na sobremesa",
+      "wrong": [
+        {
+          "text": "Antes do jantar",
+          "note": "As decisões vêm à mesa."
+        },
+        {
+          "text": "Nunca",
+          "note": "Arrependem-se."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "Ce produit se vend bien.",
+          "native": "Este produto vende bem."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Encore faut-il que les pouvoirs publics suivent.",
+      "native": "Ainda é preciso que o poder público acompanhe.",
+      "accepted": [
+        "Encore faut-il que les pouvoirs publics suivent."
+      ],
+      "traps": [
+        {
+          "match": "Encore faut-il que les pouvoirs publics fuient",
+          "note": "Suivent é “acompanhem”."
+        }
+      ],
+      "why": {
+        "rule": "Encore faut-il + infinitivo ou que + subjuntivo: ainda é preciso.",
+        "example": {
+          "target": "Encore faut-il que les gens le sachent.",
+          "native": "Ainda é preciso que as pessoas saibam."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Compte tenu des enjeux, la prudence s'impose.",
+      "native": "Considerando o que está em jogo, a prudência se impõe.",
+      "accepted": [
+        "Compte tenu des enjeux, la prudence s'impose."
+      ],
+      "traps": [
+        {
+          "match": "Compte tenu des enjeux, la prudence s'oppose",
+          "note": "S'impose é “se impõe”."
+        }
+      ],
+      "why": {
+        "rule": "Au regard de, à l'aune de e compte tenu de situam um julgamento.",
+        "example": {
+          "target": "Compte tenu des faits, c'est peu.",
+          "native": "Considerando os fatos, é pouco."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cela ne se dit pas devant les enfants.",
+      "native": "Isso não se diz na frente das crianças.",
+      "accepted": [
+        "Cela ne se dit pas devant les enfants."
+      ],
+      "traps": [
+        {
+          "match": "Cela ne se lit pas devant les enfants",
+          "note": "Dit é “diz”."
+        }
+      ],
+      "why": {
+        "rule": "A voz pronominal pode ter sentido passivo: cela se voit.",
+        "example": {
+          "target": "La question se pose.",
+          "native": "A questão se coloca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "À mesure qu'on avance, tout s'éclaire.",
+      "native": "À medida que se avança, tudo se esclarece.",
+      "why": {
+        "rule": "À mesure que: à medida que. D'autant moins que: menos ainda porque.",
+        "example": {
+          "target": "Le débat s'apaise à mesure qu'on s'informe.",
+          "native": "O debate se acalma à medida que as pessoas se informam."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Compte tenu de la situation, c'est raisonnable.",
+      "native": "Considerando a situação, é razoável.",
+      "why": {
+        "rule": "Au regard de, à l'aune de e compte tenu de situam um julgamento.",
+        "example": {
+          "target": "Au regard de la loi, c'est interdit.",
+          "native": "Perante a lei, é proibido."
+        }
+      }
+    }
+  ]
+}

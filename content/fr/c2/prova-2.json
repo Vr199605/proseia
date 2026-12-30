@@ -1,0 +1,834 @@
+{
+  "id": "fr-c2-p2",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-c2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chronique",
+      "text": "La reine ordonna que personne ne bâillât pendant le discours. Elle fut la première à désobéir.",
+      "question": "Quem desobedeceu primeiro?",
+      "answer": "A própria rainha",
+      "wrong": [
+        {
+          "text": "O orador",
+          "note": "Ele falava."
+        },
+        {
+          "text": "Um guarda",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "On craignait qu'elle ne fût partie.",
+          "native": "Temia-se que ela tivesse partido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fable",
+      "text": "Si rapide que fût le lièvre, il s'arrêta pour se regarder dans l'eau. La tortue, sans miroir, passa.",
+      "question": "Por que a lebre perdeu?",
+      "answer": "Parou para se admirar",
+      "wrong": [
+        {
+          "text": "Era lenta",
+          "note": "Era rápida."
+        },
+        {
+          "text": "A tartaruga a enganou",
+          "note": "Ela só seguiu."
+        }
+      ],
+      "why": {
+        "rule": "Quelque… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Quelques efforts qu'il fasse, rien n'y fait.",
+          "native": "Por mais esforços que faça, nada adianta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Oyez, bonnes gens : la piscine fermera jeudi. Le conseil municipal en est fort marri.",
+      "question": "Qual é o efeito do estilo antigo?",
+      "answer": "Humorístico",
+      "wrong": [
+        {
+          "text": "Ameaçador",
+          "note": "É um aviso em tom de brincadeira."
+        },
+        {
+          "text": "Jurídico",
+          "note": "A linguagem é de arauto."
+        }
+      ],
+      "why": {
+        "rule": "Palavras como fort, point, derechef e céans dão tom antigo.",
+        "example": {
+          "target": "Il recommença derechef.",
+          "native": "Ele recomeçou de novo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Répondez-moi, ne serait-ce que pour me dire de ne plus écrire.",
+      "question": "O que o autor deseja ao menos?",
+      "answer": "Qualquer resposta",
+      "wrong": [
+        {
+          "text": "Silêncio",
+          "note": "Pede resposta."
+        },
+        {
+          "text": "Um encontro",
+          "note": "Não se pede."
+        }
+      ],
+      "why": {
+        "rule": "Dût-il, fût-ce, ne fût-ce que: concessão literária.",
+        "example": {
+          "target": "Dût-il tout perdre, il restera.",
+          "native": "Ainda que perca tudo, ele ficará."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il voulait qu'on le ___ seul. (laisser, imparfait du subjonctif)",
+      "native": "Ele queria que o deixassem só.",
+      "options": [
+        "laissât",
+        "laissa",
+        "laissera"
+      ],
+      "accepted": [
+        "laissât"
+      ],
+      "traps": [
+        {
+          "match": "laissa",
+          "note": "É passé simple."
+        },
+        {
+          "match": "laissera",
+          "note": "É futuro."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "Pour qu'il eût le temps.",
+          "native": "Para que ele tivesse tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___-il en mourir, il le fera.",
+      "native": "Ainda que morra por isso, ele o fará.",
+      "options": [
+        "Dût",
+        "Doit",
+        "Devra"
+      ],
+      "accepted": [
+        "Dût"
+      ],
+      "traps": [
+        {
+          "match": "Doit",
+          "note": "Seria uma pergunta, não concessão."
+        },
+        {
+          "match": "Devra",
+          "note": "Não forma a concessiva."
+        }
+      ],
+      "why": {
+        "rule": "Dût-il, fût-ce, ne fût-ce que: concessão literária.",
+        "example": {
+          "target": "Venez, ne fût-ce qu'une heure.",
+          "native": "Venha, nem que seja por uma hora."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quelques torts que vous ___, parlez-lui. (avoir)",
+      "native": "Por mais erros que o senhor tenha, fale com ele.",
+      "options": [
+        "ayez",
+        "avez",
+        "aurez"
+      ],
+      "accepted": [
+        "ayez"
+      ],
+      "traps": [
+        {
+          "match": "avez",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "aurez",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Quelque… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Pour grand qu'il soit, il se trompe.",
+          "native": "Por maior que seja, ele se engana."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___-il cent fois raison qu'on ne l'écouterait pas. (avoir)",
+      "native": "Mesmo que tivesse cem vezes razão, não o ouviriam.",
+      "options": [
+        "Aurait",
+        "Avait",
+        "Aura"
+      ],
+      "accepted": [
+        "Aurait"
+      ],
+      "traps": [
+        {
+          "match": "Avait",
+          "note": "Aqui se usa o condicional."
+        },
+        {
+          "match": "Aura",
+          "note": "Futuro não combina."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sem si, com inversão: eût-il, serait-il.",
+        "example": {
+          "target": "Vivrait-il cent ans qu'il s'en souviendrait.",
+          "native": "Ainda que vivesse cem anos, lembraria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Eût” com acento, em “il eût aimé”, equivale a:",
+      "answer": "aurait",
+      "wrong": [
+        {
+          "text": "a",
+          "note": "Il a aimé é passado real."
+        },
+        {
+          "text": "aura",
+          "note": "É futuro."
+        }
+      ],
+      "why": {
+        "rule": "O mais-que-perfeito do subjuntivo vale como condicional passado literário.",
+        "example": {
+          "target": "Il eût fallu partir.",
+          "native": "Teria sido preciso partir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Céans” significa:",
+      "answer": "aqui dentro",
+      "wrong": [
+        {
+          "text": "oceanos",
+          "note": "Seria océans."
+        },
+        {
+          "text": "há pouco",
+          "note": "Seria naguère."
+        }
+      ],
+      "why": {
+        "rule": "Palavras como fort, point, derechef e céans dão tom antigo.",
+        "example": {
+          "target": "Vous êtes chez vous céans.",
+          "native": "O senhor está em casa aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em “serait-il roi qu'il obéirait”, a inversão indica:",
+      "answer": "hipótese concessiva",
+      "wrong": [
+        {
+          "text": "pergunta direta",
+          "note": "Não há interrogação."
+        },
+        {
+          "text": "ordem",
+          "note": "Usaria imperativo."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sem si, com inversão: eût-il, serait-il.",
+        "example": {
+          "target": "L'eussé-je su, je serais venu.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je voulais qu'il venât.",
+      "native": "Eu queria que ele viesse.",
+      "accepted": [
+        "Je voulais qu'il vînt",
+        "Je voulais qu'il vienne"
+      ],
+      "traps": [
+        {
+          "match": "Je voulais qu'il viendrait",
+          "note": "Subjuntivo: vînt ou vienne."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "Il fallait qu'il vînt.",
+          "native": "Era preciso que ele viesse."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quelle que soit riche, elle travaille.",
+      "native": "Por mais rica que seja, ela trabalha.",
+      "accepted": [
+        "Quelque riche qu'elle soit elle travaille",
+        "Si riche qu'elle soit elle travaille"
+      ],
+      "traps": [
+        {
+          "match": "Quelque riche qu'elle est elle travaille",
+          "note": "Subjuntivo: soit."
+        }
+      ],
+      "why": {
+        "rule": "Quelque… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Quelque habile qu'il soit, il échouera.",
+          "native": "Por mais hábil que seja, ele falhará."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il est plus tard que vous ne pas pensez.",
+      "native": "É mais tarde do que o senhor pensa.",
+      "accepted": [
+        "Il est plus tard que vous ne pensez",
+        "Il est plus tard que vous ne le pensez"
+      ],
+      "traps": [
+        {
+          "match": "Il est plus tard que vous pensez pas",
+          "note": "No expletivo não entra pas."
+        }
+      ],
+      "why": {
+        "rule": "Na língua cuidada, ne expletivo aparece após temer e comparações.",
+        "example": {
+          "target": "Je crains qu'il ne pleuve.",
+          "native": "Receio que chova."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Venha, nem que seja por uma hora.",
+      "tokens": [
+        "Venez",
+        "ne",
+        "fût-ce",
+        "qu'une",
+        "heure",
+        "pas",
+        "sera",
+        "de"
+      ],
+      "accepted": [
+        "Venez ne fût-ce qu'une heure"
+      ],
+      "traps": [
+        {
+          "match": "Venez ne sera-ce qu'une heure",
+          "note": "Fût-ce ou serait-ce."
+        }
+      ],
+      "why": {
+        "rule": "Dût-il, fût-ce, ne fût-ce que: concessão literária.",
+        "example": {
+          "target": "Fût-ce un roi, qu'il attende.",
+          "native": "Mesmo que seja um rei, que espere."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Teria sido preciso partir.",
+      "tokens": [
+        "Il",
+        "eût",
+        "fallu",
+        "partir",
+        "est",
+        "été",
+        "parti"
+      ],
+      "accepted": [
+        "Il eût fallu partir"
+      ],
+      "traps": [
+        {
+          "match": "Il fût fallu partir",
+          "note": "Falloir usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "O mais-que-perfeito do subjuntivo vale como condicional passado literário.",
+        "example": {
+          "target": "On eût dit un fantôme.",
+          "native": "Dir-se-ia um fantasma."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fico muito contente. (tom antigo)",
+      "tokens": [
+        "J'en",
+        "suis",
+        "fort",
+        "aise",
+        "a",
+        "forte",
+        "ais"
+      ],
+      "accepted": [
+        "J'en suis fort aise"
+      ],
+      "traps": [
+        {
+          "match": "J'en suis forte aise",
+          "note": "Fort é advérbio aqui."
+        }
+      ],
+      "why": {
+        "rule": "Palavras como fort, point, derechef e céans dão tom antigo.",
+        "example": {
+          "target": "Il recommença derechef.",
+          "native": "Ele recomeçou de novo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quem diria?",
+      "accepted": [
+        "Qui {l'eût|l'aurait} cru"
+      ],
+      "traps": [
+        {
+          "match": "Qui l'aurait croire",
+          "note": "Particípio: cru."
+        }
+      ],
+      "why": {
+        "rule": "O mais-que-perfeito do subjuntivo vale como condicional passado literário.",
+        "example": {
+          "target": "Qui l'eût cru ?",
+          "native": "Quem diria?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mesmo que eu quisesse, não poderia.",
+      "accepted": [
+        "{Le voudrais-je que je ne le pourrais pas|Même si je le voulais je ne le pourrais pas|Quand bien même je le voudrais je ne le pourrais pas}"
+      ],
+      "traps": [
+        {
+          "match": "Même si je le voudrais je ne pourrais pas",
+          "note": "Depois de même si não se usa condicional."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sem si, com inversão: eût-il, serait-il.",
+        "example": {
+          "target": "Vivrait-il cent ans qu'il s'en souviendrait.",
+          "native": "Ainda que vivesse cem anos, lembraria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É pior do que se pensa.",
+      "accepted": [
+        "C'est pire qu'on {ne |}{le |}pense"
+      ],
+      "traps": [
+        {
+          "match": "C'est plus pire qu'on pense",
+          "note": "Pire já é comparativo."
+        }
+      ],
+      "why": {
+        "rule": "Na língua cuidada, ne expletivo aparece após temer e comparações.",
+        "example": {
+          "target": "C'est pire qu'on ne pense.",
+          "native": "É pior do que se pensa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre um velho projeto.",
+      "lines": [
+        {
+          "who": "Neveu",
+          "text": "Vous finirez ce dictionnaire un jour ?"
+        }
+      ],
+      "answer": "Oui, dussé-je y consacrer ma retraite.",
+      "wrong": [
+        {
+          "text": "Oui, dussé-je consacrera retraite.",
+          "note": "Infinitivo depois de dussé-je."
+        },
+        {
+          "text": "Oui, je dût retraite.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Neveu",
+        "text": "Vous en êtes à la lettre B."
+      },
+      "why": {
+        "rule": "Dût-il, fût-ce, ne fût-ce que: concessão literária.",
+        "example": {
+          "target": "Dût-il tout perdre, il restera.",
+          "native": "Ainda que perca tudo, ele ficará."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Brincadeira à mesa.",
+      "lines": [
+        {
+          "who": "Fils",
+          "text": "Passez-moi le sel, noble sire."
+        }
+      ],
+      "answer": "Volontiers, dit le père, avec un fort beau geste.",
+      "wrong": [
+        {
+          "text": "Volontiers, dit le père, avec un beau fort.",
+          "note": "Un fort é uma fortaleza."
+        },
+        {
+          "text": "Sire sel passer céans.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Fils",
+        "text": "Le sel, pas la saucière."
+      },
+      "why": {
+        "rule": "Palavras como fort, point, derechef e céans dão tom antigo.",
+        "example": {
+          "target": "Vous êtes chez vous céans.",
+          "native": "O senhor está em casa aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Qu'il fût absent ne surprit personne.",
+      "accepted": [
+        "{O fato de ele|Que ele} {estar ausente|estivesse ausente|ter faltado|não estar presente} não surpreendeu ninguém",
+        "A {sua ausência|ausência dele} não surpreendeu ninguém"
+      ],
+      "traps": [
+        {
+          "match": "Todos se surpreenderam com a ausência",
+          "note": "Ne surprit personne: não surpreendeu ninguém."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "On craignait qu'elle ne fût partie.",
+          "native": "Temia-se que ela tivesse partido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Voudrait-il mentir qu'il n'y parviendrait pas.",
+      "accepted": [
+        "Mesmo que {ele |}quisesse mentir, {ele |}não {conseguiria|seria capaz}"
+      ],
+      "traps": [
+        {
+          "match": "Ele mente muito bem",
+          "note": "N'y parviendrait pas: não conseguiria."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sem si, com inversão: eût-il, serait-il.",
+        "example": {
+          "target": "Serait-il roi qu'il obéirait.",
+          "native": "Mesmo se fosse rei, obedeceria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le notaire demanda que chacun signât ; l'héritier signa deux fois, par prudence.",
+      "question": "Quem assinou duas vezes?",
+      "answer": "O herdeiro",
+      "wrong": [
+        {
+          "text": "O tabelião",
+          "note": "Ele pediu."
+        },
+        {
+          "text": "Todos",
+          "note": "Só o herdeiro."
+        }
+      ],
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "Pour qu'il eût le temps.",
+          "native": "Para que ele tivesse tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Sans le chien, nous eussions dormi jusqu'à midi.",
+      "question": "Quem os acordou?",
+      "answer": "O cachorro",
+      "wrong": [
+        {
+          "text": "O relógio",
+          "note": "Cita-se o cão."
+        },
+        {
+          "text": "Ninguém",
+          "note": "Sem o cão teriam dormido."
+        }
+      ],
+      "why": {
+        "rule": "O mais-que-perfeito do subjuntivo vale como condicional passado literário.",
+        "example": {
+          "target": "Il eût fallu partir.",
+          "native": "Teria sido preciso partir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le chevalier partit quérir du secours et revint avec une baguette.",
+      "question": "O que ele trouxe?",
+      "answer": "Um pão",
+      "wrong": [
+        {
+          "text": "Um exército",
+          "note": "Trouxe uma baguete."
+        },
+        {
+          "text": "Um médico",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Palavras como fort, point, derechef e céans dão tom antigo.",
+        "example": {
+          "target": "J'en suis fort aise.",
+          "native": "Fico muito contente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous irons jusqu'au bout, dussions-nous y laisser des plumes.",
+      "native": "Iremos até o fim, ainda que saiamos chamuscados.",
+      "accepted": [
+        "Nous irons jusqu'au bout, dussions-nous y laisser des plumes."
+      ],
+      "traps": [
+        {
+          "match": "Nous irons jusqu'au bout, dussions-nous y laisser des plombs",
+          "note": "Plumes: “penas”."
+        }
+      ],
+      "why": {
+        "rule": "Dût-il, fût-ce, ne fût-ce que: concessão literária.",
+        "example": {
+          "target": "Venez, ne fût-ce qu'une heure.",
+          "native": "Venha, nem que seja por uma hora."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si habile soit-il, il ne trompera personne.",
+      "native": "Por mais hábil que seja, ele não enganará ninguém.",
+      "accepted": [
+        "Si habile soit-il, il ne trompera personne."
+      ],
+      "traps": [
+        {
+          "match": "Si habile soit-il, il ne trompera personne d'autre",
+          "note": "Há palavras a mais."
+        }
+      ],
+      "why": {
+        "rule": "Quelque… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Quelques efforts qu'il fasse, rien n'y fait.",
+          "native": "Por mais esforços que faça, nada adianta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je redoute qu'il n'arrive trop tôt.",
+      "native": "Temo que ele chegue cedo demais.",
+      "accepted": [
+        "Je redoute qu'il n'arrive trop tôt."
+      ],
+      "traps": [
+        {
+          "match": "Je redoute qu'il n'arrive trop tard",
+          "note": "Tôt é “cedo”."
+        }
+      ],
+      "why": {
+        "rule": "Na língua cuidada, ne expletivo aparece após temer e comparações.",
+        "example": {
+          "target": "Fuyons avant qu'on ne nous voie.",
+          "native": "Fujamos antes que nos vejam."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'eusse aimé vous connaître plus tôt.",
+      "native": "Eu teria gostado de conhecê-lo antes.",
+      "why": {
+        "rule": "O mais-que-perfeito do subjuntivo vale como condicional passado literário.",
+        "example": {
+          "target": "On eût dit un fantôme.",
+          "native": "Dir-se-ia um fantasma."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il fallait que cela fût dit.",
+      "native": "Era preciso que isso fosse dito.",
+      "why": {
+        "rule": "O imperfeito do subjuntivo é literário: qu'il fût, qu'il eût, qu'il vînt.",
+        "example": {
+          "target": "Il fallait qu'il vînt.",
+          "native": "Era preciso que ele viesse."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "id": "fr-a2-p7",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-a2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biographie",
+      "text": "Léa a étudié le droit pendant quatre ans. Il y a deux ans, elle a ouvert une boulangerie. Depuis, elle est heureuse.",
+      "question": "O que Léa faz hoje?",
+      "answer": "Tem uma padaria",
+      "wrong": [
+        {
+          "text": "É advogada",
+          "note": "Ela estudou direito, mas abriu uma padaria."
+        },
+        {
+          "text": "Estuda",
+          "note": "Os estudos acabaram."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "Je travaille ici depuis un an.",
+          "native": "Trabalho aqui há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portrait",
+      "text": "Mon chef est un homme qui parle peu et qui écrit beaucoup de courriels que personne ne lit.",
+      "question": "O que ninguém lê?",
+      "answer": "Os e-mails",
+      "wrong": [
+        {
+          "text": "Os relatórios",
+          "note": "O texto diz courriels."
+        },
+        {
+          "text": "Os livros",
+          "note": "Não se fala em livros."
+        }
+      ],
+      "why": {
+        "rule": "Qui é “que” quando é sujeito do verbo seguinte.",
+        "example": {
+          "target": "J'ai un collègue qui chante.",
+          "native": "Tenho um colega que canta."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "Stage de six mois dans la ville où vous rêvez d'habiter. Salaire : petit. Vue : grande.",
+      "question": "Como é o salário?",
+      "answer": "Baixo",
+      "wrong": [
+        {
+          "text": "Alto",
+          "note": "Petit é pequeno."
+        },
+        {
+          "text": "Não há salário",
+          "note": "Há um salário pequeno."
+        }
+      ],
+      "why": {
+        "rule": "Où substitui um lugar ou um momento.",
+        "example": {
+          "target": "L'école où j'ai étudié.",
+          "native": "A escola onde estudei."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Panneau",
+      "text": "Peinture fraîche : nous venons de peindre. Vous êtes en train de toucher, n'est-ce pas ?",
+      "question": "Por que não se deve encostar?",
+      "answer": "A tinta acabou de ser passada",
+      "wrong": [
+        {
+          "text": "A parede está quebrada",
+          "note": "O aviso é sobre tinta fresca."
+        },
+        {
+          "text": "Vão pintar depois",
+          "note": "Já pintaram."
+        }
+      ],
+      "why": {
+        "rule": "Venir de + infinitivo é “acabar de”.",
+        "example": {
+          "target": "Il vient de partir.",
+          "native": "Ele acabou de sair."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle est arrivée ___ une semaine.",
+      "native": "Ela chegou há uma semana.",
+      "options": [
+        "il y a",
+        "depuis",
+        "pendant"
+      ],
+      "accepted": [
+        "il y a"
+      ],
+      "traps": [
+        {
+          "match": "depuis",
+          "note": "Fato pontual no passado: il y a."
+        },
+        {
+          "match": "pendant",
+          "note": "Pendant é duração."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "J'ai commencé il y a un an.",
+          "native": "Comecei há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "C'est un métier ___ me plaît.",
+      "native": "É uma profissão que me agrada.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "É sujeito de plaît: qui."
+        },
+        {
+          "match": "où",
+          "note": "Où é para lugar."
+        }
+      ],
+      "why": {
+        "rule": "Qui é “que” quando é sujeito do verbo seguinte.",
+        "example": {
+          "target": "C'est la femme qui dirige l'équipe.",
+          "native": "É a mulher que comanda a equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La femme ___ tu regardes est ma cheffe.",
+      "native": "A mulher que você está olhando é minha chefe.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "traps": [
+        {
+          "match": "qui",
+          "note": "Há outro sujeito: que."
+        },
+        {
+          "match": "où",
+          "note": "Où é para lugar."
+        }
+      ],
+      "why": {
+        "rule": "Que é “que” quando há outro sujeito depois. Antes de vogal vira qu'.",
+        "example": {
+          "target": "Le travail que je fais.",
+          "native": "O trabalho que eu faço."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous ___ conduire ?",
+      "native": "O senhor sabe dirigir?",
+      "options": [
+        "savez",
+        "connaissez",
+        "savons"
+      ],
+      "accepted": [
+        "savez"
+      ],
+      "traps": [
+        {
+          "match": "connaissez",
+          "note": "Saber fazer é savoir."
+        },
+        {
+          "match": "savons",
+          "note": "Savons é para nous."
+        }
+      ],
+      "why": {
+        "rule": "Savoir é saber fazer ou saber uma informação: je sais, il sait, nous savons.",
+        "example": {
+          "target": "Je sais cuisiner.",
+          "native": "Sei cozinhar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ela está dormindo” é:",
+      "answer": "Elle est en train de dormir.",
+      "wrong": [
+        {
+          "text": "Elle vient de dormir.",
+          "note": "Isso é “acabou de dormir”."
+        },
+        {
+          "text": "Elle va dormir.",
+          "note": "Isso é “vai dormir”."
+        }
+      ],
+      "why": {
+        "rule": "Être en train de + infinitivo é “estar fazendo”.",
+        "example": {
+          "target": "Je suis en train de travailler.",
+          "native": "Estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual palavra indica lugar?",
+      "answer": "où",
+      "wrong": [
+        {
+          "text": "ou",
+          "note": "Sem acento é “ou”."
+        },
+        {
+          "text": "qui",
+          "note": "Qui indica sujeito."
+        }
+      ],
+      "why": {
+        "rule": "Où substitui um lugar ou um momento.",
+        "example": {
+          "target": "Le jour où je suis arrivé.",
+          "native": "O dia em que cheguei."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Il est avocat.",
+      "wrong": [
+        {
+          "text": "Il est un avocat.",
+          "note": "Depois de il est, a profissão vem sem artigo."
+        },
+        {
+          "text": "Il a avocat.",
+          "note": "Usa-se être."
+        }
+      ],
+      "why": {
+        "rule": "Depois de être, a profissão vem sem artigo.",
+        "example": {
+          "target": "Je suis professeur.",
+          "native": "Sou professor."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je suis étudiant il y a septembre.",
+      "native": "Sou estudante desde setembro.",
+      "accepted": [
+        "Je suis étudiant depuis septembre"
+      ],
+      "traps": [
+        {
+          "match": "Je suis étudiant pendant septembre",
+          "note": "“Desde” é depuis."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "J'ai étudié pendant deux ans.",
+          "native": "Estudei durante dois anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le film qui j'ai vu est long.",
+      "native": "O filme que vi é longo.",
+      "accepted": [
+        "Le film que j'ai vu est long"
+      ],
+      "traps": [
+        {
+          "match": "Le film où j'ai vu est long",
+          "note": "Objeto: que."
+        }
+      ],
+      "why": {
+        "rule": "Que é “que” quando há outro sujeito depois. Antes de vogal vira qu'.",
+        "example": {
+          "target": "La femme que tu vois.",
+          "native": "A mulher que você vê."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je viens à manger.",
+      "native": "Acabei de comer.",
+      "accepted": [
+        "Je viens de manger"
+      ],
+      "traps": [
+        {
+          "match": "Je viens de mangé",
+          "note": "Infinitivo: manger."
+        }
+      ],
+      "why": {
+        "rule": "Venir de + infinitivo é “acabar de”.",
+        "example": {
+          "target": "Nous venons de manger.",
+          "native": "Acabamos de comer."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu irmão é enfermeiro.",
+      "tokens": [
+        "Mon",
+        "frère",
+        "est",
+        "infirmier",
+        "un",
+        "a",
+        "une"
+      ],
+      "accepted": [
+        "Mon frère est infirmier"
+      ],
+      "traps": [
+        {
+          "match": "Mon frère est un infirmier",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Depois de être, a profissão vem sem artigo.",
+        "example": {
+          "target": "Elle est ingénieure.",
+          "native": "Ela é engenheira."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sabemos onde ele trabalha.",
+      "tokens": [
+        "Nous",
+        "savons",
+        "où",
+        "il",
+        "travaille",
+        "connaissons",
+        "que",
+        "ou"
+      ],
+      "accepted": [
+        "Nous savons où il travaille"
+      ],
+      "traps": [
+        {
+          "match": "Nous connaissons où il travaille",
+          "note": "Antes de “onde”: savoir."
+        }
+      ],
+      "why": {
+        "rule": "Savoir é saber fazer ou saber uma informação: je sais, il sait, nous savons.",
+        "example": {
+          "target": "Tu sais où il est ?",
+          "native": "Você sabe onde ele está?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Procuro um trabalho que me agrade.",
+      "tokens": [
+        "Je",
+        "cherche",
+        "un",
+        "travail",
+        "qui",
+        "me",
+        "plaît",
+        "que",
+        "où",
+        "plaire"
+      ],
+      "accepted": [
+        "Je cherche un travail qui me plaît"
+      ],
+      "traps": [
+        {
+          "match": "Je cherche un travail que me plaît",
+          "note": "Como sujeito: qui."
+        }
+      ],
+      "why": {
+        "rule": "Qui é “que” quando é sujeito do verbo seguinte.",
+        "example": {
+          "target": "J'ai un collègue qui chante.",
+          "native": "Tenho um colega que canta."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Acabei de chegar.",
+      "accepted": [
+        "Je viens d'arriver"
+      ],
+      "traps": [
+        {
+          "match": "Je viens d'arrivé",
+          "note": "Infinitivo: arriver."
+        }
+      ],
+      "why": {
+        "rule": "Venir de + infinitivo é “acabar de”.",
+        "example": {
+          "target": "Il vient de partir.",
+          "native": "Ele acabou de sair."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele saiu há uma hora.",
+      "accepted": [
+        "Il est parti il y a une heure",
+        "Il est sorti il y a une heure"
+      ],
+      "traps": [
+        {
+          "match": "Il est parti depuis une heure",
+          "note": "Momento passado: il y a."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "Je travaille ici depuis un an.",
+          "native": "Trabalho aqui há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles estão conversando.",
+      "accepted": [
+        "Ils sont en train de parler",
+        "Ils sont en train de discuter"
+      ],
+      "traps": [
+        {
+          "match": "Ils ont en train de parler",
+          "note": "A expressão usa être."
+        }
+      ],
+      "why": {
+        "rule": "Être en train de + infinitivo é “estar fazendo”.",
+        "example": {
+          "target": "Elle est en train de dormir.",
+          "native": "Ela está dormindo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam há quanto tempo você mora ali.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Vous habitez ici depuis longtemps ?"
+        }
+      ],
+      "answer": "Oui, depuis trois ans.",
+      "wrong": [
+        {
+          "text": "Oui, il y a trois ans je habite.",
+          "note": "O que continua: depuis."
+        },
+        {
+          "text": "Oui, pendant trois ans passés.",
+          "note": "O que continua: depuis."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Et moi, depuis hier."
+      },
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "J'ai commencé il y a un an.",
+          "native": "Comecei há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você conhece o novo colega.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu connais le nouveau ?"
+        }
+      ],
+      "answer": "Non, mais je sais qu'il aime le café.",
+      "wrong": [
+        {
+          "text": "Non, mais je connais qu'il aime le café.",
+          "note": "Antes de “que”: savoir."
+        },
+        {
+          "text": "Non, mais je sais lui.",
+          "note": "Pessoas pedem connaître."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "C'est un bon début."
+      },
+      "why": {
+        "rule": "Savoir é saber fazer ou saber uma informação: je sais, il sait, nous savons.",
+        "example": {
+          "target": "Nous savons la réponse.",
+          "native": "Sabemos a resposta."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je suis en train de lire ton CV.",
+      "accepted": [
+        "{Estou lendo|Eu estou lendo} {o |}{seu|teu} currículo"
+      ],
+      "traps": [
+        {
+          "match": "Acabei de ler seu currículo",
+          "note": "En train de é ação em andamento."
+        }
+      ],
+      "why": {
+        "rule": "Être en train de + infinitivo é “estar fazendo”.",
+        "example": {
+          "target": "Ils sont en train de parler.",
+          "native": "Eles estão conversando."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "C'est lui qui a les clés.",
+      "accepted": [
+        "{É ele|É ele quem|É ele que|Ele é que} {quem |que |}{tem|está com} as chaves"
+      ],
+      "traps": [
+        {
+          "match": "É ela que tem as chaves",
+          "note": "Lui é “ele”."
+        }
+      ],
+      "why": {
+        "rule": "Qui é “que” quando é sujeito do verbo seguinte.",
+        "example": {
+          "target": "C'est la femme qui dirige l'équipe.",
+          "native": "É a mulher que comanda a equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il travaille dans cette entreprise depuis douze ans.",
+      "question": "Há quantos anos ele está na empresa?",
+      "answer": "Doze",
+      "wrong": [
+        {
+          "text": "Dois",
+          "note": "Douze é 12; deux é 2."
+        },
+        {
+          "text": "Vinte",
+          "note": "Ouça: douze."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "J'ai étudié pendant deux ans.",
+          "native": "Estudei durante dois anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Attendez, la cheffe est en train de téléphoner.",
+      "question": "Por que esperar?",
+      "answer": "A chefe está ao telefone",
+      "wrong": [
+        {
+          "text": "A chefe saiu",
+          "note": "Ela está ao telefone."
+        },
+        {
+          "text": "A chefe acabou de chegar",
+          "note": "En train de é em andamento."
+        }
+      ],
+      "why": {
+        "rule": "Venir de + infinitivo é “acabar de”.",
+        "example": {
+          "target": "Nous venons de manger.",
+          "native": "Acabamos de comer."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma sœur est pompière et mon frère est boulanger.",
+      "question": "O que o irmão faz?",
+      "answer": "É padeiro",
+      "wrong": [
+        {
+          "text": "É bombeiro",
+          "note": "Bombeira é a irmã."
+        },
+        {
+          "text": "É cozinheiro",
+          "note": "Boulanger é padeiro."
+        }
+      ],
+      "why": {
+        "rule": "Depois de être, a profissão vem sem artigo.",
+        "example": {
+          "target": "Il veut devenir pompier.",
+          "native": "Ele quer ser bombeiro."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'ai un entretien à dix heures.",
+      "native": "Tenho uma entrevista às dez.",
+      "accepted": [
+        "J'ai un entretien à dix heures",
+        "J'ai un entretien à 10 heures"
+      ],
+      "traps": [
+        {
+          "match": "J'ai un entretien à deux heures",
+          "note": "Dix (10) não é deux (2)."
+        }
+      ],
+      "why": {
+        "rule": "Depois de être, a profissão vem sem artigo.",
+        "example": {
+          "target": "Je suis professeur.",
+          "native": "Sou professor."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vous savez où est la réunion ?",
+      "native": "O senhor sabe onde é a reunião?",
+      "accepted": [
+        "Vous savez où est la réunion ?"
+      ],
+      "traps": [
+        {
+          "match": "Vous avez où est la réunion",
+          "note": "Savez é “sabe”."
+        }
+      ],
+      "why": {
+        "rule": "Savoir é saber fazer ou saber uma informação: je sais, il sait, nous savons.",
+        "example": {
+          "target": "Je sais cuisiner.",
+          "native": "Sei cozinhar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est une équipe qui travaille bien.",
+      "native": "É uma equipe que trabalha bem.",
+      "accepted": [
+        "C'est une équipe qui travaille bien."
+      ],
+      "traps": [
+        {
+          "match": "C'est une équipe que travaille bien",
+          "note": "Como sujeito: qui."
+        }
+      ],
+      "why": {
+        "rule": "Qui é “que” quando é sujeito do verbo seguinte.",
+        "example": {
+          "target": "Je cherche un travail qui me plaît.",
+          "native": "Procuro um trabalho que me agrade."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'ai commencé ce travail il y a un mois.",
+      "native": "Comecei este trabalho há um mês.",
+      "why": {
+        "rule": "Depuis + presente para o que continua; il y a + passado para o que já passou.",
+        "example": {
+          "target": "Je travaille ici depuis un an.",
+          "native": "Trabalho aqui há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je viens de finir la réunion.",
+      "native": "Acabei de terminar a reunião.",
+      "why": {
+        "rule": "Venir de + infinitivo é “acabar de”.",
+        "example": {
+          "target": "Je viens d'arriver.",
+          "native": "Acabei de chegar."
+        }
+      }
+    }
+  ]
+}

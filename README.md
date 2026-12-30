@@ -30,6 +30,8 @@ Fase 3G: inglês C2 completo (8 unidades, 576 exercícios e 256 questões de pro
 **Fase 3L:** espanhol C1 completo (8 unidades com argumentação culta, relativos, condições e concessões, ironia, discurso relatado, negociação, variedades do espanhol e linguagem literária, 576 exercícios e 256 questões de prova) e prova de nível C1.
 **Fase 3M:** espanhol C2 completo (8 unidades com matizes de sentido, provérbios, linguagem jurídica, texto acadêmico, retórica, humor, imprensa e norma culta, 576 exercícios e 256 questões de prova) e prova de nível C2. Com isso o curso de espanhol está completo, do A1 ao C2.
 
+**Fase 3N:** francês A1 completo (8 unidades, 576 exercícios e 256 questões de prova) e prova de nível A1. Italiano e português para estrangeiros seguem só com a unidade 1.
+
 ## Rodar
 
 Precisa do Node 22 ou mais novo.
@@ -82,3 +84,17 @@ npm run build      # versão final em dist/
 - **Cursos:** cada um guarda sua própria lição em andamento, progresso, caderno e provas. A sequência de dias é uma só.
 - **Apóstrofo:** em inglês, francês e italiano, esquecer o apóstrofo passa com aviso, a não ser que vire outra palavra.
 - **Fala:** passa com 70% das palavras reconhecidas. O navegador pode usar um serviço on-line para transcrever.
+
+## Testes de QA (30/12)
+
+- `npm test`: inclui `tests/qa.test.tsx`, um teste por bug corrigido e os cenários de nota no limite, acentos e troca de idioma.
+- `python3 tests/browser/qa.py` (com `npm run build` e `npx vite preview --port 4173`): toque duplo, tela de 320 px e falta de internet, que precisam de navegador de verdade.
+- Sem internet: a página única (`npm run build:single`) abre e recarrega do próprio arquivo. A versão com arquivos separados ainda não recarrega sem rede, porque o PWA é da Fase 4.
+
+
+Fase 3O: francês A2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível). Na trilha, o botão "Começar" passa para a linha de baixo em telas de 320 px.
+
+Fase 3P: francês B1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3Q: francês B2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3R: francês C1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3S: francês C2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).

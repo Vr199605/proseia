@@ -19,7 +19,10 @@ export interface Grade {
 }
 
 export const SPEECH_PASS = 0.7
-export const countWords = (s: string) => s.trim().split(/\s+/).filter(Boolean).length
+const HAS_TEXT = /[\p{L}\p{N}]/u
+export const countWords = (s: string) => s.split(/\s+/).filter((w) => HAS_TEXT.test(w)).length
+/** Só pontuação ou espaço é o mesmo que não responder. */
+export const hasContent = (a: Answer | null | undefined): a is Answer => Boolean(a) && (a!.kind !== 'text' || HAS_TEXT.test(a!.text))
 
 export function gradeExercise(ex: Exercise, answer: Answer, lang: Lang, native: Lang = 'pt'): Grade {
   switch (ex.type) {

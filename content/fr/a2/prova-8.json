@@ -1,0 +1,835 @@
+{
+  "id": "fr-a2-p8",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-a2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Plan",
+      "text": "En janvier, je chercherai un appartement. En février, je déménagerai. En mars, je trouverai mes chaussettes.",
+      "question": "Quando a pessoa vai se mudar?",
+      "answer": "Em fevereiro",
+      "wrong": [
+        {
+          "text": "Em janeiro",
+          "note": "Em janeiro ela procura."
+        },
+        {
+          "text": "Em março",
+          "note": "Em março procura as meias."
+        }
+      ],
+      "why": {
+        "rule": "Futur simple: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Nous partirons lundi.",
+          "native": "Partiremos segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Règle",
+      "text": "Si vous arrivez avant sept heures, la porte sera fermée. Si vous arrivez après, elle sera ouverte, mais il n'y aura plus de pain.",
+      "question": "O que falta depois das sete?",
+      "answer": "Pão",
+      "wrong": [
+        {
+          "text": "A porta",
+          "note": "A porta estará aberta."
+        },
+        {
+          "text": "Café",
+          "note": "Não se fala em café."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "S'il pleut, je resterai ici.",
+          "native": "Se chover, ficarei aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Réponse",
+      "text": "Merci pour l'invitation ! Je suis désolé, je serai à l'étranger. Une autre fois, avec plaisir.",
+      "question": "Por que a pessoa não vai?",
+      "answer": "Estará fora do país",
+      "wrong": [
+        {
+          "text": "Está doente",
+          "note": "O texto fala em étranger."
+        },
+        {
+          "text": "Não quer",
+          "note": "Ela pede outra vez."
+        }
+      ],
+      "why": {
+        "rule": "Aceitar: avec plaisir. Recusar: je suis désolé, je ne peux pas.",
+        "example": {
+          "target": "Je suis désolé, je suis pris.",
+          "native": "Desculpe, estou ocupado."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Astuce",
+      "text": "Vous voulez apprendre une langue ? Vous devriez parler un peu chaque jour, même à votre chat.",
+      "question": "Qual é o conselho?",
+      "answer": "Falar um pouco todo dia",
+      "wrong": [
+        {
+          "text": "Comprar um gato",
+          "note": "O gato é só um ouvinte."
+        },
+        {
+          "text": "Estudar só aos domingos",
+          "note": "O texto diz chaque jour."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous devriez + infinitivo.",
+        "example": {
+          "target": "Tu devrais dormir.",
+          "native": "Você deveria dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ils ___ en juin. (se marier)",
+      "native": "Eles vão se casar em junho.",
+      "options": [
+        "se marieront",
+        "se marierons",
+        "se marient hier"
+      ],
+      "accepted": [
+        "se marieront"
+      ],
+      "traps": [
+        {
+          "match": "se marierons",
+          "note": "-ons é para nous."
+        },
+        {
+          "match": "se marient hier",
+          "note": "Juin aqui é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Futur simple: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Je parlerai demain.",
+          "native": "Falarei amanhã."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ le temps demain ?",
+      "native": "Você vai ter tempo amanhã?",
+      "options": [
+        "auras",
+        "avras",
+        "aura"
+      ],
+      "accepted": [
+        "auras"
+      ],
+      "traps": [
+        {
+          "match": "avras",
+          "note": "O radical é aur-."
+        },
+        {
+          "match": "aura",
+          "note": "Aura é para il e elle."
+        }
+      ],
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Il fera beau.",
+          "native": "Vai fazer tempo bom."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si elle ___, je répondrai. (ligar)",
+      "native": "Se ela ligar, eu atendo.",
+      "options": [
+        "appelle",
+        "appellera",
+        "appeler"
+      ],
+      "accepted": [
+        "appelle"
+      ],
+      "traps": [
+        {
+          "match": "appellera",
+          "note": "Depois de si não vem futuro."
+        },
+        {
+          "match": "appeler",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "Si tu veux, viens.",
+          "native": "Se quiser, venha."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "J'___ visiter le musée.",
+      "native": "Eu gostaria de visitar o museu.",
+      "options": [
+        "aimerais",
+        "aimerez",
+        "aimais"
+      ],
+      "accepted": [
+        "aimerais"
+      ],
+      "traps": [
+        {
+          "match": "aimerez",
+          "note": "-ez é para vous."
+        },
+        {
+          "match": "aimais",
+          "note": "Isso é “eu gostava”."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos educados: je voudrais, j'aimerais, pourriez-vous, tu pourrais.",
+        "example": {
+          "target": "J'aimerais venir.",
+          "native": "Eu adoraria ir."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O radical de “faire” no futuro é:",
+      "answer": "fer-",
+      "wrong": [
+        {
+          "text": "fair-",
+          "note": "É irregular: fer-."
+        },
+        {
+          "text": "fais-",
+          "note": "Esse é o presente."
+        }
+      ],
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Je serai là.",
+          "native": "Estarei aí."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Quando ele vier” é:",
+      "answer": "quand il viendra",
+      "wrong": [
+        {
+          "text": "quand il vient hier",
+          "note": "Ideia futura pede futuro."
+        },
+        {
+          "text": "quand il venir",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Com sentido futuro, quand leva o futuro, ao contrário do português.",
+        "example": {
+          "target": "Quand tu arriveras, appelle-moi.",
+          "native": "Quando chegar, me ligue."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase é um convite?",
+      "answer": "Tu veux venir dîner ?",
+      "wrong": [
+        {
+          "text": "Tu es venu dîner.",
+          "note": "Conta um fato."
+        },
+        {
+          "text": "Tu dois venir travailler.",
+          "note": "É uma obrigação."
+        }
+      ],
+      "why": {
+        "rule": "Convidar: ça te dit de…? tu veux…? si on… ?",
+        "example": {
+          "target": "Ça te dit d'aller au cinéma ?",
+          "native": "Que tal ir ao cinema?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je aurai vingt ans en mai.",
+      "native": "Vou fazer vinte anos em maio.",
+      "accepted": [
+        "J'aurai vingt ans en mai"
+      ],
+      "traps": [
+        {
+          "match": "J'avrai vingt ans en mai",
+          "note": "O radical é aur-."
+        }
+      ],
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Tu auras le temps.",
+          "native": "Você terá tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Si nous aurons de l'argent, nous voyagerons.",
+      "native": "Se tivermos dinheiro, viajaremos.",
+      "accepted": [
+        "Si nous avons de l'argent nous voyagerons"
+      ],
+      "traps": [
+        {
+          "match": "Si nous avions de l'argent nous voyagerons",
+          "note": "Depois de si, presente."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "Si j'ai le temps, je passerai.",
+          "native": "Se eu tiver tempo, passo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu devrais de dormir.",
+      "native": "Você deveria dormir.",
+      "accepted": [
+        "Tu devrais dormir"
+      ],
+      "traps": [
+        {
+          "match": "Tu devrais dors",
+          "note": "Infinitivo: dormir."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous devriez + infinitivo.",
+        "example": {
+          "target": "Vous devriez essayer.",
+          "native": "O senhor deveria experimentar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou abrir uma padaria.",
+      "tokens": [
+        "J'ouvrirai",
+        "une",
+        "boulangerie",
+        "ouvre",
+        "un",
+        "aurai"
+      ],
+      "accepted": [
+        "J'ouvrirai une boulangerie"
+      ],
+      "traps": [
+        {
+          "match": "J'ouvrirai un boulangerie",
+          "note": "Boulangerie é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Futur simple: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Tu finiras tard.",
+          "native": "Você vai terminar tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se você quiser, iremos juntos.",
+      "tokens": [
+        "Si",
+        "tu",
+        "veux",
+        "nous",
+        "irons",
+        "ensemble",
+        "voudras",
+        "allons",
+        "quand"
+      ],
+      "accepted": [
+        "Si tu veux nous irons ensemble"
+      ],
+      "traps": [
+        {
+          "match": "Si tu voudras nous irons ensemble",
+          "note": "Depois de si, presente."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "S'il pleut, je resterai ici.",
+          "native": "Se chover, ficarei aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quer ir com a gente?",
+      "tokens": [
+        "Tu",
+        "veux",
+        "venir",
+        "avec",
+        "nous",
+        "veut",
+        "à",
+        "avant"
+      ],
+      "accepted": [
+        "Tu veux venir avec nous"
+      ],
+      "traps": [
+        {
+          "match": "Tu veux à venir avec nous",
+          "note": "Sem à depois de veux."
+        }
+      ],
+      "why": {
+        "rule": "Convidar: ça te dit de…? tu veux…? si on… ?",
+        "example": {
+          "target": "Si on dînait ensemble ?",
+          "native": "E se jantássemos juntos?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Amanhã vai chover.",
+      "accepted": [
+        "Demain il pleuvra",
+        "Il pleuvra demain",
+        "Demain il va pleuvoir",
+        "Il va pleuvoir demain"
+      ],
+      "traps": [
+        {
+          "match": "Demain il pluira",
+          "note": "O futuro é pleuvra."
+        }
+      ],
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Il fera beau.",
+          "native": "Vai fazer tempo bom."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Sábado estou ocupado.",
+      "accepted": [
+        "Samedi je suis {pris|prise|occupé|occupée}"
+      ],
+      "traps": [
+        {
+          "match": "Samedi j'ai pris",
+          "note": "Estar ocupado: être pris."
+        }
+      ],
+      "why": {
+        "rule": "Aceitar: avec plaisir. Recusar: je suis désolé, je ne peux pas.",
+        "example": {
+          "target": "Une autre fois, peut-être.",
+          "native": "Outra vez, talvez."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela vai ganhar muito dinheiro.",
+      "accepted": [
+        "Elle gagnera beaucoup d'argent",
+        "Elle va gagner beaucoup d'argent"
+      ],
+      "traps": [
+        {
+          "match": "Elle gagnera beaucoup de l'argent",
+          "note": "Depois de beaucoup: d'."
+        }
+      ],
+      "why": {
+        "rule": "Futur simple: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Nous partirons lundi.",
+          "native": "Partiremos segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Peça para a pessoa falar mais devagar.",
+      "lines": [
+        {
+          "who": "Vendeur",
+          "text": "C'est trois euros cinquante."
+        }
+      ],
+      "answer": "Pourriez-vous parler plus lentement ?",
+      "wrong": [
+        {
+          "text": "Pourriez-vous parlez plus lentement ?",
+          "note": "Infinitivo: parler."
+        },
+        {
+          "text": "Parle moins, toi.",
+          "note": "É rude."
+        }
+      ],
+      "followUp": {
+        "who": "Vendeur",
+        "text": "Bien sûr."
+      },
+      "why": {
+        "rule": "Pedidos educados: je voudrais, j'aimerais, pourriez-vous, tu pourrais.",
+        "example": {
+          "target": "Pourriez-vous m'aider ?",
+          "native": "O senhor poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam o que você fará se não passar.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Et si tu rates l'examen ?"
+        }
+      ],
+      "answer": "Je recommencerai l'année prochaine.",
+      "wrong": [
+        {
+          "text": "Je recommencé l'année dernière.",
+          "note": "A pergunta é sobre o futuro."
+        },
+        {
+          "text": "Si je raterai, je pleure.",
+          "note": "Depois de si, presente."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Bonne attitude."
+      },
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "Si tu veux, viens.",
+          "native": "Se quiser, venha."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si tu as faim, il y a de la soupe.",
+      "accepted": [
+        "Se {você estiver|você está|estiver|tiver|você tiver|tu tiveres|tu estiveres} com fome, {há|tem} sopa"
+      ],
+      "traps": [
+        {
+          "match": "Se tiver sede, há suco",
+          "note": "Faim é “fome”."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "Si j'ai le temps, je passerai.",
+          "native": "Se eu tiver tempo, passo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "J'aimerais habiter près de la mer.",
+      "accepted": [
+        "{Eu |}{gostaria de|queria|adoraria} morar {perto do|à beira do|próximo ao|perto de um} mar"
+      ],
+      "traps": [
+        {
+          "match": "Morei perto do mar",
+          "note": "J'aimerais é um desejo."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos educados: je voudrais, j'aimerais, pourriez-vous, tu pourrais.",
+        "example": {
+          "target": "Tu pourrais répéter ?",
+          "native": "Você poderia repetir?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nous arriverons jeudi et nous repartirons dimanche.",
+      "question": "Quando vão embora?",
+      "answer": "Domingo",
+      "wrong": [
+        {
+          "text": "Quinta",
+          "note": "Quinta eles chegam."
+        },
+        {
+          "text": "Sábado",
+          "note": "Ouça: dimanche."
+        }
+      ],
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Je serai là.",
+          "native": "Estarei aí."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si le train est à l'heure, je serai là à six heures.",
+      "question": "A que horas a pessoa espera chegar?",
+      "answer": "Às seis",
+      "wrong": [
+        {
+          "text": "Às dez",
+          "note": "Six é 6; dix é 10."
+        },
+        {
+          "text": "Ao meio-dia",
+          "note": "Ouça: six heures."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "S'il pleut, je resterai ici.",
+          "native": "Se chover, ficarei aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tu devrais prendre un parapluie, il va pleuvoir.",
+      "question": "Qual é o conselho?",
+      "answer": "Levar guarda-chuva",
+      "wrong": [
+        {
+          "text": "Ficar em casa",
+          "note": "O conselho é o parapluie."
+        },
+        {
+          "text": "Pegar um táxi",
+          "note": "Não se fala em táxi."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous devriez + infinitivo.",
+        "example": {
+          "target": "Tu devrais lui parler.",
+          "native": "Você deveria falar com ele."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous parlerons demain.",
+      "native": "Falaremos amanhã.",
+      "accepted": [
+        "Nous parlerons demain."
+      ],
+      "traps": [
+        {
+          "match": "Nous parlons demain",
+          "note": "Parlerons tem o r do futuro."
+        }
+      ],
+      "why": {
+        "rule": "Futur simple: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Je parlerai demain.",
+          "native": "Falarei amanhã."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Pourriez-vous réserver une chambre ?",
+      "native": "O senhor poderia reservar um quarto?",
+      "accepted": [
+        "Pourriez-vous réserver une chambre ?"
+      ],
+      "traps": [
+        {
+          "match": "Pourriez-vous réservé une chambre",
+          "note": "Infinitivo: réserver."
+        }
+      ],
+      "why": {
+        "rule": "Pedidos educados: je voudrais, j'aimerais, pourriez-vous, tu pourrais.",
+        "example": {
+          "target": "J'aimerais venir.",
+          "native": "Eu adoraria ir."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "S'il fait froid, prends un manteau.",
+      "native": "Se estiver frio, leve um casaco.",
+      "accepted": [
+        "S'il fait froid, prends un manteau."
+      ],
+      "traps": [
+        {
+          "match": "Si il fait froid, prends un manteau",
+          "note": "Si + il vira s'il."
+        }
+      ],
+      "why": {
+        "rule": "Si + presente, depois futuro ou presente. Nunca futuro depois de si.",
+        "example": {
+          "target": "Si tu veux, viens.",
+          "native": "Se quiser, venha."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Quand j'aurai le temps, je viendrai vous voir.",
+      "native": "Quando eu tiver tempo, vou visitar vocês.",
+      "why": {
+        "rule": "Radicais irregulares: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-.",
+        "example": {
+          "target": "Tu auras le temps.",
+          "native": "Você terá tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'aimerais habiter au bord de la mer.",
+      "native": "Eu adoraria morar à beira-mar.",
+      "why": {
+        "rule": "Pedidos educados: je voudrais, j'aimerais, pourriez-vous, tu pourrais.",
+        "example": {
+          "target": "Pourriez-vous m'aider ?",
+          "native": "O senhor poderia me ajudar?"
+        }
+      }
+    }
+  ]
+}

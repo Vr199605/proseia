@@ -1,0 +1,845 @@
+{
+  "id": "fr-c1-p2",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-c1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Santé",
+      "text": "La marche est bénéfique, d'autant plus qu'elle ne coûte rien et ne demande aucun abonnement.",
+      "question": "Que vantagem extra é citada?",
+      "answer": "É de graça",
+      "wrong": [
+        {
+          "text": "Exige academia",
+          "note": "Não exige assinatura."
+        },
+        {
+          "text": "Cura tudo",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "C'est d'autant moins clair que rien n'est écrit.",
+          "native": "Fica ainda menos claro já que nada está escrito."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Quelles que soient vos habitudes, le parking sera fermé lundi.",
+      "question": "Quem será afetado?",
+      "answer": "Todos os usuários",
+      "wrong": [
+        {
+          "text": "Só quem tem o hábito",
+          "note": "Quaisquer que sejam os hábitos."
+        },
+        {
+          "text": "Ninguém",
+          "note": "Ele fecha."
+        }
+      ],
+      "why": {
+        "rule": "Quoi que (duas palavras): o que quer que; quoique: embora.",
+        "example": {
+          "target": "Quoi que tu fasses, il critique.",
+          "native": "O que quer que você faça, ele critica."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Enquête",
+      "text": "Le gardien affirme n'avoir rien entendu. Or il a lui-même appelé la police à cause du bruit.",
+      "question": "Qual é a contradição?",
+      "answer": "Ele disse não ouvir, mas reclamou do barulho",
+      "wrong": [
+        {
+          "text": "Ele não tem telefone",
+          "note": "Ele ligou."
+        },
+        {
+          "text": "A polícia não veio",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Or introduz um fato que muda o raciocínio; donc tira a conclusão.",
+        "example": {
+          "target": "Tout homme dort ; or il est un homme ; donc il dort.",
+          "native": "Todo homem dorme; ora, ele é um homem; logo, dorme."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "Poste à « forte polyvalence », autrement dit : vous ferez aussi le ménage.",
+      "question": "O que significa a expressão da vaga?",
+      "answer": "Fazer de tudo, até limpeza",
+      "wrong": [
+        {
+          "text": "Trabalhar pouco",
+          "note": "É o contrário."
+        },
+        {
+          "text": "Trabalhar de casa",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "Trois pays, à savoir le Chili, le Pérou et la Bolivie.",
+          "native": "Três países, a saber: Chile, Peru e Bolívia."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Partons maintenant, d'___ que la nuit tombe.",
+      "native": "Vamos agora, ainda mais que está anoitecendo.",
+      "options": [
+        "autant",
+        "ailleurs",
+        "abord"
+      ],
+      "accepted": [
+        "autant"
+      ],
+      "traps": [
+        {
+          "match": "ailleurs",
+          "note": "D'ailleurs não se liga a que assim."
+        },
+        {
+          "match": "abord",
+          "note": "Significa primeiro."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "Je reste, d'autant qu'il pleut.",
+          "native": "Vou ficar, ainda mais que está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non qu'il ___ tort, mais il va trop loin. (avoir)",
+      "native": "Não que ele esteja errado, mas vai longe demais.",
+      "options": [
+        "ait",
+        "a",
+        "aurait"
+      ],
+      "accepted": [
+        "ait"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "aurait",
+          "note": "Pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Non pas que + subjuntivo, mais: não que… mas.",
+        "example": {
+          "target": "Non qu'il ait tort, mais il exagère.",
+          "native": "Não que ele esteja errado, mas exagera."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si grand que ___ l'obstacle, nous passerons. (être)",
+      "native": "Por maior que seja o obstáculo, passaremos.",
+      "options": [
+        "soit",
+        "est",
+        "sera"
+      ],
+      "accepted": [
+        "soit"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Si… que pede subjuntivo."
+        },
+        {
+          "match": "sera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Si… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Si riche qu'il soit, il n'est pas heureux.",
+          "native": "Por mais rico que seja, não é feliz."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous avez raison : en ___, les comptes sont faux.",
+      "native": "O senhor tem razão: de fato, as contas estão erradas.",
+      "options": [
+        "effet",
+        "revanche",
+        "attendant"
+      ],
+      "accepted": [
+        "effet"
+      ],
+      "traps": [
+        {
+          "match": "revanche",
+          "note": "En revanche opõe."
+        },
+        {
+          "match": "attendant",
+          "note": "Significa enquanto isso."
+        }
+      ],
+      "why": {
+        "rule": "En effet confirma e explica; en fait corrige.",
+        "example": {
+          "target": "Il est absent. En effet, il est malade.",
+          "native": "Ele está ausente. De fato, está doente."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Car” serve para:",
+      "answer": "justificar o que foi dito",
+      "wrong": [
+        {
+          "text": "opor duas ideias",
+          "note": "Para opor: mais, or."
+        },
+        {
+          "text": "indicar finalidade",
+          "note": "Seria pour que."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "Elle est d'autant plus fière qu'elle a travaillé seule.",
+          "native": "Ela está ainda mais orgulhosa por ter trabalhado sozinha."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Quoique” em uma só palavra significa:",
+      "answer": "embora",
+      "wrong": [
+        {
+          "text": "o que quer que",
+          "note": "São duas palavras: quoi que."
+        },
+        {
+          "text": "por que",
+          "note": "Seria pourquoi."
+        }
+      ],
+      "why": {
+        "rule": "Quoi que (duas palavras): o que quer que; quoique: embora.",
+        "example": {
+          "target": "Quoique tu sois prudent, reste vigilant.",
+          "native": "Embora você seja prudente, continue atento."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“En l'occurrence” quer dizer:",
+      "answer": "no caso em questão",
+      "wrong": [
+        {
+          "text": "em caso de urgência",
+          "note": "Não há ideia de urgência."
+        },
+        {
+          "text": "por acaso",
+          "note": "Seria par hasard."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "En d'autres termes, tout reste à faire.",
+          "native": "Em outros termos, está tudo por fazer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle est d'autant plus contente car elle a réussi.",
+      "native": "Ela está ainda mais contente porque conseguiu.",
+      "accepted": [
+        "Elle est d'autant plus contente qu'elle a réussi"
+      ],
+      "traps": [
+        {
+          "match": "Elle est d'autant plus contente parce qu'elle a réussi",
+          "note": "D'autant plus… que."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "C'est d'autant moins clair que rien n'est écrit.",
+          "native": "Fica ainda menos claro já que nada está escrito."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quoi que tu dis, je pars.",
+      "native": "Diga o que disser, vou embora.",
+      "accepted": [
+        "Quoi que tu dises je pars"
+      ],
+      "traps": [
+        {
+          "match": "Quoi que tu diras je pars",
+          "note": "Subjuntivo: dises."
+        }
+      ],
+      "why": {
+        "rule": "Quoi que (duas palavras): o que quer que; quoique: embora.",
+        "example": {
+          "target": "Quoi qu'il arrive, je reste.",
+          "native": "Aconteça o que acontecer, eu fico."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ce n'est pas que je suis fatigué, mais il est tard.",
+      "native": "Não é que eu esteja cansado, mas é tarde.",
+      "accepted": [
+        "Ce n'est pas que je sois {fatigué|fatiguée} mais il est tard"
+      ],
+      "traps": [
+        {
+          "match": "Ce n'est pas que je serai fatigué mais il est tard",
+          "note": "Subjuntivo: je sois."
+        }
+      ],
+      "why": {
+        "rule": "Non pas que + subjuntivo, mais: não que… mas.",
+        "example": {
+          "target": "Non pas que ce soit grave, mais c'est gênant.",
+          "native": "Não que seja grave, mas incomoda."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Havendo dúvida, verificamos.",
+      "tokens": [
+        "Dès",
+        "lors",
+        "qu'il",
+        "y",
+        "a",
+        "doute",
+        "on",
+        "vérifie",
+        "ait",
+        "lorsque",
+        "de"
+      ],
+      "accepted": [
+        "Dès lors qu'il y a doute on vérifie"
+      ],
+      "traps": [
+        {
+          "match": "Dès lors qu'il y ait doute on vérifie",
+          "note": "Indicativo: il y a."
+        }
+      ],
+      "why": {
+        "rule": "Dès lors que: a partir do momento em que, já que.",
+        "example": {
+          "target": "C'est permis dès lors que c'est déclaré.",
+          "native": "É permitido desde que declarado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É ainda menos claro já que nada está escrito.",
+      "tokens": [
+        "C'est",
+        "d'autant",
+        "moins",
+        "clair",
+        "que",
+        "rien",
+        "n'est",
+        "écrit",
+        "plus",
+        "car",
+        "pas"
+      ],
+      "accepted": [
+        "C'est d'autant moins clair que rien n'est écrit"
+      ],
+      "traps": [
+        {
+          "match": "C'est autant moins clair que rien n'est écrit",
+          "note": "D'autant."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "Je reste, d'autant qu'il pleut.",
+          "native": "Vou ficar, ainda mais que está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Três países, a saber, o Chile, o Peru e a Bolívia.",
+      "tokens": [
+        "Trois",
+        "pays",
+        "à",
+        "savoir",
+        "le",
+        "Chili",
+        "le",
+        "Pérou",
+        "et",
+        "la",
+        "Bolivie",
+        "au",
+        "de",
+        "su"
+      ],
+      "accepted": [
+        "Trois pays à savoir le Chili le Pérou et la Bolivie"
+      ],
+      "traps": [
+        {
+          "match": "Trois pays à savoir Chili Pérou et Bolivie",
+          "note": "Países pedem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "Autrement dit, c'est non.",
+          "native": "Em outras palavras, é não."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não que eu seja contra, mas hesito.",
+      "accepted": [
+        "{Non pas que|Non que|Ce n'est pas que} je sois contre mais j'hésite"
+      ],
+      "traps": [
+        {
+          "match": "Non pas que je suis contre mais j'hésite",
+          "note": "Subjuntivo: je sois."
+        }
+      ],
+      "why": {
+        "rule": "Non pas que + subjuntivo, mais: não que… mas.",
+        "example": {
+          "target": "Non pas que je sois contre, mais j'hésite.",
+          "native": "Não que eu seja contra, mas hesito."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por estranho que pareça, é verdade.",
+      "accepted": [
+        "Si {étrange|bizarre} que cela {paraisse|puisse paraître} c'est vrai",
+        "Aussi {étrange|bizarre} que cela paraisse c'est vrai"
+      ],
+      "traps": [
+        {
+          "match": "Si étrange que cela paraît c'est vrai",
+          "note": "Subjuntivo: paraisse."
+        }
+      ],
+      "why": {
+        "rule": "Si… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Si étrange que cela paraisse, c'est vrai.",
+          "native": "Por estranho que pareça, é verdade."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "No caso, é falso.",
+      "accepted": [
+        "En l'occurrence c'est faux"
+      ],
+      "traps": [
+        {
+          "match": "En occurrence c'est faux",
+          "note": "A expressão leva artigo: en l'occurrence."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "Trois pays, à savoir le Chili, le Pérou et la Bolivie.",
+          "native": "Três países, a saber: Chile, Peru e Bolívia."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam sobre reembolso.",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "Serai-je remboursé ?"
+        }
+      ],
+      "answer": "Dès lors que vous avez le reçu, sans difficulté.",
+      "wrong": [
+        {
+          "text": "Dès lors vous auriez eu reçu demain.",
+          "note": "Os tempos não combinam."
+        },
+        {
+          "text": "Non que reçu, remboursé pas.",
+          "note": "A frase está desarticulada."
+        }
+      ],
+      "followUp": {
+        "who": "Client",
+        "text": "Le reçu ? Ah."
+      },
+      "why": {
+        "rule": "Dès lors que: a partir do momento em que, já que.",
+        "example": {
+          "target": "Dès lors que vous signez, vous acceptez.",
+          "native": "A partir do momento em que assina, o senhor aceita."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falam de mudar de apartamento.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Pourquoi déménager maintenant ?"
+        }
+      ],
+      "answer": "Le loyer augmente, d'autant que les voisins répètent de la batterie.",
+      "wrong": [
+        {
+          "text": "Le loyer augmente, bien que les voisins batterie.",
+          "note": "Falta verbo e a relação é de acréscimo."
+        },
+        {
+          "text": "Loyer d'autant plus voisin.",
+          "note": "A frase não se completa."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Je comprends mieux."
+      },
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "Elle est d'autant plus fière qu'elle a travaillé seule.",
+          "native": "Ela está ainda mais orgulhosa por ter trabalhado sozinha."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non pas que le sujet m'ennuie, mais il est tard.",
+      "accepted": [
+        "Não {é |}que o assunto me {entedie|aborreça|canse|chateie}, mas {já |}{é|está} tarde"
+      ],
+      "traps": [
+        {
+          "match": "O assunto me entedia e é cedo",
+          "note": "Non pas que nega a causa."
+        }
+      ],
+      "why": {
+        "rule": "Non pas que + subjuntivo, mais: não que… mas.",
+        "example": {
+          "target": "Non qu'il ait tort, mais il exagère.",
+          "native": "Não que ele esteja errado, mas exagera."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si fatigué qu'il soit, il court chaque matin.",
+      "accepted": [
+        "{Por mais cansado que esteja|Mesmo estando muito cansado|Por mais cansado que ele esteja}, {ele |}corre {toda manhã|todas as manhãs|cada manhã}"
+      ],
+      "traps": [
+        {
+          "match": "Como está cansado, não corre",
+          "note": "A frase é concessiva: ele corre."
+        }
+      ],
+      "why": {
+        "rule": "Si… que + subjuntivo: por mais… que.",
+        "example": {
+          "target": "Si tard qu'il soit, appelez-moi.",
+          "native": "Por mais tarde que seja, me ligue."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dès lors que mon frère touche à la cuisine, les pompiers du quartier restent attentifs.",
+      "question": "O que se sugere sobre o irmão?",
+      "answer": "É um perigo cozinhando",
+      "wrong": [
+        {
+          "text": "É bombeiro",
+          "note": "Os bombeiros são outros."
+        },
+        {
+          "text": "Cozinha muito bem",
+          "note": "A ironia diz o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Dès lors que: a partir do momento em que, já que.",
+        "example": {
+          "target": "Dès lors qu'il y a doute, on vérifie.",
+          "native": "Havendo dúvida, verificamos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quoi que je prépare, mes enfants demandent des pâtes.",
+      "question": "O que as crianças pedem?",
+      "answer": "Macarrão",
+      "wrong": [
+        {
+          "text": "O que foi preparado",
+          "note": "Pedem sempre pâtes."
+        },
+        {
+          "text": "Sobremesa",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Quoi que (duas palavras): o que quer que; quoique: embora.",
+        "example": {
+          "target": "Quoi que tu fasses, il critique.",
+          "native": "O que quer que você faça, ele critica."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le magasin est « temporairement non ouvert », en d'autres termes, fermé.",
+      "question": "Qual é a situação da loja?",
+      "answer": "Está fechada",
+      "wrong": [
+        {
+          "text": "Abre agora",
+          "note": "Non ouvert é fechado."
+        },
+        {
+          "text": "Fechou para sempre",
+          "note": "Temporariamente."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "En d'autres termes, tout reste à faire.",
+          "native": "Em outros termos, está tudo por fazer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Méfiez-vous, d'autant que rien n'est signé.",
+      "native": "Desconfie, ainda mais que nada está assinado.",
+      "accepted": [
+        "Méfiez-vous, d'autant que rien n'est signé."
+      ],
+      "traps": [
+        {
+          "match": "Méfiez-vous, d'autant que rien n'est saigné",
+          "note": "Signé é “assinado”."
+        }
+      ],
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "C'est d'autant moins clair que rien n'est écrit.",
+          "native": "Fica ainda menos claro já que nada está escrito."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Or la clause avait disparu du contrat.",
+      "native": "Só que a cláusula tinha sumido do contrato.",
+      "accepted": [
+        "Or la clause avait disparu du contrat."
+      ],
+      "traps": [
+        {
+          "match": "Or la clause avait disparu du contact",
+          "note": "Contrat é “contrato”."
+        }
+      ],
+      "why": {
+        "rule": "Or introduz um fato que muda o raciocínio; donc tira a conclusão.",
+        "example": {
+          "target": "On comptait sur elle. Or elle a démissionné.",
+          "native": "Contávamos com ela. Só que ela pediu demissão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dès lors, il ne restait qu'une solution.",
+      "native": "A partir daí, só restava uma solução.",
+      "accepted": [
+        "Dès lors, il ne restait qu'une solution."
+      ],
+      "traps": [
+        {
+          "match": "Dès lors, il ne restait qu'une pollution",
+          "note": "Solution é “solução”."
+        }
+      ],
+      "why": {
+        "rule": "Dès lors que: a partir do momento em que, já que.",
+        "example": {
+          "target": "C'est permis dès lors que c'est déclaré.",
+          "native": "É permitido desde que declarado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'en suis d'autant plus convaincu.",
+      "native": "Estou ainda mais convencido disso.",
+      "why": {
+        "rule": "D'autant que e d'autant plus que reforçam uma causa.",
+        "example": {
+          "target": "Je reste, d'autant qu'il pleut.",
+          "native": "Vou ficar, ainda mais que está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "En d'autres termes, tout est à refaire.",
+      "native": "Em outros termos, é preciso refazer tudo.",
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, à savoir.",
+        "example": {
+          "target": "Autrement dit, c'est non.",
+          "native": "Em outras palavras, é não."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "id": "fr-a1-p2",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-a1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Chère cousine, tes enfants sont très grands. Ton fils est sérieux et ta petite fille commande tout le monde, comme toi.",
+      "question": "Quem manda em todos?",
+      "answer": "A menina",
+      "wrong": [
+        {
+          "text": "O menino",
+          "note": "Ele é sério."
+        },
+        {
+          "text": "A prima que escreve",
+          "note": "Ela só compara."
+        }
+      ],
+      "why": {
+        "rule": "Mon, ton, son antes de masculino; ma, ta, sa antes de feminino; mes, tes, ses no plural.",
+        "example": {
+          "target": "Mes parents sont à Lyon.",
+          "native": "Meus pais estão em Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Je cherche une amie pour parler français. J'ai soixante ans et beaucoup d'histoires.",
+      "question": "O que a pessoa procura?",
+      "answer": "Alguém para conversar em francês",
+      "wrong": [
+        {
+          "text": "Um emprego",
+          "note": "Ela procura uma amiga."
+        },
+        {
+          "text": "Uma professora de história",
+          "note": "São histórias para contar."
+        }
+      ],
+      "why": {
+        "rule": "Idade usa avoir e sempre leva “ans”: j'ai vingt ans.",
+        "example": {
+          "target": "J'ai trente ans.",
+          "native": "Tenho trinta anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note",
+      "text": "Théo habite avec sa mère et son chien. Sa mère dit que le chien est son deuxième fils.",
+      "question": "Com quem Théo mora?",
+      "answer": "Com a mãe e o cachorro",
+      "wrong": [
+        {
+          "text": "Com o pai",
+          "note": "Sa mère é a mãe."
+        },
+        {
+          "text": "Com o filho",
+          "note": "“Segundo filho” é o cachorro."
+        }
+      ],
+      "why": {
+        "rule": "Son, sa e ses concordam com a coisa possuída, não com o dono.",
+        "example": {
+          "target": "Julie et son père.",
+          "native": "Julie e o pai dela."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Objet trouvé",
+      "text": "Trouvé : petit chat blond, très gentil. Il dort dans la boulangerie et il ne veut pas partir.",
+      "question": "Onde o gato está dormindo?",
+      "answer": "Na padaria",
+      "wrong": [
+        {
+          "text": "Na biblioteca",
+          "note": "Boulangerie é padaria."
+        },
+        {
+          "text": "Na rua",
+          "note": "Ele está na padaria."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Elle est grande.",
+          "native": "Ela é alta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunte quantos anos tem o filho dela.",
+      "lines": [
+        {
+          "who": "Maman",
+          "text": "Voici mon fils."
+        }
+      ],
+      "answer": "Il a quel âge ?",
+      "wrong": [
+        {
+          "text": "Il est quel âge ?",
+          "note": "Idade usa avoir."
+        },
+        {
+          "text": "Il as quel âge ?",
+          "note": "Com il: a."
+        }
+      ],
+      "followUp": {
+        "who": "Maman",
+        "text": "Huit ans."
+      },
+      "why": {
+        "rule": "Perguntas: qui é “quem”, combien de é “quantos”, quel âge pergunta a idade.",
+        "example": {
+          "target": "C'est qui ?",
+          "native": "Quem é?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você tem filhos.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Vous avez des enfants ?"
+        }
+      ],
+      "answer": "Oui, j'ai une fille.",
+      "wrong": [
+        {
+          "text": "Oui, je suis une fille.",
+          "note": "Isso é “sou uma menina”."
+        },
+        {
+          "text": "Oui, j'ai un fille.",
+          "note": "Fille pede une."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Ah, très bien."
+      },
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "Nous avons un chat.",
+          "native": "Temos um gato."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il y a mon grand-père, il est très drôle.",
+      "accepted": [
+        "{Lá está|Ali está|Tem|Há} {o |}meu avô, ele é muito engraçado"
+      ],
+      "traps": [
+        {
+          "match": "Meu pai é muito engraçado",
+          "note": "Grand-père é “avô”."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Ils sont petits.",
+          "native": "Eles são baixos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Marie cherche son frère.",
+      "accepted": [
+        "Marie {procura|está procurando} {o |}{seu irmão|irmão dela}"
+      ],
+      "traps": [
+        {
+          "match": "Marie procura a irmã dela",
+          "note": "Frère é “irmão”."
+        }
+      ],
+      "why": {
+        "rule": "Son, sa e ses concordam com a coisa possuída, não com o dono.",
+        "example": {
+          "target": "Marc et ses filles.",
+          "native": "Marc e as filhas dele."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'ai deux sœurs et un frère. Mon frère habite à Nantes.",
+      "question": "Quantas irmãs?",
+      "answer": "Duas",
+      "wrong": [
+        {
+          "text": "Doze",
+          "note": "Deux é 2; douze é 12."
+        },
+        {
+          "text": "Uma",
+          "note": "Um é o irmão."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "J'ai un frère.",
+          "native": "Tenho um irmão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon père a cinquante-deux ans.",
+      "question": "Quantos anos tem o pai?",
+      "answer": "52",
+      "wrong": [
+        {
+          "text": "42",
+          "note": "Quarante é 40."
+        },
+        {
+          "text": "15",
+          "note": "Quinze é 15."
+        }
+      ],
+      "why": {
+        "rule": "Números: onze, douze, treize, quatorze, quinze, seize, dix-sept, vingt, vingt et un, trente, quarante, cinquante.",
+        "example": {
+          "target": "J'ai douze cousins.",
+          "native": "Tenho doze primos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma nièce est petite, brune et très drôle.",
+      "question": "Como é a sobrinha?",
+      "answer": "Baixa, morena e engraçada",
+      "wrong": [
+        {
+          "text": "Alta, loira e séria",
+          "note": "Petite, brune, drôle."
+        },
+        {
+          "text": "Baixa, loira e gentil",
+          "note": "Brune é morena."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Il est grand.",
+          "native": "Ele é alto."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ma maison a quarante ans.",
+      "native": "Minha casa tem quarenta anos.",
+      "accepted": [
+        "Ma maison a quarante ans",
+        "Ma maison a 40 ans"
+      ],
+      "traps": [
+        {
+          "match": "Ma maison a quatre ans",
+          "note": "Quarante é 40; quatre é 4."
+        }
+      ],
+      "why": {
+        "rule": "Números: onze, douze, treize, quatorze, quinze, seize, dix-sept, vingt, vingt et un, trente, quarante, cinquante.",
+        "example": {
+          "target": "Elle a quinze ans.",
+          "native": "Ela tem quinze anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tes parents sont très gentils.",
+      "native": "Seus pais são muito gentis.",
+      "accepted": [
+        "Tes parents sont très gentils."
+      ],
+      "traps": [
+        {
+          "match": "Tes parent sont très gentil",
+          "note": "Plural: parents, gentils."
+        }
+      ],
+      "why": {
+        "rule": "Mon, ton, son antes de masculino; ma, ta, sa antes de feminino; mes, tes, ses no plural.",
+        "example": {
+          "target": "Mon père est là.",
+          "native": "Meu pai está aí."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ils ont trois filles.",
+      "native": "Eles têm três filhas.",
+      "accepted": [
+        "Ils ont trois filles."
+      ],
+      "traps": [
+        {
+          "match": "Ils sont trois filles",
+          "note": "Ont, com som de z na ligação, é “têm”."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "Elle a une fille.",
+          "native": "Ela tem uma filha."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ un frère ?",
+      "native": "Você tem um irmão?",
+      "options": [
+        "as",
+        "a",
+        "es"
+      ],
+      "accepted": [
+        "as"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "Tu pede as."
+        },
+        {
+          "match": "es",
+          "note": "Es é o verbo être."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "Nous avons un chat.",
+          "native": "Temos um gato."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle habite avec ___ parents. (dela)",
+      "native": "Ela mora com os pais dela.",
+      "options": [
+        "ses",
+        "son",
+        "sa"
+      ],
+      "accepted": [
+        "ses"
+      ],
+      "traps": [
+        {
+          "match": "son",
+          "note": "Parents é plural: ses."
+        },
+        {
+          "match": "sa",
+          "note": "Parents é plural: ses."
+        }
+      ],
+      "why": {
+        "rule": "Mon, ton, son antes de masculino; ma, ta, sa antes de feminino; mes, tes, ses no plural.",
+        "example": {
+          "target": "Ta sœur est gentille.",
+          "native": "Sua irmã é gentil."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Les sœurs de Jean sont ___.",
+      "native": "As irmãs de Jean são gentis.",
+      "options": [
+        "gentilles",
+        "gentils",
+        "gentille"
+      ],
+      "accepted": [
+        "gentilles"
+      ],
+      "traps": [
+        {
+          "match": "gentils",
+          "note": "Sœurs é feminino."
+        },
+        {
+          "match": "gentille",
+          "note": "São várias: plural."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Elle est grande.",
+          "native": "Ela é alta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mon grand-père a soixante ___.",
+      "native": "Meu avô tem sessenta anos.",
+      "options": [
+        "ans",
+        "an",
+        "âge"
+      ],
+      "accepted": [
+        "ans"
+      ],
+      "traps": [
+        {
+          "match": "an",
+          "note": "Plural: ans."
+        },
+        {
+          "match": "âge",
+          "note": "Depois do número vem “ans”."
+        }
+      ],
+      "why": {
+        "rule": "Idade usa avoir e sempre leva “ans”: j'ai vingt ans.",
+        "example": {
+          "target": "Il a six ans.",
+          "native": "Ele tem seis anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase sobre idade está certa?",
+      "answer": "J'ai dix ans.",
+      "wrong": [
+        {
+          "text": "Je suis dix ans.",
+          "note": "Idade usa avoir."
+        },
+        {
+          "text": "J'ai dix.",
+          "note": "Falta “ans”."
+        }
+      ],
+      "why": {
+        "rule": "Idade usa avoir e sempre leva “ans”: j'ai vingt ans.",
+        "example": {
+          "target": "Tu as quel âge ?",
+          "native": "Quantos anos você tem?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Petite-fille” é:",
+      "answer": "neta",
+      "wrong": [
+        {
+          "text": "sobrinha",
+          "note": "Sobrinha é nièce."
+        },
+        {
+          "text": "filha pequena",
+          "note": "Com hífen, é neta."
+        }
+      ],
+      "why": {
+        "rule": "Son, sa e ses concordam com a coisa possuída, não com o dono.",
+        "example": {
+          "target": "Paul et sa mère.",
+          "native": "Paul e a mãe dele."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa para “minha amiga”?",
+      "answer": "mon amie",
+      "wrong": [
+        {
+          "text": "ma amie",
+          "note": "Antes de vogal usa-se mon."
+        },
+        {
+          "text": "mes amie",
+          "note": "Mes é plural."
+        }
+      ],
+      "why": {
+        "rule": "Antes de vogal usa-se mon, ton, son, mesmo no feminino: mon amie.",
+        "example": {
+          "target": "Mon amie s'appelle Léa.",
+          "native": "Minha amiga se chama Léa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ils a deux enfants.",
+      "native": "Eles têm duas crianças.",
+      "accepted": [
+        "Ils ont deux enfants"
+      ],
+      "traps": [
+        {
+          "match": "Ils ont deux enfant",
+          "note": "Plural: enfants."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "J'ai un frère.",
+          "native": "Tenho um irmão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ma mère est très grand.",
+      "native": "Minha mãe é muito alta.",
+      "accepted": [
+        "Ma mère est très grande"
+      ],
+      "traps": [
+        {
+          "match": "Ma mère est beaucoup grande",
+          "note": "Antes de adjetivo: très."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Ils sont petits.",
+          "native": "Eles são baixos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mon parents sont à Nice.",
+      "native": "Meus pais estão em Nice.",
+      "accepted": [
+        "Mes parents sont à Nice"
+      ],
+      "traps": [
+        {
+          "match": "Mes parents est à Nice",
+          "note": "Plural: sont."
+        }
+      ],
+      "why": {
+        "rule": "Mon, ton, son antes de masculino; ma, ta, sa antes de feminino; mes, tes, ses no plural.",
+        "example": {
+          "target": "Mes parents sont à Lyon.",
+          "native": "Meus pais estão em Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Temos um primo em Lyon.",
+      "tokens": [
+        "Nous",
+        "avons",
+        "un",
+        "cousin",
+        "à",
+        "Lyon",
+        "avez",
+        "une",
+        "sommes"
+      ],
+      "accepted": [
+        "Nous avons un cousin à Lyon"
+      ],
+      "traps": [
+        {
+          "match": "Nous sommes un cousin à Lyon",
+          "note": "Posse usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "Elle a une fille.",
+          "native": "Ela tem uma filha."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu filho é muito engraçado.",
+      "tokens": [
+        "Mon",
+        "fils",
+        "est",
+        "très",
+        "drôle",
+        "beaucoup",
+        "ma",
+        "a"
+      ],
+      "accepted": [
+        "Mon fils est très drôle"
+      ],
+      "traps": [
+        {
+          "match": "Mon fils est beaucoup drôle",
+          "note": "Antes de adjetivo: très."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Il est grand.",
+          "native": "Ele é alto."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Como é a sua filha?",
+      "tokens": [
+        "Ta",
+        "fille",
+        "est",
+        "comment",
+        "ton",
+        "qui",
+        "quel"
+      ],
+      "accepted": [
+        "Ta fille est comment"
+      ],
+      "traps": [
+        {
+          "match": "Ta fille c'est qui",
+          "note": "Isso pergunta quem ela é."
+        }
+      ],
+      "why": {
+        "rule": "Perguntas: qui é “quem”, combien de é “quantos”, quel âge pergunta a idade.",
+        "example": {
+          "target": "Tu as combien de frères ?",
+          "native": "Quantos irmãos você tem?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Minhas tias são morenas.",
+      "accepted": [
+        "Mes tantes sont brunes"
+      ],
+      "traps": [
+        {
+          "match": "Les mes tantes sont brunes",
+          "note": "Sem artigo antes de mes."
+        }
+      ],
+      "why": {
+        "rule": "Mon, ton, son antes de masculino; ma, ta, sa antes de feminino; mes, tes, ses no plural.",
+        "example": {
+          "target": "Mon père est là.",
+          "native": "Meu pai está aí."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você tem um cachorro?",
+      "accepted": [
+        "Tu as un chien",
+        "Vous avez un chien",
+        "Est-ce que tu as un chien",
+        "Est-ce que vous avez un chien",
+        "As-tu un chien",
+        "Avez-vous un chien"
+      ],
+      "traps": [
+        {
+          "match": "Tu es un chien",
+          "note": "Isso é “você é um cachorro”."
+        }
+      ],
+      "why": {
+        "rule": "Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+        "example": {
+          "target": "Nous avons un chat.",
+          "native": "Temos um gato."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu irmão tem doze anos.",
+      "accepted": [
+        "Mon frère a {douze|12} ans"
+      ],
+      "traps": [
+        {
+          "match": "Mon frère est douze ans",
+          "note": "Use avoir."
+        }
+      ],
+      "why": {
+        "rule": "Idade usa avoir e sempre leva “ans”: j'ai vingt ans.",
+        "example": {
+          "target": "J'ai trente ans.",
+          "native": "Tenho trinta anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mes voisins sont très gentils.",
+      "native": "Meus vizinhos são muito gentis.",
+      "why": {
+        "rule": "O adjetivo concorda: grand, grande, grands, grandes.",
+        "example": {
+          "target": "Elle est grande.",
+          "native": "Ela é alta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'ai trente ans et deux chats.",
+      "native": "Tenho trinta anos e dois gatos.",
+      "why": {
+        "rule": "Números: onze, douze, treize, quatorze, quinze, seize, dix-sept, vingt, vingt et un, trente, quarante, cinquante.",
+        "example": {
+          "target": "Il a quarante ans.",
+          "native": "Ele tem quarenta anos."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "id": "fr-a2-p6",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "fr-a2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Consigne",
+      "text": "Vos voisins sont absents. Ne leur donnez pas vos clés. Laissez-leur un message.",
+      "question": "O que se deve deixar aos vizinhos?",
+      "answer": "Um recado",
+      "wrong": [
+        {
+          "text": "As chaves",
+          "note": "Ne leur donnez pas vos clés."
+        },
+        {
+          "text": "Nada",
+          "note": "Deixa-se um recado."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je téléphone à mes parents : je leur téléphone.",
+          "native": "Ligo para meus pais: ligo para eles."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Récit",
+      "text": "Je voulais voir la tour. J'y suis allé lundi : elle était fermée. J'y suis retourné mardi : il pleuvait.",
+      "question": "O que aconteceu na segunda?",
+      "answer": "A torre estava fechada",
+      "wrong": [
+        {
+          "text": "Choveu",
+          "note": "A chuva foi na terça."
+        },
+        {
+          "text": "A pessoa não foi",
+          "note": "J'y suis allé."
+        }
+      ],
+      "why": {
+        "rule": "Y substitui um lugar já citado.",
+        "example": {
+          "target": "Tu vas à Paris ? J'y vais.",
+          "native": "Você vai a Paris? Vou."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note",
+      "text": "Il y a du gâteau dans le frigo. Prends-en un morceau, pas plus. Je les ai comptés.",
+      "question": "Quanto bolo se pode pegar?",
+      "answer": "Um pedaço",
+      "wrong": [
+        {
+          "text": "Dois",
+          "note": "Pas plus."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Pode um pedaço."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Tu veux du café ? J'en veux.",
+          "native": "Quer café? Quero."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carnet",
+      "text": "L'année dernière, mon mari m'a offert un aspirateur. Cette année, je lui offre des cours de ménage.",
+      "question": "O que o marido vai ganhar?",
+      "answer": "Aulas de faxina",
+      "wrong": [
+        {
+          "text": "Um aspirador",
+          "note": "O aspirador foi o presente dele."
+        },
+        {
+          "text": "Flores",
+          "note": "Não se fala em flores."
+        }
+      ],
+      "why": {
+        "rule": "Offrir se conjuga como um verbo em -er: j'offre, tu offres, il offre.",
+        "example": {
+          "target": "Il m'a offert un livre.",
+          "native": "Ele me deu um livro."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mes parents habitent loin. Je ___ écris souvent.",
+      "native": "Meus pais moram longe. Escrevo muito para eles.",
+      "options": [
+        "leur",
+        "les",
+        "lui"
+      ],
+      "accepted": [
+        "leur"
+      ],
+      "traps": [
+        {
+          "match": "les",
+          "note": "Écrire à pede leur."
+        },
+        {
+          "match": "lui",
+          "note": "São dois: leur."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Tu lui écris ?",
+          "native": "Você escreve para ela?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu es chez toi ? Oui, j'___ suis.",
+      "native": "Você está em casa? Estou.",
+      "options": [
+        "y",
+        "en",
+        "le"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "traps": [
+        {
+          "match": "en",
+          "note": "Lugar onde se está: y."
+        },
+        {
+          "match": "le",
+          "note": "Le não substitui lugar."
+        }
+      ],
+      "why": {
+        "rule": "Y substitui um lugar já citado.",
+        "example": {
+          "target": "J'y habite depuis un an.",
+          "native": "Moro lá há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu as un stylo ? Oui, j'___ ai un.",
+      "native": "Você tem uma caneta? Tenho uma.",
+      "options": [
+        "en",
+        "y",
+        "l'"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "traps": [
+        {
+          "match": "y",
+          "note": "Y é para lugar."
+        },
+        {
+          "match": "l'",
+          "note": "Com un no final usa-se en."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "J'en ai deux.",
+          "native": "Tenho dois."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Écoute-___ ! (me)",
+      "native": "Me escute!",
+      "options": [
+        "moi",
+        "me",
+        "je"
+      ],
+      "accepted": [
+        "moi"
+      ],
+      "traps": [
+        {
+          "match": "me",
+          "note": "Depois do verbo: moi."
+        },
+        {
+          "match": "je",
+          "note": "Je é sujeito."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo o pronome vai depois, com hífen; me vira moi.",
+        "example": {
+          "target": "Prenez-en.",
+          "native": "Peguem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ela me fala” é:",
+      "answer": "Elle me parle.",
+      "wrong": [
+        {
+          "text": "Elle parle me.",
+          "note": "O pronome vem antes do verbo."
+        },
+        {
+          "text": "Elle moi parle.",
+          "note": "Antes do verbo usa-se me."
+        }
+      ],
+      "why": {
+        "rule": "Me, te, nous, vous também vêm antes do verbo.",
+        "example": {
+          "target": "Il me parle.",
+          "native": "Ele fala comigo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para “você quer chá? quero”:",
+      "answer": "Oui, j'en veux.",
+      "wrong": [
+        {
+          "text": "Oui, je veux.",
+          "note": "Falta en."
+        },
+        {
+          "text": "Oui, j'y veux.",
+          "note": "Y é para lugar."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Je n'en ai pas.",
+          "native": "Não tenho."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo pede lui?",
+      "answer": "téléphoner",
+      "wrong": [
+        {
+          "text": "regarder",
+          "note": "Regarder usa le ou la."
+        },
+        {
+          "text": "inviter",
+          "note": "Inviter usa le ou la."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je parle à Paul : je lui parle.",
+          "native": "Falo com o Paul: falo com ele."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je leur ai les téléphoné.",
+      "native": "Liguei para eles.",
+      "accepted": [
+        "Je leur ai téléphoné"
+      ],
+      "traps": [
+        {
+          "match": "Je les ai téléphoné",
+          "note": "Téléphoner à pede leur."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je téléphone à mes parents : je leur téléphone.",
+          "native": "Ligo para meus pais: ligo para eles."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous allons y souvent.",
+      "native": "Vamos lá com frequência.",
+      "accepted": [
+        "Nous y allons souvent"
+      ],
+      "traps": [
+        {
+          "match": "Nous en allons souvent",
+          "note": "Para lugar: y."
+        }
+      ],
+      "why": {
+        "rule": "Y substitui um lugar já citado.",
+        "example": {
+          "target": "On y va !",
+          "native": "Vamos lá!"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il y a beaucoup en.",
+      "native": "Há muitos.",
+      "accepted": [
+        "Il y en a beaucoup"
+      ],
+      "traps": [
+        {
+          "match": "Il y a beaucoup de",
+          "note": "En vem antes de a."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Tu veux du café ? J'en veux.",
+          "native": "Quer café? Quero."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele responde a ela.",
+      "tokens": [
+        "Il",
+        "lui",
+        "répond",
+        "la",
+        "le",
+        "leur"
+      ],
+      "accepted": [
+        "Il lui répond"
+      ],
+      "traps": [
+        {
+          "match": "Il la répond",
+          "note": "Répondre à pede lui."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Tu lui écris ?",
+          "native": "Você escreve para ela?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou levar três.",
+      "tokens": [
+        "J'en",
+        "prends",
+        "trois",
+        "les",
+        "y",
+        "prend"
+      ],
+      "accepted": [
+        "J'en prends trois"
+      ],
+      "traps": [
+        {
+          "match": "Je les prends trois",
+          "note": "Com número usa-se en."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "J'en ai deux.",
+          "native": "Tenho dois."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Mostre-me a encomenda.",
+      "tokens": [
+        "Montre-moi",
+        "le",
+        "colis",
+        "me",
+        "la",
+        "toi"
+      ],
+      "accepted": [
+        "Montre-moi le colis"
+      ],
+      "traps": [
+        {
+          "match": "Montre-me le colis",
+          "note": "Depois do verbo: moi."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo o pronome vai depois, com hífen; me vira moi.",
+        "example": {
+          "target": "Appelle-moi.",
+          "native": "Me liga."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele me deu um livro de presente.",
+      "accepted": [
+        "Il m'a offert un livre"
+      ],
+      "traps": [
+        {
+          "match": "Il m'a offri un livre",
+          "note": "O particípio de offrir é offert."
+        }
+      ],
+      "why": {
+        "rule": "Offrir se conjuga como um verbo em -er: j'offre, tu offres, il offre.",
+        "example": {
+          "target": "J'offre des fleurs à ma mère.",
+          "native": "Dou flores à minha mãe."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu te escrevo amanhã.",
+      "accepted": [
+        "Je t'écris demain"
+      ],
+      "traps": [
+        {
+          "match": "J'écris toi demain",
+          "note": "O pronome vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Me, te, nous, vous também vêm antes do verbo.",
+        "example": {
+          "target": "Je t'appelle demain.",
+          "native": "Eu te ligo amanhã."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Posso ir lá?",
+      "accepted": [
+        "Je peux y aller",
+        "Est-ce que je peux y aller",
+        "Puis-je y aller"
+      ],
+      "traps": [
+        {
+          "match": "Je y peux aller",
+          "note": "Y vai antes do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Y substitui um lugar já citado.",
+        "example": {
+          "target": "Tu vas à Paris ? J'y vais.",
+          "native": "Você vai a Paris? Vou."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você avisou o chefe.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu as parlé au chef ?"
+        }
+      ],
+      "answer": "Oui, je lui ai parlé ce matin.",
+      "wrong": [
+        {
+          "text": "Oui, je le ai parlé ce matin.",
+          "note": "Parler à pede lui."
+        },
+        {
+          "text": "Oui, j'ai lui parlé.",
+          "note": "O pronome vem antes do auxiliar."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Alors ?"
+      },
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je parle à Paul : je lui parle.",
+          "native": "Falo com o Paul: falo com ele."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No mercado.",
+      "lines": [
+        {
+          "who": "Vendeuse",
+          "text": "Combien de pêches ?"
+        }
+      ],
+      "answer": "J'en voudrais six.",
+      "wrong": [
+        {
+          "text": "Je voudrais en six.",
+          "note": "En vem antes do verbo."
+        },
+        {
+          "text": "Je les voudrais six.",
+          "note": "Com número: en."
+        }
+      ],
+      "followUp": {
+        "who": "Vendeuse",
+        "text": "Voilà."
+      },
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Je n'en ai pas.",
+          "native": "Não tenho."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Demande-leur l'heure.",
+      "accepted": [
+        "{Pergunte|Pergunta} {as horas a eles|a eles as horas|as horas para eles|para eles as horas}"
+      ],
+      "traps": [
+        {
+          "match": "Diga as horas a eles",
+          "note": "Demander é “perguntar”."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je téléphone à mes parents : je leur téléphone.",
+          "native": "Ligo para meus pais: ligo para eles."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Vous m'envoyez l'adresse ?",
+      "accepted": [
+        "{O senhor me envia|A senhora me envia|Você me manda|Vocês me mandam|Você me envia|Pode me mandar} o endereço"
+      ],
+      "traps": [
+        {
+          "match": "Você quer meu endereço",
+          "note": "Envoyer é “enviar”."
+        }
+      ],
+      "why": {
+        "rule": "Envoyer troca y por i: j'envoie, tu envoies, nous envoyons.",
+        "example": {
+          "target": "Tu envoies la photo ?",
+          "native": "Você manda a foto?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Des enfants ? Nous en avons quatre.",
+      "question": "Quantos filhos têm?",
+      "answer": "Quatro",
+      "wrong": [
+        {
+          "text": "Quatorze",
+          "note": "Quatre é 4."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Têm quatro."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Tu veux du café ? J'en veux.",
+          "native": "Quer café? Quero."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma sœur est fâchée : je ne lui ai pas téléphoné pour son anniversaire.",
+      "question": "Por que a irmã está brava?",
+      "answer": "Não recebeu a ligação",
+      "wrong": [
+        {
+          "text": "Não ganhou presente",
+          "note": "O texto fala de telefone."
+        },
+        {
+          "text": "Não foi convidada",
+          "note": "Não se fala em festa."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Tu lui écris ?",
+          "native": "Você escreve para ela?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La banque ? Tu peux y aller demain, elle est fermée aujourd'hui.",
+      "question": "Quando ir ao banco?",
+      "answer": "Amanhã",
+      "wrong": [
+        {
+          "text": "Hoje",
+          "note": "Hoje está fechado."
+        },
+        {
+          "text": "Ontem",
+          "note": "Ontem já passou."
+        }
+      ],
+      "why": {
+        "rule": "Y substitui um lugar já citado.",
+        "example": {
+          "target": "J'y habite depuis un an.",
+          "native": "Moro lá há um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'en ai assez.",
+      "native": "Já tenho o bastante.",
+      "accepted": [
+        "J'en ai assez."
+      ],
+      "traps": [
+        {
+          "match": "J'ai en assez",
+          "note": "En vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "J'en ai deux.",
+          "native": "Tenho dois."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'envoie le colis demain.",
+      "native": "Mando a encomenda amanhã.",
+      "accepted": [
+        "J'envoie le colis demain."
+      ],
+      "traps": [
+        {
+          "match": "J'envoie le colis deux mains",
+          "note": "Demain é “amanhã”."
+        }
+      ],
+      "why": {
+        "rule": "Envoyer troca y por i: j'envoie, tu envoies, nous envoyons.",
+        "example": {
+          "target": "Nous envoyons une carte.",
+          "native": "Mandamos um cartão."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je lui dis bonjour.",
+      "native": "Digo bom-dia a ele.",
+      "accepted": [
+        "Je lui dis bonjour."
+      ],
+      "traps": [
+        {
+          "match": "Je lui dit bonjour",
+          "note": "Com je: dis."
+        }
+      ],
+      "why": {
+        "rule": "Lui (a ele, a ela) e leur (a eles) substituem à + pessoa e vêm antes do verbo.",
+        "example": {
+          "target": "Je parle à Paul : je lui parle.",
+          "native": "Falo com o Paul: falo com ele."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Nous leur offrons des fleurs.",
+      "native": "Damos flores a eles.",
+      "why": {
+        "rule": "Offrir se conjuga como um verbo em -er: j'offre, tu offres, il offre.",
+        "example": {
+          "target": "Qu'est-ce que tu lui offres ?",
+          "native": "O que você vai dar a ele?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il y en a encore dans le frigo.",
+      "native": "Ainda há na geladeira.",
+      "why": {
+        "rule": "En substitui de + algo ou uma quantidade.",
+        "example": {
+          "target": "Je n'en ai pas.",
+          "native": "Não tenho."
+        }
+      }
+    }
+  ]
+}

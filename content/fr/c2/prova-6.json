@@ -1,0 +1,830 @@
+{
+  "id": "fr-c2-p6",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "fr-c2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Revue de presse",
+      "text": "Un quotidien parle de victoire, un autre de recul. Le communiqué, lui, tient en trois lignes et ne dit ni l'un ni l'autre.",
+      "question": "O que o comunicado diz?",
+      "answer": "Nem vitória nem recuo",
+      "wrong": [
+        {
+          "text": "Vitória",
+          "note": "Um jornal é que diz."
+        },
+        {
+          "text": "Recuo",
+          "note": "Outro jornal é que diz."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Aux yeux des maires, c'est urgent.",
+          "native": "Para os prefeitos, é urgente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dépêche",
+      "text": "La fusion serait imminente, à en croire des sources qui, depuis trois ans, l'annoncent chaque printemps.",
+      "question": "Que confiança o texto inspira?",
+      "answer": "Pouca: o anúncio se repete há anos",
+      "wrong": [
+        {
+          "text": "Total",
+          "note": "Há ironia e condicional."
+        },
+        {
+          "text": "A fusão já ocorreu",
+          "note": "Seria iminente."
+        }
+      ],
+      "why": {
+        "rule": "O condicional apresenta informação não confirmada.",
+        "example": {
+          "target": "Il y aurait dix blessés.",
+          "native": "Haveria dez feridos."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "Vos experts jugent le pont solide. Mon grenier, qui tremble à chaque camion, est d'un autre avis.",
+      "question": "O que o autor contesta?",
+      "answer": "A conclusão dos especialistas",
+      "wrong": [
+        {
+          "text": "A existência da ponte",
+          "note": "Ela existe."
+        },
+        {
+          "text": "O tráfego de bicicletas",
+          "note": "Fala em caminhões."
+        }
+      ],
+      "why": {
+        "rule": "Para opor fontes: là où, à l'inverse, en revanche, prendre le contre-pied.",
+        "example": {
+          "target": "Il prend le contre-pied de cette idée.",
+          "native": "Ele defende o oposto dessa ideia."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Étude",
+      "text": "Nos résultats valent pour les douze personnes interrogées, dont les trois auteurs.",
+      "question": "Qual é a limitação?",
+      "answer": "Amostra pequena e com os próprios autores",
+      "wrong": [
+        {
+          "text": "Amostra enorme",
+          "note": "São doze."
+        },
+        {
+          "text": "Não há resultados",
+          "note": "Há, mas limitados."
+        }
+      ],
+      "why": {
+        "rule": "Delimite o alcance: dans la mesure où, pour autant que, à certains égards.",
+        "example": {
+          "target": "Pour autant qu'on sache, rien ne change.",
+          "native": "Pelo que se sabe, nada muda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aux ___ du chercheur, rien n'est prouvé.",
+      "native": "Segundo o pesquisador, nada está provado.",
+      "options": [
+        "dires",
+        "dix",
+        "dis"
+      ],
+      "accepted": [
+        "dires"
+      ],
+      "traps": [
+        {
+          "match": "dix",
+          "note": "É o número dez."
+        },
+        {
+          "match": "dis",
+          "note": "É forma do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Pour l'auteur, rien n'est joué.",
+          "native": "Para o autor, nada está decidido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "L'usine ___ fermer en mai, mais rien n'est confirmé. (devoir)",
+      "native": "A fábrica deveria fechar em maio, mas nada está confirmado.",
+      "options": [
+        "devrait",
+        "doit",
+        "devait avoir"
+      ],
+      "accepted": [
+        "devrait"
+      ],
+      "traps": [
+        {
+          "match": "doit",
+          "note": "Afirmaria como certo."
+        },
+        {
+          "match": "devait avoir",
+          "note": "Não se constrói assim."
+        }
+      ],
+      "why": {
+        "rule": "O condicional apresenta informação não confirmada.",
+        "example": {
+          "target": "Ils auraient signé hier.",
+          "native": "Eles teriam assinado ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La ___ de l'usine a surpris la région.",
+      "native": "O fechamento da fábrica surpreendeu a região.",
+      "options": [
+        "fermeture",
+        "ferme",
+        "fermant"
+      ],
+      "accepted": [
+        "fermeture"
+      ],
+      "traps": [
+        {
+          "match": "ferme",
+          "note": "É a fazenda."
+        },
+        {
+          "match": "fermant",
+          "note": "É particípio."
+        }
+      ],
+      "why": {
+        "rule": "A nominalização condensa: la ville grandit vira la croissance de la ville.",
+        "example": {
+          "target": "L'essor du télétravail se confirme.",
+          "native": "A expansão do teletrabalho se confirma."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pour autant qu'on ___, rien ne change. (savoir)",
+      "native": "Pelo que se sabe, nada muda.",
+      "options": [
+        "sache",
+        "sait",
+        "saura"
+      ],
+      "accepted": [
+        "sache"
+      ],
+      "traps": [
+        {
+          "match": "sait",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "saura",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Delimite o alcance: dans la mesure où, pour autant que, à certains égards.",
+        "example": {
+          "target": "L'idée vaut dans la mesure où elle est testée.",
+          "native": "A ideia vale na medida em que é testada."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ce constat” serve para:",
+      "answer": "retomar a ideia anterior",
+      "wrong": [
+        {
+          "text": "anunciar um contrato",
+          "note": "Constat é constatação."
+        },
+        {
+          "text": "pedir confirmação",
+          "note": "Não é pergunta."
+        }
+      ],
+      "why": {
+        "rule": "Retome ideias com nomes-resumo: ce constat, cette hausse, une telle mesure.",
+        "example": {
+          "target": "Cette hausse inquiète.",
+          "native": "Essa alta preocupa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Récuser un terme” é:",
+      "answer": "rejeitá-lo",
+      "wrong": [
+        {
+          "text": "repeti-lo",
+          "note": "É o contrário."
+        },
+        {
+          "text": "defini-lo",
+          "note": "Não é o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Selon l'étude, l'effet est faible.",
+          "native": "Segundo o estudo, o efeito é fraco."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A nominalização serve sobretudo para:",
+      "answer": "condensar informações",
+      "wrong": [
+        {
+          "text": "alongar o texto",
+          "note": "Ela o encurta."
+        },
+        {
+          "text": "fazer perguntas",
+          "note": "Não é essa a função."
+        }
+      ],
+      "why": {
+        "rule": "A nominalização condensa: la ville grandit vira la croissance de la ville.",
+        "example": {
+          "target": "La hausse des loyers inquiète.",
+          "native": "A alta dos aluguéis preocupa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La hausse des loyers inquiètent les familles.",
+      "native": "A alta dos aluguéis preocupa as famílias.",
+      "accepted": [
+        "La hausse des loyers inquiète les familles"
+      ],
+      "traps": [
+        {
+          "match": "La hausse des loyer inquiète les familles",
+          "note": "Plural: loyers."
+        }
+      ],
+      "why": {
+        "rule": "A nominalização condensa: la ville grandit vira la croissance de la ville.",
+        "example": {
+          "target": "La fermeture de l'usine a surpris.",
+          "native": "O fechamento da fábrica surpreendeu."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Une tel mesure coûterait cher.",
+      "native": "Uma medida assim custaria caro.",
+      "accepted": [
+        "Une telle mesure coûterait cher"
+      ],
+      "traps": [
+        {
+          "match": "Une telle mesure coûterait chère",
+          "note": "Cher é advérbio aqui."
+        }
+      ],
+      "why": {
+        "rule": "Retome ideias com nomes-resumo: ce constat, cette hausse, une telle mesure.",
+        "example": {
+          "target": "Ce constat est partagé.",
+          "native": "Essa constatação é compartilhada."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "C'est vrai en certains regards.",
+      "native": "É verdade sob certos aspectos.",
+      "accepted": [
+        "C'est vrai à certains égards"
+      ],
+      "traps": [
+        {
+          "match": "C'est vrai à certains regards",
+          "note": "A locução é à certains égards."
+        }
+      ],
+      "why": {
+        "rule": "Delimite o alcance: dans la mesure où, pour autant que, à certains égards.",
+        "example": {
+          "target": "Pour autant qu'on sache, rien ne change.",
+          "native": "Pelo que se sabe, nada muda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Para os prefeitos, é urgente.",
+      "tokens": [
+        "Aux",
+        "yeux",
+        "des",
+        "maires",
+        "c'est",
+        "urgent",
+        "œil",
+        "les",
+        "mères"
+      ],
+      "accepted": [
+        "Aux yeux des maires c'est urgent"
+      ],
+      "traps": [
+        {
+          "match": "Aux yeux des mères c'est urgent",
+          "note": "Maires são prefeitos."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Pour l'auteur, rien n'est joué.",
+          "native": "Para o autor, nada está decidido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles teriam assinado ontem.",
+      "tokens": [
+        "Ils",
+        "auraient",
+        "signé",
+        "hier",
+        "auront",
+        "signer",
+        "demain"
+      ],
+      "accepted": [
+        "Ils auraient signé hier"
+      ],
+      "traps": [
+        {
+          "match": "Ils auraient signés hier",
+          "note": "Sem concordância: signé."
+        }
+      ],
+      "why": {
+        "rule": "O condicional apresenta informação não confirmada.",
+        "example": {
+          "target": "Le projet serait abandonné.",
+          "native": "O projeto teria sido abandonado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Essa alta preocupa.",
+      "tokens": [
+        "Cette",
+        "hausse",
+        "inquiète",
+        "cet",
+        "haute",
+        "inquiet"
+      ],
+      "accepted": [
+        "Cette hausse inquiète"
+      ],
+      "traps": [
+        {
+          "match": "Cet hausse inquiète",
+          "note": "Hausse é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Retome ideias com nomes-resumo: ce constat, cette hausse, une telle mesure.",
+        "example": {
+          "target": "Une telle mesure coûterait cher.",
+          "native": "Uma medida assim custaria caro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O segundo texto concorda com o primeiro.",
+      "accepted": [
+        "Le second texte {rejoint le premier|abonde dans le sens du premier|va dans le sens du premier}"
+      ],
+      "traps": [
+        {
+          "match": "Le second texte rejoint au premier",
+          "note": "Rejoindre é transitivo direto."
+        }
+      ],
+      "why": {
+        "rule": "Para aproximar fontes: rejoindre, abonder dans le sens de, corroborer.",
+        "example": {
+          "target": "Ces chiffres corroborent la thèse.",
+          "native": "Esses números corroboram a tese."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Onde um duvida, o outro afirma.",
+      "accepted": [
+        "Là où l'un doute l'autre affirme"
+      ],
+      "traps": [
+        {
+          "match": "Là où l'un doute l'autre affirmer",
+          "note": "Conjugue: affirme."
+        }
+      ],
+      "why": {
+        "rule": "Para opor fontes: là où, à l'inverse, en revanche, prendre le contre-pied.",
+        "example": {
+          "target": "À l'inverse, ce rapport rassure.",
+          "native": "Ao contrário, este relatório tranquiliza."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A expansão do teletrabalho se confirma.",
+      "accepted": [
+        "L'essor du télétravail se confirme"
+      ],
+      "traps": [
+        {
+          "match": "L'essor du télétravail est confirmer",
+          "note": "Use se confirme."
+        }
+      ],
+      "why": {
+        "rule": "A nominalização condensa: la ville grandit vira la croissance de la ville.",
+        "example": {
+          "target": "La hausse des loyers inquiète.",
+          "native": "A alta dos aluguéis preocupa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Depois da exposição.",
+      "lines": [
+        {
+          "who": "Jury",
+          "text": "Votre synthèse est neutre ; votre avis ?"
+        }
+      ],
+      "answer": "Pour ma part, je pencherais pour l'essai limité.",
+      "wrong": [
+        {
+          "text": "Pour ma part je penche de pour limité essai.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "Selon le document, mon avis.",
+          "note": "A pergunta é sobre você."
+        }
+      ],
+      "followUp": {
+        "who": "Jury",
+        "text": "Limité à quoi, au juste ?"
+      },
+      "why": {
+        "rule": "Na segunda parte, tome posição: pour ma part, à mon sens, je soutiens que.",
+        "example": {
+          "target": "À mon sens, c'est prématuré.",
+          "native": "A meu ver, é prematuro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Verificando uma fonte.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "D'où vient ce chiffre ?"
+        }
+      ],
+      "answer": "D'un sondage récent, mené auprès de mille personnes.",
+      "wrong": [
+        {
+          "text": "D'un sondage récent mille auprès mené.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "Selon chiffre, il vient.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Citez-le, alors."
+      },
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Selon l'étude, l'effet est faible.",
+          "native": "Segundo o estudo, o efeito é fraco."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "À en juger par les réactions, le texte n'a convaincu personne.",
+      "accepted": [
+        "{A julgar|A se julgar|Julgando} pelas reações, o texto não convenceu ninguém"
+      ],
+      "traps": [
+        {
+          "match": "O texto convenceu todos",
+          "note": "N'a convaincu personne: ninguém."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Aux yeux des maires, c'est urgent.",
+          "native": "Para os prefeitos, é urgente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Rien, dans le second document, ne vient infirmer ce constat.",
+      "accepted": [
+        "Nada no segundo documento {invalida|desmente|contradiz|contraria|vem invalidar|vem desmentir} {essa|esta} constatação"
+      ],
+      "traps": [
+        {
+          "match": "O segundo documento desmente tudo",
+          "note": "Rien ne vient infirmer: nada desmente."
+        }
+      ],
+      "why": {
+        "rule": "Para aproximar fontes: rejoindre, abonder dans le sens de, corroborer.",
+        "example": {
+          "target": "Le second texte rejoint le premier.",
+          "native": "O segundo texto concorda com o primeiro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Selon la direction, tout le monde est ravi ; selon tout le monde, la direction rêve.",
+      "question": "Qual é o sentimento geral?",
+      "answer": "Não estão satisfeitos",
+      "wrong": [
+        {
+          "text": "Todos estão felizes",
+          "note": "Só a direção diz."
+        },
+        {
+          "text": "A direção dorme",
+          "note": "É figurado."
+        }
+      ],
+      "why": {
+        "rule": "Atribua cada ideia: selon, d'après, aux yeux de, pour.",
+        "example": {
+          "target": "Pour l'auteur, rien n'est joué.",
+          "native": "Para o autor, nada está decidido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le trésor serait sous la mairie, ce qui expliquerait qu'on n'y trouve jamais un sou.",
+      "question": "Qual é a piada?",
+      "answer": "A prefeitura nunca tem dinheiro apesar do suposto tesouro",
+      "wrong": [
+        {
+          "text": "O tesouro foi encontrado",
+          "note": "É um boato."
+        },
+        {
+          "text": "O tesouro está no banco",
+          "note": "Seria sob a prefeitura."
+        }
+      ],
+      "why": {
+        "rule": "O condicional apresenta informação não confirmada.",
+        "example": {
+          "target": "Il y aurait dix blessés.",
+          "native": "Haveria dez feridos."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je soutiens fermement qu'il faut décider, et je propose de le faire l'an prochain.",
+      "question": "O que há de contraditório?",
+      "answer": "Defende decidir, mas adia",
+      "wrong": [
+        {
+          "text": "Quer decidir hoje",
+          "note": "Propõe o ano que vem."
+        },
+        {
+          "text": "Não tem opinião",
+          "note": "Afirma uma."
+        }
+      ],
+      "why": {
+        "rule": "Na segunda parte, tome posição: pour ma part, à mon sens, je soutiens que.",
+        "example": {
+          "target": "Je soutiens qu'il faut essayer.",
+          "native": "Sustento que é preciso tentar."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'argument n'est recevable que dans une certaine mesure.",
+      "native": "O argumento só é aceitável até certo ponto.",
+      "accepted": [
+        "L'argument n'est recevable que dans une certaine mesure."
+      ],
+      "traps": [
+        {
+          "match": "L'argument n'est recevable que dans une certaine maison",
+          "note": "Mesure é “medida”."
+        }
+      ],
+      "why": {
+        "rule": "Delimite o alcance: dans la mesure où, pour autant que, à certains égards.",
+        "example": {
+          "target": "L'idée vaut dans la mesure où elle est testée.",
+          "native": "A ideia vale na medida em que é testada."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Les deux enquêtes aboutissent à des conclusions voisines.",
+      "native": "As duas pesquisas chegam a conclusões próximas.",
+      "accepted": [
+        "Les deux enquêtes aboutissent à des conclusions voisines."
+      ],
+      "traps": [
+        {
+          "match": "Les deux enquêtes aboutissent à des conclusions voisins",
+          "note": "Conclusions é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Para aproximar fontes: rejoindre, abonder dans le sens de, corroborer.",
+        "example": {
+          "target": "Elle abonde dans son sens.",
+          "native": "Ela concorda plenamente com ele."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ce revirement a pris tout le monde de court.",
+      "native": "Essa reviravolta pegou todos desprevenidos.",
+      "accepted": [
+        "Ce revirement a pris tout le monde de court."
+      ],
+      "traps": [
+        {
+          "match": "Ce revêtement a pris tout le monde de court",
+          "note": "Revirement é “reviravolta”."
+        }
+      ],
+      "why": {
+        "rule": "Retome ideias com nomes-resumo: ce constat, cette hausse, une telle mesure.",
+        "example": {
+          "target": "Ce constat est partagé.",
+          "native": "Essa constatação é compartilhada."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il y aurait du nouveau dans l'affaire.",
+      "native": "Haveria novidades no caso.",
+      "why": {
+        "rule": "O condicional apresenta informação não confirmada.",
+        "example": {
+          "target": "Ils auraient signé hier.",
+          "native": "Eles teriam assinado ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "L'autre texte va à contre-courant.",
+      "native": "O outro texto vai na contramão.",
+      "why": {
+        "rule": "Para opor fontes: là où, à l'inverse, en revanche, prendre le contre-pied.",
+        "example": {
+          "target": "Il prend le contre-pied de cette idée.",
+          "native": "Ele defende o oposto dessa ideia."
+        }
+      }
+    }
+  ]
+}

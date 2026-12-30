@@ -1,0 +1,837 @@
+{
+  "id": "fr-c2-p1",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-c2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Quand bien même vous m'offririez le double, je ne vendrais pas ma vigne. Offrez-moi le triple, et nous reparlerons.",
+      "question": "O autor venderia a vinha?",
+      "answer": "Talvez, pelo triplo",
+      "wrong": [
+        {
+          "text": "Nunca, por preço algum",
+          "note": "Ele abre negociação."
+        },
+        {
+          "text": "Sim, pelo dobro",
+          "note": "Recusa o dobro."
+        }
+      ],
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même ce serait vrai, que faire ?",
+          "native": "Mesmo que fosse verdade, o que fazer?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Billet",
+      "text": "Est-il vraiment indispensable qu'un grille-pain se connecte à internet pour brûler du pain ?",
+      "question": "O que o autor pensa?",
+      "answer": "A conexão é inútil",
+      "wrong": [
+        {
+          "text": "A conexão é essencial",
+          "note": "A pergunta é retórica."
+        },
+        {
+          "text": "O pão é ruim",
+          "note": "Não se trata disso."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma fingindo perguntar.",
+        "example": {
+          "target": "Qui ne voit que tout se tient ?",
+          "native": "Quem não vê que tudo está ligado?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Météo",
+      "text": "Il pleut depuis lundi, il pleut depuis des semaines, il pleut, me semble-t-il, depuis toujours.",
+      "question": "Que efeito o texto busca?",
+      "answer": "Sensação de chuva interminável",
+      "wrong": [
+        {
+          "text": "Previsão exata",
+          "note": "É exagero."
+        },
+        {
+          "text": "Alegria com a chuva",
+          "note": "O tom é de cansaço."
+        }
+      ],
+      "why": {
+        "rule": "A gradação sobe ou desce em força: voire, que dis-je, pour ne pas dire.",
+        "example": {
+          "target": "Il hésite, recule, renonce.",
+          "native": "Ele hesita, recua, desiste."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Essai",
+      "text": "Certes, la ville offre tout. Reste qu'on n'a le temps de rien.",
+      "question": "Qual é a ressalva sobre a cidade?",
+      "answer": "Falta tempo para aproveitar",
+      "wrong": [
+        {
+          "text": "Falta oferta",
+          "note": "A cidade oferece tudo."
+        },
+        {
+          "text": "É cara",
+          "note": "Não se fala em preço."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "Certes, l'idée séduit ; reste qu'elle coûte.",
+          "native": "É certo que a ideia seduz; resta que custa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quand bien même on le lui ___, il ne viendrait pas. (demander)",
+      "native": "Mesmo que lhe pedissem, ele não viria.",
+      "options": [
+        "demanderait",
+        "demandait",
+        "demandera"
+      ],
+      "accepted": [
+        "demanderait"
+      ],
+      "traps": [
+        {
+          "match": "demandait",
+          "note": "Condicional."
+        },
+        {
+          "match": "demandera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même il aurait raison, je refuserais.",
+          "native": "Mesmo que ele tivesse razão, eu recusaria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Loin qu'elle ___ découragée, elle redoubla d'efforts. (être)",
+      "native": "Longe de estar desanimada, ela redobrou os esforços.",
+      "options": [
+        "fût",
+        "serait",
+        "sera"
+      ],
+      "accepted": [
+        "fût"
+      ],
+      "traps": [
+        {
+          "match": "serait",
+          "note": "Loin que pede subjuntivo."
+        },
+        {
+          "match": "sera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Loin que + subjuntivo: longe de.",
+        "example": {
+          "target": "Loin qu'il ait cédé, il a durci le ton.",
+          "native": "Longe de ter cedido, ele endureceu o tom."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il n'est ___ de jour sans surprise.",
+      "native": "Quase não há dia sem surpresa.",
+      "options": [
+        "guère",
+        "guerre",
+        "même"
+      ],
+      "accepted": [
+        "guère"
+      ],
+      "traps": [
+        {
+          "match": "guerre",
+          "note": "Guerre é “guerra”."
+        },
+        {
+          "match": "même",
+          "note": "Falta o sentido negativo."
+        }
+      ],
+      "why": {
+        "rule": "Ne… guère (pouco) e ne… point (de modo algum, elevado).",
+        "example": {
+          "target": "L'argument ne convainc guère.",
+          "native": "O argumento não convence muito."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Comment ne pas s'___ inquiéter ?",
+      "native": "Como não se preocupar com isso?",
+      "options": [
+        "en",
+        "y",
+        "le"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "traps": [
+        {
+          "match": "y",
+          "note": "S'inquiéter de: en."
+        },
+        {
+          "match": "le",
+          "note": "O verbo pede de."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma fingindo perguntar.",
+        "example": {
+          "target": "Faut-il rappeler que rien n'est gratuit ?",
+          "native": "Será preciso lembrar que nada é de graça?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual locução NÃO admite ne expletivo?",
+      "answer": "sans que",
+      "wrong": [
+        {
+          "text": "avant que",
+          "note": "Admite."
+        },
+        {
+          "text": "à moins que",
+          "note": "Admite."
+        }
+      ],
+      "why": {
+        "rule": "Sans que e avant que pedem subjuntivo; o ne expletivo não se usa com sans que.",
+        "example": {
+          "target": "Signez avant qu'il ne soit trop tard.",
+          "native": "Assine antes que seja tarde demais."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ne… point” é:",
+      "answer": "uma negação elevada",
+      "wrong": [
+        {
+          "text": "uma afirmação enfática",
+          "note": "É negação."
+        },
+        {
+          "text": "uma pergunta",
+          "note": "Não interroga."
+        }
+      ],
+      "why": {
+        "rule": "Ne… guère (pouco) e ne… point (de modo algum, elevado).",
+        "example": {
+          "target": "Je n'en disconviens point.",
+          "native": "Não o contesto de modo algum."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A expressão “que dis-je” serve para:",
+      "answer": "corrigir para algo mais forte",
+      "wrong": [
+        {
+          "text": "pedir que repitam",
+          "note": "Não é pergunta real."
+        },
+        {
+          "text": "encerrar o discurso",
+          "note": "Introduz um reforço."
+        }
+      ],
+      "why": {
+        "rule": "A gradação sobe ou desce em força: voire, que dis-je, pour ne pas dire.",
+        "example": {
+          "target": "Un mot, un seul, suffirait.",
+          "native": "Uma palavra, uma só, bastaria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quand bien même je voulais, je ne pourrais pas.",
+      "native": "Mesmo que eu quisesse, não poderia.",
+      "accepted": [
+        "Quand bien même je voudrais je ne pourrais pas"
+      ],
+      "traps": [
+        {
+          "match": "Quand bien même je voudrai je ne pourrais pas",
+          "note": "Condicional: voudrais."
+        }
+      ],
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même on me paierait, je resterais.",
+          "native": "Mesmo que me pagassem, eu ficaria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Loin qu'il est guéri, il rechute.",
+      "native": "Longe de estar curado, ele recai.",
+      "accepted": [
+        "Loin qu'il soit guéri il rechute"
+      ],
+      "traps": [
+        {
+          "match": "Loin qu'il sera guéri il rechute",
+          "note": "Subjuntivo: soit."
+        }
+      ],
+      "why": {
+        "rule": "Loin que + subjuntivo: longe de.",
+        "example": {
+          "target": "Loin que ce soit un détail, c'est le cœur.",
+          "native": "Longe de ser um detalhe, é o essencial."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "N'en déplaise les critiques, le public applaudit.",
+      "native": "Para desgosto dos críticos, o público aplaude.",
+      "accepted": [
+        "N'en déplaise aux critiques le public applaudit"
+      ],
+      "traps": [
+        {
+          "match": "N'en déplaise des critiques le public applaudit",
+          "note": "Déplaire à: aux."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "N'en déplaise aux sceptiques, cela marche.",
+          "native": "Para desgosto dos céticos, funciona."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Para desgosto dos céticos, funciona.",
+      "tokens": [
+        "N'en",
+        "déplaise",
+        "aux",
+        "sceptiques",
+        "cela",
+        "marche",
+        "à",
+        "plaît",
+        "des"
+      ],
+      "accepted": [
+        "N'en déplaise aux sceptiques cela marche"
+      ],
+      "traps": [
+        {
+          "match": "N'en déplaise les sceptiques cela marche",
+          "note": "Aux sceptiques."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "Soit dit en passant, rien n'est prouvé.",
+          "native": "Diga-se de passagem, nada está provado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quem não vê que tudo está ligado?",
+      "tokens": [
+        "Qui",
+        "ne",
+        "voit",
+        "que",
+        "tout",
+        "se",
+        "tient",
+        "quoi",
+        "pas",
+        "voient"
+      ],
+      "accepted": [
+        "Qui ne voit que tout se tient"
+      ],
+      "traps": [
+        {
+          "match": "Qui ne voit pas qui tout se tient",
+          "note": "Que introduz a oração."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma fingindo perguntar.",
+        "example": {
+          "target": "Comment ne pas s'en inquiéter ?",
+          "native": "Como não se preocupar com isso?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Longe de proteger, a lei expõe.",
+      "tokens": [
+        "Loin",
+        "que",
+        "la",
+        "loi",
+        "protège",
+        "elle",
+        "expose",
+        "de",
+        "pour",
+        "protéger"
+      ],
+      "accepted": [
+        "Loin que la loi protège elle expose"
+      ],
+      "traps": [
+        {
+          "match": "Loin que la loi protégera elle expose",
+          "note": "Subjuntivo: protège."
+        }
+      ],
+      "why": {
+        "rule": "Loin que + subjuntivo: longe de.",
+        "example": {
+          "target": "Loin qu'il ait cédé, il a durci le ton.",
+          "native": "Longe de ter cedido, ele endureceu o tom."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mesmo que ele tivesse razão, eu recusaria.",
+      "accepted": [
+        "Quand bien même il aurait raison je refuserais"
+      ],
+      "traps": [
+        {
+          "match": "Quand bien même il avait raison je refuserais",
+          "note": "Condicional."
+        }
+      ],
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même ce serait vrai, que faire ?",
+          "native": "Mesmo que fosse verdade, o que fazer?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É um erro, que digo eu, uma falta.",
+      "accepted": [
+        "C'est une erreur que dis-je une faute"
+      ],
+      "traps": [
+        {
+          "match": "C'est une erreur que je dis une faute",
+          "note": "Que dis-je, com inversão."
+        }
+      ],
+      "why": {
+        "rule": "A gradação sobe ou desce em força: voire, que dis-je, pour ne pas dire.",
+        "example": {
+          "target": "Il hésite, recule, renonce.",
+          "native": "Ele hesita, recua, desiste."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O argumento não convence muito.",
+      "accepted": [
+        "L'argument ne {convainc guère|convainc pas vraiment|convainc pas beaucoup}"
+      ],
+      "traps": [
+        {
+          "match": "L'argument ne guère convainc",
+          "note": "Guère depois do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Ne… guère (pouco) e ne… point (de modo algum, elevado).",
+        "example": {
+          "target": "Il n'est guère de jour sans surprise.",
+          "native": "Quase não há dia sem surpresa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Recusando um convite.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Et si je vous promettais un bon vin ?"
+        }
+      ],
+      "answer": "Quand bien même il serait excellent, je travaille.",
+      "wrong": [
+        {
+          "text": "Quand bien même il est excellent, travaillerais.",
+          "note": "Modo errado e falta o sujeito."
+        },
+        {
+          "text": "Bien quand serait excellent même.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Il est excellent."
+      },
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même il aurait raison, je refuserais.",
+          "native": "Mesmo que ele tivesse razão, eu recusaria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma cidade sem carros.",
+      "lines": [
+        {
+          "who": "Commerçante",
+          "text": "Sans voitures, plus de clients !"
+        }
+      ],
+      "answer": "Certes, au début ; reste que les piétons achètent.",
+      "wrong": [
+        {
+          "text": "Certes reste que non mais oui donc.",
+          "note": "Não se entende."
+        },
+        {
+          "text": "Reste certes piéton que achète.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Commerçante",
+        "text": "Qu'ils commencent par mon fromage."
+      },
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "Certes, l'idée séduit ; reste qu'elle coûte.",
+          "native": "É certo que a ideia seduz; resta que custa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Loin qu'il se repente, il récidive.",
+      "accepted": [
+        "{Longe de se arrepender|Em vez de se arrepender|Bem longe de se arrepender}, ele {reincide|repete o erro|volta a fazê-lo}"
+      ],
+      "traps": [
+        {
+          "match": "Ele se arrependeu e parou",
+          "note": "Loin que nega o arrependimento."
+        }
+      ],
+      "why": {
+        "rule": "Loin que + subjuntivo: longe de.",
+        "example": {
+          "target": "Loin que ce soit un détail, c'est le cœur.",
+          "native": "Longe de ser um detalhe, é o essencial."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Certes, il est tard ; reste qu'il faut décider.",
+      "accepted": [
+        "{É certo que|É verdade que|Sem dúvida,} é tarde; {mas|o fato é que|ainda assim|resta que|porém} {é preciso|temos de|temos que} decidir"
+      ],
+      "traps": [
+        {
+          "match": "É cedo, podemos esperar",
+          "note": "Reste qu'il faut decidir: é preciso decidir."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "N'en déplaise aux sceptiques, cela marche.",
+          "native": "Para desgosto dos céticos, funciona."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quand bien même mon voisin jouerait juste, à trois heures du matin, je lui en voudrais.",
+      "question": "O que incomoda, de qualquer forma?",
+      "answer": "O horário",
+      "wrong": [
+        {
+          "text": "A afinação",
+          "note": "Mesmo afinado incomodaria."
+        },
+        {
+          "text": "O instrumento",
+          "note": "Não se diz qual."
+        }
+      ],
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même on me paierait, je resterais.",
+          "native": "Mesmo que me pagassem, eu ficaria."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Qui n'a jamais répondu « j'arrive » depuis son lit ?",
+      "question": "O que a pergunta afirma?",
+      "answer": "Que todo mundo já fez isso",
+      "wrong": [
+        {
+          "text": "Que ninguém faz isso",
+          "note": "A pergunta retórica afirma."
+        },
+        {
+          "text": "Que é preciso sair da cama",
+          "note": "Não há ordem."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica afirma fingindo perguntar.",
+        "example": {
+          "target": "Faut-il rappeler que rien n'est gratuit ?",
+          "native": "Será preciso lembrar que nada é de graça?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Certes, le gâteau est brûlé ; reste qu'il est à nous, et qu'on le mangera.",
+      "question": "O que decidiram?",
+      "answer": "Comer o bolo mesmo queimado",
+      "wrong": [
+        {
+          "text": "Jogar o bolo fora",
+          "note": "Vão comê-lo."
+        },
+        {
+          "text": "Fazer outro",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede antes de refutar; n'en déplaise à afirma contra alguém.",
+        "example": {
+          "target": "Soit dit en passant, rien n'est prouvé.",
+          "native": "Diga-se de passagem, nada está provado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Loin qu'on m'ait aidé, on m'a mis des bâtons dans les roues.",
+      "native": "Longe de me ajudarem, colocaram obstáculos.",
+      "accepted": [
+        "Loin qu'on m'ait aidé, on m'a mis des bâtons dans les roues."
+      ],
+      "traps": [
+        {
+          "match": "Loin qu'on m'ait aidé, on m'a mis des bateaux dans les roues",
+          "note": "Bâtons: “paus”."
+        }
+      ],
+      "why": {
+        "rule": "Loin que + subjuntivo: longe de.",
+        "example": {
+          "target": "Loin que la loi protège, elle expose.",
+          "native": "Longe de proteger, a lei expõe."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Partout des chiffres, partout des courbes, nulle part des visages.",
+      "native": "Números por toda parte, curvas por toda parte, rostos em parte alguma.",
+      "accepted": [
+        "Partout des chiffres, partout des courbes, nulle part des visages."
+      ],
+      "traps": [
+        {
+          "match": "Partout des chiffres, partout des courges, nulle part des visages",
+          "note": "Courbes é “curvas”."
+        }
+      ],
+      "why": {
+        "rule": "A repetição no começo das frases (anáfora) dá força ao argumento.",
+        "example": {
+          "target": "Ni les faits, ni la loi, ni le bon sens.",
+          "native": "Nem os fatos, nem a lei, nem o bom senso."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Voilà une promesse qui n'engage guère.",
+      "native": "Eis uma promessa que pouco compromete.",
+      "accepted": [
+        "Voilà une promesse qui n'engage guère."
+      ],
+      "traps": [
+        {
+          "match": "Voilà une promesse qui n'engage guerre",
+          "note": "Guère: “pouco”."
+        }
+      ],
+      "why": {
+        "rule": "Ne… guère (pouco) e ne… point (de modo algum, elevado).",
+        "example": {
+          "target": "L'argument ne convainc guère.",
+          "native": "O argumento não convence muito."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Quand bien même ce serait le dernier, je le dirais.",
+      "native": "Mesmo que fosse o último, eu diria.",
+      "why": {
+        "rule": "Quand bien même + condicional: mesmo que.",
+        "example": {
+          "target": "Quand bien même ce serait vrai, que faire ?",
+          "native": "Mesmo que fosse verdade, o que fazer?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'est rare, que dis-je, unique.",
+      "native": "É raro, que digo eu, único.",
+      "why": {
+        "rule": "A gradação sobe ou desce em força: voire, que dis-je, pour ne pas dire.",
+        "example": {
+          "target": "Un mot, un seul, suffirait.",
+          "native": "Uma palavra, uma só, bastaria."
+        }
+      }
+    }
+  ]
+}

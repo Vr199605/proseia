@@ -1,0 +1,833 @@
+{
+  "id": "fr-c2-p8",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-c2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Programme",
+      "text": "La conférence sur la concision, initialement prévue en une heure, se tiendra sur deux journées.",
+      "question": "Qual é a ironia?",
+      "answer": "Falar de concisão por dois dias",
+      "wrong": [
+        {
+          "text": "A conferência foi cancelada",
+          "note": "Ela foi estendida."
+        },
+        {
+          "text": "Ninguém se inscreveu",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Anuncie o plano: dans un premier temps, ensuite, enfin.",
+        "example": {
+          "target": "Dans un premier temps, le constat.",
+          "native": "Num primeiro momento, a constatação."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Compte rendu",
+      "text": "L'orateur demanda qu'on le laissât terminer. La salle accepta, puis sortit dîner.",
+      "question": "O que o público fez?",
+      "answer": "Deixou-o falar e foi embora",
+      "wrong": [
+        {
+          "text": "Interrompeu-o",
+          "note": "Aceitou o pedido."
+        },
+        {
+          "text": "Aplaudiu",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Permettez que je réponde.",
+          "native": "Permita que eu responda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre ouverte",
+      "text": "Vous avez raison, monsieur le maire : la fontaine est belle. Il n'empêche qu'elle n'a jamais eu d'eau.",
+      "question": "Qual é a crítica?",
+      "answer": "A fonte não funciona",
+      "wrong": [
+        {
+          "text": "A fonte é feia",
+          "note": "Concede que é bela."
+        },
+        {
+          "text": "Falta a fonte",
+          "note": "Ela existe."
+        }
+      ],
+      "why": {
+        "rule": "Conceda e retome: je vous l'accorde, il n'empêche que.",
+        "example": {
+          "target": "Il n'empêche que c'est utile.",
+          "native": "Isso não impede que seja útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilan",
+      "text": "Somme toute, le débat fut utile : chacun sait désormais ce qu'il refuse d'entendre.",
+      "question": "O debate aproximou as posições?",
+      "answer": "Não, só deixou claras as recusas",
+      "wrong": [
+        {
+          "text": "Sim, houve acordo",
+          "note": "Há ironia."
+        },
+        {
+          "text": "Não houve debate",
+          "note": "Houve."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar: en définitive, somme toute, je vous laisse sur une question.",
+        "example": {
+          "target": "Somme toute, le bilan est bon.",
+          "native": "No fim das contas, o balanço é bom."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cela m'___ à mon second point.",
+      "native": "Isso me leva ao meu segundo ponto.",
+      "options": [
+        "amène",
+        "emmêle",
+        "amende"
+      ],
+      "accepted": [
+        "amène"
+      ],
+      "traps": [
+        {
+          "match": "emmêle",
+          "note": "É embaralhar."
+        },
+        {
+          "match": "amende",
+          "note": "É multar."
+        }
+      ],
+      "why": {
+        "rule": "Anuncie o plano: dans un premier temps, ensuite, enfin.",
+        "example": {
+          "target": "Mon exposé comportera trois volets.",
+          "native": "Minha exposição terá três partes."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pour peu qu'on l'___, il parle des heures. (écouter)",
+      "native": "Basta escutá-lo para ele falar horas.",
+      "options": [
+        "écoute",
+        "écoutera",
+        "écoutant"
+      ],
+      "accepted": [
+        "écoute"
+      ],
+      "traps": [
+        {
+          "match": "écoutera",
+          "note": "Futuro não serve."
+        },
+        {
+          "match": "écoutant",
+          "note": "É particípio."
+        }
+      ],
+      "why": {
+        "rule": "Para hipóteses no debate: à supposer que, pour peu que + subjuntivo.",
+        "example": {
+          "target": "À supposer qu'on vous suive, et après ?",
+          "native": "Supondo que o sigamos, e depois?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Puis-je vous ___ un instant ?",
+      "native": "Posso interrompê-lo um instante?",
+      "options": [
+        "interrompre",
+        "interrompu",
+        "interromps"
+      ],
+      "accepted": [
+        "interrompre"
+      ],
+      "traps": [
+        {
+          "match": "interrompu",
+          "note": "Depois de pouvoir: infinitivo."
+        },
+        {
+          "match": "interromps",
+          "note": "Depois de pouvoir: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Laissez-moi terminer ma phrase.",
+          "native": "Deixe-me terminar a frase."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "C'est une question à laquelle je ___ beaucoup.",
+      "native": "É uma questão pela qual tenho grande apreço.",
+      "options": [
+        "tiens",
+        "tient",
+        "tenais de"
+      ],
+      "accepted": [
+        "tiens"
+      ],
+      "traps": [
+        {
+          "match": "tient",
+          "note": "Com je: tiens."
+        },
+        {
+          "match": "tenais de",
+          "note": "Tenir à já usa à laquelle."
+        }
+      ],
+      "why": {
+        "rule": "Para insistir: c'est précisément, j'y tiens, on ne saurait trop.",
+        "example": {
+          "target": "C'est précisément là que tout se joue.",
+          "native": "É justamente aí que tudo se decide."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sauf votre respect” introduz:",
+      "answer": "uma discordância cortês",
+      "wrong": [
+        {
+          "text": "um elogio",
+          "note": "Vem antes de discordar."
+        },
+        {
+          "text": "uma despedida",
+          "note": "Não é fecho."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Si je puis me permettre, non.",
+          "native": "Se me permite, não."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“C'est une vaste question” pode servir para:",
+      "answer": "ganhar tempo",
+      "wrong": [
+        {
+          "text": "encerrar o debate",
+          "note": "Não encerra."
+        },
+        {
+          "text": "acusar o público",
+          "note": "Não é acusação."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo: c'est une vaste question, je vous remercie de la poser.",
+        "example": {
+          "target": "La question mérite d'être posée.",
+          "native": "A pergunta merece ser feita."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Somme toute” quer dizer:",
+      "answer": "no fim das contas",
+      "wrong": [
+        {
+          "text": "a soma de tudo em dinheiro",
+          "note": "Não é cálculo."
+        },
+        {
+          "text": "de repente",
+          "note": "Seria tout à coup."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar: en définitive, somme toute, je vous laisse sur une question.",
+        "example": {
+          "target": "Je vous laisse sur une question.",
+          "native": "Deixo vocês com uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Puis-je vous interrompu un instant ?",
+      "native": "Posso interrompê-lo um instante?",
+      "accepted": [
+        "Puis-je vous interrompre un instant"
+      ],
+      "traps": [
+        {
+          "match": "Puis-je interrompre vous un instant",
+          "note": "Pronome antes do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Permettez que je réponde.",
+          "native": "Permita que eu responda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quand bien même vous ayez raison, je voterais contre.",
+      "native": "Ainda que o senhor tivesse razão, eu votaria contra.",
+      "accepted": [
+        "Quand bien même vous auriez raison je voterais contre"
+      ],
+      "traps": [
+        {
+          "match": "Quand bien même vous avez raison je voterais contre",
+          "note": "Quand bien même + condicional."
+        }
+      ],
+      "why": {
+        "rule": "Para hipóteses no debate: à supposer que, pour peu que + subjuntivo.",
+        "example": {
+          "target": "Pour peu qu'il pleuve, tout s'arrête.",
+          "native": "Basta chover para tudo parar."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Somme tout, le bilan est bon.",
+      "native": "No fim das contas, o balanço é bom.",
+      "accepted": [
+        "Somme toute le bilan est bon"
+      ],
+      "traps": [
+        {
+          "match": "En somme toute le bilan est bon",
+          "note": "Somme toute, sem en."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar: en définitive, somme toute, je vous laisse sur une question.",
+        "example": {
+          "target": "En définitive, tout dépend de nous.",
+          "native": "Em última análise, tudo depende de nós."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Permita que eu responda.",
+      "tokens": [
+        "Permettez",
+        "que",
+        "je",
+        "réponde",
+        "réponds",
+        "à",
+        "permis"
+      ],
+      "accepted": [
+        "Permettez que je réponde"
+      ],
+      "traps": [
+        {
+          "match": "Permettez que je réponds",
+          "note": "Pede subjuntivo: réponde."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Laissez-moi terminer ma phrase.",
+          "native": "Deixe-me terminar a frase."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É justamente aí que tudo se decide.",
+      "tokens": [
+        "C'est",
+        "précisément",
+        "là",
+        "que",
+        "tout",
+        "se",
+        "joue",
+        "joué",
+        "précis",
+        "dont"
+      ],
+      "accepted": [
+        "C'est précisément là que tout se joue"
+      ],
+      "traps": [
+        {
+          "match": "C'est précisément là que tout se jouent",
+          "note": "Tout pede singular."
+        }
+      ],
+      "why": {
+        "rule": "Para insistir: c'est précisément, j'y tiens, on ne saurait trop.",
+        "example": {
+          "target": "J'y tiens beaucoup.",
+          "native": "Faço questão disso."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Isso não impede que seja útil.",
+      "tokens": [
+        "Il",
+        "n'empêche",
+        "que",
+        "c'est",
+        "utile",
+        "empêché",
+        "soit",
+        "pas"
+      ],
+      "accepted": [
+        "Il n'empêche que c'est utile"
+      ],
+      "traps": [
+        {
+          "match": "Il n'empêche pas que c'est utile",
+          "note": "A locução não leva pas."
+        }
+      ],
+      "why": {
+        "rule": "Conceda e retome: je vous l'accorde, il n'empêche que.",
+        "example": {
+          "target": "J'entends bien, mais qui paiera ?",
+          "native": "Entendo, mas quem vai pagar?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Minha exposição terá três partes.",
+      "accepted": [
+        "Mon exposé {comportera|aura|comprendra} trois {parties|volets}"
+      ],
+      "traps": [
+        {
+          "match": "Mon exposé comportera trois partie",
+          "note": "Plural: parties."
+        }
+      ],
+      "why": {
+        "rule": "Anuncie o plano: dans un premier temps, ensuite, enfin.",
+        "example": {
+          "target": "J'aborderai d'abord les faits.",
+          "native": "Primeiro abordarei os fatos."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Em outras palavras, é tarde demais.",
+      "accepted": [
+        "{Autrement dit|En d'autres termes|En d'autres mots} c'est trop tard"
+      ],
+      "traps": [
+        {
+          "match": "Autrement dit c'est très tard",
+          "note": "“Tarde demais” é trop tard."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, je m'explique.",
+        "example": {
+          "target": "En d'autres termes, rien ne change.",
+          "native": "Em outros termos, nada muda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Já chego a isso.",
+      "accepted": [
+        "J'y {viendrai|viens} {dans un instant|tout de suite|}"
+      ],
+      "traps": [
+        {
+          "match": "Je viens à ça déjà lui",
+          "note": "A fórmula é j'y viens."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo: c'est une vaste question, je vous remercie de la poser.",
+        "example": {
+          "target": "J'y viendrai dans un instant.",
+          "native": "Já chego a isso."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Dois falam ao mesmo tempo.",
+      "lines": [
+        {
+          "who": "Modérateur",
+          "text": "Messieurs, un à la fois, je vous prie."
+        }
+      ],
+      "answer": "Volontiers, à condition d'être le premier.",
+      "wrong": [
+        {
+          "text": "Volontiers premier à je suis.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "Une fois les deux, volontiers parlent.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Modérateur",
+        "text": "Nous y voilà."
+      },
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Si je puis me permettre, non.",
+          "native": "Se me permite, não."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Depois de uma objeção.",
+      "lines": [
+        {
+          "who": "Opposante",
+          "text": "Vous ignorez les commerçants."
+        }
+      ],
+      "answer": "J'entends bien, et j'ai prévu de les consulter.",
+      "wrong": [
+        {
+          "text": "J'entends bien consulter prévu de les j'ai.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "Commerçants entendre pas moi.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Opposante",
+        "text": "Avant ou après les travaux ?"
+      },
+      "why": {
+        "rule": "Conceda e retome: je vous l'accorde, il n'empêche que.",
+        "example": {
+          "target": "Je vous l'accorde, c'est cher.",
+          "native": "Concordo, é caro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Souffrez que je vous contredise sur ce dernier point.",
+      "accepted": [
+        "{Permita-me|Permita que eu|Com sua licença,} {contradizê-lo|contradiga o senhor|discordar do senhor|discordar} {neste|nesse|quanto a este|quanto a esse} último ponto"
+      ],
+      "traps": [
+        {
+          "match": "O senhor me faz sofrer com esse ponto",
+          "note": "Souffrez que: permita que."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar e guardar a palavra: permettez, laissez-moi finir.",
+        "example": {
+          "target": "Permettez que je réponde.",
+          "native": "Permita que eu responda."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Plutôt que de conclure, je préfère laisser la question ouverte.",
+      "accepted": [
+        "{Em vez de|Mais do que|Ao invés de} concluir, prefiro deixar a {questão|pergunta} em aberto"
+      ],
+      "traps": [
+        {
+          "match": "Prefiro concluir e fechar a questão",
+          "note": "Laisser ouverte: deixar em aberto."
+        }
+      ],
+      "why": {
+        "rule": "Para fechar: en définitive, somme toute, je vous laisse sur une question.",
+        "example": {
+          "target": "Somme toute, le bilan est bon.",
+          "native": "No fim das contas, o balanço é bom."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je serai bref, dit-il en posant devant lui quarante feuillets et une carafe d'eau.",
+      "question": "O que se pode prever?",
+      "answer": "Um discurso longo",
+      "wrong": [
+        {
+          "text": "Um discurso curto",
+          "note": "Quarenta folhas desmentem."
+        },
+        {
+          "text": "Que não vai falar",
+          "note": "Está preparado."
+        }
+      ],
+      "why": {
+        "rule": "Anuncie o plano: dans un premier temps, ensuite, enfin.",
+        "example": {
+          "target": "Dans un premier temps, le constat.",
+          "native": "Num primeiro momento, a constatação."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Interrogé sur le budget, le ministre a longuement évoqué son enfance, la météo et la beauté du pays.",
+      "question": "O que o ministro fez?",
+      "answer": "Fugiu da pergunta",
+      "wrong": [
+        {
+          "text": "Explicou o orçamento",
+          "note": "Falou de outras coisas."
+        },
+        {
+          "text": "Recusou a entrevista",
+          "note": "Ele falou muito."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo: c'est une vaste question, je vous remercie de la poser.",
+        "example": {
+          "target": "C'est une vaste question.",
+          "native": "É uma questão vasta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "En admettant que vous arriviez à l'heure demain, ce sur quoi personne ne parierait, apportez le dossier.",
+      "question": "O que o locutor pensa da pontualidade?",
+      "answer": "Duvida muito",
+      "wrong": [
+        {
+          "text": "Confia totalmente",
+          "note": "Ninguém apostaria."
+        },
+        {
+          "text": "Não quer o processo",
+          "note": "Pede que o traga."
+        }
+      ],
+      "why": {
+        "rule": "Para hipóteses no debate: à supposer que, pour peu que + subjuntivo.",
+        "example": {
+          "target": "En admettant que ce soit possible.",
+          "native": "Admitindo que seja possível."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je m'explique : la mesure est généreuse, mais personne ne l'a chiffrée.",
+      "native": "Explico: a medida é generosa, mas ninguém calculou o custo.",
+      "accepted": [
+        "Je m'explique : la mesure est généreuse, mais personne ne l'a chiffrée."
+      ],
+      "traps": [
+        {
+          "match": "Je m'explique : la mesure est généreuse, mais personne ne l'a déchiffrée",
+          "note": "Chiffrer é calcular o custo."
+        }
+      ],
+      "why": {
+        "rule": "Para reformular: autrement dit, en d'autres termes, je m'explique.",
+        "example": {
+          "target": "Je m'explique : il manque un budget.",
+          "native": "Explico: falta um orçamento."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'y tiens d'autant plus que personne n'ose en parler.",
+      "native": "Faço ainda mais questão porque ninguém ousa falar disso.",
+      "accepted": [
+        "J'y tiens d'autant plus que personne n'ose en parler."
+      ],
+      "traps": [
+        {
+          "match": "J'y tiens d'autant plus que personne n'ose en pleurer",
+          "note": "Parler é “falar”."
+        }
+      ],
+      "why": {
+        "rule": "Para insistir: c'est précisément, j'y tiens, on ne saurait trop.",
+        "example": {
+          "target": "On ne saurait trop le répéter.",
+          "native": "Nunca é demais repetir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Votre question mérite mieux qu'une réponse improvisée.",
+      "native": "Sua pergunta merece mais que uma resposta improvisada.",
+      "accepted": [
+        "Votre question mérite mieux qu'une réponse improvisée."
+      ],
+      "traps": [
+        {
+          "match": "Votre question mérite mieux qu'une réponse approuvée",
+          "note": "Improvisée é “improvisada”."
+        }
+      ],
+      "why": {
+        "rule": "Para ganhar tempo: c'est une vaste question, je vous remercie de la poser.",
+        "example": {
+          "target": "La question mérite d'être posée.",
+          "native": "A pergunta merece ser feita."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mon intervention sera en deux volets.",
+      "native": "Minha intervenção terá duas partes.",
+      "why": {
+        "rule": "Anuncie o plano: dans un premier temps, ensuite, enfin.",
+        "example": {
+          "target": "Mon exposé comportera trois volets.",
+          "native": "Minha exposição terá três partes."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je vous rejoins, à un détail près.",
+      "native": "Concordo com o senhor, exceto por um detalhe.",
+      "why": {
+        "rule": "Conceda e retome: je vous l'accorde, il n'empêche que.",
+        "example": {
+          "target": "Il n'empêche que c'est utile.",
+          "native": "Isso não impede que seja útil."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "id": "fr-b1-p2",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-b1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier des lecteurs",
+      "text": "Je pense que la nouvelle place est jolie. Je regrette seulement qu'on ait oublié les bancs.",
+      "question": "O que falta na praça?",
+      "answer": "Bancos",
+      "wrong": [
+        {
+          "text": "Árvores",
+          "note": "O texto fala em bancos."
+        },
+        {
+          "text": "Beleza",
+          "note": "O leitor a acha bonita."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je trouve que ce film est long.",
+          "native": "Acho este filme longo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "La piscine sera fermée lundi, car nous changeons l'eau. Puisque c'est férié, mardi sera gratuit.",
+      "question": "Por que fecha na segunda?",
+      "answer": "Troca da água",
+      "wrong": [
+        {
+          "text": "Feriado",
+          "note": "O feriado justifica a gratuidade."
+        },
+        {
+          "text": "Obras no teto",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Il est parti, car il était tard.",
+          "native": "Ele foi embora, pois era tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Critique",
+      "text": "Malgré un début lent, le spectacle est excellent. Même les enfants sont restés assis, ce qui tient du miracle.",
+      "question": "Qual é o veredito?",
+      "answer": "Excelente apesar do começo",
+      "wrong": [
+        {
+          "text": "Ruim do início ao fim",
+          "note": "Só o começo é lento."
+        },
+        {
+          "text": "Só para adultos",
+          "note": "Havia crianças."
+        }
+      ],
+      "why": {
+        "rule": "Malgré pede um nome; même si pede uma frase no indicativo.",
+        "example": {
+          "target": "Malgré son âge, il court vite.",
+          "native": "Apesar da idade, ele corre rápido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Tu as raison pour l'hôtel : il est cher. En revanche, je ne suis pas d'accord pour le camping. Je ronfle en plein air aussi.",
+      "question": "Sobre o que há discordância?",
+      "answer": "Acampar",
+      "wrong": [
+        {
+          "text": "O preço do hotel",
+          "note": "Nisso há acordo."
+        },
+        {
+          "text": "A data",
+          "note": "Não se fala em data."
+        }
+      ],
+      "why": {
+        "rule": "Concordar e discordar: je suis d'accord, tu as raison, pas tout à fait.",
+        "example": {
+          "target": "Pas tout à fait, il y a un problème.",
+          "native": "Não exatamente, há um problema."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je crois qu'elle ___ raison. (avoir)",
+      "native": "Acho que ela tem razão.",
+      "options": [
+        "a",
+        "ait",
+        "est"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "ait",
+          "note": "Afirmativa pede indicativo."
+        },
+        {
+          "match": "est",
+          "note": "A expressão é avoir raison."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je pense que c'est vrai.",
+          "native": "Acho que é verdade."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ne pense pas qu'il ___ venir. (pouvoir)",
+      "native": "Não acho que ele possa vir.",
+      "options": [
+        "puisse",
+        "peut",
+        "pouvoir"
+      ],
+      "accepted": [
+        "puisse"
+      ],
+      "traps": [
+        {
+          "match": "peut",
+          "note": "Negativa de opinião pede subjuntivo."
+        },
+        {
+          "match": "pouvoir",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, je ne pense pas que pede o subjuntivo.",
+        "example": {
+          "target": "Je ne pense pas qu'on puisse refuser.",
+          "native": "Não acho que se possa recusar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il ne sort pas ___ qu'il est malade.",
+      "native": "Ele não sai porque está doente.",
+      "options": [
+        "parce",
+        "malgré",
+        "pour"
+      ],
+      "accepted": [
+        "parce"
+      ],
+      "traps": [
+        {
+          "match": "malgré",
+          "note": "Malgré não se usa com que assim."
+        },
+        {
+          "match": "pour",
+          "note": "Pour que indica finalidade."
+        }
+      ],
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Puisque tu es là, aide-moi.",
+          "native": "Já que você está aqui, me ajude."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Plus je marche, ___ j'ai faim.",
+      "native": "Quanto mais ando, mais fome tenho.",
+      "options": [
+        "plus",
+        "plus que",
+        "très"
+      ],
+      "accepted": [
+        "plus"
+      ],
+      "traps": [
+        {
+          "match": "plus que",
+          "note": "Sem que."
+        },
+        {
+          "match": "très",
+          "note": "A estrutura é plus… plus."
+        }
+      ],
+      "why": {
+        "rule": "Plus… plus, moins… moins: sem artigo e sem “que”.",
+        "example": {
+          "target": "Moins on dort, moins on travaille bien.",
+          "native": "Quanto menos se dorme, pior se trabalha."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual expressão significa “na minha opinião”?",
+      "answer": "à mon avis",
+      "wrong": [
+        {
+          "text": "à mon conseil",
+          "note": "Conseil é conselho."
+        },
+        {
+          "text": "à mon envie",
+          "note": "Envie é vontade."
+        }
+      ],
+      "why": {
+        "rule": "Para apresentar a opinião: à mon avis, selon moi, pour moi. Sem “que” depois.",
+        "example": {
+          "target": "Pour moi, la question est simple.",
+          "native": "Para mim, a questão é simples."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual conector indica algo inesperado?",
+      "answer": "pourtant",
+      "wrong": [
+        {
+          "text": "puisque",
+          "note": "Indica causa conhecida."
+        },
+        {
+          "text": "car",
+          "note": "Indica explicação."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pourtant, cependant, par contre, en revanche.",
+        "example": {
+          "target": "Le train est lent, par contre il est sûr.",
+          "native": "O trem é lento, em compensação é seguro."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de malgré vem:",
+      "answer": "um nome",
+      "wrong": [
+        {
+          "text": "uma frase conjugada",
+          "note": "Use même si."
+        },
+        {
+          "text": "um verbo no infinitivo",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Malgré pede um nome; même si pede uma frase no indicativo.",
+        "example": {
+          "target": "Malgré la pluie, on sort.",
+          "native": "Apesar da chuva, saímos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je trouve ce film est long.",
+      "native": "Acho que este filme é longo.",
+      "accepted": [
+        "Je trouve que ce film est long"
+      ],
+      "traps": [
+        {
+          "match": "Je trouve de ce film est long",
+          "note": "Falta que."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je crois qu'il a raison.",
+          "native": "Creio que ele tem razão."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Selon moi que c'est injuste.",
+      "native": "Para mim é injusto.",
+      "accepted": [
+        "Selon moi c'est injuste"
+      ],
+      "traps": [
+        {
+          "match": "Selon moi de c'est injuste",
+          "note": "Sem preposição nem que."
+        }
+      ],
+      "why": {
+        "rule": "Para apresentar a opinião: à mon avis, selon moi, pour moi. Sem “que” depois.",
+        "example": {
+          "target": "À mon avis, c'est trop cher.",
+          "native": "Na minha opinião, é caro demais."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Plus que je dors, plus que je suis fatigué.",
+      "native": "Quanto mais durmo, mais cansado fico.",
+      "accepted": [
+        "Plus je dors plus je suis {fatigué|fatiguée}"
+      ],
+      "traps": [
+        {
+          "match": "Plus je dors plus que je suis fatigué",
+          "note": "Retire os dois que."
+        }
+      ],
+      "why": {
+        "rule": "Plus… plus, moins… moins: sem artigo e sem “que”.",
+        "example": {
+          "target": "Plus c'est court, mieux c'est.",
+          "native": "Quanto mais curto, melhor."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não acho que seja grave.",
+      "tokens": [
+        "Je",
+        "ne",
+        "pense",
+        "pas",
+        "que",
+        "ce",
+        "soit",
+        "grave",
+        "est",
+        "soir",
+        "plus"
+      ],
+      "accepted": [
+        "Je ne pense pas que ce soit grave"
+      ],
+      "traps": [
+        {
+          "match": "Je ne pense pas que c'est grave",
+          "note": "Negativa pede ce soit."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, je ne pense pas que pede o subjuntivo.",
+        "example": {
+          "target": "Je ne pense pas que ce soit juste.",
+          "native": "Não acho que seja justo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você tem razão, mas é tarde.",
+      "tokens": [
+        "Tu",
+        "as",
+        "raison",
+        "mais",
+        "il",
+        "est",
+        "tard",
+        "es",
+        "raisons",
+        "ont"
+      ],
+      "accepted": [
+        "Tu as raison mais il est tard"
+      ],
+      "traps": [
+        {
+          "match": "Tu es raison mais il est tard",
+          "note": "A expressão é avoir raison."
+        }
+      ],
+      "why": {
+        "rule": "Concordar e discordar: je suis d'accord, tu as raison, pas tout à fait.",
+        "example": {
+          "target": "Je suis d'accord avec toi.",
+          "native": "Concordo com você."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Já que chove, ficamos aqui.",
+      "tokens": [
+        "Puisqu'il",
+        "pleut",
+        "nous",
+        "restons",
+        "ici",
+        "pourtant",
+        "pleure"
+      ],
+      "accepted": [
+        "Puisqu'il pleut nous restons ici"
+      ],
+      "traps": [
+        {
+          "match": "Pourtant il pleut nous restons ici",
+          "note": "“Já que” é puisque."
+        }
+      ],
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Je reste, parce que je suis fatigué.",
+          "native": "Fico porque estou cansado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Acho que ele está errado.",
+      "accepted": [
+        "Je {pense|crois} qu'il a tort"
+      ],
+      "traps": [
+        {
+          "match": "Je pense qu'il est tort",
+          "note": "A expressão é avoir tort."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je trouve que ce film est long.",
+          "native": "Acho este filme longo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Mesmo que seja caro, eu vou comprar.",
+      "accepted": [
+        "Même si c'est cher je vais l'acheter",
+        "Même si c'est cher je l'achèterai",
+        "Même si c'est cher je vais acheter"
+      ],
+      "traps": [
+        {
+          "match": "Malgré c'est cher je vais l'acheter",
+          "note": "Antes de frase: même si."
+        }
+      ],
+      "why": {
+        "rule": "Malgré pede um nome; même si pede uma frase no indicativo.",
+        "example": {
+          "target": "Même si c'est difficile, j'essaie.",
+          "native": "Mesmo sendo difícil, eu tento."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É pequeno, porém é confortável.",
+      "accepted": [
+        "C'est petit {cependant|pourtant|mais} c'est confortable",
+        "C'est petit {cependant|pourtant|mais} confortable"
+      ],
+      "traps": [
+        {
+          "match": "C'est petit puisque c'est confortable",
+          "note": "“Porém” é cependant."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pourtant, cependant, par contre, en revanche.",
+        "example": {
+          "target": "Il pleut, pourtant il sort.",
+          "native": "Chove, e no entanto ele sai."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você estuda francês.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Pourquoi vous apprenez le français ?"
+        }
+      ],
+      "answer": "Parce que j'aimerais travailler à Montréal.",
+      "wrong": [
+        {
+          "text": "Pourtant j'aimerais travailler à Montréal.",
+          "note": "Falta a causa: parce que."
+        },
+        {
+          "text": "Pourquoi travailler à Montréal.",
+          "note": "Pourquoi é pergunta."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Très bon projet."
+      },
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Il est parti, car il était tard.",
+          "native": "Ele foi embora, pois era tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo diz que abacaxi na pizza é crime.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "L'ananas sur la pizza, c'est un crime !"
+        }
+      ],
+      "answer": "Je ne suis pas d'accord, au contraire, c'est délicieux.",
+      "wrong": [
+        {
+          "text": "Je n'ai pas d'accord.",
+          "note": "A expressão é être d'accord."
+        },
+        {
+          "text": "Je suis d'accord, au contraire.",
+          "note": "Contraditório: au contraire discorda."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Sortez d'ici."
+      },
+      "why": {
+        "rule": "Concordar e discordar: je suis d'accord, tu as raison, pas tout à fait.",
+        "example": {
+          "target": "Je ne suis pas du tout d'accord.",
+          "native": "Não concordo de jeito nenhum."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je ne crois pas qu'il soit fâché.",
+      "accepted": [
+        "{Eu |}não {acho|creio|acredito|penso} que ele {esteja|está} {bravo|chateado|zangado|irritado|com raiva}"
+      ],
+      "traps": [
+        {
+          "match": "Acho que ele está bravo",
+          "note": "A frase é negativa."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, je ne pense pas que pede o subjuntivo.",
+        "example": {
+          "target": "Je ne crois pas qu'il vienne.",
+          "native": "Não creio que ele venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Puisque tu insistes, je viens.",
+      "accepted": [
+        "{Já que|Como} {você|tu} {insiste|insistes}, {eu |}{vou|irei}"
+      ],
+      "traps": [
+        {
+          "match": "Embora você insista, não vou",
+          "note": "Puisque é “já que”."
+        }
+      ],
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Puisque tu es là, aide-moi.",
+          "native": "Já que você está aqui, me ajude."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Moi, je trouve que la solution la plus simple est la meilleure.",
+      "question": "Qual solução a pessoa prefere?",
+      "answer": "A mais simples",
+      "wrong": [
+        {
+          "text": "A mais barata",
+          "note": "Ouça: simple."
+        },
+        {
+          "text": "A mais rápida",
+          "note": "Não se fala em rapidez."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je pense que c'est vrai.",
+          "native": "Acho que é verdade."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le restaurant est excellent ; par contre, il faut réserver un mois avant.",
+      "question": "Qual é o porém?",
+      "answer": "Reservar com um mês de antecedência",
+      "wrong": [
+        {
+          "text": "O preço",
+          "note": "Não se fala em preço."
+        },
+        {
+          "text": "A comida",
+          "note": "Ela é excelente."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar: pourtant, cependant, par contre, en revanche.",
+        "example": {
+          "target": "C'est petit ; cependant, c'est confortable.",
+          "native": "É pequeno; porém é confortável."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le match est annulé, car le terrain est inondé.",
+      "question": "Por que o jogo foi cancelado?",
+      "answer": "O campo está alagado",
+      "wrong": [
+        {
+          "text": "Faltou juiz",
+          "note": "Ouça: le terrain."
+        },
+        {
+          "text": "Falta de público",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Parce que e car explicam; puisque retoma uma causa já conhecida.",
+        "example": {
+          "target": "Je reste, parce que je suis fatigué.",
+          "native": "Fico porque estou cansado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je crois que vous avez tort.",
+      "native": "Acho que o senhor está errado.",
+      "accepted": [
+        "Je crois que vous avez tort."
+      ],
+      "traps": [
+        {
+          "match": "Je crois que vous avez tard",
+          "note": "Tort é “errado”; tard é “tarde”."
+        }
+      ],
+      "why": {
+        "rule": "Je pense que e je crois que, na afirmativa, pedem o indicativo.",
+        "example": {
+          "target": "Je crois qu'il a raison.",
+          "native": "Creio que ele tem razão."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous sommes tout à fait d'accord.",
+      "native": "Estamos totalmente de acordo.",
+      "accepted": [
+        "Nous sommes tout à fait d'accord."
+      ],
+      "traps": [
+        {
+          "match": "Nous sommes tout à fait d'abord",
+          "note": "Accord é “acordo”."
+        }
+      ],
+      "why": {
+        "rule": "Concordar e discordar: je suis d'accord, tu as raison, pas tout à fait.",
+        "example": {
+          "target": "Pas tout à fait, il y a un problème.",
+          "native": "Não exatamente, há um problema."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Malgré tout, je reste optimiste.",
+      "native": "Apesar de tudo, continuo otimista.",
+      "accepted": [
+        "Malgré tout, je reste optimiste."
+      ],
+      "traps": [
+        {
+          "match": "Malgré toux, je reste optimiste",
+          "note": "“Tudo” é tout."
+        }
+      ],
+      "why": {
+        "rule": "Malgré pede um nome; même si pede uma frase no indicativo.",
+        "example": {
+          "target": "Malgré son âge, il court vite.",
+          "native": "Apesar da idade, ele corre rápido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "À mon avis, il faut en parler.",
+      "native": "Na minha opinião, é preciso falar sobre isso.",
+      "why": {
+        "rule": "Para apresentar a opinião: à mon avis, selon moi, pour moi. Sem “que” depois.",
+        "example": {
+          "target": "Selon moi, il faut essayer.",
+          "native": "Para mim, é preciso tentar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'est loin ; par contre, c'est magnifique.",
+      "native": "É longe; em compensação, é magnífico.",
+      "why": {
+        "rule": "Para contrastar: pourtant, cependant, par contre, en revanche.",
+        "example": {
+          "target": "Le train est lent, par contre il est sûr.",
+          "native": "O trem é lento, em compensação é seguro."
+        }
+      }
+    }
+  ]
+}

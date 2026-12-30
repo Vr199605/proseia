@@ -1,0 +1,839 @@
+{
+  "id": "fr-b2-p2",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-b2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Communiqué",
+      "text": "La piscine réduit ses horaires, faute de maîtres-nageurs. La mairie recrute.",
+      "question": "Por que os horários foram reduzidos?",
+      "answer": "Faltam salva-vidas",
+      "wrong": [
+        {
+          "text": "Falta água",
+          "note": "Ouça o texto: maîtres-nageurs."
+        },
+        {
+          "text": "Há obras",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de temps, je n'ai rien fait.",
+          "native": "Por falta de tempo, não fiz nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fait divers",
+      "text": "Une vache s'est installée sur la voie, si bien que le train de midi est arrivé à seize heures. La vache n'a fait aucun commentaire.",
+      "question": "Qual foi o efeito?",
+      "answer": "Quatro horas de atraso",
+      "wrong": [
+        {
+          "text": "O trem foi cancelado",
+          "note": "Chegou, mas tarde."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Houve atraso."
+        }
+      ],
+      "why": {
+        "rule": "Si bien que e de sorte que indicam consequência, com indicativo.",
+        "example": {
+          "target": "Elle parle bas, si bien qu'on n'entend rien.",
+          "native": "Ela fala baixo, tanto que não se ouve nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Analyse",
+      "text": "La baisse des subventions entraîne une hausse du prix des billets, et donc une baisse du public.",
+      "question": "Qual é o efeito final?",
+      "answer": "Menos público",
+      "wrong": [
+        {
+          "text": "Mais subsídios",
+          "note": "Eles caíram."
+        },
+        {
+          "text": "Ingressos mais baratos",
+          "note": "Ficaram mais caros."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de causa: entraîner, provoquer, causer; de origem: être dû à, découler de.",
+        "example": {
+          "target": "L'accident est dû au verglas.",
+          "native": "O acidente se deve ao gelo na pista."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Témoignage",
+      "text": "Je n'ai pas demandé d'augmentation, de peur que mon chef dise non. Il m'en a proposé une le lendemain.",
+      "question": "O que aconteceu?",
+      "answer": "O chefe ofereceu um aumento",
+      "wrong": [
+        {
+          "text": "O chefe recusou",
+          "note": "Ele nem foi perguntado."
+        },
+        {
+          "text": "A pessoa pediu demissão",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "De peur de + infinitivo; de peur que + subjuntivo.",
+        "example": {
+          "target": "Il se tait de peur de se tromper.",
+          "native": "Ele se cala por medo de errar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Étant donné ___ il est absent, nous reportons.",
+      "native": "Visto que ele está ausente, adiamos.",
+      "options": [
+        "qu'",
+        "de",
+        "si"
+      ],
+      "accepted": [
+        "qu'"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Antes de frase: que."
+        },
+        {
+          "match": "si",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "Étant donné que e vu que introduzem uma causa já constatada, com indicativo.",
+        "example": {
+          "target": "Étant donné que tout est prêt, commençons.",
+          "native": "Visto que tudo está pronto, comecemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "À force de ___, tu vas y arriver. (essayer)",
+      "native": "De tanto tentar, você vai conseguir.",
+      "options": [
+        "essayer",
+        "essaies",
+        "essayé"
+      ],
+      "accepted": [
+        "essayer"
+      ],
+      "traps": [
+        {
+          "match": "essaies",
+          "note": "Depois de de: infinitivo."
+        },
+        {
+          "match": "essayé",
+          "note": "Isso é particípio."
+        }
+      ],
+      "why": {
+        "rule": "À force de + infinitivo ou nome: de tanto.",
+        "example": {
+          "target": "Tu vas tomber malade à force de courir.",
+          "native": "Você vai adoecer de tanto correr."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il explique afin que nous ___ le problème. (voir)",
+      "native": "Ele explica para que vejamos o problema.",
+      "options": [
+        "voyions",
+        "voyons",
+        "verrons"
+      ],
+      "accepted": [
+        "voyions"
+      ],
+      "traps": [
+        {
+          "match": "voyons",
+          "note": "No subjuntivo: voyions."
+        },
+        {
+          "match": "verrons",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Afin que e de façon que indicam finalidade, com subjuntivo.",
+        "example": {
+          "target": "Parle de façon qu'on te comprenne.",
+          "native": "Fale de modo que entendam você."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il court de peur ___ rater son bus.",
+      "native": "Ele corre com medo de perder o ônibus.",
+      "options": [
+        "de",
+        "que",
+        "à"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Antes de infinitivo: de."
+        },
+        {
+          "match": "à",
+          "note": "A expressão é de peur de."
+        }
+      ],
+      "why": {
+        "rule": "De peur de + infinitivo; de peur que + subjuntivo.",
+        "example": {
+          "target": "Ferme, de peur que le chat sorte.",
+          "native": "Feche, para o gato não sair."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual indica consequência?",
+      "answer": "si bien que",
+      "wrong": [
+        {
+          "text": "bien que",
+          "note": "Indica concessão."
+        },
+        {
+          "text": "afin que",
+          "note": "Indica finalidade."
+        }
+      ],
+      "why": {
+        "rule": "Si bien que e de sorte que indicam consequência, com indicativo.",
+        "example": {
+          "target": "Le train est parti, de sorte que nous attendons.",
+          "native": "O trem partiu, de modo que esperamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Antes de um adjetivo usa-se:",
+      "answer": "si",
+      "wrong": [
+        {
+          "text": "tant",
+          "note": "Vai com verbo ou de + nome."
+        },
+        {
+          "text": "tant de",
+          "note": "Vai com nome."
+        }
+      ],
+      "why": {
+        "rule": "Tellement ou si… que: tão… que; tant de… que: tanto… que.",
+        "example": {
+          "target": "Il est si fatigué qu'il dort debout.",
+          "native": "Está tão cansado que dorme em pé."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “afin que” vem:",
+      "answer": "o subjuntivo",
+      "wrong": [
+        {
+          "text": "o indicativo",
+          "note": "Não nesta expressão."
+        },
+        {
+          "text": "o infinitivo",
+          "note": "Seria afin de."
+        }
+      ],
+      "why": {
+        "rule": "Afin que e de façon que indicam finalidade, com subjuntivo.",
+        "example": {
+          "target": "Ils votent afin que la loi change.",
+          "native": "Eles votam para que a lei mude."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Faute du temps, je renonce.",
+      "native": "Por falta de tempo, desisto.",
+      "accepted": [
+        "Faute de temps je renonce"
+      ],
+      "traps": [
+        {
+          "match": "Faute à temps je renonce",
+          "note": "Faute de, sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Il a échoué, faute de préparation.",
+          "native": "Ele fracassou por falta de preparo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La neige a entraîné à des retards.",
+      "native": "A neve causou atrasos.",
+      "accepted": [
+        "La neige a entraîné des retards"
+      ],
+      "traps": [
+        {
+          "match": "La neige a entraîné de retards",
+          "note": "Entraîner tem objeto direto: des retards."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de causa: entraîner, provoquer, causer; de origem: être dû à, découler de.",
+        "example": {
+          "target": "Ce succès découle d'un long travail.",
+          "native": "Esse sucesso decorre de um longo trabalho."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il se tait de peur qu'on le critiquera.",
+      "native": "Ele se cala por medo de ser criticado.",
+      "accepted": [
+        "Il se tait de peur qu'on le critique"
+      ],
+      "traps": [
+        {
+          "match": "Il se tait de peur qu'on le critiquait",
+          "note": "Depois de de peur que: subjuntivo presente."
+        }
+      ],
+      "why": {
+        "rule": "De peur de + infinitivo; de peur que + subjuntivo.",
+        "example": {
+          "target": "Elle part tôt de peur d'arriver en retard.",
+          "native": "Ela sai cedo com medo de se atrasar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por falta de provas, ele foi libertado.",
+      "tokens": [
+        "Faute",
+        "de",
+        "preuves",
+        "il",
+        "a",
+        "été",
+        "libéré",
+        "force",
+        "des",
+        "est"
+      ],
+      "accepted": [
+        "Faute de preuves il a été libéré"
+      ],
+      "traps": [
+        {
+          "match": "Faute des preuves il a été libéré",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute d'argent, ils restent.",
+          "native": "Sem dinheiro, eles ficam."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É tão caro que ninguém compra.",
+      "tokens": [
+        "C'est",
+        "si",
+        "cher",
+        "que",
+        "personne",
+        "n'achète",
+        "tant",
+        "pas",
+        "de"
+      ],
+      "accepted": [
+        "C'est si cher que personne n'achète"
+      ],
+      "traps": [
+        {
+          "match": "C'est tant cher que personne n'achète",
+          "note": "Si cher."
+        }
+      ],
+      "why": {
+        "rule": "Tellement ou si… que: tão… que; tant de… que: tanto… que.",
+        "example": {
+          "target": "J'ai tant de travail que je reste.",
+          "native": "Tenho tanto trabalho que fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Saio cedo com medo de me atrasar.",
+      "tokens": [
+        "Je",
+        "pars",
+        "tôt",
+        "de",
+        "peur",
+        "d'être",
+        "en",
+        "retard",
+        "que",
+        "sois",
+        "par"
+      ],
+      "accepted": [
+        "Je pars tôt de peur d'être en retard"
+      ],
+      "traps": [
+        {
+          "match": "Je pars tôt de peur que être en retard",
+          "note": "De peur de."
+        }
+      ],
+      "why": {
+        "rule": "De peur de + infinitivo; de peur que + subjuntivo.",
+        "example": {
+          "target": "Il se tait de peur de se tromper.",
+          "native": "Ele se cala por medo de errar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "De tanto correr, fiquei cansado.",
+      "accepted": [
+        "À force de courir je suis {fatigué|fatiguée}"
+      ],
+      "traps": [
+        {
+          "match": "À force de cours je suis fatigué",
+          "note": "Infinitivo: courir."
+        }
+      ],
+      "why": {
+        "rule": "À force de + infinitivo ou nome: de tanto.",
+        "example": {
+          "target": "À force de répéter, il a appris.",
+          "native": "De tanto repetir, ele aprendeu."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele fala baixo, de modo que ninguém ouve.",
+      "accepted": [
+        "Il parle {bas|doucement} si bien que personne n'entend",
+        "Il parle {bas|doucement} de sorte que personne n'entend"
+      ],
+      "traps": [
+        {
+          "match": "Il parle bas afin que personne n'entende",
+          "note": "Isso seria intenção."
+        }
+      ],
+      "why": {
+        "rule": "Si bien que e de sorte que indicam consequência, com indicativo.",
+        "example": {
+          "target": "Il a neigé, si bien que tout est fermé.",
+          "native": "Nevou, de modo que está tudo fechado."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O acidente se deve à neve.",
+      "accepted": [
+        "L'accident est dû à la neige"
+      ],
+      "traps": [
+        {
+          "match": "L'accident est dû de la neige",
+          "note": "Dû à."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de causa: entraîner, provoquer, causer; de origem: être dû à, découler de.",
+        "example": {
+          "target": "La crise entraîne des fermetures.",
+          "native": "A crise acarreta fechamentos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que a reunião foi adiada.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "La réunion est reportée ?"
+        }
+      ],
+      "answer": "Oui, étant donné que le directeur est bloqué à la gare.",
+      "wrong": [
+        {
+          "text": "Oui, afin que le directeur est bloqué.",
+          "note": "Afin indica finalidade."
+        },
+        {
+          "text": "Oui, faute le directeur.",
+          "note": "Falta de."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Encore la grève."
+      },
+      "why": {
+        "rule": "Étant donné que e vu que introduzem uma causa já constatada, com indicativo.",
+        "example": {
+          "target": "Vu que personne ne répond, je pars.",
+          "native": "Já que ninguém responde, vou embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se o projeto deu certo.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Et ton projet de café-librairie ?"
+        }
+      ],
+      "answer": "Il n'a pas abouti, faute de financement.",
+      "wrong": [
+        {
+          "text": "Il n'a pas abouti, grâce au manque d'argent.",
+          "note": "Grâce indica algo bom."
+        },
+        {
+          "text": "Il a abouti faute de tout.",
+          "note": "Sem meios não teria dado certo."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Ce n'est que partie remise."
+      },
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de temps, je n'ai rien fait.",
+          "native": "Por falta de tempo, não fiz nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Faute de mieux, nous mangerons des pâtes.",
+      "accepted": [
+        "{Na falta de|Por falta de} {coisa |opção |algo |uma opção }melhor, {nós |a gente |}{comeremos|vamos comer|vai comer|comemos} {massa|macarrão}"
+      ],
+      "traps": [
+        {
+          "match": "Comeremos algo melhor",
+          "note": "Faute de mieux é “na falta de coisa melhor”."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Il a échoué, faute de préparation.",
+          "native": "Ele fracassou por falta de preparo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "J'ai tant de choses à faire que je ne sais pas par où commencer.",
+      "accepted": [
+        "{Eu |}tenho tantas coisas {para|a|que} fazer que {eu |}não sei por onde começar"
+      ],
+      "traps": [
+        {
+          "match": "Não tenho nada para fazer",
+          "note": "Tant de é “tanto”."
+        }
+      ],
+      "why": {
+        "rule": "Tellement ou si… que: tão… que; tant de… que: tanto… que.",
+        "example": {
+          "target": "Elle crie tellement qu'on l'entend dehors.",
+          "native": "Ela grita tanto que se ouve lá fora."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Vu que mon frère cuisine ce soir, j'ai déjà dîné.",
+      "question": "Por que a pessoa já jantou?",
+      "answer": "Porque o irmão vai cozinhar",
+      "wrong": [
+        {
+          "text": "Porque perdeu a fome no trabalho",
+          "note": "O motivo é a cozinha do irmão."
+        },
+        {
+          "text": "Porque saiu",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Étant donné que e vu que introduzem uma causa já constatada, com indicativo.",
+        "example": {
+          "target": "Vu qu'il pleut, on annule.",
+          "native": "Como está chovendo, cancelamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Faute de chaises, les invités ont mangé debout.",
+      "question": "Como os convidados comeram?",
+      "answer": "Em pé",
+      "wrong": [
+        {
+          "text": "No chão",
+          "note": "Ouça: debout."
+        },
+        {
+          "text": "Não comeram",
+          "note": "Comeram, sim."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute d'argent, ils restent.",
+          "native": "Sem dinheiro, eles ficam."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'ai noté l'adresse sur ma main afin de ne pas l'oublier, puis je me suis lavé les mains.",
+      "question": "Onde foi anotado o endereço?",
+      "answer": "Na mão",
+      "wrong": [
+        {
+          "text": "Num caderno",
+          "note": "Ouça: sur ma main."
+        },
+        {
+          "text": "No celular",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Afin que e de façon que indicam finalidade, com subjuntivo.",
+        "example": {
+          "target": "Je répète afin que tout soit clair.",
+          "native": "Repito para que tudo fique claro."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Faute de preuves, l'enquête est arrêtée.",
+      "native": "Por falta de provas, a investigação parou.",
+      "accepted": [
+        "Faute de preuves, l'enquête est arrêtée."
+      ],
+      "traps": [
+        {
+          "match": "Faute de pneus, l'enquête est arrêtée",
+          "note": "Preuves são “provas”."
+        }
+      ],
+      "why": {
+        "rule": "Faute de + nome ou infinitivo: por falta de.",
+        "example": {
+          "target": "Faute de temps, je n'ai rien fait.",
+          "native": "Por falta de tempo, não fiz nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il a oublié ses clés, si bien qu'il dort dehors.",
+      "native": "Ele esqueceu as chaves, tanto que dorme fora.",
+      "accepted": [
+        "Il a oublié ses clés, si bien qu'il dort dehors."
+      ],
+      "traps": [
+        {
+          "match": "Il a oublié ses clés, si bien qu'il sort dehors",
+          "note": "Dort é “dorme”."
+        }
+      ],
+      "why": {
+        "rule": "Si bien que e de sorte que indicam consequência, com indicativo.",
+        "example": {
+          "target": "Elle parle bas, si bien qu'on n'entend rien.",
+          "native": "Ela fala baixo, tanto que não se ouve nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La hausse des loyers inquiète les étudiants.",
+      "native": "A alta dos aluguéis preocupa os estudantes.",
+      "accepted": [
+        "La hausse des loyers inquiète les étudiants."
+      ],
+      "traps": [
+        {
+          "match": "La hausse des loisirs inquiète les étudiants",
+          "note": "Loyers são aluguéis."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de causa: entraîner, provoquer, causer; de origem: être dû à, découler de.",
+        "example": {
+          "target": "L'accident est dû au verglas.",
+          "native": "O acidente se deve ao gelo na pista."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Étant donné la situation, il vaut mieux attendre.",
+      "native": "Dada a situação, é melhor esperar.",
+      "why": {
+        "rule": "Étant donné que e vu que introduzem uma causa já constatada, com indicativo.",
+        "example": {
+          "target": "Étant donné que tout est prêt, commençons.",
+          "native": "Visto que tudo está pronto, comecemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il n'ose rien dire de peur de vexer quelqu'un.",
+      "native": "Ele não ousa dizer nada por medo de ofender alguém.",
+      "why": {
+        "rule": "De peur de + infinitivo; de peur que + subjuntivo.",
+        "example": {
+          "target": "Ferme, de peur que le chat sorte.",
+          "native": "Feche, para o gato não sair."
+        }
+      }
+    }
+  ]
+}

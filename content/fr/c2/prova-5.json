@@ -1,0 +1,834 @@
+{
+  "id": "fr-c2-p5",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-c2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Devinette",
+      "text": "Qu'est-ce qui est vert, qui va vers un verre, et qu'aucun dîneur ne souhaite y trouver ?",
+      "question": "Qual é a resposta?",
+      "answer": "Um verme",
+      "wrong": [
+        {
+          "text": "Um copo",
+          "note": "O copo é o destino."
+        },
+        {
+          "text": "Um verso",
+          "note": "Não é verde."
+        }
+      ],
+      "why": {
+        "rule": "Homófonos soam igual e mudam de sentido: vert, verre, vers.",
+        "example": {
+          "target": "Il boit un verre vert.",
+          "native": "Ele bebe um copo verde."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fait divers",
+      "text": "Le voleur emporta la caisse et ses illusions : elle ne contenait qu'un bouton.",
+      "question": "O que o ladrão descobriu?",
+      "answer": "Que a caixa não tinha dinheiro",
+      "wrong": [
+        {
+          "text": "Que foi filmado",
+          "note": "Não se diz isso."
+        },
+        {
+          "text": "Que o botão era de ouro",
+          "note": "Perdeu as ilusões."
+        }
+      ],
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Elle perdit ses gants et patience.",
+          "native": "Ela perdeu as luvas e a paciência."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Désolé, je ne viendrai pas : je suis dans les choux, au propre comme au figuré, ma voiture est dans le champ du voisin.",
+      "question": "Onde está o carro?",
+      "answer": "Numa plantação",
+      "wrong": [
+        {
+          "text": "Na oficina",
+          "note": "Está no campo."
+        },
+        {
+          "text": "No mercado",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Elle a posé un lapin.",
+          "native": "Ela deu um bolo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Les personnes qui divulgâchent la fin seront priées de la raconter à l'envers.",
+      "question": "Quem é o alvo do aviso?",
+      "answer": "Quem dá spoiler",
+      "wrong": [
+        {
+          "text": "Quem chega atrasado",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "Quem fala ao telefone",
+          "note": "Divulgâcher é spoiler."
+        }
+      ],
+      "why": {
+        "rule": "Palavras-valise juntam duas: courriel, pourriel, divulgâcher.",
+        "example": {
+          "target": "C'est un clavardage sans fin.",
+          "native": "É um bate-papo sem fim."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le roi apposa son ___ sur la lettre.",
+      "native": "O rei apôs seu selo na carta.",
+      "options": [
+        "sceau",
+        "seau",
+        "sot"
+      ],
+      "accepted": [
+        "sceau"
+      ],
+      "traps": [
+        {
+          "match": "seau",
+          "note": "É o balde."
+        },
+        {
+          "match": "sot",
+          "note": "É o bobo."
+        }
+      ],
+      "why": {
+        "rule": "Homófonos soam igual e mudam de sentido: vert, verre, vers.",
+        "example": {
+          "target": "Le maire est près de sa mère.",
+          "native": "O prefeito está perto da mãe."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il est tombé dans les ___ : appelez un médecin.",
+      "native": "Ele desmaiou: chamem um médico.",
+      "options": [
+        "pommes",
+        "poires",
+        "prunes"
+      ],
+      "accepted": [
+        "pommes"
+      ],
+      "traps": [
+        {
+          "match": "poires",
+          "note": "A expressão usa pommes."
+        },
+        {
+          "match": "prunes",
+          "note": "Pour des prunes significa “à toa”."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Ça coûte les yeux de la tête.",
+          "native": "Custa os olhos da cara."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il posa sa valise et une ___.",
+      "native": "Ele pousou a mala e fez uma pergunta.",
+      "options": [
+        "question",
+        "quête",
+        "réponse"
+      ],
+      "accepted": [
+        "question"
+      ],
+      "traps": [
+        {
+          "match": "quête",
+          "note": "É uma busca."
+        },
+        {
+          "match": "réponse",
+          "note": "Réponse não combina com poser aqui."
+        }
+      ],
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Il prit son chapeau et la fuite.",
+          "native": "Ele pegou o chapéu e fugiu."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La police fit ___ dans la salle.",
+      "native": "A polícia irrompeu na sala.",
+      "options": [
+        "irruption",
+        "éruption",
+        "interruption"
+      ],
+      "accepted": [
+        "irruption"
+      ],
+      "traps": [
+        {
+          "match": "éruption",
+          "note": "É de vulcão."
+        },
+        {
+          "match": "interruption",
+          "note": "É interrupção."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos se parecem, mas não se confundem: éminent, imminent.",
+        "example": {
+          "target": "Il a évoqué ce souvenir, pas invoqué.",
+          "native": "Ele evocou essa lembrança, não a invocou."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em “le voile de la mariée”, voile é:",
+      "answer": "o véu",
+      "wrong": [
+        {
+          "text": "a vela",
+          "note": "Seria la voile."
+        },
+        {
+          "text": "o vestido",
+          "note": "Seria la robe."
+        }
+      ],
+      "why": {
+        "rule": "Uma palavra pode ter vários sentidos: o contexto decide.",
+        "example": {
+          "target": "La grève a lieu sur la grève.",
+          "native": "A greve acontece na praia de cascalho."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Raconter des salades” é:",
+      "answer": "contar mentiras",
+      "wrong": [
+        {
+          "text": "dar receitas",
+          "note": "É sentido figurado."
+        },
+        {
+          "text": "falar de hortas",
+          "note": "Não se refere a hortas."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Il a un chat dans la gorge.",
+          "native": "Ele está rouco."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ce n'est pas une lumière” quer dizer:",
+      "answer": "não é muito inteligente",
+      "wrong": [
+        {
+          "text": "não é uma lâmpada apenas",
+          "note": "É figurado."
+        },
+        {
+          "text": "é muito modesto",
+          "note": "É uma crítica."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo cômico diz pouco para sugerir muito.",
+        "example": {
+          "target": "Il a un léger goût pour la sieste.",
+          "native": "Ele tem um leve gosto pela soneca."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle mange un glace à la vanille.",
+      "native": "Ela toma um sorvete de baunilha.",
+      "accepted": [
+        "Elle mange une glace à la vanille"
+      ],
+      "traps": [
+        {
+          "match": "Elle mange une glace de la vanille",
+          "note": "Glace é feminino; sabor com à la."
+        }
+      ],
+      "why": {
+        "rule": "Uma palavra pode ter vários sentidos: o contexto decide.",
+        "example": {
+          "target": "Cet avocat mange un avocat.",
+          "native": "Este advogado come um abacate."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il a posé à moi un lapin.",
+      "native": "Ele me deu um bolo.",
+      "accepted": [
+        "Il m'a posé un lapin"
+      ],
+      "traps": [
+        {
+          "match": "Il m'a posée une lapin",
+          "note": "Pronome antes do auxiliar; lapin é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Elle a posé un lapin.",
+          "native": "Ela deu um bolo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle perdit ses gants et la patiente.",
+      "native": "Ela perdeu as luvas e a paciência.",
+      "accepted": [
+        "Elle perdit ses gants et patience"
+      ],
+      "traps": [
+        {
+          "match": "Elle perdit ses gants et patient",
+          "note": "Patience é o substantivo."
+        }
+      ],
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Il posa sa valise et une question.",
+          "native": "Ele pousou a mala e fez uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "O bobo pegou o balde.",
+      "tokens": [
+        "Le",
+        "sot",
+        "a",
+        "pris",
+        "le",
+        "seau",
+        "sceau",
+        "saut",
+        "la"
+      ],
+      "accepted": [
+        "Le sot a pris le seau"
+      ],
+      "traps": [
+        {
+          "match": "Le sot a pris le sceau",
+          "note": "Sceau é o selo."
+        }
+      ],
+      "why": {
+        "rule": "Homófonos soam igual e mudam de sentido: vert, verre, vers.",
+        "example": {
+          "target": "Il boit un verre vert.",
+          "native": "Ele bebe um copo verde."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Lindo dia, só chove a cântaros.",
+      "tokens": [
+        "Belle",
+        "journée",
+        "il",
+        "ne",
+        "pleut",
+        "qu'à",
+        "torrents",
+        "beau",
+        "pas",
+        "torrent"
+      ],
+      "accepted": [
+        "Belle journée il ne pleut qu'à torrents"
+      ],
+      "traps": [
+        {
+          "match": "Beau journée il ne pleut qu'à torrents",
+          "note": "Journée é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Uma frase séria seguida de um desmentido cria ironia.",
+        "example": {
+          "target": "Bravo, vous avez tout cassé.",
+          "native": "Parabéns, quebrou tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O cômodo é escuro.",
+      "tokens": [
+        "La",
+        "pièce",
+        "est",
+        "sombre",
+        "le",
+        "salle",
+        "sont"
+      ],
+      "accepted": [
+        "La pièce est sombre"
+      ],
+      "traps": [
+        {
+          "match": "La pièce est sombrer",
+          "note": "Sombrer é o verbo “afundar”."
+        }
+      ],
+      "why": {
+        "rule": "Uma palavra pode ter vários sentidos: o contexto decide.",
+        "example": {
+          "target": "Elle vole un sac ; l'oiseau vole.",
+          "native": "Ela rouba uma bolsa; o pássaro voa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela me deu um bolo.",
+      "accepted": [
+        "Elle m'a posé un lapin"
+      ],
+      "traps": [
+        {
+          "match": "Elle a posé moi un lapin",
+          "note": "Pronome antes do auxiliar."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Ça coûte les yeux de la tête.",
+          "native": "Custa os olhos da cara."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Uma partida iminente.",
+      "accepted": [
+        "Un départ imminent"
+      ],
+      "traps": [
+        {
+          "match": "Un départ éminent",
+          "note": "Éminent é eminente."
+        }
+      ],
+      "why": {
+        "rule": "Parônimos se parecem, mas não se confundem: éminent, imminent.",
+        "example": {
+          "target": "Un savant éminent.",
+          "native": "Um sábio eminente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não é nenhum gênio.",
+      "accepted": [
+        "{Ce n'est pas une lumière|Il n'est pas très futé}"
+      ],
+      "traps": [
+        {
+          "match": "Ce n'est pas un lumière",
+          "note": "Lumière é feminino."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo cômico diz pouco para sugerir muito.",
+        "example": {
+          "target": "La soupe n'était pas mauvaise, elle était pire.",
+          "native": "A sopa não era ruim, era pior."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Depois do jantar.",
+      "lines": [
+        {
+          "who": "Cuisinier",
+          "text": "Comment était ma soupe ?"
+        }
+      ],
+      "answer": "Inoubliable, j'y pense encore à regret.",
+      "wrong": [
+        {
+          "text": "Inoubliable à la soupe pense.",
+          "note": "Não se forma frase."
+        },
+        {
+          "text": "Elle était soupe de très.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Cuisinier",
+        "text": "Je vous en ressers, alors."
+      },
+      "why": {
+        "rule": "O eufemismo cômico diz pouco para sugerir muito.",
+        "example": {
+          "target": "Ce n'est pas une lumière.",
+          "native": "Não é nenhum gênio."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Telefonema confuso.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "J'ai vu le maire hier soir."
+        }
+      ],
+      "answer": "Le maire de la ville, ou ta mère ?",
+      "wrong": [
+        {
+          "text": "Le maire ville, ou mère ta de ?",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "La mer de la ville est maire.",
+          "note": "Não faz sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Les deux, ils dînaient ensemble."
+      },
+      "why": {
+        "rule": "Homófonos soam igual e mudam de sentido: vert, verre, vers.",
+        "example": {
+          "target": "Le maire est près de sa mère.",
+          "native": "O prefeito está perto da mãe."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La traversée n'a pas été de tout repos : le bateau a fait le reste du trajet sans nous.",
+      "accepted": [
+        "A travessia não foi {nada tranquila|das mais tranquilas|um descanso}: o barco fez o resto do {trajeto|percurso|caminho} sem nós"
+      ],
+      "traps": [
+        {
+          "match": "A travessia foi muito calma",
+          "note": "Pas de tout repos: nada tranquila."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo cômico diz pouco para sugerir muito.",
+        "example": {
+          "target": "Il a un léger goût pour la sieste.",
+          "native": "Ele tem um leve gosto pela soneca."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il retint sa place et ses larmes.",
+      "accepted": [
+        "Ele {reservou|garantiu} o {lugar|assento} e {segurou|conteve|reteve} as lágrimas"
+      ],
+      "traps": [
+        {
+          "match": "Ele perdeu o lugar e chorou",
+          "note": "Retenir: reservar e conter."
+        }
+      ],
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Il prit son chapeau et la fuite.",
+          "native": "Ele pegou o chapéu e fugiu."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon frère a une faim de loup, un appétit d'oiseau pour les légumes et une mémoire d'éléphant pour le gâteau promis.",
+      "question": "O que o irmão não esquece?",
+      "answer": "O bolo prometido",
+      "wrong": [
+        {
+          "text": "Os legumes",
+          "note": "Deles come pouco."
+        },
+        {
+          "text": "O lobo",
+          "note": "É a expressão."
+        }
+      ],
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Il a un chat dans la gorge.",
+          "native": "Ele está rouco."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La mère du maire aime la mer ; le maire, lui, aime surtout que sa mère y reste longtemps.",
+      "question": "O que o prefeito prefere?",
+      "answer": "Que a mãe fique bastante na praia",
+      "wrong": [
+        {
+          "text": "Que a mãe volte logo",
+          "note": "É o contrário."
+        },
+        {
+          "text": "Morar no mar",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Homófonos soam igual e mudam de sentido: vert, verre, vers.",
+        "example": {
+          "target": "Le sot a pris le seau.",
+          "native": "O bobo pegou o balde."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nous avons un ascenseur très fiable : il tombe en panne tous les lundis, sans exception.",
+      "question": "Em que o elevador é confiável?",
+      "answer": "Na regularidade das panes",
+      "wrong": [
+        {
+          "text": "Funciona sempre",
+          "note": "Quebra às segundas."
+        },
+        {
+          "text": "É novo",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Uma frase séria seguida de um desmentido cria ironia.",
+        "example": {
+          "target": "Il est très ponctuel : toujours en retard.",
+          "native": "Ele é muito pontual: sempre atrasado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il mit son pyjama et fin à la discussion.",
+      "native": "Ele vestiu o pijama e encerrou a discussão.",
+      "accepted": [
+        "Il mit son pyjama et fin à la discussion."
+      ],
+      "traps": [
+        {
+          "match": "Il mit son pyjama et fin à la discrétion",
+          "note": "Discussion é “discussão”."
+        }
+      ],
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Elle perdit ses gants et patience.",
+          "native": "Ela perdeu as luvas e a paciência."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Quelle chance, mon train n'a que deux heures de retard.",
+      "native": "Que sorte, meu trem só está duas horas atrasado.",
+      "accepted": [
+        "Quelle chance, mon train n'a que deux heures de retard."
+      ],
+      "traps": [
+        {
+          "match": "Quelle chance, mon train n'a que douze heures de retard",
+          "note": "Deux é “duas”."
+        }
+      ],
+      "why": {
+        "rule": "Uma frase séria seguida de um desmentido cria ironia.",
+        "example": {
+          "target": "Belle journée, il ne pleut qu'à torrents.",
+          "native": "Lindo dia, só chove a cântaros."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La pièce était si longue que j'ai compté les pièces de mon porte-monnaie.",
+      "native": "A peça era tão longa que contei as moedas da carteira.",
+      "accepted": [
+        "La pièce était si longue que j'ai compté les pièces de mon porte-monnaie."
+      ],
+      "traps": [
+        {
+          "match": "La pièce était si longue que j'ai compté les pierres de mon porte-monnaie",
+          "note": "Pièces: moedas."
+        }
+      ],
+      "why": {
+        "rule": "Uma palavra pode ter vários sentidos: o contexto decide.",
+        "example": {
+          "target": "La grève a lieu sur la grève.",
+          "native": "A greve acontece na praia de cascalho."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Elle garda la tête froide et son manteau.",
+      "native": "Ela manteve a cabeça fria e o casaco.",
+      "why": {
+        "rule": "O zeugma liga um só verbo a complementos de natureza diferente.",
+        "example": {
+          "target": "Il posa sa valise et une question.",
+          "native": "Ele pousou a mala e fez uma pergunta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il ne faut pas mettre la charrue avant les bœufs.",
+      "native": "Não se deve pôr o carro na frente dos bois.",
+      "why": {
+        "rule": "Em expressões fixas, o humor nasce ao levar o sentido ao pé da letra.",
+        "example": {
+          "target": "Elle a posé un lapin.",
+          "native": "Ela deu um bolo."
+        }
+      }
+    }
+  ]
+}

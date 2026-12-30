@@ -7,7 +7,8 @@ import { advance, isDone, isRetrying, resultOf, startSession, type Outcome, type
 import { gradeExercise, type Answer, type Grade } from '../engine/grade'
 import { QUALITY } from '../engine/review'
 import { diffWords } from '../engine/text'
-import { countWords } from '../engine/grade'
+import { countWords, hasContent } from '../engine/grade'
+import type { Pending } from '../storage/db'
 import { ExerciseView, instructionKey, needsAudio, needsMic } from '../exercises'
 import { go } from '../router'
 import { canRecognize, canSpeak, hush } from '../speech'
@@ -23,7 +24,8 @@ export function LessonScreen({ unit, lesson }: { unit: Unit; lesson: Lesson }) {
     const usable = lesson.exercises.filter((e) => !(needsAudio(e) && !(settings.audio && canSpeak())) && !(needsMic(e) && !(settings.mic && canRecognize())))
     return { lessonId: lesson.id, seed: `${lesson.id}:${progress[lesson.id]?.times ?? 0}`, session: startSession(usable) }
   })
-  const [result, setResult] = useState<Result | null>(null)
+  // O resultado fica na entrada do histórico: sobrevive a recarregar e some ao sair da tela.
+  const [result, setResult] = useState<Result | null>(() => (history.state?.lesson === lesson.id ? history.state.result : null))
 
   if (result) return <ResultScreen unit={unit} lesson={lesson} result={result} />
 
@@ -32,16 +34,17 @@ export function LessonScreen({ unit, lesson }: { unit: Unit; lesson: Lesson }) {
   if (!ex) return <FullMessage title="Lição sem exercícios" />
 
   const step = (outcome: Outcome) => {
-    const next = { ...run, session: advance(session, outcome) }
+    const next = { ...run, pending: undefined, session: advance(session, outcome) }
     setRun(next)
     window.scrollTo(0, 0)
     if (isDone(next.session)) {
       const r = resultOf(next.session)
       finishLesson(lesson.id, r)
+      history.replaceState({ lesson: lesson.id, result: r }, '')
       setResult(r)
     } else setActive(next)
   }
-  return <Step key={session.position} ex={ex} lang={unit.lang} seed={`${run.seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} onStep={step} />
+  return <Step key={session.position} ex={ex} lang={unit.lang} seed={`${run.seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} onStep={step} saved={run.pending} onPending={(pending) => { const now = { ...run, pending }; setRun(now); setActive(now) }} />
 }
 
 /** O barbante estica conforme a lição avança, e o Tito rola por ele. */
@@ -59,10 +62,10 @@ function StringProgress({ position, total }: { position: number; total: number }
   )
 }
 
-export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 'trilha' }: { ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
+export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 'trilha', saved, onPending }: { saved?: Pending; onPending?(p: Pending): void; ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
   const { t, native } = useStore()
-  const [answer, setAnswer] = useState<Answer | null>(null)
-  const [grade, setGrade] = useState<Grade | null>(null)
+  const [answer, setAnswer] = useState<Answer | null>(saved?.answer ?? null)
+  const [grade, setGrade] = useState<Grade | null>(() => (saved?.checked ? gradeExercise(ex, saved.answer, lang, native) : null))
   const [audioFail, setAudioFail] = useState(false)
   const heading = useRef<HTMLHeadingElement>(null)
   const nextBtn = useRef<HTMLButtonElement>(null)
@@ -75,7 +78,8 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
   useEffect(() => { if (grade) nextBtn.current?.focus({ preventScroll: true }) }, [grade])
 
   const short = ex.type === 'write' && (answer?.kind !== 'write' || countWords(answer.text) < ex.minWords)
-  const submit = (a: Answer | null) => { if (a && !grade && !short) { hush(); setAnswer(a); setGrade(gradeExercise(ex, a, lang, native)) } }
+  const change = (a: Answer | null) => { setAnswer(a); if (ex.type === 'match' && a) onPending?.({ answer: a, checked: false }) }
+  const submit = (a: Answer | null) => { if (hasContent(a) && !grade && !short) { hush(); setAnswer(a); setGrade(gradeExercise(ex, a, lang, native)); onPending?.({ answer: a, checked: true }) } }
   const skippable = needsAudio(ex) || needsMic(ex)
   const langName = t(`lang_${lang}`)
 
@@ -92,13 +96,13 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
           <h1 ref={heading} tabIndex={-1} className="font-print text-xl text-ink outline-none">{t(instructionKey(ex), { lang: ex.type === 'translate' && ex.to === 'native' ? t(`lang_${native}`) : langName })}</h1>
         </div>
         {audioFail && !grade && <Notice tone="bad">{t('audioError')}</Notice>}
-        <ExerciseView ex={ex} lang={lang} seed={seed} locked={grade !== null} value={answer} onChange={setAnswer} onSubmit={submit} onAudioFail={() => setAudioFail(true)} />
+        <ExerciseView ex={ex} lang={lang} seed={seed} locked={grade !== null} value={answer} onChange={change} onSubmit={submit} onAudioFail={() => setAudioFail(true)} />
       </main>
       <footer className={`sticky bottom-0 ${grade ? 'max-h-[72dvh] overflow-y-auto' : ''}`}>
         {grade
-          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[lang][position % 3]!}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></Feedback>
+          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[lang][position % 3]!}><div className={`sticky bottom-0 -mx-5 -mb-4 px-5 pt-2 pb-4 ${grade.correct ? 'bg-good-bg' : 'bg-bad-bg'}`}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></div></Feedback>
           : ex.type !== 'match' && <div className="grid gap-1 border-t border-line bg-ground px-5 py-3">
-              <Button key="check" type="submit" className="w-full" disabled={!answer || short}>{t(ex.type === 'write' ? 'checkText' : 'check')}</Button>
+              <Button key="check" type="submit" className="w-full" disabled={!hasContent(answer) || short}>{t(ex.type === 'write' ? 'checkText' : 'check')}</Button>
               {skippable && <Button look="plain" onClick={() => onStep('skipped', 0)}>{t(needsMic(ex) ? 'cantSpeak' : 'cantHear')}</Button>}
             </div>}
       </footer>

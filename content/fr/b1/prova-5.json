@@ -1,0 +1,838 @@
+{
+  "id": "fr-b1-p5",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-b1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Le directeur dit que la cantine rouvrira lundi. Il dit aussi que le menu ne change pas, ce qui inquiète tout le monde.",
+      "question": "O que preocupa as pessoas?",
+      "answer": "O cardápio continuar igual",
+      "wrong": [
+        {
+          "text": "A cantina fechar",
+          "note": "Ela vai reabrir."
+        },
+        {
+          "text": "O preço",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Com o verbo no presente, o tempo não muda: il dit que.",
+        "example": {
+          "target": "Ils disent que c'est fermé.",
+          "native": "Eles dizem que está fechado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fait divers",
+      "text": "Un homme a expliqué aux pompiers qu'il avait voulu récupérer son drone dans l'arbre. Sa femme a précisé que ce n'était pas la première fois.",
+      "question": "Por que o homem subiu na árvore?",
+      "answer": "Para pegar o drone",
+      "wrong": [
+        {
+          "text": "Para pegar um gato",
+          "note": "Ouça: drone."
+        },
+        {
+          "text": "Para fugir da mulher",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o passé composé vira plus-que-parfait.",
+        "example": {
+          "target": "Elle m'a dit qu'elle était partie.",
+          "native": "Ela me disse que tinha ido embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mot de l'école",
+      "text": "La maîtresse demande aux parents de ne pas envoyer d'animaux à l'école, même pour l'exposé sur les animaux.",
+      "question": "O que se pede aos pais?",
+      "answer": "Não mandar animais",
+      "wrong": [
+        {
+          "text": "Mandar fotos",
+          "note": "Não se fala em fotos."
+        },
+        {
+          "text": "Assistir à apresentação",
+          "note": "Não se pede isso."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Il me dit de partir.",
+          "native": "Ele me manda ir embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Le plombier avait dit qu'il passerait entre huit heures et midi. Il est arrivé à midi moins une, très fier.",
+      "question": "O encanador cumpriu o combinado?",
+      "answer": "Sim, no último minuto",
+      "wrong": [
+        {
+          "text": "Não veio",
+          "note": "Ele chegou."
+        },
+        {
+          "text": "Chegou às oito",
+          "note": "Chegou 11h59."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o futuro vira conditionnel.",
+        "example": {
+          "target": "Il a dit qu'il viendrait.",
+          "native": "Ele disse que viria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle veut savoir ___ tu as fini.",
+      "native": "Ela quer saber se você terminou.",
+      "options": [
+        "si",
+        "que",
+        "quoi"
+      ],
+      "accepted": [
+        "si"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Pergunta usa si."
+        },
+        {
+          "match": "quoi",
+          "note": "Não cabe aqui."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Il demande si tu viens.",
+          "native": "Ele pergunta se você vem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ils ont dit qu'ils ___ au cinéma souvent. (aller)",
+      "native": "Disseram que iam muito ao cinema.",
+      "options": [
+        "allaient",
+        "vont",
+        "aller"
+      ],
+      "accepted": [
+        "allaient"
+      ],
+      "traps": [
+        {
+          "match": "vont",
+          "note": "Com ont dit, o tempo recua."
+        },
+        {
+          "match": "aller",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Com o verbo no passado: presente vira imparfait.",
+        "example": {
+          "target": "Ils ont répondu qu'ils ne savaient pas.",
+          "native": "Eles responderam que não sabiam."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle a dit qu'elle ___ déjà sortie. (être)",
+      "native": "Ela disse que já tinha saído.",
+      "options": [
+        "était",
+        "avait",
+        "a"
+      ],
+      "accepted": [
+        "était"
+      ],
+      "traps": [
+        {
+          "match": "avait",
+          "note": "Sortir (sair) usa être."
+        },
+        {
+          "match": "a",
+          "note": "Precisa recuar o tempo."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o passé composé vira plus-que-parfait.",
+        "example": {
+          "target": "Tu as dit que tu avais compris.",
+          "native": "Você disse que tinha entendido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dis aux enfants de ne ___ crier.",
+      "native": "Diga às crianças para não gritarem.",
+      "options": [
+        "pas",
+        "rien",
+        "non"
+      ],
+      "accepted": [
+        "pas"
+      ],
+      "traps": [
+        {
+          "match": "rien",
+          "note": "Rien é “nada”."
+        },
+        {
+          "match": "non",
+          "note": "A negação é ne pas."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Elle lui demande de se taire.",
+          "native": "Ela pede que ele se cale."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "« Qu'est-ce qui fait ce bruit ? » vira:",
+      "answer": "Il demande ce qui fait ce bruit.",
+      "wrong": [
+        {
+          "text": "Il demande ce que fait ce bruit.",
+          "note": "Sujeito pede ce qui."
+        },
+        {
+          "text": "Il demande qu'est-ce qui fait ce bruit.",
+          "note": "Vira ce qui."
+        }
+      ],
+      "why": {
+        "rule": "Qu'est-ce que vira ce que; qu'est-ce qui vira ce qui.",
+        "example": {
+          "target": "Il demande ce que tu fais.",
+          "native": "Ele pergunta o que você faz."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com “il a dit”, o presente vira:",
+      "answer": "imparfait",
+      "wrong": [
+        {
+          "text": "conditionnel",
+          "note": "É o que acontece com o futuro."
+        },
+        {
+          "text": "plus-que-parfait",
+          "note": "É o que acontece com o passé composé."
+        }
+      ],
+      "why": {
+        "rule": "Com o verbo no passado: presente vira imparfait.",
+        "example": {
+          "target": "Il a dit qu'il avait faim.",
+          "native": "Ele disse que estava com fome."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Ele me disse: « Tu es en retard. »",
+      "answer": "Il m'a dit que j'étais en retard.",
+      "wrong": [
+        {
+          "text": "Il m'a dit que tu étais en retard.",
+          "note": "Para quem relata, vira je."
+        },
+        {
+          "text": "Il m'a dit qu'il était en retard.",
+          "note": "O atrasado é quem ouviu."
+        }
+      ],
+      "why": {
+        "rule": "Ao relatar, pronomes e possessivos mudam conforme quem fala.",
+        "example": {
+          "target": "Paul dit : « Je suis là. » Il dit qu'il est là.",
+          "native": "Paul diz que está aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je ne sais pas qu'est-ce que c'est.",
+      "native": "Não sei o que é.",
+      "accepted": [
+        "Je ne sais pas ce que c'est"
+      ],
+      "traps": [
+        {
+          "match": "Je ne sais pas que c'est",
+          "note": "Use ce que."
+        }
+      ],
+      "why": {
+        "rule": "Qu'est-ce que vira ce que; qu'est-ce qui vira ce qui.",
+        "example": {
+          "target": "Dis-moi ce qui se passe.",
+          "native": "Diga-me o que está acontecendo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il a dit qu'il a déjà vu ce film la veille.",
+      "native": "Ele disse que já tinha visto o filme na véspera.",
+      "accepted": [
+        "Il a dit qu'il avait déjà vu ce film la veille"
+      ],
+      "traps": [
+        {
+          "match": "Il a dit qu'il aurait déjà vu ce film la veille",
+          "note": "Plus-que-parfait: avait vu."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o passé composé vira plus-que-parfait.",
+        "example": {
+          "target": "Il a dit qu'il avait fini.",
+          "native": "Ele disse que tinha terminado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle m'a dit que attendre ici.",
+      "native": "Ela me mandou esperar aqui.",
+      "accepted": [
+        "Elle m'a dit d'attendre ici"
+      ],
+      "traps": [
+        {
+          "match": "Elle m'a dit à attendre ici",
+          "note": "Dire de."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Je t'ai dit de ne pas toucher.",
+          "native": "Eu te disse para não mexer."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pergunto-me se é verdade.",
+      "tokens": [
+        "Je",
+        "me",
+        "demande",
+        "si",
+        "c'est",
+        "vrai",
+        "que",
+        "est",
+        "ce"
+      ],
+      "accepted": [
+        "Je me demande si c'est vrai"
+      ],
+      "traps": [
+        {
+          "match": "Je me demande que c'est vrai",
+          "note": "Use si."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Elle veut savoir si c'est loin.",
+          "native": "Ela quer saber se é longe."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele disse que tinha terminado.",
+      "tokens": [
+        "Il",
+        "a",
+        "dit",
+        "qu'il",
+        "avait",
+        "fini",
+        "est",
+        "était",
+        "finir"
+      ],
+      "accepted": [
+        "Il a dit qu'il avait fini"
+      ],
+      "traps": [
+        {
+          "match": "Il a dit qu'il était fini",
+          "note": "Finir usa avoir aqui."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o passé composé vira plus-que-parfait.",
+        "example": {
+          "target": "Elle m'a dit qu'elle était partie.",
+          "native": "Ela me disse que tinha ido embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O chefe pediu para não fumar.",
+      "tokens": [
+        "Le",
+        "chef",
+        "a",
+        "demandé",
+        "de",
+        "ne",
+        "pas",
+        "fumer",
+        "que",
+        "non",
+        "fume"
+      ],
+      "accepted": [
+        "Le chef a demandé de ne pas fumer"
+      ],
+      "traps": [
+        {
+          "match": "Le chef a demandé de ne fumer pas",
+          "note": "Ne pas juntos."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Il me dit de partir.",
+          "native": "Ele me manda ir embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele pergunta se você fala francês.",
+      "accepted": [
+        "Il demande si {tu parles|vous parlez} français"
+      ],
+      "traps": [
+        {
+          "match": "Il demande que tu parles français",
+          "note": "Use si."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Je me demande si j'ai raison.",
+          "native": "Eu me pergunto se tenho razão."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele disse que não voltaria.",
+      "accepted": [
+        "Il a dit qu'il ne {reviendrait|retournerait} pas"
+      ],
+      "traps": [
+        {
+          "match": "Il a dit qu'il ne reviendra pas",
+          "note": "“Voltaria” é reviendrait."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o futuro vira conditionnel.",
+        "example": {
+          "target": "Elle a promis qu'elle appellerait.",
+          "native": "Ela prometeu que ligaria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela me pede para falar mais devagar.",
+      "accepted": [
+        "Elle me demande de parler plus lentement",
+        "Elle me demande de parler moins vite"
+      ],
+      "traps": [
+        {
+          "match": "Elle me demande parler plus lentement",
+          "note": "Falta de."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Elle lui demande de se taire.",
+          "native": "Ela pede que ele se cale."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam o que Sophie respondeu ao convite.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Alors, Sophie, qu'est-ce qu'elle a répondu ?"
+        }
+      ],
+      "answer": "Elle a répondu qu'elle avait un autre projet.",
+      "wrong": [
+        {
+          "text": "Elle a répondu que j'ai un autre projet.",
+          "note": "O projeto é dela."
+        },
+        {
+          "text": "Elle a répondu si elle avait un projet.",
+          "note": "Não é pergunta."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Tant pis."
+      },
+      "why": {
+        "rule": "Com o verbo no passado: presente vira imparfait.",
+        "example": {
+          "target": "Elle a dit qu'elle était prête.",
+          "native": "Ela disse que estava pronta."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na recepção, alguém pergunta por você.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Il y a un monsieur à l'accueil."
+        }
+      ],
+      "answer": "Demande-lui s'il a rendez-vous.",
+      "wrong": [
+        {
+          "text": "Demande-lui est-ce qu'il a rendez-vous.",
+          "note": "Use si."
+        },
+        {
+          "text": "Demande-le s'il a rendez-vous.",
+          "note": "Demander à alguém: lui."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "D'accord."
+      },
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Il demande si tu viens.",
+          "native": "Ele pergunta se você vem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "On m'a dit que tu avais déménagé.",
+      "accepted": [
+        "{Me disseram|Disseram-me|Falaram-me|Me falaram|Me contaram|Contaram-me} que {você|tu} {tinha|tinhas|havia} {se mudado|mudado|se mudado de casa|mudado de casa}"
+      ],
+      "traps": [
+        {
+          "match": "Eu disse que ia me mudar",
+          "note": "Quem se mudou foi você."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o passé composé vira plus-que-parfait.",
+        "example": {
+          "target": "Tu as dit que tu avais compris.",
+          "native": "Você disse que tinha entendido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je me demande si j'ai bien fait.",
+      "accepted": [
+        "{Eu |}{me pergunto|fico me perguntando|pergunto-me} se {eu |}fiz {bem|certo|a coisa certa}"
+      ],
+      "traps": [
+        {
+          "match": "Perguntei quem fez",
+          "note": "A dúvida é sobre si mesmo."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Elle veut savoir si c'est loin.",
+          "native": "Ela quer saber se é longe."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le professeur nous a demandé de ne pas utiliser nos téléphones pendant l'examen.",
+      "question": "O que o professor pediu?",
+      "answer": "Não usar o celular",
+      "wrong": [
+        {
+          "text": "Entregar o celular",
+          "note": "Ouça: ne pas utiliser."
+        },
+        {
+          "text": "Desligar a luz",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Je t'ai dit de ne pas toucher.",
+          "native": "Eu te disse para não mexer."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle m'a demandé si je pouvais lui prêter vingt euros.",
+      "question": "Quanto ela pediu emprestado?",
+      "answer": "Vinte euros",
+      "wrong": [
+        {
+          "text": "Cento e vinte",
+          "note": "Ouça: vingt."
+        },
+        {
+          "text": "Um livro",
+          "note": "É dinheiro."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Je me demande si j'ai raison.",
+          "native": "Eu me pergunto se tenho razão."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il avait promis qu'il apporterait le dessert, mais il n'a apporté que les cuillères.",
+      "question": "O que ele trouxe?",
+      "answer": "Só as colheres",
+      "wrong": [
+        {
+          "text": "A sobremesa",
+          "note": "Essa era a promessa."
+        },
+        {
+          "text": "Nada",
+          "note": "Trouxe colheres."
+        }
+      ],
+      "why": {
+        "rule": "No relato passado, o futuro vira conditionnel.",
+        "example": {
+          "target": "Ils ont annoncé qu'il pleuvrait.",
+          "native": "Anunciaram que choveria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il disait qu'il était très heureux.",
+      "native": "Ele dizia que era muito feliz.",
+      "accepted": [
+        "Il disait qu'il était très heureux."
+      ],
+      "traps": [
+        {
+          "match": "Il disait qu'il était très peureux",
+          "note": "Heureux é “feliz”; peureux é “medroso”."
+        }
+      ],
+      "why": {
+        "rule": "Com o verbo no passado: presente vira imparfait.",
+        "example": {
+          "target": "Ils ont répondu qu'ils ne savaient pas.",
+          "native": "Eles responderam que não sabiam."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je ne sais pas si c'est possible.",
+      "native": "Não sei se é possível.",
+      "accepted": [
+        "Je ne sais pas si c'est possible."
+      ],
+      "traps": [
+        {
+          "match": "Je ne sais pas si c'est pénible",
+          "note": "Possible é “possível”."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Il demande si tu viens.",
+          "native": "Ele pergunta se você vem."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Fais ce que tu veux.",
+      "native": "Faça o que quiser.",
+      "accepted": [
+        "Fais ce que tu veux."
+      ],
+      "traps": [
+        {
+          "match": "Fais ce que tu peux",
+          "note": "Veux é “quer”; peux é “pode”."
+        }
+      ],
+      "why": {
+        "rule": "Qu'est-ce que vira ce que; qu'est-ce qui vira ce qui.",
+        "example": {
+          "target": "Je ne sais pas ce qu'elle veut.",
+          "native": "Não sei o que ela quer."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Elle m'a demandé de venir plus tôt.",
+      "native": "Ela me pediu para vir mais cedo.",
+      "why": {
+        "rule": "Ordem ou pedido relatado: dire ou demander à alguém de + infinitivo.",
+        "example": {
+          "target": "Il me dit de partir.",
+          "native": "Ele me manda ir embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il veut savoir si tu es libre.",
+      "native": "Ele quer saber se você está livre.",
+      "why": {
+        "rule": "Pergunta de sim ou não vira si.",
+        "example": {
+          "target": "Elle veut savoir si c'est loin.",
+          "native": "Ela quer saber se é longe."
+        }
+      }
+    }
+  ]
+}

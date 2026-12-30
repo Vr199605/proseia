@@ -1,0 +1,825 @@
+{
+  "id": "fr-a1-p3",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-a1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "À vendre : maison blanche avec trois chambres et un jardin. Il n'y a pas de garage. Les voisins sont très calmes : c'est un parc.",
+      "question": "O que a casa não tem?",
+      "answer": "Garagem",
+      "wrong": [
+        {
+          "text": "Jardim",
+          "note": "Ela tem jardin."
+        },
+        {
+          "text": "Quartos",
+          "note": "São três."
+        }
+      ],
+      "why": {
+        "rule": "Il y a quer dizer “há, tem” e não muda no plural.",
+        "example": {
+          "target": "Il y a des livres.",
+          "native": "Há uns livros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note",
+      "text": "Ton déjeuner est dans le sac bleu, sur la chaise. Le sac rouge, c'est mon déjeuner.",
+      "question": "Onde está o almoço da pessoa que lê?",
+      "answer": "Na bolsa azul",
+      "wrong": [
+        {
+          "text": "Na bolsa vermelha",
+          "note": "A vermelha é de quem escreveu."
+        },
+        {
+          "text": "Embaixo da cadeira",
+          "note": "A bolsa está sobre a cadeira."
+        }
+      ],
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Le chat est sous le lit.",
+          "native": "O gato está embaixo da cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Il n'y a pas de lit dans la chambre d'amis. Tu peux dormir sur le canapé, avec le chien. Il est gentil, mais il est grand.",
+      "question": "Onde a visita vai dormir?",
+      "answer": "No sofá",
+      "wrong": [
+        {
+          "text": "Na cama",
+          "note": "Il n'y a pas de lit."
+        },
+        {
+          "text": "No jardim",
+          "note": "Não se fala em jardim."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Il n'y a pas d'ascenseur.",
+          "native": "Não há elevador."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Bureau des objets trouvés : à gauche de la porte bleue. Nous avons des clés, des sacs et un canard en plastique.",
+      "question": "Onde fica o balcão de achados?",
+      "answer": "À esquerda da porta azul",
+      "wrong": [
+        {
+          "text": "À direita da porta azul",
+          "note": "À gauche é à esquerda."
+        },
+        {
+          "text": "Atrás da porta",
+          "note": "Fica ao lado, à esquerda."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: salle é “sala, recinto”, salon é a sala de estar, bureau é escritório ou escrivaninha.",
+        "example": {
+          "target": "La salle de bains.",
+          "native": "O banheiro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il y a ___ livre sur la table. (um)",
+      "native": "Há um livro em cima da mesa.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "traps": [
+        {
+          "match": "une",
+          "note": "Livre é masculino."
+        },
+        {
+          "match": "des",
+          "note": "Des é para o plural."
+        }
+      ],
+      "why": {
+        "rule": "Un é “um”, une é “uma”, des é o plural.",
+        "example": {
+          "target": "Un lit.",
+          "native": "Uma cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je n'ai pas ___ appartement.",
+      "native": "Não tenho apartamento.",
+      "options": [
+        "d'",
+        "de",
+        "un"
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Antes de vogal: d'."
+        },
+        {
+          "match": "un",
+          "note": "Na negativa, un vira d'."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Il n'y a pas de lit.",
+          "native": "Não há cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La chaise est à côté ___ fenêtre.",
+      "native": "A cadeira está ao lado da janela.",
+      "options": [
+        "de la",
+        "du",
+        "des"
+      ],
+      "accepted": [
+        "de la"
+      ],
+      "traps": [
+        {
+          "match": "du",
+          "note": "Fenêtre é feminino."
+        },
+        {
+          "match": "des",
+          "note": "Uma só janela."
+        }
+      ],
+      "why": {
+        "rule": "À côté de e à gauche de: de + le vira du, de + les vira des.",
+        "example": {
+          "target": "À côté du lit.",
+          "native": "Ao lado da cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Où ___ les clés ?",
+      "native": "Onde estão as chaves?",
+      "options": [
+        "sont",
+        "est",
+        "ont"
+      ],
+      "accepted": [
+        "sont"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Plural: sont."
+        },
+        {
+          "match": "ont",
+          "note": "Ont é do verbo avoir."
+        }
+      ],
+      "why": {
+        "rule": "Onde está? Où est + singular; où sont + plural.",
+        "example": {
+          "target": "Où est la cuisine ?",
+          "native": "Onde é a cozinha?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase quer dizer “há um lit”?",
+      "answer": "Il y a un lit.",
+      "wrong": [
+        {
+          "text": "Il a un lit.",
+          "note": "Isso é “ele tem uma cama”."
+        },
+        {
+          "text": "Il est un lit.",
+          "note": "Isso não significa “há”."
+        }
+      ],
+      "why": {
+        "rule": "Il y a quer dizer “há, tem” e não muda no plural.",
+        "example": {
+          "target": "Il y a un jardin.",
+          "native": "Há um jardim."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “à gauche ___ armoires”.",
+      "answer": "des",
+      "wrong": [
+        {
+          "text": "de les",
+          "note": "De + les vira des."
+        },
+        {
+          "text": "du",
+          "note": "Plural: des."
+        }
+      ],
+      "why": {
+        "rule": "À côté de e à gauche de: de + le vira du, de + les vira des.",
+        "example": {
+          "target": "À côté de la porte.",
+          "native": "Ao lado da porta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O contrário de “sur” é:",
+      "answer": "sous",
+      "wrong": [
+        {
+          "text": "devant",
+          "note": "Devant é “na frente”."
+        },
+        {
+          "text": "dans",
+          "note": "Dans é “dentro”."
+        }
+      ],
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Le livre est sur la table.",
+          "native": "O livro está em cima da mesa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La appartement est petit.",
+      "native": "O apartamento é pequeno.",
+      "accepted": [
+        "L'appartement est petit"
+      ],
+      "traps": [
+        {
+          "match": "Le appartement est petit",
+          "note": "Antes de vogal: l'."
+        }
+      ],
+      "why": {
+        "rule": "Le (masculino), la (feminino), l' antes de vogal, les no plural.",
+        "example": {
+          "target": "Les clés sont là.",
+          "native": "As chaves estão ali."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il n'y a pas une fenêtre.",
+      "native": "Não há janela.",
+      "accepted": [
+        "Il n'y a pas de fenêtre"
+      ],
+      "traps": [
+        {
+          "match": "Il n'y a pas des fenêtres",
+          "note": "Na negativa fica de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Je n'ai pas de chien.",
+          "native": "Não tenho cachorro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Les portes sont blanc.",
+      "native": "As portas são brancas.",
+      "accepted": [
+        "Les portes sont blanches"
+      ],
+      "traps": [
+        {
+          "match": "Les portes sont blanche",
+          "note": "Plural: blanches."
+        }
+      ],
+      "why": {
+        "rule": "A cor vem depois do nome e concorda: blanc, blanche; vert, verte; rouge não muda.",
+        "example": {
+          "target": "Une maison blanche.",
+          "native": "Uma casa branca."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há uma cama no quarto.",
+      "tokens": [
+        "Il",
+        "y",
+        "a",
+        "un",
+        "lit",
+        "dans",
+        "la",
+        "chambre",
+        "une",
+        "sur",
+        "est"
+      ],
+      "accepted": [
+        "Il y a un lit dans la chambre"
+      ],
+      "traps": [
+        {
+          "match": "Il y a une lit dans la chambre",
+          "note": "Lit é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Il y a quer dizer “há, tem” e não muda no plural.",
+        "example": {
+          "target": "Il y a deux chambres.",
+          "native": "Há dois quartos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "O carro está atrás da casa.",
+      "tokens": [
+        "La",
+        "voiture",
+        "est",
+        "derrière",
+        "la",
+        "maison",
+        "devant",
+        "le",
+        "sont"
+      ],
+      "accepted": [
+        "La voiture est derrière la maison"
+      ],
+      "traps": [
+        {
+          "match": "La voiture est devant la maison",
+          "note": "Devant é “na frente”."
+        }
+      ],
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Il est derrière la porte.",
+          "native": "Ele está atrás da porta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu sofá é azul.",
+      "tokens": [
+        "Mon",
+        "canapé",
+        "est",
+        "bleu",
+        "ma",
+        "bleue",
+        "a"
+      ],
+      "accepted": [
+        "Mon canapé est bleu"
+      ],
+      "traps": [
+        {
+          "match": "Ma canapé est bleue",
+          "note": "Canapé é masculino."
+        }
+      ],
+      "why": {
+        "rule": "A cor vem depois do nome e concorda: blanc, blanche; vert, verte; rouge não muda.",
+        "example": {
+          "target": "Un canapé vert.",
+          "native": "Um sofá verde."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Onde estão meus livros?",
+      "accepted": [
+        "Où sont mes livres",
+        "Ils sont où mes livres"
+      ],
+      "traps": [
+        {
+          "match": "Où est mes livres",
+          "note": "Plural: sont."
+        }
+      ],
+      "why": {
+        "rule": "Onde está? Où est + singular; où sont + plural.",
+        "example": {
+          "target": "Où est le chat ?",
+          "native": "Onde está o gato?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Há uma porta branca.",
+      "accepted": [
+        "Il y a une porte blanche"
+      ],
+      "traps": [
+        {
+          "match": "Il y a une blanche porte",
+          "note": "A cor vem depois."
+        }
+      ],
+      "why": {
+        "rule": "Un é “um”, une é “uma”, des é o plural.",
+        "example": {
+          "target": "Une table.",
+          "native": "Uma mesa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não temos jardim.",
+      "accepted": [
+        "Nous n'avons pas de jardin",
+        "On n'a pas de jardin"
+      ],
+      "traps": [
+        {
+          "match": "Nous n'avons pas un jardin",
+          "note": "Negativa: de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Il n'y a pas d'ascenseur.",
+          "native": "Não há elevador."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam pelo gato.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Où est ton chat ?"
+        }
+      ],
+      "answer": "Il est sous le lit.",
+      "wrong": [
+        {
+          "text": "Il a sous le lit.",
+          "note": "Para localização use être."
+        },
+        {
+          "text": "Elle est sous le lit.",
+          "note": "Chat é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Comme toujours."
+      },
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Le chat est sous le lit.",
+          "native": "O gato está embaixo da cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um visitante quer uma cadeira.",
+      "lines": [
+        {
+          "who": "Visiteur",
+          "text": "Il y a une chaise ?"
+        }
+      ],
+      "answer": "Non, il n'y a pas de chaise.",
+      "wrong": [
+        {
+          "text": "Non, il n'y a pas une chaise.",
+          "note": "Negativa: pas de."
+        },
+        {
+          "text": "Non, il n'a pas de chaise.",
+          "note": "Falta o y."
+        }
+      ],
+      "followUp": {
+        "who": "Visiteur",
+        "text": "Alors je reste debout."
+      },
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Il n'y a pas de lit.",
+          "native": "Não há cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le sac est derrière la chaise.",
+      "accepted": [
+        "A {bolsa|sacola} {está|fica} atrás da cadeira"
+      ],
+      "traps": [
+        {
+          "match": "A bolsa está em cima da cadeira",
+          "note": "Derrière é “atrás”."
+        }
+      ],
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Le livre est sur la table.",
+          "native": "O livro está em cima da mesa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Où est la salle de bains ?",
+      "accepted": [
+        "Onde {é|fica|está} o banheiro"
+      ],
+      "traps": [
+        {
+          "match": "Onde fica a sala de jantar",
+          "note": "Salle de bains é o banheiro."
+        }
+      ],
+      "why": {
+        "rule": "Atenção: salle é “sala, recinto”, salon é a sala de estar, bureau é escritório ou escrivaninha.",
+        "example": {
+          "target": "Mon bureau est petit.",
+          "native": "Meu escritório é pequeno."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il y a deux fenêtres dans la cuisine et une dans le salon.",
+      "question": "Quantas janelas há na cozinha?",
+      "answer": "Duas",
+      "wrong": [
+        {
+          "text": "Uma",
+          "note": "Uma é a da sala."
+        },
+        {
+          "text": "Três",
+          "note": "Três é o total."
+        }
+      ],
+      "why": {
+        "rule": "Il y a quer dizer “há, tem” e não muda no plural.",
+        "example": {
+          "target": "Il y a des livres.",
+          "native": "Há uns livros."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon sac n'est pas noir, il est vert.",
+      "question": "De que cor é a bolsa?",
+      "answer": "Verde",
+      "wrong": [
+        {
+          "text": "Preta",
+          "note": "Il n'est pas noir."
+        },
+        {
+          "text": "Vermelha",
+          "note": "Ouça: vert."
+        }
+      ],
+      "why": {
+        "rule": "A cor vem depois do nome e concorda: blanc, blanche; vert, verte; rouge não muda.",
+        "example": {
+          "target": "Des chaises noires.",
+          "native": "Cadeiras pretas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La clé est dans l'armoire, sous les livres.",
+      "question": "Onde está a chave?",
+      "answer": "No guarda-roupa, sob os livros",
+      "wrong": [
+        {
+          "text": "Na mesa, sobre os livros",
+          "note": "Ouça: dans l'armoire."
+        },
+        {
+          "text": "Sob a cama",
+          "note": "A cama não é citada."
+        }
+      ],
+      "why": {
+        "rule": "Lugar: dans (dentro), sur (em cima), sous (embaixo), devant (na frente), derrière (atrás).",
+        "example": {
+          "target": "Il est derrière la porte.",
+          "native": "Ele está atrás da porta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Les fenêtres sont ouvertes.",
+      "native": "As janelas estão abertas.",
+      "accepted": [
+        "Les fenêtres sont ouvertes."
+      ],
+      "traps": [
+        {
+          "match": "Les fenêtre est ouverte",
+          "note": "Plural: fenêtres sont."
+        }
+      ],
+      "why": {
+        "rule": "Le (masculino), la (feminino), l' antes de vogal, les no plural.",
+        "example": {
+          "target": "Le salon est grand.",
+          "native": "A sala é grande."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il n'y a pas de table.",
+      "native": "Não há mesa.",
+      "accepted": [
+        "Il n'y a pas de table."
+      ],
+      "why": {
+        "rule": "Na negativa, un, une e des viram de (d' antes de vogal).",
+        "example": {
+          "target": "Je n'ai pas de chien.",
+          "native": "Não tenho cachorro."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Où est la cuisine ?",
+      "native": "Onde fica a cozinha?",
+      "accepted": [
+        "Où est la cuisine ?"
+      ],
+      "why": {
+        "rule": "Onde está? Où est + singular; où sont + plural.",
+        "example": {
+          "target": "Où sont les clés ?",
+          "native": "Onde estão as chaves?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La salle de bains est à côté de ma chambre.",
+      "native": "O banheiro fica ao lado do meu quarto.",
+      "why": {
+        "rule": "Atenção: salle é “sala, recinto”, salon é a sala de estar, bureau é escritório ou escrivaninha.",
+        "example": {
+          "target": "Le salon est calme.",
+          "native": "A sala de estar é tranquila."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il y a une petite table rouge dans le salon.",
+      "native": "Há uma mesinha vermelha na sala.",
+      "why": {
+        "rule": "A cor vem depois do nome e concorda: blanc, blanche; vert, verte; rouge não muda.",
+        "example": {
+          "target": "Une maison blanche.",
+          "native": "Uma casa branca."
+        }
+      }
+    }
+  ]
+}

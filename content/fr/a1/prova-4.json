@@ -1,0 +1,831 @@
+{
+  "id": "fr-a1-p4",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-a1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Routine",
+      "text": "Chloé se lève à cinq heures, se douche et regarde la télé. À six heures, elle travaille déjà.",
+      "question": "O que Chloé faz primeiro?",
+      "answer": "Levanta",
+      "wrong": [
+        {
+          "text": "Vê TV",
+          "note": "Antes de tudo ela se levanta."
+        },
+        {
+          "text": "Trabalha",
+          "note": "Só às seis."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Je me lève tôt.",
+          "native": "Levanto cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Bibliothèque : ouverte de neuf heures à midi et de deux heures à six heures. Fermée le dimanche.",
+      "question": "A biblioteca está aberta à uma da tarde?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Fecha do meio-dia às duas."
+        },
+        {
+          "text": "Só aos domingos",
+          "note": "Domingo está fechada."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est trois heures et demie.",
+          "native": "São três e meia."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Salut ! Lundi et mardi, je travaille. Jeudi, j'ai mon cours. On dîne mercredi ?",
+      "question": "Que dia a pessoa propõe?",
+      "answer": "Quarta",
+      "wrong": [
+        {
+          "text": "Quinta",
+          "note": "Quinta ela tem aula."
+        },
+        {
+          "text": "Segunda",
+          "note": "Segunda ela trabalha."
+        }
+      ],
+      "why": {
+        "rule": "Os dias: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Com le, indica hábito.",
+        "example": {
+          "target": "Dimanche, je dors.",
+          "native": "Domingo eu durmo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portrait",
+      "text": "Madame Petit ne regarde jamais la télé. Elle regarde toujours la rue. C'est plus intéressant, dit-elle.",
+      "question": "O que ela costuma olhar?",
+      "answer": "A rua",
+      "wrong": [
+        {
+          "text": "A televisão",
+          "note": "Ela nunca vê TV."
+        },
+        {
+          "text": "Um livro",
+          "note": "Não se fala em livro."
+        }
+      ],
+      "why": {
+        "rule": "Frequência vem depois do verbo: toujours, souvent, parfois. Ne… jamais é “nunca”.",
+        "example": {
+          "target": "Je déjeune souvent ici.",
+          "native": "Almoço aqui com frequência."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunte as horas.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Tu as une montre ?"
+        }
+      ],
+      "answer": "Oui, il est onze heures.",
+      "wrong": [
+        {
+          "text": "Oui, ils sont onze heures.",
+          "note": "Hora é sempre il est."
+        },
+        {
+          "text": "Oui, il a onze heures.",
+          "note": "Use être."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Oh, je suis en retard !"
+      },
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est neuf heures moins le quart.",
+          "native": "São quinze para as nove."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam quando você almoça.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu déjeunes à quelle heure ?"
+        }
+      ],
+      "answer": "Je déjeune à une heure.",
+      "wrong": [
+        {
+          "text": "Je déjeune une heure.",
+          "note": "Falta o à."
+        },
+        {
+          "text": "Je déjeunes à une heure.",
+          "note": "Com je, sem s."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "On y va ensemble ?"
+      },
+      "why": {
+        "rule": "“À que horas?” é à quelle heure. O horário leva à.",
+        "example": {
+          "target": "À quelle heure tu travailles ?",
+          "native": "A que horas você trabalha?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le dimanche, nous déjeunons chez mes parents.",
+      "accepted": [
+        "{Aos domingos|No domingo|Domingo}, {nós |}{almoçamos|a gente almoça} {na casa dos|em casa dos|com os} meus pais"
+      ],
+      "traps": [
+        {
+          "match": "Aos domingos jantamos com meus pais",
+          "note": "Déjeuner é almoçar."
+        }
+      ],
+      "why": {
+        "rule": "Os dias: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Com le, indica hábito.",
+        "example": {
+          "target": "Lundi, je travaille.",
+          "native": "Segunda eu trabalho."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le cours commence à midi.",
+      "accepted": [
+        "A aula começa ao meio-dia"
+      ],
+      "traps": [
+        {
+          "match": "A aula começa à meia-noite",
+          "note": "Midi é meio-dia."
+        }
+      ],
+      "why": {
+        "rule": "“À que horas?” é à quelle heure. O horário leva à.",
+        "example": {
+          "target": "Je dîne à huit heures.",
+          "native": "Janto às oito."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il est quatre heures moins le quart.",
+      "question": "Que horas são?",
+      "answer": "3h45",
+      "wrong": [
+        {
+          "text": "4h15",
+          "note": "Moins le quart é quinze para as quatro."
+        },
+        {
+          "text": "4h45",
+          "note": "Antes das quatro."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est une heure.",
+          "native": "É uma hora."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le samedi, je me réveille tôt, mais je me lève à onze heures.",
+      "question": "A que horas a pessoa levanta no sábado?",
+      "answer": "Às onze",
+      "wrong": [
+        {
+          "text": "Cedo",
+          "note": "Cedo ela só acorda."
+        },
+        {
+          "text": "Às dez",
+          "note": "Onze é 11."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Elle se couche tard.",
+          "native": "Ela se deita tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Jeudi, je ne travaille pas. Vendredi, oui.",
+      "question": "Em que dia a pessoa trabalha?",
+      "answer": "Sexta",
+      "wrong": [
+        {
+          "text": "Quinta",
+          "note": "Jeudi é a folga."
+        },
+        {
+          "text": "Terça",
+          "note": "Não se fala em terça."
+        }
+      ],
+      "why": {
+        "rule": "Os dias: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Com le, indica hábito.",
+        "example": {
+          "target": "Le lundi, je travaille.",
+          "native": "Às segundas eu trabalho."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il est six heures et demie.",
+      "native": "São seis e meia.",
+      "accepted": [
+        "Il est six heures et demie",
+        "Il est 6 heures et demie"
+      ],
+      "traps": [
+        {
+          "match": "Il est dix heures et demie",
+          "note": "Six (6) não é dix (10)."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est trois heures et demie.",
+          "native": "São três e meia."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous nous couchons tard.",
+      "native": "Deitamos tarde.",
+      "accepted": [
+        "Nous nous couchons tard."
+      ],
+      "traps": [
+        {
+          "match": "Nous couchons tard",
+          "note": "São dois “nous”."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Nous nous réveillons à six heures.",
+          "native": "Acordamos às seis."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ils habitent ici.",
+      "native": "Eles moram aqui.",
+      "accepted": [
+        "Ils habitent ici."
+      ],
+      "traps": [
+        {
+          "match": "Il habite ici",
+          "note": "A ligação (ils habitent) mostra o plural."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -er: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+        "example": {
+          "target": "Nous habitons ici.",
+          "native": "Moramos aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous vous ___ à quelle heure ?",
+      "native": "A que horas vocês se levantam?",
+      "options": [
+        "levez",
+        "levons",
+        "lèvent"
+      ],
+      "accepted": [
+        "levez"
+      ],
+      "traps": [
+        {
+          "match": "levons",
+          "note": "-ons é para nous."
+        },
+        {
+          "match": "lèvent",
+          "note": "-ent é para ils."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Je me lève tôt.",
+          "native": "Levanto cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous ___ le français.",
+      "native": "Estudamos francês.",
+      "options": [
+        "étudions",
+        "étudiez",
+        "étudient"
+      ],
+      "accepted": [
+        "étudions"
+      ],
+      "traps": [
+        {
+          "match": "étudiez",
+          "note": "-ez é para vous."
+        },
+        {
+          "match": "étudient",
+          "note": "-ent é para ils."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -er: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+        "example": {
+          "target": "Je travaille à Paris.",
+          "native": "Trabalho em Paris."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ écoute la radio.",
+      "native": "Ouço o rádio.",
+      "options": [
+        "J'",
+        "Je",
+        "Tu"
+      ],
+      "accepted": [
+        "J'"
+      ],
+      "traps": [
+        {
+          "match": "Je",
+          "note": "Antes de vogal: j'."
+        },
+        {
+          "match": "Tu",
+          "note": "Com tu o verbo leva s: écoutes."
+        }
+      ],
+      "why": {
+        "rule": "Antes de vogal ou h mudo: je vira j', me vira m', se vira s'.",
+        "example": {
+          "target": "Il s'habille.",
+          "native": "Ele se veste."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je me couche ___ onze heures.",
+      "native": "Deito às onze.",
+      "options": [
+        "à",
+        "en",
+        "dans"
+      ],
+      "accepted": [
+        "à"
+      ],
+      "traps": [
+        {
+          "match": "en",
+          "note": "Horas pedem à."
+        },
+        {
+          "match": "dans",
+          "note": "Horas pedem à."
+        }
+      ],
+      "why": {
+        "rule": "“À que horas?” é à quelle heure. O horário leva à.",
+        "example": {
+          "target": "À quelle heure tu travailles ?",
+          "native": "A que horas você trabalha?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com “tu”, o verbo parler fica:",
+      "answer": "parles",
+      "wrong": [
+        {
+          "text": "parle",
+          "note": "Falta o s."
+        },
+        {
+          "text": "parlez",
+          "note": "-ez é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -er: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+        "example": {
+          "target": "Tu parles français.",
+          "native": "Você fala francês."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Meia-noite” é:",
+      "answer": "minuit",
+      "wrong": [
+        {
+          "text": "midi",
+          "note": "Midi é meio-dia."
+        },
+        {
+          "text": "demie",
+          "note": "Demie é “meia (hora)”."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est neuf heures moins le quart.",
+          "native": "São quinze para as nove."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a negativa certa?",
+      "answer": "Je ne me lève pas tôt.",
+      "wrong": [
+        {
+          "text": "Je me ne lève pas tôt.",
+          "note": "Ne vem antes do pronome."
+        },
+        {
+          "text": "Je ne lève me pas tôt.",
+          "note": "O pronome vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Elle se couche tard.",
+          "native": "Ela se deita tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle me douche le soir.",
+      "native": "Ela toma banho à noite.",
+      "accepted": [
+        "Elle se douche le soir"
+      ],
+      "traps": [
+        {
+          "match": "Elle douche le soir",
+          "note": "Falta o se."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Nous nous réveillons à six heures.",
+          "native": "Acordamos às seis."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je dîne en huit heures.",
+      "native": "Janto às oito.",
+      "accepted": [
+        "Je dîne à {huit|8} heures"
+      ],
+      "traps": [
+        {
+          "match": "Je dîne à huit heure",
+          "note": "Plural: heures."
+        }
+      ],
+      "why": {
+        "rule": "“À que horas?” é à quelle heure. O horário leva à.",
+        "example": {
+          "target": "Le cours commence à midi.",
+          "native": "A aula começa ao meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il ne pas travaille.",
+      "native": "Ele não trabalha.",
+      "accepted": [
+        "Il ne travaille pas"
+      ],
+      "traps": [
+        {
+          "match": "Il ne travaille jamais pas",
+          "note": "Só pas."
+        }
+      ],
+      "why": {
+        "rule": "Frequência vem depois do verbo: toujours, souvent, parfois. Ne… jamais é “nunca”.",
+        "example": {
+          "target": "Elle arrive toujours tôt.",
+          "native": "Ela sempre chega cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles assistem a um filme.",
+      "tokens": [
+        "Ils",
+        "regardent",
+        "un",
+        "film",
+        "regarde",
+        "une",
+        "regardez"
+      ],
+      "accepted": [
+        "Ils regardent un film"
+      ],
+      "traps": [
+        {
+          "match": "Ils regarde un film",
+          "note": "Com ils: -ent."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -er: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+        "example": {
+          "target": "Nous habitons ici.",
+          "native": "Moramos aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Que horas são?",
+      "tokens": [
+        "Il",
+        "est",
+        "quelle",
+        "heure",
+        "sont",
+        "combien",
+        "heures"
+      ],
+      "accepted": [
+        "Il est quelle heure"
+      ],
+      "traps": [
+        {
+          "match": "Il est combien heure",
+          "note": "A pergunta é quelle heure."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est une heure.",
+          "native": "É uma hora."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Às vezes estudo à noite.",
+      "tokens": [
+        "J'étudie",
+        "parfois",
+        "le",
+        "soir",
+        "je",
+        "jamais",
+        "la"
+      ],
+      "accepted": [
+        "J'étudie parfois le soir"
+      ],
+      "traps": [
+        {
+          "match": "Je parfois étudie le soir",
+          "note": "A frequência vem depois do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Frequência vem depois do verbo: toujours, souvent, parfois. Ne… jamais é “nunca”.",
+        "example": {
+          "target": "Il ne travaille jamais le dimanche.",
+          "native": "Ele nunca trabalha aos domingos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Acordo cedo.",
+      "accepted": [
+        "Je me réveille tôt"
+      ],
+      "traps": [
+        {
+          "match": "Je réveille tôt",
+          "note": "Falta o me."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.",
+        "example": {
+          "target": "Je me lève tôt.",
+          "native": "Levanto cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É uma hora.",
+      "accepted": [
+        "Il est une heure"
+      ],
+      "traps": [
+        {
+          "match": "Il est un heure",
+          "note": "Heure é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Horas: il est + número + heure(s). Et quart, et demie, moins le quart.",
+        "example": {
+          "target": "Il est trois heures et demie.",
+          "native": "São três e meia."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Segunda eu trabalho.",
+      "accepted": [
+        "Lundi, je travaille",
+        "Je travaille lundi"
+      ],
+      "traps": [
+        {
+          "match": "Lundi, je travail",
+          "note": "O verbo é travaille."
+        }
+      ],
+      "why": {
+        "rule": "Os dias: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Com le, indica hábito.",
+        "example": {
+          "target": "Dimanche, je dors.",
+          "native": "Domingo eu durmo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Nous travaillons le matin et nous étudions le soir.",
+      "native": "Trabalhamos de manhã e estudamos à noite.",
+      "why": {
+        "rule": "Verbos em -er: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+        "example": {
+          "target": "Je travaille à Paris.",
+          "native": "Trabalho em Paris."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Le lundi, je me lève très tôt.",
+      "native": "Às segundas levanto muito cedo.",
+      "why": {
+        "rule": "Os dias: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Com le, indica hábito.",
+        "example": {
+          "target": "Lundi, je travaille.",
+          "native": "Segunda eu trabalho."
+        }
+      }
+    }
+  ]
+}

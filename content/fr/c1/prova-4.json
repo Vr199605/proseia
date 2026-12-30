@@ -1,0 +1,832 @@
+{
+  "id": "fr-c1-p4",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-c1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chronique ancienne",
+      "text": "Le maire inaugura le pont, coupa le ruban et traversa. On découvrit alors qu'il n'y avait pas de rivière.",
+      "question": "Qual é o absurdo?",
+      "answer": "A ponte não passa sobre rio algum",
+      "wrong": [
+        {
+          "text": "O prefeito caiu no rio",
+          "note": "Não há rio."
+        },
+        {
+          "text": "A fita não foi cortada",
+          "note": "Ele a cortou."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Elle ne répondit pas.",
+          "native": "Ela não respondeu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biographie",
+      "text": "Elle fut institutrice, puis devint aviatrice. Ses anciens élèves affirment qu'elle regardait déjà beaucoup par la fenêtre.",
+      "question": "Qual foi a mudança de carreira?",
+      "answer": "De professora a aviadora",
+      "wrong": [
+        {
+          "text": "De aviadora a professora",
+          "note": "Foi o contrário."
+        },
+        {
+          "text": "De aluna a diretora",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Ce fut un long hiver.",
+          "native": "Foi um longo inverno."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Billet",
+      "text": "Je ne puis venir ce soir. Ne m'attendez pas, mais gardez-moi du gâteau.",
+      "question": "O que o autor pede?",
+      "answer": "Que guardem bolo",
+      "wrong": [
+        {
+          "text": "Que o esperem",
+          "note": "Pede o contrário."
+        },
+        {
+          "text": "Que adiem a noite",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Na língua literária, ne sozinho pode negar com pouvoir, oser, savoir e cesser.",
+        "example": {
+          "target": "Il n'osait l'avouer.",
+          "native": "Ele não ousava confessar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portrait",
+      "text": "Il range ses livres comme si chacun risquait de s'enfuir. Aucun, à ce jour, n'est parti seul.",
+      "question": "Como ele trata os livros?",
+      "answer": "Com cuidado exagerado",
+      "wrong": [
+        {
+          "text": "Com descaso",
+          "note": "Ele os vigia."
+        },
+        {
+          "text": "Ele os empresta",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Comme si + imparfait ou plus-que-parfait: como se.",
+        "example": {
+          "target": "Tout se passait comme si de rien n'était.",
+          "native": "Tudo acontecia como se nada fosse."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle ___ la lettre et pâlit. (lire, passé simple)",
+      "native": "Ela leu a carta e empalideceu.",
+      "options": [
+        "lut",
+        "lit",
+        "lirait"
+      ],
+      "accepted": [
+        "lut"
+      ],
+      "traps": [
+        {
+          "match": "lit",
+          "note": "É presente."
+        },
+        {
+          "match": "lirait",
+          "note": "É condicional."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Ils partirent à l'aube.",
+          "native": "Eles partiram ao amanhecer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ils ___ trop tard pour le spectacle. (venir, passé simple)",
+      "native": "Eles vieram tarde demais para o espetáculo.",
+      "options": [
+        "vinrent",
+        "vint",
+        "venaient"
+      ],
+      "accepted": [
+        "vinrent"
+      ],
+      "traps": [
+        {
+          "match": "vint",
+          "note": "Com ils: vinrent."
+        },
+        {
+          "match": "venaient",
+          "note": "É imparfait."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Il eut soudain peur.",
+          "native": "Ele teve medo de repente."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quand ils ___ sortis, la porte claqua.",
+      "native": "Depois que saíram, a porta bateu.",
+      "options": [
+        "furent",
+        "fussent",
+        "seront"
+      ],
+      "accepted": [
+        "furent"
+      ],
+      "traps": [
+        {
+          "match": "fussent",
+          "note": "É subjuntivo."
+        },
+        {
+          "match": "seront",
+          "note": "É futuro."
+        }
+      ],
+      "why": {
+        "rule": "Après que e dès que pedem indicativo, inclusive nos tempos literários.",
+        "example": {
+          "target": "Après qu'elle fut partie, tout se tut.",
+          "native": "Depois que ela partiu, tudo se calou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il criait comme s'il ___ sourd. (être)",
+      "native": "Ele gritava como se fosse surdo.",
+      "options": [
+        "était",
+        "serait",
+        "soit"
+      ],
+      "accepted": [
+        "était"
+      ],
+      "traps": [
+        {
+          "match": "serait",
+          "note": "Comme si não pede condicional."
+        },
+        {
+          "match": "soit",
+          "note": "Comme si não pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Comme si + imparfait ou plus-que-parfait: como se.",
+        "example": {
+          "target": "Il parlait comme s'il savait tout.",
+          "native": "Ele falava como se soubesse tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O passé simple aparece sobretudo:",
+      "answer": "em narrativas escritas",
+      "wrong": [
+        {
+          "text": "em conversas informais",
+          "note": "Na fala usa-se o passé composé."
+        },
+        {
+          "text": "em instruções de uso",
+          "note": "Usam imperativo ou infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Il entra et s'assit.",
+          "native": "Ele entrou e se sentou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em “il lisait quand on sonna”, a ação que interrompe é:",
+      "answer": "on sonna",
+      "wrong": [
+        {
+          "text": "il lisait",
+          "note": "É o cenário."
+        },
+        {
+          "text": "quand",
+          "note": "É só o conector."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait descreve o cenário; passé simple faz a ação avançar.",
+        "example": {
+          "target": "La maison dormait ; soudain, on frappa.",
+          "native": "A casa dormia; de repente, bateram."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Tel un voleur” significa:",
+      "answer": "como um ladrão",
+      "wrong": [
+        {
+          "text": "um ladrão qualquer",
+          "note": "Seria n'importe quel voleur."
+        },
+        {
+          "text": "tão ladrão",
+          "note": "Tel compara."
+        }
+      ],
+      "why": {
+        "rule": "Tel concorda com o nome: tel un roi, telle une reine.",
+        "example": {
+          "target": "La ville, telle qu'il la vit, était grise.",
+          "native": "A cidade, tal como ele a viu, era cinzenta."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ce fus une belle journée.",
+      "native": "Foi um belo dia.",
+      "accepted": [
+        "Ce fut une belle journée"
+      ],
+      "traps": [
+        {
+          "match": "Ce fit une belle journée",
+          "note": "Être: ce fut."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Elle vint sans prévenir.",
+          "native": "Ela veio sem avisar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Au loin chantaient un coq.",
+      "native": "Ao longe cantava um galo.",
+      "accepted": [
+        "Au loin chantait un coq"
+      ],
+      "traps": [
+        {
+          "match": "Au loin chanter un coq",
+          "note": "Precisa do verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita, o sujeito pode vir depois do verbo após lugar, tempo ou citação.",
+        "example": {
+          "target": "Au loin brillait une lumière.",
+          "native": "Ao longe brilhava uma luz."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Après qu'il soit parti, on respira.",
+      "native": "Depois que ele partiu, respiramos aliviados.",
+      "accepted": [
+        "Après qu'il fut parti on respira"
+      ],
+      "traps": [
+        {
+          "match": "Après qu'il est parti on respira",
+          "note": "Numa narrativa literária: fut parti."
+        }
+      ],
+      "why": {
+        "rule": "Après que e dès que pedem indicativo, inclusive nos tempos literários.",
+        "example": {
+          "target": "Quand il eut bu, il parla.",
+          "native": "Depois de beber, ele falou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles partiram ao amanhecer. (narrativa)",
+      "tokens": [
+        "Ils",
+        "partirent",
+        "à",
+        "l'aube",
+        "sont",
+        "partaient",
+        "au"
+      ],
+      "accepted": [
+        "Ils partirent à l'aube"
+      ],
+      "traps": [
+        {
+          "match": "Ils partaient à l'aube",
+          "note": "Ação única: passé simple."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Elle ne répondit pas.",
+          "native": "Ela não respondeu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Chovia quando ele chegou. (narrativa)",
+      "tokens": [
+        "Il",
+        "pleuvait",
+        "quand",
+        "il",
+        "arriva",
+        "plut",
+        "arrivait",
+        "où"
+      ],
+      "accepted": [
+        "Il pleuvait quand il arriva"
+      ],
+      "traps": [
+        {
+          "match": "Il plut quand il arrivait",
+          "note": "Cenário no imparfait."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait descreve o cenário; passé simple faz a ação avançar.",
+        "example": {
+          "target": "Elle lisait lorsque la lampe s'éteignit.",
+          "native": "Ela lia quando a lâmpada se apagou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ao longe brilhava uma luz.",
+      "tokens": [
+        "Au",
+        "loin",
+        "brillait",
+        "une",
+        "lumière",
+        "brillant",
+        "près",
+        "un"
+      ],
+      "accepted": [
+        "Au loin brillait une lumière"
+      ],
+      "traps": [
+        {
+          "match": "Au loin brillaient une lumière",
+          "note": "Sujeito singular."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita, o sujeito pode vir depois do verbo após lugar, tempo ou citação.",
+        "example": {
+          "target": "« Jamais », répondit la vieille dame.",
+          "native": "“Jamais”, respondeu a velha senhora."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele teve uma ideia. (passé simple)",
+      "accepted": [
+        "Il eut une idée"
+      ],
+      "traps": [
+        {
+          "match": "Il a eu une idée",
+          "note": "O enunciado pede o passé simple."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Ce fut un long hiver.",
+          "native": "Foi um longo inverno."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela não parava de cantar.",
+      "accepted": [
+        "Elle {ne cessait de|n'arrêtait pas de} chanter"
+      ],
+      "traps": [
+        {
+          "match": "Elle ne cessait à chanter",
+          "note": "Cesser de."
+        }
+      ],
+      "why": {
+        "rule": "Na língua literária, ne sozinho pode negar com pouvoir, oser, savoir e cesser.",
+        "example": {
+          "target": "Elle ne cessait de chanter.",
+          "native": "Ela não parava de cantar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tamanha audácia surpreende.",
+      "accepted": [
+        "Une telle audace {surprend|étonne}"
+      ],
+      "traps": [
+        {
+          "match": "Un tel audace surprend",
+          "note": "Audace é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Tel concorda com o nome: tel un roi, telle une reine.",
+        "example": {
+          "target": "Il avançait, tel un roi.",
+          "native": "Ele avançava como um rei."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um pai lê uma história.",
+      "lines": [
+        {
+          "who": "Enfant",
+          "text": "Ça veut dire quoi, « il courut » ?"
+        }
+      ],
+      "answer": "Qu'il a couru, mais dans un livre.",
+      "wrong": [
+        {
+          "text": "Qu'il courra bientôt.",
+          "note": "É passado."
+        },
+        {
+          "text": "Que courir il veut.",
+          "note": "Vouloir não aparece na frase."
+        }
+      ],
+      "followUp": {
+        "who": "Enfant",
+        "text": "Les livres ont leurs manières."
+      },
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Ils partirent à l'aube.",
+          "native": "Eles partiram ao amanhecer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa visita a um casarão.",
+      "lines": [
+        {
+          "who": "Visiteur",
+          "text": "Qui habitait cette demeure jadis ?"
+        }
+      ],
+      "answer": "Je ne saurais vous le dire avec certitude.",
+      "wrong": [
+        {
+          "text": "Je ne saurai lui dire vous.",
+          "note": "A ordem e o modo estão errados."
+        },
+        {
+          "text": "Je sais pas jadis habiter.",
+          "note": "A frase está desarticulada."
+        }
+      ],
+      "followUp": {
+        "who": "Visiteur",
+        "text": "Vous êtes pourtant le guide."
+      },
+      "why": {
+        "rule": "Na língua literária, ne sozinho pode negar com pouvoir, oser, savoir e cesser.",
+        "example": {
+          "target": "Je ne saurais le dire.",
+          "native": "Não saberia dizê-lo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il s'arrêta sur le seuil et tressaillit.",
+      "accepted": [
+        "Ele {parou|se deteve} {na soleira|no limiar|à porta} e {estremeceu|teve um sobressalto}"
+      ],
+      "traps": [
+        {
+          "match": "Ele vai parar na soleira amanhã",
+          "note": "Verbos no passado."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Il entra et s'assit.",
+          "native": "Ele entrou e se sentou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ce fut naguère une maison pleine de vie.",
+      "accepted": [
+        "{Há pouco tempo|Não faz muito tempo|Ainda há pouco}, {essa |esta |}{foi|era} uma casa cheia de vida",
+        "{Essa|Esta} {foi|era}, {há pouco tempo|não faz muito tempo}, uma casa cheia de vida"
+      ],
+      "traps": [
+        {
+          "match": "Essa casa nunca teve vida",
+          "note": "Fut: foi."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Il eut soudain peur.",
+          "native": "Ele teve medo de repente."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il neigeait sans bruit lorsque la voisine décida d'essayer son nouveau tambour.",
+      "question": "O que quebrou o silêncio da neve?",
+      "answer": "O tambor da vizinha",
+      "wrong": [
+        {
+          "text": "O vento",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "A neve",
+          "note": "Ela caía sem barulho."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait descreve o cenário; passé simple faz a ação avançar.",
+        "example": {
+          "target": "Il pleuvait quand il arriva.",
+          "native": "Chovia quando ele chegou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le professeur entra, posa sa serviette, ouvrit son cahier et s'endormit.",
+      "question": "O que o professor fez por último?",
+      "answer": "Adormeceu",
+      "wrong": [
+        {
+          "text": "Deu a aula",
+          "note": "Ele dormiu."
+        },
+        {
+          "text": "Saiu da sala",
+          "note": "Ele ficou."
+        }
+      ],
+      "why": {
+        "rule": "O passé simple narra por escrito; na conversa usa-se o passé composé.",
+        "example": {
+          "target": "Elle ne répondit pas.",
+          "native": "Ela não respondeu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dès qu'il eut terminé son régime, le boulanger vit ses bénéfices remonter.",
+      "question": "Quem voltou a lucrar?",
+      "answer": "O padeiro",
+      "wrong": [
+        {
+          "text": "O médico",
+          "note": "Não se fala em médico."
+        },
+        {
+          "text": "O cliente",
+          "note": "Quem lucra é o padeiro."
+        }
+      ],
+      "why": {
+        "rule": "Après que e dès que pedem indicativo, inclusive nos tempos literários.",
+        "example": {
+          "target": "Dès qu'il eut fini, il sortit.",
+          "native": "Assim que terminou, saiu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Elle eut alors une idée lumineuse.",
+      "native": "Ela teve então uma ideia luminosa.",
+      "accepted": [
+        "Elle eut alors une idée lumineuse."
+      ],
+      "traps": [
+        {
+          "match": "Elle eut alors une idée lugubre",
+          "note": "Lumineuse é “luminosa”."
+        }
+      ],
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Elle vint sans prévenir.",
+          "native": "Ela veio sem avisar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vint enfin le jour du départ.",
+      "native": "Chegou enfim o dia da partida.",
+      "accepted": [
+        "Vint enfin le jour du départ."
+      ],
+      "traps": [
+        {
+          "match": "Vingt enfin le jour du départ",
+          "note": "Vint é o verbo venir."
+        }
+      ],
+      "why": {
+        "rule": "Na escrita, o sujeito pode vir depois do verbo após lugar, tempo ou citação.",
+        "example": {
+          "target": "Alors commença le silence.",
+          "native": "Então começou o silêncio."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nul n'osait interrompre le vieil homme.",
+      "native": "Ninguém ousava interromper o velho.",
+      "accepted": [
+        "Nul n'osait interrompre le vieil homme."
+      ],
+      "traps": [
+        {
+          "match": "Nul n'osait interrompre le vieil arme",
+          "note": "Homme é “homem”."
+        }
+      ],
+      "why": {
+        "rule": "Na língua literária, ne sozinho pode negar com pouvoir, oser, savoir e cesser.",
+        "example": {
+          "target": "Il n'osait l'avouer.",
+          "native": "Ele não ousava confessar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il vint, il vit, il repartit.",
+      "native": "Ele veio, viu e foi embora.",
+      "why": {
+        "rule": "Formas irregulares: il fut (être), il eut (avoir), il fit (faire), il vint (venir).",
+        "example": {
+          "target": "Ce fut un long hiver.",
+          "native": "Foi um longo inverno."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Alors commença la longue attente.",
+      "native": "Então começou a longa espera.",
+      "why": {
+        "rule": "Na escrita, o sujeito pode vir depois do verbo após lugar, tempo ou citação.",
+        "example": {
+          "target": "Au loin brillait une lumière.",
+          "native": "Ao longe brilhava uma luz."
+        }
+      }
+    }
+  ]
+}

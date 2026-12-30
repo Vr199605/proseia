@@ -1,0 +1,837 @@
+{
+  "id": "fr-c1-p5",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-c1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Nous prions notre aimable clientèle de ne point nourrir le chat, qui le nie.",
+      "question": "O que se pede?",
+      "answer": "Que não alimentem o gato",
+      "wrong": [
+        {
+          "text": "Que alimentem o gato",
+          "note": "Há negação."
+        },
+        {
+          "text": "Que adotem o gato",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia muda de palavra conforme o registro.",
+        "example": {
+          "target": "J'en ai assez.",
+          "native": "Para mim chega."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sport",
+      "text": "Après la finale, l'entraîneur avait le cafard. Ses joueurs, eux, dansaient : ils n'avaient pas compris le score.",
+      "question": "Como estava o treinador?",
+      "answer": "Abatido",
+      "wrong": [
+        {
+          "text": "Eufórico",
+          "note": "Avoir le cafard é tristeza."
+        },
+        {
+          "text": "Doente do estômago",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "Il a le bras long.",
+          "native": "Ele tem muita influência."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Témoignage",
+      "text": "Je me suis laissé convaincre d'adopter un chiot. Depuis, c'est lui qui me promène.",
+      "question": "Como a pessoa passou a ter o cachorro?",
+      "answer": "Foi convencida",
+      "wrong": [
+        {
+          "text": "Recusou a adoção",
+          "note": "Deixou-se convencer."
+        },
+        {
+          "text": "Encontrou na rua",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Se laisser e se faire + infinitivo têm sentido passivo.",
+        "example": {
+          "target": "Il s'est fait avoir.",
+          "native": "Ele foi enganado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Économie",
+      "text": "Avec ce salaire, il a de quoi vivre, pourvu qu'il ne mange que le mardi.",
+      "question": "O salário é suficiente?",
+      "answer": "Claramente não",
+      "wrong": [
+        {
+          "text": "É generoso",
+          "note": "A condição é absurda."
+        },
+        {
+          "text": "É pago na terça",
+          "note": "Fala de comer."
+        }
+      ],
+      "why": {
+        "rule": "De quoi + infinitivo: o bastante para.",
+        "example": {
+          "target": "Il y a de quoi rire.",
+          "native": "Há motivo para rir."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Um e-mail formal: « Je vous serais ___ de me répondre. »",
+      "native": "Ficaria grato se me respondesse.",
+      "options": [
+        "reconnaissant",
+        "sympa",
+        "cool"
+      ],
+      "accepted": [
+        "reconnaissant"
+      ],
+      "traps": [
+        {
+          "match": "sympa",
+          "note": "É familiar."
+        },
+        {
+          "match": "cool",
+          "note": "É gíria."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia muda de palavra conforme o registro.",
+        "example": {
+          "target": "Je suis excédé.",
+          "native": "Estou exasperado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu as ___ sourire, je sais tout.",
+      "native": "Pode sorrir à vontade, eu sei de tudo.",
+      "options": [
+        "beau",
+        "bel",
+        "bien"
+      ],
+      "accepted": [
+        "beau"
+      ],
+      "traps": [
+        {
+          "match": "bel",
+          "note": "A locução é avoir beau."
+        },
+        {
+          "match": "bien",
+          "note": "Avoir bien sourire não existe."
+        }
+      ],
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "Vous aurez beau insister, c'est non.",
+          "native": "Por mais que insista, é não."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ___ suis enfin sorti.",
+      "native": "Finalmente consegui me virar.",
+      "options": [
+        "m'en",
+        "s'en",
+        "m'y"
+      ],
+      "accepted": [
+        "m'en"
+      ],
+      "traps": [
+        {
+          "match": "s'en",
+          "note": "Com je o pronome é me, que vira m'."
+        },
+        {
+          "match": "m'y",
+          "note": "A expressão usa en."
+        }
+      ],
+      "why": {
+        "rule": "Muitas expressões trazem en e y sem referente claro.",
+        "example": {
+          "target": "Je m'en sors.",
+          "native": "Eu me viro."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il n'a pas de ___ payer le loyer.",
+      "native": "Ele não tem como pagar o aluguel.",
+      "options": [
+        "quoi",
+        "que",
+        "qui"
+      ],
+      "accepted": [
+        "quoi"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "De quoi."
+        },
+        {
+          "match": "qui",
+          "note": "De quoi."
+        }
+      ],
+      "why": {
+        "rule": "De quoi + infinitivo: o bastante para.",
+        "example": {
+          "target": "Il n'a pas de quoi vivre.",
+          "native": "Ele não tem com que viver."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Couper les cheveux en quatre” é:",
+      "answer": "complicar à toa",
+      "wrong": [
+        {
+          "text": "economizar muito",
+          "note": "Não se trata de dinheiro."
+        },
+        {
+          "text": "cortar o cabelo curto",
+          "note": "Sentido figurado."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "Il pleut des cordes.",
+          "native": "Chove a cântaros."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na fala informal, qual palavra costuma cair?",
+      "answer": "ne",
+      "wrong": [
+        {
+          "text": "pas",
+          "note": "É o pas que carrega a negação."
+        },
+        {
+          "text": "je",
+          "note": "Pode se reduzir, mas não some."
+        }
+      ],
+      "why": {
+        "rule": "Na fala informal o ne cai; na escrita formal ele fica.",
+        "example": {
+          "target": "Je sais pas.",
+          "native": "Sei não."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual palavra é familiar?",
+      "answer": "boulot",
+      "wrong": [
+        {
+          "text": "emploi",
+          "note": "É de registro cuidado."
+        },
+        {
+          "text": "travail",
+          "note": "É corrente."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia muda de palavra conforme o registro.",
+        "example": {
+          "target": "J'en ai marre.",
+          "native": "Estou de saco cheio."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "J'ai beau que je cours, je rate le bus.",
+      "native": "Por mais que eu corra, perco o ônibus.",
+      "accepted": [
+        "J'ai beau courir je rate le bus"
+      ],
+      "traps": [
+        {
+          "match": "J'ai beau cours je rate le bus",
+          "note": "Infinitivo: courir."
+        }
+      ],
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "J'ai beau chercher, je ne trouve pas.",
+          "native": "Por mais que eu procure, não acho."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle s'a fait avoir par un vendeur.",
+      "native": "Ela foi enganada por um vendedor.",
+      "accepted": [
+        "Elle s'est fait avoir par un vendeur"
+      ],
+      "traps": [
+        {
+          "match": "Elle s'est faite eue par un vendeur",
+          "note": "A forma é fait avoir, invariável."
+        }
+      ],
+      "why": {
+        "rule": "Se laisser e se faire + infinitivo têm sentido passivo.",
+        "example": {
+          "target": "Elle s'est laissé convaincre.",
+          "native": "Ela se deixou convencer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il s'en est fallu à peu.",
+      "native": "Foi por pouco.",
+      "accepted": [
+        "Il s'en est fallu de peu"
+      ],
+      "traps": [
+        {
+          "match": "Il s'en est fallu pour peu",
+          "note": "De peu."
+        }
+      ],
+      "why": {
+        "rule": "Il s'en faut de peu: por pouco. Il n'en reste pas moins que: nem por isso deixa de.",
+        "example": {
+          "target": "Il s'en est fallu de peu qu'il tombe.",
+          "native": "Por pouco ele não caiu."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por mais que eu procure, não acho.",
+      "tokens": [
+        "J'ai",
+        "beau",
+        "chercher",
+        "je",
+        "ne",
+        "trouve",
+        "pas",
+        "que",
+        "cherche",
+        "bien"
+      ],
+      "accepted": [
+        "J'ai beau chercher je ne trouve pas"
+      ],
+      "traps": [
+        {
+          "match": "J'ai beau cherche je ne trouve pas",
+          "note": "Infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "Il a beau dire, il reste.",
+          "native": "Diga o que disser, ele fica."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por pouco ele não caiu.",
+      "tokens": [
+        "Il",
+        "s'en",
+        "est",
+        "fallu",
+        "de",
+        "peu",
+        "qu'il",
+        "tombe",
+        "a",
+        "failli",
+        "pas"
+      ],
+      "accepted": [
+        "Il s'en est fallu de peu qu'il tombe"
+      ],
+      "traps": [
+        {
+          "match": "Il s'en a fallu de peu qu'il tombe",
+          "note": "Pronominal usa être."
+        }
+      ],
+      "why": {
+        "rule": "Il s'en faut de peu: por pouco. Il n'en reste pas moins que: nem por isso deixa de.",
+        "example": {
+          "target": "Il n'en reste pas moins que c'est cher.",
+          "native": "Nem por isso deixa de ser caro."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele me deu um bolo.",
+      "tokens": [
+        "Il",
+        "m'a",
+        "posé",
+        "un",
+        "lapin",
+        "donné",
+        "gâteau",
+        "le"
+      ],
+      "accepted": [
+        "Il m'a posé un lapin"
+      ],
+      "traps": [
+        {
+          "match": "Il m'a donné un lapin",
+          "note": "A expressão usa poser."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "C'est la goutte d'eau.",
+          "native": "É a gota d'água."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Diga o que disser, ele fica.",
+      "accepted": [
+        "Il a beau dire il reste"
+      ],
+      "traps": [
+        {
+          "match": "Il a beau que dire il reste",
+          "note": "Sem que."
+        }
+      ],
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "Vous aurez beau insister, c'est non.",
+          "native": "Por mais que insista, é não."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pronto, terminei!",
+      "accepted": [
+        "Ça y est j'ai {fini|terminé}"
+      ],
+      "traps": [
+        {
+          "match": "Ça est j'ai fini",
+          "note": "Falta o y."
+        }
+      ],
+      "why": {
+        "rule": "Muitas expressões trazem en e y sem referente claro.",
+        "example": {
+          "target": "Je n'en peux plus.",
+          "native": "Não aguento mais."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Este vinho desce bem.",
+      "accepted": [
+        "Ce vin se {laisse boire|boit bien|boit facilement}"
+      ],
+      "traps": [
+        {
+          "match": "Ce vin laisse boire",
+          "note": "Falta se."
+        }
+      ],
+      "why": {
+        "rule": "Se laisser e se faire + infinitivo têm sentido passivo.",
+        "example": {
+          "target": "Il s'est fait avoir.",
+          "native": "Ele foi enganado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um telefonema formal.",
+      "lines": [
+        {
+          "who": "Secrétaire",
+          "text": "Qui dois-je annoncer ?"
+        }
+      ],
+      "answer": "Monsieur Lebon, de la part de la mairie.",
+      "wrong": [
+        {
+          "text": "C'est moi, quoi.",
+          "note": "É brusco e familiar."
+        },
+        {
+          "text": "Annoncer Lebon moi la mairie de.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Secrétaire",
+        "text": "Veuillez patienter, je vous prie."
+      },
+      "why": {
+        "rule": "A mesma ideia muda de palavra conforme o registro.",
+        "example": {
+          "target": "J'en ai assez.",
+          "native": "Para mim chega."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A dieta.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Alors, ce régime ?"
+        }
+      ],
+      "answer": "J'ai beau faire, la boulangerie m'appelle.",
+      "wrong": [
+        {
+          "text": "J'ai beau que faire, appelle.",
+          "note": "Sem que."
+        },
+        {
+          "text": "Beau la boulangerie je fais.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Change de trottoir."
+      },
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "J'ai beau chercher, je ne trouve pas.",
+          "native": "Por mais que eu procure, não acho."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ne coupons pas les cheveux en quatre.",
+      "accepted": [
+        "{Não vamos complicar|Não compliquemos|Não vamos complicar à toa|Não compliquemos à toa|Deixemos de picuinhas}"
+      ],
+      "traps": [
+        {
+          "match": "Vamos cortar o cabelo",
+          "note": "É uma expressão: complicar à toa."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "Il a le bras long.",
+          "native": "Ele tem muita influência."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il est charmant ; il n'en reste pas moins qu'il a menti.",
+      "accepted": [
+        "Ele é {encantador|simpático|charmoso}; {nem por isso deixa de ter mentido|mas isso não apaga o fato de que mentiu|ainda assim mentiu|mesmo assim, ele mentiu|contudo, mentiu}"
+      ],
+      "traps": [
+        {
+          "match": "Ele é encantador e sincero",
+          "note": "Menti é “mentiu”."
+        }
+      ],
+      "why": {
+        "rule": "Il s'en faut de peu: por pouco. Il n'en reste pas moins que: nem por isso deixa de.",
+        "example": {
+          "target": "Il s'en faut de beaucoup.",
+          "native": "Falta muito para isso."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon patron dit « ne vous en faites pas » juste avant d'annoncer trois dossiers urgents.",
+      "question": "O que costuma vir depois de “não se preocupe”?",
+      "answer": "Três processos urgentes",
+      "wrong": [
+        {
+          "text": "Uma folga",
+          "note": "Vem mais trabalho."
+        },
+        {
+          "text": "Um aumento",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Muitas expressões trazem en e y sem referente claro.",
+        "example": {
+          "target": "Je m'en sors.",
+          "native": "Eu me viro."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il pleuvait des cordes, et mon voisin arrosait quand même ses tomates, par principe.",
+      "question": "O que o vizinho fez?",
+      "answer": "Regou as plantas apesar do temporal",
+      "wrong": [
+        {
+          "text": "Estendeu uma corda",
+          "note": "Des cordes é chuva forte."
+        },
+        {
+          "text": "Ficou em casa",
+          "note": "Ele regava."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "Il pleut des cordes.",
+          "native": "Chove a cântaros."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'sais pas, moi, demande à ta mère, elle a toujours une idée.",
+      "question": "A quem se deve perguntar?",
+      "answer": "À mãe",
+      "wrong": [
+        {
+          "text": "Ao próprio falante",
+          "note": "Ele não sabe."
+        },
+        {
+          "text": "A ninguém",
+          "note": "Manda perguntar à mãe."
+        }
+      ],
+      "why": {
+        "rule": "Na fala informal o ne cai; na escrita formal ele fica.",
+        "example": {
+          "target": "Je ne sais pas.",
+          "native": "Não sei."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je vous saurais gré de me tenir informé.",
+      "native": "Eu lhe ficaria grato se me mantivesse informado.",
+      "accepted": [
+        "Je vous saurais gré de me tenir informé."
+      ],
+      "traps": [
+        {
+          "match": "Je vous saurais gré de me tenir en forme",
+          "note": "Informé é “informado”."
+        }
+      ],
+      "why": {
+        "rule": "A mesma ideia muda de palavra conforme o registro.",
+        "example": {
+          "target": "Je suis excédé.",
+          "native": "Estou exasperado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Elle a son franc-parler, c'est le moins qu'on puisse dire.",
+      "native": "Ela é franca, para dizer o mínimo.",
+      "accepted": [
+        "Elle a son franc-parler, c'est le moins qu'on puisse dire."
+      ],
+      "traps": [
+        {
+          "match": "Elle a son franc par les, c'est le moins qu'on puisse dire",
+          "note": "Franc-parler: franqueza."
+        }
+      ],
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "C'est la goutte d'eau.",
+          "native": "É a gota d'água."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous avons beau être prudents, les erreurs arrivent.",
+      "native": "Por mais cautelosos que sejamos, os erros acontecem.",
+      "accepted": [
+        "Nous avons beau être prudents, les erreurs arrivent."
+      ],
+      "traps": [
+        {
+          "match": "Nous avons beau être présidents, les erreurs arrivent",
+          "note": "Prudents é “cautelosos”."
+        }
+      ],
+      "why": {
+        "rule": "Ça a beau, avoir beau + infinitivo: por mais que.",
+        "example": {
+          "target": "Il a beau dire, il reste.",
+          "native": "Diga o que disser, ele fica."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je n'en peux vraiment plus.",
+      "native": "Realmente não aguento mais.",
+      "why": {
+        "rule": "Muitas expressões trazem en e y sem referente claro.",
+        "example": {
+          "target": "Ça y est !",
+          "native": "Pronto!"
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Revenons à nos moutons.",
+      "native": "Voltemos ao assunto.",
+      "why": {
+        "rule": "Expressões imagéticas não se traduzem palavra por palavra.",
+        "example": {
+          "target": "Il a le bras long.",
+          "native": "Ele tem muita influência."
+        }
+      }
+    }
+  ]
+}

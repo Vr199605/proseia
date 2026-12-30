@@ -1,0 +1,838 @@
+{
+  "id": "fr-c1-p7",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-c1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Actualité",
+      "text": "D'après la mairie, les travaux finiront en juin. Aux yeux des commerçants, la question est de savoir de quelle année.",
+      "question": "O que os comerciantes pensam?",
+      "answer": "Duvidam do prazo",
+      "wrong": [
+        {
+          "text": "Confiam plenamente",
+          "note": "Ironizam o ano."
+        },
+        {
+          "text": "Querem mais obras",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "Aux yeux des chercheurs, c'est insuffisant.",
+          "native": "Para os pesquisadores, é insuficiente."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lecture",
+      "text": "L'auteur ne nie pas les progrès ; il les juge seulement trop lents et préconise d'agir en amont.",
+      "question": "Qual é a posição?",
+      "answer": "Reconhece avanços, mas quer agir antes",
+      "wrong": [
+        {
+          "text": "Nega qualquer progresso",
+          "note": "Ele não nega."
+        },
+        {
+          "text": "Recomenda esperar",
+          "note": "Recomenda agir."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "Elle nuance cette affirmation.",
+          "native": "Ela matiza essa afirmação."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chiffres",
+      "text": "La baisse du chômage, réelle, s'accompagne d'une hausse des contrats très courts. Le bilan reste donc partiel.",
+      "question": "Por que o balanço é parcial?",
+      "answer": "Cresceram os contratos muito curtos",
+      "wrong": [
+        {
+          "text": "O desemprego subiu",
+          "note": "Caiu."
+        },
+        {
+          "text": "Não há números",
+          "note": "Há números."
+        }
+      ],
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "La mise en place prendra un an.",
+          "native": "A implantação levará um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Débat",
+      "text": "La publicité ciblée aide le consommateur, si tant est qu'acheter trois grille-pain soit une aide.",
+      "question": "O que o autor pensa da publicidade?",
+      "answer": "Duvida de sua utilidade",
+      "wrong": [
+        {
+          "text": "Acha muito útil",
+          "note": "A ironia dos três torradores."
+        },
+        {
+          "text": "Quer comprar torradeiras",
+          "note": "Não é o ponto."
+        }
+      ],
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Si tant est qu'il existe un lien, il est faible.",
+          "native": "Se é que existe uma ligação, ela é fraca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aux ___ de mes parents, j'ai toujours dix ans.",
+      "native": "Para meus pais, continuo com dez anos.",
+      "options": [
+        "yeux",
+        "œil",
+        "vues"
+      ],
+      "accepted": [
+        "yeux"
+      ],
+      "traps": [
+        {
+          "match": "œil",
+          "note": "A expressão é aux yeux de."
+        },
+        {
+          "match": "vues",
+          "note": "Não forma a expressão."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "Selon l'auteur, rien ne prouve ce lien.",
+          "native": "Segundo o autor, nada prova essa ligação."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "L'___ du télétravail a changé les villes.",
+      "native": "A expansão do teletrabalho mudou as cidades.",
+      "options": [
+        "essor",
+        "hausse",
+        "augmenter"
+      ],
+      "accepted": [
+        "essor"
+      ],
+      "traps": [
+        {
+          "match": "hausse",
+          "note": "Hausse é feminino e não admite l'."
+        },
+        {
+          "match": "augmenter",
+          "note": "Depois do artigo vem um substantivo."
+        }
+      ],
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "La hausse des prix inquiète.",
+          "native": "A alta dos preços preocupa."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quant ___ délais, ils sont tenus.",
+      "native": "Quanto aos prazos, estão sendo cumpridos.",
+      "options": [
+        "aux",
+        "des",
+        "les"
+      ],
+      "accepted": [
+        "aux"
+      ],
+      "traps": [
+        {
+          "match": "des",
+          "note": "Quant à + les = aux."
+        },
+        {
+          "match": "les",
+          "note": "Falta a preposição à."
+        }
+      ],
+      "why": {
+        "rule": "En revanche, quant à e tandis que organizam a comparação.",
+        "example": {
+          "target": "Le premier approuve, tandis que le second doute.",
+          "native": "O primeiro aprova, enquanto o segundo duvida."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si tant est que vous ___ raison, que faire ? (avoir)",
+      "native": "Se é que o senhor tem razão, o que fazer?",
+      "options": [
+        "ayez",
+        "avez",
+        "aurez"
+      ],
+      "accepted": [
+        "ayez"
+      ],
+      "traps": [
+        {
+          "match": "avez",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "aurez",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Il viendra, si tant est qu'il le puisse.",
+          "native": "Ele virá, se é que pode."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Numa síntese francesa, o autor deve:",
+      "answer": "confrontar as fontes sem opinar",
+      "wrong": [
+        {
+          "text": "dar sua opinião em cada parágrafo",
+          "note": "A síntese é neutra."
+        },
+        {
+          "text": "copiar trechos longos",
+          "note": "Deve reformular."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "À en croire le rapport, tout va bien.",
+          "native": "A crer no relatório, tudo vai bem."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O nome correspondente a “diminuer” é:",
+      "answer": "la baisse",
+      "wrong": [
+        {
+          "text": "le diminuement",
+          "note": "Essa forma não se usa: la baisse ou la diminution."
+        },
+        {
+          "text": "la hausse",
+          "note": "Hausse é alta."
+        }
+      ],
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "L'abandon du projet surprend.",
+          "native": "O abandono do projeto surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Si tant est que” significa:",
+      "answer": "se é que",
+      "wrong": [
+        {
+          "text": "tanto que",
+          "note": "Seria tant et si bien que."
+        },
+        {
+          "text": "a tal ponto que",
+          "note": "Seria au point que."
+        }
+      ],
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Si tant est que cela serve, essayons.",
+          "native": "Se é que isso serve, tentemos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Selon à en croire le guide, c'est fermé.",
+      "native": "A crer no guia, está fechado.",
+      "accepted": [
+        "À en croire le guide c'est fermé",
+        "Selon le guide c'est fermé"
+      ],
+      "traps": [
+        {
+          "match": "À en croyant le guide c'est fermé",
+          "note": "À en croire."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "Aux yeux des chercheurs, c'est insuffisant.",
+          "native": "Para os pesquisadores, é insuficiente."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le rapport préconise à une réforme.",
+      "native": "O relatório recomenda uma reforma.",
+      "accepted": [
+        "Le rapport préconise une réforme"
+      ],
+      "traps": [
+        {
+          "match": "Le rapport préconise de une réforme",
+          "note": "Objeto direto."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "Ils réfutent cette thèse.",
+          "native": "Eles refutam essa tese."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La déclin du commerce inquiète.",
+      "native": "O declínio do comércio preocupa.",
+      "accepted": [
+        "Le déclin du commerce inquiète"
+      ],
+      "traps": [
+        {
+          "match": "Les déclin du commerce inquiète",
+          "note": "Masculino singular: le déclin."
+        }
+      ],
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "La mise en place prendra un an.",
+          "native": "A implantação levará um ano."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "A cidade, por outro lado, se opõe.",
+      "tokens": [
+        "La",
+        "ville",
+        "en",
+        "revanche",
+        "s'oppose",
+        "par",
+        "contraire",
+        "se"
+      ],
+      "accepted": [
+        "La ville en revanche s'oppose"
+      ],
+      "traps": [
+        {
+          "match": "La ville en revanche oppose",
+          "note": "Falta se."
+        }
+      ],
+      "why": {
+        "rule": "En revanche, quant à e tandis que organizam a comparação.",
+        "example": {
+          "target": "Quant aux chiffres, ils concordent.",
+          "native": "Quanto aos números, eles concordam."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se é que isso serve, tentemos.",
+      "tokens": [
+        "Si",
+        "tant",
+        "est",
+        "que",
+        "cela",
+        "serve",
+        "essayons",
+        "tel",
+        "soit",
+        "sert"
+      ],
+      "accepted": [
+        "Si tant est que cela serve essayons"
+      ],
+      "traps": [
+        {
+          "match": "Si tant est que cela sert essayons",
+          "note": "Subjuntivo: serve."
+        }
+      ],
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Si tant est qu'il existe un lien, il est faible.",
+          "native": "Se é que existe uma ligação, ela é fraca."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O mesmo vale para os jovens.",
+      "tokens": [
+        "Il",
+        "en",
+        "va",
+        "de",
+        "même",
+        "pour",
+        "les",
+        "jeunes",
+        "est",
+        "pareil",
+        "au"
+      ],
+      "accepted": [
+        "Il en va de même pour les jeunes"
+      ],
+      "traps": [
+        {
+          "match": "Il en va le même pour les jeunes",
+          "note": "De même."
+        }
+      ],
+      "why": {
+        "rule": "Ainsi que liga como e; de même que significa assim como.",
+        "example": {
+          "target": "De même que l'eau s'épuise, les sols s'appauvrissent.",
+          "native": "Assim como a água se esgota, os solos empobrecem."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A crer no relatório, tudo vai bem.",
+      "accepted": [
+        "À en croire le rapport tout va bien"
+      ],
+      "traps": [
+        {
+          "match": "À croire en le rapport tout va bien",
+          "note": "A fórmula é à en croire."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "Selon l'auteur, rien ne prouve ce lien.",
+          "native": "Segundo o autor, nada prova essa ligação."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O primeiro aprova, enquanto o segundo duvida.",
+      "accepted": [
+        "Le premier approuve {tandis que|alors que} le second doute"
+      ],
+      "traps": [
+        {
+          "match": "Le premier approuve pendant le second doute",
+          "note": "Pendant não liga orações sem que."
+        }
+      ],
+      "why": {
+        "rule": "En revanche, quant à e tandis que organizam a comparação.",
+        "example": {
+          "target": "La ville, en revanche, s'oppose.",
+          "native": "A cidade, por outro lado, se opõe."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles refutam essa tese.",
+      "accepted": [
+        "Ils réfutent cette thèse"
+      ],
+      "traps": [
+        {
+          "match": "Ils réfutent à cette thèse",
+          "note": "Objeto direto."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "L'auteur soutient que la mesure échoue.",
+          "native": "O autor sustenta que a medida fracassa."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Corrigindo um rascunho.",
+      "lines": [
+        {
+          "who": "Tutrice",
+          "text": "Vous écrivez quatre fois « il dit »."
+        }
+      ],
+      "answer": "Je peux varier : il soutient, il souligne, il concède.",
+      "wrong": [
+        {
+          "text": "Je dis varier il beaucoup dit.",
+          "note": "Não se forma frase."
+        },
+        {
+          "text": "Il dit que dit est dit.",
+          "note": "Não resolve a repetição."
+        }
+      ],
+      "followUp": {
+        "who": "Tutrice",
+        "text": "Et il conclut, j'espère."
+      },
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "Elle nuance cette affirmation.",
+          "native": "Ela matiza essa afirmação."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma reunião anual.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "La synthèse sera lue, tu crois ?"
+        }
+      ],
+      "answer": "Si tant est qu'on la reçoive, peut-être.",
+      "wrong": [
+        {
+          "text": "Si tant est qu'on la recevra.",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "text": "Tant que si recevoir.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Envoie au moins le titre."
+      },
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Il viendra, si tant est qu'il le puisse.",
+          "native": "Ele virá, se é que pode."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le second auteur nuance ce constat.",
+      "accepted": [
+        "O segundo autor {matiza|relativiza} {essa|esta} {constatação|conclusão}"
+      ],
+      "traps": [
+        {
+          "match": "O segundo autor nega tudo",
+          "note": "Nuancer é matizar."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "Ils réfutent cette thèse.",
+          "native": "Eles refutam essa tese."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il en va de même pour les petites villes.",
+      "accepted": [
+        "{O mesmo vale|O mesmo se aplica|O mesmo acontece|Dá-se o mesmo|Acontece o mesmo|Vale o mesmo|O mesmo ocorre} {para as|com as|nas} {cidades pequenas|pequenas cidades}"
+      ],
+      "traps": [
+        {
+          "match": "Com as pequenas cidades é o contrário",
+          "note": "De même é “o mesmo”."
+        }
+      ],
+      "why": {
+        "rule": "Ainsi que liga como e; de même que significa assim como.",
+        "example": {
+          "target": "Il en va de même pour les jeunes.",
+          "native": "O mesmo vale para os jovens."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "À en croire mon horoscope, je vais recevoir de l'argent ; à en croire ma banque, c'est l'inverse.",
+      "question": "O que o banco indica?",
+      "answer": "Que sairá dinheiro",
+      "wrong": [
+        {
+          "text": "Que vai receber muito",
+          "note": "É o horóscopo que diz."
+        },
+        {
+          "text": "Que a conta foi fechada",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Para atribuir: selon, d'après, aux yeux de, à en croire.",
+        "example": {
+          "target": "À en croire le rapport, tout va bien.",
+          "native": "A crer no relatório, tudo vai bem."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le directeur concède que la machine est en panne, mais soutient qu'elle n'a jamais mieux gardé le silence.",
+      "question": "O que o diretor admite?",
+      "answer": "Que a máquina está quebrada",
+      "wrong": [
+        {
+          "text": "Que a máquina é barulhenta",
+          "note": "Agora está silenciosa."
+        },
+        {
+          "text": "Que vai comprar outra",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "L'auteur soutient que la mesure échoue.",
+          "native": "O autor sustenta que a medida fracassa."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma sœur adore les synthèses, tandis que son chat préfère s'asseoir dessus.",
+      "question": "O que o gato prefere?",
+      "answer": "Sentar em cima dos resumos",
+      "wrong": [
+        {
+          "text": "Ler as sínteses",
+          "note": "Quem gosta é a irmã."
+        },
+        {
+          "text": "Dormir na cama",
+          "note": "Senta sobre os textos."
+        }
+      ],
+      "why": {
+        "rule": "En revanche, quant à e tandis que organizam a comparação.",
+        "example": {
+          "target": "Le premier approuve, tandis que le second doute.",
+          "native": "O primeiro aprova, enquanto o segundo duvida."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La hausse des loyers pousse les étudiants à partir.",
+      "native": "A alta dos aluguéis leva os estudantes a ir embora.",
+      "accepted": [
+        "La hausse des loyers pousse les étudiants à partir."
+      ],
+      "traps": [
+        {
+          "match": "La hausse des loyers pousse les étudiants à parler",
+          "note": "Partir é “ir embora”."
+        }
+      ],
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "La hausse des prix inquiète.",
+          "native": "A alta dos preços preocupa."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il faut agir en amont, si tant est que ce soit encore possible.",
+      "native": "É preciso agir antes, se é que ainda é possível.",
+      "accepted": [
+        "Il faut agir en amont, si tant est que ce soit encore possible."
+      ],
+      "traps": [
+        {
+          "match": "Il faut agir en amont, si tant est que ce soit encore pénible",
+          "note": "Possible é “possível”."
+        }
+      ],
+      "why": {
+        "rule": "Si tant est que + subjuntivo: se é que.",
+        "example": {
+          "target": "Si tant est que cela serve, essayons.",
+          "native": "Se é que isso serve, tentemos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tout bien considéré, la démarche n'est guère probante.",
+      "native": "Pensando bem, a abordagem não é muito convincente.",
+      "accepted": [
+        "Tout bien considéré, la démarche n'est guère probante."
+      ],
+      "traps": [
+        {
+          "match": "Tout bien considéré, la démarche n'est guerre probante",
+          "note": "Guère: “pouco”."
+        }
+      ],
+      "why": {
+        "rule": "Para concluir: en somme, il ressort de, tout bien considéré.",
+        "example": {
+          "target": "Il ressort de ces textes que rien n'est tranché.",
+          "native": "Desses textos se depreende que nada está decidido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La mise en place prendra du temps.",
+      "native": "A implantação levará tempo.",
+      "why": {
+        "rule": "A escrita acadêmica prefere substantivos: la hausse des prix.",
+        "example": {
+          "target": "L'abandon du projet surprend.",
+          "native": "O abandono do projeto surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "L'auteur souligne l'urgence d'agir.",
+      "native": "O autor destaca a urgência de agir.",
+      "why": {
+        "rule": "Verbos de relato mostram a atitude do autor: affirmer, soutenir, nuancer, réfuter.",
+        "example": {
+          "target": "Elle nuance cette affirmation.",
+          "native": "Ela matiza essa afirmação."
+        }
+      }
+    }
+  ]
+}

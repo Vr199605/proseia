@@ -1,0 +1,833 @@
+{
+  "id": "fr-a2-p2",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "fr-a2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Je suis parti du bureau à six heures. Je suis passé à la pharmacie et je suis arrivé à la maison à sept heures.",
+      "question": "Onde a pessoa passou no caminho?",
+      "answer": "Na farmácia",
+      "wrong": [
+        {
+          "text": "Na padaria",
+          "note": "O texto diz pharmacie."
+        },
+        {
+          "text": "No escritório",
+          "note": "Foi de onde saiu."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Il est parti tôt.",
+          "native": "Ele partiu cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Faire-part",
+      "text": "Notre fille Zoé est née mardi. Elle est déjà devenue la cheffe de la maison.",
+      "question": "Quando Zoé nasceu?",
+      "answer": "Na terça",
+      "wrong": [
+        {
+          "text": "Na segunda",
+          "note": "Mardi é terça."
+        },
+        {
+          "text": "Ontem",
+          "note": "O texto só diz mardi."
+        }
+      ],
+      "why": {
+        "rule": "Com être, o particípio concorda com o sujeito: allé, allée, allés, allées.",
+        "example": {
+          "target": "Elle est allée à Nice.",
+          "native": "Ela foi a Nice."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Récit",
+      "text": "Je me suis couché à minuit et je me suis réveillé à cinq heures. Je ne me suis pas rendormi.",
+      "question": "A pessoa voltou a dormir?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Je ne me suis pas rendormi."
+        },
+        {
+          "text": "Só à meia-noite",
+          "note": "Meia-noite foi quando se deitou."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Elle s'est couchée tard.",
+          "native": "Ela se deitou tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Nous cherchons une personne qui a déjà habité à l'étranger et qui est allée au moins une fois en Italie.",
+      "question": "Que experiência pedem?",
+      "answer": "Ter morado fora e ido à Itália",
+      "wrong": [
+        {
+          "text": "Ter nascido na Itália",
+          "note": "Basta ter ido uma vez."
+        },
+        {
+          "text": "Falar português",
+          "note": "O anúncio não fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Países: en (femininos), au (masculinos), aux (plural). Cidades levam à.",
+        "example": {
+          "target": "Elle est partie aux États-Unis.",
+          "native": "Ela foi para os Estados Unidos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous ___ arrivés à midi.",
+      "native": "Chegamos ao meio-dia.",
+      "options": [
+        "sommes",
+        "avons",
+        "sont"
+      ],
+      "accepted": [
+        "sommes"
+      ],
+      "traps": [
+        {
+          "match": "avons",
+          "note": "Arriver usa être."
+        },
+        {
+          "match": "sont",
+          "note": "Sont é para ils."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Je suis resté chez moi.",
+          "native": "Fiquei em casa."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ses filles sont ___ hier. (venir)",
+      "native": "As filhas dele vieram ontem.",
+      "options": [
+        "venues",
+        "venus",
+        "venue"
+      ],
+      "accepted": [
+        "venues"
+      ],
+      "traps": [
+        {
+          "match": "venus",
+          "note": "Filles é feminino."
+        },
+        {
+          "match": "venue",
+          "note": "Plural: venues."
+        }
+      ],
+      "why": {
+        "rule": "Com être, o particípio concorda com o sujeito: allé, allée, allés, allées.",
+        "example": {
+          "target": "Ils sont partis.",
+          "native": "Eles partiram."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il s'___ réveillé tard.",
+      "native": "Ele acordou tarde.",
+      "options": [
+        "est",
+        "a",
+        "es"
+      ],
+      "accepted": [
+        "est"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": "Pronominais usam être."
+        },
+        {
+          "match": "es",
+          "note": "Es é para tu."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Nous nous sommes promenés.",
+          "native": "Passeamos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle habite ___ Italie.",
+      "native": "Ela mora na Itália.",
+      "options": [
+        "en",
+        "au",
+        "à"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "traps": [
+        {
+          "match": "au",
+          "note": "Italie é feminino: en."
+        },
+        {
+          "match": "à",
+          "note": "País leva en ou au."
+        }
+      ],
+      "why": {
+        "rule": "Países: en (femininos), au (masculinos), aux (plural). Cidades levam à.",
+        "example": {
+          "target": "Je suis allé en France.",
+          "native": "Fui à França."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo usa avoir no passé composé?",
+      "answer": "regarder",
+      "wrong": [
+        {
+          "text": "sortir",
+          "note": "Sair de casa usa être."
+        },
+        {
+          "text": "venir",
+          "note": "Venir usa être."
+        }
+      ],
+      "why": {
+        "rule": "A maioria dos verbos continua com avoir; só o grupo de movimento e os pronominais usam être.",
+        "example": {
+          "target": "Nous avons dormi à l'hôtel.",
+          "native": "Dormimos no hotel."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ele nasceu” é:",
+      "answer": "Il est né.",
+      "wrong": [
+        {
+          "text": "Il a né.",
+          "note": "Naître usa être."
+        },
+        {
+          "text": "Il est naître.",
+          "note": "Particípio: né."
+        }
+      ],
+      "why": {
+        "rule": "Venir, revenir e devenir fazem venu, revenu, devenu; naître faz né; mourir faz mort.",
+        "example": {
+          "target": "Il est venu lundi.",
+          "native": "Ele veio segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A negativa certa é:",
+      "answer": "Elle n'est pas partie.",
+      "wrong": [
+        {
+          "text": "Elle n'a pas partie.",
+          "note": "Partir usa être."
+        },
+        {
+          "text": "Elle ne pas est partie.",
+          "note": "Ne antes do être, pas depois."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, ne… pas envolve o être.",
+        "example": {
+          "target": "Il ne s'est pas réveillé.",
+          "native": "Ele não acordou."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous avons rentré tard.",
+      "native": "Voltamos tarde.",
+      "accepted": [
+        "Nous sommes {rentrés|rentrées} tard"
+      ],
+      "traps": [
+        {
+          "match": "Nous sommes rentrer tard",
+          "note": "Particípio: rentré."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Ils sont arrivés hier.",
+          "native": "Eles chegaram ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mes amis sont parti.",
+      "native": "Meus amigos foram embora.",
+      "accepted": [
+        "Mes amis sont partis"
+      ],
+      "traps": [
+        {
+          "match": "Mes amis sont parties",
+          "note": "Masculino plural: partis."
+        }
+      ],
+      "why": {
+        "rule": "Com être, o particípio concorda com o sujeito: allé, allée, allés, allées.",
+        "example": {
+          "target": "Elles sont venues.",
+          "native": "Elas vieram."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ils ont se baignés.",
+      "native": "Eles entraram no mar.",
+      "accepted": [
+        "Ils se sont baignés"
+      ],
+      "traps": [
+        {
+          "match": "Ils se ont baignés",
+          "note": "Pronominais usam être."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Je me suis levé tôt.",
+          "native": "Levantei cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele ficou na cama.",
+      "tokens": [
+        "Il",
+        "est",
+        "resté",
+        "au",
+        "lit",
+        "a",
+        "rester",
+        "à"
+      ],
+      "accepted": [
+        "Il est resté au lit"
+      ],
+      "traps": [
+        {
+          "match": "Il a resté au lit",
+          "note": "Rester usa être."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Il est parti tôt.",
+          "native": "Ele partiu cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela se levantou cedo.",
+      "tokens": [
+        "Elle",
+        "s'est",
+        "levée",
+        "tôt",
+        "a",
+        "lever",
+        "tard"
+      ],
+      "accepted": [
+        "Elle s'est levée tôt"
+      ],
+      "traps": [
+        {
+          "match": "Elle s'est levé tôt",
+          "note": "Feminino: levée."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Elle s'est couchée tard.",
+          "native": "Ela se deitou tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles moram no exterior.",
+      "tokens": [
+        "Ils",
+        "habitent",
+        "à",
+        "l'étranger",
+        "en",
+        "au",
+        "dans"
+      ],
+      "accepted": [
+        "Ils habitent à l'étranger"
+      ],
+      "traps": [
+        {
+          "match": "Ils habitent en étranger",
+          "note": "A expressão é à l'étranger."
+        }
+      ],
+      "why": {
+        "rule": "Países: en (femininos), au (masculinos), aux (plural). Cidades levam à.",
+        "example": {
+          "target": "Il est allé au Portugal.",
+          "native": "Ele foi a Portugal."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Elas foram embora.",
+      "accepted": [
+        "Elles sont parties"
+      ],
+      "traps": [
+        {
+          "match": "Elles sont partis",
+          "note": "Feminino: parties."
+        }
+      ],
+      "why": {
+        "rule": "Com être, o particípio concorda com o sujeito: allé, allée, allés, allées.",
+        "example": {
+          "target": "Elle est allée à Nice.",
+          "native": "Ela foi a Nice."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele caiu na rua.",
+      "accepted": [
+        "Il est tombé dans la rue"
+      ],
+      "traps": [
+        {
+          "match": "Il a tombé dans la rue",
+          "note": "Tomber usa être."
+        }
+      ],
+      "why": {
+        "rule": "Venir, revenir e devenir fazem venu, revenu, devenu; naître faz né; mourir faz mort.",
+        "example": {
+          "target": "Elle est née en mai.",
+          "native": "Ela nasceu em maio."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela não saiu.",
+      "accepted": [
+        "Elle n'est pas sortie"
+      ],
+      "traps": [
+        {
+          "match": "Elle n'a pas sorti",
+          "note": "Sair de casa usa être."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, ne… pas envolve o être.",
+        "example": {
+          "target": "Je ne suis pas sorti.",
+          "native": "Não saí."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam quanto tempo você ficou.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu es resté combien de temps ?"
+        }
+      ],
+      "answer": "Je suis resté pendant cinq jours.",
+      "wrong": [
+        {
+          "text": "J'ai resté cinq jours.",
+          "note": "Rester usa être."
+        },
+        {
+          "text": "Je suis resté en cinq jours.",
+          "note": "Duração: pendant."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "C'est court."
+      },
+      "why": {
+        "rule": "Pendant indica duração; en indica o ano ou o mês.",
+        "example": {
+          "target": "Nous sommes partis en été.",
+          "native": "Partimos no verão."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam para onde você foi.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Vous êtes allé où cet été ?"
+        }
+      ],
+      "answer": "Je suis allé au Brésil.",
+      "wrong": [
+        {
+          "text": "Je suis allé en Brésil.",
+          "note": "Brésil é masculino: au."
+        },
+        {
+          "text": "J'ai allé au Brésil.",
+          "note": "Aller usa être."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Quelle chance !"
+      },
+      "why": {
+        "rule": "Países: en (femininos), au (masculinos), aux (plural). Cidades levam à.",
+        "example": {
+          "target": "Elle est partie aux États-Unis.",
+          "native": "Ela foi para os Estados Unidos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le train est entré en gare.",
+      "accepted": [
+        "O trem {entrou|chegou} {na|à} estação"
+      ],
+      "traps": [
+        {
+          "match": "O trem saiu da estação",
+          "note": "Entrer é “entrar”."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Je suis resté chez moi.",
+          "native": "Fiquei em casa."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Vous vous êtes promenés hier ?",
+      "accepted": [
+        "{Vocês |}passearam ontem"
+      ],
+      "traps": [
+        {
+          "match": "Vocês vão passear amanhã",
+          "note": "A frase está no passado."
+        }
+      ],
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Nous nous sommes promenés.",
+          "native": "Passeamos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma sœur est sortie à huit heures et mon frère à neuf heures.",
+      "question": "Quem saiu primeiro?",
+      "answer": "A irmã",
+      "wrong": [
+        {
+          "text": "O irmão",
+          "note": "Ele saiu às nove."
+        },
+        {
+          "text": "Saíram juntos",
+          "note": "Há uma hora de diferença."
+        }
+      ],
+      "why": {
+        "rule": "Com être, o particípio concorda com o sujeito: allé, allée, allés, allées.",
+        "example": {
+          "target": "Ils sont partis.",
+          "native": "Eles partiram."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il est tombé deux fois, mais il est remonté sur son vélo.",
+      "question": "Quantas vezes ele caiu?",
+      "answer": "Duas",
+      "wrong": [
+        {
+          "text": "Doze",
+          "note": "Deux é 2; douze é 12."
+        },
+        {
+          "text": "Nenhuma",
+          "note": "Il est tombé."
+        }
+      ],
+      "why": {
+        "rule": "Venir, revenir e devenir fazem venu, revenu, devenu; naître faz né; mourir faz mort.",
+        "example": {
+          "target": "Nous sommes revenus hier.",
+          "native": "Voltamos ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle est restée à la montagne pendant trois semaines.",
+      "question": "Quanto tempo ela ficou?",
+      "answer": "Três semanas",
+      "wrong": [
+        {
+          "text": "Três dias",
+          "note": "Semaine é semana."
+        },
+        {
+          "text": "Treze semanas",
+          "note": "Trois é 3."
+        }
+      ],
+      "why": {
+        "rule": "Pendant indica duração; en indica o ano ou o mês.",
+        "example": {
+          "target": "Je suis resté pendant une semaine.",
+          "native": "Fiquei durante uma semana."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'ai dormi à l'hôtel.",
+      "native": "Dormi no hotel.",
+      "accepted": [
+        "J'ai dormi à l'hôtel."
+      ],
+      "traps": [
+        {
+          "match": "Je suis dormi à l'hôtel",
+          "note": "Dormir usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "A maioria dos verbos continua com avoir; só o grupo de movimento e os pronominais usam être.",
+        "example": {
+          "target": "J'ai visité la ville.",
+          "native": "Visitei a cidade."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vous êtes entrés sans billet.",
+      "native": "Vocês entraram sem passagem.",
+      "accepted": [
+        "Vous êtes entrés sans billet",
+        "Vous êtes entré sans billet",
+        "Vous êtes entrées sans billet",
+        "Vous êtes entrée sans billet"
+      ],
+      "traps": [
+        {
+          "match": "Vous avez entré sans billet",
+          "note": "Entrer usa être."
+        }
+      ],
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Ils sont arrivés hier.",
+          "native": "Eles chegaram ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il est allé en Iran.",
+      "native": "Ele foi ao Irã.",
+      "accepted": [
+        "Il est allé en Iran."
+      ],
+      "traps": [
+        {
+          "match": "Il est allé au Iran",
+          "note": "Antes de vogal: en."
+        }
+      ],
+      "why": {
+        "rule": "Países: en (femininos), au (masculinos), aux (plural). Cidades levam à.",
+        "example": {
+          "target": "Je suis allé en France.",
+          "native": "Fui à França."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ils sont partis en vacances.",
+      "native": "Eles saíram de férias.",
+      "why": {
+        "rule": "Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester formam o passado com être.",
+        "example": {
+          "target": "Il est parti tôt.",
+          "native": "Ele partiu cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je me suis levé tard ce matin.",
+      "native": "Levantei tarde hoje de manhã.",
+      "why": {
+        "rule": "Verbos pronominais também usam être: je me suis levé.",
+        "example": {
+          "target": "Je me suis levé tôt.",
+          "native": "Levantei cedo."
+        }
+      }
+    }
+  ]
+}

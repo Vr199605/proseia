@@ -1,0 +1,836 @@
+{
+  "id": "fr-b1-p8",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-b1-p8-q01",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "On pourrait partager la voiture pour aller au travail.",
+      "accepted": [
+        "{Poderíamos|A gente poderia|Nós poderíamos|Podíamos} {dividir|compartilhar|partilhar} o carro para ir {ao trabalho|trabalhar|para o trabalho}"
+      ],
+      "traps": [
+        {
+          "match": "Poderíamos comprar outro carro",
+          "note": "Partager é “dividir”."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "Il faudrait planter des arbres.",
+          "native": "Seria preciso plantar árvores."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Communiqué",
+      "text": "Il n'a pas plu depuis trois mois. C'est pourquoi il est interdit de laver sa voiture. Certains font semblant d'être désolés.",
+      "question": "O que ficou proibido?",
+      "answer": "Lavar o carro",
+      "wrong": [
+        {
+          "text": "Beber água",
+          "note": "Não se diz isso."
+        },
+        {
+          "text": "Regar pessoas",
+          "note": "Fala-se em carro."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il a plu si bien que la rue est fermée.",
+          "native": "Choveu, de modo que a rua está fechada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Étude",
+      "text": "Les foyers consomment moins d'électricité qu'avant, mais possèdent de plus en plus d'appareils.",
+      "question": "O que aumenta?",
+      "answer": "O número de aparelhos",
+      "wrong": [
+        {
+          "text": "O consumo de energia",
+          "note": "O consumo caiu."
+        },
+        {
+          "text": "O preço",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Quantidades: trop de, assez de, moins de, de plus en plus de, sem artigo.",
+        "example": {
+          "target": "De plus en plus de gens trient.",
+          "native": "Cada vez mais gente separa o lixo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Règlement",
+      "text": "Fermez les fenêtres pour que la chaleur reste à l'intérieur. Mettez un pull avant de toucher au chauffage.",
+      "question": "O que fazer antes de mexer no aquecedor?",
+      "answer": "Vestir um suéter",
+      "wrong": [
+        {
+          "text": "Abrir a janela",
+          "note": "As janelas ficam fechadas."
+        },
+        {
+          "text": "Sair",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Finalidade: pour ou afin de + infinitivo; pour que + subjuntivo.",
+        "example": {
+          "target": "Ferme pour que la chaleur reste.",
+          "native": "Feche para que o calor fique."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q05",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Samedi, nous planterons cent arbres près de la rivière. Venez avec des gants ; les pelles seront fournies.",
+      "question": "O que os voluntários devem levar?",
+      "answer": "Luvas",
+      "wrong": [
+        {
+          "text": "Pás",
+          "note": "Elas serão fornecidas."
+        },
+        {
+          "text": "Árvores",
+          "note": "Não se pede isso."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simples para previsões: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "La mer montera.",
+          "native": "O mar vai subir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Grâce ___ pluies, la rivière revient.",
+      "native": "Graças às chuvas, o rio volta.",
+      "options": [
+        "aux",
+        "des",
+        "à"
+      ],
+      "accepted": [
+        "aux"
+      ],
+      "traps": [
+        {
+          "match": "des",
+          "note": "Grâce pede à: à + les = aux."
+        },
+        {
+          "match": "à",
+          "note": "Falta o artigo: aux."
+        }
+      ],
+      "why": {
+        "rule": "À cause de indica causa negativa; grâce à, causa positiva.",
+        "example": {
+          "target": "Grâce à toi, j'ai réussi.",
+          "native": "Graças a você, consegui."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Demain, il ___ du vent. (faire)",
+      "native": "Amanhã vai ventar.",
+      "options": [
+        "fera",
+        "fait",
+        "fasse"
+      ],
+      "accepted": [
+        "fera"
+      ],
+      "traps": [
+        {
+          "match": "fait",
+          "note": "Previsão: futuro."
+        },
+        {
+          "match": "fasse",
+          "note": "Não é subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Futuro simples para previsões: infinitivo + ai, as, a, ons, ez, ont.",
+        "example": {
+          "target": "Nous consommerons moins.",
+          "native": "Consumiremos menos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dès que nous ___ prêts, nous partirons. (être)",
+      "native": "Assim que estivermos prontos, partiremos.",
+      "options": [
+        "serons",
+        "soyons",
+        "serions"
+      ],
+      "accepted": [
+        "serons"
+      ],
+      "traps": [
+        {
+          "match": "soyons",
+          "note": "Dès que pede indicativo."
+        },
+        {
+          "match": "serions",
+          "note": "Isso é conditionnel."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quand e dès que sobre o futuro, usa-se o futuro.",
+        "example": {
+          "target": "Dès qu'il fera beau, je jardinerai.",
+          "native": "Assim que fizer sol, vou cuidar do jardim."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q09",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il économise afin ___ voyager.",
+      "native": "Ele economiza a fim de viajar.",
+      "options": [
+        "de",
+        "que",
+        "à"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Antes de infinitivo: afin de."
+        },
+        {
+          "match": "à",
+          "note": "A expressão é afin de."
+        }
+      ],
+      "why": {
+        "rule": "Finalidade: pour ou afin de + infinitivo; pour que + subjuntivo.",
+        "example": {
+          "target": "Je prends le vélo pour polluer moins.",
+          "native": "Pego a bicicleta para poluir menos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual introduz uma consequência?",
+      "answer": "c'est pourquoi",
+      "wrong": [
+        {
+          "text": "parce que",
+          "note": "Indica causa."
+        },
+        {
+          "text": "bien que",
+          "note": "Indica concessão."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il pleut, donc je reste.",
+          "native": "Chove, então fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Seria melhor” é:",
+      "answer": "il vaudrait mieux",
+      "wrong": [
+        {
+          "text": "il serait plus mieux",
+          "note": "Não se diz plus mieux."
+        },
+        {
+          "text": "il vaudra bien",
+          "note": "Outro sentido."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "Il vaudrait mieux marcher.",
+          "native": "Seria melhor andar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q12",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Não se deve desperdiçar” é:",
+      "answer": "Il ne faut pas gaspiller.",
+      "wrong": [
+        {
+          "text": "Il n'est pas besoin gaspiller.",
+          "note": "Falta de, e o sentido muda."
+        },
+        {
+          "text": "Il faut ne pas que gaspiller.",
+          "note": "A forma é il ne faut pas."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "Il est interdit de jeter des déchets.",
+          "native": "É proibido jogar lixo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "On consomme trop d'énergie de plus à plus.",
+      "native": "Consumimos cada vez mais energia.",
+      "accepted": [
+        "On consomme de plus en plus d'énergie"
+      ],
+      "traps": [
+        {
+          "match": "On consomme de plus à plus d'énergie",
+          "note": "A expressão é de plus en plus."
+        }
+      ],
+      "why": {
+        "rule": "Quantidades: trop de, assez de, moins de, de plus en plus de, sem artigo.",
+        "example": {
+          "target": "Nous n'avons pas assez d'eau.",
+          "native": "Não temos água suficiente."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il est interdit fumer dans la forêt.",
+      "native": "É proibido fumar na floresta.",
+      "accepted": [
+        "Il est interdit de fumer dans la forêt"
+      ],
+      "traps": [
+        {
+          "match": "Il est interdit à fumer dans la forêt",
+          "note": "Interdit de."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "On doit protéger la forêt.",
+          "native": "Devemos proteger a floresta."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q15",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il faudrait de protéger les forêts.",
+      "native": "Seria preciso proteger as florestas.",
+      "accepted": [
+        "Il faudrait protéger les forêts"
+      ],
+      "traps": [
+        {
+          "match": "Il faudrait protéger à les forêts",
+          "note": "Sem preposição depois de faudrait."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "On pourrait partager la voiture.",
+          "native": "Poderíamos dividir o carro."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Chove, então pego o ônibus.",
+      "tokens": [
+        "Il",
+        "pleut",
+        "donc",
+        "je",
+        "prends",
+        "le",
+        "bus",
+        "parce",
+        "dont",
+        "prend"
+      ],
+      "accepted": [
+        "Il pleut donc je prends le bus"
+      ],
+      "traps": [
+        {
+          "match": "Il pleut dont je prends le bus",
+          "note": "“Então” é donc."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "C'est pourquoi nous agissons.",
+          "native": "É por isso que agimos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Poderíamos plantar flores.",
+      "tokens": [
+        "On",
+        "pourrait",
+        "planter",
+        "des",
+        "fleurs",
+        "pouvait",
+        "plantons",
+        "de"
+      ],
+      "accepted": [
+        "On pourrait planter des fleurs"
+      ],
+      "traps": [
+        {
+          "match": "On pourrait plantons des fleurs",
+          "note": "Depois de pourrait: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "Il faudrait planter des arbres.",
+          "native": "Seria preciso plantar árvores."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q18",
+      "type": "build",
+      "skill": "writing",
+      "native": "Devemos proteger a natureza.",
+      "tokens": [
+        "On",
+        "doit",
+        "protéger",
+        "la",
+        "nature",
+        "dois",
+        "protège",
+        "à"
+      ],
+      "accepted": [
+        "On doit protéger la nature"
+      ],
+      "traps": [
+        {
+          "match": "On doit protège la nature",
+          "note": "Depois de doit: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "Il ne faut pas gaspiller.",
+          "native": "Não se deve desperdiçar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Graças à chuva, as plantas crescem.",
+      "accepted": [
+        "Grâce à la pluie les plantes {poussent|grandissent}"
+      ],
+      "traps": [
+        {
+          "match": "À cause de la pluie les plantes poussent",
+          "note": "Causa boa: grâce à."
+        }
+      ],
+      "why": {
+        "rule": "À cause de indica causa negativa; grâce à, causa positiva.",
+        "example": {
+          "target": "À cause du bruit, je dors mal.",
+          "native": "Por causa do barulho, durmo mal."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É por isso que reciclo.",
+      "accepted": [
+        "C'est pourquoi je recycle",
+        "C'est pour ça que je recycle"
+      ],
+      "traps": [
+        {
+          "match": "C'est parce que je recycle",
+          "note": "Isso significa “é porque”."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il a plu si bien que la rue est fermée.",
+          "native": "Choveu, de modo que a rua está fechada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q21",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não se deve jogar lixo na floresta.",
+      "accepted": [
+        "Il ne faut pas jeter {de |des }déchets dans la forêt",
+        "On ne doit pas jeter {de |des }déchets dans la forêt"
+      ],
+      "traps": [
+        {
+          "match": "Il faut pas jeté des déchets",
+          "note": "Depois de faut: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "Il est interdit de jeter des déchets.",
+          "native": "É proibido jogar lixo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você vendeu o carro.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Tu n'as plus de voiture ?"
+        }
+      ],
+      "answer": "Non, j'habite à côté du travail, donc je marche.",
+      "wrong": [
+        {
+          "text": "Non, j'habite loin, donc je marche deux minutes.",
+          "note": "Contradiz-se: longe e dois minutos."
+        },
+        {
+          "text": "Non, parce que donc je marche.",
+          "note": "Não junte parce que e donc."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Logique."
+      },
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il pleut, donc je reste.",
+          "native": "Chove, então fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q23",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Uma criança deixa a torneira aberta.",
+      "lines": [
+        {
+          "who": "Mère",
+          "text": "Tu te brosses les dents avec l'eau qui coule ?"
+        }
+      ],
+      "answer": "Pardon, il ne faut pas la gaspiller.",
+      "wrong": [
+        {
+          "text": "Pardon, il ne faut pas la gaspillé.",
+          "note": "Depois de faut: infinitivo."
+        },
+        {
+          "text": "Pardon, il faut la gaspiller.",
+          "note": "Diz o contrário."
+        }
+      ],
+      "followUp": {
+        "who": "Mère",
+        "text": "Bien."
+      },
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "On doit protéger la forêt.",
+          "native": "Devemos proteger a floresta."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il n'y a plus d'abeilles, si bien que les fruits sont rares.",
+      "accepted": [
+        "{Não há|Já não há} mais abelhas, {de modo que|de forma que|tanto que|por isso|então} as frutas {estão|são|ficaram} {raras|escassas}"
+      ],
+      "traps": [
+        {
+          "match": "Há muitas frutas e abelhas",
+          "note": "Rares é “escassas”."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "C'est pourquoi nous agissons.",
+          "native": "É por isso que agimos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La neige est tombée toute la nuit, si bien que l'école est fermée ce matin.",
+      "question": "Qual foi a consequência?",
+      "answer": "A escola fechou",
+      "wrong": [
+        {
+          "text": "O ônibus atrasou",
+          "note": "Ouça: l'école."
+        },
+        {
+          "text": "A neve derreteu",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il a plu si bien que la rue est fermée.",
+          "native": "Choveu, de modo que a rua está fechada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "On ne doit pas laisser les appareils en veille, parce qu'ils consomment quand même.",
+      "question": "Por que não deixar em modo de espera?",
+      "answer": "Porque ainda consomem",
+      "wrong": [
+        {
+          "text": "Porque quebram",
+          "note": "Ouça: consomment."
+        },
+        {
+          "text": "Porque fazem barulho",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "Il ne faut pas gaspiller.",
+          "native": "Não se deve desperdiçar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il faudrait que la mairie ajoute des poubelles près de la rivière.",
+      "question": "O que se pede à prefeitura?",
+      "answer": "Mais lixeiras perto do rio",
+      "wrong": [
+        {
+          "text": "Limpar o rio",
+          "note": "Ouça: poubelles."
+        },
+        {
+          "text": "Fechar o rio",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "Il vaudrait mieux marcher.",
+          "native": "Seria melhor andar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il fait froid, alors je mets un pull.",
+      "native": "Está frio, então visto um suéter.",
+      "accepted": [
+        "Il fait froid, alors je mets un pull."
+      ],
+      "traps": [
+        {
+          "match": "Il fait froid, alors je mets un poule",
+          "note": "Pull é “suéter”; poule é galinha."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "Il pleut, donc je reste.",
+          "native": "Chove, então fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il ne faut pas jeter les piles.",
+      "native": "Não se deve jogar as pilhas fora.",
+      "accepted": [
+        "Il ne faut pas jeter les piles."
+      ],
+      "traps": [
+        {
+          "match": "Il ne faut pas jeter les pulls",
+          "note": "Pile é “pilha”."
+        }
+      ],
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "Il est interdit de jeter des déchets.",
+          "native": "É proibido jogar lixo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "On pourrait éteindre les lumières.",
+      "native": "Poderíamos apagar as luzes.",
+      "accepted": [
+        "On pourrait éteindre les lumières."
+      ],
+      "traps": [
+        {
+          "match": "On pourrait attendre les lumières",
+          "note": "Éteindre é “apagar”."
+        }
+      ],
+      "why": {
+        "rule": "Para agir: il faudrait, il vaudrait mieux, on pourrait.",
+        "example": {
+          "target": "On pourrait partager la voiture.",
+          "native": "Poderíamos dividir o carro."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'est pourquoi il faut agir maintenant.",
+      "native": "É por isso que é preciso agir agora.",
+      "why": {
+        "rule": "Consequência: donc, alors, c'est pourquoi, si bien que.",
+        "example": {
+          "target": "C'est pourquoi nous agissons.",
+          "native": "É por isso que agimos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "On doit protéger les forêts.",
+      "native": "Devemos proteger as florestas.",
+      "why": {
+        "rule": "Proibição e dever: il est interdit de, on doit, il ne faut pas.",
+        "example": {
+          "target": "On doit protéger la forêt.",
+          "native": "Devemos proteger a floresta."
+        }
+      }
+    }
+  ]
+}

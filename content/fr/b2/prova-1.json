@@ -1,0 +1,837 @@
+{
+  "id": "fr-b2-p1",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-b2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Certes, la bibliothèque sera fermée un an. Mais elle rouvrira avec deux fois plus de places.",
+      "question": "Qual é a vantagem anunciada?",
+      "answer": "O dobro de lugares",
+      "wrong": [
+        {
+          "text": "Abertura imediata",
+          "note": "Ficará um ano fechada."
+        },
+        {
+          "text": "Mais livros",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede um ponto antes de rebater.",
+        "example": {
+          "target": "Certes, c'est cher, mais c'est utile.",
+          "native": "É certo que é caro, mas é útil."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Reportage",
+      "text": "Bien que la loi interdise le bruit après vingt-deux heures, le coq du village n'en a pas été informé.",
+      "question": "Quem desrespeita a regra?",
+      "answer": "O galo",
+      "wrong": [
+        {
+          "text": "Os jovens",
+          "note": "Ouça o texto: le coq."
+        },
+        {
+          "text": "O prefeito",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Bien qu'il ait raison, personne ne l'écoute.",
+          "native": "Embora ele tenha razão, ninguém o escuta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Étude",
+      "text": "Les grandes villes perdent des habitants alors que les villes moyennes en gagnent.",
+      "question": "O que acontece com as cidades médias?",
+      "answer": "Ganham moradores",
+      "wrong": [
+        {
+          "text": "Perdem moradores",
+          "note": "Essas são as grandes."
+        },
+        {
+          "text": "Não mudam",
+          "note": "O texto diz que ganham."
+        }
+      ],
+      "why": {
+        "rule": "Alors que e tandis que opõem dois fatos, com indicativo.",
+        "example": {
+          "target": "Les prix montent alors que les salaires stagnent.",
+          "native": "Os preços sobem enquanto os salários estagnam."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "Je doute que de nouvelles caméras rendent le parc plus sûr. Plus de lumière, en revanche, aiderait.",
+      "question": "O que o leitor propõe?",
+      "answer": "Mais iluminação",
+      "wrong": [
+        {
+          "text": "Mais câmeras",
+          "note": "Ele duvida delas."
+        },
+        {
+          "text": "Fechar o parque",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Il n'est pas sûr que ce soit utile.",
+          "native": "Não é certo que seja útil."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quoiqu'ils ___ loin, ils viennent souvent. (habiter)",
+      "native": "Embora morem longe, vêm muito.",
+      "options": [
+        "habitent",
+        "habiteront",
+        "habitaient"
+      ],
+      "accepted": [
+        "habitent"
+      ],
+      "traps": [
+        {
+          "match": "habiteront",
+          "note": "Futuro não serve."
+        },
+        {
+          "match": "habitaient",
+          "note": "A frase está no presente."
+        }
+      ],
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Quoique ce soit tard, restons.",
+          "native": "Embora seja tarde, fiquemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous avons beau ___, rien ne change. (écrire)",
+      "native": "Por mais que escrevamos, nada muda.",
+      "options": [
+        "écrire",
+        "écrivons",
+        "écrit"
+      ],
+      "accepted": [
+        "écrire"
+      ],
+      "traps": [
+        {
+          "match": "écrivons",
+          "note": "Infinitivo depois de beau."
+        },
+        {
+          "match": "écrit",
+          "note": "Isso é particípio."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "J'ai beau essayer, je n'y arrive pas.",
+          "native": "Por mais que eu tente, não consigo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je doute qu'elle ___ la vérité. (dire)",
+      "native": "Duvido que ela diga a verdade.",
+      "options": [
+        "dise",
+        "dit",
+        "dira"
+      ],
+      "accepted": [
+        "dise"
+      ],
+      "traps": [
+        {
+          "match": "dit",
+          "note": "Douter que pede subjuntivo."
+        },
+        {
+          "match": "dira",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Je doute que tu puisses le prouver.",
+          "native": "Duvido que você consiga provar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il est clair que vous ___ besoin d'aide. (avoir)",
+      "native": "Está claro que o senhor precisa de ajuda.",
+      "options": [
+        "avez",
+        "ayez",
+        "aviez eu"
+      ],
+      "accepted": [
+        "avez"
+      ],
+      "traps": [
+        {
+          "match": "ayez",
+          "note": "Certeza pede indicativo."
+        },
+        {
+          "match": "aviez eu",
+          "note": "A frase está no presente."
+        }
+      ],
+      "why": {
+        "rule": "Para apresentar a tese: il est évident que + indicativo; il est possible que + subjuntivo.",
+        "example": {
+          "target": "Il est clair que ce système ne marche pas.",
+          "native": "Está claro que este sistema não funciona."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “avoir beau” vem:",
+      "answer": "um infinitivo",
+      "wrong": [
+        {
+          "text": "um subjuntivo",
+          "note": "Isso é bien que."
+        },
+        {
+          "text": "um particípio",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "Il a beau pleuvoir, ils sortent.",
+          "native": "Por mais que chova, eles saem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual expressão opõe dois fatos?",
+      "answer": "tandis que",
+      "wrong": [
+        {
+          "text": "afin que",
+          "note": "Indica finalidade."
+        },
+        {
+          "text": "dès que",
+          "note": "Indica tempo."
+        }
+      ],
+      "why": {
+        "rule": "Alors que e tandis que opõem dois fatos, com indicativo.",
+        "example": {
+          "target": "Il dort alors que nous travaillons.",
+          "native": "Ele dorme enquanto nós trabalhamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual serve para concluir?",
+      "answer": "en somme",
+      "wrong": [
+        {
+          "text": "par ailleurs",
+          "note": "Serve para somar."
+        },
+        {
+          "text": "tout d'abord",
+          "note": "Serve para começar."
+        }
+      ],
+      "why": {
+        "rule": "Para organizar o argumento: tout d'abord, de plus, par ailleurs, en somme.",
+        "example": {
+          "target": "Tout d'abord, voyons les faits.",
+          "native": "Antes de tudo, vejamos os fatos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu es beau répéter, je n'écoute pas.",
+      "native": "Por mais que você repita, não escuto.",
+      "accepted": [
+        "Tu as beau répéter je n'écoute pas"
+      ],
+      "traps": [
+        {
+          "match": "Tu as beau répètes je n'écoute pas",
+          "note": "Infinitivo: répéter."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "Tu as beau dire, je reste.",
+          "native": "Diga o que disser, eu fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quoique c'est vrai, c'est inutile.",
+      "native": "Embora seja verdade, é inútil.",
+      "accepted": [
+        "Quoique ce soit vrai c'est inutile"
+      ],
+      "traps": [
+        {
+          "match": "Quoique ce sera vrai c'est inutile",
+          "note": "Subjuntivo: ce soit."
+        }
+      ],
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Bien que nous soyons fatigués, nous continuons.",
+          "native": "Apesar de estarmos cansados, continuamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il est possible qu'il a raison.",
+      "native": "É possível que ele tenha razão.",
+      "accepted": [
+        "Il est possible qu'il ait raison"
+      ],
+      "traps": [
+        {
+          "match": "Il est possible qu'il est raison",
+          "note": "Verbo avoir: ait."
+        }
+      ],
+      "why": {
+        "rule": "Para apresentar a tese: il est évident que + indicativo; il est possible que + subjuntivo.",
+        "example": {
+          "target": "Il est évident qu'il faut agir.",
+          "native": "É evidente que é preciso agir."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele ri quando deveria chorar.",
+      "tokens": [
+        "Il",
+        "rit",
+        "alors",
+        "qu'il",
+        "devrait",
+        "pleurer",
+        "bien",
+        "pleure",
+        "dû"
+      ],
+      "accepted": [
+        "Il rit alors qu'il devrait pleurer"
+      ],
+      "traps": [
+        {
+          "match": "Il rit alors qu'il devrait pleure",
+          "note": "Depois de devrait: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Alors que e tandis que opõem dois fatos, com indicativo.",
+        "example": {
+          "target": "Elle aime la ville, tandis que lui préfère la campagne.",
+          "native": "Ela gosta da cidade, ao passo que ele prefere o campo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por mais que eu durma, continuo cansado.",
+      "tokens": [
+        "J'ai",
+        "beau",
+        "dormir",
+        "je",
+        "reste",
+        "fatigué",
+        "suis",
+        "dors",
+        "bien"
+      ],
+      "accepted": [
+        "J'ai beau dormir je reste fatigué"
+      ],
+      "traps": [
+        {
+          "match": "Je suis beau dormir je reste fatigué",
+          "note": "Avoir beau."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "J'ai beau essayer, je n'y arrive pas.",
+          "native": "Por mais que eu tente, não consigo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Duvido que seja tão simples.",
+      "tokens": [
+        "Je",
+        "doute",
+        "que",
+        "ce",
+        "soit",
+        "si",
+        "simple",
+        "est",
+        "soir",
+        "très"
+      ],
+      "accepted": [
+        "Je doute que ce soit si simple"
+      ],
+      "traps": [
+        {
+          "match": "Je doute que c'est si simple",
+          "note": "Subjuntivo: ce soit."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Je doute qu'il vienne.",
+          "native": "Duvido que ele venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por mais que você explique, eles não entendem.",
+      "accepted": [
+        "{Tu as beau expliquer|Vous avez beau expliquer} ils ne comprennent pas"
+      ],
+      "traps": [
+        {
+          "match": "Tu as beau explique ils ne comprennent pas",
+          "note": "Infinitivo: expliquer."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "Il a beau pleuvoir, ils sortent.",
+          "native": "Por mais que chova, eles saem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Embora chova, eles saem.",
+      "accepted": [
+        "Bien qu'il pleuve ils sortent",
+        "Ils sortent bien qu'il pleuve"
+      ],
+      "traps": [
+        {
+          "match": "Bien qu'il pleut ils sortent",
+          "note": "Subjuntivo: pleuve."
+        }
+      ],
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Bien qu'il ait raison, personne ne l'écoute.",
+          "native": "Embora ele tenha razão, ninguém o escuta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Duvido que ele possa vir.",
+      "accepted": [
+        "Je doute qu'il puisse venir"
+      ],
+      "traps": [
+        {
+          "match": "Je doute qu'il peut venir",
+          "note": "Subjuntivo: puisse."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Il n'est pas sûr que ce soit utile.",
+          "native": "Não é certo que seja útil."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se o home office é melhor.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Le télétravail, c'est le bonheur, non ?"
+        }
+      ],
+      "answer": "Certes, on gagne du temps, mais on voit moins les collègues.",
+      "wrong": [
+        {
+          "text": "Certes, on gagne du temps, donc jamais.",
+          "note": "Depois de certes vem uma ressalva."
+        },
+        {
+          "text": "Certes parce que oui.",
+          "note": "A frase não se completa."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "C'est parfois un avantage."
+      },
+      "why": {
+        "rule": "Certes… mais concede um ponto antes de rebater.",
+        "example": {
+          "target": "Il a certes du talent, mais il travaille peu.",
+          "native": "Ele tem talento, sem dúvida, mas trabalha pouco."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se o projeto passa.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Le budget sera accepté, à ton avis ?"
+        }
+      ],
+      "answer": "C'est possible, mais il n'est pas sûr que tout le monde soit d'accord.",
+      "wrong": [
+        {
+          "text": "C'est évident que ce soit peut-être.",
+          "note": "Misturou certeza e dúvida."
+        },
+        {
+          "text": "Il n'est pas sûr que tout le monde est d'accord.",
+          "note": "Subjuntivo: soit."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "On croise les doigts."
+      },
+      "why": {
+        "rule": "Para apresentar a tese: il est évident que + indicativo; il est possible que + subjuntivo.",
+        "example": {
+          "target": "Il est possible que je me trompe.",
+          "native": "É possível que eu me engane."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il est évident que nous devons choisir.",
+      "accepted": [
+        "{É evidente|É óbvio|Está claro|É claro} que {nós |a gente |}{devemos|temos que|temos de|precisamos|deve|tem que|tem de|precisa} escolher"
+      ],
+      "traps": [
+        {
+          "match": "É possível que escolhamos",
+          "note": "Évident é certeza."
+        }
+      ],
+      "why": {
+        "rule": "Para apresentar a tese: il est évident que + indicativo; il est possible que + subjuntivo.",
+        "example": {
+          "target": "Il est clair que ce système ne marche pas.",
+          "native": "Está claro que este sistema não funciona."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Même si c'était vrai, cela ne changerait rien.",
+      "accepted": [
+        "{Mesmo que|Ainda que|Mesmo se} {fosse|seja} verdade, {isso |}não {mudaria|muda|iria mudar} nada"
+      ],
+      "traps": [
+        {
+          "match": "Como é verdade, tudo muda",
+          "note": "É uma hipótese que não muda nada."
+        }
+      ],
+      "why": {
+        "rule": "Même si vem com indicativo; même quand insiste no momento.",
+        "example": {
+          "target": "Même quand il a tort, il parle fort.",
+          "native": "Mesmo quando está errado, ele fala alto."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le film est long, certes, mais on ne voit pas le temps passer.",
+      "question": "Como a pessoa vive o filme?",
+      "answer": "Nem sente o tempo passar",
+      "wrong": [
+        {
+          "text": "Acha arrastado",
+          "note": "Ela diz o contrário."
+        },
+        {
+          "text": "Não viu",
+          "note": "Ela comenta o filme."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede um ponto antes de rebater.",
+        "example": {
+          "target": "Certes, rien n'est parfait, mais on progresse.",
+          "native": "É verdade que nada é perfeito, mas avançamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle a beau dire qu'elle déteste les chiens, elle en a adopté deux.",
+      "question": "Quantos cachorros ela adotou?",
+      "answer": "Dois",
+      "wrong": [
+        {
+          "text": "Nenhum",
+          "note": "Ouça: deux."
+        },
+        {
+          "text": "Doze",
+          "note": "Deux é 2."
+        }
+      ],
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "Tu as beau dire, je reste.",
+          "native": "Diga o que disser, eu fico."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je ne suis pas sûr que la réunion soit maintenue jeudi.",
+      "question": "O que está em dúvida?",
+      "answer": "Se a reunião de quinta acontece",
+      "wrong": [
+        {
+          "text": "O local da reunião",
+          "note": "Não se fala em local."
+        },
+        {
+          "text": "Se hoje é quinta",
+          "note": "A dúvida é sobre a reunião."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Je doute que tu puisses le prouver.",
+          "native": "Duvido que você consiga provar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Bien qu'il soit timide, il parle beaucoup.",
+      "native": "Embora seja tímido, ele fala muito.",
+      "accepted": [
+        "Bien qu'il soit timide, il parle beaucoup."
+      ],
+      "traps": [
+        {
+          "match": "Bien qu'il soir timide, il parle beaucoup",
+          "note": "“Seja” é soit."
+        }
+      ],
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Quoique ce soit tard, restons.",
+          "native": "Embora seja tarde, fiquemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est certes utile, mais c'est lourd.",
+      "native": "É útil, sem dúvida, mas é pesado.",
+      "accepted": [
+        "C'est certes utile, mais c'est lourd."
+      ],
+      "traps": [
+        {
+          "match": "C'est certes utile, mais c'est lourde",
+          "note": "Com c'est o adjetivo fica no masculino."
+        }
+      ],
+      "why": {
+        "rule": "Certes… mais concede um ponto antes de rebater.",
+        "example": {
+          "target": "Certes, c'est cher, mais c'est utile.",
+          "native": "É certo que é caro, mas é útil."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je doute qu'ils sachent nager.",
+      "native": "Duvido que eles saibam nadar.",
+      "accepted": [
+        "Je doute qu'ils sachent nager."
+      ],
+      "traps": [
+        {
+          "match": "Je doute qu'ils sachent manger",
+          "note": "Nager é “nadar”."
+        }
+      ],
+      "why": {
+        "rule": "Douter que e il n'est pas sûr que pedem subjuntivo.",
+        "example": {
+          "target": "Je doute qu'il vienne.",
+          "native": "Duvido que ele venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "On a beau prévoir, il y a toujours une surprise.",
+      "native": "Por mais que se preveja, há sempre uma surpresa.",
+      "why": {
+        "rule": "Avoir beau + infinitivo: por mais que se faça, não adianta.",
+        "example": {
+          "target": "J'ai beau essayer, je n'y arrive pas.",
+          "native": "Por mais que eu tente, não consigo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Bien qu'il soit tard, la discussion continue.",
+      "native": "Embora seja tarde, a discussão continua.",
+      "why": {
+        "rule": "Bien que e quoique pedem o subjuntivo.",
+        "example": {
+          "target": "Bien que nous soyons fatigués, nous continuons.",
+          "native": "Apesar de estarmos cansados, continuamos."
+        }
+      }
+    }
+  ]
+}

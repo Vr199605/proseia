@@ -18,7 +18,7 @@ function Toggle({ id, label, hint, on, onChange, disabled }: { id: string; label
 }
 
 export function SettingsScreen() {
-  const { t, settings, setSettings, erase } = useStore()
+  const { t, settings, setSettings, erase, native } = useStore()
   const [step, setStep] = useState<'idle' | 'ask' | 'done'>('idle')
   const themes: [Settings['theme'], string][] = [['system', t('themeSystem')], ['light', t('themeLight')], ['dark', t('themeDark')]]
   const box = 'border-b-2 border-line py-5'
@@ -34,7 +34,7 @@ export function SettingsScreen() {
         <Toggle id="ouvir" label={t('audioOn')} hint={t(canSpeak() ? 'audioHint' : 'noAudio')} on={settings.audio} disabled={!canSpeak()} onChange={(audio) => setSettings({ audio })} />
         <Toggle id="falar" label={t('micOn')} hint={t(canRecognize() ? 'micHint' : 'noMic')} on={settings.mic} disabled={!canRecognize()} onChange={(mic) => setSettings({ mic })} />
       </section>
-      {settings.course === 'pt' && <fieldset className={box}><legend className="float-left mb-1 w-full font-bold">{t('explainSetting')}</legend><div className="clear-both flex flex-wrap gap-x-6">{([['en', 'English'], ['es', 'Español']] as const).map(([v, l]) => <label key={v} className="flex min-h-11 items-center gap-2"><input id={`explica-${v}`} type="radio" name="explica" checked={settings.explain === v} onChange={() => setSettings({ explain: v })} className="size-5 accent-[var(--ink)]" />{l}</label>)}</div></fieldset>}
+      {settings.course === 'pt' && <fieldset className={box}><legend className="float-left mb-1 w-full font-bold">{t('explainSetting')}</legend><div className="clear-both flex flex-wrap gap-x-6">{([['en', 'English'], ['es', 'Español']] as const).map(([v, l]) => <label key={v} className="flex min-h-11 items-center gap-2"><input id={`explica-${v}`} type="radio" name="explica" checked={settings.explain === v} onChange={() => setSettings({ explain: v })} className="size-5 accent-[var(--ink)]" />{l}</label>)}</div>{native !== settings.explain && <div className="clear-both pt-2"><Notice>{t('explainLocked', { lang: native === 'es' ? 'Español' : 'English' })}</Notice></div>}</fieldset>}
       {settings.course && lessonTotal(settings.course) > 6 && <section className={`grid gap-3 ${box}`}><h2 className="font-bold">{t('placeName')}</h2><p>{t('placeRedoHint')}</p><Button look="soft" className="justify-self-start" onClick={() => go('nivelamento')}>{t('placeRedo')}</Button></section>}
       <section className="grid gap-3 py-5">
         <h2 className="font-bold">{t('dataTitle')}</h2><p>{t('dataText')}</p>

@@ -1,0 +1,838 @@
+{
+  "id": "fr-c1-p1",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-c1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Économie",
+      "text": "Les prix pourraient se stabiliser au printemps. Les économistes l'annonçaient déjà pour l'automne.",
+      "question": "O que o texto sugere sobre a previsão?",
+      "answer": "Merece ser vista com cautela",
+      "wrong": [
+        {
+          "text": "É certa",
+          "note": "O condicional e o histórico indicam dúvida."
+        },
+        {
+          "text": "Foi confirmada no outono",
+          "note": "Não foi."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "On pourrait y voir un progrès.",
+          "native": "Poderíamos ver nisso um progresso."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Science",
+      "text": "Il se peut que cette molécule ralentisse la maladie. Les essais, menés sur douze souris, demandent à être confirmés.",
+      "question": "Qual é o alcance do estudo?",
+      "answer": "Ainda muito limitado",
+      "wrong": [
+        {
+          "text": "Definitivo",
+          "note": "Só doze camundongos."
+        },
+        {
+          "text": "Comprovado em humanos",
+          "note": "Foi em camundongos."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se trouve que je le connais.",
+          "native": "Acontece que eu o conheço."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Quitte à passer pour un râleur, je signale que le banc « provisoire » fête ses dix ans.",
+      "question": "Do que se reclama?",
+      "answer": "De uma solução provisória que ficou",
+      "wrong": [
+        {
+          "text": "Da falta de bancos",
+          "note": "Há um banco."
+        },
+        {
+          "text": "De uma festa barulhenta",
+          "note": "É o aniversário figurado."
+        }
+      ],
+      "why": {
+        "rule": "Quitte à + infinitivo: mesmo que isso implique.",
+        "example": {
+          "target": "Il insiste, quitte à se fâcher.",
+          "native": "Ele insiste, ainda que acabe brigando."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Éditorial",
+      "text": "Nous ne pensons pas que la technologie soit neutre. Nous ne pensons pas non plus qu'elle décide à notre place.",
+      "question": "Qual é a posição?",
+      "answer": "Intermediária entre dois extremos",
+      "wrong": [
+        {
+          "text": "A tecnologia é neutra",
+          "note": "Negam isso."
+        },
+        {
+          "text": "A tecnologia decide tudo",
+          "note": "Também negam."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je crois que c'est utile.",
+          "native": "Acho que é útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il se pourrait que tout ___. (changer)",
+      "native": "Poderia ser que tudo mudasse.",
+      "options": [
+        "change",
+        "changera",
+        "changeait"
+      ],
+      "accepted": [
+        "change"
+      ],
+      "traps": [
+        {
+          "match": "changera",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "changeait",
+          "note": "Na língua corrente: presente do subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se peut qu'il ait raison.",
+          "native": "Pode ser que ele tenha razão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pour autant qu'on ___ le croire, il dit vrai. (pouvoir)",
+      "native": "Até onde se pode acreditar, ele diz a verdade.",
+      "options": [
+        "puisse",
+        "peut",
+        "pourra"
+      ],
+      "accepted": [
+        "puisse"
+      ],
+      "traps": [
+        {
+          "match": "peut",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "pourra",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Pour autant que + subjuntivo: na medida em que.",
+        "example": {
+          "target": "Pour autant qu'on puisse en juger, c'est solide.",
+          "native": "Até onde se pode julgar, é sólido."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il avancera, quitte ___ se tromper.",
+      "native": "Ele avançará, mesmo que se engane.",
+      "options": [
+        "à",
+        "de",
+        "pour"
+      ],
+      "accepted": [
+        "à"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Quitte à."
+        },
+        {
+          "match": "pour",
+          "note": "Quitte à."
+        }
+      ],
+      "why": {
+        "rule": "Quitte à + infinitivo: mesmo que isso implique.",
+        "example": {
+          "target": "Je dirai la vérité, quitte à déplaire.",
+          "native": "Direi a verdade, mesmo que desagrade."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ne pense pas qu'ils ___ venir. (vouloir)",
+      "native": "Não acho que queiram vir.",
+      "options": [
+        "veuillent",
+        "veulent",
+        "voudront"
+      ],
+      "accepted": [
+        "veuillent"
+      ],
+      "traps": [
+        {
+          "match": "veulent",
+          "note": "Na negativa: subjuntivo."
+        },
+        {
+          "match": "voudront",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je ne pense pas qu'il faille céder.",
+          "native": "Não acho que se deva ceder."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O condicional em “le ministre aurait menti” serve para:",
+      "answer": "relatar sem assumir",
+      "wrong": [
+        {
+          "text": "afirmar um fato",
+          "note": "Seria a menti."
+        },
+        {
+          "text": "dar uma ordem",
+          "note": "Ordem usa imperativo."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "Cela mériterait réflexion.",
+          "native": "Isso mereceria reflexão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual pede indicativo?",
+      "answer": "il me semble que",
+      "wrong": [
+        {
+          "text": "il semble que",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "text": "il n'est pas sûr que",
+          "note": "Pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je ne crois pas que ce soit utile.",
+          "native": "Não acho que seja útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ce n'est pas idiot” costuma significar:",
+      "answer": "é uma boa ideia",
+      "wrong": [
+        {
+          "text": "é uma ideia tola",
+          "note": "A negação atenua o elogio."
+        },
+        {
+          "text": "não tenho opinião",
+          "note": "Há um juízo positivo."
+        }
+      ],
+      "why": {
+        "rule": "Negar o contrário atenua: pas mal, pas idiot, pas évident.",
+        "example": {
+          "target": "Ce n'est pas évident.",
+          "native": "Não é fácil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Selon certains, il aurait démissionner.",
+      "native": "Segundo alguns, ele teria renunciado.",
+      "accepted": [
+        "Selon certains il aurait démissionné"
+      ],
+      "traps": [
+        {
+          "match": "Selon certains il serait démissionné",
+          "note": "Démissionner usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "Il semblerait que les chiffres soient faux.",
+          "native": "Ao que parece, os números estão errados."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il se trouve que ce soit mon frère.",
+      "native": "Acontece que é meu irmão.",
+      "accepted": [
+        "Il se trouve que c'est mon frère"
+      ],
+      "traps": [
+        {
+          "match": "Il se trouve que ce sera mon frère",
+          "note": "Indicativo presente."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se trouve que je le connais.",
+          "native": "Acontece que eu o conheço."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quitte à payer, autant de choisir le meilleur.",
+      "native": "Já que é para pagar, melhor escolher o melhor.",
+      "accepted": [
+        "Quitte à payer autant choisir le meilleur"
+      ],
+      "traps": [
+        {
+          "match": "Quitte à payer autant à choisir le meilleur",
+          "note": "Autant + infinitivo, sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "Quitte à + infinitivo: mesmo que isso implique.",
+        "example": {
+          "target": "Quitte à attendre, autant lire.",
+          "native": "Já que é para esperar, melhor ler."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Parece-me que vamos rápido demais.",
+      "tokens": [
+        "Il",
+        "me",
+        "semble",
+        "qu'on",
+        "va",
+        "trop",
+        "vite",
+        "aille",
+        "très",
+        "de"
+      ],
+      "accepted": [
+        "Il me semble qu'on va trop vite"
+      ],
+      "traps": [
+        {
+          "match": "Il me semble qu'on aille trop vite",
+          "note": "Il me semble que pede indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je crois que c'est utile.",
+          "native": "Acho que é útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pode ser que eu tenha me enganado.",
+      "tokens": [
+        "Il",
+        "se",
+        "peut",
+        "que",
+        "je",
+        "me",
+        "sois",
+        "trompé",
+        "ai",
+        "suis",
+        "peux"
+      ],
+      "accepted": [
+        "Il se peut que je me sois trompé"
+      ],
+      "traps": [
+        {
+          "match": "Il se peut que je me ai trompé",
+          "note": "Pronominal usa être."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se pourrait que tout change.",
+          "native": "Poderia ser que tudo mudasse."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele insiste, ainda que acabe brigando.",
+      "tokens": [
+        "Il",
+        "insiste",
+        "quitte",
+        "à",
+        "se",
+        "fâcher",
+        "de",
+        "fâche",
+        "que"
+      ],
+      "accepted": [
+        "Il insiste quitte à se fâcher"
+      ],
+      "traps": [
+        {
+          "match": "Il insiste quitte à se fâche",
+          "note": "Infinitivo: se fâcher."
+        }
+      ],
+      "why": {
+        "rule": "Quitte à + infinitivo: mesmo que isso implique.",
+        "example": {
+          "target": "Je dirai la vérité, quitte à déplaire.",
+          "native": "Direi a verdade, mesmo que desagrade."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pode ser que ele esteja certo.",
+      "accepted": [
+        "Il se peut qu'il {ait raison|soit dans le vrai}"
+      ],
+      "traps": [
+        {
+          "match": "Il se peut qu'il a raison",
+          "note": "Subjuntivo: ait."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se trouve que je le connais.",
+          "native": "Acontece que eu o conheço."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não acho que isso baste.",
+      "accepted": [
+        "Je ne {crois|pense} pas que {cela|ça} suffise"
+      ],
+      "traps": [
+        {
+          "match": "Je ne pense pas que ça suffit",
+          "note": "Subjuntivo: suffise."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je ne pense pas qu'il faille céder.",
+          "native": "Não acho que se deva ceder."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Poderíamos considerar outra solução.",
+      "accepted": [
+        "{On pourrait|Nous pourrions} {envisager|considérer} une autre solution"
+      ],
+      "traps": [
+        {
+          "match": "On pouvait envisager une autre solution",
+          "note": "Sugestão pede condicional."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "On pourrait y voir un progrès.",
+          "native": "Poderíamos ver nisso um progresso."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um autor pede sua opinião sobre um título.",
+      "lines": [
+        {
+          "who": "Auteur",
+          "text": "« Ma vie, tome un » : ça vous plaît ?"
+        }
+      ],
+      "answer": "On pourrait peut-être trouver quelque chose de plus modeste.",
+      "wrong": [
+        {
+          "text": "C'est ridicule.",
+          "note": "Falta tato."
+        },
+        {
+          "text": "On peut pas, trouver modeste autre.",
+          "note": "Desarticulada."
+        }
+      ],
+      "followUp": {
+        "who": "Auteur",
+        "text": "« Ma vie, tome zéro » ?"
+      },
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "Cela mériterait réflexion.",
+          "native": "Isso mereceria reflexão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um novo colega pergunta sobre as regras.",
+      "lines": [
+        {
+          "who": "Stagiaire",
+          "text": "On a le droit de manger au bureau ?"
+        }
+      ],
+      "answer": "Pour autant que je sache, personne ne l'a interdit.",
+      "wrong": [
+        {
+          "text": "Pour que je sache, interdit personne.",
+          "note": "Pour que indica finalidade."
+        },
+        {
+          "text": "Autant je saurais interdit.",
+          "note": "Falta a estrutura."
+        }
+      ],
+      "followUp": {
+        "who": "Stagiaire",
+        "text": "Parfait pour ma soupe."
+      },
+      "why": {
+        "rule": "Pour autant que + subjuntivo: na medida em que.",
+        "example": {
+          "target": "Il n'est pas coupable, pour autant que je sache.",
+          "native": "Ele não é culpado, que eu saiba."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il n'est pas exclu qu'il revienne.",
+      "accepted": [
+        "{Não se descarta|Não está descartado|Não é impossível|Não se exclui a possibilidade de} que ele {volte|retorne}"
+      ],
+      "traps": [
+        {
+          "match": "Ele certamente não volta",
+          "note": "Pas exclu é “não descartado”."
+        }
+      ],
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se pourrait que tout change.",
+          "native": "Poderia ser que tudo mudasse."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La direction envisagerait de fermer le site.",
+      "accepted": [
+        "A direção {estaria pensando em|estaria considerando|estaria cogitando|cogitaria|consideraria} fechar {a unidade|o local|a fábrica|o complexo}"
+      ],
+      "traps": [
+        {
+          "match": "A direção fechou o local ontem",
+          "note": "O condicional indica rumor."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "Il semblerait que les chiffres soient faux.",
+          "native": "Ao que parece, os números estão errados."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il se murmure que le gâteau de la direction serait acheté au supermarché du coin.",
+      "question": "O que se murmura?",
+      "answer": "Que o bolo é comprado pronto",
+      "wrong": [
+        {
+          "text": "Que o bolo é caseiro",
+          "note": "Ouça: acheté au supermarché."
+        },
+        {
+          "text": "Que não haverá bolo",
+          "note": "Há um bolo."
+        }
+      ],
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "On pourrait y voir un progrès.",
+          "native": "Poderíamos ver nisso um progresso."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je ne crois pas qu'il faille arroser les cactus deux fois par jour, mais ma grand-tante est formelle.",
+      "question": "O que a pessoa pensa sobre regar tanto?",
+      "answer": "Que não é necessário",
+      "wrong": [
+        {
+          "text": "Que é indispensável",
+          "note": "Quem insiste é a tia-avó."
+        },
+        {
+          "text": "Que cactos não bebem",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je ne crois pas que ce soit utile.",
+          "native": "Não acho que seja útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pour autant que je sache, le train de huit heures n'est jamais parti avant neuf heures.",
+      "question": "O que se sabe sobre o trem das oito?",
+      "answer": "Sempre sai com muito atraso",
+      "wrong": [
+        {
+          "text": "É muito pontual",
+          "note": "Jamais antes das nove."
+        },
+        {
+          "text": "Foi extinto",
+          "note": "Ele circula."
+        }
+      ],
+      "why": {
+        "rule": "Pour autant que + subjuntivo: na medida em que.",
+        "example": {
+          "target": "Pour autant que je sache, rien n'a changé.",
+          "native": "Que eu saiba, nada mudou."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Quitte à me répéter, je vous rappelle la consigne.",
+      "native": "Correndo o risco de me repetir, lembro a instrução.",
+      "accepted": [
+        "Quitte à me répéter, je vous rappelle la consigne."
+      ],
+      "traps": [
+        {
+          "match": "Quitte à me répéter, je vous appelle la consigne",
+          "note": "Rappeler é “lembrar”."
+        }
+      ],
+      "why": {
+        "rule": "Quitte à + infinitivo: mesmo que isso implique.",
+        "example": {
+          "target": "Quitte à attendre, autant lire.",
+          "native": "Já que é para esperar, melhor ler."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il semble que personne n'ait rien vu.",
+      "native": "Parece que ninguém viu nada.",
+      "accepted": [
+        "Il semble que personne n'ait rien vu."
+      ],
+      "traps": [
+        {
+          "match": "Il semble que personne n'ait rien bu",
+          "note": "Vu é “visto”."
+        }
+      ],
+      "why": {
+        "rule": "Ne pas croire, ne pas penser que pedem subjuntivo; na afirmativa, indicativo.",
+        "example": {
+          "target": "Je crois que c'est utile.",
+          "native": "Acho que é útil."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est sans aucun doute la meilleure solution.",
+      "native": "É sem dúvida alguma a melhor solução.",
+      "accepted": [
+        "C'est sans aucun doute la meilleure solution."
+      ],
+      "traps": [
+        {
+          "match": "C'est sans aucun goût la meilleure solution",
+          "note": "Doute é “dúvida”."
+        }
+      ],
+      "why": {
+        "rule": "Sans doute significa provavelmente; sans aucun doute, com certeza.",
+        "example": {
+          "target": "Il viendra sans doute.",
+          "native": "Ele provavelmente virá."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il conviendrait peut-être d'en reparler.",
+      "native": "Talvez convenha voltar a falar disso.",
+      "why": {
+        "rule": "O condicional atenua ou distancia uma afirmação.",
+        "example": {
+          "target": "Cela mériterait réflexion.",
+          "native": "Isso mereceria reflexão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il se trouve que j'ai les preuves.",
+      "native": "Acontece que eu tenho as provas.",
+      "why": {
+        "rule": "Il se peut que pede subjuntivo; il se trouve que pede indicativo.",
+        "example": {
+          "target": "Il se peut qu'il ait raison.",
+          "native": "Pode ser que ele tenha razão."
+        }
+      }
+    }
+  ]
+}

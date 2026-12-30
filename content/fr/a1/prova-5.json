@@ -1,0 +1,847 @@
+{
+  "id": "fr-a1-p5",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-a1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Liste",
+      "text": "Pour ce soir : du poulet, du riz et des pommes. Nous avons déjà du beurre.",
+      "question": "O que não precisa comprar?",
+      "answer": "Manteiga",
+      "wrong": [
+        {
+          "text": "Arroz",
+          "note": "O arroz está na lista."
+        },
+        {
+          "text": "Maçãs",
+          "note": "Estão na lista."
+        }
+      ],
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Je mange du pain.",
+          "native": "Como pão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Profil",
+      "text": "J'adore cuisiner. J'aime le poisson et les légumes. Je n'aime pas la viande.",
+      "question": "Que prato agradaria a essa pessoa?",
+      "answer": "Peixe com legumes",
+      "wrong": [
+        {
+          "text": "Carne com arroz",
+          "note": "Ela não gosta de carne."
+        },
+        {
+          "text": "Frango assado",
+          "note": "Frango é carne, e ela não gosta."
+        }
+      ],
+      "why": {
+        "rule": "Com aimer, adorer e détester usa-se le, la, les, mesmo sem artigo em português.",
+        "example": {
+          "target": "J'aime le café.",
+          "native": "Gosto de café."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Au Café du Coin : café à deux euros. Café avec « s'il vous plaît » : un euro cinquante.",
+      "question": "Quanto custa o café pedido com educação?",
+      "answer": "1,50 €",
+      "wrong": [
+        {
+          "text": "2,00 €",
+          "note": "É o preço sem “s'il vous plaît”."
+        },
+        {
+          "text": "0,50 €",
+          "note": "Ouça o texto: un euro cinquante."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir: je voudrais (eu gostaria) e s'il vous plaît.",
+        "example": {
+          "target": "Je voudrais un café, s'il vous plaît.",
+          "native": "Eu queria um café, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Je rentre à huit heures. J'ai très faim. Il y a de la soupe ?",
+      "question": "O que a pessoa quer saber?",
+      "answer": "Se há sopa",
+      "wrong": [
+        {
+          "text": "Se há pão",
+          "note": "Pergunta por soupe."
+        },
+        {
+          "text": "Que horas são",
+          "note": "Ela diz que volta às oito."
+        }
+      ],
+      "why": {
+        "rule": "Fome, sede usam avoir: j'ai faim, j'ai soif.",
+        "example": {
+          "target": "Tu as soif ?",
+          "native": "Está com sede?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Peça o cardápio.",
+      "lines": [
+        {
+          "who": "Serveur",
+          "text": "Bonsoir, madame."
+        }
+      ],
+      "answer": "Bonsoir. La carte, s'il vous plaît.",
+      "wrong": [
+        {
+          "text": "Bonsoir. L'addition, s'il vous plaît.",
+          "note": "Addition é a conta."
+        },
+        {
+          "text": "Bonsoir. Le carte, s'il vous plaît.",
+          "note": "Carte é feminino."
+        }
+      ],
+      "followUp": {
+        "who": "Serveur",
+        "text": "Voilà."
+      },
+      "why": {
+        "rule": "Para pedir: je voudrais (eu gostaria) e s'il vous plaît.",
+        "example": {
+          "target": "Je voudrais de l'eau.",
+          "native": "Eu queria água."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você gosta de queijo.",
+      "lines": [
+        {
+          "who": "Hôtesse",
+          "text": "Vous aimez le fromage ?"
+        }
+      ],
+      "answer": "Oui, j'adore le fromage.",
+      "wrong": [
+        {
+          "text": "Oui, j'adore du fromage.",
+          "note": "Com adorer: le."
+        },
+        {
+          "text": "Oui, je suis le fromage.",
+          "note": "Isso é “eu sou o queijo”."
+        }
+      ],
+      "followUp": {
+        "who": "Hôtesse",
+        "text": "Très bien."
+      },
+      "why": {
+        "rule": "Com aimer, adorer e détester usa-se le, la, les, mesmo sem artigo em português.",
+        "example": {
+          "target": "Elle adore la soupe.",
+          "native": "Ela adora sopa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Nous ne buvons pas de vin.",
+      "accepted": [
+        "{Nós |}{não bebemos|a gente não bebe} vinho"
+      ],
+      "traps": [
+        {
+          "match": "Não bebemos cerveja",
+          "note": "Vin é “vinho”."
+        }
+      ],
+      "why": {
+        "rule": "Boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.",
+        "example": {
+          "target": "Il ne boit pas de café.",
+          "native": "Ele não bebe café."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Les enfants ont soif.",
+      "accepted": [
+        "As crianças {estão com|têm} sede"
+      ],
+      "traps": [
+        {
+          "match": "As crianças estão com fome",
+          "note": "Soif é sede."
+        }
+      ],
+      "why": {
+        "rule": "Fome, sede usam avoir: j'ai faim, j'ai soif.",
+        "example": {
+          "target": "Nous avons faim.",
+          "native": "Estamos com fome."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je prends un thé et mon mari prend un café.",
+      "question": "O que o marido pede?",
+      "answer": "Café",
+      "wrong": [
+        {
+          "text": "Chá",
+          "note": "Chá é o de quem fala."
+        },
+        {
+          "text": "Suco",
+          "note": "Não se fala em suco."
+        }
+      ],
+      "why": {
+        "rule": "Prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+        "example": {
+          "target": "Je prends une salade.",
+          "native": "Vou querer uma salada."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il y a deux bouteilles d'eau et une bouteille de vin.",
+      "question": "Quantas garrafas de água há?",
+      "answer": "Duas",
+      "wrong": [
+        {
+          "text": "Uma",
+          "note": "Uma é a de vinho."
+        },
+        {
+          "text": "Três",
+          "note": "Três é o total."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quantidade vem só de ou d' : un verre de, une bouteille de, beaucoup de.",
+        "example": {
+          "target": "Beaucoup de fruits.",
+          "native": "Muitas frutas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "L'addition, s'il vous plaît. Nous sommes pressés.",
+      "question": "O que os clientes querem?",
+      "answer": "A conta",
+      "wrong": [
+        {
+          "text": "O cardápio",
+          "note": "Cardápio é la carte."
+        },
+        {
+          "text": "Sobremesa",
+          "note": "Não pedem dessert."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir: je voudrais (eu gostaria) e s'il vous plaît.",
+        "example": {
+          "target": "Je voudrais un café, s'il vous plaît.",
+          "native": "Eu queria um café, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je voudrais de l'eau.",
+      "native": "Eu queria água.",
+      "accepted": [
+        "Je voudrais de l'eau."
+      ],
+      "traps": [
+        {
+          "match": "Je voudrais de eau",
+          "note": "De l'eau, com l'."
+        }
+      ],
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Il y a de la soupe.",
+          "native": "Tem sopa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Elle ne mange pas de viande.",
+      "native": "Ela não come carne.",
+      "accepted": [
+        "Elle ne mange pas de viande."
+      ],
+      "traps": [
+        {
+          "match": "Elle ne mange pas viande",
+          "note": "Falta o de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, du, de la, de l' e des viram de ou d'.",
+        "example": {
+          "target": "Nous n'avons pas de fromage.",
+          "native": "Não temos queijo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ils prennent le petit déjeuner.",
+      "native": "Eles tomam o café da manhã.",
+      "accepted": [
+        "Ils prennent le petit déjeuner."
+      ],
+      "traps": [
+        {
+          "match": "Il prend le petit déjeuner",
+          "note": "Plural: ils prennent."
+        }
+      ],
+      "why": {
+        "rule": "Prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+        "example": {
+          "target": "Vous prenez un dessert ?",
+          "native": "Vocês vão querer sobremesa?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu as ___ eau ?",
+      "native": "Você tem água?",
+      "options": [
+        "de l'",
+        "du",
+        "de la"
+      ],
+      "accepted": [
+        "de l'"
+      ],
+      "traps": [
+        {
+          "match": "du",
+          "note": "Antes de vogal: de l'."
+        },
+        {
+          "match": "de la",
+          "note": "Antes de vogal: de l'."
+        }
+      ],
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Tu as de l'eau ?",
+          "native": "Você tem água?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous n'avons pas ___ fromage.",
+      "native": "Não temos queijo.",
+      "options": [
+        "de",
+        "du",
+        "le"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "du",
+          "note": "Na negativa: de."
+        },
+        {
+          "match": "le",
+          "note": "Na negativa: de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, du, de la, de l' e des viram de ou d'.",
+        "example": {
+          "target": "Je ne mange pas de viande.",
+          "native": "Não como carne."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle ___ une salade.",
+      "native": "Ela vai querer uma salada.",
+      "options": [
+        "prend",
+        "prends",
+        "prenne"
+      ],
+      "accepted": [
+        "prend"
+      ],
+      "traps": [
+        {
+          "match": "prends",
+          "note": "Prends é para je e tu."
+        },
+        {
+          "match": "prenne",
+          "note": "Essa forma não serve aqui: prend."
+        }
+      ],
+      "why": {
+        "rule": "Prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+        "example": {
+          "target": "Ils prennent le menu.",
+          "native": "Eles pegam o cardápio."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ils ___ du café.",
+      "native": "Eles bebem café.",
+      "options": [
+        "boivent",
+        "buvent",
+        "boit"
+      ],
+      "accepted": [
+        "boivent"
+      ],
+      "traps": [
+        {
+          "match": "buvent",
+          "note": "A forma é boivent."
+        },
+        {
+          "match": "boit",
+          "note": "Boit é singular."
+        }
+      ],
+      "why": {
+        "rule": "Boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.",
+        "example": {
+          "target": "Je bois de l'eau.",
+          "native": "Bebo água."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “___ légumes” (comer legumes)",
+      "answer": "des",
+      "wrong": [
+        {
+          "text": "du",
+          "note": "Plural: des."
+        },
+        {
+          "text": "de la",
+          "note": "Plural: des."
+        }
+      ],
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Je mange du pain.",
+          "native": "Como pão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Estou com sede” é:",
+      "answer": "J'ai soif.",
+      "wrong": [
+        {
+          "text": "Je suis soif.",
+          "note": "Sede usa avoir."
+        },
+        {
+          "text": "J'ai faim.",
+          "note": "Faim é fome."
+        }
+      ],
+      "why": {
+        "rule": "Fome, sede usam avoir: j'ai faim, j'ai soif.",
+        "example": {
+          "target": "J'ai très faim.",
+          "native": "Estou com muita fome."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase fala de um gosto geral?",
+      "answer": "J'aime le thé.",
+      "wrong": [
+        {
+          "text": "Je bois du thé.",
+          "note": "Isso diz o que se bebe."
+        },
+        {
+          "text": "Je voudrais du thé.",
+          "note": "Isso é um pedido."
+        }
+      ],
+      "why": {
+        "rule": "Com aimer, adorer e détester usa-se le, la, les, mesmo sem artigo em português.",
+        "example": {
+          "target": "Je n'aime pas les œufs.",
+          "native": "Não gosto de ovos."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je voudrais du soupe.",
+      "native": "Eu queria sopa.",
+      "accepted": [
+        "Je voudrais de la soupe"
+      ],
+      "traps": [
+        {
+          "match": "Je voudrais de soupe",
+          "note": "Na afirmativa: de la."
+        }
+      ],
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Il y a de la soupe.",
+          "native": "Tem sopa."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il n'y a pas du pain.",
+      "native": "Não há pão.",
+      "accepted": [
+        "Il n'y a pas de pain"
+      ],
+      "traps": [
+        {
+          "match": "Il n'y a pas des pains",
+          "note": "Na negativa: de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, du, de la, de l' e des viram de ou d'.",
+        "example": {
+          "target": "Il n'y a pas d'eau.",
+          "native": "Não há água."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous sommes faim.",
+      "native": "Estamos com fome.",
+      "accepted": [
+        "Nous avons faim"
+      ],
+      "traps": [
+        {
+          "match": "Nous avez faim",
+          "note": "Com nous: avons."
+        }
+      ],
+      "why": {
+        "rule": "Fome, sede usam avoir: j'ai faim, j'ai soif.",
+        "example": {
+          "target": "Tu as soif ?",
+          "native": "Está com sede?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele bebe café com leite.",
+      "tokens": [
+        "Il",
+        "boit",
+        "du",
+        "café",
+        "avec",
+        "du",
+        "lait",
+        "bois",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "Il boit du café avec du lait"
+      ],
+      "traps": [
+        {
+          "match": "Il bois du café avec du lait",
+          "note": "Com il: boit."
+        }
+      ],
+      "why": {
+        "rule": "Boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.",
+        "example": {
+          "target": "Nous buvons du thé.",
+          "native": "Bebemos chá."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há muito pão na mesa.",
+      "tokens": [
+        "Il",
+        "y",
+        "a",
+        "beaucoup",
+        "de",
+        "pain",
+        "sur",
+        "la",
+        "table",
+        "du",
+        "des",
+        "sous"
+      ],
+      "accepted": [
+        "Il y a beaucoup de pain sur la table"
+      ],
+      "traps": [
+        {
+          "match": "Il y a beaucoup du pain sur la table",
+          "note": "Depois de beaucoup, só de."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quantidade vem só de ou d' : un verre de, une bouteille de, beaucoup de.",
+        "example": {
+          "target": "Un verre d'eau.",
+          "native": "Um copo d'água."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Tomo café da manhã às sete.",
+      "tokens": [
+        "Je",
+        "prends",
+        "le",
+        "petit",
+        "déjeuner",
+        "à",
+        "sept",
+        "heures",
+        "prend",
+        "mange",
+        "de"
+      ],
+      "accepted": [
+        "Je prends le petit déjeuner à sept heures"
+      ],
+      "traps": [
+        {
+          "match": "Je prend le petit déjeuner à sept heures",
+          "note": "Com je: prends."
+        }
+      ],
+      "why": {
+        "rule": "Prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+        "example": {
+          "target": "Je prends une salade.",
+          "native": "Vou querer uma salada."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não gosto de leite.",
+      "accepted": [
+        "Je n'aime pas le lait"
+      ],
+      "traps": [
+        {
+          "match": "Je n'aime pas de lait",
+          "note": "Com aimer o artigo fica."
+        }
+      ],
+      "why": {
+        "rule": "Com aimer, adorer e détester usa-se le, la, les, mesmo sem artigo em português.",
+        "example": {
+          "target": "J'aime le café.",
+          "native": "Gosto de café."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você bebe vinho?",
+      "accepted": [
+        "Tu bois du vin",
+        "Vous buvez du vin",
+        "Est-ce que tu bois du vin",
+        "Est-ce que vous buvez du vin",
+        "Bois-tu du vin",
+        "Buvez-vous du vin"
+      ],
+      "traps": [
+        {
+          "match": "Tu bois vin",
+          "note": "Falta du."
+        }
+      ],
+      "why": {
+        "rule": "Boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.",
+        "example": {
+          "target": "Il ne boit pas de café.",
+          "native": "Ele não bebe café."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Uma água, por favor.",
+      "accepted": [
+        "Une eau s'il vous plaît",
+        "De l'eau s'il vous plaît"
+      ],
+      "traps": [
+        {
+          "match": "Un eau s'il vous plaît",
+          "note": "Eau é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir: je voudrais (eu gostaria) e s'il vous plaît.",
+        "example": {
+          "target": "Je voudrais de l'eau.",
+          "native": "Eu queria água."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je mange du poisson et des légumes.",
+      "native": "Como peixe e legumes.",
+      "why": {
+        "rule": "Quantidade indefinida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+        "example": {
+          "target": "Tu as de l'eau ?",
+          "native": "Você tem água?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "L'addition, s'il vous plaît.",
+      "native": "A conta, por favor.",
+      "why": {
+        "rule": "Para pedir: je voudrais (eu gostaria) e s'il vous plaît.",
+        "example": {
+          "target": "Je voudrais un café, s'il vous plaît.",
+          "native": "Eu queria um café, por favor."
+        }
+      }
+    }
+  ]
+}

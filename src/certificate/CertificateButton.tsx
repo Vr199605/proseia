@@ -13,7 +13,7 @@ const titoSvg = async () => (await import('react-dom/server')).renderToStaticMar
 export function CertificateButton({ record }: { record: ExamRecord }) {
   const { t, settings, certName, setCertName } = useStore()
   const [state, setState] = useState<'idle' | 'busy' | 'done' | 'error'>('idle')
-  const name = certName.trim()
+  const name = certName.normalize('NFC').trim()
   // As fontes do PDF cobrem o alfabeto latino. Fora dele, o nome sairia em branco.
   const printable = /^[\u0020-\u024f\u1e00-\u1eff\u2019]*$/.test(name)
   const make = async () => {

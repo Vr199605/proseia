@@ -1,0 +1,836 @@
+{
+  "id": "fr-a2-p5",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-a2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comparatif",
+      "text": "Vélo : moins cher que la voiture, plus lent sous la pluie, meilleur pour les jambes.",
+      "question": "Qual vantagem da bicicleta o texto cita?",
+      "answer": "Faz bem às pernas",
+      "wrong": [
+        {
+          "text": "É mais rápida na chuva",
+          "note": "Na chuva é mais lenta."
+        },
+        {
+          "text": "É mais cara",
+          "note": "É mais barata."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Paris est plus grand que Lyon.",
+          "native": "Paris é maior que Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Guide",
+      "text": "Le restaurant le plus ancien de la ville n'est pas le meilleur. Le meilleur est tout petit et fermé le lundi.",
+      "question": "Como é o melhor restaurante?",
+      "answer": "Pequeno",
+      "wrong": [
+        {
+          "text": "O mais antigo",
+          "note": "O mais antigo não é o melhor."
+        },
+        {
+          "text": "Aberto todo dia",
+          "note": "Fecha na segunda."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le, la, les + plus ou moins + adjetivo.",
+        "example": {
+          "target": "C'est le plus grand.",
+          "native": "É o maior."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "J'ai trouvé tes lunettes. Je les ai mises dans mon sac. Je te les rends demain.",
+      "question": "Onde estão os óculos agora?",
+      "answer": "Na bolsa de quem escreveu",
+      "wrong": [
+        {
+          "text": "Na casa do dono",
+          "note": "Ainda serão devolvidos."
+        },
+        {
+          "text": "Perdidos",
+          "note": "Foram achados."
+        }
+      ],
+      "why": {
+        "rule": "Le, la, les substituem o objeto e vêm antes do verbo.",
+        "example": {
+          "target": "Ce film ? Je le connais.",
+          "native": "Esse filme? Eu o conheço."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Forum",
+      "text": "À la campagne, j'ai plus de calme, moins de magasins et autant de problèmes qu'en ville.",
+      "question": "O que é igual no campo e na cidade?",
+      "answer": "A quantidade de problemas",
+      "wrong": [
+        {
+          "text": "A calma",
+          "note": "No campo há mais calma."
+        },
+        {
+          "text": "As lojas",
+          "note": "No campo há menos."
+        }
+      ],
+      "why": {
+        "rule": "Com nomes: plus de, moins de, autant de.",
+        "example": {
+          "target": "Elle a autant de livres que moi.",
+          "native": "Ela tem tantos livros quanto eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle est ___ grande que moi. (menos)",
+      "native": "Ela é menos alta que eu.",
+      "options": [
+        "moins",
+        "plus",
+        "aussi"
+      ],
+      "accepted": [
+        "moins"
+      ],
+      "traps": [
+        {
+          "match": "plus",
+          "note": "Plus é “mais”."
+        },
+        {
+          "match": "aussi",
+          "note": "Aussi é “tão”."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Ce sac est moins cher que l'autre.",
+          "native": "Esta bolsa é menos cara que a outra."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il cuisine ___ que moi. (melhor)",
+      "native": "Ele cozinha melhor que eu.",
+      "options": [
+        "mieux",
+        "meilleur",
+        "plus bon"
+      ],
+      "accepted": [
+        "mieux"
+      ],
+      "traps": [
+        {
+          "match": "meilleur",
+          "note": "Com verbo: mieux."
+        },
+        {
+          "match": "plus bon",
+          "note": "Não se diz plus bon."
+        }
+      ],
+      "why": {
+        "rule": "Bon vira meilleur; bien vira mieux. Não se diz “plus bon”.",
+        "example": {
+          "target": "Elle chante mieux que moi.",
+          "native": "Ela canta melhor que eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ton adresse ? Je ___ ai.",
+      "native": "Seu endereço? Eu tenho.",
+      "options": [
+        "l'",
+        "le",
+        "la"
+      ],
+      "accepted": [
+        "l'"
+      ],
+      "traps": [
+        {
+          "match": "le",
+          "note": "Antes de vogal: l'."
+        },
+        {
+          "match": "la",
+          "note": "Antes de vogal: l'."
+        }
+      ],
+      "why": {
+        "rule": "Le, la, les substituem o objeto e vêm antes do verbo.",
+        "example": {
+          "target": "La clé ? Je la cherche.",
+          "native": "A chave? Estou procurando."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ces deux robes : ___ tu préfères ?",
+      "native": "Estes dois vestidos: qual você prefere?",
+      "options": [
+        "laquelle",
+        "lequel",
+        "quelle"
+      ],
+      "accepted": [
+        "laquelle"
+      ],
+      "traps": [
+        {
+          "match": "lequel",
+          "note": "Robe é feminino."
+        },
+        {
+          "match": "quelle",
+          "note": "Sem nome depois usa-se laquelle."
+        }
+      ],
+      "why": {
+        "rule": "Lequel, laquelle = qual deles. Celui-ci, celle-ci = este aqui.",
+        "example": {
+          "target": "Je prends celui-ci.",
+          "native": "Vou levar este aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“O menos caro” é:",
+      "answer": "le moins cher",
+      "wrong": [
+        {
+          "text": "le plus cher",
+          "note": "Isso é o mais caro."
+        },
+        {
+          "text": "moins le cher",
+          "note": "O artigo vem antes de moins."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le, la, les + plus ou moins + adjetivo.",
+        "example": {
+          "target": "La chambre la moins chère.",
+          "native": "O quarto menos caro."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Je ne les vois pas.",
+      "wrong": [
+        {
+          "text": "Je les ne vois pas.",
+          "note": "Ne vem antes do pronome."
+        },
+        {
+          "text": "Je ne vois les pas.",
+          "note": "O pronome vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa e com infinitivo, o pronome fica colado ao verbo.",
+        "example": {
+          "target": "Je ne le prends pas.",
+          "native": "Não vou levar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com “nous”, connaître fica:",
+      "answer": "connaissons",
+      "wrong": [
+        {
+          "text": "connaîtrons",
+          "note": "Essa é outra forma verbal."
+        },
+        {
+          "text": "connaissez",
+          "note": "-ez é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Connaître: je connais, il connaît, nous connaissons. Usa-se com pessoas e lugares.",
+        "example": {
+          "target": "Je connais Paul.",
+          "native": "Conheço o Paul."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle est aussi grand que son père.",
+      "native": "Ela é tão alta quanto o pai.",
+      "accepted": [
+        "Elle est aussi grande que son père"
+      ],
+      "traps": [
+        {
+          "match": "Elle est autant grande que son père",
+          "note": "Com adjetivo: aussi."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Il est aussi grand que moi.",
+          "native": "Ele é tão alto quanto eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je le vais acheter.",
+      "native": "Vou comprar.",
+      "accepted": [
+        "Je vais l'acheter"
+      ],
+      "traps": [
+        {
+          "match": "Je vais le acheter",
+          "note": "Antes de vogal: l'."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa e com infinitivo, o pronome fica colado ao verbo.",
+        "example": {
+          "target": "Je vais la prendre.",
+          "native": "Vou levá-la."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "C'est le mieux café de la ville.",
+      "native": "É o melhor café da cidade.",
+      "accepted": [
+        "C'est le meilleur café de la ville"
+      ],
+      "traps": [
+        {
+          "match": "C'est la meilleure café de la ville",
+          "note": "Café é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Bon vira meilleur; bien vira mieux. Não se diz “plus bon”.",
+        "example": {
+          "target": "C'est la meilleure boulangerie.",
+          "native": "É a melhor padaria."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "O ônibus é mais lento que o metrô.",
+      "tokens": [
+        "Le",
+        "bus",
+        "est",
+        "plus",
+        "lent",
+        "que",
+        "le",
+        "métro",
+        "moins",
+        "de",
+        "comme"
+      ],
+      "accepted": [
+        "Le bus est plus lent que le métro"
+      ],
+      "traps": [
+        {
+          "match": "Le bus est plus lent de le métro",
+          "note": "Usa-se que."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Paris est plus grand que Lyon.",
+          "native": "Paris é maior que Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você pode guardá-la.",
+      "tokens": [
+        "Tu",
+        "peux",
+        "la",
+        "garder",
+        "le",
+        "lui",
+        "gardes"
+      ],
+      "accepted": [
+        "Tu peux la garder"
+      ],
+      "traps": [
+        {
+          "match": "Tu la peux garder",
+          "note": "O pronome vai antes do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa e com infinitivo, o pronome fica colado ao verbo.",
+        "example": {
+          "target": "Tu peux les essayer.",
+          "native": "Você pode experimentá-los."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há menos carros aqui.",
+      "tokens": [
+        "Il",
+        "y",
+        "a",
+        "moins",
+        "de",
+        "voitures",
+        "ici",
+        "des",
+        "que",
+        "du"
+      ],
+      "accepted": [
+        "Il y a moins de voitures ici"
+      ],
+      "traps": [
+        {
+          "match": "Il y a moins des voitures ici",
+          "note": "Depois de moins: de."
+        }
+      ],
+      "why": {
+        "rule": "Com nomes: plus de, moins de, autant de.",
+        "example": {
+          "target": "J'ai plus de temps que toi.",
+          "native": "Tenho mais tempo que você."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É o maior quarto.",
+      "accepted": [
+        "C'est la plus grande chambre"
+      ],
+      "traps": [
+        {
+          "match": "C'est le plus grand chambre",
+          "note": "Chambre é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le, la, les + plus ou moins + adjetivo.",
+        "example": {
+          "target": "Les plus belles plages.",
+          "native": "As praias mais bonitas."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Durmo melhor aqui.",
+      "accepted": [
+        "Je dors mieux ici"
+      ],
+      "traps": [
+        {
+          "match": "Je dors meilleur ici",
+          "note": "Com verbo: mieux."
+        }
+      ],
+      "why": {
+        "rule": "Bon vira meilleur; bien vira mieux. Não se diz “plus bon”.",
+        "example": {
+          "target": "Ce pain est meilleur.",
+          "native": "Este pão é melhor."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A chave? Não a tenho.",
+      "accepted": [
+        "La clé je ne l'ai pas"
+      ],
+      "traps": [
+        {
+          "match": "La clé je n'ai la pas",
+          "note": "O pronome vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Le, la, les substituem o objeto e vêm antes do verbo.",
+        "example": {
+          "target": "Tes amis ? Je les aime bien.",
+          "native": "Seus amigos? Gosto deles."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam qual cidade é maior.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Lyon est plus grand que Paris ?"
+        }
+      ],
+      "answer": "Non, Lyon est plus petit que Paris.",
+      "wrong": [
+        {
+          "text": "Non, Lyon est plus petit de Paris.",
+          "note": "Usa-se que."
+        },
+        {
+          "text": "Non, Lyon est moins petit que Paris.",
+          "note": "Isso diz o contrário."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Ah, je croyais."
+      },
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Ce sac est moins cher que l'autre.",
+          "native": "Esta bolsa é menos cara que a outra."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam pelo documento.",
+      "lines": [
+        {
+          "who": "Cheffe",
+          "text": "Vous avez le dossier ?"
+        }
+      ],
+      "answer": "Oui, je l'ai sur mon bureau.",
+      "wrong": [
+        {
+          "text": "Oui, j'ai le sur mon bureau.",
+          "note": "O pronome vem antes do verbo."
+        },
+        {
+          "text": "Oui, je lui ai sur mon bureau.",
+          "note": "Objeto direto: le."
+        }
+      ],
+      "followUp": {
+        "who": "Cheffe",
+        "text": "Apportez-le-moi."
+      },
+      "why": {
+        "rule": "Le, la, les substituem o objeto e vêm antes do verbo.",
+        "example": {
+          "target": "Ce film ? Je le connais.",
+          "native": "Esse filme? Eu o conheço."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Elle gagne autant que moi.",
+      "accepted": [
+        "Ela ganha tanto quanto eu"
+      ],
+      "traps": [
+        {
+          "match": "Ela ganha mais que eu",
+          "note": "Autant é “tanto quanto”."
+        }
+      ],
+      "why": {
+        "rule": "Com nomes: plus de, moins de, autant de.",
+        "example": {
+          "target": "Il y a moins de bruit ici.",
+          "native": "Há menos barulho aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Celle-là est trop petite.",
+      "accepted": [
+        "{Aquela|Essa} {aí |ali |}é {pequena demais|muito pequena}"
+      ],
+      "traps": [
+        {
+          "match": "Aquela é grande demais",
+          "note": "Petite é “pequena”."
+        }
+      ],
+      "why": {
+        "rule": "Lequel, laquelle = qual deles. Celui-ci, celle-ci = este aqui.",
+        "example": {
+          "target": "Lequel tu veux ?",
+          "native": "Qual você quer?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le film est moins long que le livre, heureusement.",
+      "question": "Qual é mais longo?",
+      "answer": "O livro",
+      "wrong": [
+        {
+          "text": "O filme",
+          "note": "O filme é menos longo."
+        },
+        {
+          "text": "São iguais",
+          "note": "Há diferença."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Il est aussi grand que moi.",
+          "native": "Ele é tão alto quanto eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Cette année, j'ai moins de travail et plus de vacances.",
+      "question": "O que aumentou?",
+      "answer": "As férias",
+      "wrong": [
+        {
+          "text": "O trabalho",
+          "note": "O trabalho diminuiu."
+        },
+        {
+          "text": "O salário",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Com nomes: plus de, moins de, autant de.",
+        "example": {
+          "target": "Elle a autant de livres que moi.",
+          "native": "Ela tem tantos livros quanto eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ce gâteau, je ne vais pas le manger, je vais l'offrir.",
+      "question": "O que a pessoa fará com o bolo?",
+      "answer": "Dar de presente",
+      "wrong": [
+        {
+          "text": "Comer",
+          "note": "Je ne vais pas le manger."
+        },
+        {
+          "text": "Jogar fora",
+          "note": "Ela vai oferecer."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa e com infinitivo, o pronome fica colado ao verbo.",
+        "example": {
+          "target": "Je ne le prends pas.",
+          "native": "Não vou levar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il est moins cher que l'autre.",
+      "native": "É menos caro que o outro.",
+      "accepted": [
+        "Il est moins cher que l'autre."
+      ],
+      "traps": [
+        {
+          "match": "Il est moins cher que l'autel",
+          "note": "Autre é outro; autel é altar."
+        }
+      ],
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Paris est plus grand que Lyon.",
+          "native": "Paris é maior que Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ça va beaucoup mieux.",
+      "native": "Está muito melhor.",
+      "accepted": [
+        "Ça va beaucoup mieux."
+      ],
+      "traps": [
+        {
+          "match": "Ça va beaucoup meilleur",
+          "note": "Com verbo: mieux."
+        }
+      ],
+      "why": {
+        "rule": "Bon vira meilleur; bien vira mieux. Não se diz “plus bon”.",
+        "example": {
+          "target": "Elle chante mieux que moi.",
+          "native": "Ela canta melhor que eu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je les attends ici.",
+      "native": "Eu os espero aqui.",
+      "accepted": [
+        "Je les attends ici."
+      ],
+      "traps": [
+        {
+          "match": "Je le attends ici",
+          "note": "Plural: les."
+        }
+      ],
+      "why": {
+        "rule": "Le, la, les substituem o objeto e vêm antes do verbo.",
+        "example": {
+          "target": "La clé ? Je la cherche.",
+          "native": "A chave? Estou procurando."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ce quartier est moins bruyant que le centre.",
+      "native": "Este bairro é menos barulhento que o centro.",
+      "why": {
+        "rule": "Comparar: plus, moins ou aussi + adjetivo + que.",
+        "example": {
+          "target": "Ce sac est moins cher que l'autre.",
+          "native": "Esta bolsa é menos cara que a outra."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je connais très bien cette ville.",
+      "native": "Conheço muito bem esta cidade.",
+      "why": {
+        "rule": "Connaître: je connais, il connaît, nous connaissons. Usa-se com pessoas e lugares.",
+        "example": {
+          "target": "Tu connais ce quartier ?",
+          "native": "Você conhece este bairro?"
+        }
+      }
+    }
+  ]
+}

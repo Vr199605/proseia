@@ -1,4 +1,5 @@
 import { openDB, type IDBPDatabase } from 'idb'
+import type { Answer } from '../engine/grade'
 import type { Attempt, ExamRecord } from '../engine/exam'
 import type { Cards } from '../engine/review'
 import type { Progress } from '../engine/progress'
@@ -7,7 +8,9 @@ import type { Lang } from '../content/schema'
 import type { UiLang } from '../i18n/strings'
 
 export interface Settings { ui: UiLang; course: Lang | null; theme: 'system' | 'light' | 'dark'; audio: boolean; mic: boolean; explain: 'en' | 'es' }
-export interface ActiveLesson { lessonId: string; seed: string; session: Session }
+/** Resposta da questão atual ainda sem "Continuar": conferida, ou pares com erro pelo meio. */
+export interface Pending { answer: Answer; checked: boolean }
+export interface ActiveLesson { lessonId: string; seed: string; session: Session; pending?: Pending }
 export interface Saved { settings: Settings; progress: Progress; days: string[]; active: Partial<Record<Lang, ActiveLesson>>; cards: Cards; attempts: Record<string, Attempt>; exams: ExamRecord[]; certName: string; placed: Partial<Record<Lang, number>> }
 
 export function defaults(): Saved {

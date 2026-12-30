@@ -1,0 +1,843 @@
+{
+  "id": "fr-b1-p1",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-b1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fait divers",
+      "text": "Hier, une chèvre se promenait dans la mairie. Un employé l'avait laissée entrer, pensant que c'était un gros chien.",
+      "question": "Por que a cabra entrou?",
+      "answer": "Um funcionário a confundiu com um cachorro",
+      "wrong": [
+        {
+          "text": "Ela empurrou a porta",
+          "note": "Alguém a deixou entrar."
+        },
+        {
+          "text": "Era um evento",
+          "note": "Não se fala em evento."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "Il faisait nuit quand nous sommes arrivés.",
+          "native": "Era noite quando chegamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettre",
+      "text": "Je ne suis pas venu dimanche. J'avais noté lundi dans mon agenda et j'avais même acheté des fleurs pour lundi.",
+      "question": "Por que a pessoa não foi?",
+      "answer": "Anotou o dia errado",
+      "wrong": [
+        {
+          "text": "Estava doente",
+          "note": "Ela tinha anotado segunda."
+        },
+        {
+          "text": "Esqueceu as flores",
+          "note": "Ela comprou flores."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "J'avais déjà mangé.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Consigne",
+      "text": "Avant de signer, lisez tout. Après avoir signé, gardez une copie. Pendant que vous lisez, ne signez pas.",
+      "question": "O que fazer depois de assinar?",
+      "answer": "Guardar uma cópia",
+      "wrong": [
+        {
+          "text": "Ler tudo",
+          "note": "Ler vem antes."
+        },
+        {
+          "text": "Assinar de novo",
+          "note": "Não se pede isso."
+        }
+      ],
+      "why": {
+        "rule": "Avant de + infinitivo e après avoir ou après être + particípio.",
+        "example": {
+          "target": "Avant de sortir, j'ai fermé la fenêtre.",
+          "native": "Antes de sair, fechei a janela."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Journal intime",
+      "text": "La tarte que j'ai faite a disparu. Les soupçons que j'avais se sont confirmés : mon père a de la crème sur le nez.",
+      "question": "Quem comeu a torta?",
+      "answer": "O pai",
+      "wrong": [
+        {
+          "text": "Quem escreve",
+          "note": "Quem escreve só a fez."
+        },
+        {
+          "text": "Ninguém",
+          "note": "A prova está no nariz do pai."
+        }
+      ],
+      "why": {
+        "rule": "Com avoir, o particípio concorda se o objeto direto vem antes.",
+        "example": {
+          "target": "Cette chanson, je l'ai apprise.",
+          "native": "Essa música, eu a aprendi."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ___ quand tu m'as appelé. (cuisiner)",
+      "native": "Eu cozinhava quando você ligou.",
+      "options": [
+        "cuisinais",
+        "ai cuisiné",
+        "cuisine"
+      ],
+      "accepted": [
+        "cuisinais"
+      ],
+      "traps": [
+        {
+          "match": "ai cuisiné",
+          "note": "É a ação em andamento: imparfait."
+        },
+        {
+          "match": "cuisine",
+          "note": "Isso é presente."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "Je marchais et j'ai vu un renard.",
+          "native": "Eu caminhava e vi uma raposa."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous n'___ rien entendu avant ce bruit.",
+      "native": "Não tínhamos ouvido nada antes daquele barulho.",
+      "options": [
+        "avions",
+        "étions",
+        "aurons"
+      ],
+      "accepted": [
+        "avions"
+      ],
+      "traps": [
+        {
+          "match": "étions",
+          "note": "Entendre usa avoir."
+        },
+        {
+          "match": "aurons",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Il était parti avant midi.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Après ___ arrivée, elle a téléphoné.",
+      "native": "Depois de chegar, ela telefonou.",
+      "options": [
+        "être",
+        "avoir",
+        "a"
+      ],
+      "accepted": [
+        "être"
+      ],
+      "traps": [
+        {
+          "match": "avoir",
+          "note": "Arriver usa être."
+        },
+        {
+          "match": "a",
+          "note": "Precisa do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Avant de + infinitivo e après avoir ou après être + particípio.",
+        "example": {
+          "target": "Après avoir dîné, ils sont partis.",
+          "native": "Depois de jantar, eles foram embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Voici la maison que nous avons ___. (voir)",
+      "native": "Eis a casa que vimos.",
+      "options": [
+        "vue",
+        "vu",
+        "vus"
+      ],
+      "accepted": [
+        "vue"
+      ],
+      "traps": [
+        {
+          "match": "vu",
+          "note": "Maison vem antes e é feminino: vue."
+        },
+        {
+          "match": "vus",
+          "note": "É uma só e feminina."
+        }
+      ],
+      "why": {
+        "rule": "Com avoir, o particípio concorda se o objeto direto vem antes.",
+        "example": {
+          "target": "La lettre que j'ai écrite.",
+          "native": "A carta que escrevi."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Acabar fazendo” é:",
+      "answer": "finir par + infinitivo",
+      "wrong": [
+        {
+          "text": "finir de + infinitivo",
+          "note": "Isso é “terminar de”."
+        },
+        {
+          "text": "finir à + infinitivo",
+          "note": "A preposição é par."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "D'abord, j'ai appelé.",
+          "native": "Primeiro liguei."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “___ je lisais, il chantait.”",
+      "answer": "Pendant que",
+      "wrong": [
+        {
+          "text": "Pendant",
+          "note": "Antes de uma frase: pendant que."
+        },
+        {
+          "text": "Durant",
+          "note": "Durant pede um nome."
+        }
+      ],
+      "why": {
+        "rule": "Pendant que introduz uma ação simultânea; tandis que também marca contraste.",
+        "example": {
+          "target": "Pendant que je cuisinais, il lisait.",
+          "native": "Enquanto eu cozinhava, ele lia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo forma o plus-que-parfait com être?",
+      "answer": "venir",
+      "wrong": [
+        {
+          "text": "avoir",
+          "note": "Avoir usa avoir."
+        },
+        {
+          "text": "finir",
+          "note": "Finir usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "O plus-que-parfait usa o mesmo auxiliar do passé composé, e com être há concordância.",
+        "example": {
+          "target": "Tu avais oublié tes clés.",
+          "native": "Você tinha esquecido as chaves."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quand j'ai entré, tout le monde mangeait.",
+      "native": "Quando entrei, todos estavam comendo.",
+      "accepted": [
+        "Quand je suis {entré|entrée} tout le monde mangeait"
+      ],
+      "traps": [
+        {
+          "match": "Quand je suis entrer tout le monde mangeait",
+          "note": "Particípio: entré."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "La rue était vide, alors j'ai couru.",
+          "native": "A rua estava vazia, então corri."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il avait déjà venu ici.",
+      "native": "Ele já tinha vindo aqui.",
+      "accepted": [
+        "Il était déjà venu ici"
+      ],
+      "traps": [
+        {
+          "match": "Il était déjà venir ici",
+          "note": "Particípio: venu."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Nous n'avions rien vu.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Finalement, nous avons nous réconciliés.",
+      "native": "No fim, fizemos as pazes.",
+      "accepted": [
+        "Finalement nous nous sommes {réconciliés|réconciliées}"
+      ],
+      "traps": [
+        {
+          "match": "Finalement nous sommes nous réconciliés",
+          "note": "O pronome vem antes do auxiliar."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "Soudain, la porte s'est ouverte.",
+          "native": "De repente a porta se abriu."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu via televisão quando ela entrou.",
+      "tokens": [
+        "Je",
+        "regardais",
+        "la",
+        "télé",
+        "quand",
+        "elle",
+        "est",
+        "entrée",
+        "a",
+        "ai",
+        "vu"
+      ],
+      "accepted": [
+        "Je regardais la télé quand elle est entrée"
+      ],
+      "traps": [
+        {
+          "match": "Je regardais la télé quand elle a entré",
+          "note": "Entrer usa être."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "Il faisait nuit quand nous sommes arrivés.",
+          "native": "Era noite quando chegamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Já tínhamos pago.",
+      "tokens": [
+        "Nous",
+        "avions",
+        "déjà",
+        "payé",
+        "étions",
+        "payer",
+        "encore"
+      ],
+      "accepted": [
+        "Nous avions déjà payé"
+      ],
+      "traps": [
+        {
+          "match": "Nous étions déjà payé",
+          "note": "Payer usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "J'avais déjà mangé.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Antes de dormir, ele leu a mensagem.",
+      "tokens": [
+        "Avant",
+        "de",
+        "dormir",
+        "il",
+        "a",
+        "lu",
+        "le",
+        "message",
+        "que",
+        "après",
+        "est"
+      ],
+      "accepted": [
+        "Avant de dormir il a lu le message"
+      ],
+      "traps": [
+        {
+          "match": "Avant de dort il a lu le message",
+          "note": "Depois de de: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Avant de + infinitivo e après avoir ou après être + particípio.",
+        "example": {
+          "target": "Après être rentré, il a dormi.",
+          "native": "Depois de voltar, ele dormiu."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Fazia sol e os pássaros cantavam.",
+      "accepted": [
+        "Il y avait du soleil et les oiseaux chantaient",
+        "Il faisait beau et les oiseaux chantaient",
+        "Il faisait soleil et les oiseaux chantaient"
+      ],
+      "traps": [
+        {
+          "match": "Il faisait beau et les oiseaux ont chantaient",
+          "note": "O imparfait não leva auxiliar."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "Je marchais et j'ai vu un renard.",
+          "native": "Eu caminhava e vi uma raposa."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela tinha esquecido meu nome.",
+      "accepted": [
+        "Elle avait oublié mon nom",
+        "Elle avait oublié mon prénom"
+      ],
+      "traps": [
+        {
+          "match": "Elle a oublié mon nom",
+          "note": "“Tinha esquecido” é avait oublié."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Il était parti avant midi.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "De repente, ouvimos um barulho.",
+      "accepted": [
+        "Soudain nous avons entendu un bruit",
+        "Soudain on a entendu un bruit",
+        "Tout à coup nous avons entendu un bruit",
+        "Tout à coup on a entendu un bruit"
+      ],
+      "traps": [
+        {
+          "match": "Soudain nous avons entendre un bruit",
+          "note": "Particípio: entendu."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "Finalement, tout s'est bien passé.",
+          "native": "No fim, deu tudo certo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam como acabou a história.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Alors, comment ça s'est terminé ?"
+        }
+      ],
+      "answer": "Finalement, il a avoué qu'il avait mangé le gâteau.",
+      "wrong": [
+        {
+          "text": "Finalement, il avoue demain le gâteau.",
+          "note": "A história já acabou."
+        },
+        {
+          "text": "D'abord, il a avoué à la fin.",
+          "note": "D'abord é o começo."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Je le savais !"
+      },
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "D'abord, j'ai appelé.",
+          "native": "Primeiro liguei."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você conhecia a cidade.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Vous connaissiez Lyon avant ?"
+        }
+      ],
+      "answer": "Non, je n'y étais jamais allé.",
+      "wrong": [
+        {
+          "text": "Non, je n'y avais jamais allé.",
+          "note": "Aller usa être."
+        },
+        {
+          "text": "Non, je n'étais jamais y allé.",
+          "note": "Y vem antes do auxiliar."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Et alors ?"
+      },
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Nous n'avions rien vu.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Personne ne m'avait dit la vérité.",
+      "accepted": [
+        "Ninguém {tinha|havia} me {dito|contado} a verdade"
+      ],
+      "traps": [
+        {
+          "match": "Alguém me disse a verdade",
+          "note": "Personne ne é “ninguém”."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "J'avais déjà mangé.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Heureusement, quelqu'un nous avait prévenus.",
+      "accepted": [
+        "{Felizmente|Ainda bem que|Por sorte}, alguém {tinha|havia} nos avisado"
+      ],
+      "traps": [
+        {
+          "match": "Infelizmente ninguém avisou",
+          "note": "Heureusement é “felizmente”."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "Soudain, la porte s'est ouverte.",
+          "native": "De repente a porta se abriu."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La pharmacie avait fermé cinq minutes avant mon arrivée.",
+      "question": "Quanto tempo antes a farmácia fechou?",
+      "answer": "Cinco minutos",
+      "wrong": [
+        {
+          "text": "Quinze minutos",
+          "note": "Cinq é 5; quinze é 15."
+        },
+        {
+          "text": "Uma hora",
+          "note": "Ouça: cinq minutes."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Il était parti avant midi.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il a d'abord dit non, puis peut-être, et finalement oui.",
+      "question": "Qual foi a resposta final?",
+      "answer": "Sim",
+      "wrong": [
+        {
+          "text": "Não",
+          "note": "Essa foi a primeira."
+        },
+        {
+          "text": "Talvez",
+          "note": "Essa foi a segunda."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "Finalement, tout s'est bien passé.",
+          "native": "No fim, deu tudo certo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il neigeait depuis trois jours et personne ne sortait.",
+      "question": "Como estava a cidade?",
+      "answer": "Todos ficavam em casa",
+      "wrong": [
+        {
+          "text": "Cheia de gente",
+          "note": "Personne ne sortait."
+        },
+        {
+          "text": "Em festa",
+          "note": "Não se fala em festa."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "La rue était vide, alors j'ai couru.",
+          "native": "A rua estava vazia, então corri."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ensuite, nous avons appelé la police.",
+      "native": "Em seguida, chamamos a polícia.",
+      "accepted": [
+        "Ensuite, nous avons appelé la police."
+      ],
+      "traps": [
+        {
+          "match": "Ensuite, nous avons appelé la politesse",
+          "note": "Police é polícia."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: d'abord, ensuite, puis, soudain, finalement.",
+        "example": {
+          "target": "D'abord, j'ai appelé.",
+          "native": "Primeiro liguei."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vous aviez raison.",
+      "native": "O senhor tinha razão.",
+      "accepted": [
+        "Vous aviez raison."
+      ],
+      "traps": [
+        {
+          "match": "Vous avez raison",
+          "note": "Aviez é “tinha”."
+        }
+      ],
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Nous n'avions rien vu.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Avant de dormir, je lis un peu.",
+      "native": "Antes de dormir, leio um pouco.",
+      "accepted": [
+        "Avant de dormir, je lis un peu."
+      ],
+      "traps": [
+        {
+          "match": "Avant de dormir, je lis un pneu",
+          "note": "Peu é “pouco”; pneu é pneu."
+        }
+      ],
+      "why": {
+        "rule": "Avant de + infinitivo e après avoir ou après être + particípio.",
+        "example": {
+          "target": "Avant de sortir, j'ai fermé la fenêtre.",
+          "native": "Antes de sair, fechei a janela."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je marchais dans la rue quand j'ai entendu mon nom.",
+      "native": "Eu andava na rua quando ouvi meu nome.",
+      "why": {
+        "rule": "Imparfait para o cenário, passé composé para os fatos.",
+        "example": {
+          "target": "Il faisait nuit quand nous sommes arrivés.",
+          "native": "Era noite quando chegamos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Quand je suis arrivé, ils avaient déjà mangé.",
+      "native": "Quando cheguei, eles já tinham comido.",
+      "why": {
+        "rule": "Plus-que-parfait: avoir ou être no imparfait + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "J'avais déjà mangé.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    }
+  ]
+}

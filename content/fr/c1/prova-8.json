@@ -1,0 +1,838 @@
+{
+  "id": "fr-c1-p8",
+  "lang": "fr",
+  "level": "c1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "fr-c1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Message",
+      "text": "Ce que j'ai adoré dans ton gâteau, c'est l'assiette. Elle est vraiment très jolie.",
+      "question": "O que se insinua sobre o bolo?",
+      "answer": "Que não agradou",
+      "wrong": [
+        {
+          "text": "Que estava delicioso",
+          "note": "O elogio vai só para o prato."
+        },
+        {
+          "text": "Que não havia bolo",
+          "note": "Há um bolo."
+        }
+      ],
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce qui m'étonne, c'est son calme.",
+          "native": "O que me espanta é a calma dele."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bureau",
+      "text": "Réunion ajoutée vendredi à dix-huit heures. Voilà qui va ravir tout le monde.",
+      "question": "Como os colegas devem receber a notícia?",
+      "answer": "Mal",
+      "wrong": [
+        {
+          "text": "Com entusiasmo",
+          "note": "É ironia."
+        },
+        {
+          "text": "Com indiferença total",
+          "note": "A frase sugere irritação."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui change tout.",
+          "native": "Isso muda tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cérémonie",
+      "text": "J'en viens maintenant à la fin de mon introduction, annonça-t-il après une heure.",
+      "question": "O que a plateia pode temer?",
+      "answer": "Que o discurso ainda seja longo",
+      "wrong": [
+        {
+          "text": "Que já tenha acabado",
+          "note": "Só acabou a introdução."
+        },
+        {
+          "text": "Que ele não fale mais",
+          "note": "Ainda vai falar."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Qu'il me soit permis d'ajouter un mot.",
+          "native": "Que me seja permitido acrescentar uma palavra."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Voisins",
+      "text": "Sans parler du tambour, du chien et de la perceuse, nos voisins sont d'un calme exemplaire.",
+      "question": "Os vizinhos são silenciosos?",
+      "answer": "Não, fazem muito barulho",
+      "wrong": [
+        {
+          "text": "Sim, totalmente",
+          "note": "A lista mostra o contrário."
+        },
+        {
+          "text": "Eles se mudaram",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Sans parler de, pour ne pas dire e je ne dirai pas que sugerem o que fingem omitir.",
+        "example": {
+          "target": "Je ne dirai rien de son retard.",
+          "native": "Não vou dizer nada sobre o atraso dele."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ce ___ m'étonne, c'est son silence.",
+      "native": "O que me espanta é o silêncio dele.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Aqui falta um sujeito: qui."
+        },
+        {
+          "match": "dont",
+          "note": "Étonner não pede de aqui."
+        }
+      ],
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce que je veux, c'est comprendre.",
+          "native": "O que eu quero é entender."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Voilà qui ne ___ pas d'audace. (manquer)",
+      "native": "Isso não deixa de ser ousado.",
+      "options": [
+        "manque",
+        "manquent",
+        "manquer"
+      ],
+      "accepted": [
+        "manque"
+      ],
+      "traps": [
+        {
+          "match": "manquent",
+          "note": "Qui retoma um singular."
+        },
+        {
+          "match": "manquer",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui est rassurant.",
+          "native": "Isso sim é tranquilizador."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Peut-être ___ raison.",
+      "native": "Talvez ela tenha razão.",
+      "options": [
+        "a-t-elle",
+        "elle a",
+        "a elle"
+      ],
+      "accepted": [
+        "a-t-elle"
+      ],
+      "traps": [
+        {
+          "match": "elle a",
+          "note": "Sem que, exige-se a inversão."
+        },
+        {
+          "match": "a elle",
+          "note": "Falta o t com hífens."
+        }
+      ],
+      "why": {
+        "rule": "Aussi no início da frase: por isso, com inversão.",
+        "example": {
+          "target": "Le texte est long ; aussi serai-je bref.",
+          "native": "O texto é longo; por isso serei breve."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Plutôt que de ___, il agit. (se plaindre)",
+      "native": "Em vez de reclamar, ele age.",
+      "options": [
+        "se plaindre",
+        "se plaint",
+        "plaint"
+      ],
+      "accepted": [
+        "se plaindre"
+      ],
+      "traps": [
+        {
+          "match": "se plaint",
+          "note": "Infinitivo."
+        },
+        {
+          "match": "plaint",
+          "note": "É particípio ou presente."
+        }
+      ],
+      "why": {
+        "rule": "Plutôt que de + infinitivo; plutôt que + subjuntivo com ne.",
+        "example": {
+          "target": "Il dort plutôt que de travailler.",
+          "native": "Ele dorme em vez de trabalhar."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de aussi com sentido de consequência, há:",
+      "answer": "inversão do sujeito",
+      "wrong": [
+        {
+          "text": "subjuntivo",
+          "note": "O modo não muda."
+        },
+        {
+          "text": "infinitivo",
+          "note": "Há verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Aussi no início da frase: por isso, com inversão.",
+        "example": {
+          "target": "Peut-être a-t-il raison.",
+          "native": "Talvez ele tenha razão."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Loin s'en faut” significa:",
+      "answer": "longe disso",
+      "wrong": [
+        {
+          "text": "por pouco",
+          "note": "Seria il s'en faut de peu."
+        },
+        {
+          "text": "há muito tempo",
+          "note": "Seria il y a longtemps."
+        }
+      ],
+      "why": {
+        "rule": "N'est-ce pas e loin s'en faut: confirmar e negar com ênfase.",
+        "example": {
+          "target": "Vous en conviendrez, n'est-ce pas ?",
+          "native": "O senhor há de concordar, não é?"
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Je lève mon verre à” serve para:",
+      "answer": "fazer um brinde",
+      "wrong": [
+        {
+          "text": "encerrar uma reclamação",
+          "note": "É fórmula de homenagem."
+        },
+        {
+          "text": "pedir a palavra",
+          "note": "Seria permettez-moi."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Je ne saurais conclure sans saluer l'équipe.",
+          "native": "Não poderia concluir sem saudar a equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Voilà que change tout.",
+      "native": "Isso muda tudo.",
+      "accepted": [
+        "Voilà qui change tout"
+      ],
+      "traps": [
+        {
+          "match": "Voilà quoi change tout",
+          "note": "Voilà qui."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui ne manque pas d'audace.",
+          "native": "Isso não deixa de ser ousado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Permettez-moi à vous présenter nos vœux.",
+      "native": "Permitam-me apresentar nossos votos.",
+      "accepted": [
+        "Permettez-moi de vous présenter nos vœux"
+      ],
+      "traps": [
+        {
+          "match": "Permettez-moi pour vous présenter nos vœux",
+          "note": "Permettre de."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Permettez-moi de vous remercier.",
+          "native": "Permitam-me agradecer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tout riche qu'elle soit devenu, elle compte.",
+      "native": "Embora tenha ficado rica, ela faz contas.",
+      "accepted": [
+        "Toute riche qu'elle est devenue elle compte",
+        "Toute riche qu'elle soit devenue elle compte"
+      ],
+      "traps": [
+        {
+          "match": "Toute riche qu'elle a devenue elle compte",
+          "note": "Devenir usa être."
+        }
+      ],
+      "why": {
+        "rule": "Tout + adjetivo + que + indicativo: por mais… que, embora.",
+        "example": {
+          "target": "Toute riche qu'elle est, elle compte ses sous.",
+          "native": "Embora rica, ela conta os centavos."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Que me seja permitido acrescentar uma palavra.",
+      "tokens": [
+        "Qu'il",
+        "me",
+        "soit",
+        "permis",
+        "d'ajouter",
+        "un",
+        "mot",
+        "est",
+        "à",
+        "ajouté"
+      ],
+      "accepted": [
+        "Qu'il me soit permis d'ajouter un mot"
+      ],
+      "traps": [
+        {
+          "match": "Qu'il me soit permis ajouter un mot",
+          "note": "Permis de."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Je ne saurais conclure sans saluer l'équipe.",
+          "native": "Não poderia concluir sem saudar a equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É caro, para não dizer ruinoso.",
+      "tokens": [
+        "C'est",
+        "cher",
+        "pour",
+        "ne",
+        "pas",
+        "dire",
+        "ruineux",
+        "sans",
+        "ruine",
+        "dit"
+      ],
+      "accepted": [
+        "C'est cher pour ne pas dire ruineux"
+      ],
+      "traps": [
+        {
+          "match": "C'est cher pour ne dire pas ruineux",
+          "note": "Os dois elementos da negação ficam antes do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Sans parler de, pour ne pas dire e je ne dirai pas que sugerem o que fingem omitir.",
+        "example": {
+          "target": "Sans parler du bruit, la salle est petite.",
+          "native": "Sem falar do barulho, a sala é pequena."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Chovia; por isso ele ficou em casa.",
+      "tokens": [
+        "Il",
+        "pleuvait",
+        "aussi",
+        "resta-t-il",
+        "chez",
+        "lui",
+        "donc",
+        "reste",
+        "à"
+      ],
+      "accepted": [
+        "Il pleuvait aussi resta-t-il chez lui"
+      ],
+      "traps": [
+        {
+          "match": "Il pleuvait aussi il resta chez lui",
+          "note": "Aussi pede inversão."
+        }
+      ],
+      "why": {
+        "rule": "Aussi no início da frase: por isso, com inversão.",
+        "example": {
+          "target": "Il pleuvait ; aussi resta-t-il chez lui.",
+          "native": "Chovia; por isso ele ficou em casa."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É o senhor que tem a palavra.",
+      "accepted": [
+        "C'est vous qui avez la parole"
+      ],
+      "traps": [
+        {
+          "match": "C'est vous qui a la parole",
+          "note": "Concorda com vous: avez."
+        }
+      ],
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce dont nous manquons, c'est de temps.",
+          "native": "O que nos falta é tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Isso muda tudo.",
+      "accepted": [
+        "{Voilà qui|Cela|Ça} change tout"
+      ],
+      "traps": [
+        {
+          "match": "Voilà que change tout",
+          "note": "Voilà qui."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui est rassurant.",
+          "native": "Isso sim é tranquilizador."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Talvez ele tenha razão.",
+      "accepted": [
+        "{Peut-être a-t-il|Peut-être qu'il a|Il a peut-être} raison"
+      ],
+      "traps": [
+        {
+          "match": "Peut-être il a raison",
+          "note": "Sem que, exige inversão."
+        }
+      ],
+      "why": {
+        "rule": "Aussi no início da frase: por isso, com inversão.",
+        "example": {
+          "target": "Le texte est long ; aussi serai-je bref.",
+          "native": "O texto é longo; por isso serei breve."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A plateia pede perguntas.",
+      "lines": [
+        {
+          "who": "Modérateur",
+          "text": "Une question, Monsieur ?"
+        }
+      ],
+      "answer": "Permettez-moi d'abord de saluer votre exposé.",
+      "wrong": [
+        {
+          "text": "Permettez saluer d'abord moi.",
+          "note": "Falta de e a ordem está errada."
+        },
+        {
+          "text": "Qu'il me salue permis.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Modérateur",
+        "text": "Et ensuite, la question ?"
+      },
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Permettez-moi de vous remercier.",
+          "native": "Permitam-me agradecer."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Más notícias em casa.",
+      "lines": [
+        {
+          "who": "Père",
+          "text": "La chaudière est tombée en panne."
+        }
+      ],
+      "answer": "Voilà qui tombe on ne peut mieux, en janvier.",
+      "wrong": [
+        {
+          "text": "Voilà que mieux tombe janvier.",
+          "note": "Voilà qui e a ordem estão errados."
+        },
+        {
+          "text": "Mieux ne peut on tombe.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Père",
+        "text": "Sors les couvertures."
+      },
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui change tout.",
+          "native": "Isso muda tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sa réponse fut on ne peut plus claire.",
+      "accepted": [
+        "A resposta dele foi {mais clara impossível|claríssima|extremamente clara|a mais clara possível}"
+      ],
+      "traps": [
+        {
+          "match": "A resposta dele não foi nada clara",
+          "note": "On ne peut plus é o máximo grau."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui ne manque pas d'audace.",
+          "native": "Isso não deixa de ser ousado."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sans parler du prix, la chambre est minuscule.",
+      "accepted": [
+        "{Sem falar|Para não falar|Isso sem falar} {do preço|no preço}, o quarto é {minúsculo|muito pequeno|pequeníssimo}"
+      ],
+      "traps": [
+        {
+          "match": "O quarto é enorme e barato",
+          "note": "Minuscule é minúsculo."
+        }
+      ],
+      "why": {
+        "rule": "Sans parler de, pour ne pas dire e je ne dirai pas que sugerem o que fingem omitir.",
+        "example": {
+          "target": "Je ne dirai rien de son retard.",
+          "native": "Não vou dizer nada sobre o atraso dele."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ce qui manque à notre comité, c'est un membre qui ne soit pas d'accord avec le précédent.",
+      "question": "O que se critica no comitê?",
+      "answer": "Cada um só repete o anterior",
+      "wrong": [
+        {
+          "text": "Há brigas demais",
+          "note": "Falta discordância."
+        },
+        {
+          "text": "Faltam reuniões",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce qui m'étonne, c'est son calme.",
+          "native": "O que me espanta é a calma dele."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Vous arrivez avec une heure de retard et les mains vides : voilà qui mérite des applaudissements.",
+      "question": "Os aplausos são sinceros?",
+      "answer": "Não, é uma bronca",
+      "wrong": [
+        {
+          "text": "Sim, é uma homenagem",
+          "note": "Atraso e mãos vazias revelam ironia."
+        },
+        {
+          "text": "São para outra pessoa",
+          "note": "Dirigem-se a quem chegou."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui est rassurant.",
+          "native": "Isso sim é tranquilizador."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pour conclure, et je conclurai trois fois, permettez-moi de remercier le traiteur.",
+      "question": "O que o orador admite, com humor?",
+      "answer": "Que vai demorar a terminar",
+      "wrong": [
+        {
+          "text": "Que não vai agradecer",
+          "note": "Ele agradece."
+        },
+        {
+          "text": "Que o discurso acabou",
+          "note": "Concluirá três vezes."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Qu'il me soit permis d'ajouter un mot.",
+          "native": "Que me seja permitido acrescentar uma palavra."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est précisément ce que je voulais éviter.",
+      "native": "É justamente o que eu queria evitar.",
+      "accepted": [
+        "C'est précisément ce que je voulais éviter."
+      ],
+      "traps": [
+        {
+          "match": "C'est précisément ce que je voulais inviter",
+          "note": "Éviter é “evitar”."
+        }
+      ],
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce que je veux, c'est comprendre.",
+          "native": "O que eu quero é entender."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il laisse entendre, sans le dire, qu'il partira.",
+      "native": "Ele dá a entender, sem dizer, que vai embora.",
+      "accepted": [
+        "Il laisse entendre, sans le dire, qu'il partira."
+      ],
+      "traps": [
+        {
+          "match": "Il laisse entendre, sans le lire, qu'il partira",
+          "note": "Dire é “dizer”."
+        }
+      ],
+      "why": {
+        "rule": "Voilà qui + verbo comenta o que acabou de ser dito.",
+        "example": {
+          "target": "Voilà qui change tout.",
+          "native": "Isso muda tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mesdames et Messieurs, l'heure est venue de conclure.",
+      "native": "Senhoras e senhores, chegou a hora de concluir.",
+      "accepted": [
+        "Mesdames et Messieurs, l'heure est venue de conclure."
+      ],
+      "traps": [
+        {
+          "match": "Mesdames et Messieurs, l'heure est venue de conduire",
+          "note": "Conclure é “concluir”."
+        }
+      ],
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Je ne saurais conclure sans saluer l'équipe.",
+          "native": "Não poderia concluir sem saudar a equipe."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'est justement là que le bât blesse.",
+      "native": "É justamente aí que está o problema.",
+      "why": {
+        "rule": "Destaque com ce qui…, c'est; ce que…, c'est.",
+        "example": {
+          "target": "Ce dont nous manquons, c'est de temps.",
+          "native": "O que nos falta é tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-c1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je vous remercie de votre attention.",
+      "native": "Agradeço a atenção.",
+      "why": {
+        "rule": "Para tomar a palavra: permettez-moi de, qu'il me soit permis de.",
+        "example": {
+          "target": "Permettez-moi de vous remercier.",
+          "native": "Permitam-me agradecer."
+        }
+      }
+    }
+  ]
+}

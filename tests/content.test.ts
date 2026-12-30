@@ -1,10 +1,12 @@
+import { summary } from '../src/exercises/summary'
+import { gradeText } from '../src/engine/text'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { resolveExplanations } from '../src/content'
 import { bankSchema, unitSchema, type Exercise } from '../src/content/schema'
 import { expand } from '../src/engine/patterns'
-import { gradeExercise } from '../src/engine/grade'
+import { countWords, gradeExercise } from '../src/engine/grade'
 
 const root = join(process.cwd(), 'content')
 const files = readdirSync(root, { recursive: true, encoding: 'utf8' }).filter((f) => f.includes('unidade-'))
@@ -28,6 +30,7 @@ describe.each(variants(files))('conteúdo $file ($native)', ({ file, native }) =
         for (const a of ex.accepted.flatMap(expand)) expect(grade(a).correct, `${ex.id}: ${a}`).toBe(true)
         for (const t of ex.traps) for (const m of expand(t.match)) expect(grade(m).note, `${ex.id}: ${m}`).toBe(t.note)
       }
+      if (ex.type === 'write') expect(countWords(ex.model), `${ex.id}: modelo menor que o mínimo`).toBeGreaterThanOrEqual(ex.minWords)
       if (ex.type === 'speak') expect(gradeExercise(ex, { kind: 'speech', transcript: ex.text }, parsed.data.lang, native).correct).toBe(true)
     }
   })
@@ -75,5 +78,27 @@ describe.each(variants(readdirSync(root, { recursive: true, encoding: 'utf8' }).
       for (const a of ex.accepted.flatMap(expand)) expect(grade(a).correct, `${ex.id}: ${a}`).toBe(true)
       for (const t of ex.traps) for (const m of expand(t.match)) expect(grade(m).note, `${ex.id}: ${m}`).toBe(t.note)
     }
+  })
+})
+
+describe('ditado', () => {
+  it('a frase falada é sempre aceita como resposta, e nenhuma resposta guarda o separador de autoria', () => {
+    const problems: string[] = []
+    for (const [path, raw] of Object.entries(import.meta.glob<string>('/content/*/*/*.json', { eager: true, query: '?raw', import: 'default' }))) {
+      if (raw.includes('@@')) problems.push(`${path}: contém @@`)
+      const data = JSON.parse(raw)
+      for (const ex of data.questions ?? data.lessons.flatMap((l: { exercises: unknown[] }) => l.exercises)) {
+        if (ex.type === 'dictation' && gradeText(ex.audio, ex.accepted, data.lang).status === 'wrong') problems.push(ex.id)
+      }
+    }
+    expect(problems).toEqual([])
+  })
+})
+
+describe('lacuna com elisão', () => {
+  it('não deixa espaço depois do apóstrofo na frase corrigida', () => {
+    const unit = unitSchema.parse(read('fr/a1/unidade-4.json', 'pt'))
+    const ex = unit.lessons.flatMap((l) => l.exercises).find((e) => e.type === 'gap' && e.accepted[0] === "s'")!
+    expect(summary(ex).text).toBe("Il s'habille à sept heures.")
   })
 })

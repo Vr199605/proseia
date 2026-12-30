@@ -1,0 +1,830 @@
+{
+  "id": "fr-c2-p7",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-c2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Notre restaurant sert désormais des plats chauds.",
+      "question": "O que se pode deduzir?",
+      "answer": "Antes não servia",
+      "wrong": [
+        {
+          "text": "Sempre serviu",
+          "note": "Désormais marca mudança."
+        },
+        {
+          "text": "Vai fechar",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Um verbo pode pressupor: arrêter de supõe que antes se fazia.",
+        "example": {
+          "target": "Même lui est venu.",
+          "native": "Até ele veio."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Brève",
+      "text": "L'élu a inauguré le pont trois jours avant les élections et sept mois avant qu'on puisse l'emprunter.",
+      "question": "O que o texto insinua?",
+      "answer": "A inauguração foi eleitoreira",
+      "wrong": [
+        {
+          "text": "A obra foi concluída no prazo",
+          "note": "Ainda não dá para usar."
+        },
+        {
+          "text": "O eleito construiu a ponte sozinho",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Je dis ça, je ne dis rien.",
+          "native": "Só estou falando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "Votre « service client » consiste en un répondeur qui me remercie de ma patience.",
+      "question": "Qual é a queixa?",
+      "answer": "Não há atendimento de verdade",
+      "wrong": [
+        {
+          "text": "O atendimento é excelente",
+          "note": "As aspas negam."
+        },
+        {
+          "text": "A secretária eletrônica não agradece",
+          "note": "Ela agradece."
+        }
+      ],
+      "why": {
+        "rule": "Soi-disant, prétendu e pseudo marcam distância do autor.",
+        "example": {
+          "target": "Des experts autoproclamés.",
+          "native": "Especialistas autoproclamados."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portrait",
+      "text": "Il a tout promis, tout expliqué, tout juré. On l'a cru. Une fois.",
+      "question": "O que sugere “Une fois”?",
+      "answer": "Não voltarão a acreditar",
+      "wrong": [
+        {
+          "text": "Sempre acreditarão",
+          "note": "Só uma vez."
+        },
+        {
+          "text": "Ele cumpriu",
+          "note": "Sugere decepção."
+        }
+      ],
+      "why": {
+        "rule": "O editorial termina com uma frase curta que resume o julgamento.",
+        "example": {
+          "target": "Reste à le faire.",
+          "native": "Falta fazer."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le moins qu'on ___ dire, c'est que la soirée fut longue.",
+      "native": "No mínimo, a noite foi longa.",
+      "options": [
+        "puisse",
+        "peut",
+        "pourra"
+      ],
+      "accepted": [
+        "puisse"
+      ],
+      "traps": [
+        {
+          "match": "peut",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "pourra",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Comme par hasard, il était absent.",
+          "native": "Por coincidência, ele estava ausente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Qui ne ___ que ce choix est absurde ? (voir)",
+      "native": "Quem não vê que essa escolha é absurda?",
+      "options": [
+        "voit",
+        "vois",
+        "voie"
+      ],
+      "accepted": [
+        "voit"
+      ],
+      "traps": [
+        {
+          "match": "vois",
+          "note": "Sujeito na terceira pessoa."
+        },
+        {
+          "match": "voie",
+          "note": "É o caminho, ou o subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "O editorial pergunta sem esperar resposta: à qui fera-t-on croire ?",
+        "example": {
+          "target": "À qui fera-t-on croire cela ?",
+          "native": "Quem vai acreditar nisso?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Admettons que vous ___ raison. (avoir)",
+      "native": "Admitamos que o senhor tenha razão.",
+      "options": [
+        "ayez",
+        "avez",
+        "aurez"
+      ],
+      "accepted": [
+        "ayez"
+      ],
+      "traps": [
+        {
+          "match": "avez",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "match": "aurez",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Para conceder antes de atacar: passe encore que, admettons que.",
+        "example": {
+          "target": "Admettons que ce soit vrai.",
+          "native": "Admitamos que seja verdade."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "À vrai ___, je m'en doutais.",
+      "native": "Para ser sincero, eu desconfiava.",
+      "options": [
+        "dire",
+        "dit",
+        "mot"
+      ],
+      "accepted": [
+        "dire"
+      ],
+      "traps": [
+        {
+          "match": "dit",
+          "note": "A locução usa o infinitivo."
+        },
+        {
+          "match": "mot",
+          "note": "Não é a locução."
+        }
+      ],
+      "why": {
+        "rule": "En réalité, en fait e à vrai dire corrigem a aparência.",
+        "example": {
+          "target": "À vrai dire, rien n'a changé.",
+          "native": "Para ser sincero, nada mudou."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Il est encore en retard” pressupõe que:",
+      "answer": "já se atrasou antes",
+      "wrong": [
+        {
+          "text": "é a primeira vez",
+          "note": "Encore indica repetição."
+        },
+        {
+          "text": "chegará cedo",
+          "note": "Está atrasado."
+        }
+      ],
+      "why": {
+        "rule": "Um verbo pode pressupor: arrêter de supõe que antes se fazia.",
+        "example": {
+          "target": "Il a cessé de mentir.",
+          "native": "Ele parou de mentir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Soi-disant” quer dizer:",
+      "answer": "suposto",
+      "wrong": [
+        {
+          "text": "sincero",
+          "note": "É o contrário."
+        },
+        {
+          "text": "silencioso",
+          "note": "Não se relaciona."
+        }
+      ],
+      "why": {
+        "rule": "Soi-disant, prétendu e pseudo marcam distância do autor.",
+        "example": {
+          "target": "Une soi-disant réforme.",
+          "native": "Uma suposta reforma."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Em “Je ne saurais le dire”, a ausência de pas indica:",
+      "answer": "registro cuidado",
+      "wrong": [
+        {
+          "text": "um erro",
+          "note": "É correto."
+        },
+        {
+          "text": "uma afirmação",
+          "note": "Ne continua negando."
+        }
+      ],
+      "why": {
+        "rule": "Na língua cuidada, qui ne voit e je ne saurais dispensam pas.",
+        "example": {
+          "target": "Nul ne peut l'ignorer.",
+          "native": "Ninguém pode ignorar."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nul ne peut pas l'ignorer. Sentido: ninguém pode ignorar.",
+      "native": "Ninguém pode ignorar isso.",
+      "accepted": [
+        "Nul ne peut l'ignorer"
+      ],
+      "traps": [
+        {
+          "match": "Nul peut l'ignorer",
+          "note": "Nul pede ne, sem pas."
+        }
+      ],
+      "why": {
+        "rule": "Na língua cuidada, qui ne voit e je ne saurais dispensam pas.",
+        "example": {
+          "target": "Elle n'ose répondre.",
+          "native": "Ela não ousa responder."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Même il a compris.",
+      "native": "Até ele entendeu.",
+      "accepted": [
+        "Même lui a compris"
+      ],
+      "traps": [
+        {
+          "match": "Même lui est compris",
+          "note": "Comprendre usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "Um verbo pode pressupor: arrêter de supõe que antes se fazia.",
+        "example": {
+          "target": "Elle reconnaît son erreur.",
+          "native": "Ela reconhece o erro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Reste de le faire.",
+      "native": "Falta fazer.",
+      "accepted": [
+        "Reste à le faire"
+      ],
+      "traps": [
+        {
+          "match": "Reste pour le faire",
+          "note": "Reste à + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "O editorial termina com uma frase curta que resume o julgamento.",
+        "example": {
+          "target": "On attend toujours.",
+          "native": "Continuamos esperando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por coincidência, ele estava ausente.",
+      "tokens": [
+        "Comme",
+        "par",
+        "hasard",
+        "il",
+        "était",
+        "absent",
+        "pour",
+        "chance",
+        "été"
+      ],
+      "accepted": [
+        "Comme par hasard il était absent"
+      ],
+      "traps": [
+        {
+          "match": "Comme par hasard il été absent",
+          "note": "Imperfeito: était."
+        }
+      ],
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Le moins qu'on puisse dire, c'est lent.",
+          "native": "No mínimo, é lento."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É para rir?",
+      "tokens": [
+        "Faut-il",
+        "en",
+        "rire",
+        "faux",
+        "elle",
+        "ris"
+      ],
+      "accepted": [
+        "Faut-il en rire"
+      ],
+      "traps": [
+        {
+          "match": "Faut-il en rires",
+          "note": "Depois de il faut: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "O editorial pergunta sem esperar resposta: à qui fera-t-on croire ?",
+        "example": {
+          "target": "Qui ne voit le danger ?",
+          "native": "Quem não vê o perigo?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Falta fazer.",
+      "tokens": [
+        "Reste",
+        "à",
+        "le",
+        "faire",
+        "rester",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "Reste à le faire"
+      ],
+      "traps": [
+        {
+          "match": "Reste à la faire",
+          "note": "Aqui le é neutro."
+        }
+      ],
+      "why": {
+        "rule": "O editorial termina com uma frase curta que resume o julgamento.",
+        "example": {
+          "target": "À bon entendeur, salut.",
+          "native": "Para bom entendedor, meia palavra basta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele parou de mentir.",
+      "accepted": [
+        "Il a {cessé|arrêté} de mentir"
+      ],
+      "traps": [
+        {
+          "match": "Il a arrêté à mentir",
+          "note": "Arrêter de."
+        }
+      ],
+      "why": {
+        "rule": "Um verbo pode pressupor: arrêter de supõe que antes se fazia.",
+        "example": {
+          "target": "Même lui est venu.",
+          "native": "Até ele veio."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Uma suposta reforma.",
+      "accepted": [
+        "{Une soi-disant réforme|Une prétendue réforme}"
+      ],
+      "traps": [
+        {
+          "match": "Un prétendu réforme",
+          "note": "Réforme é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Soi-disant, prétendu e pseudo marcam distância do autor.",
+        "example": {
+          "target": "Ce prétendu progrès déçoit.",
+          "native": "Esse suposto progresso decepciona."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quem vai acreditar nisso?",
+      "accepted": [
+        "{À qui fera-t-on croire cela|À qui fera-t-on croire ça|Qui va croire ça|Qui va croire cela}"
+      ],
+      "traps": [
+        {
+          "match": "À qui fera on croire cela",
+          "note": "Falta o t eufônico: fera-t-on."
+        }
+      ],
+      "why": {
+        "rule": "O editorial pergunta sem esperar resposta: à qui fera-t-on croire ?",
+        "example": {
+          "target": "Faut-il en rire ?",
+          "native": "É para rir?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma reunião.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Comment s'est passée la réunion ?"
+        }
+      ],
+      "answer": "Disons que la pause café fut le sommet.",
+      "wrong": [
+        {
+          "text": "Disons café sommet la fut pause.",
+          "note": "Ordem errada."
+        },
+        {
+          "text": "Passée elle s'est réunion comment.",
+          "note": "Só repete a pergunta."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "À ce point-là ?"
+      },
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Je dis ça, je ne dis rien.",
+          "native": "Só estou falando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre uma oferta.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "C'est écrit « sans engagement », regarde."
+        }
+      ],
+      "answer": "Relis le bas : vingt-quatre mois, soi-disant facultatifs.",
+      "wrong": [
+        {
+          "text": "Relis le bas, vingt-quatre mois soi-disants.",
+          "note": "Soi-disant é invariável."
+        },
+        {
+          "text": "Sans engagement, donc engagé sans.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Je repose le stylo."
+      },
+      "why": {
+        "rule": "Soi-disant, prétendu e pseudo marcam distância do autor.",
+        "example": {
+          "target": "Des experts autoproclamés.",
+          "native": "Especialistas autoproclamados."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je ne voudrais pas médire, mais sa modestie est la chose dont il est le plus fier.",
+      "accepted": [
+        "Não {quero|queria|gostaria de} {falar mal|maldizer}, mas {a sua modéstia|a modéstia dele} é {a coisa de que|aquilo de que|o que} ele {mais se orgulha|tem mais orgulho}"
+      ],
+      "traps": [
+        {
+          "match": "Ele é realmente modesto",
+          "note": "Orgulhar-se da modéstia é a ironia."
+        }
+      ],
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Comme par hasard, il était absent.",
+          "native": "Por coincidência, ele estava ausente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Combien de rapports faudra-t-il encore avant qu'on répare ce toit ?",
+      "accepted": [
+        "Quantos {relatórios|pareceres|laudos} {ainda |}{serão necessários|serão precisos|vai ser preciso|será preciso} {ainda |}{antes que|para que|até que} {consertem|se conserte|reparem} {este|esse} telhado"
+      ],
+      "traps": [
+        {
+          "match": "O telhado já foi consertado",
+          "note": "A pergunta cobra o conserto."
+        }
+      ],
+      "why": {
+        "rule": "O editorial pergunta sem esperar resposta: à qui fera-t-on croire ?",
+        "example": {
+          "target": "Qui ne voit le danger ?",
+          "native": "Quem não vê o perigo?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Qu'on le veuille ou non, les travaux dureront ; qu'on le dise ou non, ils n'ont pas commencé.",
+      "question": "Qual é a situação?",
+      "answer": "A obra vai demorar e nem começou",
+      "wrong": [
+        {
+          "text": "A obra terminou",
+          "note": "Ainda não começou."
+        },
+        {
+          "text": "A obra foi cancelada",
+          "note": "Vai durar."
+        }
+      ],
+      "why": {
+        "rule": "Para conceder antes de atacar: passe encore que, admettons que.",
+        "example": {
+          "target": "Qu'on le veuille ou non, c'est fait.",
+          "native": "Queiramos ou não, está feito."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le prétendu marché bio vend surtout des porte-clés.",
+      "question": "O que o autor questiona?",
+      "answer": "Que seja mesmo um mercado orgânico",
+      "wrong": [
+        {
+          "text": "O preço dos chaveiros",
+          "note": "Não fala de preço."
+        },
+        {
+          "text": "A existência dos chaveiros",
+          "note": "São vendidos."
+        }
+      ],
+      "why": {
+        "rule": "Soi-disant, prétendu e pseudo marcam distância do autor.",
+        "example": {
+          "target": "Une soi-disant réforme.",
+          "native": "Uma suposta reforma."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Qui n'a jamais rêvé de payer deux fois sa place de parking ? La mairie, généreuse, l'a fait pour vous.",
+      "question": "Qual é o tom?",
+      "answer": "Irônico",
+      "wrong": [
+        {
+          "text": "Grato",
+          "note": "Pagar duas vezes não é um sonho."
+        },
+        {
+          "text": "Neutro",
+          "note": "Há juízo."
+        }
+      ],
+      "why": {
+        "rule": "O editorial pergunta sem esperar resposta: à qui fera-t-on croire ?",
+        "example": {
+          "target": "À qui fera-t-on croire cela ?",
+          "native": "Quem vai acreditar nisso?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "On se demande bien à qui profite ce contretemps.",
+      "native": "Fica a pergunta: a quem interessa esse contratempo?",
+      "accepted": [
+        "On se demande bien à qui profite ce contretemps."
+      ],
+      "traps": [
+        {
+          "match": "On se demande bien à qui profite ce contrepoids",
+          "note": "Contretemps é “contratempo”."
+        }
+      ],
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Le moins qu'on puisse dire, c'est lent.",
+          "native": "No mínimo, é lento."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Quoi qu'en disent ses partisans, le compte n'y est pas.",
+      "native": "Digam o que disserem os defensores, a conta não fecha.",
+      "accepted": [
+        "Quoi qu'en disent ses partisans, le compte n'y est pas."
+      ],
+      "traps": [
+        {
+          "match": "Quoi qu'en disent ses artisans, le compte n'y est pas",
+          "note": "Partisans são os defensores."
+        }
+      ],
+      "why": {
+        "rule": "Para conceder antes de atacar: passe encore que, admettons que.",
+        "example": {
+          "target": "Passe encore qu'il se trompe.",
+          "native": "Que ele se engane, vá lá."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Or, les chiffres racontent une tout autre histoire.",
+      "native": "Ora, os números contam uma história completamente diferente.",
+      "accepted": [
+        "Or, les chiffres racontent une tout autre histoire."
+      ],
+      "traps": [
+        {
+          "match": "Or, les chiffres racontent une autre victoire",
+          "note": "Histoire é “história”."
+        }
+      ],
+      "why": {
+        "rule": "En réalité, en fait e à vrai dire corrigem a aparência.",
+        "example": {
+          "target": "En fait, c'est l'inverse.",
+          "native": "Na verdade, é o contrário."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je n'en dirai pas davantage.",
+      "native": "Não direi mais nada.",
+      "why": {
+        "rule": "O que se sugere sem dizer: le moins qu'on puisse dire, comme par hasard.",
+        "example": {
+          "target": "Je dis ça, je ne dis rien.",
+          "native": "Só estou falando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "En réalité, rien n'est moins sûr.",
+      "native": "Na realidade, nada é menos certo.",
+      "why": {
+        "rule": "En réalité, en fait e à vrai dire corrigem a aparência.",
+        "example": {
+          "target": "Or, il n'en est rien.",
+          "native": "Ora, não é nada disso."
+        }
+      }
+    }
+  ]
+}

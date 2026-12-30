@@ -7,12 +7,14 @@ import { isLessonOpen, nextLessonIndex } from '../engine/progress'
 import { ExamCard } from './Exam'
 import { computeStreak, localDay } from '../engine/streak'
 import { go } from '../router'
+import { useToday } from '../useToday'
 import { useStore, useUnitName } from '../store'
 
 export function StreakBar() {
   const { t, days } = useStore()
-  const now = new Date()
-  const s = computeStreak(days, localDay(now))
+  const todayKey = useToday()
+  const now = new Date(`${todayKey}T12:00`)
+  const s = computeStreak(days, todayKey)
   const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7))
   const letters = t('weekdays').split(' ')
   return (
@@ -119,10 +121,10 @@ function ContinueCard({ unit }: { unit: Unit }) {
   const lesson = going ?? unit.lessons[nextLessonIndex(unit, progress)]
   if (!lesson) return null
   return (
-    <button type="button" onClick={() => go(`licao-${lesson.id}`)} className="flex w-full items-center gap-4 rounded-sm border-2 border-print bg-manga p-4 text-left text-print [--cut:var(--color-manga)]">
+    <button type="button" onClick={() => go(`licao-${lesson.id}`)} className="flex w-full flex-wrap items-center gap-4 rounded-sm border-2 border-print bg-manga p-4 text-left text-print [--cut:var(--color-manga)]">
       <Cover icon={lesson.icon} className="w-14 shrink-0" />
-      <span className="flex-1"><span className="block">{names.unit(unit)}, {lesson.kind === 'review' ? t('review').toLowerCase() : t('lesson', { n: unit.lessons.indexOf(lesson) + 1 }).toLowerCase()}</span><span className="block font-print text-xl leading-tight">{lesson.title}</span></span>
-      <span className="rounded-lg bg-print px-3 py-2 font-bold text-white">{going && active ? t('nextShort') : t('startLesson')}</span>
+      <span className="min-w-36 flex-1"><span className="block">{names.unit(unit)}, {lesson.kind === 'review' ? t('review').toLowerCase() : t('lesson', { n: unit.lessons.indexOf(lesson) + 1 }).toLowerCase()}</span><span className="block font-print text-xl leading-tight">{lesson.title}</span></span>
+      <span className="ml-auto rounded-lg bg-print px-3 py-2 font-bold text-white">{going && active ? t('nextShort') : t('startLesson')}</span>
     </button>
   )
 }

@@ -8,6 +8,7 @@ import { addDay, localDay } from '../engine/streak'
 import { needsAudio, needsMic } from '../exercises'
 import { summary } from '../exercises/summary'
 import { go } from '../router'
+import { useToday } from '../useToday'
 import { canRecognize, canSpeak } from '../speech'
 import { REACT } from '../i18n/cheers'
 import { useStore } from '../store'
@@ -26,7 +27,7 @@ export function useReviewable() {
 export function NotebookScreen({ lang }: { lang: Lang }) {
   const { t, cards, exercises, settings } = useStore()
   const reviewable = useReviewable()
-  const today = localDay(new Date())
+  const today = useToday()
   const ids = Object.keys(cards).filter((id) => exercises.has(id)).sort((a, b) => cards[a]!.due.localeCompare(cards[b]!.due))
   if (!ids.length) return <FullMessage title={t('nbEmpty')} hint={t('nbEmptyHint')} action={<Button onClick={() => go('trilha')}>{t('backTrail')}</Button>} />
 

@@ -1,0 +1,2382 @@
+{
+  "id": "fr-a1-u6",
+  "lang": "fr",
+  "level": "a1",
+  "number": 6,
+  "title": "En ville",
+  "objective": "Ir a lugares, usar transporte e pedir direções",
+  "vocabulary": [
+    {
+      "term": "ville",
+      "native": "cidade",
+      "example": {
+        "target": "La ville est belle.",
+        "native": "A cidade é bonita."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "rue",
+      "native": "rua",
+      "example": {
+        "target": "J'habite dans cette rue.",
+        "native": "Moro nesta rua."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "gare",
+      "native": "estação de trem",
+      "example": {
+        "target": "La gare est loin.",
+        "native": "A estação é longe."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "musée",
+      "native": "museu",
+      "example": {
+        "target": "Le musée est fermé.",
+        "native": "O museu está fechado."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "école",
+      "native": "escola",
+      "example": {
+        "target": "Ma fille va à l'école.",
+        "native": "Minha filha vai à escola."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "marché",
+      "native": "mercado, feira",
+      "example": {
+        "target": "Je vais au marché.",
+        "native": "Vou à feira."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "boulangerie",
+      "native": "padaria",
+      "example": {
+        "target": "La boulangerie ouvre tôt.",
+        "native": "A padaria abre cedo."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "pharmacie",
+      "native": "farmácia",
+      "example": {
+        "target": "Il y a une pharmacie ici.",
+        "native": "Há uma farmácia aqui."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "banque",
+      "native": "banco",
+      "example": {
+        "target": "La banque est à gauche.",
+        "native": "O banco é à esquerda."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "hôpital",
+      "native": "hospital",
+      "example": {
+        "target": "Elle travaille à l'hôpital.",
+        "native": "Ela trabalha no hospital."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "bus",
+      "native": "ônibus",
+      "example": {
+        "target": "Je prends le bus.",
+        "native": "Pego o ônibus."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "métro",
+      "native": "metrô",
+      "example": {
+        "target": "Le métro est rapide.",
+        "native": "O metrô é rápido."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "train",
+      "native": "trem",
+      "example": {
+        "target": "Le train arrive.",
+        "native": "O trem está chegando."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "vélo",
+      "native": "bicicleta",
+      "example": {
+        "target": "Il va à vélo.",
+        "native": "Ele vai de bicicleta."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "à pied",
+      "native": "a pé",
+      "example": {
+        "target": "C'est loin à pied.",
+        "native": "É longe a pé."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "à gauche",
+      "native": "à esquerda",
+      "example": {
+        "target": "Tournez à gauche.",
+        "native": "Vire à esquerda."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "à droite",
+      "native": "à direita",
+      "example": {
+        "target": "C'est à droite.",
+        "native": "É à direita."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "tout droit",
+      "native": "reto, em frente",
+      "example": {
+        "target": "Allez tout droit.",
+        "native": "Siga reto."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "près",
+      "native": "perto",
+      "example": {
+        "target": "C'est tout près.",
+        "native": "É bem pertinho."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "loin",
+      "native": "longe",
+      "example": {
+        "target": "C'est très loin.",
+        "native": "É muito longe."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "parc",
+      "native": "parque",
+      "example": {
+        "target": "Nous allons au parc.",
+        "native": "Vamos ao parque."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "cinéma",
+      "native": "cinema",
+      "example": {
+        "target": "On va au cinéma ?",
+        "native": "Vamos ao cinema?"
+      },
+      "lesson": 5
+    },
+    {
+      "term": "bibliothèque",
+      "native": "biblioteca",
+      "example": {
+        "target": "Elle est à la bibliothèque.",
+        "native": "Ela está na biblioteca."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "place",
+      "native": "praça",
+      "example": {
+        "target": "La place est grande.",
+        "native": "A praça é grande."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "arrêt",
+      "native": "ponto, parada",
+      "example": {
+        "target": "L'arrêt est devant l'école.",
+        "native": "O ponto é na frente da escola."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "aller",
+      "title": "Aller e venir",
+      "explanation": [
+        "Aller é “ir” e venir é “vir”.",
+        "Os dois são irregulares. On quer dizer “a gente” e usa a mesma forma de il: on va."
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Aller",
+          "Venir"
+        ],
+        "rows": [
+          [
+            "je",
+            "vais",
+            "viens"
+          ],
+          [
+            "tu",
+            "vas",
+            "viens"
+          ],
+          [
+            "il elle",
+            "va",
+            "vient"
+          ],
+          [
+            "nous",
+            "allons",
+            "venons"
+          ],
+          [
+            "vous",
+            "allez",
+            "venez"
+          ],
+          [
+            "ils elles",
+            "vont",
+            "viennent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Tu vas où ?",
+          "native": "Aonde você vai?"
+        },
+        {
+          "target": "D'où venez-vous ?",
+          "native": "De onde o senhor vem?"
+        }
+      ],
+      "watchOut": "Aller também serve para saúde: comment ça va ?"
+    },
+    {
+      "id": "contractions",
+      "title": "Au, aux, du, des",
+      "explanation": [
+        "À e de se juntam com le e les.",
+        "La e l' ficam como estão."
+      ],
+      "table": {
+        "head": [
+          "Base",
+          "Le",
+          "La",
+          "L'",
+          "Les"
+        ],
+        "rows": [
+          [
+            "à",
+            "au",
+            "à la",
+            "à l'",
+            "aux"
+          ],
+          [
+            "de",
+            "du",
+            "de la",
+            "de l'",
+            "des"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Je vais aux toilettes.",
+          "native": "Vou ao banheiro."
+        },
+        {
+          "target": "Il vient du bureau.",
+          "native": "Ele vem do escritório."
+        }
+      ],
+      "watchOut": "Nunca escreva “à le” nem “de le”."
+    },
+    {
+      "id": "directions",
+      "title": "Indicar o caminho",
+      "explanation": [
+        "O imperativo com vous é a forma educada.",
+        "Basta tirar o sujeito: vous tournez, tournez."
+      ],
+      "table": {
+        "head": [
+          "Francês",
+          "Português"
+        ],
+        "rows": [
+          [
+            "allez tout droit",
+            "siga reto"
+          ],
+          [
+            "tournez à gauche",
+            "vire à esquerda"
+          ],
+          [
+            "prenez la rue",
+            "pegue a rua"
+          ],
+          [
+            "continuez",
+            "continue"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Traversez la place.",
+          "native": "Atravesse a praça."
+        },
+        {
+          "target": "Prenez le métro.",
+          "native": "Pegue o metrô."
+        }
+      ],
+      "watchOut": "O -ez se pronuncia como é fechado."
+    }
+  ],
+  "dialogue": {
+    "title": "Perdu en ville",
+    "setting": "Um turista pede ajuda na rua.",
+    "lines": [
+      {
+        "who": "Touriste",
+        "text": "Excusez-moi, je cherche la gare.",
+        "native": "Com licença, procuro a estação."
+      },
+      {
+        "who": "Femme",
+        "text": "La gare ? Allez tout droit.",
+        "native": "A estação? Siga reto."
+      },
+      {
+        "who": "Touriste",
+        "text": "C'est loin ?",
+        "native": "É longe?"
+      },
+      {
+        "who": "Femme",
+        "text": "Non, dix minutes à pied.",
+        "native": "Não, dez minutos a pé."
+      },
+      {
+        "who": "Touriste",
+        "text": "Et après, je tourne ?",
+        "native": "E depois eu viro?"
+      },
+      {
+        "who": "Femme",
+        "text": "Oui, à gauche, à la boulangerie.",
+        "native": "Sim, à esquerda, na padaria."
+      },
+      {
+        "who": "Touriste",
+        "text": "Il y a une bonne boulangerie ?",
+        "native": "Tem uma padaria boa?"
+      },
+      {
+        "who": "Femme",
+        "text": "Très bonne. Prenez un croissant.",
+        "native": "Muito boa. Pegue um croissant."
+      },
+      {
+        "who": "Touriste",
+        "text": "Et mon train ?",
+        "native": "E o meu trem?"
+      },
+      {
+        "who": "Femme",
+        "text": "Il y a toujours un autre train.",
+        "native": "Sempre há outro trem."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "fr-a1-u6-l1",
+      "kind": "lesson",
+      "title": "Je vais en ville",
+      "goal": "Dizer aonde vai",
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l1-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Je ___ au marché.",
+          "native": "Vou à feira.",
+          "options": [
+            "vais",
+            "vas",
+            "va"
+          ],
+          "accepted": [
+            "vais"
+          ],
+          "traps": [
+            {
+              "match": "vas",
+              "note": "Vas é para tu."
+            },
+            {
+              "match": "va",
+              "note": "Va é para il e elle."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Nous allons à Paris.",
+              "native": "Vamos a Paris."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "gare",
+              "b": "estação de trem"
+            },
+            {
+              "a": "musée",
+              "b": "museu"
+            },
+            {
+              "a": "école",
+              "b": "escola"
+            },
+            {
+              "a": "boulangerie",
+              "b": "padaria"
+            },
+            {
+              "a": "banque",
+              "b": "banco"
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Ils vont bien.",
+              "native": "Eles vão bem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Complete: “Je vais ___ musée.”",
+          "answer": "au",
+          "wrong": [
+            {
+              "text": "à le",
+              "note": "À + le vira au."
+            },
+            {
+              "text": "à la",
+              "note": "Musée é masculino."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Je vais au musée.",
+              "native": "Vou ao museu."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ela vai à escola.",
+          "tokens": [
+            "Elle",
+            "va",
+            "à",
+            "l'école",
+            "au",
+            "vont",
+            "la"
+          ],
+          "accepted": [
+            "Elle va à l'école"
+          ],
+          "traps": [
+            {
+              "match": "Elle va au école",
+              "note": "Antes de vogal: à l'."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Elle est à la gare.",
+              "native": "Ela está na estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Le matin, je vais à la boulangerie, puis je vais au bureau.",
+          "question": "Aonde a pessoa vai primeiro?",
+          "answer": "À padaria",
+          "wrong": [
+            {
+              "text": "Ao escritório",
+              "note": "Isso é depois."
+            },
+            {
+              "text": "À farmácia",
+              "note": "Não se fala em farmácia."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Je vais au marché.",
+              "native": "Vou ao mercado."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Nós vamos ao cinema.",
+          "accepted": [
+            "Nous allons au cinéma",
+            "On va au cinéma"
+          ],
+          "traps": [
+            {
+              "match": "Nous allons à le cinéma",
+              "note": "À + le vira au."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Nous allons à Paris.",
+              "native": "Vamos a Paris."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Elle est à la pharmacie.",
+          "native": "Ela está na farmácia.",
+          "accepted": [
+            "Elle est à la pharmacie."
+          ],
+          "traps": [
+            {
+              "match": "Elle est à la pharmacien",
+              "note": "Pharmacie é o lugar; pharmacien é a pessoa."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Tu vas à l'école.",
+              "native": "Você vai à escola."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Il va à le parc.",
+          "native": "Ele vai ao parque.",
+          "accepted": [
+            "Il va au parc"
+          ],
+          "traps": [
+            {
+              "match": "Il va à la parc",
+              "note": "Parc é masculino."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Je vais au musée.",
+              "native": "Vou ao museu."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um vizinho cruza com você na rua.",
+          "lines": [
+            {
+              "who": "Voisin",
+              "text": "Tu vas où ?"
+            }
+          ],
+          "answer": "Je vais au marché.",
+          "wrong": [
+            {
+              "text": "Je viens au marché.",
+              "note": "Isso diz que você está vindo."
+            },
+            {
+              "text": "Je va au marché.",
+              "note": "Com je: vais."
+            }
+          ],
+          "followUp": {
+            "who": "Voisin",
+            "text": "Achète des pommes !"
+          },
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Ils vont bien.",
+              "native": "Eles vão bem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Samedi",
+          "text": "Le samedi matin, Julie va au marché. L'après-midi, elle va à la bibliothèque. Le soir, son canapé l'attend.",
+          "question": "Aonde Julie vai à tarde?",
+          "answer": "À biblioteca",
+          "wrong": [
+            {
+              "text": "À feira",
+              "note": "A feira é de manhã."
+            },
+            {
+              "text": "Ao cinema",
+              "note": "Não se fala em cinema."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Je vais au marché.",
+              "native": "Vou ao mercado."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Je vais à la gare en bus.",
+          "native": "Vou à estação de ônibus.",
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Elle est à la gare.",
+              "native": "Ela está na estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Les enfants vont à l'école.",
+          "accepted": [
+            "As crianças vão {à|para a|pra} escola"
+          ],
+          "traps": [
+            {
+              "match": "As crianças vêm da escola",
+              "note": "Vont é “vão”."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Tu vas à l'école.",
+              "native": "Você vai à escola."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u6-l2",
+      "kind": "lesson",
+      "title": "D'où tu viens ?",
+      "goal": "Dizer de onde vem e como se desloca",
+      "icon": "bus",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l2-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Je ___ de la banque.",
+          "native": "Venho do banco.",
+          "options": [
+            "viens",
+            "vient",
+            "venons"
+          ],
+          "accepted": [
+            "viens"
+          ],
+          "traps": [
+            {
+              "match": "vient",
+              "note": "Vient é para il e elle."
+            },
+            {
+              "match": "venons",
+              "note": "Venons é para nous."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Je viens du Brésil.",
+              "native": "Venho do Brasil."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "bus",
+              "b": "ônibus"
+            },
+            {
+              "a": "métro",
+              "b": "metrô"
+            },
+            {
+              "a": "train",
+              "b": "trem"
+            },
+            {
+              "a": "vélo",
+              "b": "bicicleta"
+            },
+            {
+              "a": "à pied",
+              "b": "a pé"
+            }
+          ],
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Je vais au travail en métro.",
+              "native": "Vou ao trabalho de metrô."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como se diz “vou de metrô”?",
+          "answer": "Je vais en métro.",
+          "wrong": [
+            {
+              "text": "Je vais de métro.",
+              "note": "Transporte fechado leva en."
+            },
+            {
+              "text": "Je vais à métro.",
+              "note": "À é para a pé e bicicleta."
+            }
+          ],
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Elle y va à pied.",
+              "native": "Ela vai lá a pé."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ele vem do escritório.",
+          "tokens": [
+            "Il",
+            "vient",
+            "du",
+            "bureau",
+            "de",
+            "le",
+            "venir"
+          ],
+          "accepted": [
+            "Il vient du bureau"
+          ],
+          "traps": [
+            {
+              "match": "Il vient de le bureau",
+              "note": "De + le vira du."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Elle vient de la gare.",
+              "native": "Ela vem da estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ma sœur va au travail à vélo. Moi, j'y vais en bus.",
+          "question": "Como a irmã vai ao trabalho?",
+          "answer": "De bicicleta",
+          "wrong": [
+            {
+              "text": "De ônibus",
+              "note": "Assim vai quem fala."
+            },
+            {
+              "text": "A pé",
+              "note": "Ouça: à vélo."
+            }
+          ],
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Nous voyageons en train.",
+              "native": "Viajamos de trem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eu vou a pé.",
+          "accepted": [
+            "Je vais à pied"
+          ],
+          "traps": [
+            {
+              "match": "Je vais en pied",
+              "note": "A pé é à pied."
+            }
+          ],
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Je vais au travail en métro.",
+              "native": "Vou ao trabalho de metrô."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Ils viennent en train.",
+          "native": "Eles vêm de trem.",
+          "accepted": [
+            "Ils viennent en train."
+          ],
+          "traps": [
+            {
+              "match": "Il vient en train",
+              "note": "Viennent, plural, soa o n."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Nous venons de Lyon.",
+              "native": "Viemos de Lyon."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Nous venons de le musée.",
+          "native": "Viemos do museu.",
+          "accepted": [
+            "Nous venons du musée"
+          ],
+          "traps": [
+            {
+              "match": "Nous venons de la musée",
+              "note": "Musée é masculino."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Je viens du Brésil.",
+              "native": "Venho do Brasil."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No trabalho, perguntam como você vem.",
+          "lines": [
+            {
+              "who": "Collègue",
+              "text": "Tu viens comment ?"
+            }
+          ],
+          "answer": "Je viens à vélo.",
+          "wrong": [
+            {
+              "text": "Je viens de vélo.",
+              "note": "Para bicicleta: à vélo."
+            },
+            {
+              "text": "Je vient à vélo.",
+              "note": "Com je: viens."
+            }
+          ],
+          "followUp": {
+            "who": "Collègue",
+            "text": "Même quand il pleut ?"
+          },
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Elle y va à pied.",
+              "native": "Ela vai lá a pé."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mon trajet",
+          "text": "Le lundi, je prends le bus. Le bus est toujours en retard. Alors le mardi, je vais à pied, et j'arrive avant le bus de lundi.",
+          "question": "O que a pessoa faz na terça?",
+          "answer": "Vai a pé",
+          "wrong": [
+            {
+              "text": "Pega o ônibus",
+              "note": "O ônibus é na segunda."
+            },
+            {
+              "text": "Vai de metrô",
+              "note": "Não se fala em metrô."
+            }
+          ],
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Nous voyageons en train.",
+              "native": "Viajamos de trem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Je prends le métro tous les jours.",
+          "native": "Pego o metrô todos os dias.",
+          "why": {
+            "rule": "Veículo fechado leva en (en bus, en métro); a pé e de bicicleta levam à.",
+            "example": {
+              "target": "Je vais au travail en métro.",
+              "native": "Vou ao trabalho de metrô."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Elle vient chez moi ce soir.",
+          "accepted": [
+            "Ela vem {à|a|na|para a|até a} minha casa {hoje à noite|esta noite}"
+          ],
+          "traps": [
+            {
+              "match": "Ela vai à casa dele hoje",
+              "note": "Chez moi é “minha casa”."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Elle vient de la gare.",
+              "native": "Ela vem da estação."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u6-l3",
+      "kind": "lesson",
+      "title": "C'est par où ?",
+      "goal": "Entender e dar direções",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l3-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ à gauche, madame. (virar)",
+          "native": "Vire à esquerda, senhora.",
+          "options": [
+            "Tournez",
+            "Tournes",
+            "Tournons"
+          ],
+          "accepted": [
+            "Tournez"
+          ],
+          "traps": [
+            {
+              "match": "Tournes",
+              "note": "Com vous: -ez."
+            },
+            {
+              "match": "Tournons",
+              "note": "Tournons é “viremos”."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Allez tout droit.",
+              "native": "Siga reto."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "à gauche",
+              "b": "à esquerda"
+            },
+            {
+              "a": "à droite",
+              "b": "à direita"
+            },
+            {
+              "a": "tout droit",
+              "b": "em frente"
+            },
+            {
+              "a": "près",
+              "b": "perto"
+            },
+            {
+              "a": "loin",
+              "b": "longe"
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Tournez à gauche.",
+              "native": "Vire à esquerda."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Siga reto” é:",
+          "answer": "Allez tout droit.",
+          "wrong": [
+            {
+              "text": "Allez à droite.",
+              "note": "Isso é “vá à direita”."
+            },
+            {
+              "text": "Allez tout droite.",
+              "note": "A expressão é tout droit."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Prenez la deuxième rue.",
+              "native": "Pegue a segunda rua."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Pegue a primeira rua à direita.",
+          "tokens": [
+            "Prenez",
+            "la",
+            "première",
+            "rue",
+            "à",
+            "droite",
+            "prends",
+            "le",
+            "droit"
+          ],
+          "accepted": [
+            "Prenez la première rue à droite"
+          ],
+          "traps": [
+            {
+              "match": "Prenez le premier rue à droite",
+              "note": "Rue é feminino."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Allez tout droit.",
+              "native": "Siga reto."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Allez tout droit et tournez à gauche à la pharmacie.",
+          "question": "Onde se deve virar?",
+          "answer": "Na farmácia",
+          "wrong": [
+            {
+              "text": "No banco",
+              "note": "Ouça: à la pharmacie."
+            },
+            {
+              "text": "Na padaria",
+              "note": "Não se fala em padaria."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Prenez la deuxième rue.",
+              "native": "Pegue a segunda rua."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "É perto daqui.",
+          "accepted": [
+            "C'est près d'ici"
+          ],
+          "traps": [
+            {
+              "match": "C'est près de ici",
+              "note": "Antes de vogal: d'."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "C'est près de la gare.",
+              "native": "É perto da estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Continuez tout droit.",
+          "native": "Continue em frente.",
+          "accepted": [
+            "Continuez tout droit."
+          ],
+          "traps": [
+            {
+              "match": "Continuez tout droite",
+              "note": "Tout droit, sem e."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Allez tout droit.",
+              "native": "Siga reto."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "J'habite loin de le centre.",
+          "native": "Moro longe do centro.",
+          "accepted": [
+            "J'habite loin du centre"
+          ],
+          "traps": [
+            {
+              "match": "J'habite loin de la centre",
+              "note": "Centre é masculino."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "Il y a un café près d'ici.",
+              "native": "Há um café perto daqui."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um turista procura o museu.",
+          "lines": [
+            {
+              "who": "Touriste",
+              "text": "Excusez-moi, où est le musée ?"
+            }
+          ],
+          "answer": "Allez tout droit, c'est à côté de la banque.",
+          "wrong": [
+            {
+              "text": "Allez tout droit, c'est à côté du banque.",
+              "note": "Banque é feminino: de la."
+            },
+            {
+              "text": "Vas tout droit, c'est à côté de la banque.",
+              "note": "Com um desconhecido: allez."
+            }
+          ],
+          "followUp": {
+            "who": "Touriste",
+            "text": "Merci beaucoup !"
+          },
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Tournez à gauche.",
+              "native": "Vire à esquerda."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Itinéraire",
+          "text": "Pour venir chez moi : prenez le métro, descendez au troisième arrêt, tournez à droite. Ma porte est rouge. Le chien derrière la porte est gentil.",
+          "question": "Em qual parada se desce?",
+          "answer": "Na terceira",
+          "wrong": [
+            {
+              "text": "Na primeira",
+              "note": "Ouça o texto: troisième."
+            },
+            {
+              "text": "Na segunda",
+              "note": "É a terceira."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Prenez la deuxième rue.",
+              "native": "Pegue a segunda rua."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Excusez-moi, la gare, c'est loin ?",
+          "native": "Com licença, a estação é longe?",
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Allez tout droit.",
+              "native": "Siga reto."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Traversez la place.",
+          "accepted": [
+            "{Atravesse|Atravessem|Cruze} a praça"
+          ],
+          "traps": [
+            {
+              "match": "Atravesse a rua",
+              "note": "Place é “praça”."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Tournez à gauche.",
+              "native": "Vire à esquerda."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u6-l4",
+      "kind": "lesson",
+      "title": "Chez qui ?",
+      "goal": "Falar de visitas e da vizinhança",
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l4-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Je vais ___ le médecin.",
+          "native": "Vou ao médico.",
+          "options": [
+            "chez",
+            "au",
+            "à"
+          ],
+          "accepted": [
+            "chez"
+          ],
+          "traps": [
+            {
+              "match": "au",
+              "note": "Para pessoas usa-se chez."
+            },
+            {
+              "match": "à",
+              "note": "Para pessoas usa-se chez."
+            }
+          ],
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Je vais chez Marie.",
+              "native": "Vou à casa da Marie."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "parc",
+              "b": "parque"
+            },
+            {
+              "a": "cinéma",
+              "b": "cinema"
+            },
+            {
+              "a": "bibliothèque",
+              "b": "biblioteca"
+            },
+            {
+              "a": "place",
+              "b": "praça"
+            },
+            {
+              "a": "arrêt",
+              "b": "ponto"
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "C'est près de la gare.",
+              "native": "É perto da estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Na casa da Ana” é:",
+          "answer": "chez Ana",
+          "wrong": [
+            {
+              "text": "à Ana",
+              "note": "Isso é “à Ana”."
+            },
+            {
+              "text": "dans Ana",
+              "note": "Para a casa de alguém: chez."
+            }
+          ],
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Il est chez le médecin.",
+              "native": "Ele está no médico."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Há um parque perto da escola.",
+          "tokens": [
+            "Il",
+            "y",
+            "a",
+            "un",
+            "parc",
+            "près",
+            "de",
+            "l'école",
+            "loin",
+            "du",
+            "sont"
+          ],
+          "accepted": [
+            "Il y a un parc près de l'école"
+          ],
+          "traps": [
+            {
+              "match": "Il y a un parc près de la école",
+              "note": "Antes de vogal: de l'."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "J'habite loin du centre.",
+              "native": "Moro longe do centro."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ce soir, nous ne restons pas chez nous. Nous dînons chez Paul.",
+          "question": "Onde vão jantar?",
+          "answer": "Na casa do Paul",
+          "wrong": [
+            {
+              "text": "Em casa",
+              "note": "Nous ne restons pas chez nous."
+            },
+            {
+              "text": "No restaurante",
+              "note": "Não se fala nisso."
+            }
+          ],
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Nous dînons chez nous.",
+              "native": "Jantamos em casa."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "É a segunda rua à esquerda.",
+          "accepted": [
+            "C'est la deuxième rue à gauche"
+          ],
+          "traps": [
+            {
+              "match": "C'est le deuxième rue à gauche",
+              "note": "Rue é feminino."
+            }
+          ],
+          "why": {
+            "rule": "Ordem: premier/première, deuxième, troisième.",
+            "example": {
+              "target": "La première rue.",
+              "native": "A primeira rua."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "C'est au premier étage.",
+          "native": "É no primeiro andar.",
+          "accepted": [
+            "C'est au premier étage."
+          ],
+          "traps": [
+            {
+              "match": "C'est au première étage",
+              "note": "Étage é masculino: premier."
+            }
+          ],
+          "why": {
+            "rule": "Ordem: premier/première, deuxième, troisième.",
+            "example": {
+              "target": "Au deuxième étage.",
+              "native": "No segundo andar."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Elle est à la maison de Luc.",
+          "native": "Ela está na casa do Luc.",
+          "accepted": [
+            "Elle est chez Luc"
+          ],
+          "traps": [
+            {
+              "match": "Elle est chez de Luc",
+              "note": "Depois de chez não vai de."
+            }
+          ],
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Je vais chez Marie.",
+              "native": "Vou à casa da Marie."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Você procura um lugar para comprar remédio.",
+          "lines": [
+            {
+              "who": "Passant",
+              "text": "Vous cherchez quelque chose ?"
+            }
+          ],
+          "answer": "Oui, il y a une pharmacie près d'ici ?",
+          "wrong": [
+            {
+              "text": "Oui, il y a un pharmacie près d'ici ?",
+              "note": "Pharmacie é feminino."
+            },
+            {
+              "text": "Oui, il est une pharmacie près d'ici ?",
+              "note": "Para “há”: il y a."
+            }
+          ],
+          "followUp": {
+            "who": "Passant",
+            "text": "Oui, sur la place."
+          },
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "Il y a un café près d'ici.",
+              "native": "Há um café perto daqui."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Message",
+          "text": "Je suis chez le médecin. Après, je passe à la boulangerie et je rentre. Ne mange pas tout le fromage.",
+          "question": "Onde a pessoa está agora?",
+          "answer": "No médico",
+          "wrong": [
+            {
+              "text": "Na padaria",
+              "note": "A padaria é depois."
+            },
+            {
+              "text": "Em casa",
+              "note": "Ela ainda vai voltar."
+            }
+          ],
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Il est chez le médecin.",
+              "native": "Ele está no médico."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Le dimanche, je vais chez mes parents.",
+          "native": "Aos domingos vou à casa dos meus pais.",
+          "why": {
+            "rule": "Chez é “na casa de” ou “no consultório de”.",
+            "example": {
+              "target": "Nous dînons chez nous.",
+              "native": "Jantamos em casa."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Mon école est loin de chez moi.",
+          "accepted": [
+            "{A minha|Minha} escola {é|fica|está} longe {da minha casa|de casa|de minha casa}"
+          ],
+          "traps": [
+            {
+              "match": "Minha escola é perto de casa",
+              "note": "Loin é “longe”."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "C'est près de la gare.",
+              "native": "É perto da estação."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u6-l5",
+      "kind": "lesson",
+      "title": "On va au parc ?",
+      "goal": "Combinar um passeio pela cidade",
+      "icon": "sun",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l5-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "On va ___ cinéma ?",
+          "native": "Vamos ao cinema?",
+          "options": [
+            "au",
+            "à la",
+            "à le"
+          ],
+          "accepted": [
+            "au"
+          ],
+          "traps": [
+            {
+              "match": "à la",
+              "note": "Cinéma é masculino."
+            },
+            {
+              "match": "à le",
+              "note": "À + le vira au."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Je vais au musée.",
+              "native": "Vou ao museu."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "au parc",
+              "b": "ao parque"
+            },
+            {
+              "a": "à la bibliothèque",
+              "b": "à biblioteca"
+            },
+            {
+              "a": "à l'arrêt",
+              "b": "no ponto"
+            },
+            {
+              "a": "sur la place",
+              "b": "na praça"
+            },
+            {
+              "a": "au cinéma",
+              "b": "ao cinema"
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Elle est à la gare.",
+              "native": "Ela está na estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Nós vamos” é:",
+          "answer": "nous allons",
+          "wrong": [
+            {
+              "text": "nous vons",
+              "note": "A forma é allons."
+            },
+            {
+              "text": "nous allez",
+              "note": "Allez é para vous."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Nous allons à Paris.",
+              "native": "Vamos a Paris."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "A biblioteca fica perto da praça.",
+          "tokens": [
+            "La",
+            "bibliothèque",
+            "est",
+            "près",
+            "de",
+            "la",
+            "place",
+            "loin",
+            "du",
+            "le"
+          ],
+          "accepted": [
+            "La bibliothèque est près de la place"
+          ],
+          "traps": [
+            {
+              "match": "La bibliothèque est près du place",
+              "note": "Place é feminino: de la."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "J'habite loin du centre.",
+              "native": "Moro longe do centro."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Aujourd'hui, les enfants sont au parc et leur père est à la bibliothèque.",
+          "question": "Onde está o pai?",
+          "answer": "Na biblioteca",
+          "wrong": [
+            {
+              "text": "No parque",
+              "note": "No parque estão as crianças."
+            },
+            {
+              "text": "No cinema",
+              "note": "Não se fala em cinema."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Tu vas à l'école.",
+              "native": "Você vai à escola."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eles estão no ponto.",
+          "accepted": [
+            "Ils sont à l'arrêt"
+          ],
+          "traps": [
+            {
+              "match": "Ils sont au arrêt",
+              "note": "Antes de vogal: à l'."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Je vais au musée.",
+              "native": "Vou ao museu."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "On va au parc ?",
+          "native": "Vamos ao parque?",
+          "accepted": [
+            "On va au parc ?"
+          ],
+          "traps": [
+            {
+              "match": "On va au port",
+              "note": "Parc é parque; port é porto."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Ils vont bien.",
+              "native": "Eles vão bem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Nous allons à la cinéma.",
+          "native": "Vamos ao cinema.",
+          "accepted": [
+            "Nous allons au cinéma"
+          ],
+          "traps": [
+            {
+              "match": "Nous allons à le cinéma",
+              "note": "À + le vira au."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Elle est à la gare.",
+              "native": "Ela está na estação."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Um amigo convida você.",
+          "lines": [
+            {
+              "who": "Ami",
+              "text": "On va au cinéma ce soir ?"
+            }
+          ],
+          "answer": "Oui, je viens avec toi.",
+          "wrong": [
+            {
+              "text": "Oui, je viens avec tu.",
+              "note": "Depois de avec: toi."
+            },
+            {
+              "text": "Oui, je vient avec toi.",
+              "note": "Com je: viens."
+            }
+          ],
+          "followUp": {
+            "who": "Ami",
+            "text": "Super !"
+          },
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Je vais au marché.",
+              "native": "Vou ao mercado."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Le parc",
+          "text": "Le parc est près de chez nous. Il y a une place, des vélos et un café. Mon grand-père y va pour « marcher ». Il reste au café.",
+          "question": "Onde o avô realmente fica?",
+          "answer": "No café",
+          "wrong": [
+            {
+              "text": "Na bicicleta",
+              "note": "As bicicletas só estão no parque."
+            },
+            {
+              "text": "Em casa",
+              "note": "Ele sai de casa."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "Il y a un café près d'ici.",
+              "native": "Há um café perto daqui."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Il est au cinéma avec ses amis.",
+          "native": "Ele está no cinema com os amigos.",
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Tu vas à l'école.",
+              "native": "Você vai à escola."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "L'arrêt de bus est devant le parc.",
+          "accepted": [
+            "O ponto de ônibus {é|fica|está} {em frente ao|na frente do|diante do} parque"
+          ],
+          "traps": [
+            {
+              "match": "O ponto fica atrás do parque",
+              "note": "Devant é “na frente”."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "C'est près de la gare.",
+              "native": "É perto da estação."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u6-l6",
+      "kind": "review",
+      "title": "Une journée en ville",
+      "goal": "Juntar tudo num passeio",
+      "icon": "road",
+      "exercises": [
+        {
+          "id": "fr-a1-u6-l6-e01",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Nous allons ___ toilettes.",
+          "native": "Vamos ao banheiro.",
+          "options": [
+            "aux",
+            "au",
+            "à les"
+          ],
+          "accepted": [
+            "aux"
+          ],
+          "traps": [
+            {
+              "match": "au",
+              "note": "Toilettes é plural: aux."
+            },
+            {
+              "match": "à les",
+              "note": "À + les vira aux."
+            }
+          ],
+          "why": {
+            "rule": "À + le vira au; à + les vira aux; à la e à l' não mudam.",
+            "example": {
+              "target": "Je vais au musée.",
+              "native": "Vou ao museu."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e02",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "ville",
+              "b": "cidade"
+            },
+            {
+              "a": "rue",
+              "b": "rua"
+            },
+            {
+              "a": "marché",
+              "b": "feira"
+            },
+            {
+              "a": "hôpital",
+              "b": "hospital"
+            },
+            {
+              "a": "banque",
+              "b": "banco"
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Nous venons de Lyon.",
+              "native": "Viemos de Lyon."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Eles vão” é:",
+          "answer": "ils vont",
+          "wrong": [
+            {
+              "text": "ils vent",
+              "note": "A forma de aller é vont."
+            },
+            {
+              "text": "ils allent",
+              "note": "Aller é irregular: vont."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Nous allons à Paris.",
+              "native": "Vamos a Paris."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Pegue o ônibus na frente da estação.",
+          "tokens": [
+            "Prenez",
+            "le",
+            "bus",
+            "devant",
+            "la",
+            "gare",
+            "prends",
+            "au",
+            "derrière"
+          ],
+          "accepted": [
+            "Prenez le bus devant la gare"
+          ],
+          "traps": [
+            {
+              "match": "Prenez le bus devant le gare",
+              "note": "Gare é feminino."
+            }
+          ],
+          "why": {
+            "rule": "Para indicar o caminho, usa-se o imperativo sem o sujeito: allez, tournez, prenez, continuez.",
+            "example": {
+              "target": "Prenez la deuxième rue.",
+              "native": "Pegue a segunda rua."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Le cinéma est loin, mais le parc est tout près. On va au parc.",
+          "question": "Por que vão ao parque?",
+          "answer": "Porque é perto",
+          "wrong": [
+            {
+              "text": "Porque o cinema está fechado",
+              "note": "O cinema só está longe."
+            },
+            {
+              "text": "Porque é longe",
+              "note": "O parque é perto."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "J'habite loin du centre.",
+              "native": "Moro longe do centro."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Você vem de onde?",
+          "accepted": [
+            "Tu viens d'où",
+            "D'où viens-tu",
+            "D'où tu viens",
+            "Vous venez d'où",
+            "D'où venez-vous"
+          ],
+          "traps": [
+            {
+              "match": "Tu viens où",
+              "note": "Falta o de: d'où."
+            }
+          ],
+          "why": {
+            "rule": "Venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De + le vira du.",
+            "example": {
+              "target": "Je viens du Brésil.",
+              "native": "Venho do Brasil."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Vous allez à la banque ?",
+          "native": "Vocês vão ao banco?",
+          "accepted": [
+            "Vous allez à la banque ?"
+          ],
+          "traps": [
+            {
+              "match": "Vous avez à la banque",
+              "note": "Allez (vão) não é avez (têm)."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Ils vont bien.",
+              "native": "Eles vão bem."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Tu va au marché ?",
+          "native": "Você vai à feira?",
+          "accepted": [
+            "Tu vas au marché"
+          ],
+          "traps": [
+            {
+              "match": "Tu vas à le marché",
+              "note": "À + le vira au."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Je vais au marché.",
+              "native": "Vou ao mercado."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Alguém pergunta como você está.",
+          "lines": [
+            {
+              "who": "Voisine",
+              "text": "Bonjour ! Comment ça va ?"
+            }
+          ],
+          "answer": "Ça va bien, merci. Et vous ?",
+          "wrong": [
+            {
+              "text": "Je vais à la gare, merci.",
+              "note": "Comment ça va pergunta como você está."
+            },
+            {
+              "text": "Ça vais bien, merci.",
+              "note": "Com ça: va."
+            }
+          ],
+          "followUp": {
+            "who": "Voisine",
+            "text": "Très bien, merci."
+          },
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Nous allons à Paris.",
+              "native": "Vamos a Paris."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mon quartier",
+          "text": "Dans ma rue, il y a une boulangerie, une pharmacie et un café. La salle de sport est loin. C'est parfait pour moi.",
+          "question": "O que fica longe?",
+          "answer": "A academia",
+          "wrong": [
+            {
+              "text": "A padaria",
+              "note": "A padaria fica na rua."
+            },
+            {
+              "text": "A farmácia",
+              "note": "Também fica na rua."
+            }
+          ],
+          "why": {
+            "rule": "Près de é “perto de” e loin de é “longe de”.",
+            "example": {
+              "target": "Il y a un café près d'ici.",
+              "native": "Há um café perto daqui."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Prenez la troisième rue à gauche.",
+          "native": "Pegue a terceira rua à esquerda.",
+          "why": {
+            "rule": "Ordem: premier/première, deuxième, troisième.",
+            "example": {
+              "target": "Le troisième arrêt.",
+              "native": "A terceira parada."
+            }
+          }
+        },
+        {
+          "id": "fr-a1-u6-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Nous allons à la bibliothèque à pied.",
+          "accepted": [
+            "{Nós |}{vamos|a gente vai} à biblioteca a pé"
+          ],
+          "traps": [
+            {
+              "match": "Vamos à livraria a pé",
+              "note": "Bibliothèque é “biblioteca”."
+            }
+          ],
+          "why": {
+            "rule": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+            "example": {
+              "target": "Ils vont bien.",
+              "native": "Eles vão bem."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

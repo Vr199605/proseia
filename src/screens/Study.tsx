@@ -75,7 +75,7 @@ export function DialogueScreen({ unit }: { unit: Unit }) {
   const me = d.lines[1]?.who
   return (
     <div className="mx-auto max-w-xl px-4 py-6">
-      <Button look="plain" className="-ml-5" onClick={() => go('trilha')}>{t('back')}</Button>
+      <Button look="plain" className="-ml-4" onClick={() => go('trilha')}>{t('back')}</Button>
       <h1 className="font-print text-3xl">{d.title}</h1>
       <p className="mt-1">{d.setting}</p>
       <label className="mt-3 flex min-h-11 w-fit items-center gap-3"><input id="traducao" type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} className="size-5 accent-[var(--ink)]" />{t('showTranslation')}</label>

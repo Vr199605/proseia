@@ -3,11 +3,13 @@ import { Icon, type IconName } from './components/Icons'
 import { Button, FullMessage, Notice } from './components/ui'
 import type { Key } from './i18n/strings'
 import { dictionaries } from './i18n/strings'
+import { guardDoubleActions } from './guard'
+import { useToday } from './useToday'
 import { isUnitOpen, personalReview } from './engine/exam'
 import { isLessonOpen } from './engine/progress'
 import { dueIds } from './engine/review'
 import { localDay } from './engine/streak'
-import { useRoute } from './router'
+import { go, useRoute } from './router'
 import { ExamResultScreen, ExamScreen, ExamsScreen } from './screens/Exam'
 import { NotebookScreen, ReviewScreen, useReviewable } from './screens/Notebook'
 import { PlacementScreen, StartScreen } from './screens/Placement'
@@ -41,7 +43,8 @@ const TABS: [string, Key, IconName][] = [['trilha', 'navTrail', 'trail'], ['cade
 
 function Shell({ route, children }: { route: string; children: ReactNode }) {
   const { t, persistent, cards, settings } = useStore()
-  const due = useReviewable()(dueIds(cards, localDay(new Date()))).length
+  const today = useToday()
+  const due = useReviewable()(dueIds(cards, today)).length
   const online = useOnline()
   const here = TABS.some(([r]) => r === route) ? route : 'trilha'
   return (
@@ -65,8 +68,10 @@ function Routes() {
   const home = !settings.course || route === 'inicio' || (route === '' && Object.keys(progress).length === 0)
 
   if (home) return <WelcomeScreen />
+  // Trocar de curso não depende do conteúdo: é a saída quando ele não carrega.
+  if (route === 'cursos' && typeof units === 'string') return <CoursesScreen />
   if (units === 'loading') return <FullMessage title={t('loading')} />
-  if (units === 'error') return <FullMessage title={t('loadError')} hint={t('loadErrorHint')} action={<Button onClick={reloadUnits}>{t('retry')}</Button>} />
+  if (units === 'error') return <FullMessage title={t('loadError')} hint={t('loadErrorHint')} action={<div className="grid gap-2"><Button onClick={reloadUnits}>{t('retry')}</Button><Button look="soft" onClick={() => go('cursos')}>{t('otherCourse')}</Button></div>} />
 
   if (lessonId) {
     for (const unit of units) {
@@ -100,5 +105,6 @@ function Routes() {
 }
 
 export function App() {
+  useEffect(guardDoubleActions, [])
   return <CrashGuard><StoreProvider fallback={<div className="min-h-dvh bg-manga" aria-busy="true" />}><Routes /></StoreProvider></CrashGuard>
 }

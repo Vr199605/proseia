@@ -1,0 +1,830 @@
+{
+  "id": "fr-b1-p4",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-b1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Météo",
+      "text": "Si le vent se calme, les bateaux partiront à midi. Sinon, ils resteront au port jusqu'à demain.",
+      "question": "Quando os barcos saem se o vento acalmar?",
+      "answer": "Ao meio-dia",
+      "wrong": [
+        {
+          "text": "Amanhã",
+          "note": "Amanhã é se o vento não acalmar."
+        },
+        {
+          "text": "Agora",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Condição possível: si + presente, futuro.",
+        "example": {
+          "target": "Si elle appelle, je répondrai.",
+          "native": "Se ela ligar, eu atendo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courriel",
+      "text": "Vous devriez arriver vingt minutes avant l'entretien. Vous pourriez aussi éteindre votre téléphone.",
+      "question": "Quando chegar à entrevista?",
+      "answer": "Vinte minutos antes",
+      "wrong": [
+        {
+          "text": "Na hora exata",
+          "note": "O texto pede antecedência."
+        },
+        {
+          "text": "Uma hora antes",
+          "note": "São vinte minutos."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "À ta place, j'accepterais.",
+          "native": "No seu lugar, eu aceitaria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sondage",
+      "text": "S'ils avaient une heure de plus par jour, la plupart des gens dormiraient. Très peu feraient du sport, contrairement à ce qu'ils disent.",
+      "question": "O que a maioria faria com uma hora a mais?",
+      "answer": "Dormiria",
+      "wrong": [
+        {
+          "text": "Faria esporte",
+          "note": "Poucos fariam."
+        },
+        {
+          "text": "Trabalharia",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "S'il pouvait, il partirait.",
+          "native": "Se ele pudesse, partiria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Journal",
+      "text": "J'aurais dû écouter ma sœur et prendre le bus. J'ai voulu marcher et je suis arrivé trempé.",
+      "question": "Qual foi o conselho ignorado?",
+      "answer": "Pegar o ônibus",
+      "wrong": [
+        {
+          "text": "Ir a pé",
+          "note": "Ir a pé foi a escolha dele."
+        },
+        {
+          "text": "Não sair",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Arrependimento: j'aurais dû, j'aurais pu + infinitivo.",
+        "example": {
+          "target": "Nous aurions dû réserver.",
+          "native": "Devíamos ter reservado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si tu m'appelles, je ___ tout de suite. (venir)",
+      "native": "Se você me ligar, eu vou na hora.",
+      "options": [
+        "viendrai",
+        "vienne",
+        "venais"
+      ],
+      "accepted": [
+        "viendrai"
+      ],
+      "traps": [
+        {
+          "match": "vienne",
+          "note": "Não é subjuntivo."
+        },
+        {
+          "match": "venais",
+          "note": "Isso é imparfait."
+        }
+      ],
+      "why": {
+        "rule": "Condição possível: si + presente, futuro.",
+        "example": {
+          "target": "S'il fait beau, nous sortirons.",
+          "native": "Se fizer sol, sairemos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si nous ___ plus riches, nous déménagerions. (être)",
+      "native": "Se fôssemos mais ricos, mudaríamos.",
+      "options": [
+        "étions",
+        "serions",
+        "soyons"
+      ],
+      "accepted": [
+        "étions"
+      ],
+      "traps": [
+        {
+          "match": "serions",
+          "note": "Nunca conditionnel depois de si."
+        },
+        {
+          "match": "soyons",
+          "note": "Não é subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "Si j'avais le temps, je lirais.",
+          "native": "Se eu tivesse tempo, leria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous ___ prendre un jour de repos. (devoir)",
+      "native": "O senhor deveria tirar um dia de folga.",
+      "options": [
+        "devriez",
+        "deviez",
+        "devrez"
+      ],
+      "accepted": [
+        "devriez"
+      ],
+      "traps": [
+        {
+          "match": "deviez",
+          "note": "Isso é “devia”, no passado."
+        },
+        {
+          "match": "devrez",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "Vous pourriez essayer.",
+          "native": "O senhor poderia tentar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si elle ___ libre, elle viendrait. (être)",
+      "native": "Se ela estivesse livre, viria.",
+      "options": [
+        "était",
+        "serait",
+        "sera"
+      ],
+      "accepted": [
+        "était"
+      ],
+      "traps": [
+        {
+          "match": "serait",
+          "note": "Depois de si: imparfait."
+        },
+        {
+          "match": "sera",
+          "note": "Não combina com viendrait."
+        }
+      ],
+      "why": {
+        "rule": "Depois de si de condição não se usa futuro nem conditionnel.",
+        "example": {
+          "target": "Si j'ai faim, je mangerai.",
+          "native": "Se eu tiver fome, comerei."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Eu iria” é:",
+      "answer": "j'irais",
+      "wrong": [
+        {
+          "text": "j'allais",
+          "note": "Isso é “eu ia”, imparfait."
+        },
+        {
+          "text": "j'allerais",
+          "note": "O radical de aller é ir-."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel: radical do futuro + terminações do imparfait.",
+        "example": {
+          "target": "Nous serions ravis.",
+          "native": "Ficaríamos encantados."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de si hipotético usa-se:",
+      "answer": "o imparfait",
+      "wrong": [
+        {
+          "text": "o conditionnel",
+          "note": "Ele vai no resultado."
+        },
+        {
+          "text": "o futuro",
+          "note": "Não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "Si tu venais, on rirait.",
+          "native": "Se você viesse, a gente riria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Caso” seguido de conditionnel é:",
+      "answer": "au cas où",
+      "wrong": [
+        {
+          "text": "sinon",
+          "note": "Sinon é “senão”."
+        },
+        {
+          "text": "malgré",
+          "note": "Malgré é “apesar de”."
+        }
+      ],
+      "why": {
+        "rule": "À condition, sinon, au cas où: au cas où pede o conditionnel.",
+        "example": {
+          "target": "Au cas où il pleuvrait, prends ça.",
+          "native": "Caso chova, leve isto."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Si tu viendrais, je serais content.",
+      "native": "Se você viesse, eu ficaria contente.",
+      "accepted": [
+        "Si tu venais je serais {content|contente}"
+      ],
+      "traps": [
+        {
+          "match": "Si tu venais je serai content",
+          "note": "O resultado fica no conditionnel: serais."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "S'il pouvait, il partirait.",
+          "native": "Se ele pudesse, partiria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "J'aurais pu venu plus tôt.",
+      "native": "Eu poderia ter vindo mais cedo.",
+      "accepted": [
+        "J'aurais pu venir plus tôt"
+      ],
+      "traps": [
+        {
+          "match": "J'aurais pu viens plus tôt",
+          "note": "Depois de pu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Arrependimento: j'aurais dû, j'aurais pu + infinitivo.",
+        "example": {
+          "target": "J'aurais dû partir plus tôt.",
+          "native": "Eu deveria ter saído mais cedo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "À ta place, je resterai ici.",
+      "native": "No seu lugar, eu ficaria aqui.",
+      "accepted": [
+        "À ta place je resterais ici"
+      ],
+      "traps": [
+        {
+          "match": "À ta place je restais ici",
+          "note": "Conselho hipotético pede conditionnel."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "Tu devrais dormir.",
+          "native": "Você deveria dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se ele soubesse, ele viria.",
+      "tokens": [
+        "S'il",
+        "savait",
+        "il",
+        "viendrait",
+        "saurait",
+        "venait",
+        "que"
+      ],
+      "accepted": [
+        "S'il savait il viendrait"
+      ],
+      "traps": [
+        {
+          "match": "S'il saurait il viendrait",
+          "note": "Depois de si: imparfait."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "Si j'avais le temps, je lirais.",
+          "native": "Se eu tivesse tempo, leria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você deveria tentar de novo.",
+      "tokens": [
+        "Tu",
+        "devrais",
+        "essayer",
+        "encore",
+        "dois",
+        "essayé",
+        "à"
+      ],
+      "accepted": [
+        "Tu devrais essayer encore"
+      ],
+      "traps": [
+        {
+          "match": "Tu devrais essayé encore",
+          "note": "Depois de devrais: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "À ta place, j'accepterais.",
+          "native": "No seu lugar, eu aceitaria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O senhor teria um minuto?",
+      "tokens": [
+        "Auriez-vous",
+        "une",
+        "minute",
+        "avez",
+        "serez",
+        "un"
+      ],
+      "accepted": [
+        "Auriez-vous une minute"
+      ],
+      "traps": [
+        {
+          "match": "Auriez-vous un minute",
+          "note": "Minute é feminino."
+        }
+      ],
+      "why": {
+        "rule": "O conditionnel deixa o pedido educado.",
+        "example": {
+          "target": "Pourriez-vous m'aider ?",
+          "native": "O senhor poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se eu tivesse dinheiro, compraria esta casa.",
+      "accepted": [
+        "Si j'avais de l'argent j'achèterais cette maison",
+        "J'achèterais cette maison si j'avais de l'argent"
+      ],
+      "traps": [
+        {
+          "match": "Si j'aurais de l'argent j'achèterais cette maison",
+          "note": "Depois de si: j'avais."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "Si tu venais, on rirait.",
+          "native": "Se você viesse, a gente riria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Seria maravilhoso.",
+      "accepted": [
+        "Ce serait {merveilleux|formidable|magnifique}",
+        "Ça serait {merveilleux|formidable|magnifique}"
+      ],
+      "traps": [
+        {
+          "match": "C'était merveilleux",
+          "note": "Isso é “foi”, no passado."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel: radical do futuro + terminações do imparfait.",
+        "example": {
+          "target": "Ils viendraient demain.",
+          "native": "Eles viriam amanhã."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu deveria ter estudado.",
+      "accepted": [
+        "J'aurais dû étudier"
+      ],
+      "traps": [
+        {
+          "match": "Je devais étudier",
+          "note": "Isso é “eu devia estudar”."
+        }
+      ],
+      "why": {
+        "rule": "Arrependimento: j'aurais dû, j'aurais pu + infinitivo.",
+        "example": {
+          "target": "Tu aurais pu me prévenir.",
+          "native": "Você podia ter me avisado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um amigo anda muito cansado.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Je suis épuisé ces jours-ci."
+        }
+      ],
+      "answer": "Tu devrais prendre quelques jours de repos.",
+      "wrong": [
+        {
+          "text": "Tu devais prendre du repos demain.",
+          "note": "Conselho pede conditionnel."
+        },
+        {
+          "text": "Si tu devrais, repose.",
+          "note": "Nunca conditionnel depois de si."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Tu as raison."
+      },
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "Vous pourriez essayer.",
+          "native": "O senhor poderia tentar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Você está no guichê da estação.",
+      "lines": [
+        {
+          "who": "Employé",
+          "text": "Bonjour, je vous écoute."
+        }
+      ],
+      "answer": "Je voudrais un billet pour Nantes, s'il vous plaît.",
+      "wrong": [
+        {
+          "text": "Je voudrai un billet pour Nantes hier.",
+          "note": "O pedido usa voudrais."
+        },
+        {
+          "text": "Billet Nantes, vite.",
+          "note": "É rude."
+        }
+      ],
+      "followUp": {
+        "who": "Employé",
+        "text": "Aller simple ?"
+      },
+      "why": {
+        "rule": "O conditionnel deixa o pedido educado.",
+        "example": {
+          "target": "Je voudrais réserver.",
+          "native": "Eu queria reservar."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si je parlais mieux, je travaillerais à l'étranger.",
+      "accepted": [
+        "Se {eu |}falasse melhor, {eu |}{trabalharia|iria trabalhar} {no exterior|fora|no estrangeiro|fora do país}"
+      ],
+      "traps": [
+        {
+          "match": "Quando eu falar melhor, vou trabalhar fora",
+          "note": "É uma hipótese com conditionnel."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "S'il pouvait, il partirait.",
+          "native": "Se ele pudesse, partiria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Au cas où tu aurais faim, il y a de la soupe.",
+      "accepted": [
+        "{Caso|Se} {você|tu} {tenha|esteja com|tiver|estiver com|tenhas} fome, {tem|há|temos} sopa"
+      ],
+      "traps": [
+        {
+          "match": "Você tem fome de sopa",
+          "note": "Au cas où é “caso”."
+        }
+      ],
+      "why": {
+        "rule": "À condition, sinon, au cas où: au cas où pede o conditionnel.",
+        "example": {
+          "target": "Prends ta clé, au cas où je sortirais.",
+          "native": "Leve a chave, caso eu saia."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si j'habitais près de la plage, je nagerais tous les matins.",
+      "question": "O que a pessoa faria?",
+      "answer": "Nadaria toda manhã",
+      "wrong": [
+        {
+          "text": "Correria na areia",
+          "note": "Ouça: nagerais."
+        },
+        {
+          "text": "Mudaria de praia",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese imaginária: si + imparfait, conditionnel.",
+        "example": {
+          "target": "Si j'avais le temps, je lirais.",
+          "native": "Se eu tivesse tempo, leria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Vous devriez réserver : le samedi, c'est toujours complet.",
+      "question": "Por que reservar?",
+      "answer": "No sábado lota",
+      "wrong": [
+        {
+          "text": "No sábado fecha",
+          "note": "Complet é lotado."
+        },
+        {
+          "text": "É mais barato",
+          "note": "Não se fala em preço."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "Tu devrais dormir.",
+          "native": "Você deveria dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ferme la fenêtre, sinon le chat va sortir.",
+      "question": "O que acontece se a janela ficar aberta?",
+      "answer": "O gato sai",
+      "wrong": [
+        {
+          "text": "Entra chuva",
+          "note": "Ouça: le chat."
+        },
+        {
+          "text": "O gato dorme",
+          "note": "Sortir é sair."
+        }
+      ],
+      "why": {
+        "rule": "À condition, sinon, au cas où: au cas où pede o conditionnel.",
+        "example": {
+          "target": "Viens, sinon je pars.",
+          "native": "Venha, senão vou embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "S'il est d'accord, nous commencerons lundi.",
+      "native": "Se ele concordar, começaremos segunda.",
+      "accepted": [
+        "S'il est d'accord, nous commencerons lundi."
+      ],
+      "traps": [
+        {
+          "match": "S'il est d'accord, nous commencerons jeudi",
+          "note": "Lundi é segunda."
+        }
+      ],
+      "why": {
+        "rule": "Condição possível: si + presente, futuro.",
+        "example": {
+          "target": "Si tu veux, je t'aiderai.",
+          "native": "Se quiser, eu ajudo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ce serait une très bonne idée.",
+      "native": "Seria uma ótima ideia.",
+      "accepted": [
+        "Ce serait une très bonne idée."
+      ],
+      "traps": [
+        {
+          "match": "Ce serait une très bonne année",
+          "note": "Idée é “ideia”."
+        }
+      ],
+      "why": {
+        "rule": "Conditionnel: radical do futuro + terminações do imparfait.",
+        "example": {
+          "target": "J'aimerais un café.",
+          "native": "Eu gostaria de um café."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tu devrais boire de l'eau.",
+      "native": "Você deveria beber água.",
+      "accepted": [
+        "Tu devrais boire de l'eau."
+      ],
+      "traps": [
+        {
+          "match": "Tu devrais voir de l'eau",
+          "note": "Boire é “beber”."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: tu devrais, vous pourriez, à ta place je…",
+        "example": {
+          "target": "À ta place, j'accepterais.",
+          "native": "No seu lugar, eu aceitaria."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'aurais dû te prévenir.",
+      "native": "Eu deveria ter te avisado.",
+      "why": {
+        "rule": "Arrependimento: j'aurais dû, j'aurais pu + infinitivo.",
+        "example": {
+          "target": "Nous aurions dû réserver.",
+          "native": "Devíamos ter reservado."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Pourriez-vous m'indiquer la gare ?",
+      "native": "O senhor poderia me indicar a estação?",
+      "why": {
+        "rule": "O conditionnel deixa o pedido educado.",
+        "example": {
+          "target": "Auriez-vous l'heure ?",
+          "native": "O senhor teria as horas?"
+        }
+      }
+    }
+  ]
+}

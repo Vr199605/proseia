@@ -1,0 +1,837 @@
+{
+  "id": "fr-b2-p7",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-b2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Santé",
+      "text": "En marchant trente minutes par jour, on protège son cœur. En cherchant ses clés, on marche déjà dix minutes.",
+      "question": "Quanto tempo de caminhada se recomenda?",
+      "answer": "Trinta minutos",
+      "wrong": [
+        {
+          "text": "Dez minutos",
+          "note": "Isso é procurando chaves."
+        },
+        {
+          "text": "Uma hora",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En lisant, j'ai compris.",
+          "native": "Ao ler, entendi."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Brève",
+      "text": "Des chercheurs annoncent des résultats encourageants : les batteries testées durent deux fois plus longtemps.",
+      "question": "O que melhorou?",
+      "answer": "A duração das baterias",
+      "wrong": [
+        {
+          "text": "O preço",
+          "note": "Não se fala em preço."
+        },
+        {
+          "text": "O tamanho",
+          "note": "É a duração."
+        }
+      ],
+      "why": {
+        "rule": "Adjetivo verbal: concorda como um adjetivo comum.",
+        "example": {
+          "target": "Une histoire passionnante.",
+          "native": "Uma história apaixonante."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Dès que les travaux auront été achevés, le musée des sciences rouvrira gratuitement pendant un mois.",
+      "question": "Quando o museu reabre?",
+      "answer": "Quando as obras terminarem",
+      "wrong": [
+        {
+          "text": "Já está aberto",
+          "note": "Ainda há obras."
+        },
+        {
+          "text": "Daqui a um mês",
+          "note": "Um mês é a gratuidade."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Dès qu'ils seront arrivés, nous commencerons.",
+          "native": "Assim que chegarem, começaremos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "À cause des nouveaux lampadaires, on ne voit plus les étoiles. Grâce à eux, je retrouve ma porte.",
+      "question": "Qual é a desvantagem citada?",
+      "answer": "Não se veem as estrelas",
+      "wrong": [
+        {
+          "text": "A conta de luz",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "Não achar a porta",
+          "note": "Isso é a vantagem."
+        }
+      ],
+      "why": {
+        "rule": "Grâce à indica causa positiva; à cause de, negativa.",
+        "example": {
+          "target": "Grâce aux chercheurs, on comprend mieux.",
+          "native": "Graças aos pesquisadores, entende-se melhor."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En ___ attention, vous éviterez les erreurs. (faire)",
+      "native": "Prestando atenção, o senhor evita erros.",
+      "options": [
+        "faisant",
+        "faire",
+        "fait"
+      ],
+      "accepted": [
+        "faisant"
+      ],
+      "traps": [
+        {
+          "match": "faire",
+          "note": "Depois de en: faisant."
+        },
+        {
+          "match": "fait",
+          "note": "Isso é particípio passado."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En partant tôt, tu éviteras les bouchons.",
+          "native": "Saindo cedo, você evita o trânsito."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle ___ rentrée avant minuit.",
+      "native": "Ela terá voltado antes da meia-noite.",
+      "options": [
+        "sera",
+        "aura",
+        "soit"
+      ],
+      "accepted": [
+        "sera"
+      ],
+      "traps": [
+        {
+          "match": "aura",
+          "note": "Rentrer (voltar) usa être."
+        },
+        {
+          "match": "soit",
+          "note": "Subjuntivo não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "En 2050, on aura tout changé.",
+          "native": "Em 2050, teremos mudado tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ il travaille, plus il est fatigué.",
+      "native": "Quanto mais ele trabalha, mais cansado fica.",
+      "options": [
+        "Plus",
+        "Le plus",
+        "Tant"
+      ],
+      "accepted": [
+        "Plus"
+      ],
+      "traps": [
+        {
+          "match": "Le plus",
+          "note": "Sem artigo."
+        },
+        {
+          "match": "Tant",
+          "note": "Essa construção usa plus."
+        }
+      ],
+      "why": {
+        "rule": "Plus… plus, moins… moins: proporção, sem artigo.",
+        "example": {
+          "target": "Moins je dors, moins je travaille.",
+          "native": "Quanto menos durmo, menos trabalho."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La pluie empêche les enfants ___ jouer dehors.",
+      "native": "A chuva impede as crianças de brincar lá fora.",
+      "options": [
+        "de",
+        "à",
+        "pour"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "traps": [
+        {
+          "match": "à",
+          "note": "Empêcher de."
+        },
+        {
+          "match": "pour",
+          "note": "Empêcher de."
+        }
+      ],
+      "why": {
+        "rule": "Permettre à quelqu'un de + infinitivo; empêcher quelqu'un de + infinitivo.",
+        "example": {
+          "target": "La pluie nous empêche de sortir.",
+          "native": "A chuva nos impede de sair."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O sujeito do gérondif deve ser:",
+      "answer": "o mesmo da frase principal",
+      "wrong": [
+        {
+          "text": "sempre diferente",
+          "note": "É o contrário."
+        },
+        {
+          "text": "sempre on",
+          "note": "Não há essa regra."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "Il apprend en jouant.",
+          "native": "Ele aprende brincando."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Il aura oublié” pode significar:",
+      "answer": "ele deve ter esquecido",
+      "wrong": [
+        {
+          "text": "ele teria esquecido",
+          "note": "Seria il aurait oublié."
+        },
+        {
+          "text": "ele esquecia",
+          "note": "Seria il oubliait."
+        }
+      ],
+      "why": {
+        "rule": "O futur antérieur também exprime suposição sobre o passado.",
+        "example": {
+          "target": "Elle aura raté son bus.",
+          "native": "Ela deve ter perdido o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O adjetivo verbal:",
+      "answer": "concorda com o nome",
+      "wrong": [
+        {
+          "text": "nunca muda",
+          "note": "Isso é o particípio presente."
+        },
+        {
+          "text": "vem sempre com en",
+          "note": "Isso é o gérondif."
+        }
+      ],
+      "why": {
+        "rule": "Adjetivo verbal: concorda como um adjetivo comum.",
+        "example": {
+          "target": "Des résultats surprenants.",
+          "native": "Resultados surpreendentes."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il lit tout en mange.",
+      "native": "Ele lê enquanto come.",
+      "accepted": [
+        "Il lit tout en mangeant"
+      ],
+      "traps": [
+        {
+          "match": "Il lit tout en manger",
+          "note": "Gérondif: mangeant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En lisant, j'ai compris.",
+          "native": "Ao ler, entendi."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quand j'aie fini, je viendrai.",
+      "native": "Quando eu terminar, irei.",
+      "accepted": [
+        "Quand j'aurai fini je viendrai"
+      ],
+      "traps": [
+        {
+          "match": "Quand j'aurais fini je viendrai",
+          "note": "Futuro: aurai."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Quand j'aurai fini, je sortirai.",
+          "native": "Quando eu terminar, saio."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ce logiciel permet les élèves de réviser.",
+      "native": "Este programa permite que os alunos revisem.",
+      "accepted": [
+        "Ce logiciel permet aux élèves de réviser"
+      ],
+      "traps": [
+        {
+          "match": "Ce logiciel permet à les élèves de réviser",
+          "note": "Contrai: aux."
+        }
+      ],
+      "why": {
+        "rule": "Permettre à quelqu'un de + infinitivo; empêcher quelqu'un de + infinitivo.",
+        "example": {
+          "target": "Ça lui permet de travailler.",
+          "native": "Isso permite que ele trabalhe."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Saindo cedo, você evita o trânsito.",
+      "tokens": [
+        "En",
+        "partant",
+        "tôt",
+        "tu",
+        "éviteras",
+        "les",
+        "bouchons",
+        "partir",
+        "par",
+        "de"
+      ],
+      "accepted": [
+        "En partant tôt tu éviteras les bouchons"
+      ],
+      "traps": [
+        {
+          "match": "En partir tôt tu éviteras les bouchons",
+          "note": "En + partant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "Il apprend en jouant.",
+          "native": "Ele aprende brincando."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quando eu terminar, saio.",
+      "tokens": [
+        "Quand",
+        "j'aurai",
+        "fini",
+        "je",
+        "sortirai",
+        "aie",
+        "finir",
+        "suis"
+      ],
+      "accepted": [
+        "Quand j'aurai fini je sortirai"
+      ],
+      "traps": [
+        {
+          "match": "Quand j'aie fini je sortirai",
+          "note": "Futur antérieur: j'aurai."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Dès qu'ils seront arrivés, nous commencerons.",
+          "native": "Assim que chegarem, começaremos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "A ferramenta ajuda os médicos a decidir.",
+      "tokens": [
+        "L'outil",
+        "aide",
+        "les",
+        "médecins",
+        "à",
+        "décider",
+        "aux",
+        "de",
+        "permet"
+      ],
+      "accepted": [
+        "L'outil aide les médecins à décider"
+      ],
+      "traps": [
+        {
+          "match": "L'outil aide les médecins de décider",
+          "note": "Aider à."
+        }
+      ],
+      "why": {
+        "rule": "Permettre à quelqu'un de + infinitivo; empêcher quelqu'un de + infinitivo.",
+        "example": {
+          "target": "Cet outil permet aux médecins de gagner du temps.",
+          "native": "Essa ferramenta permite que os médicos ganhem tempo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele ouve música trabalhando.",
+      "accepted": [
+        "Il écoute de la musique en travaillant"
+      ],
+      "traps": [
+        {
+          "match": "Il écoute de la musique en travailler",
+          "note": "En travaillant."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En lisant, j'ai compris.",
+          "native": "Ao ler, entendi."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Assim que terminarmos, avisamos você.",
+      "accepted": [
+        "Dès que nous aurons {fini|terminé} nous {vous préviendrons|te préviendrons}",
+        "Dès qu'on aura {fini|terminé} on {te préviendra|vous préviendra}"
+      ],
+      "traps": [
+        {
+          "match": "Dès que nous ayons fini nous vous préviendrons",
+          "note": "Indicativo: aurons."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "En 2050, on aura tout changé.",
+          "native": "Em 2050, teremos mudado tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quanto mais leio, mais aprendo.",
+      "accepted": [
+        "Plus je lis plus j'apprends"
+      ],
+      "traps": [
+        {
+          "match": "Le plus je lis le plus j'apprends",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Plus… plus, moins… moins: proporção, sem artigo.",
+        "example": {
+          "target": "Plus il explique, moins je comprends.",
+          "native": "Quanto mais ele explica, menos entendo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam como economizar.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Vous payez si peu d'électricité !"
+        }
+      ],
+      "answer": "C'est en éteignant tout avant de sortir.",
+      "wrong": [
+        {
+          "text": "C'est en éteindre tout.",
+          "note": "En + -ant: éteignant."
+        },
+        {
+          "text": "C'est par éteint tout.",
+          "note": "Use en + gérondif."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Même le frigo ?"
+      },
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En partant tôt, tu éviteras les bouchons.",
+          "native": "Saindo cedo, você evita o trânsito."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Planejam o fim do curso.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Tu partiras quand ?"
+        }
+      ],
+      "answer": "Dès que j'aurai obtenu mon diplôme.",
+      "wrong": [
+        {
+          "text": "Dès que j'obtienne mon diplôme.",
+          "note": "Dès que pede indicativo."
+        },
+        {
+          "text": "Dès obtenir le diplôme.",
+          "note": "Dès que + frase."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Tu vas nous manquer."
+      },
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Quand j'aurai fini, je sortirai.",
+          "native": "Quando eu terminar, saio."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Elle travaille tout en élevant trois enfants.",
+      "accepted": [
+        "{Ela |}trabalha {e ao mesmo tempo cria|enquanto cria|criando ao mesmo tempo} três {filhos|crianças}",
+        "{Ela |}trabalha, {tudo |}criando três {filhos|crianças}"
+      ],
+      "traps": [
+        {
+          "match": "Ela parou de trabalhar pelos filhos",
+          "note": "Tout en indica simultaneidade."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "Il apprend en jouant.",
+          "native": "Ele aprende brincando."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Les questions les plus intéressantes restent sans réponse.",
+      "accepted": [
+        "As {perguntas|questões} mais interessantes {continuam|permanecem|seguem|ficam} sem resposta"
+      ],
+      "traps": [
+        {
+          "match": "As respostas são interessantes",
+          "note": "São as perguntas que interessam."
+        }
+      ],
+      "why": {
+        "rule": "Adjetivo verbal: concorda como um adjetivo comum.",
+        "example": {
+          "target": "Des journées fatigantes.",
+          "native": "Dias cansativos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quand tu auras fini avec l'ordinateur, le repas sera froid depuis longtemps.",
+      "question": "Como estará a comida?",
+      "answer": "Fria há muito tempo",
+      "wrong": [
+        {
+          "text": "Ainda quente",
+          "note": "Ouça: sera froid."
+        },
+        {
+          "text": "Não haverá",
+          "note": "Haverá, mas fria."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Dès qu'ils seront arrivés, nous commencerons.",
+          "native": "Assim que chegarem, começaremos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La lumière est allumée ; les enfants auront oublié de l'éteindre.",
+      "question": "O que se supõe?",
+      "answer": "Que as crianças esqueceram a luz acesa",
+      "wrong": [
+        {
+          "text": "Que há um ladrão",
+          "note": "Ouça: les enfants."
+        },
+        {
+          "text": "Que a lâmpada queimou",
+          "note": "Ela está acesa."
+        }
+      ],
+      "why": {
+        "rule": "O futur antérieur também exprime suposição sobre o passado.",
+        "example": {
+          "target": "Vous aurez mal compris.",
+          "native": "O senhor deve ter entendido mal."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Moins je regarde les informations, mieux je dors.",
+      "question": "O que melhora o sono?",
+      "answer": "Ver menos notícias",
+      "wrong": [
+        {
+          "text": "Ver mais notícias",
+          "note": "Moins é “menos”."
+        },
+        {
+          "text": "Dormir mais cedo",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Plus… plus, moins… moins: proporção, sem artigo.",
+        "example": {
+          "target": "Plus on lit, plus on apprend.",
+          "native": "Quanto mais se lê, mais se aprende."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cet abri permet aux oiseaux de passer l'hiver.",
+      "native": "Este abrigo permite que os pássaros passem o inverno.",
+      "accepted": [
+        "Cet abri permet aux oiseaux de passer l'hiver."
+      ],
+      "traps": [
+        {
+          "match": "Cet abri permet aux oiseaux de passer l'été",
+          "note": "Hiver é “inverno”."
+        }
+      ],
+      "why": {
+        "rule": "Permettre à quelqu'un de + infinitivo; empêcher quelqu'un de + infinitivo.",
+        "example": {
+          "target": "La pluie nous empêche de sortir.",
+          "native": "A chuva nos impede de sair."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous aurons oublié cette histoire dans un mois.",
+      "native": "Teremos esquecido essa história em um mês.",
+      "accepted": [
+        "Nous aurons oublié cette histoire dans un mois."
+      ],
+      "traps": [
+        {
+          "match": "Nous aurons oublié cette victoire dans un mois",
+          "note": "Histoire é “história”."
+        }
+      ],
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "En 2050, on aura tout changé.",
+          "native": "Em 2050, teremos mudado tudo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il a réussi en travaillant tous les soirs.",
+      "native": "Ele conseguiu trabalhando todas as noites.",
+      "accepted": [
+        "Il a réussi en travaillant tous les soirs."
+      ],
+      "traps": [
+        {
+          "match": "Il a réussi en travaillant tous les jours",
+          "note": "Soirs são noites."
+        }
+      ],
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En lisant, j'ai compris.",
+          "native": "Ao ler, entendi."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Tout en comprenant votre point de vue, je ne suis pas d'accord.",
+      "native": "Mesmo entendendo seu ponto de vista, não concordo.",
+      "why": {
+        "rule": "Gérondif (en + -ant): simultaneidade, modo ou condição, com o mesmo sujeito.",
+        "example": {
+          "target": "En partant tôt, tu éviteras les bouchons.",
+          "native": "Saindo cedo, você evita o trânsito."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Bientôt, nous aurons tout vu.",
+      "native": "Em breve teremos visto de tudo.",
+      "why": {
+        "rule": "Futur antérieur: aurai ou serai + particípio, antes de outra ação futura.",
+        "example": {
+          "target": "Quand j'aurai fini, je sortirai.",
+          "native": "Quando eu terminar, saio."
+        }
+      }
+    }
+  ]
+}

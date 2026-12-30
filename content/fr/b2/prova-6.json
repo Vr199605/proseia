@@ -1,0 +1,832 @@
+{
+  "id": "fr-b2-p6",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "fr-b2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Règlement",
+      "text": "Aucun étudiant ne quitte la salle avant que le surveillant ait ramassé les copies.",
+      "question": "Quando se pode sair?",
+      "answer": "Depois de recolhidas as provas",
+      "wrong": [
+        {
+          "text": "Quando quiser",
+          "note": "Há uma condição."
+        },
+        {
+          "text": "Antes da entrega",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Avant que, sans que e jusqu'à ce que pedem subjuntivo.",
+        "example": {
+          "target": "J'attends jusqu'à ce que tu reviennes.",
+          "native": "Espero até você voltar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "La bourse est accordée à condition que l'étudiant assiste à tous les cours.",
+      "question": "O que o bolsista precisa fazer?",
+      "answer": "Frequentar todas as aulas",
+      "wrong": [
+        {
+          "text": "Trabalhar na biblioteca",
+          "note": "Ouça: tous les cours."
+        },
+        {
+          "text": "Devolver o dinheiro",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e pourvu que pedem subjuntivo.",
+        "example": {
+          "target": "Pourvu qu'il réponde.",
+          "native": "Tomara que ele responda."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courriel",
+      "text": "Bonjour Léa, ci-joint le compte rendu. Dis-moi s'il manque quelque chose. Bises.",
+      "question": "Qual é o tom?",
+      "answer": "Informal, entre próximos",
+      "wrong": [
+        {
+          "text": "Muito formal",
+          "note": "Bises é para quem é próximo."
+        },
+        {
+          "text": "De reclamação",
+          "note": "Só envia um resumo."
+        }
+      ],
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Dans l'attente de votre réponse.",
+          "native": "Aguardando sua resposta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Brève",
+      "text": "Après avoir fermé trois ans, la bibliothèque universitaire rouvre, avec des prises électriques à chaque place.",
+      "question": "Qual é a novidade nos lugares?",
+      "answer": "Há tomadas",
+      "wrong": [
+        {
+          "text": "Há computadores",
+          "note": "Ouça: prises électriques."
+        },
+        {
+          "text": "Há armários",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Après que vem com indicativo; après + infinitivo passado, com o mesmo sujeito.",
+        "example": {
+          "target": "Après être arrivé, il a appelé.",
+          "native": "Depois de chegar, ele ligou."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il part sans ___ on le sache.",
+      "native": "Ele sai sem que se saiba.",
+      "options": [
+        "qu'",
+        "de",
+        "si"
+      ],
+      "accepted": [
+        "qu'"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": "Antes de frase: que."
+        },
+        {
+          "match": "si",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "Avant que, sans que e jusqu'à ce que pedem subjuntivo.",
+        "example": {
+          "target": "Pars avant qu'il soit trop tard.",
+          "native": "Vá antes que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pourvu qu'il ___ beau demain ! (faire)",
+      "native": "Tomara que faça sol amanhã!",
+      "options": [
+        "fasse",
+        "fait",
+        "fera"
+      ],
+      "accepted": [
+        "fasse"
+      ],
+      "traps": [
+        {
+          "match": "fait",
+          "note": "Pourvu que pede subjuntivo."
+        },
+        {
+          "match": "fera",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e pourvu que pedem subjuntivo.",
+        "example": {
+          "target": "Tu peux partir, à condition que tu finisses.",
+          "native": "Pode sair, desde que termine."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je suis désolé que vous ne ___ pas venir. (pouvoir)",
+      "native": "Sinto muito que o senhor não possa vir.",
+      "options": [
+        "puissiez",
+        "pouvez",
+        "pourrez"
+      ],
+      "accepted": [
+        "puissiez"
+      ],
+      "traps": [
+        {
+          "match": "pouvez",
+          "note": "Sentimento pede subjuntivo."
+        },
+        {
+          "match": "pourrez",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Sentimento, desejo e necessidade + que pedem subjuntivo.",
+        "example": {
+          "target": "Nous souhaitons que vous veniez.",
+          "native": "Desejamos que o senhor venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___-vous m'envoyer le contrat, s'il vous plaît ?",
+      "native": "O senhor poderia me enviar o contrato, por favor?",
+      "options": [
+        "Pourriez",
+        "Pouvez-donc",
+        "Pourrait"
+      ],
+      "accepted": [
+        "Pourriez"
+      ],
+      "traps": [
+        {
+          "match": "Pouvez-donc",
+          "note": "Forma errada."
+        },
+        {
+          "match": "Pourrait",
+          "note": "Com vous: pourriez."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir e negociar com cortesia: condicional.",
+        "example": {
+          "target": "Pourriez-vous préciser la date ?",
+          "native": "O senhor poderia informar a data?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com o mesmo sujeito, prefira:",
+      "answer": "avant de + infinitivo",
+      "wrong": [
+        {
+          "text": "avant que + subjuntivo",
+          "note": "Fica pesado e não é o usual."
+        },
+        {
+          "text": "avant + indicativo",
+          "note": "Não se usa."
+        }
+      ],
+      "why": {
+        "rule": "Avant que, sans que e jusqu'à ce que pedem subjuntivo.",
+        "example": {
+          "target": "Il entre sans que personne le voie.",
+          "native": "Ele entra sem que ninguém o veja."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo vem com indicativo?",
+      "answer": "espérer",
+      "wrong": [
+        {
+          "text": "souhaiter",
+          "note": "Pede subjuntivo."
+        },
+        {
+          "text": "vouloir",
+          "note": "Pede subjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Espérer que vem com indicativo, muitas vezes no futuro.",
+        "example": {
+          "target": "Nous espérons que cela vous convient.",
+          "native": "Esperamos que isso lhe convenha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual fecha uma carta formal?",
+      "answer": "Veuillez agréer mes salutations distinguées.",
+      "wrong": [
+        {
+          "text": "À plus !",
+          "note": "É informal."
+        },
+        {
+          "text": "Bisous.",
+          "note": "É para íntimos."
+        }
+      ],
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Je me permets de vous contacter.",
+          "native": "Tomo a liberdade de entrar em contato."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Après être terminé le rapport, il est rentré.",
+      "native": "Depois de terminar o relatório, ele voltou para casa.",
+      "accepted": [
+        "Après avoir terminé le rapport il est rentré"
+      ],
+      "traps": [
+        {
+          "match": "Après avoir terminer le rapport il est rentré",
+          "note": "Particípio: terminé."
+        }
+      ],
+      "why": {
+        "rule": "Après que vem com indicativo; après + infinitivo passado, com o mesmo sujeito.",
+        "example": {
+          "target": "Après qu'il est parti, on a ri.",
+          "native": "Depois que ele saiu, rimos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Veuillez trouvez ci-joint ma demande.",
+      "native": "Segue anexo meu pedido.",
+      "accepted": [
+        "Veuillez trouver ci-joint ma demande"
+      ],
+      "traps": [
+        {
+          "match": "Veuillez trouvé ci-joint ma demande",
+          "note": "Depois de veuillez: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Veuillez trouver ci-joint mon CV.",
+          "native": "Segue anexo meu currículo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Serait-il possible de avoir un congé ?",
+      "native": "Seria possível ter uma folga?",
+      "accepted": [
+        "Serait-il possible d'avoir un congé"
+      ],
+      "traps": [
+        {
+          "match": "Serait-il possible à avoir un congé",
+          "note": "De com elisão: d'avoir."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir e negociar com cortesia: condicional.",
+        "example": {
+          "target": "Je souhaiterais obtenir un entretien.",
+          "native": "Gostaria de obter uma entrevista."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espero que ele venha.",
+      "tokens": [
+        "J'espère",
+        "qu'il",
+        "viendra",
+        "vienne",
+        "venir",
+        "de"
+      ],
+      "accepted": [
+        "J'espère qu'il viendra"
+      ],
+      "traps": [
+        {
+          "match": "J'espère qu'il vienne",
+          "note": "Indicativo: viendra."
+        }
+      ],
+      "why": {
+        "rule": "Espérer que vem com indicativo, muitas vezes no futuro.",
+        "example": {
+          "target": "J'espère que vous allez bien.",
+          "native": "Espero que o senhor esteja bem."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Duvido que ela tenha saído.",
+      "tokens": [
+        "Je",
+        "doute",
+        "qu'elle",
+        "soit",
+        "partie",
+        "ait",
+        "est",
+        "parti"
+      ],
+      "accepted": [
+        "Je doute qu'elle soit partie"
+      ],
+      "traps": [
+        {
+          "match": "Je doute qu'elle ait partie",
+          "note": "Partir usa être."
+        }
+      ],
+      "why": {
+        "rule": "Subjuntivo passado: aie ou sois + particípio, para ações concluídas.",
+        "example": {
+          "target": "Je suis content que tu aies réussi.",
+          "native": "Fico contente que você tenha conseguido."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aceito desde que seja curto.",
+      "tokens": [
+        "J'accepte",
+        "pourvu",
+        "que",
+        "ce",
+        "soit",
+        "court",
+        "est",
+        "sera",
+        "condition"
+      ],
+      "accepted": [
+        "J'accepte pourvu que ce soit court"
+      ],
+      "traps": [
+        {
+          "match": "J'accepte pourvu que c'est court",
+          "note": "Subjuntivo: ce soit."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e pourvu que pedem subjuntivo.",
+        "example": {
+          "target": "J'accepte à condition que le salaire soit correct.",
+          "native": "Aceito desde que o salário seja justo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É preciso que você esteja aqui.",
+      "accepted": [
+        "Il faut que tu sois {ici|là}",
+        "Il faut que vous soyez {ici|là}"
+      ],
+      "traps": [
+        {
+          "match": "Il faut que tu es ici",
+          "note": "Subjuntivo: sois."
+        }
+      ],
+      "why": {
+        "rule": "Sentimento, desejo e necessidade + que pedem subjuntivo.",
+        "example": {
+          "target": "Il est indispensable que tu sois là.",
+          "native": "É indispensável que você esteja lá."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Gostaria de obter uma entrevista.",
+      "accepted": [
+        "{Je souhaiterais|Je voudrais|J'aimerais} {obtenir|avoir} un entretien"
+      ],
+      "traps": [
+        {
+          "match": "Je souhaiterai obtenir un entretien",
+          "note": "Cortesia pede condicional: souhaiterais."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir e negociar com cortesia: condicional.",
+        "example": {
+          "target": "Serait-il possible de télétravailler ?",
+          "native": "Seria possível trabalhar de casa?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Assim que eu chegar, ligo para você.",
+      "accepted": [
+        "Dès que {j'arrive|j'arriverai|je serai arrivé|je serai arrivée}, je {t'appelle|t'appellerai|vous appelle|vous appellerai}"
+      ],
+      "traps": [
+        {
+          "match": "Dès que j'arrive, je appelle tu",
+          "note": "O pronome vem antes: t'appelle."
+        }
+      ],
+      "why": {
+        "rule": "Après que vem com indicativo; après + infinitivo passado, com o mesmo sujeito.",
+        "example": {
+          "target": "Après avoir signé, elle a souri.",
+          "native": "Depois de assinar, ela sorriu."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega vai pedir demissão.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Je pense à démissionner."
+        }
+      ],
+      "answer": "J'ai peur que tu le regrettes.",
+      "wrong": [
+        {
+          "text": "J'ai peur que tu vas regretter.",
+          "note": "Subjuntivo: regrettes."
+        },
+        {
+          "text": "J'ai peur de tu regrettes.",
+          "note": "Sujeitos diferentes: que."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Moins que de rester."
+      },
+      "why": {
+        "rule": "Sentimento, desejo e necessidade + que pedem subjuntivo.",
+        "example": {
+          "target": "J'ai peur qu'il refuse.",
+          "native": "Tenho medo de que ele recuse."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam seus planos.",
+      "lines": [
+        {
+          "who": "Tante",
+          "text": "Et après tes études ?"
+        }
+      ],
+      "answer": "Après avoir rendu mon mémoire, je dormirai une semaine.",
+      "wrong": [
+        {
+          "text": "Après de rendre mon mémoire, dormir.",
+          "note": "Après avoir rendu."
+        },
+        {
+          "text": "Après que rendre, je dors.",
+          "note": "Après que pede frase conjugada."
+        }
+      ],
+      "followUp": {
+        "who": "Tante",
+        "text": "Seulement une ?"
+      },
+      "why": {
+        "rule": "Après que vem com indicativo; après + infinitivo passado, com o mesmo sujeito.",
+        "example": {
+          "target": "Après être arrivé, il a appelé.",
+          "native": "Depois de chegar, ele ligou."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je me permets de vous relancer au sujet de ma candidature.",
+      "accepted": [
+        "{Tomo a liberdade de|Permito-me} {voltar a contatá-lo|retomar o contato|entrar em contato novamente|escrever novamente} {sobre|a respeito de|com relação a} minha candidatura"
+      ],
+      "traps": [
+        {
+          "match": "Desisto da candidatura",
+          "note": "Relancer é cobrar retorno."
+        }
+      ],
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Dans l'attente de votre réponse.",
+          "native": "Aguardando sua resposta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Serait-il possible de reporter la réunion ?",
+      "accepted": [
+        "Seria possível {adiar|remarcar|transferir} a reunião"
+      ],
+      "traps": [
+        {
+          "match": "Seria possível cancelar a festa",
+          "note": "Reporter é “adiar”."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir e negociar com cortesia: condicional.",
+        "example": {
+          "target": "Pourriez-vous préciser la date ?",
+          "native": "O senhor poderia informar a data?"
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Tu auras ta prime à condition que les clients cessent d'appeler pour se plaindre.",
+      "question": "O que precisa acontecer para o bônus?",
+      "answer": "Acabarem as reclamações",
+      "wrong": [
+        {
+          "text": "Haver mais clientes",
+          "note": "A condição é sobre queixas."
+        },
+        {
+          "text": "Fazer hora extra",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "À condition que e pourvu que pedem subjuntivo.",
+        "example": {
+          "target": "Pourvu qu'il réponde.",
+          "native": "Tomara que ele responda."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Range tes affaires avant que le chien s'en occupe.",
+      "question": "Quem pode mexer nas coisas?",
+      "answer": "O cachorro",
+      "wrong": [
+        {
+          "text": "A mãe",
+          "note": "Ouça: le chien."
+        },
+        {
+          "text": "O irmão",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Avant que, sans que e jusqu'à ce que pedem subjuntivo.",
+        "example": {
+          "target": "J'attends jusqu'à ce que tu reviennes.",
+          "native": "Espero até você voltar."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'espère que la réunion sera plus courte que le courriel qui l'annonce.",
+      "question": "O que se deduz do e-mail?",
+      "answer": "É muito longo",
+      "wrong": [
+        {
+          "text": "É curto",
+          "note": "A pessoa compara com algo longo."
+        },
+        {
+          "text": "Cancela a reunião",
+          "note": "Ele anuncia a reunião."
+        }
+      ],
+      "why": {
+        "rule": "Espérer que vem com indicativo, muitas vezes no futuro.",
+        "example": {
+          "target": "J'espère qu'il viendra.",
+          "native": "Espero que ele venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Partons avant que la nuit tombe.",
+      "native": "Vamos embora antes que anoiteça.",
+      "accepted": [
+        "Partons avant que la nuit tombe."
+      ],
+      "traps": [
+        {
+          "match": "Partons avant que la nuit tombait",
+          "note": "Depois de avant que: tombe."
+        }
+      ],
+      "why": {
+        "rule": "Avant que, sans que e jusqu'à ce que pedem subjuntivo.",
+        "example": {
+          "target": "Pars avant qu'il soit trop tard.",
+          "native": "Vá antes que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dans l'attente de votre réponse, je vous salue cordialement.",
+      "native": "Aguardando resposta, cumprimento atenciosamente.",
+      "accepted": [
+        "Dans l'attente de votre réponse, je vous salue cordialement."
+      ],
+      "traps": [
+        {
+          "match": "Dans l'attente de votre réponse, je vous salue cardinalement",
+          "note": "Cordialement é “atenciosamente”."
+        }
+      ],
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Je me permets de vous contacter.",
+          "native": "Tomo a liberdade de entrar em contato."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je crains que le délai soit trop court.",
+      "native": "Temo que o prazo seja curto demais.",
+      "accepted": [
+        "Je crains que le délai soit trop court."
+      ],
+      "traps": [
+        {
+          "match": "Je crains que le délai soit trop lourd",
+          "note": "Court é “curto”."
+        }
+      ],
+      "why": {
+        "rule": "Sentimento, desejo e necessidade + que pedem subjuntivo.",
+        "example": {
+          "target": "Nous souhaitons que vous veniez.",
+          "native": "Desejamos que o senhor venha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Pourvu que ça marche !",
+      "native": "Tomara que dê certo!",
+      "why": {
+        "rule": "À condition que e pourvu que pedem subjuntivo.",
+        "example": {
+          "target": "Tu peux partir, à condition que tu finisses.",
+          "native": "Pode sair, desde que termine."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je vous remercie de l'intérêt porté à ma demande.",
+      "native": "Agradeço o interesse no meu pedido.",
+      "why": {
+        "rule": "Carta formal: Madame, Monsieur; je me permets de; veuillez agréer.",
+        "example": {
+          "target": "Veuillez trouver ci-joint mon CV.",
+          "native": "Segue anexo meu currículo."
+        }
+      }
+    }
+  ]
+}

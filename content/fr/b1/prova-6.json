@@ -1,0 +1,833 @@
+{
+  "id": "fr-b1-p6",
+  "lang": "fr",
+  "level": "b1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "fr-b1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Communiqué",
+      "text": "Le concert a été annulé à cause de l'orage. Les billets seront remboursés avant la fin du mois.",
+      "question": "O que acontece com os ingressos?",
+      "answer": "Serão reembolsados",
+      "wrong": [
+        {
+          "text": "Valem para outro dia",
+          "note": "Fala-se em reembolso."
+        },
+        {
+          "text": "Nada",
+          "note": "Haverá devolução."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Les images seront diffusées ce soir.",
+          "native": "As imagens serão exibidas hoje."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Portrait",
+      "text": "Voici un journaliste dont on connaît la voix mais pas le visage. La radio où il travaille n'a pas de site.",
+      "question": "O que o público conhece dele?",
+      "answer": "A voz",
+      "wrong": [
+        {
+          "text": "O rosto",
+          "note": "Mas não o rosto."
+        },
+        {
+          "text": "O site",
+          "note": "A rádio não tem site."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "Voici le livre dont je parle.",
+          "native": "Eis o livro de que falo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sondage",
+      "text": "Les jeunes ne regardent plus le journal de vingt heures. Ils ne lisent que les titres sur leur téléphone.",
+      "question": "Como os jovens se informam?",
+      "answer": "Só pelas manchetes no celular",
+      "wrong": [
+        {
+          "text": "Pelo jornal da noite",
+          "note": "Não veem mais."
+        },
+        {
+          "text": "Por jornais de papel",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Je ne regarde plus la télé.",
+          "native": "Não vejo mais TV."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Classement",
+      "text": "La chaîne la plus regardée est celle de la météo. La plus critiquée aussi, surtout le week-end.",
+      "question": "Qual canal é o mais visto?",
+      "answer": "O do tempo",
+      "wrong": [
+        {
+          "text": "O de esportes",
+          "note": "Ouça: météo."
+        },
+        {
+          "text": "O de notícias",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le plus, le moins + adjetivo + de.",
+        "example": {
+          "target": "C'est l'émission la plus regardée du pays.",
+          "native": "É o programa mais visto do país."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le titre ___ tu m'as envoyé est faux.",
+      "native": "A manchete que você me mandou é falsa.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "traps": [
+        {
+          "match": "qui",
+          "note": "O sujeito é tu."
+        },
+        {
+          "match": "où",
+          "note": "Não é lugar."
+        }
+      ],
+      "why": {
+        "rule": "Qui é o sujeito; que é o objeto.",
+        "example": {
+          "target": "Une série qui plaît à tous.",
+          "native": "Uma série que agrada a todos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "C'est l'actrice ___ le frère est mon dentiste.",
+      "native": "É a atriz cujo irmão é meu dentista.",
+      "options": [
+        "dont",
+        "qui",
+        "que"
+      ],
+      "accepted": [
+        "dont"
+      ],
+      "traps": [
+        {
+          "match": "qui",
+          "note": "Indica posse: dont."
+        },
+        {
+          "match": "que",
+          "note": "Indica posse: dont."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "C'est l'ami dont le père est journaliste.",
+          "native": "É o amigo cujo pai é jornalista."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ces images ont été ___ par un drone. (prendre)",
+      "native": "Essas imagens foram feitas por um drone.",
+      "options": [
+        "prises",
+        "pris",
+        "prendre"
+      ],
+      "accepted": [
+        "prises"
+      ],
+      "traps": [
+        {
+          "match": "pris",
+          "note": "Images é feminino plural."
+        },
+        {
+          "match": "prendre",
+          "note": "Precisa do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Le journal est lu par des millions de gens.",
+          "native": "O jornal é lido por milhões."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il ___ a personne dans la salle.",
+      "native": "Não há ninguém na sala.",
+      "options": [
+        "n'y",
+        "y",
+        "ne"
+      ],
+      "accepted": [
+        "n'y"
+      ],
+      "traps": [
+        {
+          "match": "y",
+          "note": "Falta o ne."
+        },
+        {
+          "match": "ne",
+          "note": "Falta o y de il y a."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Il n'a que dix abonnés.",
+          "native": "Ele só tem dez seguidores."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual verbo pede dont?",
+      "answer": "avoir envie de",
+      "wrong": [
+        {
+          "text": "regarder",
+          "note": "Regarder pede objeto direto: que."
+        },
+        {
+          "text": "publier",
+          "note": "Publier pede que."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "C'est ce dont j'ai besoin.",
+          "native": "É disso que preciso."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Quem faz a ação na passiva vem com:",
+      "answer": "par",
+      "wrong": [
+        {
+          "text": "pour",
+          "note": "Pour indica destino."
+        },
+        {
+          "text": "avec",
+          "note": "Avec indica companhia ou meio."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "La nouvelle a été confirmée.",
+          "native": "A notícia foi confirmada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Roubaram minha bicicleta” é:",
+      "answer": "On a volé mon vélo.",
+      "wrong": [
+        {
+          "text": "Ils ont volé à mon vélo.",
+          "note": "Não há preposição."
+        },
+        {
+          "text": "On a été volé mon vélo.",
+          "note": "Com on, use a ativa."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, on costuma substituir a passiva.",
+        "example": {
+          "target": "On annonce de la pluie.",
+          "native": "Anuncia-se chuva."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "C'est la série plus longue du monde.",
+      "native": "É a série mais longa do mundo.",
+      "accepted": [
+        "C'est la série la plus longue du monde"
+      ],
+      "traps": [
+        {
+          "match": "C'est la série le plus longue du monde",
+          "note": "Feminino: la plus."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le plus, le moins + adjetivo + de.",
+        "example": {
+          "target": "C'est le moins cher de tous.",
+          "native": "É o mais barato de todos."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "L'année que je suis arrivé, il a neigé.",
+      "native": "No ano em que cheguei, nevou.",
+      "accepted": [
+        "L'année où je suis {arrivé|arrivée} il a neigé"
+      ],
+      "traps": [
+        {
+          "match": "L'année dont je suis arrivé il a neigé",
+          "note": "Tempo pede où."
+        }
+      ],
+      "why": {
+        "rule": "Où indica lugar e também tempo.",
+        "example": {
+          "target": "Le jour où tu es parti.",
+          "native": "O dia em que você foi embora."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le message est été envoyé.",
+      "native": "A mensagem foi enviada.",
+      "accepted": [
+        "Le message a été envoyé"
+      ],
+      "traps": [
+        {
+          "match": "Le message a été envoyer",
+          "note": "A été + particípio."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Les images seront diffusées ce soir.",
+          "native": "As imagens serão exibidas hoje."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "É o artigo que ganhou um prêmio.",
+      "tokens": [
+        "C'est",
+        "l'article",
+        "qui",
+        "a",
+        "gagné",
+        "un",
+        "prix",
+        "que",
+        "est",
+        "dont"
+      ],
+      "accepted": [
+        "C'est l'article qui a gagné un prix"
+      ],
+      "traps": [
+        {
+          "match": "C'est l'article que a gagné un prix",
+          "note": "Sujeito: qui."
+        }
+      ],
+      "why": {
+        "rule": "Qui é o sujeito; que é o objeto.",
+        "example": {
+          "target": "La journaliste qui présente le journal.",
+          "native": "A jornalista que apresenta o jornal."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É o bairro onde moro.",
+      "tokens": [
+        "C'est",
+        "le",
+        "quartier",
+        "où",
+        "j'habite",
+        "que",
+        "dont",
+        "dans"
+      ],
+      "accepted": [
+        "C'est le quartier où j'habite"
+      ],
+      "traps": [
+        {
+          "match": "C'est le quartier que j'habite",
+          "note": "Aqui se usa où."
+        }
+      ],
+      "why": {
+        "rule": "Où indica lugar e também tempo.",
+        "example": {
+          "target": "Un site où tout est gratuit.",
+          "native": "Um site onde tudo é grátis."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nada me espanta.",
+      "tokens": [
+        "Rien",
+        "ne",
+        "m'étonne",
+        "pas",
+        "non",
+        "personne"
+      ],
+      "accepted": [
+        "Rien ne m'étonne"
+      ],
+      "traps": [
+        {
+          "match": "Rien m'étonne pas",
+          "note": "A forma é rien ne."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Personne ne le croit.",
+          "native": "Ninguém acredita nele."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É o filme de que te falei.",
+      "accepted": [
+        "C'est le film dont je {t'ai|vous ai} parlé"
+      ],
+      "traps": [
+        {
+          "match": "C'est le film que je t'ai parlé",
+          "note": "Parler de pede dont."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "Voici le livre dont je parle.",
+          "native": "Eis o livro de que falo."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A notícia foi confirmada.",
+      "accepted": [
+        "La nouvelle a été confirmée",
+        "L'information a été confirmée"
+      ],
+      "traps": [
+        {
+          "match": "La nouvelle a été confirmé",
+          "note": "Feminino: confirmée."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Le journal est lu par des millions de gens.",
+          "native": "O jornal é lido por milhões."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ninguém acredita nisso.",
+      "accepted": [
+        "Personne ne {croit ça|le croit|croit cela|croit à ça}"
+      ],
+      "traps": [
+        {
+          "match": "Personne ne croit pas ça",
+          "note": "Sem pas."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Je ne regarde plus la télé.",
+          "native": "Não vejo mais TV."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam do que você precisa para o podcast.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "De quoi tu as besoin pour ton podcast ?"
+        }
+      ],
+      "answer": "Ce dont j'ai besoin, c'est d'un bon micro.",
+      "wrong": [
+        {
+          "text": "Ce que j'ai besoin, c'est un micro.",
+          "note": "Besoin de pede ce dont."
+        },
+        {
+          "text": "Dont j'ai besoin un micro.",
+          "note": "Falta ce e c'est."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Et d'auditeurs !"
+      },
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "C'est l'ami dont le père est journaliste.",
+          "native": "É o amigo cujo pai é jornalista."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Um colega pede indicação de site.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu connais un bon site d'informations ?"
+        }
+      ],
+      "answer": "Celui-ci est le plus sérieux de tous.",
+      "wrong": [
+        {
+          "text": "Celui-ci est plus sérieux de tous.",
+          "note": "Falta o artigo le."
+        },
+        {
+          "text": "Celui-ci est le plus sérieux que tous.",
+          "note": "No superlativo se usa de."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Merci."
+      },
+      "why": {
+        "rule": "Superlativo: le plus, le moins + adjetivo + de.",
+        "example": {
+          "target": "La meilleure série de l'année.",
+          "native": "A melhor série do ano."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le match a été suivi par des millions de spectateurs.",
+      "accepted": [
+        "O jogo foi {acompanhado|assistido|visto} por milhões de {espectadores|pessoas|telespectadores}"
+      ],
+      "traps": [
+        {
+          "match": "Milhões de pessoas vão jogar",
+          "note": "A frase é passiva e no passado."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "La nouvelle a été confirmée.",
+          "native": "A notícia foi confirmada."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le jour dont je me souviens, c'est le premier.",
+      "accepted": [
+        "O dia de que {eu |}me lembro é o primeiro"
+      ],
+      "traps": [
+        {
+          "match": "Esqueci o primeiro dia",
+          "note": "Se souvenir é “lembrar”."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + algo: le film dont je parle.",
+        "example": {
+          "target": "C'est ce dont j'ai besoin.",
+          "native": "É disso que preciso."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La gare sera fermée ce week-end pour des travaux.",
+      "question": "O que vai acontecer com a estação?",
+      "answer": "Vai fechar no fim de semana",
+      "wrong": [
+        {
+          "text": "Vai reabrir hoje",
+          "note": "Ouça: fermée."
+        },
+        {
+          "text": "Vai mudar de lugar",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Les images seront diffusées ce soir.",
+          "native": "As imagens serão exibidas hoje."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il n'y a que deux places pour l'avant-première.",
+      "question": "Quantos lugares há para a pré-estreia?",
+      "answer": "Só dois",
+      "wrong": [
+        {
+          "text": "Doze",
+          "note": "Ouça: deux."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Ne… que é “só”."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Il n'a que dix abonnés.",
+          "native": "Ele só tem dez seguidores."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "C'est l'épisode le plus triste de toute la série : le chien s'en va.",
+      "question": "Por que o episódio é triste?",
+      "answer": "O cachorro vai embora",
+      "wrong": [
+        {
+          "text": "O gato adoece",
+          "note": "Ouça: le chien."
+        },
+        {
+          "text": "A série acaba",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: le plus, le moins + adjetivo + de.",
+        "example": {
+          "target": "C'est l'émission la plus regardée du pays.",
+          "native": "É o programa mais visto do país."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Le film a été tourné à Lyon.",
+      "native": "O filme foi rodado em Lyon.",
+      "accepted": [
+        "Le film a été tourné à Lyon."
+      ],
+      "traps": [
+        {
+          "match": "Le film a été tourné à Londres",
+          "note": "Lyon é uma cidade francesa."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: être + particípio, que concorda. O agente vem com par.",
+        "example": {
+          "target": "Le journal est lu par des millions de gens.",
+          "native": "O jornal é lido por milhões."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je n'écoute que la radio.",
+      "native": "Só ouço rádio.",
+      "accepted": [
+        "Je n'écoute que la radio."
+      ],
+      "traps": [
+        {
+          "match": "Je n'écoute pas la radio",
+          "note": "Ne… que é “só”."
+        }
+      ],
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Personne ne le croit.",
+          "native": "Ninguém acredita nele."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Voilà ce qui m'intéresse.",
+      "native": "Eis o que me interessa.",
+      "accepted": [
+        "Voilà ce qui m'intéresse."
+      ],
+      "traps": [
+        {
+          "match": "Voilà ce qui m'intéressait",
+          "note": "Presente: intéresse."
+        }
+      ],
+      "why": {
+        "rule": "Ce qui, ce que e ce dont retomam uma ideia.",
+        "example": {
+          "target": "Ce dont il rêve, c'est la télé.",
+          "native": "Aquilo com que ele sonha é a TV."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "On annonce une grève pour demain.",
+      "native": "Anunciam uma greve para amanhã.",
+      "why": {
+        "rule": "Na fala, on costuma substituir a passiva.",
+        "example": {
+          "target": "On a volé un tableau.",
+          "native": "Roubaram um quadro."
+        }
+      }
+    },
+    {
+      "id": "fr-b1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je ne regarde plus jamais les publicités.",
+      "native": "Nunca mais vejo propagandas.",
+      "why": {
+        "rule": "Negações: ne… jamais, ne… plus, ne… que, personne ne, rien ne.",
+        "example": {
+          "target": "Je ne regarde plus la télé.",
+          "native": "Não vejo mais TV."
+        }
+      }
+    }
+  ]
+}

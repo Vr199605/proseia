@@ -1,0 +1,839 @@
+{
+  "id": "fr-b2-p5",
+  "lang": "fr",
+  "level": "b2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "fr-b2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "La salle dans laquelle le concert devait avoir lieu est inondée. Rendez-vous au gymnase.",
+      "question": "Onde será o concerto?",
+      "answer": "No ginásio",
+      "wrong": [
+        {
+          "text": "Na sala prevista",
+          "note": "Ela está inundada."
+        },
+        {
+          "text": "Foi cancelado",
+          "note": "Só mudou o local."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "Le livre dans lequel j'ai appris ça.",
+          "native": "O livro em que aprendi isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Brève",
+      "text": "Le romancier dont le premier livre s'était vendu à cent exemplaires vient de recevoir un grand prix.",
+      "question": "Quanto vendeu o primeiro livro?",
+      "answer": "Cem exemplares",
+      "wrong": [
+        {
+          "text": "Cem mil",
+          "note": "Ouça: cent exemplaires."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Vendeu cem."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "L'auteur dont je parle.",
+          "native": "O autor de quem falo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avis",
+      "text": "Ce que nous demandons au public, c'est d'éteindre les téléphones, pas de les cacher.",
+      "question": "O que se pede?",
+      "answer": "Desligar os celulares",
+      "wrong": [
+        {
+          "text": "Escondê-los",
+          "note": "O texto diz que não basta."
+        },
+        {
+          "text": "Não aplaudir",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: ce qui… c'est, ce que… c'est.",
+        "example": {
+          "target": "C'est la fin que je n'aime pas.",
+          "native": "É do final que não gosto."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Témoignage",
+      "text": "C'est le plus beau cadeau qu'on m'ait fait : un billet pour l'opéra, valable la veille.",
+      "question": "Qual é o problema do presente?",
+      "answer": "O ingresso já venceu",
+      "wrong": [
+        {
+          "text": "É caro demais",
+          "note": "Não se fala em preço."
+        },
+        {
+          "text": "Era para o cinema",
+          "note": "Era ópera."
+        }
+      ],
+      "why": {
+        "rule": "Depois de superlativo, le seul ou le premier, costuma vir o subjuntivo.",
+        "example": {
+          "target": "C'est le plus beau film que j'aie vu.",
+          "native": "É o filme mais bonito que já vi."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Les conditions dans ___ il travaille sont difficiles.",
+      "native": "As condições em que ele trabalha são difíceis.",
+      "options": [
+        "lesquelles",
+        "lesquels",
+        "laquelle"
+      ],
+      "accepted": [
+        "lesquelles"
+      ],
+      "traps": [
+        {
+          "match": "lesquels",
+          "note": "Conditions é feminino."
+        },
+        {
+          "match": "laquelle",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "La raison pour laquelle je viens.",
+          "native": "A razão pela qual venho."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La pièce ___ je pense date de 1900.",
+      "native": "A peça em que estou pensando é de 1900.",
+      "options": [
+        "à laquelle",
+        "auquel",
+        "dont"
+      ],
+      "accepted": [
+        "à laquelle"
+      ],
+      "traps": [
+        {
+          "match": "auquel",
+          "note": "Pièce é feminino."
+        },
+        {
+          "match": "dont",
+          "note": "Penser à."
+        }
+      ],
+      "why": {
+        "rule": "À + lequel: auquel, à laquelle, auxquels, auxquelles.",
+        "example": {
+          "target": "La question à laquelle tu penses.",
+          "native": "A questão em que você pensa."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le critique à ___ j'écris ne répond jamais.",
+      "native": "O crítico a quem escrevo nunca responde.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "traps": [
+        {
+          "match": "que",
+          "note": "Depois de à: qui."
+        },
+        {
+          "match": "dont",
+          "note": "Dont não vem depois de à."
+        }
+      ],
+      "why": {
+        "rule": "Para pessoas, depois de preposição, usa-se qui.",
+        "example": {
+          "target": "Le professeur chez qui j'ai logé.",
+          "native": "O professor em cuja casa me hospedei."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "J'ai trouvé la mise en scène très ___. (réussir)",
+      "native": "Achei a encenação muito bem-feita.",
+      "options": [
+        "réussie",
+        "réussi",
+        "réussite"
+      ],
+      "accepted": [
+        "réussie"
+      ],
+      "traps": [
+        {
+          "match": "réussi",
+          "note": "Mise en scène é feminino."
+        },
+        {
+          "match": "réussite",
+          "note": "Réussite é o nome."
+        }
+      ],
+      "why": {
+        "rule": "Para opinar: trouver + adjetivo, je dirais que, à mon sens.",
+        "example": {
+          "target": "J'ai trouvé ce film émouvant.",
+          "native": "Achei este filme comovente."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “dont” não se repete:",
+      "answer": "o possessivo",
+      "wrong": [
+        {
+          "text": "o artigo",
+          "note": "O artigo é usado."
+        },
+        {
+          "text": "o verbo",
+          "note": "O verbo é necessário."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "Un film dont la fin surprend.",
+          "native": "Um filme cujo final surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para pessoas, depois de preposição, é comum usar:",
+      "answer": "qui",
+      "wrong": [
+        {
+          "text": "quoi",
+          "note": "Quoi é para coisas indefinidas."
+        },
+        {
+          "text": "dont",
+          "note": "Dont substitui de."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "Les outils avec lesquels il travaille.",
+          "native": "As ferramentas com que ele trabalha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “le plus beau… que” costuma vir:",
+      "answer": "o subjuntivo",
+      "wrong": [
+        {
+          "text": "o infinitivo",
+          "note": "Precisa de verbo conjugado."
+        },
+        {
+          "text": "o imperativo",
+          "note": "Não se usa aqui."
+        }
+      ],
+      "why": {
+        "rule": "Depois de superlativo, le seul ou le premier, costuma vir o subjuntivo.",
+        "example": {
+          "target": "C'est la seule pièce qui me plaise.",
+          "native": "É a única peça que me agrada."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "C'est un film dont sa musique est célèbre.",
+      "native": "É um filme cuja música é famosa.",
+      "accepted": [
+        "C'est un film dont la musique est célèbre"
+      ],
+      "traps": [
+        {
+          "match": "C'est un film que la musique est célèbre",
+          "note": "Posse: dont."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "Ce dont j'ai besoin, c'est de calme.",
+          "native": "Aquilo de que preciso é sossego."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "L'actrice avec laquelle qui je parle est suisse.",
+      "native": "A atriz com quem falo é suíça.",
+      "accepted": [
+        "L'actrice avec qui je parle est suisse"
+      ],
+      "traps": [
+        {
+          "match": "L'actrice avec que je parle est suisse",
+          "note": "Depois de avec: qui."
+        }
+      ],
+      "why": {
+        "rule": "Para pessoas, depois de preposição, usa-se qui.",
+        "example": {
+          "target": "L'ami avec qui je voyage.",
+          "native": "O amigo com quem viajo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Voici les œuvres auxquels il tient.",
+      "native": "Eis as obras de que ele não abre mão.",
+      "accepted": [
+        "Voici les œuvres auxquelles il tient"
+      ],
+      "traps": [
+        {
+          "match": "Voici les œuvres à lesquelles il tient",
+          "note": "Œuvre é feminino: auxquelles."
+        }
+      ],
+      "why": {
+        "rule": "À + lequel: auquel, à laquelle, auxquels, auxquelles.",
+        "example": {
+          "target": "Les débats auxquels nous assistons.",
+          "native": "Os debates a que assistimos."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "O autor de quem falo mora aqui.",
+      "tokens": [
+        "L'auteur",
+        "dont",
+        "je",
+        "parle",
+        "habite",
+        "ici",
+        "que",
+        "duquel",
+        "à"
+      ],
+      "accepted": [
+        "L'auteur dont je parle habite ici"
+      ],
+      "traps": [
+        {
+          "match": "L'auteur que je parle habite ici",
+          "note": "Parler de: dont."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "Un film dont la fin surprend.",
+          "native": "Um filme cujo final surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "A razão pela qual venho é simples.",
+      "tokens": [
+        "La",
+        "raison",
+        "pour",
+        "laquelle",
+        "je",
+        "viens",
+        "est",
+        "simple",
+        "lequel",
+        "que",
+        "dont"
+      ],
+      "accepted": [
+        "La raison pour laquelle je viens est simple"
+      ],
+      "traps": [
+        {
+          "match": "La raison pour lequel je viens est simple",
+          "note": "Raison é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "Le livre dans lequel j'ai appris ça.",
+          "native": "O livro em que aprendi isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O amigo com quem viajo desenha bem.",
+      "tokens": [
+        "L'ami",
+        "avec",
+        "qui",
+        "je",
+        "voyage",
+        "dessine",
+        "bien",
+        "que",
+        "dont",
+        "le"
+      ],
+      "accepted": [
+        "L'ami avec qui je voyage dessine bien"
+      ],
+      "traps": [
+        {
+          "match": "L'ami avec que je voyage dessine bien",
+          "note": "Avec qui."
+        }
+      ],
+      "why": {
+        "rule": "Para pessoas, depois de preposição, usa-se qui.",
+        "example": {
+          "target": "La femme à qui j'écris.",
+          "native": "A mulher para quem escrevo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O lago ao redor do qual caminhamos é artificial.",
+      "accepted": [
+        "Le lac autour duquel nous marchons est artificiel",
+        "Le lac autour duquel on marche est artificiel"
+      ],
+      "traps": [
+        {
+          "match": "Le lac autour de lequel nous marchons est artificiel",
+          "note": "Contrai: duquel."
+        }
+      ],
+      "why": {
+        "rule": "Depois de locução com de: duquel, de laquelle, desquels.",
+        "example": {
+          "target": "Le musée près duquel j'habite.",
+          "native": "O museu perto do qual moro."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que me agrada é o final.",
+      "accepted": [
+        "Ce qui me plaît c'est la fin"
+      ],
+      "traps": [
+        {
+          "match": "Ce que me plaît c'est la fin",
+          "note": "Sujeito: ce qui."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: ce qui… c'est, ce que… c'est.",
+        "example": {
+          "target": "Ce qui me plaît, c'est la musique.",
+          "native": "O que me agrada é a música."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Um romance cujo herói é um gato.",
+      "accepted": [
+        "Un roman dont le héros est un chat"
+      ],
+      "traps": [
+        {
+          "match": "Un roman dont son héros est un chat",
+          "note": "Sem possessivo depois de dont."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "Ce dont j'ai besoin, c'est de calme.",
+          "native": "Aquilo de que preciso é sossego."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam com quem você vai à estreia.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu y vas avec qui, à la première ?"
+        }
+      ],
+      "answer": "Avec la voisine à qui je prête mes livres.",
+      "wrong": [
+        {
+          "text": "Avec la voisine que je prête mes livres.",
+          "note": "Prêter à quelqu'un: à qui."
+        },
+        {
+          "text": "Avec la voisine dont je prête à.",
+          "note": "A estrutura está errada."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Elle te les rend ?"
+      },
+      "why": {
+        "rule": "Para pessoas, depois de preposição, usa-se qui.",
+        "example": {
+          "target": "Le professeur chez qui j'ai logé.",
+          "native": "O professor em cuja casa me hospedei."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Comentam um filme.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Et la fin ?"
+        }
+      ],
+      "answer": "C'est justement ce dont je ne veux pas parler.",
+      "wrong": [
+        {
+          "text": "C'est ce que je ne veux pas parler.",
+          "note": "Parler de: ce dont."
+        },
+        {
+          "text": "C'est dont la fin je.",
+          "note": "A frase está incompleta."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "À ce point ?"
+      },
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "L'auteur dont je parle.",
+          "native": "O autor de quem falo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La table autour de laquelle ils discutent est petite.",
+      "accepted": [
+        "A mesa {em volta da qual|ao redor da qual|à volta da qual} eles {discutem|conversam|debatem|estão discutindo|estão conversando} é pequena"
+      ],
+      "traps": [
+        {
+          "match": "Eles discutem embaixo da mesa",
+          "note": "Autour de é “em volta de”."
+        }
+      ],
+      "why": {
+        "rule": "Depois de locução com de: duquel, de laquelle, desquels.",
+        "example": {
+          "target": "La place au milieu de laquelle il chante.",
+          "native": "A praça no meio da qual ele canta."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "À mon sens, le dénouement est trop rapide.",
+      "accepted": [
+        "{A meu ver|Na minha opinião|Para mim|No meu entender}, o {desfecho|final} é {rápido demais|muito rápido|demasiado rápido}"
+      ],
+      "traps": [
+        {
+          "match": "Na minha opinião o começo é lento",
+          "note": "Dénouement é o desfecho."
+        }
+      ],
+      "why": {
+        "rule": "Para opinar: trouver + adjetivo, je dirais que, à mon sens.",
+        "example": {
+          "target": "Je dirais que c'est son meilleur roman.",
+          "native": "Eu diria que é seu melhor romance."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le banc sur lequel je voulais m'asseoir faisait partie de l'exposition.",
+      "question": "O banco era para sentar?",
+      "answer": "Não, era uma obra",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Fazia parte da exposição."
+        },
+        {
+          "text": "Estava quebrado",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "La raison pour laquelle je viens.",
+          "native": "A razão pela qual venho."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le film dont tu m'as parlé ne passe qu'à une heure du matin.",
+      "question": "Quando o filme passa?",
+      "answer": "À uma da manhã",
+      "wrong": [
+        {
+          "text": "À uma da tarde",
+          "note": "Ouça: du matin."
+        },
+        {
+          "text": "Não passa",
+          "note": "Passa só nesse horário."
+        }
+      ],
+      "why": {
+        "rule": "Dont substitui de + nome: cujo, de que.",
+        "example": {
+          "target": "Un film dont la fin surprend.",
+          "native": "Um filme cujo final surpreende."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Je dirais que l'acteur est excellent, surtout quand il se tait.",
+      "question": "O que é uma ironia?",
+      "answer": "Elogiar o ator quando está calado",
+      "wrong": [
+        {
+          "text": "Criticar o cenário",
+          "note": "Fala-se do ator."
+        },
+        {
+          "text": "Pedir silêncio ao público",
+          "note": "É sobre o ator."
+        }
+      ],
+      "why": {
+        "rule": "Para opinar: trouver + adjetivo, je dirais que, à mon sens.",
+        "example": {
+          "target": "À mon sens, la pièce est trop longue.",
+          "native": "A meu ver, a peça é longa demais."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La langue dans laquelle il rêve est le français.",
+      "native": "A língua em que ele sonha é o francês.",
+      "accepted": [
+        "La langue dans laquelle il rêve est le français."
+      ],
+      "traps": [
+        {
+          "match": "La langue dans laquelle il rame est le français",
+          "note": "Rêver é “sonhar”."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "Les outils avec lesquels il travaille.",
+          "native": "As ferramentas com que ele trabalha."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ce qui manque, c'est un peu de silence.",
+      "native": "O que falta é um pouco de silêncio.",
+      "accepted": [
+        "Ce qui manque, c'est un peu de silence."
+      ],
+      "traps": [
+        {
+          "match": "Ce qui mange, c'est un peu de silence",
+          "note": "Manquer é “faltar”."
+        }
+      ],
+      "why": {
+        "rule": "Para destacar: ce qui… c'est, ce que… c'est.",
+        "example": {
+          "target": "Ce que je préfère, c'est le début.",
+          "native": "O que prefiro é o começo."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'est la plus belle chanson que je connaisse.",
+      "native": "É a canção mais bonita que conheço.",
+      "accepted": [
+        "C'est la plus belle chanson que je connaisse."
+      ],
+      "traps": [
+        {
+          "match": "C'est la plus belle chanson que je connais",
+          "note": "Depois de superlativo: connaisse."
+        }
+      ],
+      "why": {
+        "rule": "Depois de superlativo, le seul ou le premier, costuma vir o subjuntivo.",
+        "example": {
+          "target": "C'est le meilleur roman que tu puisses lire.",
+          "native": "É o melhor romance que você pode ler."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Voilà le genre de livre avec lequel on oublie l'heure.",
+      "native": "Eis o tipo de livro com que se esquece a hora.",
+      "why": {
+        "rule": "Depois de preposição, para coisas: lequel, laquelle, lesquels, lesquelles.",
+        "example": {
+          "target": "Le livre dans lequel j'ai appris ça.",
+          "native": "O livro em que aprendi isso."
+        }
+      }
+    },
+    {
+      "id": "fr-b2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'est le seul acteur que je reconnaisse.",
+      "native": "É o único ator que reconheço.",
+      "why": {
+        "rule": "Depois de superlativo, le seul ou le premier, costuma vir o subjuntivo.",
+        "example": {
+          "target": "C'est le plus beau film que j'aie vu.",
+          "native": "É o filme mais bonito que já vi."
+        }
+      }
+    }
+  ]
+}

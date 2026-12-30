@@ -65,7 +65,7 @@ function Gap({ ex, lang, seed, locked, value, onChange }: P<'gap'>) {
   const filled = textOf(value)
   return (
     <>
-      <div><Prompt lang={lang}>{before}<span className="inline-block min-w-16 border-b-3 border-string px-1 text-center">{filled || '\u00a0'}</span>{after}</Prompt><p className="mt-2 text-muted">{ex.native}</p></div>
+      <div><Prompt lang={lang}>{before}<span className="inline-block min-w-16 border-b-3 border-string px-1 text-center">{filled || '\u00a0'}</span>{/['’]$/.test(filled) ? after?.trimStart() : after}</Prompt><p className="mt-2 text-muted">{ex.native}</p></div>
       {ex.options
         ? <Options items={ex.options} answer={ex.accepted[0]!} seed={seed} locked={locked} value={filled} onChange={(v) => onChange(asText(v))} label={t('i_gap')} lang={lang} />
         : <TypeBox value={filled} onChange={(v) => onChange(asText(v))} locked={locked} lang={lang} />}
@@ -73,32 +73,33 @@ function Gap({ ex, lang, seed, locked, value, onChange }: P<'gap'>) {
   )
 }
 
-function Match({ ex, lang, seed, locked, onSubmit }: P<'match'>) {
+function Match({ ex, lang, seed, locked, value, onChange, onSubmit }: P<'match'>) {
   const left = useMemo(() => shuffle(ex.pairs.map((p) => p.a), seed), [ex, seed])
   const right = useMemo(() => shuffle(ex.pairs.map((p) => p.b), seed + 'b'), [ex, seed])
   const [picked, setPicked] = useState<{ side: 'a' | 'b'; text: string } | null>(null)
-  const [done, setDone] = useState<string[]>([])
+  // Corrigida depois de recarregar: os pares já aparecem todos ligados.
+  const [done, setDone] = useState<string[]>(() => (locked ? ex.pairs.map((p) => p.a) : []))
   const [bad, setBad] = useState<string | null>(null)
-  const mistakes = useRef(0)
+  const mistakes = useRef(value?.kind === 'match' ? value.mistakes : 0)
   const pick = (side: 'a' | 'b', text: string) => {
     setBad(null)
     if (!picked || picked.side === side) return setPicked(picked?.text === text && picked.side === side ? null : { side, text })
     const [a, b] = side === 'a' ? [text, picked.text] : [picked.text, text]
     setPicked(null)
-    if (!ex.pairs.some((p) => p.a === a && p.b === b)) { mistakes.current++; return setBad(`${a}|${b}`) }
+    if (!ex.pairs.some((p) => p.a === a && p.b === b)) { mistakes.current++; onChange({ kind: 'match', mistakes: mistakes.current }); return setBad(`${a}|${b}`) }
     const now = [...done, a]
     setDone(now)
     if (now.length === ex.pairs.length) onSubmit({ kind: 'match', mistakes: mistakes.current })
   }
   const col = (side: 'a' | 'b', items: string[]) => (
-    <div className="grid auto-rows-fr gap-2.5" lang={side === 'a' ? lang : undefined}>
+    <div className="grid auto-rows-fr grid-cols-1 gap-2.5" lang={side === 'a' ? lang : undefined}>
       {items.map((text) => {
         const matched = done.some((a) => ex.pairs.some((p) => p.a === a && p[side] === text))
         const on = picked?.side === side && picked.text === text
         const wrong = bad?.split('|')[side === 'a' ? 0 : 1] === text
         return (
           <button key={text} type="button" disabled={matched || locked} aria-pressed={on} onClick={() => pick(side, text)}
-            className={`min-h-14 rounded-xl border-2 px-3 py-2 text-lg leading-tight transition-colors ${matched ? 'border-good bg-good-bg text-good' : wrong ? 'border-bad bg-bad-bg' : on ? 'border-pick-line bg-pick' : 'border-line bg-surface hover:border-ink'}`}>{text}</button>
+            className={`min-h-14 min-w-0 rounded-xl border-2 px-2 py-2 text-lg leading-tight break-words hyphens-auto transition-colors ${matched ? 'border-good bg-good-bg text-good' : wrong ? 'border-bad bg-bad-bg' : on ? 'border-pick-line bg-pick' : 'border-line bg-surface hover:border-ink'}`}>{text}</button>
         )
       })}
     </div>
@@ -107,7 +108,11 @@ function Match({ ex, lang, seed, locked, onSubmit }: P<'match'>) {
 }
 
 function Audio({ text, lang, onAudioFail }: { text: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {
-  useEffect(() => { say(text, lang).catch(onAudioFail); return hush }, [text, lang]) // eslint-disable-line
+  useEffect(() => {
+    let live = true
+    say(text, lang).catch(() => { if (live) onAudioFail() })
+    return () => { live = false; hush() }
+  }, [text, lang]) // eslint-disable-line
   return <div className="flex flex-wrap gap-2.5"><Listen big text={text} lang={lang} onFail={onAudioFail} /><Listen big slow text={text} lang={lang} onFail={onAudioFail} /></div>
 }
 

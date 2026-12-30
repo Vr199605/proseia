@@ -6,7 +6,7 @@ import { Button, FullMessage, Listen, Notice } from '../components/ui'
 import { LEVELS } from '../content/schema'
 import { drawExam, EXAM_SKILLS, examStatus, hasPassed, msLeft, percent, RULES, totalScore, visibleQuestions, weakSkills, type Attempt, type Exam, type ExamRecord } from '../engine/exam'
 import type { Answer } from '../engine/grade'
-import { gradeExercise } from '../engine/grade'
+import { gradeExercise, hasContent } from '../engine/grade'
 import { ExerciseView, instructionKey, needsAudio } from '../exercises'
 import { summary } from '../exercises/summary'
 import { go } from '../router'
@@ -87,7 +87,7 @@ export function ExamsScreen() {
 }
 
 export function ExamScreen({ exam }: { exam: Exam }) {
-  const { t, settings, units, progress, exams, attempts, setAttempt, submitExam, mastered } = useStore()
+  const { t, settings, units, progress, exams, attempts, setAttempt, submitExam, mastered, native } = useStore()
   const { name, when } = useExamText()
   const attempt = attempts[exam.id]
   const [inside, setInside] = useState(false)
@@ -112,7 +112,7 @@ export function ExamScreen({ exam }: { exam: Exam }) {
   const speak = settings.mic && canRecognize()
   const noListening = attempt ? attempt.noListening : !listen
   const questions = count(exam) - (noListening ? rules.quota.listening : 0)
-  const start = () => { if (!attempt) setAttempt(drawExam(exam, exams, new Date(), { listen, speak })); setInside(true); window.scrollTo(0, 0) }
+  const start = () => { if (!attempt) setAttempt({ ...drawExam(exam, exams, new Date(), { listen, speak }), native }); setInside(true); window.scrollTo(0, 0) }
   const bonus = attempt ? attempt.bonus.length : speak ? rules.bonus : 0
   const lines = [
     t('r_count', { q: questions }),
@@ -124,7 +124,7 @@ export function ExamScreen({ exam }: { exam: Exam }) {
   ]
   return (
     <div className="mx-auto max-w-xl px-4 py-6">
-      <Button look="plain" className="-ml-5" onClick={() => go('trilha')}>{t('back')}</Button>
+      <Button look="plain" className="-ml-4" onClick={() => go('trilha')}>{t('back')}</Button>
       <h1 className="font-print text-3xl">{name(exam)}</h1>
       <h2 className="mt-4 font-bold">{t('examRules')}</h2>
       <ul className="mt-1 divide-y divide-line">{lines.map((l) => <li key={l} className="py-2.5">{l}</li>)}</ul>
@@ -168,12 +168,12 @@ function Running({ exam, attempt, left, onChange, onDeliver }: { exam: Exam; att
   )
 
   if (ending || !q) {
-    const blank = questions.filter((x) => x.skill !== 'speaking' && !attempt.answers[x.id]).length
+    const blank = questions.filter((x) => x.skill !== 'speaking' && !hasContent(attempt.answers[x.id])).length
     return (
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col">{top}
         <main className="grid content-start gap-5 px-5 py-6">
           <p className="text-xl font-semibold">{blank === 0 ? t('endAll') : blank === 1 ? t('endBlank1') : t('endBlank', { n: blank })}</p>
-          <ol className="grid grid-cols-5 gap-2 sm:grid-cols-8">{questions.map((x, i) => { const done = Boolean(attempt.answers[x.id]); return <li key={x.id}><button type="button" onClick={() => goTo(i)} aria-label={t(done ? 'qDone' : 'qBlank', { n: i + 1 })} className={`min-h-12 w-full rounded-lg border-2 font-bold ${done ? 'border-print bg-manga text-print' : 'border-dashed border-ink'}`}>{i + 1}</button></li> })}</ol>
+          <ol className="grid grid-cols-5 gap-2 sm:grid-cols-8">{questions.map((x, i) => { const done = hasContent(attempt.answers[x.id]); return <li key={x.id}><button type="button" onClick={() => goTo(i)} aria-label={t(done ? 'qDone' : 'qBlank', { n: i + 1 })} className={`min-h-12 w-full rounded-lg border-2 font-bold ${done ? 'border-print bg-manga text-print' : 'border-dashed border-ink'}`}>{i + 1}</button></li> })}</ol>
           <Button onClick={() => onDeliver(attempt)}>{t('handIn')}</Button>
         </main>
       </div>

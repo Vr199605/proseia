@@ -1,0 +1,835 @@
+{
+  "id": "fr-a2-p1",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "fr-a2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Journal",
+      "text": "Lundi : j'ai commencé un régime. Mardi : j'ai mangé un gâteau. Mercredi : j'ai oublié le régime.",
+      "question": "Quando a pessoa comeu bolo?",
+      "answer": "Na terça",
+      "wrong": [
+        {
+          "text": "Na segunda",
+          "note": "Segunda ela começou o regime."
+        },
+        {
+          "text": "Na quarta",
+          "note": "Quarta ela esqueceu o regime."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "Tu as dîné tard.",
+          "native": "Você jantou tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note",
+      "text": "J'ai fait les courses et j'ai mis le lait dans le frigo. Je n'ai pas trouvé de pain.",
+      "question": "O que a pessoa não conseguiu achar?",
+      "answer": "Pão",
+      "wrong": [
+        {
+          "text": "Leite",
+          "note": "O leite está na geladeira."
+        },
+        {
+          "text": "A geladeira",
+          "note": "É onde pôs o leite."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Il a fait du sport.",
+          "native": "Ele fez esporte."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courriel",
+      "text": "Bonjour, nous avons déjà reçu votre paiement, mais pas encore votre adresse.",
+      "question": "O que ainda falta?",
+      "answer": "O endereço",
+      "wrong": [
+        {
+          "text": "O pagamento",
+          "note": "O pagamento já chegou."
+        },
+        {
+          "text": "O nome",
+          "note": "Não se fala em nome."
+        }
+      ],
+      "why": {
+        "rule": "Déjà (já) e pas encore (ainda não) ficam entre o avoir e o particípio.",
+        "example": {
+          "target": "Je n'ai pas encore fini.",
+          "native": "Ainda não terminei."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Perdu : un chien qui répond au nom de Bouton. Il n'a jamais répondu à son nom. Merci quand même.",
+      "question": "O que se perdeu?",
+      "answer": "Um cachorro",
+      "wrong": [
+        {
+          "text": "Um botão",
+          "note": "Bouton é o nome do cachorro."
+        },
+        {
+          "text": "Um nome",
+          "note": "O cachorro é que sumiu."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -re, como perdre, attendre e vendre, fazem o particípio em u.",
+        "example": {
+          "target": "Elle a attendu le bus.",
+          "native": "Ela esperou o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous ___ bien dormi ?",
+      "native": "O senhor dormiu bem?",
+      "options": [
+        "avez",
+        "avons",
+        "êtes"
+      ],
+      "accepted": [
+        "avez"
+      ],
+      "traps": [
+        {
+          "match": "avons",
+          "note": "Avons é para nous."
+        },
+        {
+          "match": "êtes",
+          "note": "Dormir usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "Nous avons visité Lyon.",
+          "native": "Visitamos Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle a ___ son examen. (réussir)",
+      "native": "Ela passou na prova.",
+      "options": [
+        "réussi",
+        "réussé",
+        "réussir"
+      ],
+      "accepted": [
+        "réussi"
+      ],
+      "traps": [
+        {
+          "match": "réussé",
+          "note": "Verbos em -ir fazem i."
+        },
+        {
+          "match": "réussir",
+          "note": "Precisa do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Particípios: -er vira é, -ir vira i.",
+        "example": {
+          "target": "J'ai mangé une pomme.",
+          "native": "Comi uma maçã."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nous avons ___ un bon film. (voir)",
+      "native": "Vimos um bom filme.",
+      "options": [
+        "vu",
+        "voyé",
+        "vois"
+      ],
+      "accepted": [
+        "vu"
+      ],
+      "traps": [
+        {
+          "match": "voyé",
+          "note": "Voir é irregular: vu."
+        },
+        {
+          "match": "vois",
+          "note": "Vois é presente."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "J'ai pris le bus.",
+          "native": "Peguei o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu as ___ longtemps ? (attendre)",
+      "native": "Você esperou muito tempo?",
+      "options": [
+        "attendu",
+        "attendé",
+        "attendre"
+      ],
+      "accepted": [
+        "attendu"
+      ],
+      "traps": [
+        {
+          "match": "attendé",
+          "note": "Verbos em -re fazem u."
+        },
+        {
+          "match": "attendre",
+          "note": "Precisa do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -re, como perdre, attendre e vendre, fazem o particípio em u.",
+        "example": {
+          "target": "Ils ont vendu la maison.",
+          "native": "Eles venderam a casa."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a negativa certa de “j'ai fini”?",
+      "answer": "Je n'ai pas fini.",
+      "wrong": [
+        {
+          "text": "Je n'ai fini pas.",
+          "note": "Pas vem antes do particípio."
+        },
+        {
+          "text": "Je ai ne pas fini.",
+          "note": "Ne vem antes do avoir."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, ne… pas envolve o avoir: je n'ai pas + particípio.",
+        "example": {
+          "target": "Je n'ai pas dormi.",
+          "native": "Não dormi."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O particípio de “mettre” é:",
+      "answer": "mis",
+      "wrong": [
+        {
+          "text": "metté",
+          "note": "É irregular: mis."
+        },
+        {
+          "text": "mettu",
+          "note": "É irregular: mis."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Tu as vu ce film ?",
+          "native": "Você viu esse filme?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Há um ano” é:",
+      "answer": "il y a un an",
+      "wrong": [
+        {
+          "text": "depuis un an",
+          "note": "Isso é “há um ano que continua”."
+        },
+        {
+          "text": "dans un an",
+          "note": "Isso é “daqui a um ano”."
+        }
+      ],
+      "why": {
+        "rule": "Marcadores de passado: hier, la semaine dernière, il y a deux jours.",
+        "example": {
+          "target": "Hier soir, j'ai lu.",
+          "native": "Ontem à noite eu li."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ils ont parler longtemps.",
+      "native": "Eles conversaram muito tempo.",
+      "accepted": [
+        "Ils ont parlé longtemps"
+      ],
+      "traps": [
+        {
+          "match": "Ils sont parlé longtemps",
+          "note": "Parler usa avoir."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "J'ai travaillé hier.",
+          "native": "Trabalhei ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "J'ai finir mon livre.",
+      "native": "Terminei meu livro.",
+      "accepted": [
+        "J'ai fini mon livre"
+      ],
+      "traps": [
+        {
+          "match": "J'ai finé mon livre",
+          "note": "Particípio: fini."
+        }
+      ],
+      "why": {
+        "rule": "Particípios: -er vira é, -ir vira i.",
+        "example": {
+          "target": "Elle a fini son travail.",
+          "native": "Ela terminou o trabalho dela."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je n'ai pas pris un taxi.",
+      "native": "Não peguei táxi.",
+      "accepted": [
+        "Je n'ai pas pris de taxi"
+      ],
+      "traps": [
+        {
+          "match": "Je n'ai pas pris du taxi",
+          "note": "Na negativa: de."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, ne… pas envolve o avoir: je n'ai pas + particípio.",
+        "example": {
+          "target": "Il n'a pas téléphoné.",
+          "native": "Ele não telefonou."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela telefonou para o irmão.",
+      "tokens": [
+        "Elle",
+        "a",
+        "téléphoné",
+        "à",
+        "son",
+        "frère",
+        "est",
+        "téléphoner",
+        "sa"
+      ],
+      "accepted": [
+        "Elle a téléphoné à son frère"
+      ],
+      "traps": [
+        {
+          "match": "Elle a téléphoné son frère",
+          "note": "Téléphoner pede à."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "Tu as dîné tard.",
+          "native": "Você jantou tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Bebemos muita água.",
+      "tokens": [
+        "Nous",
+        "avons",
+        "bu",
+        "beaucoup",
+        "d'eau",
+        "boire",
+        "sommes",
+        "des"
+      ],
+      "accepted": [
+        "Nous avons bu beaucoup d'eau"
+      ],
+      "traps": [
+        {
+          "match": "Nous avons bu beaucoup de l'eau",
+          "note": "Depois de beaucoup: d'."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Il a fait du sport.",
+          "native": "Ele fez esporte."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Já escrevi a mensagem.",
+      "tokens": [
+        "J'ai",
+        "déjà",
+        "écrit",
+        "le",
+        "message",
+        "encore",
+        "écrire",
+        "suis"
+      ],
+      "accepted": [
+        "J'ai déjà écrit le message"
+      ],
+      "traps": [
+        {
+          "match": "J'ai écrit déjà le message",
+          "note": "Déjà vem antes do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Déjà (já) e pas encore (ainda não) ficam entre o avoir e o particípio.",
+        "example": {
+          "target": "J'ai déjà mangé.",
+          "native": "Já comi."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ontem trabalhei muito.",
+      "accepted": [
+        "Hier j'ai beaucoup travaillé",
+        "J'ai beaucoup travaillé hier"
+      ],
+      "traps": [
+        {
+          "match": "Hier je travaille beaucoup",
+          "note": "Hier pede o passado."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "Nous avons visité Lyon.",
+          "native": "Visitamos Lyon."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela pegou o metrô.",
+      "accepted": [
+        "Elle a pris le métro"
+      ],
+      "traps": [
+        {
+          "match": "Elle a prendu le métro",
+          "note": "Particípio: pris."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "J'ai pris le bus.",
+          "native": "Peguei o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Perdi meu celular.",
+      "accepted": [
+        "J'ai perdu mon téléphone",
+        "J'ai perdu mon portable"
+      ],
+      "traps": [
+        {
+          "match": "J'ai perdé mon téléphone",
+          "note": "Particípio: perdu."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -re, como perdre, attendre e vendre, fazem o particípio em u.",
+        "example": {
+          "target": "J'ai perdu mes clés.",
+          "native": "Perdi minhas chaves."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunte se a pessoa dormiu bem.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Bonjour !"
+        }
+      ],
+      "answer": "Salut ! Tu as bien dormi ?",
+      "wrong": [
+        {
+          "text": "Salut ! Tu as bien dormir ?",
+          "note": "Particípio: dormi."
+        },
+        {
+          "text": "Salut ! Tu es bien dormi ?",
+          "note": "Dormir usa avoir."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Pas vraiment."
+      },
+      "why": {
+        "rule": "Pergunta: tu as…? ou est-ce que tu as…?",
+        "example": {
+          "target": "Est-ce que vous avez payé ?",
+          "native": "O senhor pagou?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você já almoçou.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu as déjà déjeuné ?"
+        }
+      ],
+      "answer": "Non, pas encore.",
+      "wrong": [
+        {
+          "text": "Non, déjà pas.",
+          "note": "“Ainda não” é pas encore."
+        },
+        {
+          "text": "Non, encore.",
+          "note": "Falta o pas."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "On y va ?"
+      },
+      "why": {
+        "rule": "Déjà (já) e pas encore (ainda não) ficam entre o avoir e o particípio.",
+        "example": {
+          "target": "Tu as déjà visité Paris ?",
+          "native": "Você já visitou Paris?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "J'ai mis la table.",
+      "accepted": [
+        "{Eu |}{pus|botei|coloquei|arrumei} a mesa"
+      ],
+      "traps": [
+        {
+          "match": "Comprei uma mesa",
+          "note": "Mettre la table é “pôr a mesa”."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Tu as vu ce film ?",
+          "native": "Você viu esse filme?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Nous avons déjà payé.",
+      "accepted": [
+        "{Nós |}já pagamos"
+      ],
+      "traps": [
+        {
+          "match": "Ainda não pagamos",
+          "note": "Déjà é “já”."
+        }
+      ],
+      "why": {
+        "rule": "Déjà (já) e pas encore (ainda não) ficam entre o avoir e o particípio.",
+        "example": {
+          "target": "Je n'ai pas encore fini.",
+          "native": "Ainda não terminei."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Hier, j'ai téléphoné à Paul, mais il n'a pas répondu.",
+      "question": "O que aconteceu?",
+      "answer": "Paul não atendeu",
+      "wrong": [
+        {
+          "text": "Paul ligou de volta",
+          "note": "Il n'a pas répondu."
+        },
+        {
+          "text": "Quem fala não ligou",
+          "note": "Ligou, sim."
+        }
+      ],
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "J'ai travaillé hier.",
+          "native": "Trabalhei ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle a lu trois livres la semaine dernière.",
+      "question": "Quantos livros ela leu?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Treze",
+          "note": "Trois é 3; treize é 13."
+        },
+        {
+          "text": "Um",
+          "note": "Ouça: trois."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Il a fait du sport.",
+          "native": "Ele fez esporte."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nous avons attendu le train vingt minutes.",
+      "question": "Quanto tempo esperaram?",
+      "answer": "20 minutos",
+      "wrong": [
+        {
+          "text": "5 minutos",
+          "note": "Vingt é 20; cinq é 5."
+        },
+        {
+          "text": "Uma hora",
+          "note": "Ouça: vingt minutes."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -re, como perdre, attendre e vendre, fazem o particípio em u.",
+        "example": {
+          "target": "Elle a attendu le bus.",
+          "native": "Ela esperou o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'ai choisi un cadeau.",
+      "native": "Escolhi um presente.",
+      "accepted": [
+        "J'ai choisi un cadeau."
+      ],
+      "traps": [
+        {
+          "match": "J'ai choisi un gâteau",
+          "note": "Cadeau é presente; gâteau é bolo."
+        }
+      ],
+      "why": {
+        "rule": "Particípios: -er vira é, -ir vira i.",
+        "example": {
+          "target": "Nous avons choisi le menu.",
+          "native": "Escolhemos o menu."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il a fait très froid.",
+      "native": "Fez muito frio.",
+      "accepted": [
+        "Il a fait très froid."
+      ],
+      "traps": [
+        {
+          "match": "Il fait très froid",
+          "note": "O passado tem o auxiliar: il a fait."
+        }
+      ],
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "J'ai pris le bus.",
+          "native": "Peguei o ônibus."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je n'ai pas encore fini.",
+      "native": "Ainda não terminei.",
+      "accepted": [
+        "Je n'ai pas encore fini."
+      ],
+      "traps": [
+        {
+          "match": "Je n'ai pas encore finir",
+          "note": "Particípio: fini."
+        }
+      ],
+      "why": {
+        "rule": "Déjà (já) e pas encore (ainda não) ficam entre o avoir e o particípio.",
+        "example": {
+          "target": "J'ai déjà mangé.",
+          "native": "Já comi."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Nous avons visité un musée très intéressant.",
+      "native": "Visitamos um museu muito interessante.",
+      "why": {
+        "rule": "Passé composé: avoir no presente + particípio.",
+        "example": {
+          "target": "Tu as dîné tard.",
+          "native": "Você jantou tarde."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'ai pris le train et j'ai lu un livre.",
+      "native": "Peguei o trem e li um livro.",
+      "why": {
+        "rule": "Particípios irregulares: fait, pris, vu, lu, bu, eu, été.",
+        "example": {
+          "target": "Tu as vu ce film ?",
+          "native": "Você viu esse filme?"
+        }
+      }
+    }
+  ]
+}

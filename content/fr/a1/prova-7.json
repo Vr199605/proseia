@@ -1,0 +1,835 @@
+{
+  "id": "fr-a1-p7",
+  "lang": "fr",
+  "level": "a1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "fr-a1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Vous aimez chanter ? Notre groupe chante tous les jeudis soir. Vous chantez mal ? Parfait, nous aussi.",
+      "question": "Quando o grupo canta?",
+      "answer": "Quinta à noite",
+      "wrong": [
+        {
+          "text": "Sábado de manhã",
+          "note": "Jeudi é quinta."
+        },
+        {
+          "text": "Todos os dias",
+          "note": "Tous les jeudis é toda quinta."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "J'aime danser.",
+          "native": "Gosto de dançar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carte postale",
+      "text": "Bonjour de Nice ! Il fait beau et chaud. Je nage, je mange des glaces et je ne pense pas au bureau.",
+      "question": "Como está o tempo?",
+      "answer": "Bom e quente",
+      "wrong": [
+        {
+          "text": "Chuvoso",
+          "note": "Il fait beau."
+        },
+        {
+          "text": "Frio",
+          "note": "Il fait chaud."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Aujourd'hui, il pleut.",
+          "native": "Hoje está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Club",
+      "text": "Cours de natation le lundi et le mercredi. Cours de danse le vendredi. Le samedi, le club est fermé.",
+      "question": "Quando há aula de dança?",
+      "answer": "Sexta",
+      "wrong": [
+        {
+          "text": "Segunda",
+          "note": "Segunda é natação."
+        },
+        {
+          "text": "Sábado",
+          "note": "Sábado está fechado."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: faire du, de la, de l'. Na negativa, de.",
+        "example": {
+          "target": "Je fais de la natation.",
+          "native": "Faço natação."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Une région",
+      "text": "Ici, en été, il y a du soleil. En hiver, il y a de la neige. Au printemps, il y a des touristes.",
+      "question": "O que há na primavera?",
+      "answer": "Turistas",
+      "wrong": [
+        {
+          "text": "Neve",
+          "note": "A neve é no inverno."
+        },
+        {
+          "text": "Sol",
+          "note": "O sol é no verão."
+        }
+      ],
+      "why": {
+        "rule": "En été, en automne, en hiver, mas au printemps. Meses levam en.",
+        "example": {
+          "target": "Au printemps, il fait beau.",
+          "native": "Na primavera o tempo é bom."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q05",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunte como está o tempo.",
+      "lines": [
+        {
+          "who": "Ami",
+          "text": "Allô ?"
+        }
+      ],
+      "answer": "Salut ! Quel temps fait-il ?",
+      "wrong": [
+        {
+          "text": "Salut ! Quelle heure est-il ?",
+          "note": "Isso pergunta as horas."
+        },
+        {
+          "text": "Salut ! Quel temps est-il ?",
+          "note": "A expressão usa faire."
+        }
+      ],
+      "followUp": {
+        "who": "Ami",
+        "text": "Il neige !"
+      },
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "En hiver, il neige.",
+          "native": "No inverno neva."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q06",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam se você toca algum instrumento.",
+      "lines": [
+        {
+          "who": "Professeur",
+          "text": "Vous jouez d'un instrument ?"
+        }
+      ],
+      "answer": "Oui, je joue de la guitare.",
+      "wrong": [
+        {
+          "text": "Oui, je joue à la guitare.",
+          "note": "Instrumento: de."
+        },
+        {
+          "text": "Oui, je joue de la foot.",
+          "note": "Foot é esporte, e é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Professeur",
+        "text": "Parfait."
+      },
+      "why": {
+        "rule": "Jogos e esportes: jouer à (au foot, aux cartes). Instrumentos: jouer de (du piano, de la guitare).",
+        "example": {
+          "target": "Elle joue de la guitare.",
+          "native": "Ela toca violão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q07",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Moi aussi, je déteste l'hiver.",
+      "accepted": [
+        "Eu também {detesto|odeio} o inverno"
+      ],
+      "traps": [
+        {
+          "match": "Eu também adoro o inverno",
+          "note": "Détester é “detestar”."
+        }
+      ],
+      "why": {
+        "rule": "“Eu também” é moi aussi; “eu também não” é moi non plus.",
+        "example": {
+          "target": "Je n'aime pas courir. Moi non plus.",
+          "native": "Não gosto de correr. Eu também não."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q08",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Je reste ici parce qu'il fait froid.",
+      "accepted": [
+        "{Eu |}fico aqui porque {está|faz} frio"
+      ],
+      "traps": [
+        {
+          "match": "Fico aqui porque está calor",
+          "note": "Froid é “frio”."
+        }
+      ],
+      "why": {
+        "rule": "Pourquoi pergunta o motivo; parce que responde.",
+        "example": {
+          "target": "Parce qu'il pleut.",
+          "native": "Porque está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q09",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Aujourd'hui, il ne pleut pas, mais il fait très froid.",
+      "question": "Como está hoje?",
+      "answer": "Muito frio, sem chuva",
+      "wrong": [
+        {
+          "text": "Chovendo",
+          "note": "Il ne pleut pas."
+        },
+        {
+          "text": "Quente",
+          "note": "Il fait froid."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Il fait très chaud.",
+          "native": "Está muito calor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q10",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mon frère joue au tennis le mardi et au foot le jeudi.",
+      "question": "O que ele joga na quinta?",
+      "answer": "Futebol",
+      "wrong": [
+        {
+          "text": "Tênis",
+          "note": "Tênis é na terça."
+        },
+        {
+          "text": "Cartas",
+          "note": "Não se fala em cartas."
+        }
+      ],
+      "why": {
+        "rule": "Jogos e esportes: jouer à (au foot, aux cartes). Instrumentos: jouer de (du piano, de la guitare).",
+        "example": {
+          "target": "Ils jouent aux cartes.",
+          "native": "Eles jogam cartas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q11",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'aime lire, mais je préfère dormir.",
+      "question": "O que a pessoa prefere?",
+      "answer": "Dormir",
+      "wrong": [
+        {
+          "text": "Ler",
+          "note": "Ela gosta, mas prefere dormir."
+        },
+        {
+          "text": "Correr",
+          "note": "Não se fala em correr."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "Il adore lire.",
+          "native": "Ele adora ler."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q12",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il fait beau aujourd'hui.",
+      "native": "O tempo está bom hoje.",
+      "accepted": [
+        "Il fait beau aujourd'hui."
+      ],
+      "traps": [
+        {
+          "match": "Il fait beaux aujourd'hui",
+          "note": "Beau, no singular."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Aujourd'hui, il pleut.",
+          "native": "Hoje está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q13",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Qu'est-ce que vous faites ?",
+      "native": "O que vocês estão fazendo?",
+      "accepted": [
+        "Qu'est-ce que vous faites ?"
+      ],
+      "traps": [
+        {
+          "match": "Qu'est-ce que vous faisez",
+          "note": "A forma é faites."
+        }
+      ],
+      "why": {
+        "rule": "Faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+        "example": {
+          "target": "Je fais la cuisine.",
+          "native": "Eu cozinho."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q14",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous détestons courir.",
+      "native": "Detestamos correr.",
+      "accepted": [
+        "Nous détestons courir."
+      ],
+      "traps": [
+        {
+          "match": "Nous détestons cours",
+          "note": "Infinitivo: courir."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "J'aime danser.",
+          "native": "Gosto de dançar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q15",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Je ___ la cuisine.",
+      "native": "Eu cozinho.",
+      "options": [
+        "fais",
+        "fait",
+        "faites"
+      ],
+      "accepted": [
+        "fais"
+      ],
+      "traps": [
+        {
+          "match": "fait",
+          "note": "Fait é para il e elle."
+        },
+        {
+          "match": "faites",
+          "note": "Faites é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+        "example": {
+          "target": "Vous faites du sport ?",
+          "native": "Vocês praticam esporte?"
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q16",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle joue ___ piano.",
+      "native": "Ela toca piano.",
+      "options": [
+        "du",
+        "au",
+        "de la"
+      ],
+      "accepted": [
+        "du"
+      ],
+      "traps": [
+        {
+          "match": "au",
+          "note": "Instrumento: de."
+        },
+        {
+          "match": "de la",
+          "note": "Piano é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Jogos e esportes: jouer à (au foot, aux cartes). Instrumentos: jouer de (du piano, de la guitare).",
+        "example": {
+          "target": "Je joue au foot.",
+          "native": "Jogo futebol."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q17",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En hiver, il ___. (nevar)",
+      "native": "No inverno neva.",
+      "options": [
+        "neige",
+        "nage",
+        "neiger"
+      ],
+      "accepted": [
+        "neige"
+      ],
+      "traps": [
+        {
+          "match": "nage",
+          "note": "Nage é do verbo nadar."
+        },
+        {
+          "match": "neiger",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Il fait très chaud.",
+          "native": "Está muito calor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q18",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ printemps, il fait doux.",
+      "native": "Na primavera o tempo é ameno.",
+      "options": [
+        "Au",
+        "En",
+        "À la"
+      ],
+      "accepted": [
+        "Au"
+      ],
+      "traps": [
+        {
+          "match": "En",
+          "note": "Printemps pede au."
+        },
+        {
+          "match": "À la",
+          "note": "Printemps é masculino."
+        }
+      ],
+      "why": {
+        "rule": "En été, en automne, en hiver, mas au printemps. Meses levam en.",
+        "example": {
+          "target": "Mon anniversaire est en mai.",
+          "native": "Meu aniversário é em maio."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q19",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Gosto de ler” é:",
+      "answer": "J'aime lire.",
+      "wrong": [
+        {
+          "text": "J'aime de lire.",
+          "note": "Sem de."
+        },
+        {
+          "text": "J'aime lis.",
+          "note": "Infinitivo: lire."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "Il adore lire.",
+          "native": "Ele adora ler."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q20",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase sobre natação está certa?",
+      "answer": "Il fait de la natation.",
+      "wrong": [
+        {
+          "text": "Il fait du natation.",
+          "note": "Natation é feminino."
+        },
+        {
+          "text": "Il joue de la natation.",
+          "note": "Natação não é instrumento."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: faire du, de la, de l'. Na negativa, de.",
+        "example": {
+          "target": "Il ne fait pas de sport.",
+          "native": "Ele não faz esporte."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q21",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A resposta a “Pourquoi ?” começa com:",
+      "answer": "parce que",
+      "wrong": [
+        {
+          "text": "pourquoi",
+          "note": "Pourquoi é a pergunta."
+        },
+        {
+          "text": "quand",
+          "note": "Quand é “quando”."
+        }
+      ],
+      "why": {
+        "rule": "Pourquoi pergunta o motivo; parce que responde.",
+        "example": {
+          "target": "Parce que j'aime ça.",
+          "native": "Porque gosto disso."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q22",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vous faisez du vélo ?",
+      "native": "Vocês andam de bicicleta?",
+      "accepted": [
+        "Vous faites du vélo"
+      ],
+      "traps": [
+        {
+          "match": "Vous font du vélo",
+          "note": "Com vous: faites."
+        }
+      ],
+      "why": {
+        "rule": "Faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+        "example": {
+          "target": "Ils font une promenade.",
+          "native": "Eles dão um passeio."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q23",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il est très chaud aujourd'hui.",
+      "native": "Hoje está muito calor.",
+      "accepted": [
+        "Il fait très chaud aujourd'hui"
+      ],
+      "traps": [
+        {
+          "match": "Il a très chaud aujourd'hui",
+          "note": "Isso diz que ele está com calor."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Aujourd'hui, il pleut.",
+          "native": "Hoje está chovendo."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q24",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous jouons à la guitare.",
+      "native": "Tocamos violão.",
+      "accepted": [
+        "Nous jouons de la guitare"
+      ],
+      "traps": [
+        {
+          "match": "Nous jouons du guitare",
+          "note": "Guitare é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Jogos e esportes: jouer à (au foot, aux cartes). Instrumentos: jouer de (du piano, de la guitare).",
+        "example": {
+          "target": "Elle joue de la guitare.",
+          "native": "Ela toca violão."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q25",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu adoro cozinhar.",
+      "tokens": [
+        "J'adore",
+        "faire",
+        "la",
+        "cuisine",
+        "de",
+        "fais",
+        "du"
+      ],
+      "accepted": [
+        "J'adore faire la cuisine"
+      ],
+      "traps": [
+        {
+          "match": "J'adore de faire la cuisine",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "Nous détestons courir.",
+          "native": "Detestamos correr."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q26",
+      "type": "build",
+      "skill": "writing",
+      "native": "Como está o tempo?",
+      "tokens": [
+        "Quel",
+        "temps",
+        "fait-il",
+        "quelle",
+        "heure",
+        "est"
+      ],
+      "accepted": [
+        "Quel temps fait-il"
+      ],
+      "traps": [
+        {
+          "match": "Quel temps est-il",
+          "note": "A expressão usa faire."
+        }
+      ],
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "En hiver, il neige.",
+          "native": "No inverno neva."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q27",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela não faz esporte.",
+      "tokens": [
+        "Elle",
+        "ne",
+        "fait",
+        "pas",
+        "de",
+        "sport",
+        "du",
+        "le",
+        "fais"
+      ],
+      "accepted": [
+        "Elle ne fait pas de sport"
+      ],
+      "traps": [
+        {
+          "match": "Elle ne fait pas du sport",
+          "note": "Na negativa: de."
+        }
+      ],
+      "why": {
+        "rule": "Atividades: faire du, de la, de l'. Na negativa, de.",
+        "example": {
+          "target": "Elle fait du vélo.",
+          "native": "Ela anda de bicicleta."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q28",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele gosta de dançar.",
+      "accepted": [
+        "Il aime danser"
+      ],
+      "traps": [
+        {
+          "match": "Il aime de danser",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "J'aime danser.",
+          "native": "Gosto de dançar."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q29",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "No verão eu viajo.",
+      "accepted": [
+        "En été je voyage"
+      ],
+      "traps": [
+        {
+          "match": "Au été je voyage",
+          "note": "Com été: en."
+        }
+      ],
+      "why": {
+        "rule": "En été, en automne, en hiver, mas au printemps. Meses levam en.",
+        "example": {
+          "target": "En été, je nage.",
+          "native": "No verão eu nado."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q30",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você joga futebol?",
+      "accepted": [
+        "Tu joues au foot",
+        "Vous jouez au foot",
+        "Est-ce que tu joues au foot",
+        "Est-ce que vous jouez au foot",
+        "Joues-tu au foot",
+        "Jouez-vous au foot"
+      ],
+      "traps": [
+        {
+          "match": "Tu joues du foot",
+          "note": "Esporte: au."
+        }
+      ],
+      "why": {
+        "rule": "Jogos e esportes: jouer à (au foot, aux cartes). Instrumentos: jouer de (du piano, de la guitare).",
+        "example": {
+          "target": "Ils jouent aux cartes.",
+          "native": "Eles jogam cartas."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Aujourd'hui, il fait froid et il pleut.",
+      "native": "Hoje faz frio e chove.",
+      "why": {
+        "rule": "Tempo: il fait beau, chaud, froid; il pleut, il neige.",
+        "example": {
+          "target": "Il fait très chaud.",
+          "native": "Está muito calor."
+        }
+      }
+    },
+    {
+      "id": "fr-a1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'aime écouter de la musique.",
+      "native": "Gosto de ouvir música.",
+      "why": {
+        "rule": "Depois de aimer, adorer e détester, o segundo verbo fica no infinitivo.",
+        "example": {
+          "target": "Il adore lire.",
+          "native": "Ele adora ler."
+        }
+      }
+    }
+  ]
+}

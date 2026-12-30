@@ -10,6 +10,6 @@ export function summary(ex: Exercise): { text: string; target: boolean } {
   if (ex.type === 'dialogue') return { text: ex.answer, target: true }
   if (ex.type === 'write') return { text: ex.task, target: false }
   const first = expand(ex.accepted[0]!)[0]!
-  if (ex.type === 'gap') return { text: ex.sentence.replace('___', first), target: true }
+  if (ex.type === 'gap') return { text: ex.sentence.replace(/['’]$/.test(first) ? /___ ?/ : '___', first), target: true }
   return ex.type === 'translate' && ex.to === 'native' ? { text: ex.source, target: true } : { text: first, target: true }
 }

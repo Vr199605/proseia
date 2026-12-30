@@ -1,0 +1,829 @@
+{
+  "id": "fr-c2-p4",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-c2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Invitation",
+      "text": "Souper bénéfice à dix-sept heures trente. Les retardataires auront droit au dessert.",
+      "question": "O que acontece com quem se atrasa?",
+      "answer": "Fica só com a sobremesa",
+      "wrong": [
+        {
+          "text": "Come de graça",
+          "note": "Não se diz isso."
+        },
+        {
+          "text": "Não entra",
+          "note": "Há sobremesa."
+        }
+      ],
+      "why": {
+        "rule": "No Québec e na Bélgica, déjeuner é café da manhã, dîner é almoço e souper é jantar.",
+        "example": {
+          "target": "Viens dîner à midi.",
+          "native": "Venha almoçar ao meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Alerte",
+      "text": "Poudrerie sur l'autoroute : laissez votre char à la maison et votre orgueil avec.",
+      "question": "O que se recomenda?",
+      "answer": "Não sair de carro",
+      "wrong": [
+        {
+          "text": "Dirigir mais rápido",
+          "note": "É um alerta."
+        },
+        {
+          "text": "Levar gorro",
+          "note": "Não se fala disso."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "Ma blonde est brune.",
+          "native": "Minha namorada é morena."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annonce",
+      "text": "Perdu GSM rouge dans la drache de mardi. Il ne sait probablement plus nager.",
+      "question": "O que se perdeu?",
+      "answer": "Um celular",
+      "wrong": [
+        {
+          "text": "Um guarda-chuva",
+          "note": "GSM é o celular."
+        },
+        {
+          "text": "Um cachorro",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "S'il vous plaît, voilà.",
+          "native": "Aqui está, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chronique",
+      "text": "La réunion devait durer une heure. C'était compter sans la palabre, qui a ses propres horaires.",
+      "question": "O que aconteceu?",
+      "answer": "A reunião se alongou",
+      "wrong": [
+        {
+          "text": "Foi cancelada",
+          "note": "Houve discussão longa."
+        },
+        {
+          "text": "Terminou antes",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "L'essencerie est fermée.",
+          "native": "O posto está fechado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il fait froid : mets ta ___.",
+      "native": "Está frio: coloque o gorro.",
+      "options": [
+        "tuque",
+        "toque",
+        "tuile"
+      ],
+      "accepted": [
+        "tuque"
+      ],
+      "traps": [
+        {
+          "match": "toque",
+          "note": "É o chapéu de cozinheiro."
+        },
+        {
+          "match": "tuile",
+          "note": "É uma telha."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "On va magasiner samedi.",
+          "native": "Vamos às compras sábado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu as-___ vu la neige ? (oral québécois)",
+      "native": "Você viu a neve?",
+      "options": [
+        "tu",
+        "toi",
+        "t'"
+      ],
+      "accepted": [
+        "tu"
+      ],
+      "traps": [
+        {
+          "match": "toi",
+          "note": "A partícula é -tu."
+        },
+        {
+          "match": "t'",
+          "note": "Não há elisão aqui."
+        }
+      ],
+      "why": {
+        "rule": "No francês oral do Québec, a pergunta pode levar -tu depois do verbo.",
+        "example": {
+          "target": "Tu viens-tu ?",
+          "native": "Você vem?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "En Belgique, le repas de midi s'appelle souvent le ___.",
+      "native": "Na Bélgica, a refeição do meio-dia chama-se muitas vezes dîner.",
+      "options": [
+        "dîner",
+        "souper",
+        "déjeuner"
+      ],
+      "accepted": [
+        "dîner"
+      ],
+      "traps": [
+        {
+          "match": "souper",
+          "note": "É o da noite."
+        },
+        {
+          "match": "déjeuner",
+          "note": "Lá é o da manhã."
+        }
+      ],
+      "why": {
+        "rule": "No Québec e na Bélgica, déjeuner é café da manhã, dîner é almoço e souper é jantar.",
+        "example": {
+          "target": "Je déjeune avant de partir.",
+          "native": "Tomo café antes de sair."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il connaît les chansons et il sait ___ la fête.",
+      "native": "Ele conhece as músicas e sabe animar a festa.",
+      "options": [
+        "ambiancer",
+        "ambiance",
+        "ambiançons"
+      ],
+      "accepted": [
+        "ambiancer"
+      ],
+      "traps": [
+        {
+          "match": "ambiance",
+          "note": "É o substantivo."
+        },
+        {
+          "match": "ambiançons",
+          "note": "Depois de sait: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "Il sait ambiancer la soirée.",
+          "native": "Ele sabe animar a noite."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Septante-huit” é:",
+      "answer": "78",
+      "wrong": [
+        {
+          "text": "68",
+          "note": "Seria soixante-huit."
+        },
+        {
+          "text": "87",
+          "note": "Seria huitante-sept."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica e na Suíça: septante é 70 e nonante é 90.",
+        "example": {
+          "target": "C'est nonante euros.",
+          "native": "São noventa euros."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Magasiner” é:",
+      "answer": "fazer compras",
+      "wrong": [
+        {
+          "text": "abrir uma loja",
+          "note": "Não é abrir comércio."
+        },
+        {
+          "text": "ler revistas",
+          "note": "Magazine é a revista."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "J'ai garé mon char.",
+          "native": "Estacionei o carro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na Bélgica, “tu sais venir ?” significa:",
+      "answer": "você pode vir?",
+      "wrong": [
+        {
+          "text": "você conhece o caminho?",
+          "note": "Não se refere ao caminho."
+        },
+        {
+          "text": "você já veio?",
+          "note": "É uma pergunta sobre possibilidade."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "Tu sais fermer la porte ?",
+          "native": "Você pode fechar a porta?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu sais de fermer la fenêtre ?",
+      "native": "Você pode fechar a janela?",
+      "accepted": [
+        "Tu sais fermer la fenêtre"
+      ],
+      "traps": [
+        {
+          "match": "Tu sais à fermer la fenêtre",
+          "note": "Savoir + infinitivo, sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "Viens une fois ici.",
+          "native": "Vem cá um instante."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu viens-tu avec moi à l'essencerie, ou tu reste ?",
+      "native": "Você vem comigo ao posto ou fica?",
+      "accepted": [
+        "Tu viens-tu avec moi à l'essencerie ou tu restes",
+        "Tu viens-tu avec moi à l'essencerie ou tu restes-tu"
+      ],
+      "traps": [
+        {
+          "match": "Tu viens-tu avec moi à l'essencerie ou tu rester",
+          "note": "Com tu: restes."
+        }
+      ],
+      "why": {
+        "rule": "No francês oral do Québec, a pergunta pode levar -tu depois do verbo.",
+        "example": {
+          "target": "Ça marche-tu ?",
+          "native": "Está funcionando?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "On a soupé avec du café au lait, à sept heures du matin.",
+      "native": "Tomamos café da manhã com café com leite, às sete.",
+      "accepted": [
+        "On a déjeuné avec du café au lait à sept heures du matin"
+      ],
+      "traps": [
+        {
+          "match": "On a dîné avec du café au lait à sept heures du matin",
+          "note": "De manhã: déjeuner."
+        }
+      ],
+      "why": {
+        "rule": "No Québec e na Bélgica, déjeuner é café da manhã, dîner é almoço e souper é jantar.",
+        "example": {
+          "target": "On soupe à six heures.",
+          "native": "Jantamos às seis."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Coloque seu gorro.",
+      "tokens": [
+        "Mets",
+        "ta",
+        "tuque",
+        "ton",
+        "mettre",
+        "toi"
+      ],
+      "accepted": [
+        "Mets ta tuque"
+      ],
+      "traps": [
+        {
+          "match": "Mets ton tuque",
+          "note": "Tuque é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "Ma blonde est brune.",
+          "native": "Minha namorada é morena."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "A conversa dura desde o meio-dia.",
+      "tokens": [
+        "La",
+        "palabre",
+        "dure",
+        "depuis",
+        "midi",
+        "pendant",
+        "le",
+        "dès"
+      ],
+      "accepted": [
+        "La palabre dure depuis midi"
+      ],
+      "traps": [
+        {
+          "match": "La palabre dure pendant midi",
+          "note": "Desde: depuis."
+        }
+      ],
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "Présentement, je travaille.",
+          "native": "No momento, estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Leia meu e-mail.",
+      "tokens": [
+        "Lis",
+        "mon",
+        "courriel",
+        "ma",
+        "lit",
+        "courrier"
+      ],
+      "accepted": [
+        "Lis mon courriel"
+      ],
+      "traps": [
+        {
+          "match": "Lit mon courriel",
+          "note": "Imperativo de tu: lis."
+        }
+      ],
+      "why": {
+        "rule": "Courriel, clavardage e fin de semaine são preferidos no Québec.",
+        "example": {
+          "target": "Envoyez-moi un courriel.",
+          "native": "Envie-me um e-mail."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Setenta pessoas vieram.",
+      "accepted": [
+        "{Septante|Soixante-dix} personnes sont venues"
+      ],
+      "traps": [
+        {
+          "match": "Septante personnes ont venu",
+          "note": "Venir usa être."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica e na Suíça: septante é 70 e nonante é 90.",
+        "example": {
+          "target": "En mille neuf cent nonante.",
+          "native": "Em 1990."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O jantar está pronto.",
+      "accepted": [
+        "Le {souper|dîner} est prêt"
+      ],
+      "traps": [
+        {
+          "match": "La souper est prêt",
+          "note": "Souper é masculino."
+        }
+      ],
+      "why": {
+        "rule": "No Québec e na Bélgica, déjeuner é café da manhã, dîner é almoço e souper é jantar.",
+        "example": {
+          "target": "Viens dîner à midi.",
+          "native": "Venha almoçar ao meio-dia."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que aguaceiro!",
+      "accepted": [
+        "{Quelle drache|Quelle averse}"
+      ],
+      "traps": [
+        {
+          "match": "Quel drache",
+          "note": "Drache é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "S'il vous plaît, voilà.",
+          "native": "Aqui está, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Organizando uma festa.",
+      "lines": [
+        {
+          "who": "Amie",
+          "text": "Qui va ambiancer la soirée ?"
+        }
+      ],
+      "answer": "Mon cousin, il ne se fait jamais prier.",
+      "wrong": [
+        {
+          "text": "Mon cousin se fait jamais ambiance lui.",
+          "note": "Não se forma frase."
+        },
+        {
+          "text": "L'essencerie, à huit heures.",
+          "note": "É um posto."
+        }
+      ],
+      "followUp": {
+        "who": "Amie",
+        "text": "Alors prévenons les voisins."
+      },
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "L'essencerie est fermée.",
+          "native": "O posto está fechado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa estação suíça.",
+      "lines": [
+        {
+          "who": "Voyageur",
+          "text": "Le billet coûte vraiment nonante francs ?"
+        }
+      ],
+      "answer": "Oui, et encore, avec la réduction.",
+      "wrong": [
+        {
+          "text": "Oui, nonante heures de franc.",
+          "note": "Não faz sentido."
+        },
+        {
+          "text": "Non, c'est quatre-vingt-dix d'avoir.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Voyageur",
+        "text": "Je vais admirer la gare."
+      },
+      "why": {
+        "rule": "Na Bélgica e na Suíça: septante é 70 e nonante é 90.",
+        "example": {
+          "target": "Elle a septante ans.",
+          "native": "Ela tem setenta anos."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il habite en brousse, à deux heures de piste de la première essencerie.",
+      "accepted": [
+        "Ele mora no {interior|mato}, a duas horas de estrada de terra do {primeiro posto|posto mais próximo}{ de gasolina|}"
+      ],
+      "traps": [
+        {
+          "match": "Ele mora ao lado de um posto",
+          "note": "Fica a duas horas."
+        }
+      ],
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "Il sait ambiancer la soirée.",
+          "native": "Ele sabe animar a noite."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le dépanneur du coin reste ouvert même en pleine poudrerie.",
+      "accepted": [
+        "A mercearia {da esquina|do bairro} {fica|continua|permanece} aberta {mesmo|até} {em plena|no meio da} nevasca"
+      ],
+      "traps": [
+        {
+          "match": "A oficina fecha quando neva",
+          "note": "Dépanneur é a mercearia."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "On va magasiner samedi.",
+          "native": "Vamos às compras sábado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Présentement, il n'y a ni essence à l'essencerie ni pain à la boulangerie.",
+      "question": "O que falta?",
+      "answer": "Gasolina e pão",
+      "wrong": [
+        {
+          "text": "Só dinheiro",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "Água",
+          "note": "Não é citada."
+        }
+      ],
+      "why": {
+        "rule": "Em várias variedades africanas: essencerie, ambiancer, présentement.",
+        "example": {
+          "target": "Présentement, je travaille.",
+          "native": "No momento, estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma blonde dit que mon char est vieux ; mon char, lui, ne dit plus rien du tout.",
+      "question": "Qual é o estado do carro?",
+      "answer": "Não funciona mais",
+      "wrong": [
+        {
+          "text": "É novo",
+          "note": "Ela diz que é velho."
+        },
+        {
+          "text": "É barulhento",
+          "note": "Ele não diz nada."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "J'ai garé mon char.",
+          "native": "Estacionei o carro."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Vous ne savez pas vous tromper : c'est la seule friterie avec une file de septante personnes.",
+      "question": "Como reconhecer a fritaria?",
+      "answer": "Pela fila enorme",
+      "wrong": [
+        {
+          "text": "Pelo letreiro",
+          "note": "Não é citado."
+        },
+        {
+          "text": "Pelo cheiro",
+          "note": "Não é citado."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "Tu sais fermer la porte ?",
+          "native": "Você pode fechar a porta?"
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous avons vendu nonante billets en septante minutes.",
+      "native": "Vendemos noventa ingressos em setenta minutos.",
+      "accepted": [
+        "Nous avons vendu nonante billets en septante minutes."
+      ],
+      "traps": [
+        {
+          "match": "Nous avons vendu nonante billets en soixante minutes",
+          "note": "Ouviu-se septante."
+        }
+      ],
+      "why": {
+        "rule": "Na Bélgica e na Suíça: septante é 70 e nonante é 90.",
+        "example": {
+          "target": "C'est nonante euros.",
+          "native": "São noventa euros."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il va pleuvoir, alors on ira magasiner en ville.",
+      "native": "Vai chover, então vamos às compras no centro.",
+      "accepted": [
+        "Il va pleuvoir, alors on ira magasiner en ville."
+      ],
+      "traps": [
+        {
+          "match": "Il va pleuvoir, alors on ira magasiner en vélo",
+          "note": "Ouviu-se en ville."
+        }
+      ],
+      "why": {
+        "rule": "Québec: char é carro, blonde é namorada, magasiner é fazer compras.",
+        "example": {
+          "target": "Ma blonde est brune.",
+          "native": "Minha namorada é morena."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cela fait huitante francs, service compris.",
+      "native": "São oitenta francos, serviço incluído.",
+      "accepted": [
+        "Cela fait huitante francs, service compris."
+      ],
+      "traps": [
+        {
+          "match": "Cela fait huitante francs, service non compris",
+          "note": "Compris: incluído."
+        }
+      ],
+      "why": {
+        "rule": "Em alguns cantões suíços, 80 é huitante.",
+        "example": {
+          "target": "La page huitante.",
+          "native": "A página oitenta."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Viens une fois voir ça.",
+      "native": "Vem ver isso um instante.",
+      "why": {
+        "rule": "Na Bélgica, savoir pode significar pouvoir, e une fois pontua a fala.",
+        "example": {
+          "target": "Viens une fois ici.",
+          "native": "Vem cá um instante."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je vous réponds par courriel dès lundi.",
+      "native": "Respondo por e-mail já na segunda.",
+      "why": {
+        "rule": "Courriel, clavardage e fin de semaine são preferidos no Québec.",
+        "example": {
+          "target": "Bonne fin de semaine !",
+          "native": "Bom fim de semana!"
+        }
+      }
+    }
+  ]
+}

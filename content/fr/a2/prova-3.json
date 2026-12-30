@@ -1,0 +1,834 @@
+{
+  "id": "fr-a2-p3",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-a2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Récit",
+      "text": "Mon grand-père travaillait la nuit et dormait le jour. Nous, les enfants, nous devions jouer sans bruit. Nous n'y arrivions jamais.",
+      "question": "Quando o avô dormia?",
+      "answer": "De dia",
+      "wrong": [
+        {
+          "text": "À noite",
+          "note": "À noite ele trabalhava."
+        },
+        {
+          "text": "Nunca",
+          "note": "Ele dormia le jour."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Nous jouions dehors.",
+          "native": "Brincávamos fora."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Carnet",
+      "text": "L'école était petite. Il y avait une seule classe, un vieux professeur et une chèvre qui entrait souvent.",
+      "question": "Quem entrava muito na escola?",
+      "answer": "Uma cabra",
+      "wrong": [
+        {
+          "text": "O diretor",
+          "note": "Não se fala em diretor."
+        },
+        {
+          "text": "Os pais",
+          "note": "O texto diz une chèvre."
+        }
+      ],
+      "why": {
+        "rule": "Também descreve o cenário: il y avait, il faisait, c'était.",
+        "example": {
+          "target": "Il faisait chaud.",
+          "native": "Fazia calor."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Ici, il y avait un cinéma. Il n'y a plus de cinéma. Il y a un supermarché qui vend des films.",
+      "question": "O que há no lugar hoje?",
+      "answer": "Um supermercado",
+      "wrong": [
+        {
+          "text": "Um cinema",
+          "note": "Não há mais cinema."
+        },
+        {
+          "text": "Uma locadora",
+          "note": "É um supermercado."
+        }
+      ],
+      "why": {
+        "rule": "Ne… plus é “não… mais”.",
+        "example": {
+          "target": "Il n'habite plus ici.",
+          "native": "Ele não mora mais aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Anecdote",
+      "text": "J'attendais le bus quand un homme m'a donné des fleurs. Il me prenait pour une autre personne. J'ai gardé les fleurs.",
+      "question": "Por que o homem deu flores?",
+      "answer": "Confundiu a pessoa",
+      "wrong": [
+        {
+          "text": "Era aniversário dela",
+          "note": "Il me prenait pour une autre."
+        },
+        {
+          "text": "Ele vendia flores",
+          "note": "Ele se enganou."
+        }
+      ],
+      "why": {
+        "rule": "Cenário no imparfait; fato pontual no passé composé.",
+        "example": {
+          "target": "Je dormais quand il est arrivé.",
+          "native": "Eu dormia quando ele chegou."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vous ___ très jeune.",
+      "native": "O senhor era muito jovem.",
+      "options": [
+        "étiez",
+        "étions",
+        "êtes"
+      ],
+      "accepted": [
+        "étiez"
+      ],
+      "traps": [
+        {
+          "match": "étions",
+          "note": "-ions é para nous."
+        },
+        {
+          "match": "êtes",
+          "note": "Isso é presente."
+        }
+      ],
+      "why": {
+        "rule": "Être é o único irregular: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+        "example": {
+          "target": "Nous étions heureux.",
+          "native": "Éramos felizes."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ à quelle école ? (aller)",
+      "native": "Em que escola você estudava?",
+      "options": [
+        "allais",
+        "vas",
+        "allait"
+      ],
+      "accepted": [
+        "allais"
+      ],
+      "traps": [
+        {
+          "match": "vas",
+          "note": "Isso é presente."
+        },
+        {
+          "match": "allait",
+          "note": "Allait é para il e elle."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Elle chantait bien.",
+          "native": "Ela cantava bem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "C'___ magnifique.",
+      "native": "Era magnífico.",
+      "options": [
+        "était",
+        "est",
+        "avait"
+      ],
+      "accepted": [
+        "était"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Isso é presente."
+        },
+        {
+          "match": "avait",
+          "note": "A expressão é c'était."
+        }
+      ],
+      "why": {
+        "rule": "Também descreve o cenário: il y avait, il faisait, c'était.",
+        "example": {
+          "target": "Il y avait un grand arbre.",
+          "native": "Havia uma árvore grande."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quand elle ___ dix ans, elle avait un vélo rouge.",
+      "native": "Aos dez anos ela tinha uma bicicleta vermelha.",
+      "options": [
+        "avait",
+        "était",
+        "a"
+      ],
+      "accepted": [
+        "avait"
+      ],
+      "traps": [
+        {
+          "match": "était",
+          "note": "Idade usa avoir."
+        },
+        {
+          "match": "a",
+          "note": "Isso é presente."
+        }
+      ],
+      "why": {
+        "rule": "Para a idade no passado: quand j'avais huit ans.",
+        "example": {
+          "target": "Quand j'avais cinq ans, j'avais un chien.",
+          "native": "Aos cinco anos eu tinha um cachorro."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com “ils”, a terminação do imparfait é:",
+      "answer": "-aient",
+      "wrong": [
+        {
+          "text": "-ent",
+          "note": "Essa é a do presente."
+        },
+        {
+          "text": "-ait",
+          "note": "-ait é para il e elle."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "J'habitais à Santos.",
+          "native": "Eu morava em Santos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ele não chora mais” é:",
+      "answer": "Il ne pleure plus.",
+      "wrong": [
+        {
+          "text": "Il ne pleure pas encore.",
+          "note": "Isso é “ainda não chora”."
+        },
+        {
+          "text": "Il pleure plus jamais ne.",
+          "note": "A ordem é ne… plus."
+        }
+      ],
+      "why": {
+        "rule": "Ne… plus é “não… mais”.",
+        "example": {
+          "target": "Nous n'avons plus de chat.",
+          "native": "Não temos mais gato."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para um hábito antigo usa-se:",
+      "answer": "o imparfait",
+      "wrong": [
+        {
+          "text": "o passé composé",
+          "note": "Ele conta fatos pontuais."
+        },
+        {
+          "text": "o presente",
+          "note": "O presente fala de agora."
+        }
+      ],
+      "why": {
+        "rule": "O imparfait conta o que se repetia: souvent, toujours, tous les jours.",
+        "example": {
+          "target": "Il pleurait toujours.",
+          "native": "Ele sempre chorava."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous habitons à Lyon quand j'étais petit.",
+      "native": "Morávamos em Lyon quando eu era pequeno.",
+      "accepted": [
+        "Nous habitions à Lyon quand j'étais {petit|petite}"
+      ],
+      "traps": [
+        {
+          "match": "Nous habitaient à Lyon quand j'étais petit",
+          "note": "Com nous: -ions."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Nous jouions dehors.",
+          "native": "Brincávamos fora."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Tu était très sage.",
+      "native": "Você era muito comportado.",
+      "accepted": [
+        "Tu étais très sage"
+      ],
+      "traps": [
+        {
+          "match": "Tu es étais très sage",
+          "note": "Basta étais."
+        }
+      ],
+      "why": {
+        "rule": "Être é o único irregular: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+        "example": {
+          "target": "J'étais timide.",
+          "native": "Eu era tímido."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il y avais un grand arbre.",
+      "native": "Havia uma árvore grande.",
+      "accepted": [
+        "Il y avait un grand arbre"
+      ],
+      "traps": [
+        {
+          "match": "Il y avait une grande arbre",
+          "note": "Arbre é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Também descreve o cenário: il y avait, il faisait, c'était.",
+        "example": {
+          "target": "Il faisait chaud.",
+          "native": "Fazia calor."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu nadava no rio.",
+      "tokens": [
+        "Je",
+        "nageais",
+        "dans",
+        "la",
+        "rivière",
+        "nage",
+        "sur",
+        "ai"
+      ],
+      "accepted": [
+        "Je nageais dans la rivière"
+      ],
+      "traps": [
+        {
+          "match": "Je nagais dans la rivière",
+          "note": "Mantém o e: nageais."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Elle chantait bien.",
+          "native": "Ela cantava bem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quando criança, você lia muito?",
+      "tokens": [
+        "Quand",
+        "tu",
+        "étais",
+        "enfant",
+        "tu",
+        "lisais",
+        "beaucoup",
+        "as",
+        "lis",
+        "très"
+      ],
+      "accepted": [
+        "Quand tu étais enfant tu lisais beaucoup"
+      ],
+      "traps": [
+        {
+          "match": "Quand tu as enfant tu lisais beaucoup",
+          "note": "Ser criança usa être."
+        }
+      ],
+      "why": {
+        "rule": "Para a idade no passado: quand j'avais huit ans.",
+        "example": {
+          "target": "Elle avait dix ans.",
+          "native": "Ela tinha dez anos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não temos mais cachorro.",
+      "tokens": [
+        "Nous",
+        "n'avons",
+        "plus",
+        "de",
+        "chien",
+        "un",
+        "sommes",
+        "des"
+      ],
+      "accepted": [
+        "Nous n'avons plus de chien"
+      ],
+      "traps": [
+        {
+          "match": "Nous n'avons plus un chien",
+          "note": "Depois de ne… plus: de."
+        }
+      ],
+      "why": {
+        "rule": "Ne… plus é “não… mais”.",
+        "example": {
+          "target": "Je ne joue plus.",
+          "native": "Não brinco mais."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu tinha um gato.",
+      "accepted": [
+        "J'avais un chat"
+      ],
+      "traps": [
+        {
+          "match": "J'avait un chat",
+          "note": "Com je: avais."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "J'habitais à Santos.",
+          "native": "Eu morava em Santos."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Antes eu era tímido.",
+      "accepted": [
+        "Avant j'étais timide"
+      ],
+      "traps": [
+        {
+          "match": "Avant je suis timide",
+          "note": "Antes pede o passado."
+        }
+      ],
+      "why": {
+        "rule": "Antes (avant) x agora (maintenant): imparfait x présent.",
+        "example": {
+          "target": "Maintenant, je fais du sport.",
+          "native": "Agora faço esporte."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele sempre chorava.",
+      "accepted": [
+        "Il pleurait toujours"
+      ],
+      "traps": [
+        {
+          "match": "Il toujours pleurait",
+          "note": "Toujours vem depois do verbo."
+        }
+      ],
+      "why": {
+        "rule": "O imparfait conta o que se repetia: souvent, toujours, tous les jours.",
+        "example": {
+          "target": "Je jouais tous les jours.",
+          "native": "Eu brincava todo dia."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam onde você morava.",
+      "lines": [
+        {
+          "who": "Voisin",
+          "text": "Vous habitiez où, à dix ans ?"
+        }
+      ],
+      "answer": "J'habitais à la campagne.",
+      "wrong": [
+        {
+          "text": "J'habite à la campagne à dix ans.",
+          "note": "Passado: j'habitais."
+        },
+        {
+          "text": "J'habitais en campagne.",
+          "note": "A expressão é à la campagne."
+        }
+      ],
+      "followUp": {
+        "who": "Voisin",
+        "text": "Comme moi."
+      },
+      "why": {
+        "rule": "Para a idade no passado: quand j'avais huit ans.",
+        "example": {
+          "target": "Quand tu étais enfant, tu lisais ?",
+          "native": "Quando criança, você lia?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Oferecem um cigarro.",
+      "lines": [
+        {
+          "who": "Collègue",
+          "text": "Tu veux une cigarette ?"
+        }
+      ],
+      "answer": "Non merci, je ne fume plus.",
+      "wrong": [
+        {
+          "text": "Non merci, je ne fume encore.",
+          "note": "A ideia é “não mais”."
+        },
+        {
+          "text": "Non merci, je ne plus fume.",
+          "note": "Plus vem depois do verbo."
+        }
+      ],
+      "followUp": {
+        "who": "Collègue",
+        "text": "Bravo !"
+      },
+      "why": {
+        "rule": "Ne… plus é “não… mais”.",
+        "example": {
+          "target": "Il n'habite plus ici.",
+          "native": "Ele não mora mais aqui."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Elle lisait avant de dormir.",
+      "accepted": [
+        "Ela lia antes de dormir"
+      ],
+      "traps": [
+        {
+          "match": "Ela leu depois de dormir",
+          "note": "Lisait é “lia”."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Nous jouions dehors.",
+          "native": "Brincávamos fora."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Autrefois, la vie était plus simple.",
+      "accepted": [
+        "Antigamente a vida era mais simples"
+      ],
+      "traps": [
+        {
+          "match": "Hoje a vida é mais simples",
+          "note": "Autrefois é “antigamente”."
+        }
+      ],
+      "why": {
+        "rule": "Antes (avant) x agora (maintenant): imparfait x présent.",
+        "example": {
+          "target": "Avant, il n'y avait pas internet.",
+          "native": "Antes não havia internet."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ma sœur jouait du piano tous les soirs.",
+      "question": "Que instrumento a irmã tocava?",
+      "answer": "Piano",
+      "wrong": [
+        {
+          "text": "Violão",
+          "note": "Ouça: du piano."
+        },
+        {
+          "text": "Flauta",
+          "note": "Não se fala em flauta."
+        }
+      ],
+      "why": {
+        "rule": "O imparfait conta o que se repetia: souvent, toujours, tous les jours.",
+        "example": {
+          "target": "Nous allions souvent à la plage.",
+          "native": "Íamos muito à praia."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'avais huit ans quand nous sommes partis.",
+      "question": "Quantos anos a pessoa tinha?",
+      "answer": "Oito",
+      "wrong": [
+        {
+          "text": "Dezoito",
+          "note": "Huit é 8."
+        },
+        {
+          "text": "Dez",
+          "note": "Ouça: huit."
+        }
+      ],
+      "why": {
+        "rule": "Para a idade no passado: quand j'avais huit ans.",
+        "example": {
+          "target": "Quand j'avais cinq ans, j'avais un chien.",
+          "native": "Aos cinco anos eu tinha um cachorro."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il neigeait et il n'y avait personne dans la rue.",
+      "question": "Como estava a rua?",
+      "answer": "Vazia, com neve",
+      "wrong": [
+        {
+          "text": "Cheia de gente",
+          "note": "Il n'y avait personne."
+        },
+        {
+          "text": "Com sol",
+          "note": "Estava nevando."
+        }
+      ],
+      "why": {
+        "rule": "Também descreve o cenário: il y avait, il faisait, c'était.",
+        "example": {
+          "target": "C'était magnifique.",
+          "native": "Era magnífico."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous avions un petit jardin.",
+      "native": "Tínhamos um jardim pequeno.",
+      "accepted": [
+        "Nous avions un petit jardin."
+      ],
+      "traps": [
+        {
+          "match": "Nous avons un petit jardin",
+          "note": "Avions é “tínhamos”."
+        }
+      ],
+      "why": {
+        "rule": "Imparfait: radical do nous no presente + ais, ais, ait, ions, iez, aient.",
+        "example": {
+          "target": "Elle chantait bien.",
+          "native": "Ela cantava bem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "J'étais très heureux.",
+      "native": "Eu era muito feliz.",
+      "accepted": [
+        "J'étais très heureux"
+      ],
+      "traps": [
+        {
+          "match": "J'ai très heureux",
+          "note": "Ser é être: j'étais."
+        }
+      ],
+      "why": {
+        "rule": "Être é o único irregular: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+        "example": {
+          "target": "La maison était grande.",
+          "native": "A casa era grande."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il n'y a plus de pain.",
+      "native": "Não há mais pão.",
+      "accepted": [
+        "Il n'y a plus de pain."
+      ],
+      "traps": [
+        {
+          "match": "Il n'y a pas de pain",
+          "note": "Ouça: plus, e não pas."
+        }
+      ],
+      "why": {
+        "rule": "Ne… plus é “não… mais”.",
+        "example": {
+          "target": "Nous n'avons plus de chat.",
+          "native": "Não temos mais gato."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Quand j'étais enfant, j'étais très bavard.",
+      "native": "Quando criança, eu era muito tagarela.",
+      "why": {
+        "rule": "Être é o único irregular: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+        "example": {
+          "target": "Nous étions heureux.",
+          "native": "Éramos felizes."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Je lisais quand tu as téléphoné.",
+      "native": "Eu estava lendo quando você telefonou.",
+      "why": {
+        "rule": "Cenário no imparfait; fato pontual no passé composé.",
+        "example": {
+          "target": "Il pleuvait quand je suis sorti.",
+          "native": "Chovia quando saí."
+        }
+      }
+    }
+  ]
+}

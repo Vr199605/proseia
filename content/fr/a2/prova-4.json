@@ -1,0 +1,837 @@
+{
+  "id": "fr-a2-p4",
+  "lang": "fr",
+  "level": "a2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "fr-a2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courriel",
+      "text": "Docteur, j'ai mal aux yeux depuis que je travaille sur deux écrans. Qu'est-ce que je dois faire ?",
+      "question": "O que dói?",
+      "answer": "Os olhos",
+      "wrong": [
+        {
+          "text": "Os ouvidos",
+          "note": "Yeux são olhos."
+        },
+        {
+          "text": "As costas",
+          "note": "Não se fala em costas."
+        }
+      ],
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "J'ai mal à la tête.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Dossier",
+      "text": "Madame Roux, malade depuis samedi. Fièvre depuis dimanche. Bavarde depuis toujours.",
+      "question": "Há quanto tempo há febre?",
+      "answer": "Desde domingo",
+      "wrong": [
+        {
+          "text": "Desde sábado",
+          "note": "Sábado começou a doença."
+        },
+        {
+          "text": "Desde sempre",
+          "note": "Isso é sobre falar muito."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente: algo que começou e continua.",
+        "example": {
+          "target": "J'ai mal depuis hier.",
+          "native": "Estou com dor desde ontem."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Cabinet médical : il faut prendre rendez-vous. En cas d'urgence, appelez le quinze.",
+      "question": "O que fazer numa emergência?",
+      "answer": "Ligar para o 15",
+      "wrong": [
+        {
+          "text": "Marcar consulta",
+          "note": "Consulta é para o caso normal."
+        },
+        {
+          "text": "Ir à farmácia",
+          "note": "O cartaz não diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Il faut + infinitivo é “é preciso” e serve para qualquer pessoa.",
+        "example": {
+          "target": "Il faut manger des fruits.",
+          "native": "É preciso comer frutas."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Note de maman",
+      "text": "Mange la soupe, prends ton sirop et ne regarde pas la télé toute la nuit. Je t'appelle à huit heures.",
+      "question": "O que a mãe vai fazer às oito?",
+      "answer": "Ligar",
+      "wrong": [
+        {
+          "text": "Chegar",
+          "note": "Je t'appelle."
+        },
+        {
+          "text": "Fazer sopa",
+          "note": "A sopa já está pronta."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Prends ce sirop.",
+          "native": "Tome este xarope."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Elle ___ la grippe.",
+      "native": "Ela está com gripe.",
+      "options": [
+        "a",
+        "est",
+        "fait"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "est",
+          "note": "Gripe usa avoir."
+        },
+        {
+          "match": "fait",
+          "note": "A expressão é avoir la grippe."
+        }
+      ],
+      "why": {
+        "rule": "Com avoir: de la fièvre, un rhume, la grippe, sommeil.",
+        "example": {
+          "target": "Nous avons sommeil.",
+          "native": "Estamos com sono."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ voir un médecin.",
+      "native": "Você precisa ver um médico.",
+      "options": [
+        "dois",
+        "doit",
+        "devez"
+      ],
+      "accepted": [
+        "dois"
+      ],
+      "traps": [
+        {
+          "match": "doit",
+          "note": "Doit é para il e elle."
+        },
+        {
+          "match": "devez",
+          "note": "Devez é para vous."
+        }
+      ],
+      "why": {
+        "rule": "Devoir + infinitivo: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+        "example": {
+          "target": "Vous devez boire de l'eau.",
+          "native": "O senhor deve beber água."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ ce sirop. (prendre, para vous)",
+      "native": "Tome este xarope.",
+      "options": [
+        "Prenez",
+        "Prends",
+        "Prendre"
+      ],
+      "accepted": [
+        "Prenez"
+      ],
+      "traps": [
+        {
+          "match": "Prends",
+          "note": "Prends é para tu."
+        },
+        {
+          "match": "Prendre",
+          "note": "Precisa do imperativo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Reste au lit.",
+          "native": "Fique na cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "J'habite ici et j'ai mal au dos ___ un mois.",
+      "native": "Moro aqui e estou com dor nas costas há um mês.",
+      "options": [
+        "depuis",
+        "pendant",
+        "dans"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "traps": [
+        {
+          "match": "pendant",
+          "note": "O que continua pede depuis."
+        },
+        {
+          "match": "dans",
+          "note": "Dans é “daqui a”."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente: algo que começou e continua.",
+        "example": {
+          "target": "Il est malade depuis deux jours.",
+          "native": "Ele está doente há dois dias."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ela se sente bem” é:",
+      "answer": "Elle se sent bien.",
+      "wrong": [
+        {
+          "text": "Elle sent bien.",
+          "note": "Isso é “ela cheira bem” ou falta o se."
+        },
+        {
+          "text": "Elle se sens bien.",
+          "note": "Com elle: sent."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como se sente: se sentir bien ou mal.",
+        "example": {
+          "target": "Elle se sent fatiguée.",
+          "native": "Ela se sente cansada."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Il faut dormir.",
+      "wrong": [
+        {
+          "text": "Il faut dors.",
+          "note": "Infinitivo: dormir."
+        },
+        {
+          "text": "Il faut de dormir.",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Il faut + infinitivo é “é preciso” e serve para qualquer pessoa.",
+        "example": {
+          "target": "Il ne faut pas fumer.",
+          "native": "Não se deve fumar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Complete: “J'ai mal ___ oreille.”",
+      "answer": "à l'",
+      "wrong": [
+        {
+          "text": "au",
+          "note": "Antes de vogal: à l'."
+        },
+        {
+          "text": "à la",
+          "note": "Antes de vogal: à l'."
+        }
+      ],
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "Tu as mal au dos ?",
+          "native": "Você está com dor nas costas?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nous devez partir.",
+      "native": "Temos que ir.",
+      "accepted": [
+        "Nous devons partir"
+      ],
+      "traps": [
+        {
+          "match": "Nous devons partons",
+          "note": "Infinitivo: partir."
+        }
+      ],
+      "why": {
+        "rule": "Devoir + infinitivo: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+        "example": {
+          "target": "Ils doivent partir.",
+          "native": "Eles têm que ir."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Repose-te bien.",
+      "native": "Descanse bem.",
+      "accepted": [
+        "Repose-toi bien"
+      ],
+      "traps": [
+        {
+          "match": "Reposes-toi bien",
+          "note": "Sem s no imperativo de -er."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Bois de l'eau.",
+          "native": "Beba água."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Elle est mal à la tête.",
+      "native": "Ela está com dor de cabeça.",
+      "accepted": [
+        "Elle a mal à la tête"
+      ],
+      "traps": [
+        {
+          "match": "Elle a mal au tête",
+          "note": "Tête é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "Il a mal aux dents.",
+          "native": "Ele está com dor de dente."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não se levante. (para vous)",
+      "tokens": [
+        "Ne",
+        "vous",
+        "levez",
+        "pas",
+        "te",
+        "lèves",
+        "toi"
+      ],
+      "accepted": [
+        "Ne vous levez pas"
+      ],
+      "traps": [
+        {
+          "match": "Ne levez vous pas",
+          "note": "Na negativa o pronome vem antes."
+        }
+      ],
+      "why": {
+        "rule": "Ordem negativa: ne + verbo + pas.",
+        "example": {
+          "target": "Ne sors pas.",
+          "native": "Não saia."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Meu filho está com muita febre.",
+      "tokens": [
+        "Mon",
+        "fils",
+        "a",
+        "beaucoup",
+        "de",
+        "fièvre",
+        "est",
+        "très",
+        "la"
+      ],
+      "accepted": [
+        "Mon fils a beaucoup de fièvre"
+      ],
+      "traps": [
+        {
+          "match": "Mon fils a beaucoup de la fièvre",
+          "note": "Depois de beaucoup: de."
+        }
+      ],
+      "why": {
+        "rule": "Com avoir: de la fièvre, un rhume, la grippe, sommeil.",
+        "example": {
+          "target": "J'ai de la fièvre.",
+          "native": "Estou com febre."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vocês devem comer frutas.",
+      "tokens": [
+        "Vous",
+        "devez",
+        "manger",
+        "des",
+        "fruits",
+        "devons",
+        "mangez",
+        "les"
+      ],
+      "accepted": [
+        "Vous devez manger des fruits"
+      ],
+      "traps": [
+        {
+          "match": "Vous devez mangez des fruits",
+          "note": "Infinitivo: manger."
+        }
+      ],
+      "why": {
+        "rule": "Devoir + infinitivo: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.",
+        "example": {
+          "target": "Je dois dormir.",
+          "native": "Tenho que dormir."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Beba água. (para tu)",
+      "accepted": [
+        "Bois de l'eau"
+      ],
+      "traps": [
+        {
+          "match": "Boit de l'eau",
+          "note": "Imperativo de tu: bois."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Prends ce sirop.",
+          "native": "Tome este xarope."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você se sente mal?",
+      "accepted": [
+        "Tu te sens mal",
+        "Vous vous sentez mal",
+        "Est-ce que tu te sens mal",
+        "Est-ce que vous vous sentez mal",
+        "Te sens-tu mal",
+        "Vous sentez-vous mal"
+      ],
+      "traps": [
+        {
+          "match": "Tu sens mal",
+          "note": "Falta o pronome."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como se sente: se sentir bien ou mal.",
+        "example": {
+          "target": "Je me sens mal.",
+          "native": "Estou me sentindo mal."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É preciso esperar.",
+      "accepted": [
+        "Il faut attendre"
+      ],
+      "traps": [
+        {
+          "match": "Il faut de attendre",
+          "note": "Sem de."
+        }
+      ],
+      "why": {
+        "rule": "Il faut + infinitivo é “é preciso” e serve para qualquer pessoa.",
+        "example": {
+          "target": "Il faut se reposer.",
+          "native": "É preciso descansar."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntam por que você está de cama.",
+      "lines": [
+        {
+          "who": "Voisine",
+          "text": "Vous êtes malade ?"
+        }
+      ],
+      "answer": "Oui, j'ai un gros rhume.",
+      "wrong": [
+        {
+          "text": "Oui, je suis un gros rhume.",
+          "note": "Resfriado usa avoir."
+        },
+        {
+          "text": "Oui, j'ai une grosse rhume.",
+          "note": "Rhume é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Voisine",
+        "text": "Voici de la soupe."
+      },
+      "why": {
+        "rule": "Com avoir: de la fièvre, un rhume, la grippe, sommeil.",
+        "example": {
+          "target": "Elle a un rhume.",
+          "native": "Ela está resfriada."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "O médico pede para respirar.",
+      "lines": [
+        {
+          "who": "Médecin",
+          "text": "Asseyez-vous ici."
+        }
+      ],
+      "answer": "D'accord, docteur.",
+      "wrong": [
+        {
+          "text": "De rien, docteur.",
+          "note": "De rien responde a um obrigado."
+        },
+        {
+          "text": "Enchanté, au revoir.",
+          "note": "A consulta está começando."
+        }
+      ],
+      "followUp": {
+        "who": "Médecin",
+        "text": "Respirez fort."
+      },
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Reste au lit.",
+          "native": "Fique na cama."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Lave-toi les mains avant de manger.",
+      "accepted": [
+        "Lave {as |as suas }mãos antes de comer"
+      ],
+      "traps": [
+        {
+          "match": "Lave os pés antes de comer",
+          "note": "Mains são mãos."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Bois de l'eau.",
+          "native": "Beba água."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mon père a mal au bras depuis hier.",
+      "accepted": [
+        "{O meu|Meu} pai está com dor no braço desde ontem"
+      ],
+      "traps": [
+        {
+          "match": "Meu pai está com dor nas costas desde ontem",
+          "note": "Bras é “braço”."
+        }
+      ],
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "J'ai mal à la tête.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "J'ai mal aux dents, je dois aller chez le dentiste.",
+      "question": "Aonde a pessoa precisa ir?",
+      "answer": "Ao dentista",
+      "wrong": [
+        {
+          "text": "Ao médico de garganta",
+          "note": "São os dentes que doem."
+        },
+        {
+          "text": "À farmácia",
+          "note": "Ouça: chez le dentiste."
+        }
+      ],
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "Tu as mal au dos ?",
+          "native": "Você está com dor nas costas?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il ne faut pas manger avant l'examen.",
+      "question": "O que é proibido antes do exame?",
+      "answer": "Comer",
+      "wrong": [
+        {
+          "text": "Beber água",
+          "note": "Ouça: manger."
+        },
+        {
+          "text": "Dormir",
+          "note": "Não se fala em dormir."
+        }
+      ],
+      "why": {
+        "rule": "Il faut + infinitivo é “é preciso” e serve para qualquer pessoa.",
+        "example": {
+          "target": "Il faut manger des fruits.",
+          "native": "É preciso comer frutas."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Elle ne dort pas depuis deux nuits.",
+      "question": "Há quantas noites ela não dorme?",
+      "answer": "Duas",
+      "wrong": [
+        {
+          "text": "Doze",
+          "note": "Deux é 2; douze é 12."
+        },
+        {
+          "text": "Uma",
+          "note": "Ouça: deux."
+        }
+      ],
+      "why": {
+        "rule": "Depuis + presente: algo que começou e continua.",
+        "example": {
+          "target": "Je tousse depuis lundi.",
+          "native": "Estou tossindo desde segunda."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Je me sens beaucoup mieux.",
+      "native": "Estou me sentindo muito melhor.",
+      "accepted": [
+        "Je me sens beaucoup mieux."
+      ],
+      "traps": [
+        {
+          "match": "Je me sens beaucoup vieux",
+          "note": "Mieux é melhor; vieux é velho."
+        }
+      ],
+      "why": {
+        "rule": "Para dizer como se sente: se sentir bien ou mal.",
+        "example": {
+          "target": "Tu te sens mieux ?",
+          "native": "Você se sente melhor?"
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ne touchez pas vos yeux.",
+      "native": "Não toquem nos olhos.",
+      "accepted": [
+        "Ne touchez pas vos yeux."
+      ],
+      "traps": [
+        {
+          "match": "Ne toucher pas vos yeux",
+          "note": "Imperativo: touchez."
+        }
+      ],
+      "why": {
+        "rule": "Ordem negativa: ne + verbo + pas.",
+        "example": {
+          "target": "Ne fume pas.",
+          "native": "Não fume."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nous avons sommeil.",
+      "native": "Estamos com sono.",
+      "accepted": [
+        "Nous avons sommeil."
+      ],
+      "traps": [
+        {
+          "match": "Nous avons soleil",
+          "note": "Sommeil é sono; soleil é sol."
+        }
+      ],
+      "why": {
+        "rule": "Com avoir: de la fièvre, un rhume, la grippe, sommeil.",
+        "example": {
+          "target": "J'ai de la fièvre.",
+          "native": "Estou com febre."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "J'ai mal à la gorge depuis hier.",
+      "native": "Estou com dor de garganta desde ontem.",
+      "why": {
+        "rule": "Avoir mal à + parte do corpo: au, à la, à l', aux.",
+        "example": {
+          "target": "Il a mal aux dents.",
+          "native": "Ele está com dor de dente."
+        }
+      }
+    },
+    {
+      "id": "fr-a2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Prenez ce médicament deux fois par jour.",
+      "native": "Tome este remédio duas vezes por dia.",
+      "why": {
+        "rule": "Imperativo de tu: sem sujeito; verbos em -er perdem o s.",
+        "example": {
+          "target": "Prends ce sirop.",
+          "native": "Tome este xarope."
+        }
+      }
+    }
+  ]
+}

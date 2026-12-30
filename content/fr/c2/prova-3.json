@@ -1,0 +1,837 @@
+{
+  "id": "fr-c2-p3",
+  "lang": "fr",
+  "level": "c2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "fr-c2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Offre",
+      "text": "Abonnement gratuit, sous réserve d'un engagement de vingt-quatre mois payants.",
+      "question": "A assinatura é gratuita?",
+      "answer": "Na prática não",
+      "wrong": [
+        {
+          "text": "Sim, para sempre",
+          "note": "Exige meses pagos."
+        },
+        {
+          "text": "Só por um dia",
+          "note": "Não se diz isso."
+        }
+      ],
+      "why": {
+        "rule": "Sous réserve de + nome; sous réserve que + subjuntivo.",
+        "example": {
+          "target": "Sous réserve d'erreur de ma part.",
+          "native": "Salvo engano meu."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Courrier",
+      "text": "Il y a lieu de constater que vos travaux, annoncés pour une semaine, entrent dans leur deuxième année.",
+      "question": "Qual é a reclamação?",
+      "answer": "Obra muito atrasada",
+      "wrong": [
+        {
+          "text": "Obra muito rápida",
+          "note": "Já dura mais de um ano."
+        },
+        {
+          "text": "Falta de aviso",
+          "note": "A obra foi anunciada."
+        }
+      ],
+      "why": {
+        "rule": "Il appartient à, il incombe à, il y a lieu de: construções impessoais.",
+        "example": {
+          "target": "Il vous appartient de le prouver.",
+          "native": "Cabe ao senhor provar."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Affiche",
+      "text": "Nul n'est autorisé à stationner ici. Le présent panneau n'est pas un véhicule.",
+      "question": "A quem se aplica a proibição?",
+      "answer": "A todos que queiram estacionar",
+      "wrong": [
+        {
+          "text": "Só ao painel",
+          "note": "O painel é a piada."
+        },
+        {
+          "text": "A ninguém",
+          "note": "Nul n'est autorisé."
+        }
+      ],
+      "why": {
+        "rule": "Nul, aucun e nul ne pedem ne, sem pas.",
+        "example": {
+          "target": "Nul n'est censé ignorer la loi.",
+          "native": "A ninguém é dado ignorar a lei."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Rapport",
+      "text": "Ladite machine à café, achetée en mars, a rendu l'âme en avril, malgré ladite garantie.",
+      "question": "O que aconteceu?",
+      "answer": "A máquina quebrou logo",
+      "wrong": [
+        {
+          "text": "A garantia impediu a pane",
+          "note": "Malgré: apesar de."
+        },
+        {
+          "text": "A máquina nunca foi comprada",
+          "note": "Foi em março."
+        }
+      ],
+      "why": {
+        "rule": "Ledit, ladite, susmentionné retomam um elemento já citado.",
+        "example": {
+          "target": "Ladite clause est nulle.",
+          "native": "A referida cláusula é nula."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Veuillez ___ mes salutations distinguées.",
+      "native": "Queira aceitar minhas saudações.",
+      "options": [
+        "agréer",
+        "agrandir",
+        "agrafer"
+      ],
+      "accepted": [
+        "agréer"
+      ],
+      "traps": [
+        {
+          "match": "agrandir",
+          "note": "É ampliar."
+        },
+        {
+          "match": "agrafer",
+          "note": "É grampear."
+        }
+      ],
+      "why": {
+        "rule": "Veuillez e je vous saurais gré são fórmulas de pedido formal.",
+        "example": {
+          "target": "Je vous saurais gré de me répondre.",
+          "native": "Ficaria grato se me respondesse."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il vous ___ de vérifier vos droits. (appartenir)",
+      "native": "Cabe ao senhor verificar seus direitos.",
+      "options": [
+        "appartient",
+        "appartenez",
+        "appartiennent"
+      ],
+      "accepted": [
+        "appartient"
+      ],
+      "traps": [
+        {
+          "match": "appartenez",
+          "note": "A construção é impessoal: il appartient."
+        },
+        {
+          "match": "appartiennent",
+          "note": "Sujeito il."
+        }
+      ],
+      "why": {
+        "rule": "Il appartient à, il incombe à, il y a lieu de: construções impessoais.",
+        "example": {
+          "target": "Il incombe à l'employeur d'agir.",
+          "native": "Compete ao empregador agir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sous réserve que vous ___ d'accord, nous commençons. (être)",
+      "native": "Desde que o senhor concorde, começamos.",
+      "options": [
+        "soyez",
+        "êtes",
+        "serez"
+      ],
+      "accepted": [
+        "soyez"
+      ],
+      "traps": [
+        {
+          "match": "êtes",
+          "note": "Subjuntivo."
+        },
+        {
+          "match": "serez",
+          "note": "Futuro não serve."
+        }
+      ],
+      "why": {
+        "rule": "Sous réserve de + nome; sous réserve que + subjuntivo.",
+        "example": {
+          "target": "Sous réserve de votre accord, nous signons.",
+          "native": "Sob reserva da sua concordância, assinamos."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Les frais ___ à la charge du vendeur. (être, futur)",
+      "native": "Os custos correrão por conta do vendedor.",
+      "options": [
+        "seront",
+        "serons",
+        "sera"
+      ],
+      "accepted": [
+        "seront"
+      ],
+      "traps": [
+        {
+          "match": "serons",
+          "note": "Sujeito les frais: seront."
+        },
+        {
+          "match": "sera",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Na lei, o presente e o futuro têm valor de obrigação: le locataire devra.",
+        "example": {
+          "target": "Nul ne peut ignorer la loi.",
+          "native": "Ninguém pode ignorar a lei."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ledit” serve para:",
+      "answer": "retomar algo já citado",
+      "wrong": [
+        {
+          "text": "citar o que alguém disse",
+          "note": "Não é discurso direto."
+        },
+        {
+          "text": "negar uma cláusula",
+          "note": "Não nega."
+        }
+      ],
+      "why": {
+        "rule": "Ledit, ladite, susmentionné retomam um elemento já citado.",
+        "example": {
+          "target": "Ledit contrat prend fin en mai.",
+          "native": "O referido contrato termina em maio."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Je vous saurais gré” é:",
+      "answer": "um pedido formal",
+      "wrong": [
+        {
+          "text": "uma reclamação",
+          "note": "É cortesia."
+        },
+        {
+          "text": "uma ordem seca",
+          "note": "É polido."
+        }
+      ],
+      "why": {
+        "rule": "Veuillez e je vous saurais gré são fórmulas de pedido formal.",
+        "example": {
+          "target": "Veuillez agréer mes salutations distinguées.",
+          "native": "Atenciosamente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Conformément à” indica:",
+      "answer": "de acordo com",
+      "wrong": [
+        {
+          "text": "contrariamente a",
+          "note": "É o oposto."
+        },
+        {
+          "text": "à espera de",
+          "note": "Seria dans l'attente de."
+        }
+      ],
+      "why": {
+        "rule": "En vertu de, aux termes de, conformément à citam a base.",
+        "example": {
+          "target": "Conformément à l'article trois, je résilie.",
+          "native": "Em conformidade com o artigo três, rescindo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Je vous saurais gré à répondre.",
+      "native": "Ficaria grato se respondesse.",
+      "accepted": [
+        "Je vous saurais gré de répondre"
+      ],
+      "traps": [
+        {
+          "match": "Je vous saurais gré pour répondre",
+          "note": "Gré de + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Veuillez e je vous saurais gré são fórmulas de pedido formal.",
+        "example": {
+          "target": "Veuillez trouver ci-joint ma demande.",
+          "native": "Segue anexo meu pedido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ledit clause est nulle.",
+      "native": "A referida cláusula é nula.",
+      "accepted": [
+        "Ladite clause est nulle"
+      ],
+      "traps": [
+        {
+          "match": "Ladite clause est nul",
+          "note": "Clause é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Ledit, ladite, susmentionné retomam um elemento já citado.",
+        "example": {
+          "target": "La somme susmentionnée reste due.",
+          "native": "A quantia supracitada continua devida."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Toute demande sera adresser au maire.",
+      "native": "Todo pedido será dirigido ao prefeito.",
+      "accepted": [
+        "Toute demande sera adressée au maire"
+      ],
+      "traps": [
+        {
+          "match": "Toute demande sera adressé au maire",
+          "note": "Demande é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Na lei, o presente e o futuro têm valor de obrigação: le locataire devra.",
+        "example": {
+          "target": "Toute demande est adressée au maire.",
+          "native": "Todo pedido deve ser dirigido ao prefeito."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Cabe ao senhor provar.",
+      "tokens": [
+        "Il",
+        "vous",
+        "appartient",
+        "de",
+        "le",
+        "prouver",
+        "à",
+        "prouvé",
+        "lui"
+      ],
+      "accepted": [
+        "Il vous appartient de le prouver"
+      ],
+      "traps": [
+        {
+          "match": "Il vous appartient à le prouver",
+          "note": "Appartenir de + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Il appartient à, il incombe à, il y a lieu de: construções impessoais.",
+        "example": {
+          "target": "Il y a lieu de revoir ce point.",
+          "native": "Convém rever este ponto."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Sob reserva da sua concordância, assinamos.",
+      "tokens": [
+        "Sous",
+        "réserve",
+        "de",
+        "votre",
+        "accord",
+        "nous",
+        "signons",
+        "que",
+        "à",
+        "signez"
+      ],
+      "accepted": [
+        "Sous réserve de votre accord nous signons"
+      ],
+      "traps": [
+        {
+          "match": "Sous réserve que votre accord nous signons",
+          "note": "Antes de nome: de."
+        }
+      ],
+      "why": {
+        "rule": "Sous réserve de + nome; sous réserve que + subjuntivo.",
+        "example": {
+          "target": "Sous réserve que le dossier soit complet.",
+          "native": "Desde que o processo esteja completo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ficaria grato se me respondesse.",
+      "tokens": [
+        "Je",
+        "vous",
+        "saurais",
+        "gré",
+        "de",
+        "me",
+        "répondre",
+        "serais",
+        "à",
+        "moi"
+      ],
+      "accepted": [
+        "Je vous saurais gré de me répondre"
+      ],
+      "traps": [
+        {
+          "match": "Je vous saurais gré de répondre moi",
+          "note": "Pronome antes do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Veuillez e je vous saurais gré são fórmulas de pedido formal.",
+        "example": {
+          "target": "Veuillez agréer mes salutations distinguées.",
+          "native": "Atenciosamente."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Pague antes de segunda, sob pena de multa.",
+      "accepted": [
+        "{Payez|Réglez} avant lundi sous peine d'{amende|une amende}"
+      ],
+      "traps": [
+        {
+          "match": "Payez avant lundi sous peine de amende",
+          "note": "Elisão: d'amende."
+        }
+      ],
+      "why": {
+        "rule": "Faute de quoi, à défaut de, sous peine de: consequência de não cumprir.",
+        "example": {
+          "target": "Répondez, faute de quoi le dossier sera clos.",
+          "native": "Responda, caso contrário o processo será encerrado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O inquilino deverá segurar o imóvel.",
+      "accepted": [
+        "Le locataire {devra assurer le logement|est tenu d'assurer le logement}"
+      ],
+      "traps": [
+        {
+          "match": "Le locataire devrait assurer le logement",
+          "note": "Obrigação: devra."
+        }
+      ],
+      "why": {
+        "rule": "Na lei, o presente e o futuro têm valor de obrigação: le locataire devra.",
+        "example": {
+          "target": "Nul ne peut ignorer la loi.",
+          "native": "Ninguém pode ignorar a lei."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nenhuma quantia será reembolsada.",
+      "accepted": [
+        "{Aucune somme ne sera remboursée|Nulle somme ne sera remboursée}"
+      ],
+      "traps": [
+        {
+          "match": "Aucune somme sera remboursée",
+          "note": "Falta o ne."
+        }
+      ],
+      "why": {
+        "rule": "Nul, aucun e nul ne pedem ne, sem pas.",
+        "example": {
+          "target": "Aucun recours n'est possible.",
+          "native": "Não cabe recurso algum."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Numa reunião de equipe.",
+      "lines": [
+        {
+          "who": "Salarié",
+          "text": "Qui doit prévenir le client ?"
+        }
+      ],
+      "answer": "Il vous appartient de le faire, me semble-t-il.",
+      "wrong": [
+        {
+          "text": "Il vous appartient faire de.",
+          "note": "Ordem e preposição."
+        },
+        {
+          "text": "Vous appartenez le prévenir.",
+          "note": "Seria posse, e errada."
+        }
+      ],
+      "followUp": {
+        "who": "Salarié",
+        "text": "Je l'avais craint."
+      },
+      "why": {
+        "rule": "Il appartient à, il incombe à, il y a lieu de: construções impessoais.",
+        "example": {
+          "target": "Il vous appartient de le prouver.",
+          "native": "Cabe ao senhor provar."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre férias.",
+      "lines": [
+        {
+          "who": "Employé",
+          "text": "Ai-je droit à ces deux jours ?"
+        }
+      ],
+      "answer": "En vertu de l'accord, oui, sans discussion.",
+      "wrong": [
+        {
+          "text": "En vertu à l'accord discussion.",
+          "note": "De, e falta o sim."
+        },
+        {
+          "text": "Conformément de oui accord.",
+          "note": "Não se forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Employé",
+        "text": "Je pars sur-le-champ."
+      },
+      "why": {
+        "rule": "En vertu de, aux termes de, conformément à citam a base.",
+        "example": {
+          "target": "En vertu de la loi, vous avez un délai.",
+          "native": "Em virtude da lei, o senhor tem um prazo."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il incombe au bailleur d'entretenir la toiture.",
+      "accepted": [
+        "{Compete|Cabe} ao {locador|senhorio|proprietário} {fazer a manutenção do|manter o|conservar o|cuidar do} telhado"
+      ],
+      "traps": [
+        {
+          "match": "O inquilino cuida do telhado",
+          "note": "Bailleur é o locador."
+        }
+      ],
+      "why": {
+        "rule": "Il appartient à, il incombe à, il y a lieu de: construções impessoais.",
+        "example": {
+          "target": "Il incombe à l'employeur d'agir.",
+          "native": "Compete ao empregador agir."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Signez ce formulaire, faute de quoi votre demande sera caduque.",
+      "accepted": [
+        "Assine {este|esse} formulário, {caso contrário|senão|do contrário|sob pena de} {o seu pedido|seu pedido} {caducará|ficará sem efeito|perderá a validade|vai caducar}"
+      ],
+      "traps": [
+        {
+          "match": "Não assine e o pedido vale",
+          "note": "Faute de quoi: caso contrário."
+        }
+      ],
+      "why": {
+        "rule": "Faute de quoi, à défaut de, sous peine de: consequência de não cumprir.",
+        "example": {
+          "target": "Payez avant lundi, sous peine d'amende.",
+          "native": "Pague antes de segunda, sob pena de multa."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Aucune réclamation ne sera acceptée, sauf celles formulées avant l'achat.",
+      "question": "Quando se pode reclamar?",
+      "answer": "Antes de comprar, o que é absurdo",
+      "wrong": [
+        {
+          "text": "Depois da compra",
+          "note": "Só antes."
+        },
+        {
+          "text": "Nunca se diz",
+          "note": "Há uma condição."
+        }
+      ],
+      "why": {
+        "rule": "Nul, aucun e nul ne pedem ne, sem pas.",
+        "example": {
+          "target": "Nulle somme ne sera remboursée.",
+          "native": "Nenhuma quantia será reembolsada."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "En vertu d'une décision prise hier, la réunion d'avant-hier est annulée.",
+      "question": "Qual é o absurdo?",
+      "answer": "Cancelam algo que já passou",
+      "wrong": [
+        {
+          "text": "Cancelam a reunião de amanhã",
+          "note": "É a de anteontem."
+        },
+        {
+          "text": "A decisão é de um ano atrás",
+          "note": "É de ontem."
+        }
+      ],
+      "why": {
+        "rule": "En vertu de, aux termes de, conformément à citam a base.",
+        "example": {
+          "target": "Aux termes du contrat, rien n'est dû.",
+          "native": "Nos termos do contrato, nada é devido."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le personnel devra sourire ; des contrôles auront lieu sans prévenir.",
+      "question": "O que será fiscalizado?",
+      "answer": "Se os funcionários sorriem",
+      "wrong": [
+        {
+          "text": "Se chegam no horário",
+          "note": "Não se fala nisso."
+        },
+        {
+          "text": "Os clientes",
+          "note": "A obrigação é do pessoal."
+        }
+      ],
+      "why": {
+        "rule": "Na lei, o presente e o futuro têm valor de obrigação: le locataire devra.",
+        "example": {
+          "target": "Toute demande est adressée au maire.",
+          "native": "Todo pedido deve ser dirigido ao prefeito."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Lesdits documents doivent être remis au mandataire.",
+      "native": "Os referidos documentos devem ser entregues ao procurador.",
+      "accepted": [
+        "Lesdits documents doivent être remis au mandataire."
+      ],
+      "traps": [
+        {
+          "match": "Lesdits documents doivent être remis au commissaire",
+          "note": "Mandataire é “procurador”."
+        }
+      ],
+      "why": {
+        "rule": "Ledit, ladite, susmentionné retomam um elemento já citado.",
+        "example": {
+          "target": "Ladite clause est nulle.",
+          "native": "A referida cláusula é nula."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Faute de justificatif, votre requête sera classée.",
+      "native": "Sem o comprovante, seu requerimento será arquivado.",
+      "accepted": [
+        "Faute de justificatif, votre requête sera classée."
+      ],
+      "traps": [
+        {
+          "match": "Faute de justificatif, votre requête sera glacée",
+          "note": "Classée é “arquivada”."
+        }
+      ],
+      "why": {
+        "rule": "Faute de quoi, à défaut de, sous peine de: consequência de não cumprir.",
+        "example": {
+          "target": "À défaut de réponse, la demande est rejetée.",
+          "native": "Na falta de resposta, o pedido é rejeitado."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'huissier dressera un constat en présence des parties.",
+      "native": "O oficial de justiça lavrará um auto na presença das partes.",
+      "accepted": [
+        "L'huissier dressera un constat en présence des parties."
+      ],
+      "traps": [
+        {
+          "match": "L'huissier dressera un constat en présence des parquets",
+          "note": "Parties: as partes."
+        }
+      ],
+      "why": {
+        "rule": "Na lei, o presente e o futuro têm valor de obrigação: le locataire devra.",
+        "example": {
+          "target": "Le locataire devra assurer le logement.",
+          "native": "O inquilino deverá segurar o imóvel."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Nul ne saurait s'y opposer.",
+      "native": "Ninguém poderia se opor a isso.",
+      "why": {
+        "rule": "Nul, aucun e nul ne pedem ne, sem pas.",
+        "example": {
+          "target": "Nul n'est censé ignorer la loi.",
+          "native": "A ninguém é dado ignorar a lei."
+        }
+      }
+    },
+    {
+      "id": "fr-c2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Conformément à votre demande, voici l'attestation.",
+      "native": "Conforme seu pedido, eis o atestado.",
+      "why": {
+        "rule": "En vertu de, aux termes de, conformément à citam a base.",
+        "example": {
+          "target": "Conformément à l'article trois, je résilie.",
+          "native": "Em conformidade com o artigo três, rescindo."
+        }
+      }
+    }
+  ]
+}
