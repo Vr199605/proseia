@@ -3,6 +3,7 @@ import type { Lang } from '../content/schema'
 import type { Answer } from '../engine/grade'
 import { shuffle } from '../engine/shuffle'
 import { useStore } from '../store'
+import { Icon } from '../components/Icons'
 
 /** Contrato comum: cada exercício só informa a resposta. Quem corrige é o motor. */
 export interface ExProps<E> {
@@ -27,6 +28,7 @@ export const asText = (text: string): Answer | null => (text.trim() ? { kind: 't
 /** Botões de rádio nativos: setas escolhem, Enter confere, e as teclas 1 a 9 são atalhos. */
 export function Options({ items, answer, seed, locked, value, onChange, label, lang }: { items: string[]; answer: string; seed: string; locked: boolean; value: string; onChange(v: string): void; label: string; lang?: Lang }) {
   const name = useId()
+  const { t } = useStore()
   const opts = useMemo(() => shuffle(items, seed), [items, seed])
   const refs = useRef<(HTMLInputElement | null)[]>([])
   useEffect(() => {
@@ -47,10 +49,12 @@ export function Options({ items, answer, seed, locked, value, onChange, label, l
       {opts.map((o, i) => {
         const on = o === value
         const state = locked && o === answer ? 'border-good bg-good-bg' : locked && on ? 'border-bad bg-bad-bg' : on ? 'border-pick-line bg-pick' : 'border-line bg-surface hover:border-ink'
+        const mark = locked && (o === answer || on) ? (o === answer ? (on ? t('markBoth') : t('markRight')) : t('markYours')) : null
         return (
           <label key={o} className={`flex min-h-13 items-center gap-3 rounded-xl border-2 px-4 py-2.5 text-lg leading-snug transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-link ${state}`}>
-            <input ref={(el) => { refs.current[i] = el }} type="radio" name={name} checked={on} onChange={() => onChange(o)} className="size-5 shrink-0 accent-[var(--ink)] outline-none" />
-            <span lang={lang}>{o}</span>
+            <input ref={(el) => { refs.current[i] = el }} type="radio" name={name} checked={on} onChange={() => onChange(o)} aria-describedby={mark ? `${name}-${i}` : undefined} className="size-5 shrink-0 accent-[var(--ink)] outline-none" />
+            <span lang={lang} className="flex-1">{o}</span>
+            {mark && <span id={`${name}-${i}`} aria-hidden="true" className={`flex shrink-0 items-center gap-1 text-sm font-bold ${o === answer ? 'text-good' : 'text-bad'}`}><Icon name={o === answer ? 'check' : 'close'} size={18} />{mark}</span>}
           </label>
         )
       })}

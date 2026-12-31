@@ -90,7 +90,7 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
         <StringProgress position={position} total={total} />
         <span className="min-w-11 text-right text-sm text-muted tabular-nums">{position + 1}/{total}</span>
       </header>
-      <main className="flex flex-1 flex-col gap-5 px-5 pt-5 pb-8">
+      <main className={`flex flex-col gap-5 px-5 pt-5 ${grade ? 'pb-4' : 'flex-1 pb-8'}`}>
         <div>
           {retry && <p className="mb-1 font-bold text-link">{REACT[settings.ui].retry}</p>}
           <h1 ref={heading} tabIndex={-1} className="font-print text-xl text-ink outline-none">{t(instructionKey(ex), { lang: ex.type === 'translate' && ex.to === 'native' ? t(`lang_${native}`) : langName })}</h1>
@@ -98,9 +98,13 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
         {audioFail && !grade && <Notice tone="bad">{t('audioError')}</Notice>}
         <ExerciseView ex={ex} lang={lang} seed={seed} locked={grade !== null} value={answer} onChange={change} onSubmit={submit} onAudioFail={() => setAudioFail(true)} />
       </main>
-      <footer className={`sticky bottom-0 ${grade ? 'max-h-[72dvh] overflow-y-auto' : ''}`}>
+      {grade && <Explanation ex={ex} grade={grade} answer={answer} lang={lang} />}
+      <footer className={`sticky bottom-0 ${grade ? 'mt-auto' : ''}`}>
         {grade
-          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[settings.ui][position % 3]!}><div className={`sticky bottom-0 -mx-5 -mb-4 px-5 pt-2 pb-4 ${grade.correct ? 'bg-good-bg' : 'bg-bad-bg'}`}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></div></Feedback>
+          ? <div className={`rise flex flex-wrap items-center gap-x-3 gap-y-2 border-t-3 px-5 py-3 ${grade.correct ? 'border-good bg-good-bg' : 'border-bad bg-bad-bg'}`}>
+              <Verdict ex={ex} grade={grade} cheer={CHEERS[settings.ui][position % 3]!} />
+              <Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button>
+            </div>
           : ex.type !== 'match' && <div className="grid gap-1 border-t border-line bg-ground px-5 py-3">
               <Button key="check" type="submit" className="w-full" disabled={!hasContent(answer) || short}>{t(ex.type === 'write' ? 'checkText' : 'check')}</Button>
               {skippable && <Button look="plain" onClick={() => onStep('skipped', 0)}>{t(needsMic(ex) ? 'cantSpeak' : 'cantHear')}</Button>}
@@ -110,9 +114,20 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
   )
 }
 
-function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; grade: Grade; answer: Answer | null; lang: Lang; cheer: string; children: React.ReactNode }) {
+function Verdict({ ex, grade, cheer }: { ex: Exercise; grade: Grade; cheer: string }) {
   const { t, settings } = useStore()
   const react = REACT[settings.ui]
+  const good = grade.correct
+  return (
+    <div className="flex w-full items-center gap-3" role="status">
+      <Tito mood={good ? 'open' : 'ball'} className={good ? 'unroll w-12 text-good [--cut:var(--good-bg)]' : 'w-9 text-bad [--cut:var(--bad-bg)]'} />
+      <p className={`font-print text-2xl leading-tight ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? react[grade.notice] : good ? cheer : react.wrong}</p>
+    </div>
+  )
+}
+
+function Explanation({ ex, grade, answer, lang }: { ex: Exercise; grade: Grade; answer: Answer | null; lang: Lang }) {
+  const { t } = useStore()
   const toNative = ex.type === 'translate' && ex.to === 'native'
   const questionInNative = ex.type === 'listen' || ex.type === 'reading' || ex.type === 'choice'
   const solutionLang = toNative || questionInNative ? undefined : lang
@@ -120,11 +135,7 @@ function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; 
   const good = grade.correct
   const native = 'native' in ex ? ex.native : undefined
   return (
-    <section className={`rise grid gap-3 px-5 pt-4 pb-4 ${good ? 'bg-good-bg' : 'bg-bad-bg'}`}>
-      <div className="flex items-center gap-3" role="status">
-        <Tito mood={good ? 'open' : 'ball'} className={`${good ? 'unroll w-20 text-good [--cut:var(--good-bg)]' : 'w-11 text-bad [--cut:var(--bad-bg)]'}`} />
-        <p className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? react[grade.notice] : good ? cheer : react.wrong}</p>
-      </div>
+    <section aria-label={t(good ? 'answerIs' : 'whyTitle')} className="grid gap-3 px-5 pt-1 pb-5 empty:hidden">
       {ex.type !== 'match' && ex.type !== 'write' && (!good || grade.notice || typed || solutionLang) && (
         <div>
           {!good && <p className="text-base text-muted">{t('answerIs')}</p>}
@@ -137,9 +148,8 @@ function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; 
           {native && ex.type === 'dictation' && <p className="text-muted">{native}</p>}
         </div>
       )}
-      {!good && <div className="grid gap-2 rounded-xl bg-surface p-4"><h2 className="font-bold">{t('whyTitle')}</h2>{grade.note && <p>{grade.note}</p>}<Rule ex={ex} lang={lang} /></div>}
+      {!good && <div className="grid gap-2 rounded-xl border-2 border-bad bg-surface p-4"><h2 className="font-bold">{t('whyTitle')}</h2>{grade.note && <p>{grade.note}</p>}<Rule ex={ex} lang={lang} /></div>}
       {good && ex.type !== 'write' && <details className="text-base"><summary className="flex min-h-11 w-fit items-center font-bold text-link underline underline-offset-4">{t('seeRule')}</summary><div className="grid gap-2 pb-2"><Rule ex={ex} lang={lang} /></div></details>}
-      {children}
     </section>
   )
 }
