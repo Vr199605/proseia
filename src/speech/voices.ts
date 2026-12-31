@@ -27,17 +27,22 @@ export function rankVoices<V extends Voice>(all: V[], lang: Lang, online = true)
     const at = PREFERRED[lang].findIndex((l) => l.toLowerCase() === tag(v))
     return [isNovelty(v) ? 1 : 0, !online && !v.localService ? 1 : 0, at < 0 ? 1 : 0, GOOD.test(`${v.name} ${v.voiceURI}`) ? 0 : 1, at < 0 ? 99 : at, v.localService ? 0 : 1]
   }
-  return all
+  const sorted = all
     .filter((v) => tag(v) === lang || tag(v).startsWith(`${lang}-`))
     .map((v, i) => ({ v, key: [...rank(v), i] }))
     .sort((a, b) => { const i = a.key.findIndex((x, n) => x !== b.key[n]); return i < 0 ? 0 : a.key[i]! - b.key[i]! })
     .map((x) => x.v)
+  // O iPhone lista a mesma voz duas vezes: fica só a melhor de cada nome + locale.
+  return sorted.filter((v, i) => sorted.findIndex((o) => same(o, v)) === i)
 }
+const same = (a: Voice, b: Voice) => a.name === b.name && tag(a) === tag(b)
 
 /** A voz escolhida pelo aluno, se ainda existir; senão, a melhor. */
 export function chooseVoice<V extends Voice>(all: V[], lang: Lang, preferred?: string, online = true): V | undefined {
   const ranked = rankVoices(all, lang, online)
-  return ranked.find((v) => v.voiceURI === preferred && (online || v.localService)) ?? ranked[0]
+  // A preferência salva pode apontar para a cópia descartada: vale o nome + locale.
+  const saved = all.find((v) => v.voiceURI === preferred)
+  return ranked.find((v) => saved && same(v, saved) && (online || v.localService)) ?? ranked[0]
 }
 
 /** Frases longas viram trechos: o Chrome corta falas compridas no meio. */
