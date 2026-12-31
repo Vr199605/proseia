@@ -3,7 +3,7 @@ import { Button, FullMessage, Listen } from '../components/ui'
 import { Tito } from '../components/Tito'
 import type { Exercise, Lang } from '../content/schema'
 import { dueIds, LEARNED_DAYS, REVIEW_SIZE, type Card } from '../engine/review'
-import { advance, isDone, isRetrying, resultOf, startSession, type Outcome } from '../engine/session'
+import { advance, isDone, isRetrying, justGrew, resultOf, startSession, type Outcome } from '../engine/session'
 import { addDay, localDay } from '../engine/streak'
 import { needsAudio, needsMic } from '../exercises'
 import { summary } from '../exercises/summary'
@@ -110,5 +110,5 @@ export function ReviewScreen({ ids, lang }: { ids: string[]; lang: Lang }) {
     window.scrollTo(0, 0)
     if (isDone(next) && resultOf(next).graded > 0) finishReview()
   }
-  return <Step key={`${session.queue[0]}${session.position}`} ex={ex} lang={lang} seed={`${seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} onStep={step} exit="caderno" />
+  return <Step key={`${session.queue[0]}${session.position}`} ex={ex} lang={lang} seed={`${seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} grew={justGrew(session)} onStep={step} exit="caderno" />
 }

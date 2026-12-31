@@ -3,7 +3,7 @@ import { Icon } from '../components/Icons'
 import { Tito } from '../components/Tito'
 import { Button, FullMessage, Listen, Notice } from '../components/ui'
 import type { Exercise, Lang, Lesson, Unit } from '../content/schema'
-import { advance, isDone, isRetrying, resultOf, startSession, type Outcome, type Result } from '../engine/session'
+import { advance, isDone, isRetrying, justGrew, resultOf, startSession, type Outcome, type Result } from '../engine/session'
 import { gradeExercise, type Answer, type Grade } from '../engine/grade'
 import { QUALITY } from '../engine/review'
 import { diffWords } from '../engine/text'
@@ -44,7 +44,7 @@ export function LessonScreen({ unit, lesson }: { unit: Unit; lesson: Lesson }) {
       setResult(r)
     } else setActive(next)
   }
-  return <Step key={session.position} ex={ex} lang={unit.lang} seed={`${run.seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} onStep={step} saved={run.pending} onPending={(pending) => { const now = { ...run, pending }; setRun(now); setActive(now) }} />
+  return <Step key={session.position} ex={ex} lang={unit.lang} seed={`${run.seed}:${session.position}`} position={session.position} total={session.queue.length} retry={isRetrying(session)} grew={justGrew(session)} onStep={step} saved={run.pending} onPending={(pending) => { const now = { ...run, pending }; setRun(now); setActive(now) }} />
 }
 
 /** O barbante estica conforme a lição avança, e o Tito rola por ele. */
@@ -62,7 +62,7 @@ function StringProgress({ position, total }: { position: number; total: number }
   )
 }
 
-export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 'trilha', saved, onPending }: { saved?: Pending; onPending?(p: Pending): void; ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
+export function Step({ ex, lang, seed, position, total, retry, grew, onStep, exit = 'trilha', saved, onPending }: { grew: boolean; saved?: Pending; onPending?(p: Pending): void; ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
   const { t, native, settings } = useStore()
   const [answer, setAnswer] = useState<Answer | null>(saved?.answer ?? null)
   const [grade, setGrade] = useState<Grade | null>(() => (saved?.checked ? gradeExercise(ex, saved.answer, lang, native) : null))
@@ -92,7 +92,8 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
       </header>
       <main className={`flex flex-col gap-5 px-5 pt-5 ${grade ? 'pb-4' : 'flex-1 pb-8'}`}>
         <div>
-          {retry && <p className="mb-1 font-bold text-link">{REACT[settings.ui].retry}</p>}
+          {retry && <p role="status" className="mb-3 rounded-xl bg-pick px-4 py-3 font-bold">{REACT[settings.ui].retry}. {t('backAgain')}</p>}
+          {grew && !retry && <p role="status" className="mb-3 rounded-xl bg-pick px-4 py-3 font-bold">{t('willReturn', { n: total })}</p>}
           <h1 ref={heading} tabIndex={-1} className="font-print text-xl text-ink outline-none">{t(instructionKey(ex), { lang: ex.type === 'translate' && ex.to === 'native' ? t(`lang_${native}`) : langName })}</h1>
         </div>
         {audioFail && !grade && <Notice tone="bad">{t('audioError')}</Notice>}

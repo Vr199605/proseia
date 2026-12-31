@@ -42,6 +42,9 @@ export function advance(s: Session, outcome: Outcome): Session {
 export const isDone = (s: Session) => s.position >= s.queue.length
 export const isRetrying = (s: Session) => !isDone(s) && s.position >= s.retryFrom
 
+/** A questão anterior foi errada e entrou de novo no fim: o total acabou de aumentar. */
+export const justGrew = (s: Session) => s.position > 0 && s.position <= s.retryFrom && s.first[s.queue[s.position - 1]!] === 'wrong'
+
 export function resultOf(s: Session): Result {
   const entries = Object.entries(s.first)
   const correct = entries.filter(([, o]) => o === 'correct').length
