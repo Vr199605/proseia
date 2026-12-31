@@ -71,7 +71,6 @@ export function WelcomeScreen() {
               <h2 className="mt-6 font-print text-2xl">{t('whichCourse')}</h2>
               <div className="mt-3 max-w-md"><CourseList /></div>
               <p className="mt-3 max-w-md">{t('explainedInPt')}</p>
-              <p className="mt-3 max-w-md font-bold">{t('soon')}</p>
               <button type="button" onClick={() => document.getElementById('experimente')?.scrollIntoView()} className="mt-2 min-h-11 font-bold underline underline-offset-4">{t('tryTitle')}</button>
             </div>
           </div>

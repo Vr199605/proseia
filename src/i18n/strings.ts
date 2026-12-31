@@ -1,7 +1,6 @@
 const pt = {
   tagline: 'Enrolou? A gente desenrola.',
   photoAlt: "Foto de Victor Ricardo",
-  soon: "Vêm atualizações: o italiano vai ganhar mais conteúdo.",
   oneUnit: "1ª unidade do A1",
   range: "{a} ao {b}",
   oneLevel: "{a} completo",
@@ -212,7 +211,6 @@ type Dict = Record<Key, string>
 const en: Dict = {
   tagline: 'Tongue-tied? We untangle it.',
   photoAlt: "Photo of Victor Ricardo",
-  soon: "Updates are coming: Italian will get more content.",
   oneUnit: "Unit 1 of A1",
   range: "{a} to {b}",
   oneLevel: "{a} complete",
@@ -421,7 +419,6 @@ const en: Dict = {
 const es: Dict = {
   tagline: '¿Se te enredó? Lo desenredamos.',
   photoAlt: "Foto de Victor Ricardo",
-  soon: "Vienen actualizaciones: el italiano tendrá más contenido.",
   oneUnit: "1ª unidad del A1",
   range: "{a} al {b}",
   oneLevel: "{a} completo",
