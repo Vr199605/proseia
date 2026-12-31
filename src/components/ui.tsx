@@ -20,6 +20,7 @@ export function Button({ look = 'main', className = '', type = 'button', ...p }:
 const MIN_PLAYING = 900
 /** Encerra na hora o "tocando" que só está sendo mantido visível, quando outro botão começa. */
 let dropLinger: (() => void) | null = null
+let latest = 0
 
 /** Botão de áudio. Enquanto toca, vira um botão de parar. Sem voz e sem arquivo, explica em vez de sumir calado. */
 export function Listen({ text, lang, slow, label, onFail, big, auto, audioUrl, context, lines }: { text: string; lang: Lang; slow?: boolean; label?: string; onFail?: () => void; big?: boolean; auto?: boolean; audioUrl?: string; context?: string; lines?: { text: string; audioUrl?: string }[] }) {
@@ -36,11 +37,13 @@ export function Listen({ text, lang, slow, label, onFail, big, auto, audioUrl, c
     dropLinger?.(); dropLinger = null
     setFailed(false); setPlaying(true); busy.current = true
     const started = Date.now()
+    const order = ++latest
     const end = () => {
       if (run.current !== mine) return
       busy.current = false
       const rest = MIN_PLAYING - (Date.now() - started)
-      if (rest <= 0) return setPlaying(false)
+      // Se outro botão já começou, este volta ao normal na hora: nunca dois "tocando".
+      if (rest <= 0 || order !== latest) return setPlaying(false)
       const timer = setTimeout(() => { if (run.current === mine) off() }, rest)
       dropLinger = () => { clearTimeout(timer); off() }
     }
@@ -61,7 +64,8 @@ export function Listen({ text, lang, slow, label, onFail, big, auto, audioUrl, c
   const name = label ?? (slow ? t('slow') : t('listen'))
   if (!available)
     return big ? <button type="button" disabled title={t('noSpeech')} className="inline-flex min-h-14 items-center gap-2 rounded-2xl border-2 border-line px-5 font-bold text-muted"><Icon name="sound" size={28} />{name}</button> : null
-  const toggle = () => { if (!playing) return play(); run.current++; off(); hush() }
+  // Com a fala já encerrada (estado só mantido visível), tocar de novo repete.
+  const toggle = () => { if (!busy.current) return play(); run.current++; off(); hush() }
   const icon = playing ? 'stop' : slow ? 'slow' : 'sound'
   if (big)
     // Os dois textos ocupam a mesma célula: o botão não muda de tamanho nem empurra o vizinho.
