@@ -24,14 +24,23 @@ describe('nivelamento', () => {
     expect(p.lo).toBe(n)
     expect(p.asked.length).toBeLessThanOrEqual(12)
   })
-  it.each([[1, 3], [8, 12], [16, 15], [24, 15], [32, 18], [40, 18], [48, 18]])('com %i unidades, o limite anunciado é %i e nunca é passado', (n, max) => {
-    expect(maxQuestions(n)).toBe(max)
-    for (let known = 0; known <= n; known++) {
-      let p = { ...startPlacement(units), hi: n }
-      // Pior caso: um erro (ou acerto) contrário em cada rodada.
-      while (!placementDone(p)) p = answerPlacement(p, 'x', p.right + p.wrong === 0 ? probe(p) > known : probe(p) <= known)
-      expect(p.lo).toBe(known)
-      expect(p.asked.length).toBeLessThanOrEqual(max)
+  const course = (levels: number) => Array.from({ length: levels }, (_, l) => units.map((u) => ({ ...u, id: `${l}-${u.id}`, level: (['a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const)[l]! }))).flat()
+  it('começa na primeira unidade do A1, com pergunta leve', () => {
+    const all = course(6)
+    const q = placementQuestion(startPlacement(all), all, 's')
+    expect(q.id.startsWith(all[0]!.id.slice(2))).toBe(true)
+    expect(['gap', 'build']).toContain(q.type)
+  })
+  it.each([1, 2, 6])('curso com %i níveis: acha todos os pontos sem passar do total anunciado', (levels) => {
+    const all = course(levels)
+    for (let known = 0; known <= all.length; known++) {
+      // Com e sem um descuido na primeira pergunta.
+      for (const slip of [false, true]) {
+        let p = startPlacement(all)
+        while (!placementDone(p)) p = answerPlacement(p, 'x', probe(p) <= known && !(slip && p.asked.length === 0))
+        expect(p.lo).toBe(known)
+        expect(p.asked.length).toBeLessThanOrEqual(maxQuestions(all))
+      }
     }
   })
   it('um descuido não derruba o resultado', () => expect(take(6, true).lo).toBe(6))

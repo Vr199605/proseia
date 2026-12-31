@@ -37,7 +37,7 @@ export function StartScreen() {
       <Tito mood="ball" className="w-24 text-ink [--cut:var(--ground)]" />
       <h1 className="font-print text-3xl leading-tight">{t('placeTitle')}</h1>
       <button type="button" className={`${card} bg-manga`} onClick={() => { setPlacement(0); go('trilha') }}><span className="block font-print text-2xl">{t('placeZero')}</span>{t('placeZeroHint')}</button>
-      <button type="button" className={`${card} bg-ceu`} onClick={() => go('nivelamento')}><span className="block font-print text-2xl">{t('placeTest')}</span>{t('placeTestHint', { n: maxQuestions(typeof units === 'string' ? 1 : units.length) })}</button>
+      <button type="button" className={`${card} bg-ceu`} onClick={() => go('nivelamento')}><span className="block font-print text-2xl">{t('placeTest')}</span>{t('placeTestHint', { n: typeof units === 'string' ? 1 : maxQuestions(units) })}</button>
     </main>
   )
 }
@@ -84,7 +84,7 @@ export function PlacementScreen({ units }: { units: Unit[] }) {
     <form className="mx-auto flex min-h-dvh max-w-xl flex-col" onSubmit={(e) => { e.preventDefault(); if (hasContent(answer)) next(answer) }}>
       <header className="flex items-center gap-3 border-b-3 border-string px-3 py-2">
         <button type="button" onClick={() => go(settings.course && placed[settings.course] !== undefined ? 'ajustes' : 'comecar')} aria-label={t('back')} className="grid size-11 place-items-center rounded-full hover:bg-pick"><Icon name="close" /></button>
-        <p className="flex-1 font-bold">{t('placeName')}</p><p className="text-muted">{t('placeQ', { n: state.asked.length + 1 })}</p>
+        <p className="flex-1 font-bold">{t('placeName')}</p><p className="text-right leading-tight text-muted">{t('placeQ', { n: state.asked.length + 1, max: maxQuestions(units) })}<span className="block text-sm">{t('placeShort')}</span></p>
       </header>
       <main className="flex flex-1 flex-col gap-5 px-5 pt-5 pb-8">
         <h1 ref={heading} tabIndex={-1} className="font-print text-xl outline-none">{t(instructionKey(ex), { lang: t(`lang_${units[0]!.lang}`) })}</h1>
