@@ -53,8 +53,8 @@ export function Options({ items, answer, seed, locked, value, onChange, label, l
         return (
           <label key={o} className={`flex min-h-13 items-center gap-3 rounded-xl border-2 px-4 py-2.5 text-lg leading-snug transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-link ${state}`}>
             <input ref={(el) => { refs.current[i] = el }} type="radio" name={name} checked={on} onChange={() => onChange(o)} aria-describedby={mark ? `${name}-${i}` : undefined} className="size-5 shrink-0 accent-[var(--ink)] outline-none" />
-            <span lang={lang} className="flex-1">{o}</span>
-            {mark && <span id={`${name}-${i}`} aria-hidden="true" className={`flex shrink-0 items-center gap-1 text-sm font-bold ${o === answer ? 'text-good' : 'text-bad'}`}><Icon name={o === answer ? 'check' : 'close'} size={18} />{mark}</span>}
+            <span className="min-w-0 flex-1 break-words"><span lang={lang} className="block">{o}</span>
+            {mark && <span id={`${name}-${i}`} aria-hidden="true" className={`flex items-center gap-1 text-sm font-bold ${o === answer ? 'text-good' : 'text-bad'}`}><Icon name={o === answer ? 'check' : 'close'} size={18} />{mark}</span>}</span>
           </label>
         )
       })}
