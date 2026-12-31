@@ -28,7 +28,7 @@ export function VocabScreen({ units }: { units: Unit[] }) {
         {found.map((v) => (
           <li key={v.unit.id + v.term} className="flex items-start gap-2 py-3">
             <Listen text={v.term} lang={v.unit.lang} audioUrl={v.audioUrl} />
-            <div className="flex-1 pt-1.5"><p><strong lang={v.unit.lang} className="text-lg">{v.term}</strong> <span className="text-muted">{v.native}</span></p><p lang={v.unit.lang}>{v.example.target}</p><p className="text-base text-muted">{v.example.native}</p></div>
+            <div className="flex-1 pt-1.5"><p><strong lang={v.unit.lang} className="text-lg">{v.term}</strong> <span className="text-muted">{v.native}</span></p><div className="flex items-center gap-1"><div className="flex-1"><p lang={v.unit.lang}>{v.example.target}</p><p className="text-base text-muted">{v.example.native}</p></div><Listen text={v.example.target} lang={v.unit.lang} audioUrl={v.example.audioUrl} /></div></div>
           </li>
         ))}
       </ul>
@@ -90,8 +90,11 @@ export function DialogueScreen({ unit }: { unit: Unit }) {
       <h1 className="font-print text-3xl">{d.title}</h1>
       <p className="mt-1">{d.setting}</p>
       <label className="mt-3 flex min-h-11 w-fit items-center gap-3"><input id="traducao" type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} className="size-5 accent-[var(--ink)]" />{t('showTranslation')}</label>
+      <div className="mt-3 flex flex-wrap gap-2.5">
+        {[false, true].map((slow) => <Listen key={String(slow)} big slow={slow} label={slow ? undefined : t('playAll')} context={d.title} text={d.lines.map((l) => l.text).join(' ')} lines={d.lines} lang={unit.lang} />)}
+      </div>
       <ol className="mt-3 grid gap-3">
-        {d.lines.map((l, i) => <li key={i}><Bubble who={l.who} text={l.text} mine={l.who === me} lang={unit.lang}><Listen text={l.text} lang={unit.lang} audioUrl={l.audioUrl} /></Bubble>{show && <p className={`max-w-[88%] px-1 pt-0.5 text-base text-muted ${l.who === me ? 'ml-auto text-right' : ''}`}>{l.native}</p>}</li>)}
+        {d.lines.map((l, i) => <li key={i}><Bubble who={l.who} text={l.text} mine={l.who === me} lang={unit.lang}><span className="flex shrink-0"><Listen text={l.text} lang={unit.lang} audioUrl={l.audioUrl} /><Listen slow text={l.text} lang={unit.lang} audioUrl={l.audioUrl} /></span></Bubble>{show && <p className={`max-w-[88%] px-1 pt-0.5 text-base text-muted ${l.who === me ? 'ml-auto text-right' : ''}`}>{l.native}</p>}</li>)}
       </ol>
     </div>
   )
