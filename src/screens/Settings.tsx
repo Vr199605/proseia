@@ -5,6 +5,7 @@ import { lessonTotal } from '../content'
 import { go } from '../router'
 import { useStore } from '../store'
 import type { Settings } from '../storage/db'
+import { VoiceSettings } from './VoiceSettings'
 import { UiLangPicker } from './Welcome'
 
 function Toggle({ id, label, hint, on, onChange, disabled }: { id: string; label: string; hint: string; on: boolean; onChange(v: boolean): void; disabled: boolean }) {
@@ -34,6 +35,7 @@ export function SettingsScreen() {
         <Toggle id="ouvir" label={t('audioOn')} hint={t(canSpeak() ? 'audioHint' : 'noAudio')} on={settings.audio} disabled={!canSpeak()} onChange={(audio) => setSettings({ audio })} />
         <Toggle id="falar" label={t('micOn')} hint={t(canRecognize() ? 'micHint' : 'noMic')} on={settings.mic} disabled={!canRecognize()} onChange={(mic) => setSettings({ mic })} />
       </section>
+      <VoiceSettings />
       {settings.course === 'pt' && <fieldset className={box}><legend className="float-left mb-1 w-full font-bold">{t('explainSetting')}</legend><div className="clear-both flex flex-wrap gap-x-6">{([['en', 'English'], ['es', 'Español']] as const).map(([v, l]) => <label key={v} className="flex min-h-11 items-center gap-2"><input id={`explica-${v}`} type="radio" name="explica" checked={settings.explain === v} onChange={() => setSettings({ explain: v })} className="size-5 accent-[var(--ink)]" />{l}</label>)}</div>{native !== settings.explain && <div className="clear-both pt-2"><Notice>{t('explainLocked', { lang: native === 'es' ? 'Español' : 'English' })}</Notice></div>}</fieldset>}
       {settings.course && lessonTotal(settings.course) > 6 && <section className={`grid gap-3 ${box}`}><h2 className="font-bold">{t('placeName')}</h2><p>{t('placeRedoHint')}</p><Button look="soft" className="justify-self-start" onClick={() => go('nivelamento')}>{t('placeRedo')}</Button></section>}
       <section className="grid gap-3 py-5">

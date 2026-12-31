@@ -53,7 +53,7 @@ function Translate({ ex, lang, value, onChange, locked, exam }: P<'translate'>) 
   const source = ex.to === 'native' ? lang : undefined
   return (
     <>
-      <div className="flex items-start gap-2"><Prompt lang={source}>{ex.source}</Prompt>{ex.to === 'native' && !exam && <Listen text={ex.source} lang={lang} />}</div>
+      <div className="flex items-start gap-2"><Prompt lang={source}>{ex.source}</Prompt>{ex.to === 'native' && !exam && <Listen text={ex.source} lang={lang} audioUrl={ex.audioUrl} />}</div>
       <TypeBox value={textOf(value)} onChange={(v) => onChange(asText(v))} locked={locked} lang={ex.to === 'target' ? lang : native} />
     </>
   )
@@ -108,15 +108,15 @@ function Match({ ex, lang, seed, locked, value, onChange, onSubmit }: P<'match'>
   return <><div className="grid grid-cols-2 gap-2.5">{col('a', left)}{col('b', right)}</div><p role="status" className="min-h-6 text-bad">{bad && REACT[ui].pairWrong}</p></>
 }
 
-function Audio({ text, lang, onAudioFail }: { text: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {
-  return <div className="flex flex-wrap gap-2.5"><Listen big auto text={text} lang={lang} onFail={onAudioFail} /><Listen big slow text={text} lang={lang} onFail={onAudioFail} /></div>
+function Audio({ text, audioUrl, lang, onAudioFail }: { text: string; audioUrl?: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {
+  return <div className="flex flex-wrap gap-2.5"><Listen big auto text={text} audioUrl={audioUrl} lang={lang} onFail={onAudioFail} /><Listen big slow text={text} audioUrl={audioUrl} lang={lang} onFail={onAudioFail} /></div>
 }
 
 function Dictation({ ex, lang, value, onChange, locked, onAudioFail }: P<'dictation'>) {
-  return <><Audio text={ex.audio} lang={lang} onAudioFail={onAudioFail} /><TypeBox value={textOf(value)} onChange={(v) => onChange(asText(v))} locked={locked} lang={lang} /></>
+  return <><Audio text={ex.audio} audioUrl={ex.audioUrl} lang={lang} onAudioFail={onAudioFail} /><TypeBox value={textOf(value)} onChange={(v) => onChange(asText(v))} locked={locked} lang={lang} /></>
 }
 function ListenChoice({ ex, value, onChange, onAudioFail, ...p }: P<'listen'>) {
-  return <><Audio text={ex.audio} lang={p.lang} onAudioFail={onAudioFail} /><Prompt>{ex.question}</Prompt><Options {...p} lang={undefined} items={useItems(ex)} answer={ex.answer} label={ex.question} value={textOf(value)} onChange={(v) => onChange(asText(v))} /></>
+  return <><Audio text={ex.audio} audioUrl={ex.audioUrl} lang={p.lang} onAudioFail={onAudioFail} /><Prompt>{ex.question}</Prompt><Options {...p} lang={undefined} items={useItems(ex)} answer={ex.answer} label={ex.question} value={textOf(value)} onChange={(v) => onChange(asText(v))} /></>
 }
 
 const MIC: Record<MicProblem, Key> = { denied: 'micDenied', silent: 'micSilent', fail: 'micFail' }
@@ -140,7 +140,7 @@ function Speak({ ex, lang, locked, value, onChange, onSubmit, exam }: P<'speak'>
   }
   return (
     <>
-      <div><div className="flex items-start gap-2"><Prompt lang={lang}>{ex.text}</Prompt>{!exam && <Listen text={ex.text} lang={lang} />}</div><p className="mt-1 text-muted">{ex.native}</p></div>
+      <div><div className="flex items-start gap-2"><Prompt lang={lang}>{ex.text}</Prompt>{!exam && <Listen text={ex.text} lang={lang} audioUrl={ex.audioUrl} />}</div><p className="mt-1 text-muted">{ex.native}</p></div>
       {!locked && <button type="button" aria-pressed={state.on} onClick={() => (state.on ? rec.current?.stop() : void start())} className={`flex min-h-20 w-full items-center justify-center gap-3 rounded-2xl border-2 border-print text-xl font-bold text-print ${state.on ? 'bg-rosa' : 'bg-ceu'}`}><Icon name="mic" size={32} />{state.on ? t('stop') : t('record')}</button>}
       <div role="status" className="min-h-7">
         {state.on && t('recording')}
@@ -167,7 +167,7 @@ function Dialogue({ ex, value, onChange, ...p }: P<'dialogue'>) {
     <>
       <p className="text-lg">{ex.situation}</p>
       <div className="grid gap-2">
-        {ex.lines.map((l, i) => <Bubble key={i} {...l} lang={p.lang} mine={l.who === you}><Listen text={l.text} lang={p.lang} /></Bubble>)}
+        {ex.lines.map((l, i) => <Bubble key={i} {...l} lang={p.lang} mine={l.who === you}><Listen text={l.text} lang={p.lang} audioUrl={l.audioUrl} /></Bubble>)}
         {p.locked && ex.followUp && <><Bubble who={you} text={ex.answer} mine lang={p.lang} /><Bubble {...ex.followUp} lang={p.lang} /></>}
       </div>
       <Options {...p} items={useItems(ex)} answer={ex.answer} label={ex.situation} value={textOf(value)} onChange={(v) => onChange(asText(v))} />

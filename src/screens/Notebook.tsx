@@ -20,7 +20,7 @@ export function useReviewable() {
   const { settings, exercises } = useStore()
   return (ids: string[]) => ids.filter((id) => {
     const ex = exercises.get(id)
-    return ex && !(needsAudio(ex) && !(settings.audio && canSpeak())) && !(needsMic(ex) && !(settings.mic && canRecognize()))
+    return ex && !(needsAudio(ex) && !(settings.audio && (canSpeak() || ex.audioUrl))) && !(needsMic(ex) && !(settings.mic && canRecognize()))
   })
 }
 

@@ -11,7 +11,9 @@ export const ICONS = ['sun', 'mirror', 'globe', 'tools', 'key', 'suitcase', 'hou
 
 const text = z.string().trim().min(1)
 
-const pair = z.strictObject({ target: text, native: text })
+/** Áudio gravado opcional (ex.: "/audio/en/a1/u1-d1.mp3"). Sem ele, o app usa a voz do aparelho. */
+const audioUrl = text.optional()
+const pair = z.strictObject({ target: text, native: text, audioUrl })
 const whySchema = z.strictObject({ rule: text, example: pair })
 /** Opção errada com a explicação do engano específico. */
 const wrongOption = z.strictObject({ text, note: text.optional() })
@@ -21,6 +23,7 @@ const base = {
   id: text,
   skill: z.enum(['reading', 'listening', 'grammar', 'writing', 'speaking']),
   why: whySchema,
+  audioUrl,
 }
 const picks = { question: text, answer: text, wrong: z.array(wrongOption).min(1).max(4) }
 const typed = { accepted: z.array(text).min(1), traps: z.array(trap).default([]) }
@@ -35,7 +38,7 @@ export const exerciseSchema = z.discriminatedUnion('type', [
   z.strictObject({ ...base, type: z.literal('listen'), audio: text, ...picks }),
   z.strictObject({ ...base, type: z.literal('speak'), text, native: text }),
   z.strictObject({ ...base, type: z.literal('reading'), title: text, text, ...picks }),
-  z.strictObject({ ...base, type: z.literal('dialogue'), situation: text, lines: z.array(z.strictObject({ who: text, text })).min(1), followUp: z.strictObject({ who: text, text }).optional(), answer: text, wrong: picks.wrong }),
+  z.strictObject({ ...base, type: z.literal('dialogue'), situation: text, lines: z.array(z.strictObject({ who: text, text, audioUrl })).min(1), followUp: z.strictObject({ who: text, text }).optional(), answer: text, wrong: picks.wrong }),
   z.strictObject({ ...base, type: z.literal('fix'), wrongSentence: text, native: text, ...typed }),
   z.strictObject({ ...base, type: z.literal('write'), task: text, minWords: z.number().int().positive(), model: text, checklist: z.array(text).min(2) }),
 ])
@@ -61,7 +64,7 @@ export const unitObject = z.strictObject({
   number: z.number().int().min(1).max(8),
   title: text,
   objective: text,
-  vocabulary: z.array(z.strictObject({ term: text, native: text, example: pair, lesson: z.number().int().min(1).max(5) })).min(10),
+  vocabulary: z.array(z.strictObject({ term: text, native: text, audioUrl, example: pair, lesson: z.number().int().min(1).max(5) })).min(10),
   grammar: z.array(z.strictObject({
     id: text,
     title: text,
@@ -73,7 +76,7 @@ export const unitObject = z.strictObject({
   dialogue: z.strictObject({
     title: text,
     setting: text,
-    lines: z.array(z.strictObject({ who: text, text, native: text })).min(4),
+    lines: z.array(z.strictObject({ who: text, text, native: text, audioUrl })).min(4),
   }),
   lessons: z.array(lessonSchema).length(6),
 })

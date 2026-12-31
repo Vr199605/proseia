@@ -27,7 +27,7 @@ export function VocabScreen({ units }: { units: Unit[] }) {
       <ul className="mt-2 divide-y divide-line">
         {found.map((v) => (
           <li key={v.unit.id + v.term} className="flex items-start gap-2 py-3">
-            <Listen text={v.term} lang={v.unit.lang} />
+            <Listen text={v.term} lang={v.unit.lang} audioUrl={v.audioUrl} />
             <div className="flex-1 pt-1.5"><p><strong lang={v.unit.lang} className="text-lg">{v.term}</strong> <span className="text-muted">{v.native}</span></p><p lang={v.unit.lang}>{v.example.target}</p><p className="text-base text-muted">{v.example.native}</p></div>
           </li>
         ))}
@@ -68,7 +68,7 @@ export function GrammarScreen({ units }: { units: Unit[] }) {
                     <tbody>{g.table.rows.map((r) => <tr key={r[0]} className="border-b border-line">{r.map((c, j) => j === 0 ? <th key={j} scope="row" className="py-2 pr-3 font-normal text-muted">{c}</th> : <td key={j} lang={u.lang} className="py-2 pr-3 font-semibold">{c}</td>)}</tr>)}</tbody>
                   </table></div>
                 )}
-                <ul className="grid gap-1">{g.examples.map((e) => <li key={e.target} className="flex items-center gap-1"><Listen text={e.target} lang={u.lang} /><p><span lang={u.lang} className="font-semibold">{e.target}</span><br /><span className="text-muted">{e.native}</span></p></li>)}</ul>
+                <ul className="grid gap-1">{g.examples.map((e) => <li key={e.target} className="flex items-center gap-1"><Listen text={e.target} lang={u.lang} audioUrl={e.audioUrl} /><p><span lang={u.lang} className="font-semibold">{e.target}</span><br /><span className="text-muted">{e.native}</span></p></li>)}</ul>
                 {g.watchOut && <p className="rounded-xl bg-rosa px-4 py-3 text-print"><strong>{t('watchOut')}:</strong> {g.watchOut}</p>}
               </div>
             </details>
@@ -91,7 +91,7 @@ export function DialogueScreen({ unit }: { unit: Unit }) {
       <p className="mt-1">{d.setting}</p>
       <label className="mt-3 flex min-h-11 w-fit items-center gap-3"><input id="traducao" type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} className="size-5 accent-[var(--ink)]" />{t('showTranslation')}</label>
       <ol className="mt-3 grid gap-3">
-        {d.lines.map((l, i) => <li key={i}><Bubble who={l.who} text={l.text} mine={l.who === me} lang={unit.lang}><Listen text={l.text} lang={unit.lang} /></Bubble>{show && <p className={`max-w-[88%] px-1 pt-0.5 text-base text-muted ${l.who === me ? 'ml-auto text-right' : ''}`}>{l.native}</p>}</li>)}
+        {d.lines.map((l, i) => <li key={i}><Bubble who={l.who} text={l.text} mine={l.who === me} lang={unit.lang}><Listen text={l.text} lang={unit.lang} audioUrl={l.audioUrl} /></Bubble>{show && <p className={`max-w-[88%] px-1 pt-0.5 text-base text-muted ${l.who === me ? 'ml-auto text-right' : ''}`}>{l.native}</p>}</li>)}
       </ol>
     </div>
   )

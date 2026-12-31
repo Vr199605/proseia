@@ -21,7 +21,7 @@ export function LessonScreen({ unit, lesson }: { unit: Unit; lesson: Lesson }) {
   const byId = useMemo(() => new Map(lesson.exercises.map((e) => [e.id, e])), [lesson])
   const [run, setRun] = useState(() => {
     if (active?.lessonId === lesson.id && !isDone(active.session) && active.session.queue.every((id) => byId.has(id))) return active
-    const usable = lesson.exercises.filter((e) => !(needsAudio(e) && !(settings.audio && canSpeak())) && !(needsMic(e) && !(settings.mic && canRecognize())))
+    const usable = lesson.exercises.filter((e) => !(needsAudio(e) && !(settings.audio && (canSpeak() || e.audioUrl))) && !(needsMic(e) && !(settings.mic && canRecognize())))
     return { lessonId: lesson.id, seed: `${lesson.id}:${progress[lesson.id]?.times ?? 0}`, session: startSession(usable) }
   })
   // O resultado fica na entrada do histórico: sobrevive a recarregar e some ao sair da tela.
@@ -158,5 +158,5 @@ function Explanation({ ex, grade, answer, lang }: { ex: Exercise; grade: Grade; 
 export function Rule({ ex, lang }: { ex: Exercise; lang: Lang }) {
   const { t } = useStore()
   const { rule, example } = ex.why
-  return <><p>{rule}</p><div className="flex items-center gap-1 border-l-4 border-string pl-3"><div className="flex-1"><p className="text-sm text-muted">{t('example')}</p><p lang={lang} className="font-semibold">{example.target}</p><p className="text-muted">{example.native}</p></div><Listen text={example.target} lang={lang} /></div></>
+  return <><p>{rule}</p><div className="flex items-center gap-1 border-l-4 border-string pl-3"><div className="flex-1"><p className="text-sm text-muted">{t('example')}</p><p lang={lang} className="font-semibold">{example.target}</p><p className="text-muted">{example.native}</p></div><Listen text={example.target} lang={lang} audioUrl={example.audioUrl} /></div></>
 }

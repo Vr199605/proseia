@@ -1,10 +1,11 @@
 import { useState } from 'react'
+import { Listen } from '../components/ui'
 import type { UiLang } from '../i18n/strings'
 import { CHEERS } from '../i18n/cheers'
 import { useStore } from '../store'
 
 /** Um exercício de amostra para a capa. Quem lê em português treina inglês; os outros, português. */
-const DEMO: Record<UiLang, { lang: string; before: string; after: string; options: [string, string]; right: string; why: string; example: string }> = {
+const DEMO: Record<UiLang, { lang: string; before: string; after: string; options: [string, string]; right: string; why: string; example: string; audioUrl?: string }> = {
   pt: { lang: 'en', before: 'She', after: 'coffee every day.', options: ['drink', 'drinks'], right: 'drinks', why: 'No presente, com he, she e it, o verbo ganha um s.', example: 'He works here.' },
   en: { lang: 'pt-BR', before: 'Eu', after: 'brasileiro.', options: ['estou', 'sou'], right: 'sou', why: 'Use “ser” for where you are from. “Estar” is for a state or a place at a given moment.', example: 'Ela é do Canadá.' },
   es: { lang: 'pt-BR', before: 'Eu', after: 'leite.', options: ['gosto', 'gosto de'], right: 'gosto de', why: 'En portugués, “gostar” pide la preposición “de”.', example: 'Ela gosta de música.' },
@@ -28,7 +29,7 @@ export function TryIt() {
         <div role="status">
           {word !== null && (
             <div className={`mt-4 rounded-xl px-4 py-3 ${right ? 'bg-folha' : 'bg-rosa'}`}>
-              <p className="font-print text-2xl">{right ? CHEERS[settings.ui][0] : t('whyTitle')}</p>
+              <div className="flex items-center gap-2"><p className="flex-1 font-print text-2xl">{right ? CHEERS[settings.ui][0] : t('whyTitle')}</p><Listen text={`${d.before} ${d.right} ${d.after}`} lang={d.lang === 'en' ? 'en' : 'pt'} audioUrl={d.audioUrl} /></div>
               <p className="mt-1 text-lg">{d.why}</p>
               <p className="mt-1">{t('example')}: <span lang={d.lang} className="font-bold">{d.example}</span></p>
               <button type="button" onClick={() => setPick(null)} className="mt-2 min-h-11 font-bold underline underline-offset-4">{t('tryRetry')}</button>

@@ -12,6 +12,7 @@ export const PREFERRED: Record<Lang, string[]> = {
 
 export type Voice = Pick<SpeechSynthesisVoice, 'name' | 'lang' | 'voiceURI' | 'localService'>
 
+export const isNovelty = (v: Voice) => NOVELTY.test(`${v.name} ${v.voiceURI}`)
 const tag = (v: Voice) => v.lang.replace('_', '-').toLowerCase()
 const GOOD = /natural|neural|premium|enhanced|aprimorad|mejorad|améliorée/i
 /** Vozes de brincadeira e robóticas da Apple: existem em vários idiomas, mas não servem para pronúncia. */
@@ -24,7 +25,7 @@ const NOVELTY = /eloquence|\b(albert|bad news|bahh|bells|boing|bubbles|cellos|fr
 export function rankVoices<V extends Voice>(all: V[], lang: Lang, online = true): V[] {
   const rank = (v: V) => {
     const at = PREFERRED[lang].findIndex((l) => l.toLowerCase() === tag(v))
-    return [NOVELTY.test(`${v.name} ${v.voiceURI}`) ? 1 : 0, !online && !v.localService ? 1 : 0, at < 0 ? 1 : 0, GOOD.test(`${v.name} ${v.voiceURI}`) ? 0 : 1, at < 0 ? 99 : at, v.localService ? 0 : 1]
+    return [isNovelty(v) ? 1 : 0, !online && !v.localService ? 1 : 0, at < 0 ? 1 : 0, GOOD.test(`${v.name} ${v.voiceURI}`) ? 0 : 1, at < 0 ? 99 : at, v.localService ? 0 : 1]
   }
   return all
     .filter((v) => tag(v) === lang || tag(v).startsWith(`${lang}-`))
