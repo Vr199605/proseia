@@ -17,6 +17,7 @@ import { LessonScreen } from './screens/Lesson'
 import { SettingsScreen } from './screens/Settings'
 import { DialogueScreen, GrammarScreen, VocabScreen } from './screens/Study'
 import { TrailScreen } from './screens/Trail'
+import { LegalScreen } from './screens/Trust'
 import { CoursesScreen, WelcomeScreen } from './screens/Welcome'
 import { StoreProvider, useStore } from './store'
 
@@ -67,6 +68,7 @@ function Routes() {
   const lessonId = route.startsWith('licao-') ? route.slice(6) : null
   const home = !settings.course || route === 'inicio' || (route === '' && Object.keys(progress).length === 0)
 
+  if (route === 'privacidade' || route === 'termos') return <LegalScreen page={route} />
   if (home) return <WelcomeScreen />
   // Trocar de curso não depende do conteúdo: é a saída quando ele não carrega.
   if (route === 'cursos' && typeof units === 'string') return <CoursesScreen />

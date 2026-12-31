@@ -5,6 +5,7 @@ import type { Lang } from '../content/schema'
 import { go } from '../router'
 import { useStore } from '../store'
 import { TryIt } from './TryIt'
+import { TrustSection } from './Trust'
 import type { UiLang } from '../i18n/strings'
 
 export function UiLangPicker() {
@@ -89,6 +90,7 @@ export function WelcomeScreen() {
           <div><h2 className="font-print text-3xl">{t('aboutTitle')}</h2><p className="mt-2 text-lg leading-relaxed">{t('about')}</p></div>
         </div>
       </section>
+      <TrustSection />
       <footer className="bg-print px-5 py-6 text-center text-white">{t('devBy')}</footer>
     </main>
   )
