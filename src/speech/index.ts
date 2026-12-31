@@ -28,6 +28,8 @@ if (typeof window !== 'undefined') {
   voices()
   window.addEventListener('online', refresh); window.addEventListener('offline', refresh)
   window.addEventListener('pagehide', () => hush())
+  // Sair da tela cala a fala. Roda antes de a tela nova montar, então não corta o áudio automático dela.
+  window.addEventListener('hashchange', () => hush())
 }
 export const subscribeVoices = (f: () => void) => { listeners.add(f); voices(); return () => void listeners.delete(f) }
 export const voicesVersion = () => version
@@ -44,6 +46,11 @@ export function voiceMissing(lang: Lang): Promise<boolean> {
   if (voices().length) return Promise.resolve(!voiceFor(lang))
   return new Promise((resolve) => setTimeout(() => resolve(!voiceFor(lang)), 2000))
 }
+
+export type AudioNotice = { kind: 'voice'; lang: Lang } | { kind: 'unsupported' } | { kind: 'failed' }
+let onNotice: ((n: AudioNotice) => void) | null = null
+export const watchNotices = (f: (n: AudioNotice) => void) => { onNotice = f; return () => { if (onNotice === f) onNotice = null } }
+export const notify = (n: AudioNotice) => onNotice?.(n)
 
 export const RATE = { normal: 0.95, slow: 0.7 }
 /** Arquivo gravado já está no ritmo certo: só o "Devagar" muda a velocidade, sem mudar o tom. */

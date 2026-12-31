@@ -1,5 +1,6 @@
 import { Component, useEffect, useState, type ReactNode } from 'react'
 import { Icon, type IconName } from './components/Icons'
+import { AudioNotice } from './components/AudioNotice'
 import { Button, FullMessage, Notice } from './components/ui'
 import type { Key } from './i18n/strings'
 import { TRUST } from './i18n/trust'
@@ -120,5 +121,5 @@ function Routes() {
 
 export function App() {
   useEffect(guardDoubleActions, [])
-  return <CrashGuard><StoreProvider fallback={<div className="min-h-dvh bg-manga" aria-busy="true" />}><Routes /></StoreProvider></CrashGuard>
+  return <CrashGuard><StoreProvider fallback={<div className="min-h-dvh bg-manga" aria-busy="true" />}><Routes /><AudioNotice /></StoreProvider></CrashGuard>
 }

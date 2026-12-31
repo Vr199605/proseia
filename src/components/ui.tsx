@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ComponentPropsWithRef, type ReactNode } from 'react'
 import type { Lang } from '../content/schema'
-import { canSpeak, hush, say } from '../speech'
+import { canSpeak, hush, notify, say, voiceMissing } from '../speech'
 import { useStore } from '../store'
 import { Icon } from './Icons'
 import { Tito } from './Tito'
@@ -16,31 +16,42 @@ export function Button({ look = 'main', className = '', type = 'button', ...p }:
   return <button type={type} className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 py-2.5 font-bold transition-[opacity,border-color] ${looks[look]} ${className}`} {...p} />
 }
 
-/** Botão de áudio. Some quando o navegador não tem voz. Enquanto toca, vira um botão de parar. */
-export function Listen({ text, lang, slow, label, onFail, big, auto }: { text: string; lang: Lang; slow?: boolean; label?: string; onFail?: () => void; big?: boolean; auto?: boolean }) {
+/** Botão de áudio. Enquanto toca, vira um botão de parar. Sem voz e sem arquivo, explica em vez de sumir calado. */
+export function Listen({ text, lang, slow, label, onFail, big, auto, audioUrl, context }: { text: string; lang: Lang; slow?: boolean; label?: string; onFail?: () => void; big?: boolean; auto?: boolean; audioUrl?: string; context?: string }) {
   const { t } = useStore()
   const [failed, setFailed] = useState(false)
   const [playing, setPlaying] = useState(false)
   /** Só o pedido mais recente deste botão pode mexer no estado. */
   const run = useRef(0)
+  const busy = useRef(false)
+  const available = canSpeak() || !!audioUrl
   const play = () => {
     const mine = ++run.current
-    setFailed(false); setPlaying(true)
-    const end = () => { if (run.current === mine) setPlaying(false) }
-    say(text, lang, slow).then(end, () => { if (run.current !== mine) return; end(); if (onFail) onFail(); else setFailed(true) })
+    setFailed(false); setPlaying(true); busy.current = true
+    const end = () => { if (run.current === mine) { setPlaying(false); busy.current = false } }
+    if (!audioUrl) void voiceMissing(lang).then((missing) => { if (missing && run.current === mine) notify({ kind: 'voice', lang }) })
+    say(text, lang, slow, audioUrl).then(end, () => {
+      if (run.current !== mine) return
+      end()
+      if (onFail) onFail(); else { setFailed(true); notify({ kind: 'failed' }) }
+    })
   }
   useEffect(() => {
-    if (auto && canSpeak()) play()
-    return () => { run.current++; if (auto) hush() }
-  }, [text, lang]) // eslint-disable-line
-  if (!canSpeak()) return null
+    if (auto && available) play()
+    return () => { run.current++; if (busy.current) { busy.current = false; hush() } setPlaying(false) }
+  }, [text, lang, audioUrl]) // eslint-disable-line
+  // Só o arquivo desta tela é baixado com antecedência.
+  useEffect(() => { if (audioUrl) { const file = new Audio(); file.preload = 'auto'; file.src = audioUrl } }, [audioUrl])
+  useEffect(() => { if (!available) notify({ kind: 'unsupported' }) }, [available])
   const name = label ?? (slow ? t('slow') : t('listen'))
+  if (!available)
+    return big ? <button type="button" disabled title={t('noSpeech')} className="inline-flex min-h-14 items-center gap-2 rounded-2xl border-2 border-line px-5 font-bold text-muted"><Icon name="sound" size={28} />{name}</button> : null
   const toggle = () => (playing ? hush() : play())
   const icon = playing ? 'stop' : slow ? 'slow' : 'sound'
   if (big)
-    return <button type="button" onClick={toggle} aria-pressed={playing} className={`inline-flex min-h-14 items-center gap-2 rounded-2xl border-2 px-5 font-bold ${playing ? 'border-print bg-manga text-print' : 'border-ink bg-surface hover:bg-pick'}`}><Icon name={icon} size={28} />{playing ? t('playing') : name}</button>
+    return <button type="button" onClick={toggle} aria-pressed={playing} aria-label={context ? `${playing ? t('stop') : name}: ${context}` : undefined} className={`inline-flex min-h-14 items-center gap-2 rounded-2xl border-2 px-5 font-bold ${playing ? 'border-print bg-manga text-print' : 'border-ink bg-surface hover:bg-pick'}`}><Icon name={icon} size={28} /><span className={playing ? 'motion-safe:animate-pulse' : ''}>{playing ? t('playing') : name}</span></button>
   return (
-    <button type="button" onClick={toggle} aria-pressed={playing} aria-label={`${playing ? t('stop') : name}: ${text}`} className={`inline-grid size-11 shrink-0 place-items-center rounded-full ${playing ? 'bg-manga text-print' : `hover:bg-pick hover:text-ink ${failed ? 'text-bad' : ''}`}`}>
+    <button type="button" onClick={toggle} aria-pressed={playing} aria-label={`${playing ? t('stop') : name}: ${text}`} className={`inline-grid size-11 shrink-0 place-items-center rounded-full ${playing ? 'bg-manga text-print motion-safe:animate-pulse' : `hover:bg-pick hover:text-ink ${failed ? 'text-bad' : ''}`}`}>
       <Icon name={icon} />
     </button>
   )
