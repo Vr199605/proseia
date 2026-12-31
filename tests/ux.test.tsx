@@ -26,3 +26,19 @@ describe('item 1: feedback no idioma da interface', () => {
     expect(REACT.pt.retry).toBe('De novo, sem pressa')
   })
 })
+
+describe('itens 10 e 13', () => {
+  it('voltar dos termos não trava quando o scrollTo devolve uma Promise (Chrome novo)', async () => {
+    const original = window.scrollTo
+    window.scrollTo = (() => Promise.resolve()) as unknown as typeof window.scrollTo
+    await open('termos', {}, { course: null })
+    await userEvent.click(await screen.findByRole('button', { name: 'Voltar' }))
+    expect(await screen.findByRole('heading', { name: 'O que você quer aprender?' })).toBeTruthy()
+    window.scrollTo = original
+  })
+  it('título da aba por tela', async () => {
+    await open('gramatica')
+    await screen.findByRole('heading', { name: 'Guia de gramática' })
+    expect(document.title).toBe('Proseia — Gramática')
+  })
+})
