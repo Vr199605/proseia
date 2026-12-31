@@ -43,6 +43,7 @@ const LINE = {
   settings: 'M4 7h9M19 7h1M4 17h1M11 17h9M16 4.500v5M8 14.500v5',
   sound: 'M4 9v6h4l5 4V5L8 9zM16 9q2 3 0 6M18.500 6.500q4 5.500 0 11',
   slow: 'M4 9v6h4l5 4V5L8 9zM17 12h4',
+  stop: 'M7 7h10v10H7z',
   mic: 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
   close: 'M6 6l12 12M18 6L6 18', check: 'M5 13l5 5L20 7', back: 'M14 5l-7 7 7 7', lock: 'M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3',
 }

@@ -6,7 +6,7 @@ import { countWords, SPEECH_PASS } from '../engine/grade'
 import { shuffle } from '../engine/shuffle'
 import { similarity } from '../engine/text'
 import type { Key } from '../i18n/strings'
-import { hush, record, say, type MicProblem, type Recording } from '../speech'
+import { record, type MicProblem, type Recording } from '../speech'
 import { REACT } from '../i18n/cheers'
 import { useStore } from '../store'
 import { asText, Bubble, Options, textOf, TypeBox, useYou, type ExProps } from './parts'
@@ -109,12 +109,7 @@ function Match({ ex, lang, seed, locked, value, onChange, onSubmit }: P<'match'>
 }
 
 function Audio({ text, lang, onAudioFail }: { text: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {
-  useEffect(() => {
-    let live = true
-    say(text, lang).catch(() => { if (live) onAudioFail() })
-    return () => { live = false; hush() }
-  }, [text, lang]) // eslint-disable-line
-  return <div className="flex flex-wrap gap-2.5"><Listen big text={text} lang={lang} onFail={onAudioFail} /><Listen big slow text={text} lang={lang} onFail={onAudioFail} /></div>
+  return <div className="flex flex-wrap gap-2.5"><Listen big auto text={text} lang={lang} onFail={onAudioFail} /><Listen big slow text={text} lang={lang} onFail={onAudioFail} /></div>
 }
 
 function Dictation({ ex, lang, value, onChange, locked, onAudioFail }: P<'dictation'>) {
