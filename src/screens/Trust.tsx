@@ -26,7 +26,7 @@ export function TrustSection() {
 export function LegalScreen({ page }: { page: 'privacidade' | 'termos' }) {
   const { t, settings } = useStore()
   const x = TRUST[settings.ui]
-  useEffect(() => window.scrollTo(0, 0), [page])
+  useEffect(() => { window.scrollTo(0, 0) }, [page])
   return (
     <main className="mx-auto grid max-w-xl content-start gap-4 px-5 py-6">
       <Button look="soft" className="justify-self-start" onClick={() => go('inicio')}>{t('back')}</Button>

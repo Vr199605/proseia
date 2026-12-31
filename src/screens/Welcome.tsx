@@ -64,12 +64,12 @@ export function WelcomeScreen() {
         <div className="mx-auto max-w-5xl px-5 pt-3 pb-10">
           <UiLangPicker titled />
           <div className="grid items-center gap-x-8 pt-4 md:grid-cols-2 md:pt-12">
-            <div className="md:order-2"><Tito mood="open" className="unroll mx-auto w-36 sm:w-64 md:w-full" /></div>
+            <div className="md:order-2"><Tito mood="open" className="unroll mx-auto w-28 sm:w-64 md:w-full" /></div>
             <div>
               <h1 className="font-print text-[clamp(3.6rem,19vw,7rem)] leading-[.95]">Proseia</h1>
               <p className="mt-2 font-print text-2xl">{t('tagline')}</p>
               <p className="mt-3 max-w-sm text-lg">{t('pitch')}</p>
-              <h2 className="mt-6 font-print text-2xl">{t('whichCourse')}</h2>
+              <h2 className="mt-4 font-print text-2xl md:mt-6">{t('whichCourse')}</h2>
               <div className="mt-3 max-w-md"><CourseList /></div>
               <p className="mt-3 max-w-md">{t('explainedInPt')}</p>
               <button type="button" onClick={() => document.getElementById('experimente')?.scrollIntoView()} className="mt-2 min-h-11 font-bold underline underline-offset-4">{t('tryTitle')}</button>
