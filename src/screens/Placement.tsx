@@ -10,6 +10,12 @@ import { go } from '../router'
 import { blockingLevel } from '../engine/exam'
 import { useStore, useUnitName } from '../store'
 
+/** Saída visível da primeira escolha: volta para a capa, onde dá para trocar de curso. */
+function Leave() {
+  const { t } = useStore()
+  return <button type="button" onClick={() => go('inicio')} className="flex min-h-11 w-fit items-center gap-2 rounded-xl border-2 border-line px-3 font-bold hover:border-ink"><Icon name="close" />{t('back')}</button>
+}
+
 /** Idioma das explicações do curso de português. */
 export function ExplainPicker({ onPick }: { onPick(): void }) {
   const { setSettings } = useStore()
@@ -22,11 +28,13 @@ export function ExplainPicker({ onPick }: { onPick(): void }) {
 
 export function StartScreen() {
   const { t, setPlacement, settings, units } = useStore()
+  const name = t(`lang_${settings.course!}`).replace(/^./, (c) => c.toUpperCase())
   if (settings.course === 'pt')
     return (
       <main className="mx-auto grid min-h-dvh max-w-xl content-center gap-5 px-5 py-8">
+        <Leave />
         <Tito mood="ball" className="w-24 text-ink [--cut:var(--ground)]" />
-        <h1 className="font-print text-3xl leading-tight">{t('explainTitle')}</h1>
+        <h1 className="font-print text-3xl leading-tight">{name}: {t('explainTitle')}</h1>
         <ExplainPicker onPick={() => { setPlacement(0); go('trilha') }} />
         <p className="text-muted">{t('explainHint')}</p>
       </main>
@@ -34,8 +42,9 @@ export function StartScreen() {
   const card = 'w-full rounded-sm border-2 border-print p-5 text-left text-print'
   return (
     <main className="mx-auto grid min-h-dvh max-w-xl content-center gap-5 px-5 py-8">
+      <Leave />
       <Tito mood="ball" className="w-24 text-ink [--cut:var(--ground)]" />
-      <h1 className="font-print text-3xl leading-tight">{t('placeTitle')}</h1>
+      <h1 className="font-print text-3xl leading-tight">{name} — {t('placeTitle').replace(/^./, (c) => c.toLowerCase())}</h1>
       <button type="button" className={`${card} bg-manga`} onClick={() => { setPlacement(0); go('trilha') }}><span className="block font-print text-2xl">{t('placeZero')}</span>{t('placeZeroHint')}</button>
       <button type="button" className={`${card} bg-ceu`} onClick={() => go('nivelamento')}><span className="block font-print text-2xl">{t('placeTest')}</span>{t('placeTestHint', { n: typeof units === 'string' ? 1 : maxQuestions(units) })}</button>
     </main>
