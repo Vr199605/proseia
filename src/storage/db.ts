@@ -7,7 +7,7 @@ import type { Session } from '../engine/session'
 import type { Lang } from '../content/schema'
 import type { UiLang } from '../i18n/strings'
 
-export interface Settings { ui: UiLang; course: Lang | null; theme: 'system' | 'light' | 'dark'; audio: boolean; mic: boolean; explain: 'en' | 'es' }
+export interface Settings { ui: UiLang; course: Lang | null; theme: 'system' | 'light' | 'dark'; audio: boolean; mic: boolean; explain: 'en' | 'es'; voices: Partial<Record<Lang, string>>; warned: string[] }
 /** Resposta da questão atual ainda sem "Continuar": conferida, ou pares com erro pelo meio. */
 export interface Pending { answer: Answer; checked: boolean }
 export interface ActiveLesson { lessonId: string; seed: string; session: Session; pending?: Pending }
@@ -15,7 +15,7 @@ export interface Saved { settings: Settings; progress: Progress; days: string[];
 
 export function defaults(): Saved {
   const nav = navigator.language.slice(0, 2)
-  return { settings: { ui: nav === 'en' || nav === 'es' ? nav : 'pt', course: null, theme: 'system', audio: true, mic: true, explain: nav === 'es' ? 'es' : 'en' }, progress: {}, days: [], active: {}, cards: {}, attempts: {}, exams: [], certName: '', placed: {} }
+  return { settings: { ui: nav === 'en' || nav === 'es' ? nav : 'pt', course: null, theme: 'system', audio: true, mic: true, explain: nav === 'es' ? 'es' : 'en', voices: {}, warned: [] }, progress: {}, days: [], active: {}, cards: {}, attempts: {}, exams: [], certName: '', placed: {} }
 }
 
 const STORE = 'kv'

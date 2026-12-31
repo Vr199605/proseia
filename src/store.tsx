@@ -6,6 +6,7 @@ import { addMistakes, reviewCard } from './engine/review'
 import { recordLesson } from './engine/progress'
 import type { Result } from './engine/session'
 import { localDay } from './engine/streak'
+import { setVoiceChoices } from './speech'
 import { translator, type Translate } from './i18n/strings'
 import { defaults, loadAll, save, type ActiveLesson, type Saved, type Settings } from './storage/db'
 
@@ -69,6 +70,7 @@ export function StoreProvider({ children, fallback }: { children: ReactNode; fal
     return () => { live = false }
   }, [])
 
+  if (data) setVoiceChoices(data.settings.voices)
   const course = data?.settings.course ?? null
   // Prova de português em andamento segura o idioma em que começou: trocar no meio faria acerto virar erro.
   const examNative = course === 'pt' ? Object.values(data!.attempts).find((a) => a.examId.startsWith('pt-'))?.native as ExplainLang | undefined : undefined
