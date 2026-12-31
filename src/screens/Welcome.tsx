@@ -34,12 +34,13 @@ export function CourseList() {
       {courses.map((c) => {
         const done = Object.keys(progress).filter((id) => id.startsWith(`${c}-`)).length
         const has = coverage(c)
+        const started = done > 0 || hasActive(c) || placed[c] !== undefined
         const levels = has.units === 1 ? t('oneUnit') : has.first === has.last ? t('oneLevel', { a: has.first.toUpperCase() }) : t('range', { a: has.first.toUpperCase(), b: has.last.toUpperCase() })
         return (
           <li key={c}>
             <button type="button" aria-current={settings.course === c && done > 0 ? 'true' : undefined} onClick={() => pick(c)} className="flex min-h-14 w-full items-center gap-3 rounded-xl bg-print px-5 py-2 text-left text-white hover:opacity-90">
               <span className="flex-1 text-lg leading-tight font-bold first-letter:uppercase">{t(`lang_${c}`)}<span className="block text-base font-normal">{c === 'pt' ? `${t('forForeigners')}, ${levels}` : levels}</span></span>
-              <span className="text-base text-manga">{done ? t('courseProgress', { a: done, b: lessonTotal(c) }) : t('courseNew')}</span>
+              <span className="text-right text-base leading-tight text-manga">{started ? <><span className="block font-bold">{t('nextShort')}</span>{done > 0 && t('courseProgress', { a: done, b: lessonTotal(c) })}</> : t('courseNew')}</span>
             </button>
           </li>
         )

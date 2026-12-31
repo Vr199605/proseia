@@ -115,7 +115,8 @@ export function useCurrentUnit(units: Unit[]): Unit {
 
 /** Atalho para a lição da vez, sem precisar descer até a unidade. */
 function ContinueCard({ unit }: { unit: Unit }) {
-  const { t, progress, active } = useStore()
+  const { t, progress, active, mastered } = useStore()
+  const started = Boolean(active) || mastered > 0 || Object.keys(progress).some((id) => id.startsWith(`${unit.lang}-`))
   const names = useUnitName()
   const going = active ? unit.lessons.find((l) => l.id === active.lessonId) : undefined
   const lesson = going ?? unit.lessons[nextLessonIndex(unit, progress)]
@@ -124,7 +125,7 @@ function ContinueCard({ unit }: { unit: Unit }) {
     <button type="button" onClick={() => go(`licao-${lesson.id}`)} className="flex w-full flex-wrap items-center gap-4 rounded-sm border-2 border-print bg-manga p-4 text-left text-print [--cut:var(--color-manga)]">
       <Cover icon={lesson.icon} className="w-14 shrink-0" />
       <span className="min-w-36 flex-1"><span className="block">{names.unit(unit)}, {lesson.kind === 'review' ? t('review').toLowerCase() : t('lesson', { n: unit.lessons.indexOf(lesson) + 1 }).toLowerCase()}</span><span className="block font-print text-xl leading-tight">{lesson.title}</span></span>
-      <span className="ml-auto rounded-lg bg-print px-3 py-2 font-bold text-white">{going && active ? t('nextShort') : t('startLesson')}</span>
+      <span className="ml-auto rounded-lg bg-print px-3 py-2 font-bold text-white">{going || started ? t('nextShort') : t('startLesson')}</span>
     </button>
   )
 }
