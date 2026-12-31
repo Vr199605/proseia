@@ -100,3 +100,39 @@ describe('reprodução', () => {
     expect(await voiceMissing('en')).toBe(false)
   })
 })
+
+describe('defeitos do reteste', () => {
+  afterEach(() => { hush(); vi.useRealTimers(); vi.unstubAllGlobals() })
+  it('voz repetida com o mesmo nome e locale aparece uma vez, e a preferência salva continua valendo', () => {
+    const dup = [{ ...v('Samantha', 'en-US'), voiceURI: 'a' }, { ...v('Samantha', 'en-US'), voiceURI: 'b' }, v('Daniel', 'en-GB')]
+    expect(rankVoices(dup, 'en').map((x) => x.name)).toEqual(['Samantha', 'Daniel'])
+    expect(chooseVoice(dup, 'en', 'b')?.name).toBe('Samantha')
+  })
+  it('enquanto a lista não chega, está carregando; uma resposta vazia depois não apaga a lista', async () => {
+    vi.useFakeTimers()
+    let list: Voice[] = []
+    let changed = () => {}
+    vi.stubGlobal('SpeechSynthesisUtterance', class {})
+    vi.stubGlobal('speechSynthesis', { getVoices: () => list, cancel() {}, speak() {}, addEventListener: (_: string, f: () => void) => { changed = f } })
+    const { voices, voicesLoading } = await import('../src/speech')
+    expect(voices()).toHaveLength(0)
+    expect(voicesLoading()).toBe(true)
+    list = [v('Samantha', 'en-US')]
+    vi.advanceTimersByTime(300)
+    expect(voicesLoading()).toBe(false)
+    expect(voices()).toHaveLength(1)
+    list = []; changed()
+    expect(voices()).toHaveLength(1)
+  })
+  it('sem aviso de fim do navegador, a fala é encerrada pelo teto de tempo', async () => {
+    vi.useFakeTimers()
+    fakeSpeech([v('Samantha', 'en-US')])
+    const { maxSpeech } = await import('../src/speech')
+    let done = false
+    void say('Hello, how are you?', 'en').then(() => { done = true })
+    spoken[0]!.onstart!()
+    await vi.advanceTimersByTimeAsync(maxSpeech(19, RATE.normal) + 100)
+    expect(done).toBe(true)
+    expect(maxSpeech(19, RATE.normal)).toBeLessThan(6000)
+  })
+})
