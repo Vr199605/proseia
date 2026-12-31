@@ -63,7 +63,7 @@ function StringProgress({ position, total }: { position: number; total: number }
 }
 
 export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 'trilha', saved, onPending }: { saved?: Pending; onPending?(p: Pending): void; ex: Exercise; lang: Lang; seed: string; position: number; total: number; retry: boolean; onStep(o: Outcome, quality: number): void; exit?: string }) {
-  const { t, native } = useStore()
+  const { t, native, settings } = useStore()
   const [answer, setAnswer] = useState<Answer | null>(saved?.answer ?? null)
   const [grade, setGrade] = useState<Grade | null>(() => (saved?.checked ? gradeExercise(ex, saved.answer, lang, native) : null))
   const [audioFail, setAudioFail] = useState(false)
@@ -92,7 +92,7 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
       </header>
       <main className="flex flex-1 flex-col gap-5 px-5 pt-5 pb-8">
         <div>
-          {retry && <p lang={lang} className="mb-1 font-bold text-link">{REACT[lang].retry}</p>}
+          {retry && <p className="mb-1 font-bold text-link">{REACT[settings.ui].retry}</p>}
           <h1 ref={heading} tabIndex={-1} className="font-print text-xl text-ink outline-none">{t(instructionKey(ex), { lang: ex.type === 'translate' && ex.to === 'native' ? t(`lang_${native}`) : langName })}</h1>
         </div>
         {audioFail && !grade && <Notice tone="bad">{t('audioError')}</Notice>}
@@ -100,7 +100,7 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
       </main>
       <footer className={`sticky bottom-0 ${grade ? 'max-h-[72dvh] overflow-y-auto' : ''}`}>
         {grade
-          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[lang][position % 3]!}><div className={`sticky bottom-0 -mx-5 -mb-4 px-5 pt-2 pb-4 ${grade.correct ? 'bg-good-bg' : 'bg-bad-bg'}`}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></div></Feedback>
+          ? <Feedback ex={ex} grade={grade} answer={answer} lang={lang} cheer={CHEERS[settings.ui][position % 3]!}><div className={`sticky bottom-0 -mx-5 -mb-4 px-5 pt-2 pb-4 ${grade.correct ? 'bg-good-bg' : 'bg-bad-bg'}`}><Button ref={nextBtn} key="next" className="w-full" onClick={() => onStep(ex.type === 'write' ? 'ungraded' : grade.correct ? 'correct' : 'wrong', grade.correct ? (grade.notice ? QUALITY.withNotice : QUALITY.correct) : QUALITY.wrong)}>{t('next')}</Button></div></Feedback>
           : ex.type !== 'match' && <div className="grid gap-1 border-t border-line bg-ground px-5 py-3">
               <Button key="check" type="submit" className="w-full" disabled={!hasContent(answer) || short}>{t(ex.type === 'write' ? 'checkText' : 'check')}</Button>
               {skippable && <Button look="plain" onClick={() => onStep('skipped', 0)}>{t(needsMic(ex) ? 'cantSpeak' : 'cantHear')}</Button>}
@@ -111,7 +111,8 @@ export function Step({ ex, lang, seed, position, total, retry, onStep, exit = 't
 }
 
 function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; grade: Grade; answer: Answer | null; lang: Lang; cheer: string; children: React.ReactNode }) {
-  const { t } = useStore()
+  const { t, settings } = useStore()
+  const react = REACT[settings.ui]
   const toNative = ex.type === 'translate' && ex.to === 'native'
   const questionInNative = ex.type === 'listen' || ex.type === 'reading' || ex.type === 'choice'
   const solutionLang = toNative || questionInNative ? undefined : lang
@@ -122,13 +123,13 @@ function Feedback({ ex, grade, answer, lang, cheer, children }: { ex: Exercise; 
     <section className={`rise grid gap-3 px-5 pt-4 pb-4 ${good ? 'bg-good-bg' : 'bg-bad-bg'}`}>
       <div className="flex items-center gap-3" role="status">
         <Tito mood={good ? 'open' : 'ball'} className={`${good ? 'unroll w-20 text-good [--cut:var(--good-bg)]' : 'w-11 text-bad [--cut:var(--bad-bg)]'}`} />
-        <p lang={ex.type === 'write' && good ? undefined : lang} className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? REACT[lang][grade.notice] : good ? cheer : REACT[lang].wrong}</p>
+        <p className={`font-print text-2xl ${good ? 'text-good' : 'text-bad'}`}>{ex.type === 'write' && good ? t('yourText') : grade.notice ? react[grade.notice] : good ? cheer : react.wrong}</p>
       </div>
-      {ex.type !== 'match' && ex.type !== 'write' && (!good || grade.notice || typed) && (
+      {ex.type !== 'match' && ex.type !== 'write' && (!good || grade.notice || typed || solutionLang) && (
         <div>
           {!good && <p className="text-base text-muted">{t('answerIs')}</p>}
           <div className="flex items-center gap-1">
-            <p lang={solutionLang} className="text-xl font-semibold">
+            <p lang={solutionLang} className={`text-xl font-semibold ${good ? 'w-fit rounded bg-manga px-2 text-print' : ''}`}>
               {!good && typed ? diffWords(answer.text, grade.solution).map((w, i) => <span key={i}>{i > 0 && ' '}{w.missed ? <mark className="rounded bg-manga px-1 text-print">{w.word}</mark> : w.word}</span>) : grade.solution}
             </p>
             {solutionLang && <Listen text={grade.solution} lang={lang} />}

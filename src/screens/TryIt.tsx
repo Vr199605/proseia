@@ -28,7 +28,7 @@ export function TryIt() {
         <div role="status">
           {word !== null && (
             <div className={`mt-4 rounded-xl px-4 py-3 ${right ? 'bg-folha' : 'bg-rosa'}`}>
-              <p className="font-print text-2xl">{right ? <span lang={d.lang}>{CHEERS[d.lang === 'en' ? 'en' : 'pt'][0]}</span> : t('whyTitle')}</p>
+              <p className="font-print text-2xl">{right ? CHEERS[settings.ui][0] : t('whyTitle')}</p>
               <p className="mt-1 text-lg">{d.why}</p>
               <p className="mt-1">{t('example')}: <span lang={d.lang} className="font-bold">{d.example}</span></p>
               <button type="button" onClick={() => setPick(null)} className="mt-2 min-h-11 font-bold underline underline-offset-4">{t('tryRetry')}</button>

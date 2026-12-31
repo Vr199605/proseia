@@ -78,6 +78,7 @@ function Match({ ex, lang, seed, locked, value, onChange, onSubmit }: P<'match'>
   const right = useMemo(() => shuffle(ex.pairs.map((p) => p.b), seed + 'b'), [ex, seed])
   const [picked, setPicked] = useState<{ side: 'a' | 'b'; text: string } | null>(null)
   // Corrigida depois de recarregar: os pares já aparecem todos ligados.
+  const ui = useStore().settings.ui
   const [done, setDone] = useState<string[]>(() => (locked ? ex.pairs.map((p) => p.a) : []))
   const [bad, setBad] = useState<string | null>(null)
   const mistakes = useRef(value?.kind === 'match' ? value.mistakes : 0)
@@ -104,7 +105,7 @@ function Match({ ex, lang, seed, locked, value, onChange, onSubmit }: P<'match'>
       })}
     </div>
   )
-  return <><div className="grid grid-cols-2 gap-2.5">{col('a', left)}{col('b', right)}</div><p role="status" className="min-h-6 text-bad" lang={lang}>{bad && REACT[lang].pairWrong}</p></>
+  return <><div className="grid grid-cols-2 gap-2.5">{col('a', left)}{col('b', right)}</div><p role="status" className="min-h-6 text-bad">{bad && REACT[ui].pairWrong}</p></>
 }
 
 function Audio({ text, lang, onAudioFail }: { text: string; lang: P<'listen'>['lang']; onAudioFail(): void }) {

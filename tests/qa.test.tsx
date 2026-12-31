@@ -170,10 +170,10 @@ it('bug 9: recarregar na tela de resultado mantém o resultado', async () => {
   // O erro volta uma vez no fim.
   await userEvent.type(await screen.findByRole('textbox'), 'x{Enter}')
   await userEvent.click(screen.getByRole('button', { name: 'Continuar' }))
-  expect(await screen.findByRole('heading', { name: 'Lesson finished' })).toBeTruthy()
+  expect(await screen.findByRole('heading', { name: 'Lição concluída' })).toBeTruthy()
   first.unmount()
   render(<App />)
-  expect(await screen.findByRole('heading', { name: 'Lesson finished' })).toBeTruthy()
+  expect(await screen.findByRole('heading', { name: 'Lição concluída' })).toBeTruthy()
 })
 
 it('bug 10: nome com acento decomposto é aceito no certificado', async () => {
