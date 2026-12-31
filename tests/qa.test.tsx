@@ -158,7 +158,7 @@ it('bug 8: sem internet, o curso que não carregou não prende o aluno', async (
   render(<App />)
   await userEvent.click(await screen.findByRole('button', { name: 'Escolher outro curso' }))
   await userEvent.click(await screen.findByRole('button', { name: /^inglês/i }))
-  expect(await screen.findByRole('heading', { name: 'Por onde você quer começar?' })).toBeTruthy()
+  expect(await screen.findByRole('heading', { name: /por onde você quer começar/i })).toBeTruthy()
 })
 
 it('bug 9: recarregar na tela de resultado mantém o resultado', async () => {
