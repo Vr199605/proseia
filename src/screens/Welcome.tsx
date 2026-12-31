@@ -8,11 +8,12 @@ import { TryIt } from './TryIt'
 import { TrustSection } from './Trust'
 import type { UiLang } from '../i18n/strings'
 
-export function UiLangPicker() {
+export function UiLangPicker({ titled }: { titled?: boolean }) {
   const { t, settings, setSettings } = useStore()
   const names: Record<UiLang, string> = { pt: 'Português', en: 'English', es: 'Español' }
   return (
-    <div role="group" aria-label={t('uiLang')} className="flex flex-wrap gap-1">
+    <div role="group" aria-label={t('uiLang')} className="flex flex-wrap items-center gap-1">
+      {titled && <span className="w-full text-base font-bold sm:w-auto sm:pr-2">{t('uiLang')}</span>}
       {(Object.keys(names) as UiLang[]).map((l) => (
         <button key={l} type="button" lang={l} aria-pressed={settings.ui === l} onClick={() => setSettings({ ui: l })} className={`min-h-11 rounded-lg border-2 px-3 text-base ${settings.ui === l ? 'border-current font-bold' : 'border-transparent underline-offset-4 hover:underline'}`}>{names[l]}</button>
       ))}
@@ -61,9 +62,9 @@ export function WelcomeScreen() {
     <main className="min-h-dvh text-print">
       <section className="bg-manga [--cut:var(--color-manga)]">
         <div className="mx-auto max-w-5xl px-5 pt-3 pb-10">
-          <UiLangPicker />
+          <UiLangPicker titled />
           <div className="grid items-center gap-x-8 pt-4 md:grid-cols-2 md:pt-12">
-            <div className="md:order-2"><Tito mood="open" className="unroll mx-auto w-[min(78vw,26rem)] md:w-full" /></div>
+            <div className="md:order-2"><Tito mood="open" className="unroll mx-auto w-36 sm:w-64 md:w-full" /></div>
             <div>
               <h1 className="font-print text-[clamp(3.6rem,19vw,7rem)] leading-[.95]">Proseia</h1>
               <p className="mt-2 font-print text-2xl">{t('tagline')}</p>

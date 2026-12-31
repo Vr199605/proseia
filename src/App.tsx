@@ -2,6 +2,7 @@ import { Component, useEffect, useState, type ReactNode } from 'react'
 import { Icon, type IconName } from './components/Icons'
 import { Button, FullMessage, Notice } from './components/ui'
 import type { Key } from './i18n/strings'
+import { TRUST } from './i18n/trust'
 import { dictionaries } from './i18n/strings'
 import { guardDoubleActions } from './guard'
 import { useToday } from './useToday'
@@ -16,7 +17,7 @@ import { PlacementScreen, StartScreen } from './screens/Placement'
 import { LessonScreen } from './screens/Lesson'
 import { SettingsScreen } from './screens/Settings'
 import { DialogueScreen, GrammarScreen, VocabScreen } from './screens/Study'
-import { TrailScreen } from './screens/Trail'
+import { TrailScreen, useCurrentUnit } from './screens/Trail'
 import { LegalScreen } from './screens/Trust'
 import { CoursesScreen, WelcomeScreen } from './screens/Welcome'
 import { StoreProvider, useStore } from './store'
@@ -67,6 +68,17 @@ function Routes() {
   const { t, settings, units, reloadUnits, progress, exams, examList, banks, cards, mastered } = useStore()
   const lessonId = route.startsWith('licao-') ? route.slice(6) : null
   const home = !settings.course || route === 'inicio' || (route === '' && Object.keys(progress).length === 0)
+  const list = Array.isArray(units) ? units : []
+  const current = useCurrentUnit(list) as (typeof list)[number] | undefined
+  // Título da aba por tela: "Proseia — Inglês A1", "Proseia — Gramática".
+  useEffect(() => {
+    const names: Record<string, Key> = { gramatica: 'navGrammar', vocabulario: 'navVocab', caderno: 'navNotebook', ajustes: 'navSettings', provas: 'examsTitle', cursos: 'coursesTitle', nivelamento: 'placeName', revisao: 'review', treino: 'review' }
+    const x = TRUST[settings.ui]
+    const unit = list.find((u) => u.lessons.some((l) => l.id === lessonId) || route === `dialogo-${u.id}`) ?? current
+    const course = settings.course ? `${t(`lang_${settings.course}`).replace(/^./, (c) => c.toUpperCase())}${unit ? ` ${unit.level.toUpperCase()}` : ''}` : ''
+    const part = route === 'privacidade' ? x.privacy : route === 'termos' ? x.terms : home ? '' : names[route] ? t(names[route]) : route.startsWith('prova-') || route.startsWith('resultado-') ? `${t('examsTitle')}, ${course}` : course
+    document.title = part ? `Proseia — ${part}` : 'Proseia'
+  })
 
   if (route === 'privacidade' || route === 'termos') return <LegalScreen page={route} />
   if (home) return <WelcomeScreen />
