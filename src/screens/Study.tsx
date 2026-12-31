@@ -40,13 +40,24 @@ export function GrammarScreen({ units }: { units: Unit[] }) {
   const { t } = useStore()
   const current = useCurrentUnit(units)
   const names = useUnitName()
+  const [q, setQ] = useState('')
+  const [unitId, setUnitId] = useState(units.length > 1 ? current.id : '')
+  // Igual à tela Palavras: a busca olha o curso inteiro; sem busca, vale a unidade escolhida.
+  const found = units.flatMap((u) => {
+    if (!q) return !unitId || u.id === unitId ? [{ u, grammar: u.grammar }] : []
+    const grammar = u.grammar.filter((g) => fold([g.title, ...g.explanation, ...g.examples.flatMap((e) => [e.target, e.native])].join(' ')).includes(fold(q)))
+    return grammar.length ? [{ u, grammar }] : []
+  })
   return (
     <div className="mx-auto max-w-3xl px-4 py-6">
       <h1 className="font-print text-3xl">{t('grammarTitle')}</h1>
-      {units.map((u) => (
+      <input id="busca-gramatica" type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('searchGrammar')} placeholder={t('searchGrammar')} className="mt-4 min-h-12 w-full rounded-xl border-2 border-line bg-surface px-4 text-lg placeholder:text-muted focus:border-ink" />
+      {units.length > 1 && !q && <label htmlFor="unidade-gramatica" className="mt-3 flex items-center gap-3">{t('chooseUnit')}<select id="unidade-gramatica" value={unitId} onChange={(e) => setUnitId(e.target.value)} className="min-h-12 min-w-0 flex-1 rounded-xl border-2 border-line bg-surface px-3 text-lg"><option value="">{t('allUnits')}</option>{units.map((u) => <option key={u.id} value={u.id}>{names.unit(u)}: {u.title}</option>)}</select></label>}
+      {found.length === 0 && <div className="grid justify-items-start gap-2 py-8" role="status"><p>{t('noGrammar', { q })}</p><Button look="soft" onClick={() => setQ('')}>{t('clear')}</Button></div>}
+      {found.map(({ u, grammar }) => (
         <section key={u.id} className="mt-4">
           <h2 className="mt-6 text-lg font-bold">{names.unit(u)}: {u.title}</h2>
-          {u.grammar.map((g, i) => (
+          {grammar.map((g, i) => (
             <details key={g.id} open={i === 0 && u === current} className="group border-b-2 border-line">
               <summary className="flex min-h-14 list-none items-center justify-between gap-3 py-2 font-print text-xl">{g.title}<span aria-hidden="true" className="text-3xl leading-none transition-transform group-open:rotate-45">+</span></summary>
               <div className="grid grid-cols-[minmax(0,1fr)] gap-3 pb-6">
