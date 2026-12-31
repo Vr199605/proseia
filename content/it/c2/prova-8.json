@@ -1,0 +1,833 @@
+{
+  "id": "it-c2-p8",
+  "lang": "it",
+  "level": "c2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "it-c2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Si allegano cento pagine; chi ha fretta legga l'ultima, che dice tutto.",
+      "question": "O que ler se houver pressa?",
+      "answer": "A última página",
+      "wrong": [
+        {
+          "text": "A primeira",
+          "note": "É a última."
+        },
+        {
+          "text": "As cem",
+          "note": "Só a última."
+        }
+      ],
+      "why": {
+        "rule": "Sintetizar é hierarquizar, não copiar.",
+        "example": {
+          "target": "In breve, costa troppo.",
+          "native": "Em resumo, custa demais."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Il testimone ha dichiarato che quella sera non aveva sentito rumori.",
+      "question": "O que a testemunha disse?",
+      "answer": "Que não tinha ouvido ruídos",
+      "wrong": [
+        {
+          "text": "Que ouviu um estrondo",
+          "note": "Diz o contrário."
+        },
+        {
+          "text": "Que não estava em casa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Disse che era stanco.",
+          "native": "Disse que estava cansado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Rivista",
+      "text": "I risultati, per ora preliminari, non autorizzano a parlare di cura.",
+      "question": "Já há cura?",
+      "answer": "Não se pode afirmar",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Os resultados são finais",
+          "note": "São preliminares."
+        }
+      ],
+      "why": {
+        "rule": "Modalizar mostra o grau de certeza.",
+        "example": {
+          "target": "Parrebbe che i dati reggano.",
+          "native": "Ao que parece, os dados se sustentam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Articolo",
+      "text": "Il comune e la provincia litigano: il primo vuole il ponte, la seconda la galleria.",
+      "question": "Quem quer o túnel?",
+      "answer": "A província",
+      "wrong": [
+        {
+          "text": "O município",
+          "note": "Quer a ponte."
+        },
+        {
+          "text": "Ambos",
+          "note": "Discordam."
+        }
+      ],
+      "why": {
+        "rule": "Retomadas evitam repetir o mesmo nome.",
+        "example": {
+          "target": "tale fenomeno",
+          "native": "tal fenômeno"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A ___ avviso, il piano è prematuro. (dela)",
+      "native": "Na opinião dela, o plano é prematuro.",
+      "options": [
+        "suo",
+        "sua",
+        "lei"
+      ],
+      "accepted": [
+        "suo"
+      ],
+      "traps": [
+        {
+          "match": "sua",
+          "note": "Avviso é masculino."
+        },
+        {
+          "match": "lei",
+          "note": "A fórmula é a suo avviso."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "L'autrice sostiene che...",
+          "native": "A autora sustenta que..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Domandò dove ___ i documenti. (essere)",
+      "native": "Perguntou onde estavam os documentos.",
+      "options": [
+        "fossero",
+        "sono",
+        "sarebbero stato"
+      ],
+      "accepted": [
+        "fossero"
+      ],
+      "traps": [
+        {
+          "match": "sono",
+          "note": "Relato passado recua."
+        },
+        {
+          "match": "sarebbero stato",
+          "note": "Forma errada."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Disse che sarebbe tornato.",
+          "native": "Disse que voltaria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Disse: “Parto domani”. → Disse che sarebbe partito ___ dopo.",
+      "native": "Disse que partiria no dia seguinte.",
+      "options": [
+        "il giorno",
+        "domani",
+        "nel giorno"
+      ],
+      "accepted": [
+        "il giorno"
+      ],
+      "traps": [
+        {
+          "match": "domani",
+          "note": "No relato muda o marcador."
+        },
+        {
+          "match": "nel giorno",
+          "note": "Sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "Ontem, hoje e aqui mudam no relato.",
+        "example": {
+          "target": "in quel luogo",
+          "native": "naquele lugar"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "È verosimile che i prezzi ___ ancora. (salire)",
+      "native": "É provável que os preços subam ainda.",
+      "options": [
+        "salgano",
+        "salono",
+        "saliscono"
+      ],
+      "accepted": [
+        "salgano"
+      ],
+      "traps": [
+        {
+          "match": "salono",
+          "note": "Forma inexistente."
+        },
+        {
+          "match": "saliscono",
+          "note": "Forma errada."
+        }
+      ],
+      "why": {
+        "rule": "Modalizar mostra o grau de certeza.",
+        "example": {
+          "target": "È verosimile che cambi.",
+          "native": "É provável que mude."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "No relato, “ieri” costuma virar:",
+      "answer": "il giorno prima",
+      "wrong": [
+        {
+          "text": "il giorno dopo",
+          "note": "É domani."
+        },
+        {
+          "text": "oggi",
+          "note": "Não é."
+        }
+      ],
+      "why": {
+        "rule": "Ontem, hoje e aqui mudam no relato.",
+        "example": {
+          "target": "l'indomani",
+          "native": "no dia seguinte"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A nominalização de “si scopre” é:",
+      "answer": "la scoperta",
+      "wrong": [
+        {
+          "text": "lo scoperto",
+          "note": "É saldo negativo."
+        },
+        {
+          "text": "la copertura",
+          "note": "É cobertura."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar condensa a informação.",
+        "example": {
+          "target": "il calo delle nascite",
+          "native": "a queda dos nascimentos"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Stando allo studio” quer dizer:",
+      "answer": "segundo o estudo",
+      "wrong": [
+        {
+          "text": "ficando no escritório",
+          "note": "Studio aqui é pesquisa."
+        },
+        {
+          "text": "contra o estudo",
+          "note": "É conforme."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "Secondo lo studio...",
+          "native": "Segundo o estudo..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Disse che è stanco il giorno prima.",
+      "native": "Disse que estava cansado no dia anterior.",
+      "accepted": [
+        "Disse che era stanco il giorno prima",
+        "Disse che era stanca il giorno prima"
+      ],
+      "traps": [
+        {
+          "match": "Disse che sarebbe stanco il giorno prima",
+          "note": "Imperfeito."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Chiese se fosse vero.",
+          "native": "Perguntou se era verdade."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Secondo a lo studio, è così.",
+      "native": "Segundo o estudo, é assim.",
+      "accepted": [
+        "Secondo lo studio, è così"
+      ],
+      "traps": [
+        {
+          "match": "Secondo allo studio, è così",
+          "note": "Secondo sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "A suo avviso...",
+          "native": "Na opinião dele..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La aumento dei prezzi continua.",
+      "native": "O aumento dos preços continua.",
+      "accepted": [
+        "L'aumento dei prezzi continua"
+      ],
+      "traps": [
+        {
+          "match": "Lo aumento dei prezzi continua",
+          "note": "Elisão: l'aumento."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar condensa a informação.",
+        "example": {
+          "target": "la chiusura della fabbrica",
+          "native": "o fechamento da fábrica"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "A meu ver, o pressuposto é fraco.",
+      "tokens": [
+        "A",
+        "mio",
+        "avviso",
+        "l'assunto",
+        "è",
+        "debole",
+        "mia",
+        "assunzione"
+      ],
+      "accepted": [
+        "A mio avviso l'assunto è debole"
+      ],
+      "traps": [
+        {
+          "match": "A mia avviso l'assunto è debole",
+          "note": "Avviso é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "L'autrice sostiene che...",
+          "native": "A autora sustenta que..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "No dia seguinte, tudo tinha mudado.",
+      "tokens": [
+        "L'indomani",
+        "tutto",
+        "era",
+        "cambiato",
+        "aveva",
+        "ieri"
+      ],
+      "accepted": [
+        "L'indomani tutto era cambiato"
+      ],
+      "traps": [
+        {
+          "match": "L'indomani tutto aveva cambiato",
+          "note": "Intransitivo: essere."
+        }
+      ],
+      "why": {
+        "rule": "Ontem, hoje e aqui mudam no relato.",
+        "example": {
+          "target": "in quel luogo",
+          "native": "naquele lugar"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Em outras palavras, temos que esperar.",
+      "tokens": [
+        "In",
+        "altri",
+        "termini",
+        "dobbiamo",
+        "aspettare",
+        "altre",
+        "parola"
+      ],
+      "accepted": [
+        "In altri termini dobbiamo aspettare"
+      ],
+      "traps": [
+        {
+          "match": "In altri termini dobbiamo di aspettare",
+          "note": "Sem di."
+        }
+      ],
+      "why": {
+        "rule": "Cioè, ossia e vale a dire reformulam.",
+        "example": {
+          "target": "Entro un lustro, vale a dire cinco anni.",
+          "native": "Em um lustro, isto é, cinco anos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ao que parece, o acordo se sustenta.",
+      "accepted": [
+        "{Parrebbe|Pare|Sembra|A quanto pare} che l'accordo regga",
+        "A quanto pare{,|} l'accordo regge"
+      ],
+      "traps": [
+        {
+          "match": "Pare che l'accordo regge di più",
+          "note": "Acréscimo e modo."
+        }
+      ],
+      "why": {
+        "rule": "Modalizar mostra o grau de certeza.",
+        "example": {
+          "target": "Non è escluso un rinvio.",
+          "native": "Não se descarta um adiamento."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela disse que tinha terminado.",
+      "accepted": [
+        "Disse che aveva {finito|terminato}",
+        "Lei disse che aveva {finito|terminato}"
+      ],
+      "traps": [
+        {
+          "match": "Disse che era finito",
+          "note": "Terminar algo: avere."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Disse che era stanco.",
+          "native": "Disse que estava cansado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Segundo a pesquisa, a disparidade cresce.",
+      "accepted": [
+        "{Secondo|Stando all'} l'indagine{,|} il divario {cresce|aumenta}",
+        "Secondo {l'indagine|la ricerca}{,|} il divario {cresce|aumenta}"
+      ],
+      "traps": [
+        {
+          "match": "Secondo all'indagine, il divario cresce",
+          "note": "Secondo sem a."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "Secondo lo studio...",
+          "native": "Segundo o estudo..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ao telefone.",
+      "lines": [
+        {
+          "who": "Amico",
+          "text": "Com'è andata la riunione?"
+        }
+      ],
+      "answer": "In due parole: tutto rinviato.",
+      "wrong": [
+        {
+          "text": "Riunione parola due domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Due parole è riunire di rinvio sì.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Amico",
+        "text": "Come sempre."
+      },
+      "why": {
+        "rule": "Sintetizar é hierarquizar, não copiar.",
+        "example": {
+          "target": "Il succo è questo.",
+          "native": "O essencial é isto."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na redação.",
+      "lines": [
+        {
+          "who": "Vera",
+          "text": "Il titolo?"
+        }
+      ],
+      "answer": "“Nascite in calo nella provincia”.",
+      "wrong": [
+        {
+          "text": "Nascere calare titolo domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Il calo nasce di provincia titolo sì.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Vera",
+        "text": "Secco, va bene."
+      },
+      "why": {
+        "rule": "Nominalizar condensa a informação.",
+        "example": {
+          "target": "l'aumento dei prezzi",
+          "native": "o aumento dos preços"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mi chiese se l'indomani sarei stato libero.",
+      "accepted": [
+        "{Perguntou-me se|Ele me perguntou se|Me perguntou se|Perguntou se} no dia seguinte eu {estaria livre|estaria disponível}"
+      ],
+      "traps": [
+        {
+          "match": "Perguntou se eu estava livre ontem",
+          "note": "L'indomani é o dia seguinte."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Disse che sarebbe tornato.",
+          "native": "Disse que voltaria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La scoperta ha suscitato grande scalpore.",
+      "accepted": [
+        "A descoberta {causou|provocou|gerou|suscitou} {grande|muito} {alvoroço|rebuliço|repercussão|sensação|escândalo}"
+      ],
+      "traps": [
+        {
+          "match": "A coberta suscitou grande escalpo",
+          "note": "Scalpore é alvoroço."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar condensa a informação.",
+        "example": {
+          "target": "il calo delle nascite",
+          "native": "a queda dos nascimentos"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La sindaca chiarì che i lavori sarebbero cominciati a maggio, non appena fosse arrivato il finanziamento.",
+      "question": "De que dependiam as obras?",
+      "answer": "Da chegada do dinheiro",
+      "wrong": [
+        {
+          "text": "Do tempo",
+          "note": "Não se fala."
+        },
+        {
+          "text": "De uma eleição",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "No discurso indireto passado, os tempos recuam.",
+        "example": {
+          "target": "Chiese se fosse vero.",
+          "native": "Perguntou se era verdade."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non escludiamo nulla, ma allo stato attuale parlare di licenziamenti sarebbe prematuro.",
+      "question": "Há demissões anunciadas?",
+      "answer": "Não, ainda é cedo para dizer",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Seria prematuro."
+        },
+        {
+          "text": "Foram descartadas para sempre",
+          "note": "Nada se exclui."
+        }
+      ],
+      "why": {
+        "rule": "Modalizar mostra o grau de certeza.",
+        "example": {
+          "target": "Parrebbe che i dati reggano.",
+          "native": "Ao que parece, os dados se sustentam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "L'incremento degli affitti e il calo degli stipendi reali spiegano, secondo l'indagine, la fuga dei giovani dal centro.",
+      "question": "Por que os jovens saem do centro?",
+      "answer": "Aluguel sobe e salário real cai",
+      "wrong": [
+        {
+          "text": "Falta transporte",
+          "note": "Não se cita."
+        },
+        {
+          "text": "Salários sobem",
+          "note": "Caem."
+        }
+      ],
+      "why": {
+        "rule": "Nominalizar condensa a informação.",
+        "example": {
+          "target": "la chiusura della fabbrica",
+          "native": "o fechamento da fábrica"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il succo del discorso è che dobbiamo cambiare.",
+      "native": "O essencial da fala é que temos que mudar.",
+      "accepted": [
+        "Il succo del discorso è che dobbiamo cambiare."
+      ],
+      "traps": [
+        {
+          "match": "Il sugo del discorso è che dobbiamo cambiare",
+          "note": "Succo, não sugo."
+        }
+      ],
+      "why": {
+        "rule": "Sintetizar é hierarquizar, não copiar.",
+        "example": {
+          "target": "In sostanza, il piano fallisce.",
+          "native": "Em essência, o plano fracassa."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Asserisce di non saperne nulla.",
+      "native": "Assevera que não sabe de nada.",
+      "accepted": [
+        "Asserisce di non saperne nulla."
+      ],
+      "traps": [
+        {
+          "match": "Inserisce di non saperne nulla",
+          "note": "Asserisce é assevera."
+        }
+      ],
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "A suo avviso...",
+          "native": "Na opinião dele..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "È lecito dubitare di queste cifre.",
+      "native": "É lícito duvidar destes números.",
+      "accepted": [
+        "È lecito dubitare di queste cifre."
+      ],
+      "traps": [
+        {
+          "match": "È lecito debuttare di queste cifre",
+          "note": "Dubitare é duvidar."
+        }
+      ],
+      "why": {
+        "rule": "Modalizar mostra o grau de certeza.",
+        "example": {
+          "target": "È verosimile che cambi.",
+          "native": "É provável que mude."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Così dice lui, almeno.",
+      "native": "É o que ele diz, pelo menos.",
+      "why": {
+        "rule": "Atribua a ideia ao autor.",
+        "example": {
+          "target": "L'autrice sostiene che...",
+          "native": "A autora sustenta que..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Cioè, mi spiego meglio.",
+      "native": "Quer dizer, vou explicar melhor.",
+      "why": {
+        "rule": "Cioè, ossia e vale a dire reformulam.",
+        "example": {
+          "target": "In altri termini, no.",
+          "native": "Em outras palavras, não."
+        }
+      }
+    }
+  ]
+}

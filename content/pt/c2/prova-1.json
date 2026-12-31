@@ -1,0 +1,1354 @@
+{
+  "id": "pt-c2-p1",
+  "lang": "pt",
+  "level": "c2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "pt-c2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": {
+        "en": "Avaliação",
+        "es": "Reseña"
+      },
+      "text": "Hotel excelente para quem gosta de acordar com britadeira e tomar banho gelado.",
+      "question": {
+        "en": "Would the guest recommend the hotel?",
+        "es": "¿Recomendaría el huésped el hotel?"
+      },
+      "answer": {
+        "en": "No",
+        "es": "No"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Yes, warmly",
+            "es": "Sí, con entusiasmo"
+          },
+          "note": {
+            "en": "“Excelente” is ironic.",
+            "es": "Es irónico."
+          }
+        },
+        {
+          "text": {
+            "en": "Only in summer",
+            "es": "Solo en verano"
+          },
+          "note": {
+            "en": "Not said.",
+            "es": "No se dice."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Que beleza, acabou a luz de novo.",
+          "native": {
+            "en": "Great, the power's gone again.",
+            "es": "Qué maravilla, otra vez sin luz."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": {
+        "en": "Recado",
+        "es": "Recado"
+      },
+      "text": "Ana disse a Júlia que sua mãe tinha ligado. Júlia ligou para a própria mãe, mas era a de Ana que queria falar.",
+      "question": {
+        "en": "What caused the mistake?",
+        "es": "¿Qué causó el error?"
+      },
+      "answer": {
+        "en": "An ambiguous possessive",
+        "es": "Un posesivo ambiguo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A wrong phone number",
+            "es": "Un número equivocado"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "A missed call",
+            "es": "Una llamada perdida"
+          },
+          "note": {
+            "en": "The message was passed on.",
+            "es": "El recado llegó."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "O pai falou com o filho no seu quarto.",
+          "native": {
+            "en": "The father spoke to the son in his room.",
+            "es": "El padre habló con el hijo en su cuarto."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": {
+        "en": "Parecer",
+        "es": "Informe"
+      },
+      "text": "O trabalho não é desprovido de méritos, embora ainda esteja longe de poder ser publicado.",
+      "question": {
+        "en": "What is the verdict?",
+        "es": "¿Cuál es el veredicto?"
+      },
+      "answer": {
+        "en": "Some merit, but not ready",
+        "es": "Tiene méritos, pero no está listo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "No merit at all",
+            "es": "Sin mérito alguno"
+          },
+          "note": {
+            "en": "“Não é desprovido” grants merit.",
+            "es": "Reconoce méritos."
+          }
+        },
+        {
+          "text": {
+            "en": "Ready for publication",
+            "es": "Listo para publicar"
+          },
+          "note": {
+            "en": "It is far from it.",
+            "es": "Está lejos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Litotes affirms by denying the opposite: não é nada mau means it is good.",
+          "es": "La lítote afirma negando lo contrario: não é nada mau quiere decir que es bueno."
+        },
+        "example": {
+          "target": "Ela não é nenhuma boba.",
+          "native": {
+            "en": "She's no fool.",
+            "es": "No tiene un pelo de tonta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": {
+        "en": "Aviso",
+        "es": "Aviso"
+      },
+      "text": "Pede-se aos moradores que, desta vez, respeitem o horário de silêncio.",
+      "question": {
+        "en": "What does “desta vez” imply?",
+        "es": "¿Qué implica “desta vez”?"
+      },
+      "answer": {
+        "en": "The rule has been broken before",
+        "es": "Ya se había incumplido"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The rule is new",
+            "es": "La norma es nueva"
+          },
+          "note": {
+            "en": "It points to earlier breaches.",
+            "es": "Apunta a faltas anteriores."
+          }
+        },
+        {
+          "text": {
+            "en": "Nobody lives there",
+            "es": "No vive nadie"
+          },
+          "note": {
+            "en": "Residents are addressed.",
+            "es": "Se habla a los vecinos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Parei de fumar.",
+          "native": {
+            "en": "I've stopped smoking.",
+            "es": "He dejado de fumar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A tarefa não é nada ___; vai levar a semana toda.",
+      "native": {
+        "en": "The task is anything but simple.",
+        "es": "La tarea no es nada sencilla."
+      },
+      "options": [
+        "simples",
+        "simplesmente",
+        "simplicidade"
+      ],
+      "accepted": [
+        "simples"
+      ],
+      "traps": [
+        {
+          "match": "simplesmente",
+          "note": {
+            "en": "An adjective is needed.",
+            "es": "Falta un adjetivo."
+          }
+        },
+        {
+          "match": "simplicidade",
+          "note": {
+            "en": "That is a noun.",
+            "es": "Es un sustantivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Litotes affirms by denying the opposite: não é nada mau means it is good.",
+          "es": "La lítote afirma negando lo contrario: não é nada mau quiere decir que es bueno."
+        },
+        "example": {
+          "target": "Não foi pouca coisa.",
+          "native": {
+            "en": "It was no small thing.",
+            "es": "No fue poca cosa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vendem-se camas de ferro ___ crianças.",
+      "native": {
+        "en": "Iron beds for children for sale.",
+        "es": "Se venden camas de hierro para niños."
+      },
+      "options": [
+        "para",
+        "de",
+        "com"
+      ],
+      "accepted": [
+        "para"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": {
+            "en": "That would suggest iron children.",
+            "es": "Sugeriría niños de hierro."
+          }
+        },
+        {
+          "match": "com",
+          "note": {
+            "en": "That sells the children too.",
+            "es": "Vendería también a los niños."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "Vi o ladrão com o binóculo.",
+          "native": {
+            "en": "I saw the thief with the binoculars.",
+            "es": "Vi al ladrón con los prismáticos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ele voltou ___ fumar no inverno passado.",
+      "native": {
+        "en": "He started smoking again last winter.",
+        "es": "Volvió a fumar el invierno pasado."
+      },
+      "options": [
+        "a",
+        "de",
+        "para"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "de",
+          "note": {
+            "en": "“Voltar de” means return from.",
+            "es": "Es regresar de."
+          }
+        },
+        {
+          "match": "para",
+          "note": {
+            "en": "It is “voltar a” plus infinitive.",
+            "es": "Es “voltar a”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Ela voltou a sorrir.",
+          "native": {
+            "en": "She is smiling again.",
+            "es": "Ha vuelto a sonreír."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Só me ___ essa: pneu furado no dia da entrevista.",
+      "native": {
+        "en": "That's all I needed: a flat tyre on interview day.",
+        "es": "Lo que me faltaba: un pinchazo el día de la entrevista."
+      },
+      "options": [
+        "faltava",
+        "faltavam",
+        "faltando"
+      ],
+      "accepted": [
+        "faltava"
+      ],
+      "traps": [
+        {
+          "match": "faltavam",
+          "note": {
+            "en": "“Essa” is singular.",
+            "es": "Es singular."
+          }
+        },
+        {
+          "match": "faltando",
+          "note": {
+            "en": "A conjugated verb is needed.",
+            "es": "Falta verbo conjugado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Chegou cedo, só duas horas depois.",
+          "native": {
+            "en": "You're early, only two hours late.",
+            "es": "Qué puntual, solo dos horas tarde."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Choose the sentence that exaggerates on purpose.",
+        "es": "Elige la frase que exagera a propósito."
+      },
+      "answer": "Já esperei um século por esse ônibus.",
+      "wrong": [
+        {
+          "text": "Esperei dez minutos pelo ônibus.",
+          "note": {
+            "en": "A plain fact.",
+            "es": "Un dato."
+          }
+        },
+        {
+          "text": "O ônibus passa de hora em hora.",
+          "note": {
+            "en": "Information only.",
+            "es": "Solo información."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Speech often exaggerates on purpose: morrer de fome, mil vezes.",
+          "es": "El habla exagera a propósito: morrer de fome, mil vezes."
+        },
+        "example": {
+          "target": "A fila dava a volta ao mundo.",
+          "native": {
+            "en": "The queue went round the world.",
+            "es": "La cola daba la vuelta al mundo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Which sentence implies that nobody expected it?",
+        "es": "¿Qué frase implica que nadie lo esperaba?"
+      },
+      "answer": "Até o gato veio dar parabéns.",
+      "wrong": [
+        {
+          "text": "O gato veio dar parabéns.",
+          "note": {
+            "en": "No surprise is marked.",
+            "es": "No marca sorpresa."
+          }
+        },
+        {
+          "text": "Só o gato veio dar parabéns.",
+          "note": {
+            "en": "It says no one else came.",
+            "es": "Dice que no vino nadie más."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Até o Pedro chegou na hora.",
+          "native": {
+            "en": "Even Pedro was on time.",
+            "es": "Hasta Pedro llegó a la hora."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Pick the sentence with a pun.",
+        "es": "Elige la frase con juego de palabras."
+      },
+      "answer": "O padre está sem missa e sem pressa, mas a fé não tem preço. O sapateiro, esse, perdeu a sola.",
+      "wrong": [
+        {
+          "text": "O sapateiro consertou o meu sapato.",
+          "note": {
+            "en": "One plain meaning.",
+            "es": "Un solo sentido."
+          }
+        },
+        {
+          "text": "O banco abre às dez.",
+          "note": {
+            "en": "No double sense is used.",
+            "es": "No juega con el sentido."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A pun plays on two meanings of one sound: banco for money or for sitting.",
+          "es": "El juego de palabras usa dos sentidos de un sonido: banco de dinero o de sentarse."
+        },
+        "example": {
+          "target": "O relojoeiro anda sem tempo.",
+          "native": {
+            "en": "The watchmaker has no time.",
+            "es": "El relojero anda sin tiempo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vende-se cachorros filhotes.",
+      "native": {
+        "en": "Puppies for sale.",
+        "es": "Se venden cachorros."
+      },
+      "accepted": [
+        "Vendem-se cachorros filhotes",
+        "Vendem-se filhotes de cachorro"
+      ],
+      "traps": [
+        {
+          "match": "Vende-se cachorro filhotes",
+          "note": {
+            "en": "Keep both plural.",
+            "es": "Todo en plural."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "A mãe pediu à filha que se sentasse.",
+          "native": {
+            "en": "The mother asked her daughter to sit down.",
+            "es": "La madre pidió a la hija que se sentara."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Parabéns, você conseguiu quebrando o controle.",
+      "native": {
+        "en": "Congratulations, you managed to break the remote.",
+        "es": "Enhorabuena, has conseguido romper el mando."
+      },
+      "accepted": [
+        "Parabéns, você conseguiu quebrar o controle"
+      ],
+      "traps": [
+        {
+          "match": "Parabéns, você conseguiu quebrou o controle",
+          "note": {
+            "en": "After “conseguiu”, the infinitive.",
+            "es": "Infinitivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Adorei pegar chuva de terno.",
+          "native": {
+            "en": "I loved getting rained on in a suit.",
+            "es": "Me encantó mojarme con traje."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Estou a morrer sono.",
+      "native": {
+        "en": "I'm dying of sleepiness.",
+        "es": "Me muero de sueño."
+      },
+      "accepted": [
+        "Estou morrendo de sono",
+        "Estou a morrer de sono"
+      ],
+      "traps": [
+        {
+          "match": "Estou morrendo com sono",
+          "note": {
+            "en": "It is “morrer de”.",
+            "es": "Es “morrer de”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Speech often exaggerates on purpose: morrer de fome, mil vezes.",
+          "es": "El habla exagera a propósito: morrer de fome, mil vezes."
+        },
+        "example": {
+          "target": "Já te avisei mil vezes.",
+          "native": {
+            "en": "I've told you a thousand times.",
+            "es": "Te lo he dicho mil veces."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Paulo took his own car to the garage.",
+        "es": "Paulo llevó su propio coche al taller."
+      },
+      "tokens": [
+        "Paulo",
+        "levou",
+        "o",
+        "próprio",
+        "carro",
+        "à",
+        "oficina",
+        "ao",
+        "há",
+        "dele"
+      ],
+      "accepted": [
+        "Paulo levou o próprio carro à oficina."
+      ],
+      "traps": [
+        {
+          "match": "Paulo levou o próprio carro ao oficina",
+          "note": {
+            "en": "“Oficina” is feminine.",
+            "es": "“Oficina” es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "O pai falou com o filho no seu quarto.",
+          "native": {
+            "en": "The father spoke to the son in his room.",
+            "es": "El padre habló con el hijo en su cuarto."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "She is no fool.",
+        "es": "No tiene un pelo de tonta."
+      },
+      "tokens": [
+        "Ela",
+        "não",
+        "é",
+        "nenhuma",
+        "boba",
+        "nenhum",
+        "bobo",
+        "está"
+      ],
+      "accepted": [
+        "Ela não é nenhuma boba."
+      ],
+      "traps": [
+        {
+          "match": "Ela não é nenhum boba",
+          "note": {
+            "en": "Feminine: “nenhuma”.",
+            "es": "Femenino: “nenhuma”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Litotes affirms by denying the opposite: não é nada mau means it is good.",
+          "es": "La lítote afirma negando lo contrario: não é nada mau quiere decir que es bueno."
+        },
+        "example": {
+          "target": "O bolo não está nada mau.",
+          "native": {
+            "en": "The cake isn't bad at all.",
+            "es": "El bizcocho no está nada mal."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "He lost the keys again.",
+        "es": "Ha vuelto a perder las llaves."
+      },
+      "tokens": [
+        "Ele",
+        "perdeu",
+        "as",
+        "chaves",
+        "de",
+        "novo",
+        "novamente",
+        "os",
+        "da"
+      ],
+      "accepted": [
+        "Ele perdeu as chaves de novo."
+      ],
+      "traps": [
+        {
+          "match": "Ele perdeu os chaves de novo",
+          "note": {
+            "en": "“Chaves” is feminine.",
+            "es": "“Chaves” es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Parei de fumar.",
+          "native": {
+            "en": "I've stopped smoking.",
+            "es": "He dejado de fumar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "I've told you a thousand times.",
+        "es": "Te lo he dicho mil veces."
+      },
+      "accepted": [
+        "{Eu |}{já |}{te disse|te falei|te avisei|falei para você|disse a você} mil vezes",
+        "Já {te|lhe} {disse|falei} isso mil vezes"
+      ],
+      "traps": [
+        {
+          "match": "Já te disse mil vez",
+          "note": {
+            "en": "Plural: “vezes”.",
+            "es": "Plural: “vezes”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Speech often exaggerates on purpose: morrer de fome, mil vezes.",
+          "es": "El habla exagera a propósito: morrer de fome, mil vezes."
+        },
+        "example": {
+          "target": "Estou morrendo de sono.",
+          "native": {
+            "en": "I'm dying of sleepiness.",
+            "es": "Me muero de sueño."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Even Pedro arrived on time.",
+        "es": "Hasta Pedro llegó a la hora."
+      },
+      "accepted": [
+        "Até o Pedro chegou {na hora|no horário}",
+        "Até Pedro chegou {na hora|no horário}"
+      ],
+      "traps": [
+        {
+          "match": "Até o Pedro chegou a hora",
+          "note": {
+            "en": "It is “na hora”.",
+            "es": "Es “na hora”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Ela voltou a sorrir.",
+          "native": {
+            "en": "She is smiling again.",
+            "es": "Ha vuelto a sonreír."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Don't play the innocent.",
+        "es": "No te hagas el inocente."
+      },
+      "accepted": [
+        "Não se faça de {sonso|inocente|bobo|desentendido}"
+      ],
+      "traps": [
+        {
+          "match": "Não faça de sonso",
+          "note": {
+            "en": "The verb is “fazer-se de”.",
+            "es": "Es “fazer-se de”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A veiled jab praises on the surface: que coragem de usar essa cor.",
+          "es": "La pulla velada elogia en apariencia: que coragem de usar essa cor."
+        },
+        "example": {
+          "target": "Você está tão diferente hoje.",
+          "native": {
+            "en": "You look so different today.",
+            "es": "Hoy estás muy distinto."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Monday morning.",
+        "es": "Lunes por la mañana."
+      },
+      "lines": [
+        {
+          "who": "Gil",
+          "text": "Caiu o sistema outra vez."
+        }
+      ],
+      "answer": "Que novidade. Já estava com saudade.",
+      "wrong": [
+        {
+          "text": "Sistema cair saudade novidade ontem não.",
+          "note": {
+            "en": "It does not form a sentence.",
+            "es": "No forma frase."
+          }
+        },
+        {
+          "text": "Amanhã caiu o sistema.",
+          "note": {
+            "en": "The times clash.",
+            "es": "Los tiempos chocan."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Gil",
+        "text": "Pelo menos dá para tomar um café."
+      },
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Que beleza, acabou a luz de novo.",
+          "native": {
+            "en": "Great, the power's gone again.",
+            "es": "Qué maravilla, otra vez sin luz."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "A late guest.",
+        "es": "Un invitado tardón."
+      },
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "O Beto chegou na hora hoje."
+        }
+      ],
+      "answer": "Sério? Então ele deve ter errado o relógio.",
+      "wrong": [
+        {
+          "text": "Beto hora chegar relógio o sim.",
+          "note": {
+            "en": "It does not form a sentence.",
+            "es": "No forma frase."
+          }
+        },
+        {
+          "text": "Amanhã ele chegou.",
+          "note": {
+            "en": "The times clash.",
+            "es": "Los tiempos chocan."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Ana",
+        "text": "Foi o que ele confessou."
+      },
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Até o Pedro chegou na hora.",
+          "native": {
+            "en": "Even Pedro was on time.",
+            "es": "Hasta Pedro llegó a la hora."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Era o que faltava.",
+      "accepted": [
+        {
+          "en": "That's the last straw.",
+          "es": "Es el colmo."
+        },
+        {
+          "en": "That's all we needed.",
+          "es": "Lo que nos faltaba."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "That was what was missing from the box.",
+            "es": "Era lo que faltaba en la caja."
+          },
+          "note": {
+            "en": "It expresses annoyance.",
+            "es": "Expresa fastidio."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Chegou cedo, só duas horas depois.",
+          "native": {
+            "en": "You're early, only two hours late.",
+            "es": "Qué puntual, solo dos horas tarde."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ele se fez de desentendido.",
+      "accepted": [
+        {
+          "en": "He played dumb.",
+          "es": "Se hizo el desentendido."
+        },
+        {
+          "en": "He pretended not to understand.",
+          "es": "Fingió no entender."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "He really did not understand.",
+            "es": "De verdad no entendió."
+          },
+          "note": {
+            "en": "It is a pretence.",
+            "es": "Es fingimiento."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A veiled jab praises on the surface: que coragem de usar essa cor.",
+          "es": "La pulla velada elogia en apariencia: que coragem de usar essa cor."
+        },
+        "example": {
+          "target": "Que confiança a sua.",
+          "native": {
+            "en": "What confidence you have.",
+            "es": "Qué seguridad la tuya."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Que organização maravilhosa: marcaram duas festas no mesmo salão, na mesma noite.",
+      "question": {
+        "en": "Is the speaker pleased with the organisers?",
+        "es": "¿Está contento con la organización?"
+      },
+      "answer": {
+        "en": "Not at all",
+        "es": "En absoluto"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Very much",
+            "es": "Mucho"
+          },
+          "note": {
+            "en": "The praise is ironic.",
+            "es": "El elogio es irónico."
+          }
+        },
+        {
+          "text": {
+            "en": "They did not notice anything",
+            "es": "No notaron nada"
+          },
+          "note": {
+            "en": "The speaker reports the clash.",
+            "es": "Señala el choque."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Adorei pegar chuva de terno.",
+          "native": {
+            "en": "I loved getting rained on in a suit.",
+            "es": "Me encantó mojarme con traje."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quando o professor disse que o exame seria sobre a sua vida, a turma não sabia se falava da dele ou da nossa.",
+      "question": {
+        "en": "What was unclear?",
+        "es": "¿Qué no estaba claro?"
+      },
+      "answer": {
+        "en": "Whose life the exam was about",
+        "es": "De quién era la vida"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The date of the exam",
+            "es": "La fecha"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "Who the teacher was",
+            "es": "Quién era el profesor"
+          },
+          "note": {
+            "en": "Known to the class.",
+            "es": "Lo sabían."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "Vi o ladrão com o binóculo.",
+          "native": {
+            "en": "I saw the thief with the binoculars.",
+            "es": "Vi al ladrón con los prismáticos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Adorei o corte. Vai crescer rápido, não se preocupe.",
+      "question": {
+        "en": "What does the speaker think of the haircut?",
+        "es": "¿Qué opina del corte?"
+      },
+      "answer": {
+        "en": "Not much",
+        "es": "No le gusta"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "It is perfect",
+            "es": "Es perfecto"
+          },
+          "note": {
+            "en": "The reassurance betrays the praise.",
+            "es": "El consuelo delata el elogio."
+          }
+        },
+        {
+          "text": {
+            "en": "It should be shorter",
+            "es": "Debería ser más corto"
+          },
+          "note": {
+            "en": "Growing back is the hope.",
+            "es": "Espera que crezca."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A veiled jab praises on the surface: que coragem de usar essa cor.",
+          "es": "La pulla velada elogia en apariencia: que coragem de usar essa cor."
+        },
+        "example": {
+          "target": "Interessante esse seu jeito de arrumar.",
+          "native": {
+            "en": "Interesting way of tidying you have.",
+            "es": "Curiosa manera de ordenar la tuya."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A frase permite duas leituras bem diferentes.",
+      "native": {
+        "en": "The sentence allows two very different readings.",
+        "es": "La frase admite dos lecturas muy distintas."
+      },
+      "accepted": [
+        "A frase permite duas leituras bem diferentes."
+      ],
+      "traps": [
+        {
+          "match": "A frase permite duas leituras bem diferente",
+          "note": {
+            "en": "Plural: “diferentes”.",
+            "es": "Plural."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A sentence is ambiguous when a word or its position allows two readings.",
+          "es": "Una frase es ambigua cuando una palabra o su posición permite dos lecturas."
+        },
+        "example": {
+          "target": "A mãe pediu à filha que se sentasse.",
+          "native": {
+            "en": "The mother asked her daughter to sit down.",
+            "es": "La madre pidió a la hija que se sentara."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Desta vez ninguém se atrasou, por incrível que pareça.",
+      "native": {
+        "en": "This time nobody was late, incredible as it seems.",
+        "es": "Esta vez nadie llegó tarde, por increíble que parezca."
+      },
+      "accepted": [
+        "Desta vez ninguém se atrasou, por incrível que pareça."
+      ],
+      "traps": [
+        {
+          "match": "Desta vez ninguém se atrasou, por incrível que parece",
+          "note": {
+            "en": "Subjunctive: “pareça”.",
+            "es": "Subjuntivo: “pareça”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Parei de fumar.",
+          "native": {
+            "en": "I've stopped smoking.",
+            "es": "He dejado de fumar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Trocadilho bom é aquele que faz rir e gemer ao mesmo tempo.",
+      "native": {
+        "en": "A good pun makes you laugh and groan at once.",
+        "es": "Un buen juego de palabras hace reír y quejarse a la vez."
+      },
+      "accepted": [
+        "Trocadilho bom é aquele que faz rir e gemer ao mesmo tempo."
+      ],
+      "traps": [
+        {
+          "match": "Trocadilho bom é aquele que faz rir e gemer no mesmo tempo",
+          "note": {
+            "en": "It is “ao mesmo tempo”.",
+            "es": "Es “ao mesmo tempo”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A pun plays on two meanings of one sound: banco for money or for sitting.",
+          "es": "El juego de palabras usa dos sentidos de un sonido: banco de dinero o de sentarse."
+        },
+        "example": {
+          "target": "O padeiro pôs a mão na massa.",
+          "native": {
+            "en": "The baker got stuck into the dough.",
+            "es": "El panadero metió las manos en la masa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Imagina, não foi incômodo nenhum passar a noite em claro.",
+      "native": {
+        "en": "Not at all, staying up all night was no bother.",
+        "es": "Qué va, pasar la noche en vela no fue ninguna molestia."
+      },
+      "why": {
+        "rule": {
+          "en": "Irony says the opposite of what is meant; tone and context reveal it.",
+          "es": "La ironía dice lo contrario de lo que quiere decir; el tono y el contexto la delatan."
+        },
+        "example": {
+          "target": "Que beleza, acabou a luz de novo.",
+          "native": {
+            "en": "Great, the power's gone again.",
+            "es": "Qué maravilla, otra vez sin luz."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-c2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ainda bem que desta vez você avisou.",
+      "native": {
+        "en": "Just as well you let us know this time.",
+        "es": "Menos mal que esta vez avisaste."
+      },
+      "why": {
+        "rule": {
+          "en": "What is implied goes beyond the words: até ele passou suggests nobody expected it.",
+          "es": "Lo implícito va más allá: até ele passou sugiere que nadie lo esperaba."
+        },
+        "example": {
+          "target": "Ela voltou a sorrir.",
+          "native": {
+            "en": "She is smiling again.",
+            "es": "Ha vuelto a sonreír."
+          }
+        }
+      }
+    }
+  ]
+}

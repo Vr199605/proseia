@@ -1,0 +1,829 @@
+{
+  "id": "it-a2-p6",
+  "lang": "it",
+  "level": "a2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-a2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Gentili clienti, vi mandiamo la fattura per posta elettronica.",
+      "question": "Como chega a conta?",
+      "answer": "Por e-mail",
+      "wrong": [
+        {
+          "text": "Pelo correio comum",
+          "note": "Posta elettronica é e-mail."
+        },
+        {
+          "text": "Na loja",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi, gli indicam a quem.",
+        "example": {
+          "target": "Gli scrivo una mail.",
+          "native": "Escrevo um e-mail para ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Messaggio",
+      "text": "Mi presti il tuo trapano sabato? Te lo riporto domenica.",
+      "question": "Quando a pessoa devolve?",
+      "answer": "Domingo",
+      "wrong": [
+        {
+          "text": "Sábado",
+          "note": "Sábado ela pega."
+        },
+        {
+          "text": "Segunda",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Gli ho dato le chiavi.",
+          "native": "Dei as chaves a ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Risposta",
+      "text": "Caro Ivo, mi dispiace: quel giorno sono fuori città.",
+      "question": "Ivo pode contar com a pessoa?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Ela estará fora."
+        },
+        {
+          "text": "Talvez",
+          "note": "A resposta é clara."
+        }
+      ],
+      "why": {
+        "rule": "Para aceitar ou recusar: volentieri, certo, mi dispiace, purtroppo.",
+        "example": {
+          "target": "Sì, volentieri!",
+          "native": "Sim, com prazer!"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ringraziamento",
+      "text": "Grazie a tutti: ci avete fatto un regalo bellissimo.",
+      "question": "Quem recebeu o presente?",
+      "answer": "Quem escreve",
+      "wrong": [
+        {
+          "text": "Quem lê",
+          "note": "Ci é “para nós”."
+        },
+        {
+          "text": "Ninguém",
+          "note": "Agradecem um presente."
+        }
+      ],
+      "why": {
+        "rule": "No passado, o pronome indireto não muda o particípio.",
+        "example": {
+          "target": "Ci hanno invitato a cena.",
+          "native": "Eles nos convidaram para jantar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ragazzi, ___ offro un gelato.",
+      "native": "Pessoal, pago um sorvete para vocês.",
+      "options": [
+        "vi",
+        "ci",
+        "li"
+      ],
+      "accepted": [
+        "vi"
+      ],
+      "traps": [
+        {
+          "match": "ci",
+          "note": "Ci é para nós."
+        },
+        {
+          "match": "li",
+          "note": "Li é objeto direto."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi, gli indicam a quem.",
+        "example": {
+          "target": "Le telefono stasera.",
+          "native": "Ligo para ela hoje."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ringrazio Ada e ___ chiamo domani.",
+      "native": "Agradeço à Ada e ligo para ela amanhã.",
+      "options": [
+        "la",
+        "le",
+        "gli"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "traps": [
+        {
+          "match": "le",
+          "note": "Chiamare pede objeto direto."
+        },
+        {
+          "match": "gli",
+          "note": "Gli é indireto."
+        }
+      ],
+      "why": {
+        "rule": "Telefonare, scrivere, rispondere e chiedere pedem a.",
+        "example": {
+          "target": "Hai risposto a Giulia?",
+          "native": "Você respondeu à Giulia?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Devo scriver___ una mail. (a ele)",
+      "native": "Preciso escrever um e-mail para ele.",
+      "options": [
+        "gli",
+        "lo",
+        "le"
+      ],
+      "accepted": [
+        "gli"
+      ],
+      "traps": [
+        {
+          "match": "lo",
+          "note": "A quem: gli."
+        },
+        {
+          "match": "le",
+          "note": "Le é para ela."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio dirti.",
+        "example": {
+          "target": "Devo telefonargli.",
+          "native": "Preciso ligar para ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Gli ho ___ tutto.",
+      "native": "Contei tudo a ele.",
+      "options": [
+        "detto",
+        "dito",
+        "dire"
+      ],
+      "accepted": [
+        "detto"
+      ],
+      "traps": [
+        {
+          "match": "dito",
+          "note": "O particípio de dire é detto."
+        },
+        {
+          "match": "dire",
+          "note": "Precisa do particípio."
+        }
+      ],
+      "why": {
+        "rule": "No passado, o pronome indireto não muda o particípio.",
+        "example": {
+          "target": "Le ho scritto.",
+          "native": "Escrevi para ela."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "No tratamento formal, “trago-lhe o menu” é:",
+      "answer": "Le porto il menu.",
+      "wrong": [
+        {
+          "text": "Ti porto il menu.",
+          "note": "Ti é informal."
+        },
+        {
+          "text": "La porto il menu.",
+          "note": "A quem: Le."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi, gli indicam a quem.",
+        "example": {
+          "target": "Mi porti un caffè?",
+          "native": "Você me traz um café?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sarà per un'altra volta” quer dizer:",
+      "answer": "fica para a próxima",
+      "wrong": [
+        {
+          "text": "será agora",
+          "note": "Un'altra volta é outra vez."
+        },
+        {
+          "text": "já foi feito",
+          "note": "O verbo é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Para aceitar ou recusar: volentieri, certo, mi dispiace, purtroppo.",
+        "example": {
+          "target": "Mi dispiace, non posso.",
+          "native": "Sinto muito, não posso."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “minha mãe”?",
+      "answer": "mia madre",
+      "wrong": [
+        {
+          "text": "la mia madre",
+          "note": "Família no singular: sem artigo."
+        },
+        {
+          "text": "mio madre",
+          "note": "Madre é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Com família no singular, o possessivo vai sem artigo: mia sorella.",
+        "example": {
+          "target": "I miei cugini arrivano.",
+          "native": "Meus primos chegam."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Rispondo la tua domanda.",
+      "native": "Respondo à sua pergunta.",
+      "accepted": [
+        "Rispondo alla tua domanda"
+      ],
+      "traps": [
+        {
+          "match": "Rispondo al tua domanda",
+          "note": "Domanda é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Telefonare, scrivere, rispondere e chiedere pedem a.",
+        "example": {
+          "target": "Chiedo a mio padre.",
+          "native": "Pergunto ao meu pai."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il mio fratello abita a Bari.",
+      "native": "Meu irmão mora em Bari.",
+      "accepted": [
+        "Mio fratello abita a Bari"
+      ],
+      "traps": [
+        {
+          "match": "Mio fratello abita in Bari",
+          "note": "Cidade: a."
+        }
+      ],
+      "why": {
+        "rule": "Com família no singular, o possessivo vai sem artigo: mia sorella.",
+        "example": {
+          "target": "La loro nonna è simpatica.",
+          "native": "A avó deles é simpática."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Volentieri non posso, mi dispiace. Devo dire purtroppo.",
+      "native": "Infelizmente não posso, sinto muito.",
+      "accepted": [
+        "Purtroppo non posso, mi dispiace"
+      ],
+      "traps": [
+        {
+          "match": "Volentieri non posso, mi dispiace",
+          "note": "Infelizmente: purtroppo."
+        }
+      ],
+      "why": {
+        "rule": "Para aceitar ou recusar: volentieri, certo, mi dispiace, purtroppo.",
+        "example": {
+          "target": "Purtroppo ho un impegno.",
+          "native": "Infelizmente tenho um compromisso."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Damos um bolo para eles.",
+      "tokens": [
+        "Gli",
+        "diamo",
+        "una",
+        "torta",
+        "li",
+        "danno"
+      ],
+      "accepted": [
+        "Gli diamo una torta"
+      ],
+      "traps": [
+        {
+          "match": "Li diamo una torta",
+          "note": "A quem: gli."
+        }
+      ],
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Le regalo un libro.",
+          "native": "Dou um livro de presente a ela."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Topa comer uma pizza?",
+      "tokens": [
+        "Ti",
+        "va",
+        "di",
+        "mangiare",
+        "una",
+        "pizza",
+        "vai",
+        "a"
+      ],
+      "accepted": [
+        "Ti va di mangiare una pizza"
+      ],
+      "traps": [
+        {
+          "match": "Ti vai di mangiare una pizza",
+          "note": "A expressão é ti va."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ti va di, che ne dici di, vuoi.",
+        "example": {
+          "target": "Che ne dici di una pizza?",
+          "native": "Que tal uma pizza?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Preciso te perguntar uma coisa.",
+      "tokens": [
+        "Devo",
+        "chiederti",
+        "una",
+        "cosa",
+        "te",
+        "chiede"
+      ],
+      "accepted": [
+        "Devo chiederti una cosa"
+      ],
+      "traps": [
+        {
+          "match": "Devo chiedere ti una cosa",
+          "note": "Junta-se: chiederti."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio dirti.",
+        "example": {
+          "target": "Ti posso chiedere un favore?",
+          "native": "Posso te pedir um favor?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Escrevo para ela amanhã.",
+      "accepted": [
+        "{Le scrivo domani|Domani le scrivo}"
+      ],
+      "traps": [
+        {
+          "match": "La scrivo domani",
+          "note": "A quem: le."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi, gli indicam a quem.",
+        "example": {
+          "target": "Gli scrivo una mail.",
+          "native": "Escrevo um e-mail para ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você me traz um copo de água?",
+      "accepted": [
+        "Mi porti un bicchiere d'acqua"
+      ],
+      "traps": [
+        {
+          "match": "Me porti un bicchiere d'acqua",
+          "note": "O pronome é mi."
+        }
+      ],
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Mi presti la bici?",
+          "native": "Você me empresta a bicicleta?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Convidamos vocês para o casamento. (passado)",
+      "accepted": [
+        "Vi abbiamo {invitato|invitati} al matrimonio"
+      ],
+      "traps": [
+        {
+          "match": "Vi siamo invitati al matrimonio",
+          "note": "Invitare usa avere."
+        }
+      ],
+      "why": {
+        "rule": "No passado, o pronome indireto não muda o particípio.",
+        "example": {
+          "target": "Gli abbiamo telefonato.",
+          "native": "Ligamos para ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na floricultura.",
+      "lines": [
+        {
+          "who": "Fioraio",
+          "text": "Per chi sono i fiori?"
+        }
+      ],
+      "answer": "Per mia madre. Le piacciono le rose.",
+      "wrong": [
+        {
+          "text": "Per mia madre. Gli piacciono le rose.",
+          "note": "Mãe: le."
+        },
+        {
+          "text": "Per la mia madre, le rose.",
+          "note": "Sem artigo: mia madre."
+        }
+      ],
+      "followUp": {
+        "who": "Fioraio",
+        "text": "Allora rose rosse."
+      },
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Gli ho dato le chiavi.",
+          "native": "Dei as chaves a ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Vendo fotos.",
+      "lines": [
+        {
+          "who": "Amico",
+          "text": "Chi è questa ragazza?"
+        }
+      ],
+      "answer": "È mia cugina Elsa.",
+      "wrong": [
+        {
+          "text": "È la mia cugina Elsa.",
+          "note": "Sem artigo com parente no singular."
+        },
+        {
+          "text": "È mio cugina Elsa.",
+          "note": "Cugina é feminino."
+        }
+      ],
+      "followUp": {
+        "who": "Amico",
+        "text": "Ti somiglia."
+      },
+      "why": {
+        "rule": "Com família no singular, o possessivo vai sem artigo: mia sorella.",
+        "example": {
+          "target": "Mia sorella si sposa.",
+          "native": "Minha irmã vai casar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Vieni a prendere un caffè da me?",
+      "accepted": [
+        "{Vem|Você vem|Quer vir|Você quer vir} tomar um café {na minha casa|lá em casa|comigo na minha casa}"
+      ],
+      "traps": [
+        {
+          "match": "Vem jantar na minha casa",
+          "note": "Caffè é café."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ti va di, che ne dici di, vuoi.",
+        "example": {
+          "target": "Vieni alla mia festa?",
+          "native": "Você vem à minha festa?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le ho prestato cento euro.",
+      "accepted": [
+        "{Eu |}{lhe emprestei|emprestei para ela|emprestei a ela|emprestei-lhe} cem euros",
+        "{Eu |}emprestei cem euros {para ela|a ela}"
+      ],
+      "traps": [
+        {
+          "match": "Ela me emprestou cem euros",
+          "note": "Le ho prestato: emprestei a ela."
+        }
+      ],
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Le regalo un libro.",
+          "native": "Dou um livro de presente a ela."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Venerdì non posso, ma sabato sono libero.",
+      "question": "Quando a pessoa pode?",
+      "answer": "Sábado",
+      "wrong": [
+        {
+          "text": "Sexta",
+          "note": "Venerdì non posso."
+        },
+        {
+          "text": "Nunca",
+          "note": "Sábado está livre."
+        }
+      ],
+      "why": {
+        "rule": "Para convidar: ti va di, che ne dici di, vuoi.",
+        "example": {
+          "target": "Ti va di uscire?",
+          "native": "Topa sair?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Allo zio prendiamo una bottiglia di vino, ai bambini dei giochi.",
+      "question": "O que o tio vai ganhar?",
+      "answer": "Vinho",
+      "wrong": [
+        {
+          "text": "Brinquedos",
+          "note": "São das crianças."
+        },
+        {
+          "text": "Um livro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Regalare, dare, prestare e mandare têm coisa e pessoa.",
+        "example": {
+          "target": "Mi presti la bici?",
+          "native": "Você me empresta a bicicleta?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non ti ho chiamato perché avevo il telefono scarico.",
+      "question": "Por que não ligou?",
+      "answer": "Sem bateria",
+      "wrong": [
+        {
+          "text": "Sem tempo",
+          "note": "Scarico é descarregado."
+        },
+        {
+          "text": "Esqueceu o número",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "No passado, o pronome indireto não muda o particípio.",
+        "example": {
+          "target": "Ci hanno invitato a cena.",
+          "native": "Eles nos convidaram para jantar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I suoi genitori sono molto gentili.",
+      "native": "Os pais dele são muito gentis.",
+      "accepted": [
+        "I suoi genitori sono molto gentili."
+      ],
+      "traps": [
+        {
+          "match": "I suoi genitori sono molto giovani",
+          "note": "Gentili é gentis."
+        }
+      ],
+      "why": {
+        "rule": "Com família no singular, o possessivo vai sem artigo: mia sorella.",
+        "example": {
+          "target": "I miei cugini arrivano.",
+          "native": "Meus primos chegam."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ho chiesto informazioni al portiere.",
+      "native": "Pedi informações ao porteiro.",
+      "accepted": [
+        "Ho chiesto informazioni al portiere."
+      ],
+      "traps": [
+        {
+          "match": "Ho chiesto informazioni al postino",
+          "note": "Portiere é porteiro."
+        }
+      ],
+      "why": {
+        "rule": "Telefonare, scrivere, rispondere e chiedere pedem a.",
+        "example": {
+          "target": "Telefono a Marco.",
+          "native": "Ligo para o Marco."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Devo raccontarti una cosa incredibile.",
+      "native": "Preciso te contar uma coisa incrível.",
+      "accepted": [
+        "Devo raccontarti una cosa incredibile."
+      ],
+      "traps": [
+        {
+          "match": "Devo raccontarti una cosa terribile",
+          "note": "Incredibile é incrível."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio dirti.",
+        "example": {
+          "target": "Voglio dirti una cosa.",
+          "native": "Quero te dizer uma coisa."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Vuoi ballare con me?",
+      "native": "Quer dançar comigo?",
+      "why": {
+        "rule": "Para convidar: ti va di, che ne dici di, vuoi.",
+        "example": {
+          "target": "Che ne dici di una pizza?",
+          "native": "Que tal uma pizza?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Certo, con molto piacere!",
+      "native": "Claro, com muito prazer!",
+      "why": {
+        "rule": "Para aceitar ou recusar: volentieri, certo, mi dispiace, purtroppo.",
+        "example": {
+          "target": "Sì, volentieri!",
+          "native": "Sim, com prazer!"
+        }
+      }
+    }
+  ]
+}

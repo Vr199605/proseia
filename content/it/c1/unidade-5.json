@@ -1,0 +1,2356 @@
+{
+  "id": "it-c1-u5",
+  "lang": "it",
+  "level": "c1",
+  "number": 5,
+  "title": "A rigor di logica",
+  "objective": "Encadear um raciocínio com conectivos precisos",
+  "vocabulary": [
+    {
+      "term": "la premessa",
+      "native": "a premissa",
+      "example": {
+        "target": "La premessa è falsa.",
+        "native": "A premissa é falsa."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "il ragionamento",
+      "native": "o raciocínio",
+      "example": {
+        "target": "Seguo il ragionamento.",
+        "native": "Acompanho o raciocínio."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "dedurre",
+      "native": "deduzir",
+      "example": {
+        "target": "Ne deduco che è tardi.",
+        "native": "Deduzo que é tarde."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "infondato",
+      "native": "infundado",
+      "example": {
+        "target": "È un timore infondato.",
+        "native": "É um temor infundado."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "il nesso",
+      "native": "o nexo, a relação",
+      "example": {
+        "target": "Non vedo il nesso.",
+        "native": "Não vejo a relação."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "l'ipotesi",
+      "native": "a hipótese",
+      "example": {
+        "target": "Facciamo un'ipotesi.",
+        "native": "Façamos uma hipótese."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "smentire",
+      "native": "desmentir, refutar",
+      "example": {
+        "target": "I fatti lo smentiscono.",
+        "native": "Os fatos o desmentem."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "avvalorare",
+      "native": "corroborar",
+      "example": {
+        "target": "I dati lo avvalorano.",
+        "native": "Os dados o corroboram."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "fuorviare",
+      "native": "induzir ao erro",
+      "example": {
+        "target": "Il grafico può fuorviare.",
+        "native": "O gráfico pode induzir ao erro."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "plausibile",
+      "native": "plausível",
+      "example": {
+        "target": "È una spiegazione plausibile.",
+        "native": "É uma explicação plausível."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "il divario",
+      "native": "a disparidade",
+      "example": {
+        "target": "Il divario aumenta.",
+        "native": "A disparidade aumenta."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "il calo",
+      "native": "a queda",
+      "example": {
+        "target": "C'è un calo delle vendite.",
+        "native": "Há uma queda nas vendas."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "l'incremento",
+      "native": "o aumento",
+      "example": {
+        "target": "Si registra un incremento.",
+        "native": "Registra-se um aumento."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "ribaltare",
+      "native": "inverter, virar",
+      "example": {
+        "target": "Il voto ribalta tutto.",
+        "native": "A votação inverte tudo."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "la tendenza",
+      "native": "a tendência",
+      "example": {
+        "target": "La tendenza è chiara.",
+        "native": "A tendência é clara."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "l'obiezione",
+      "native": "a objeção",
+      "example": {
+        "target": "Ho un'obiezione.",
+        "native": "Tenho uma objeção."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "confutare",
+      "native": "refutar",
+      "example": {
+        "target": "Confuta ogni punto.",
+        "native": "Refuta cada ponto."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "concedere",
+      "native": "conceder",
+      "example": {
+        "target": "Te lo concedo.",
+        "native": "Isso eu lhe concedo."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "il presupposto",
+      "native": "o pressuposto",
+      "example": {
+        "target": "Manca il presupposto.",
+        "native": "Falta o pressuposto."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "la forzatura",
+      "native": "a forçação",
+      "example": {
+        "target": "Mi sembra una forzatura.",
+        "native": "Parece-me forçado."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "l'esito",
+      "native": "o resultado",
+      "example": {
+        "target": "L'esito è incerto.",
+        "native": "O resultado é incerto."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "la ricaduta",
+      "native": "o efeito, o impacto",
+      "example": {
+        "target": "Avrà ricadute sul lavoro.",
+        "native": "Terá efeitos no trabalho."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "il tornaconto",
+      "native": "o interesse próprio",
+      "example": {
+        "target": "Lo fa per tornaconto.",
+        "native": "Faz por interesse próprio."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a lungo andare",
+      "native": "com o tempo",
+      "example": {
+        "target": "A lungo andare si paga.",
+        "native": "Com o tempo se paga."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "in fin dei conti",
+      "native": "no fim das contas",
+      "example": {
+        "target": "In fin dei conti conviene.",
+        "native": "No fim das contas compensa."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "causa",
+      "title": "Causa e consequência",
+      "explanation": [
+        "Cada conector aponta numa direção."
+      ],
+      "table": {
+        "head": [
+          "Função",
+          "Conectores"
+        ],
+        "rows": [
+          [
+            "causa",
+            "poiché · giacché · in quanto"
+          ],
+          [
+            "consequência",
+            "perciò · pertanto · quindi"
+          ],
+          [
+            "consequência intensa",
+            "tanto che · al punto che"
+          ],
+          [
+            "explicação",
+            "infatti"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Ha studiato, in quanto voleva passare.",
+          "native": "Estudou porque queria passar."
+        },
+        {
+          "target": "Ha studiato tanto che è passato.",
+          "native": "Estudou tanto que passou."
+        }
+      ],
+      "watchOut": "Infatti confirma; invece contrasta."
+    },
+    {
+      "id": "opposizione",
+      "title": "Contraste e correção",
+      "explanation": [
+        "Nem todo “mas” é igual."
+      ],
+      "table": {
+        "head": [
+          "Função",
+          "Conector"
+        ],
+        "rows": [
+          [
+            "corrigir",
+            "bensì"
+          ],
+          [
+            "comparar",
+            "mentre · laddove"
+          ],
+          [
+            "substituir",
+            "anziché"
+          ],
+          [
+            "ressalvar",
+            "tuttavia · però"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Non si tratta di tagliare, bensì di riorganizzare.",
+          "native": "Não se trata de cortar, e sim de reorganizar."
+        },
+        {
+          "target": "Anziché tagliare, riorganizziamo.",
+          "native": "Em vez de cortar, reorganizemos."
+        }
+      ],
+      "watchOut": "Bensì só depois de uma negação."
+    },
+    {
+      "id": "struttura",
+      "title": "Organizar um argumento",
+      "explanation": [
+        "Sinais que guiam quem lê."
+      ],
+      "table": {
+        "head": [
+          "Etapa",
+          "Expressão"
+        ],
+        "rows": [
+          [
+            "começar",
+            "anzitutto"
+          ],
+          [
+            "acrescentar",
+            "inoltre · per di più"
+          ],
+          [
+            "contrapor",
+            "d'altro canto"
+          ],
+          [
+            "concluir",
+            "in definitiva"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Anzitutto i fatti; inoltre i costi.",
+          "native": "Antes de tudo os fatos; além disso os custos."
+        },
+        {
+          "target": "D'altro canto, va detto che…",
+          "native": "Por outro lado, há que dizer que…"
+        }
+      ],
+      "watchOut": "Não abra mais itens do que vai cumprir."
+    }
+  ],
+  "dialogue": {
+    "title": "La settimana corta",
+    "setting": "Dois colegas discutem uma proposta.",
+    "lines": [
+      {
+        "who": "Davide",
+        "text": "Secondo me la settimana corta conviene, punto.",
+        "native": "Para mim a semana curta compensa, e ponto."
+      },
+      {
+        "who": "Chiara",
+        "text": "La tua premessa è che si produca lo stesso in quattro giorni.",
+        "native": "Sua premissa é que se produza o mesmo em quatro dias."
+      },
+      {
+        "who": "Davide",
+        "text": "È plausibile: diversi studi la avvalorano.",
+        "native": "É plausível: vários estudos a corroboram."
+      },
+      {
+        "who": "Chiara",
+        "text": "Anche se fosse vero per gli uffici, non vale per gli ospedali.",
+        "native": "Mesmo que fosse verdade para escritórios, não vale para hospitais."
+      },
+      {
+        "who": "Davide",
+        "text": "Te lo concedo. Però non propongo di applicarla ovunque, bensì dove si può.",
+        "native": "Isso eu concedo. Mas não proponho aplicá-la em todo lugar, e sim onde for possível."
+      },
+      {
+        "who": "Chiara",
+        "text": "Così si crea un divario tra colleghi.",
+        "native": "Assim se cria uma disparidade entre colegas."
+      },
+      {
+        "who": "Davide",
+        "text": "Il divario c'è già, tanto che molti si licenziano.",
+        "native": "A disparidade já existe, tanto que muitos pedem demissão."
+      },
+      {
+        "who": "Chiara",
+        "text": "Non tanto per l'orario quanto per lo stipendio.",
+        "native": "Não tanto pelo horário quanto pelo salário."
+      },
+      {
+        "who": "Davide",
+        "text": "In fin dei conti pesano entrambi.",
+        "native": "No fim das contas os dois pesam."
+      },
+      {
+        "who": "Chiara",
+        "text": "Su questo siamo d'accordo.",
+        "native": "Nisso concordamos."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "it-c1-u5-l1",
+      "kind": "lesson",
+      "title": "La premessa è sbagliata",
+      "goal": "Examinar um raciocínio",
+      "icon": "mirror",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "la premessa",
+              "b": "a premissa"
+            },
+            {
+              "a": "il ragionamento",
+              "b": "o raciocínio"
+            },
+            {
+              "a": "dedurre",
+              "b": "deduzir"
+            },
+            {
+              "a": "infondato",
+              "b": "infundado"
+            },
+            {
+              "a": "il nesso",
+              "b": "a relação"
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non è un limite, bensì una risorsa.",
+              "native": "Não é um limite, e sim um recurso."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Il problema non sono i fondi, ___ la loro gestione.",
+          "native": "O problema não são os recursos, e sim a gestão deles.",
+          "options": [
+            "bensì",
+            "perciò",
+            "infatti"
+          ],
+          "accepted": [
+            "bensì"
+          ],
+          "traps": [
+            {
+              "match": "perciò",
+              "note": "Indica consequência."
+            },
+            {
+              "match": "infatti",
+              "note": "Confirma, não corrige."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non oggi, ma domani.",
+              "native": "Não hoje, mas amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Onde “bensì” está bem usado?",
+          "answer": "Non è pigro, bensì stanco.",
+          "wrong": [
+            {
+              "text": "È pigro, bensì stanco.",
+              "note": "Bensì exige negação antes."
+            },
+            {
+              "text": "Bensì piove, esco.",
+              "note": "Não é concessivo."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non per caso, bensì per scelta.",
+              "native": "Não por acaso, mas por escolha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Não é um acaso, e sim uma tendência.",
+          "tokens": [
+            "Non",
+            "è",
+            "un",
+            "caso",
+            "bensì",
+            "una",
+            "tendenza",
+            "però",
+            "che"
+          ],
+          "accepted": [
+            "Non è un caso bensì una tendenza"
+          ],
+          "traps": [
+            {
+              "match": "Non è un caso però una tendenza",
+              "note": "Após negação: bensì ou ma."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non è un limite, bensì una risorsa.",
+              "native": "Não é um limite, e sim um recurso."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Il calo delle iscrizioni non dipende dalla qualità dei corsi, bensì dal costo degli alloggi: la premessa del rettore, dunque, è infondata.",
+          "question": "Qual é a causa da queda?",
+          "answer": "O custo da moradia",
+          "wrong": [
+            {
+              "text": "A qualidade dos cursos",
+              "note": "A frase nega."
+            },
+            {
+              "text": "O reitor",
+              "note": "Só a premissa dele é contestada."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non oggi, ma domani.",
+              "native": "Não hoje, mas amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Não vejo relação entre a premissa e a conclusão.",
+          "accepted": [
+            "Non vedo {il|alcun|nessun} nesso tra la premessa e la conclusione"
+          ],
+          "traps": [
+            {
+              "match": "Non vedo il nesso tra il premesso e la conclusione",
+              "note": "La premessa."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non per caso, bensì per scelta.",
+              "native": "Não por acaso, mas por escolha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Da questo non si può dedurre nulla.",
+          "native": "Disso não se pode deduzir nada.",
+          "accepted": [
+            "Da questo non si può dedurre nulla."
+          ],
+          "traps": [
+            {
+              "match": "Da questo non si può ridurre nulla",
+              "note": "Dedurre é deduzir."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non è un limite, bensì una risorsa.",
+              "native": "Não é um limite, e sim um recurso."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Non è un errore, invece una scelta.",
+          "native": "Não é um erro, e sim uma escolha.",
+          "accepted": [
+            "Non è un errore, {bensì|ma} una scelta"
+          ],
+          "traps": [
+            {
+              "match": "Non è un errore, mentre una scelta",
+              "note": "Bensì ou ma."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non oggi, ma domani.",
+              "native": "Não hoje, mas amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Discutindo um artigo.",
+          "lines": [
+            {
+              "who": "Irene",
+              "text": "Dice che i giovani non vogliono lavorare."
+            }
+          ],
+          "answer": "La premessa è debole: non rifiutano il lavoro, bensì certe condizioni.",
+          "wrong": [
+            {
+              "text": "Debole premessa lavorare non domani.",
+              "note": "Sem verbo."
+            },
+            {
+              "text": "Bensì sì e invece perché.",
+              "note": "Sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Irene",
+            "text": "Mi convince."
+          },
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non per caso, bensì per scelta.",
+              "native": "Não por acaso, mas por escolha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Saggio",
+          "text": "Correlazione non significa causa: che due curve salgano insieme non prova un nesso, bensì invita a cercarlo.",
+          "question": "O que duas curvas juntas provam?",
+          "answer": "Nada por si só",
+          "wrong": [
+            {
+              "text": "Que uma causa a outra",
+              "note": "A frase nega."
+            },
+            {
+              "text": "Que não há relação",
+              "note": "Convida a procurar."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non è un limite, bensì una risorsa.",
+              "native": "Não é um limite, e sim um recurso."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Non è un capriccio, bensì una necessità.",
+          "native": "Não é um capricho, e sim uma necessidade.",
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non oggi, ma domani.",
+              "native": "Não hoje, mas amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Il tuo ragionamento non fa una piega.",
+          "accepted": [
+            "{Seu raciocínio|O seu raciocínio} {é impecável|não tem furos|é perfeito|não tem falhas}"
+          ],
+          "traps": [
+            {
+              "match": "Seu raciocínio não dobra",
+              "note": "Non fa una piega é ser impecável."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non per caso, bensì per scelta.",
+              "native": "Não por acaso, mas por escolha."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-c1-u5-l2",
+      "kind": "lesson",
+      "title": "Dal momento che",
+      "goal": "Explicar causas e efeitos",
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l2-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "l'ipotesi",
+              "b": "a hipótese"
+            },
+            {
+              "a": "smentire",
+              "b": "desmentir"
+            },
+            {
+              "a": "avvalorare",
+              "b": "corroborar"
+            },
+            {
+              "a": "fuorviare",
+              "b": "induzir ao erro"
+            },
+            {
+              "a": "plausibile",
+              "b": "plausível"
+            }
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Dal momento che è chiuso, torno domani.",
+              "native": "Já que está fechado, volto amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Dal momento che i dati ___ l'ipotesi, andiamo avanti. (avvalorare)",
+          "native": "Já que os dados corroboram a hipótese, sigamos.",
+          "options": [
+            "avvalorano",
+            "avvalorino",
+            "avvalorare"
+          ],
+          "accepted": [
+            "avvalorano"
+          ],
+          "traps": [
+            {
+              "match": "avvalorino",
+              "note": "Dal momento che usa indicativo."
+            },
+            {
+              "match": "avvalorare",
+              "note": "Precisa conjugar."
+            }
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Poiché piove, restiamo.",
+              "native": "Como chove, ficamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Era così plausibile che ci abbiamo creduto” indica:",
+          "answer": "consequência",
+          "wrong": [
+            {
+              "text": "concessão",
+              "note": "Não há oposição."
+            },
+            {
+              "text": "finalidade",
+              "note": "Não há intenção."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Ha insistito tanto che ho ceduto.",
+              "native": "Insistiu tanto que cedi."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O gráfico era confuso a ponto de enganar.",
+          "tokens": [
+            "Il",
+            "grafico",
+            "era",
+            "confuso",
+            "al",
+            "punto",
+            "da",
+            "fuorviare",
+            "punta",
+            "di",
+            "che"
+          ],
+          "accepted": [
+            "Il grafico era confuso al punto da fuorviare"
+          ],
+          "traps": [
+            {
+              "match": "Il grafico era confuso al punto di che fuorviare",
+              "note": "Al punto da + infinito."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Era tardi, al punto che chiusero.",
+              "native": "Era tão tarde que fecharam."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Le prime prove sembravano avvalorare l'ipotesi, tanto che si parlava già di scoperta; poi un secondo gruppo l'ha smentita.",
+          "question": "O que aconteceu com a hipótese?",
+          "answer": "Foi desmentida depois",
+          "wrong": [
+            {
+              "text": "Foi confirmada",
+              "note": "Outro grupo a desmentiu."
+            },
+            {
+              "text": "Nunca foi testada",
+              "note": "Houve provas."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Piove, cosicché restiamo.",
+              "native": "Chove, de modo que ficamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Como a explicação é plausível, vamos verificá-la.",
+          "accepted": [
+            "{Poiché|Siccome|Dal momento che|Dato che|Visto che} la spiegazione è plausibile{,|} {la verifichiamo|verifichiamola}"
+          ],
+          "traps": [
+            {
+              "match": "Dal momento che la spiegazione sia plausibile, verifichiamola",
+              "note": "Indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Giacché sei qui, aiutami.",
+              "native": "Já que está aqui, ajude-me."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "I numeri sono stati smentiti, cosicché si riparte da zero.",
+          "native": "Os números foram desmentidos, de modo que se recomeça do zero.",
+          "accepted": [
+            "I numeri sono stati smentiti, cosicché si riparte da zero."
+          ],
+          "traps": [
+            {
+              "match": "I numeri sono stati smentiti, cosiddetto si riparte da zero",
+              "note": "Cosicché é de modo que."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Ha insistito tanto che ho ceduto.",
+              "native": "Insistiu tanto que cedi."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Giacché che sei qui, resta.",
+          "native": "Já que está aqui, fique.",
+          "accepted": [
+            "Giacché sei qui, resta"
+          ],
+          "traps": [
+            {
+              "match": "Giacché sia qui, resta",
+              "note": "Indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Dal momento che è chiuso, torno domani.",
+              "native": "Já que está fechado, volto amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e09",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em italiano, com pelo menos 80 palavras, explicando as causas e consequências de um fenômeno que você observa.",
+          "minWords": 80,
+          "model": "Nel pieno centro della mia città i negozi di quartiere stanno chiudendo uno dopo l'altro. Le cause, a mio avviso, sono diverse. Anzitutto gli affitti sono saliti al punto da diventare insostenibili. Inoltre, dal momento che molti comprano in rete, gli incassi sono calati. Ne consegue che le strade restano vuote la sera, tanto che alcuni residenti non si sentono più tranquilli. Non credo però che la colpa sia solo delle abitudini: pesa anche la mancanza di una politica seria.",
+          "checklist": [
+            "Apresentei o fenômeno",
+            "Usei conectivos de causa",
+            "Usei conectivos de consequência",
+            "Acrescentei uma ressalva"
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Poiché piove, restiamo.",
+              "native": "Como chove, ficamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e10",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Planejando.",
+          "lines": [
+            {
+              "who": "Ugo",
+              "text": "Rimandiamo la presentazione?"
+            }
+          ],
+          "answer": "Sì, visto che mancano ancora i dati.",
+          "wrong": [
+            {
+              "text": "Sì, visto mancare dati domani.",
+              "note": "Falta conjugação."
+            },
+            {
+              "text": "Tanto che perché no forse.",
+              "note": "Sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Ugo",
+            "text": "Avviso gli altri."
+          },
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Giacché sei qui, aiutami.",
+              "native": "Já que está aqui, ajude-me."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e11",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cronaca",
+          "text": "La pioggia è stata così violenta che i treni si sono fermati e le scuole hanno chiuso in anticipo.",
+          "question": "O que a chuva provocou?",
+          "answer": "Paralisação de trens e saída antecipada",
+          "wrong": [
+            {
+              "text": "Só atraso nos ônibus",
+              "note": "Não se fala em ônibus."
+            },
+            {
+              "text": "Nada",
+              "note": "Houve efeitos."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Era tardi, al punto che chiusero.",
+              "native": "Era tão tarde que fecharam."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l2-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Dato che ci siamo, parliamone.",
+          "native": "Já que estamos aqui, vamos falar disso.",
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Dal momento che è chiuso, torno domani.",
+              "native": "Já que está fechado, volto amanhã."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-c1-u5-l3",
+      "kind": "lesson",
+      "title": "Anziché protestare",
+      "goal": "Comparar tendências",
+      "icon": "coin",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l3-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "il divario",
+              "b": "a disparidade"
+            },
+            {
+              "a": "il calo",
+              "b": "a queda"
+            },
+            {
+              "a": "l'incremento",
+              "b": "o aumento"
+            },
+            {
+              "a": "ribaltare",
+              "b": "inverter"
+            },
+            {
+              "a": "la tendenza",
+              "b": "a tendência"
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Anziché protestare, proponga.",
+              "native": "Em vez de protestar, proponha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Anziché ___ il divario, la riforma lo ha aumentato. (ridurre)",
+          "native": "Em vez de reduzir a disparidade, a reforma a aumentou.",
+          "options": [
+            "ridurre",
+            "riducendo",
+            "ridotto"
+          ],
+          "accepted": [
+            "ridurre"
+          ],
+          "traps": [
+            {
+              "match": "riducendo",
+              "note": "Anziché + infinito."
+            },
+            {
+              "match": "ridotto",
+              "note": "Anziché + infinito."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Invece di dormire, studia.",
+              "native": "Em vez de dormir, estuda."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Al Nord cresce, mentre al Sud cala” expressa:",
+          "answer": "contraste",
+          "wrong": [
+            {
+              "text": "causa",
+              "note": "Não explica."
+            },
+            {
+              "text": "finalidade",
+              "note": "Não indica objetivo."
+            }
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Lui parla, mentre lei agisce.",
+              "native": "Ele fala, enquanto ela age."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Em vez de se queixar, proponha algo.",
+          "tokens": [
+            "Anziché",
+            "lamentarsi",
+            "proponga",
+            "qualcosa",
+            "si",
+            "lamenta"
+          ],
+          "accepted": [
+            "Anziché lamentarsi proponga qualcosa"
+          ],
+          "traps": [
+            {
+              "match": "Anziché si lamenta proponga qualcosa",
+              "note": "Anziché + infinito."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Anziché aspettare, parto.",
+              "native": "Em vez de esperar, vou."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Nelle grandi città la tendenza si è ribaltata: gli affitti calano, mentre nei piccoli centri si registra un incremento.",
+          "question": "Onde os aluguéis sobem?",
+          "answer": "Nas cidades pequenas",
+          "wrong": [
+            {
+              "text": "Nas grandes",
+              "note": "Lá caem."
+            },
+            {
+              "text": "Em lugar nenhum",
+              "note": "Há aumento."
+            }
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Qui si cresce, laddove altrove si cala.",
+              "native": "Aqui se cresce, ao passo que em outros lugares se cai."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Os preços sobem, enquanto os salários continuam iguais.",
+          "accepted": [
+            "I prezzi {salgono|aumentano}{,|} mentre {gli stipendi|i salari} {restano|rimangono} {uguali|invariati|fermi}"
+          ],
+          "traps": [
+            {
+              "match": "I prezzi salgono, durante gli stipendi restano uguali",
+              "note": "Mentre + verbo."
+            }
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Mentre noi risparmiamo, loro spendono.",
+              "native": "Enquanto poupamos, eles gastam."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Invece di chiarire, ha complicato tutto.",
+          "native": "Em vez de esclarecer, complicou tudo.",
+          "accepted": [
+            "Invece di chiarire, ha complicato tutto."
+          ],
+          "traps": [
+            {
+              "match": "Invece di chiarire, ha complicato tutti",
+              "note": "Tutto é tudo."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Anziché protestare, proponga.",
+              "native": "Em vez de protestar, proponha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Anziché di tagliare, investiamo.",
+          "native": "Em vez de cortar, invistamos.",
+          "accepted": [
+            "Anziché tagliare, investiamo",
+            "Invece di tagliare, investiamo"
+          ],
+          "traps": [
+            {
+              "match": "Anziché tagliamo, investiamo",
+              "note": "Infinitivo."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Invece di dormire, studia.",
+              "native": "Em vez de dormir, estuda."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e09",
+          "type": "write",
+          "skill": "writing",
+          "task": "Escreva em italiano, com pelo menos 80 palavras, comparando duas tendências (no trabalho, no consumo ou na educação).",
+          "minWords": 80,
+          "model": "Negli ultimi tre anni ho notato due tendenze opposte tra i miei conoscenti. I più giovani preferiscono affittare anziché comprare, mentre i loro genitori considerano la casa un investimento irrinunciabile. Non si tratta, secondo me, di un capriccio, bensì di una risposta a stipendi bassi e contratti brevi. Del resto, chi cambia città ogni due anni non ha interesse a legarsi a un mutuo. In definitiva, il famoso divario tra le generazioni non è tanto nei desideri quanto nelle possibilità.",
+          "checklist": [
+            "Comparei duas tendências",
+            "Usei mentre ou laddove",
+            "Usei bensì ou anziché",
+            "Concluí com in definitiva ou insomma"
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Lui parla, mentre lei agisce.",
+              "native": "Ele fala, enquanto ela age."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e10",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Análise de vendas.",
+          "lines": [
+            {
+              "who": "Capo",
+              "text": "Come va il trimestre?"
+            }
+          ],
+          "answer": "L'online cresce, mentre il negozio registra un calo.",
+          "wrong": [
+            {
+              "text": "Online crescere durante calo domani.",
+              "note": "Sem verbo conjugado."
+            },
+            {
+              "text": "Va anziché di andato.",
+              "note": "Sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Capo",
+            "text": "Dobbiamo intervenire."
+          },
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Qui si cresce, laddove altrove si cala.",
+              "native": "Aqui se cresce, ao passo que em outros lugares se cai."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e11",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Proposta",
+          "text": "Anziché assumere consulenti esterni, il comune potrebbe formare i propri dipendenti: costerebbe meno e resterebbe nel tempo.",
+          "question": "O que se propõe?",
+          "answer": "Formar os funcionários",
+          "wrong": [
+            {
+              "text": "Contratar consultores",
+              "note": "É o que se quer evitar."
+            },
+            {
+              "text": "Demitir",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Anziché aspettare, parto.",
+              "native": "Em vez de esperar, vou."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l3-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Io risparmio, mentre tu spendi tutto.",
+          "native": "Eu poupo, enquanto você gasta tudo.",
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Mentre noi risparmiamo, loro spendono.",
+              "native": "Enquanto poupamos, eles gastam."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-c1-u5-l4",
+      "kind": "lesson",
+      "title": "Te lo concedo, però",
+      "goal": "Rebater com elegância",
+      "icon": "ball",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "l'obiezione",
+              "b": "a objeção"
+            },
+            {
+              "a": "confutare",
+              "b": "refutar"
+            },
+            {
+              "a": "concedere",
+              "b": "conceder"
+            },
+            {
+              "a": "il presupposto",
+              "b": "o pressuposto"
+            },
+            {
+              "a": "la forzatura",
+              "b": "a forçação"
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se volessi, non potrei.",
+              "native": "Mesmo que quisesse, não poderia."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Anche se ___ ragione, il tono resterebbe inaccettabile. (avere, tu)",
+          "native": "Mesmo que você tivesse razão, o tom continuaria inaceitável.",
+          "options": [
+            "avessi",
+            "avresti",
+            "hai"
+          ],
+          "accepted": [
+            "avessi"
+          ],
+          "traps": [
+            {
+              "match": "avresti",
+              "note": "Depois de anche se hipotético: congiuntivo."
+            },
+            {
+              "match": "hai",
+              "note": "Com resterebbe: avessi."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se piovesse, andrei.",
+              "native": "Mesmo que chovesse, eu iria."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Non tanto per i soldi quanto per il tempo” diz que o mais importante é:",
+          "answer": "o tempo",
+          "wrong": [
+            {
+              "text": "o dinheiro",
+              "note": "Non tanto o rebaixa."
+            },
+            {
+              "text": "nenhum dos dois",
+              "note": "O tempo conta."
+            }
+          ],
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Non solo è utile, ma anche urgente.",
+              "native": "Não só é útil, como urgente."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Não só é caro, como inútil.",
+          "tokens": [
+            "Non",
+            "solo",
+            "è",
+            "caro",
+            "ma",
+            "anche",
+            "inutile",
+            "pure",
+            "che"
+          ],
+          "accepted": [
+            "Non solo è caro ma anche inutile"
+          ],
+          "traps": [
+            {
+              "match": "Non solo è caro che anche inutile",
+              "note": "Non solo… ma anche."
+            }
+          ],
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Più che un errore, è una scelta.",
+              "native": "Mais que um erro, é uma escolha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ti concedo che il piano costi meno; quand'anche fosse così, resta il presupposto che i volontari ci siano, e non è detto.",
+          "question": "Qual é a objeção?",
+          "answer": "Os voluntários podem não existir",
+          "wrong": [
+            {
+              "text": "O plano é mais caro",
+              "note": "Ele concede que é mais barato."
+            },
+            {
+              "text": "Não há objeção",
+              "note": "Há uma."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Quand'anche fosse vero, non basta.",
+              "native": "Ainda que fosse verdade, não basta."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Mesmo que quisesse, não conseguiria refutá-lo.",
+          "accepted": [
+            "Anche se volessi{,|} non {riuscirei a confutarlo|potrei confutarlo|lo potrei confutare}"
+          ],
+          "traps": [
+            {
+              "match": "Anche se vorrei, non riuscirei a confutarlo",
+              "note": "Congiuntivo: volessi."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se volessi, non potrei.",
+              "native": "Mesmo que quisesse, não poderia."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Te lo concedo, però la conclusione è una forzatura.",
+          "native": "Isso eu lhe concedo, mas a conclusão é forçada.",
+          "accepted": [
+            "Te lo concedo, però la conclusione è una forzatura."
+          ],
+          "traps": [
+            {
+              "match": "Te lo concedo, però la conclusione è una sforzatura",
+              "note": "Forzatura é forçação."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se piovesse, andrei.",
+              "native": "Mesmo que chovesse, eu iria."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Non tanto per i soldi come per il principio.",
+          "native": "Não tanto pelo dinheiro quanto pelo princípio.",
+          "accepted": [
+            "Non tanto per i soldi quanto per il principio"
+          ],
+          "traps": [
+            {
+              "match": "Non tanto per i soldi che per il principio",
+              "note": "Tanto… quanto."
+            }
+          ],
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Non tanto per i soldi quanto per il tempo.",
+              "native": "Não tanto pelo dinheiro quanto pelo tempo."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Debate.",
+          "lines": [
+            {
+              "who": "Sara",
+              "text": "La tua obiezione riguarda la spesa?"
+            }
+          ],
+          "answer": "Non tanto la spesa quanto i tempi.",
+          "wrong": [
+            {
+              "text": "Non tanto spesa come domani tempi.",
+              "note": "Correlação errada."
+            },
+            {
+              "text": "Sì no spesa io contro.",
+              "note": "Sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Sara",
+            "text": "Allora discutiamo il calendario."
+          },
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Non solo è utile, ma anche urgente.",
+              "native": "Não só é útil, como urgente."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Replica",
+          "text": "Il collega obietta che mancano studi. Anche se fosse vero, e non lo è, l'onere della prova spetterebbe a chi propone il cambiamento.",
+          "question": "O que o autor acha da falta de estudos?",
+          "answer": "Não é verdade",
+          "wrong": [
+            {
+              "text": "É verdade",
+              "note": "Ele nega."
+            },
+            {
+              "text": "Não importa quem prova",
+              "note": "Diz que cabe a quem propõe."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Quand'anche fosse vero, non basta.",
+              "native": "Ainda que fosse verdade, não basta."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Anche se fosse vero, non cambierebbe nulla.",
+          "native": "Mesmo que fosse verdade, não mudaria nada.",
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se volessi, non potrei.",
+              "native": "Mesmo que quisesse, não poderia."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Questo presupposto è tutto da dimostrare.",
+          "accepted": [
+            "{Esse|Este} pressuposto {ainda precisa ser provado|ainda está por provar|precisa ser demonstrado|ainda precisa ser demonstrado}"
+          ],
+          "traps": [
+            {
+              "match": "Esse pressuposto já está provado",
+              "note": "Tutto da dimostrare é ainda por provar."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Anche se piovesse, andrei.",
+              "native": "Mesmo que chovesse, eu iria."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-c1-u5-l5",
+      "kind": "lesson",
+      "title": "In fin dei conti",
+      "goal": "Concluir um argumento",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "l'esito",
+              "b": "o resultado"
+            },
+            {
+              "a": "la ricaduta",
+              "b": "o impacto"
+            },
+            {
+              "a": "il tornaconto",
+              "b": "o interesse próprio"
+            },
+            {
+              "a": "a lungo andare",
+              "b": "com o tempo"
+            },
+            {
+              "a": "in fin dei conti",
+              "b": "no fim das contas"
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "In definitiva, conviene.",
+              "native": "Em suma, convém."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Non mi stupisce: del ___, l'avevamo previsto.",
+          "native": "Não me surpreende: aliás, tínhamos previsto.",
+          "options": [
+            "resto",
+            "rimanente",
+            "fine"
+          ],
+          "accepted": [
+            "resto"
+          ],
+          "traps": [
+            {
+              "match": "rimanente",
+              "note": "A expressão é del resto."
+            },
+            {
+              "match": "fine",
+              "note": "A expressão é del resto."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "Del resto, lo sapevamo.",
+              "native": "Aliás, já sabíamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual expressão introduz a conclusão?",
+          "answer": "in definitiva",
+          "wrong": [
+            {
+              "text": "anzitutto",
+              "note": "Abre o texto."
+            },
+            {
+              "text": "per di più",
+              "note": "Acrescenta."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "D'altronde, è normale.",
+              "native": "De resto, é normal."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "No fim das contas, ele faz por interesse.",
+          "tokens": [
+            "In",
+            "fin",
+            "dei",
+            "conti",
+            "lo",
+            "fa",
+            "per",
+            "tornaconto",
+            "fine",
+            "conte"
+          ],
+          "accepted": [
+            "In fin dei conti lo fa per tornaconto"
+          ],
+          "traps": [
+            {
+              "match": "In fine di conti lo fa per tornaconto",
+              "note": "In fin dei conti."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "In definitiva, conviene.",
+              "native": "Em suma, convém."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "La settimana corta ha ricadute positive sull'umore e sui consumi; d'altronde non tutti i settori possono permettersela. In definitiva, va valutata caso per caso.",
+          "question": "Qual é a conclusão?",
+          "answer": "Avaliar caso a caso",
+          "wrong": [
+            {
+              "text": "Adotar em todos",
+              "note": "Nem todos podem."
+            },
+            {
+              "text": "Proibir",
+              "note": "Há efeitos positivos."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "Del resto, lo sapevamo.",
+              "native": "Aliás, já sabíamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Com o tempo, isso terá efeitos no trabalho.",
+          "accepted": [
+            "A lungo andare{,|} {questo|ciò} avrà {delle |}ricadute sul lavoro"
+          ],
+          "traps": [
+            {
+              "match": "A lungo andato, questo avrà ricadute sul lavoro",
+              "note": "A lungo andare."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "D'altronde, è normale.",
+              "native": "De resto, é normal."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Insomma, l'esito era scritto.",
+          "native": "Em resumo, o resultado estava escrito.",
+          "accepted": [
+            "Insomma, l'esito era scritto."
+          ],
+          "traps": [
+            {
+              "match": "Insomma, l'esito era scritto ieri",
+              "note": "Não há ieri."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "In definitiva, conviene.",
+              "native": "Em suma, convém."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "In definitivo, conviene aspettare.",
+          "native": "Em suma, convém esperar.",
+          "accepted": [
+            "In definitiva, conviene aspettare"
+          ],
+          "traps": [
+            {
+              "match": "Nel definitivo, conviene aspettare",
+              "note": "In definitiva."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "Del resto, lo sapevamo.",
+              "native": "Aliás, já sabíamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Fechando.",
+          "lines": [
+            {
+              "who": "Franco",
+              "text": "Allora, firmiamo o no?"
+            }
+          ],
+          "answer": "In fin dei conti i vantaggi superano i rischi.",
+          "wrong": [
+            {
+              "text": "Conti di fine vantaggio rischiare domani.",
+              "note": "Sem sentido."
+            },
+            {
+              "text": "Anzitutto infine inoltre.",
+              "note": "Só conectivos."
+            }
+          ],
+          "followUp": {
+            "who": "Franco",
+            "text": "Firmiamo."
+          },
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "D'altronde, è normale.",
+              "native": "De resto, é normal."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Editoriale",
+          "text": "Si può discutere sui dettagli. D'altro canto, rinviare ancora avrebbe un costo che nessuno ha calcolato.",
+          "question": "O que o autor alerta?",
+          "answer": "Adiar tem custo",
+          "wrong": [
+            {
+              "text": "Adiar é grátis",
+              "note": "Há um custo."
+            },
+            {
+              "text": "Os detalhes não importam",
+              "note": "Podem ser discutidos."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "In definitiva, conviene.",
+              "native": "Em suma, convém."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "In fin dei conti, ha ragione lei.",
+          "native": "No fim das contas, ela tem razão.",
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "Del resto, lo sapevamo.",
+              "native": "Aliás, já sabíamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "D'altronde, non avevamo scelta.",
+          "accepted": [
+            "{Aliás|De resto|Afinal|Além do mais}{,|} não {tínhamos|havia} {escolha|opção|alternativa}"
+          ],
+          "traps": [
+            {
+              "match": "De onde não tínhamos escolha?",
+              "note": "D'altronde é aliás."
+            }
+          ],
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "D'altronde, è normale.",
+              "native": "De resto, é normal."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-c1-u5-l6",
+      "kind": "review",
+      "title": "L'arringa di Davide",
+      "goal": "Juntar tudo defendendo uma proposta",
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "it-c1-u5-l6-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "bensì",
+              "b": "e sim"
+            },
+            {
+              "a": "anziché",
+              "b": "em vez de"
+            },
+            {
+              "a": "giacché",
+              "b": "já que"
+            },
+            {
+              "a": "cosicché",
+              "b": "de modo que"
+            },
+            {
+              "a": "del resto",
+              "b": "aliás"
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non è un limite, bensì una risorsa.",
+              "native": "Não é um limite, e sim um recurso."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Ha argomentato così bene che tutti ___ cambiato idea. (avere)",
+          "native": "Argumentou tão bem que todos mudaram de ideia.",
+          "options": [
+            "hanno",
+            "abbiano",
+            "avere"
+          ],
+          "accepted": [
+            "hanno"
+          ],
+          "traps": [
+            {
+              "match": "abbiano",
+              "note": "Consequência real: indicativo."
+            },
+            {
+              "match": "avere",
+              "note": "Precisa conjugar."
+            }
+          ],
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Piove, cosicché restiamo.",
+              "native": "Chove, de modo que ficamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Complete o sentido: “Non chiediamo sconti, bensì…”",
+          "answer": "regole chiare",
+          "wrong": [
+            {
+              "text": "anche gli sconti",
+              "note": "Bensì substitui, não soma."
+            },
+            {
+              "text": "perché piove",
+              "note": "Não faz sentido."
+            }
+          ],
+          "why": {
+            "rule": "Non… bensì (ma) corrige e substitui.",
+            "example": {
+              "target": "Non oggi, ma domani.",
+              "native": "Não hoje, mas amanhã."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Já que os dados são claros, decidamos.",
+          "tokens": [
+            "Poiché",
+            "i",
+            "dati",
+            "sono",
+            "chiari",
+            "decidiamo",
+            "siano",
+            "perché"
+          ],
+          "accepted": [
+            "Poiché i dati sono chiari decidiamo"
+          ],
+          "traps": [
+            {
+              "match": "Poiché i dati siano chiari decidiamo",
+              "note": "Indicativo."
+            }
+          ],
+          "why": {
+            "rule": "Dal momento che, giacché, poiché indicam causa conhecida.",
+            "example": {
+              "target": "Poiché piove, restiamo.",
+              "native": "Como chove, ficamos."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Signori, anziché nominare l'ennesima commissione, affidiamo il compito a chi già conosce il problema: risparmieremo mesi.",
+          "question": "Qual é a vantagem citada?",
+          "answer": "Economizar meses",
+          "wrong": [
+            {
+              "text": "Criar empregos",
+              "note": "Não se diz."
+            },
+            {
+              "text": "Ter outra comissão",
+              "note": "Quer evitá-la."
+            }
+          ],
+          "why": {
+            "rule": "Anziché e invece di + infinito: em vez de.",
+            "example": {
+              "target": "Anziché protestare, proponga.",
+              "native": "Em vez de protestar, proponha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Não é tanto um problema de dinheiro quanto de vontade.",
+          "accepted": [
+            "{Non è|È} {tanto un problema|un problema non tanto} di soldi quanto di volontà",
+            "Non è tanto un problema di {soldi|denaro} quanto di volontà"
+          ],
+          "traps": [
+            {
+              "match": "Non è tanto un problema di soldi che di volontà",
+              "note": "Tanto… quanto."
+            }
+          ],
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Più che un errore, è una scelta.",
+              "native": "Mais que um erro, é uma escolha."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Laddove altri vedono un costo, noi vediamo un investimento.",
+          "native": "Onde outros veem um custo, nós vemos um investimento.",
+          "accepted": [
+            "Laddove altri vedono un costo, noi vediamo un investimento."
+          ],
+          "traps": [
+            {
+              "match": "Laddove altri vedono un conto, noi vediamo un investimento",
+              "note": "Costo é custo."
+            }
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Lui parla, mentre lei agisce.",
+              "native": "Ele fala, enquanto ela age."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Quand'anche sarebbe così, voterei no.",
+          "native": "Ainda que fosse assim, eu votaria contra.",
+          "accepted": [
+            "Quand'anche fosse così, voterei no"
+          ],
+          "traps": [
+            {
+              "match": "Quand'anche è così, voterei no",
+              "note": "Congiuntivo imperfetto."
+            }
+          ],
+          "why": {
+            "rule": "Anche se + congiuntivo imperfetto: hipótese concessiva.",
+            "example": {
+              "target": "Quand'anche fosse vero, non basta.",
+              "native": "Ainda que fosse verdade, não basta."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Fim da reunião.",
+          "lines": [
+            {
+              "who": "Presidente",
+              "text": "Ha qualcosa da aggiungere?"
+            }
+          ],
+          "answer": "Solo una cosa: l'esito dipende da tutti noi.",
+          "wrong": [
+            {
+              "text": "Solo aggiungere cosa domani noi.",
+              "note": "Falta conjugação."
+            },
+            {
+              "text": "Niente tutto del nulla ieri.",
+              "note": "Sem sentido."
+            }
+          ],
+          "followUp": {
+            "who": "Presidente",
+            "text": "Passiamo al voto."
+          },
+          "why": {
+            "rule": "Dunque, insomma, in definitiva e del resto organizam a conclusão.",
+            "example": {
+              "target": "In definitiva, conviene.",
+              "native": "Em suma, convém."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Verbale",
+          "text": "Il consigliere ha dichiarato di opporsi non tanto al progetto in sé quanto alla fretta con cui lo si vuole approvare.",
+          "question": "A que ele se opõe principalmente?",
+          "answer": "À pressa",
+          "wrong": [
+            {
+              "text": "Ao projeto em si",
+              "note": "Non tanto o rebaixa."
+            },
+            {
+              "text": "A nada",
+              "note": "Opõe-se à pressa."
+            }
+          ],
+          "why": {
+            "rule": "Non tanto… quanto e non solo… ma anche graduam a ideia.",
+            "example": {
+              "target": "Non tanto per i soldi quanto per il tempo.",
+              "native": "Não tanto pelo dinheiro quanto pelo tempo."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Ha parlato tanto che ci ha convinti.",
+          "native": "Falou tanto que nos convenceu.",
+          "why": {
+            "rule": "Tanto che, al punto che, cosicché indicam consequência.",
+            "example": {
+              "target": "Ha insistito tanto che ho ceduto.",
+              "native": "Insistiu tanto que cedi."
+            }
+          }
+        },
+        {
+          "id": "it-c1-u5-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Mentre noi discutiamo, gli altri agiscono.",
+          "accepted": [
+            "Enquanto {nós |}{discutimos|debatemos}{,|} {os outros|outros} agem"
+          ],
+          "traps": [
+            {
+              "match": "Mentiu enquanto discutimos",
+              "note": "Mentre é enquanto."
+            }
+          ],
+          "why": {
+            "rule": "Laddove e mentre opõem dois fatos.",
+            "example": {
+              "target": "Qui si cresce, laddove altrove si cala.",
+              "native": "Aqui se cresce, ao passo que em outros lugares se cai."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

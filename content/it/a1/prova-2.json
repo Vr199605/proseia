@@ -1,0 +1,829 @@
+{
+  "id": "it-a1-p2",
+  "lang": "it",
+  "level": "a1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-a1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biglietto",
+      "text": "Cara nonna, i tuoi nipoti arrivano domenica. Porta la torta solo se vuoi!",
+      "question": "Quando os netos chegam?",
+      "answer": "No domingo",
+      "wrong": [
+        {
+          "text": "No sábado",
+          "note": "Domenica é domingo."
+        },
+        {
+          "text": "Hoje",
+          "note": "Diz domenica."
+        }
+      ],
+      "why": {
+        "rule": "No plural, o possessivo leva artigo: i miei genitori, le mie sorelle.",
+        "example": {
+          "target": "Le mie sorelle sono alte.",
+          "native": "Minhas irmãs são altas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Festa",
+      "text": "Sabato festeggiamo il compleanno di Elena: ha trenta anni.",
+      "question": "Quantos anos a Elena tem?",
+      "answer": "Trinta",
+      "wrong": [
+        {
+          "text": "Treze",
+          "note": "Trenta é trinta."
+        },
+        {
+          "text": "Três",
+          "note": "Trenta é trinta."
+        }
+      ],
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Luca ha nove anni.",
+          "native": "Luca tem nove anos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Scheda",
+      "text": "Nome: Bruno. È un cane giovane, grande e molto buono con i bambini.",
+      "question": "Como é o Bruno?",
+      "answer": "Jovem, grande e bom com crianças",
+      "wrong": [
+        {
+          "text": "Velho e pequeno",
+          "note": "Giovane e grande."
+        },
+        {
+          "text": "Bravo com crianças",
+          "note": "Buono é bom."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "Mia nonna è alta.",
+          "native": "Minha avó é alta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chat",
+      "text": "Chi è la ragazza con te nella foto? È mia cugina Sara, abita a Torino.",
+      "question": "Quem é Sara?",
+      "answer": "A prima",
+      "wrong": [
+        {
+          "text": "A irmã",
+          "note": "Cugina é prima."
+        },
+        {
+          "text": "A tia",
+          "note": "Cugina é prima."
+        }
+      ],
+      "why": {
+        "rule": "Chi pergunta por pessoas; quanti e quante pedem quantidade.",
+        "example": {
+          "target": "Quanti fratelli hai?",
+          "native": "Quantos irmãos você tem?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Voi ___ un gatto?",
+      "native": "Vocês têm um gato?",
+      "options": [
+        "avete",
+        "hanno",
+        "abbiamo"
+      ],
+      "accepted": [
+        "avete"
+      ],
+      "traps": [
+        {
+          "match": "hanno",
+          "note": "Hanno é de loro."
+        },
+        {
+          "match": "abbiamo",
+          "note": "Abbiamo é de noi."
+        }
+      ],
+      "why": {
+        "rule": "Avere (ter): io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno.",
+        "example": {
+          "target": "Ho un fratello.",
+          "native": "Eu tenho um irmão."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ studenti sono giovani.",
+      "native": "Os estudantes são jovens.",
+      "options": [
+        "Gli",
+        "I",
+        "Le"
+      ],
+      "accepted": [
+        "Gli"
+      ],
+      "traps": [
+        {
+          "match": "I",
+          "note": "Antes de s+consoante: gli."
+        },
+        {
+          "match": "Le",
+          "note": "Studenti é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Artigo definido: il, lo, la, l' no singular; i, gli, le no plural.",
+        "example": {
+          "target": "Il padre di Anna.",
+          "native": "O pai da Anna."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ fratello si chiama Andrea.",
+      "native": "Meu irmão se chama Andrea.",
+      "options": [
+        "Mio",
+        "Il mio",
+        "Mia"
+      ],
+      "accepted": [
+        "Mio"
+      ],
+      "traps": [
+        {
+          "match": "Il mio",
+          "note": "Sem artigo com parente no singular."
+        },
+        {
+          "match": "Mia",
+          "note": "Fratello é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Com parente no singular, o possessivo vai sem artigo: mia madre.",
+        "example": {
+          "target": "Sua figlia è piccola.",
+          "native": "A filha dele é pequena."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Marco è ___ studente.",
+      "native": "Marco é um estudante.",
+      "options": [
+        "uno",
+        "un",
+        "una"
+      ],
+      "accepted": [
+        "uno"
+      ],
+      "traps": [
+        {
+          "match": "un",
+          "note": "Antes de s+consoante: uno."
+        },
+        {
+          "match": "una",
+          "note": "Marco é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Artigo indefinido: un (masculino), uno antes de z ou s+consoante, una (feminino).",
+        "example": {
+          "target": "Ho un cane.",
+          "native": "Tenho um cachorro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ha quaranta anni” quer dizer:",
+      "answer": "ele tem quarenta anos",
+      "wrong": [
+        {
+          "text": "há quarenta anos",
+          "note": "Aqui é idade."
+        },
+        {
+          "text": "ele tem catorze anos",
+          "note": "Quaranta é quarenta."
+        }
+      ],
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Quanti anni hai?",
+          "native": "Quantos anos você tem?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como dizer “minhas tias”?",
+      "answer": "le mie zie",
+      "wrong": [
+        {
+          "text": "mie zie",
+          "note": "Falta o artigo."
+        },
+        {
+          "text": "le mia zie",
+          "note": "Plural: mie."
+        }
+      ],
+      "why": {
+        "rule": "No plural, o possessivo leva artigo: i miei genitori, le mie sorelle.",
+        "example": {
+          "target": "I tuoi figli sono bravi.",
+          "native": "Seus filhos são bons."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Chi è?” pergunta:",
+      "answer": "quem é",
+      "wrong": [
+        {
+          "text": "o que é",
+          "note": "Seria che cos'è."
+        },
+        {
+          "text": "onde está",
+          "note": "Seria dov'è."
+        }
+      ],
+      "why": {
+        "rule": "Chi pergunta por pessoas; quanti e quante pedem quantidade.",
+        "example": {
+          "target": "Quante sorelle ha Marta?",
+          "native": "Quantas irmãs a Marta tem?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La zia di Marco è simpatico.",
+      "native": "A tia do Marco é simpática.",
+      "accepted": [
+        "La zia di Marco è simpatica"
+      ],
+      "traps": [
+        {
+          "match": "La zia di Marco è simpatici",
+          "note": "Singular feminino: simpatica."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "I bambini sono felici.",
+          "native": "As crianças estão felizes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Io sono diciotto anni.",
+      "native": "Tenho dezoito anos.",
+      "accepted": [
+        "Io ho diciotto anni",
+        "Ho diciotto anni"
+      ],
+      "traps": [
+        {
+          "match": "Io ha diciotto anni",
+          "note": "Com io: ho."
+        }
+      ],
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Ho trent'anni.",
+          "native": "Tenho trinta anos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I occhi di Anna sono neri.",
+      "native": "Os olhos da Anna são pretos.",
+      "accepted": [
+        "Gli occhi di Anna sono neri"
+      ],
+      "traps": [
+        {
+          "match": "Le occhi di Anna sono neri",
+          "note": "Occhi é masculino: gli."
+        }
+      ],
+      "why": {
+        "rule": "Artigo definido: il, lo, la, l' no singular; i, gli, le no plural.",
+        "example": {
+          "target": "Lo zio è simpatico.",
+          "native": "O tio é simpático."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles têm três filhos.",
+      "tokens": [
+        "Hanno",
+        "tre",
+        "figli",
+        "ha",
+        "sono",
+        "tra"
+      ],
+      "accepted": [
+        "Hanno tre figli"
+      ],
+      "traps": [
+        {
+          "match": "Ha tre figli",
+          "note": "Com loro: hanno."
+        }
+      ],
+      "why": {
+        "rule": "Avere (ter): io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno.",
+        "example": {
+          "target": "Hai una sorella?",
+          "native": "Você tem uma irmã?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "As crianças são loiras.",
+      "tokens": [
+        "I",
+        "bambini",
+        "sono",
+        "biondi",
+        "le",
+        "biondo",
+        "è"
+      ],
+      "accepted": [
+        "I bambini sono biondi"
+      ],
+      "traps": [
+        {
+          "match": "I bambini sono biondo",
+          "note": "Plural: biondi."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "Mio nonno è alto.",
+          "native": "Meu avô é alto."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "A filha dele é pequena.",
+      "tokens": [
+        "Sua",
+        "figlia",
+        "è",
+        "piccola",
+        "la",
+        "suo",
+        "piccolo"
+      ],
+      "accepted": [
+        "Sua figlia è piccola"
+      ],
+      "traps": [
+        {
+          "match": "La sua figlia è piccola",
+          "note": "Sem artigo com parente no singular."
+        }
+      ],
+      "why": {
+        "rule": "Com parente no singular, o possessivo vai sem artigo: mia madre.",
+        "example": {
+          "target": "Questa è mia madre.",
+          "native": "Esta é minha mãe."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você tem uma irmã?",
+      "accepted": [
+        "{Tu |}hai una sorella"
+      ],
+      "traps": [
+        {
+          "match": "Tu ha una sorella",
+          "note": "Com tu: hai."
+        }
+      ],
+      "why": {
+        "rule": "Avere (ter): io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno.",
+        "example": {
+          "target": "Abbiamo due figli.",
+          "native": "Temos dois filhos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Minha avó é italiana.",
+      "accepted": [
+        "Mia nonna è italiana"
+      ],
+      "traps": [
+        {
+          "match": "La mia nonna è italiana",
+          "note": "Sem artigo com parente no singular."
+        }
+      ],
+      "why": {
+        "rule": "Com parente no singular, o possessivo vai sem artigo: mia madre.",
+        "example": {
+          "target": "Tuo padre è qui.",
+          "native": "Seu pai está aqui."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela é alta e jovem.",
+      "accepted": [
+        "{Lei |}è alta e giovane"
+      ],
+      "traps": [
+        {
+          "match": "Lei è alto e giovane",
+          "note": "Feminino: alta."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "Mia nonna è alta.",
+          "native": "Minha avó é alta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na secretaria.",
+      "lines": [
+        {
+          "who": "Segretaria",
+          "text": "Quanti anni ha Suo figlio?"
+        }
+      ],
+      "answer": "Ha sette anni.",
+      "wrong": [
+        {
+          "text": "È sette anni.",
+          "note": "Use avere."
+        },
+        {
+          "text": "Ho sette anno.",
+          "note": "É o filho: ha, anni."
+        }
+      ],
+      "followUp": {
+        "who": "Segretaria",
+        "text": "Bene, grazie."
+      },
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Luca ha nove anni.",
+          "native": "Luca tem nove anos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Falando do vizinho.",
+      "lines": [
+        {
+          "who": "Signora",
+          "text": "Com'è il nuovo vicino?"
+        }
+      ],
+      "answer": "È anziano e gentile.",
+      "wrong": [
+        {
+          "text": "È anziana e gentile.",
+          "note": "Vicino é masculino."
+        },
+        {
+          "text": "Ha anziano e gentile.",
+          "note": "Use essere."
+        }
+      ],
+      "followUp": {
+        "who": "Signora",
+        "text": "Che fortuna."
+      },
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "I bambini sono felici.",
+          "native": "As crianças estão felizes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I suoi genitori sono molto gentili.",
+      "accepted": [
+        "{Os pais dele são|Os pais dela são|Os seus pais são|Seus pais são} muito {gentis|amáveis}"
+      ],
+      "traps": [
+        {
+          "match": "Os parentes dele são gentis",
+          "note": "Genitori são os pais."
+        }
+      ],
+      "why": {
+        "rule": "No plural, o possessivo leva artigo: i miei genitori, le mie sorelle.",
+        "example": {
+          "target": "I miei genitori sono a Roma.",
+          "native": "Meus pais estão em Roma."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Abbiamo un bambino di due anni.",
+      "accepted": [
+        "{Nós |}temos {um menino|uma criança} de dois anos"
+      ],
+      "traps": [
+        {
+          "match": "Temos duas crianças",
+          "note": "Un bambino: uma criança."
+        }
+      ],
+      "why": {
+        "rule": "Avere (ter): io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno.",
+        "example": {
+          "target": "Ho un fratello.",
+          "native": "Eu tenho um irmão."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Questa è Marta: è la sorella di mio marito.",
+      "question": "Quem é Marta?",
+      "answer": "A cunhada: irmã do marido",
+      "wrong": [
+        {
+          "text": "A irmã da pessoa",
+          "note": "É irmã do marido."
+        },
+        {
+          "text": "A mãe do marido",
+          "note": "Sorella é irmã."
+        }
+      ],
+      "why": {
+        "rule": "Chi pergunta por pessoas; quanti e quante pedem quantidade.",
+        "example": {
+          "target": "Chi è questo ragazzo?",
+          "native": "Quem é este rapaz?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mio nonno ha ottanta anni e gioca ancora a calcio.",
+      "question": "O que o avô ainda faz?",
+      "answer": "Joga futebol",
+      "wrong": [
+        {
+          "text": "Trabalha",
+          "note": "Não se diz isso."
+        },
+        {
+          "text": "Dirige",
+          "note": "Fala de calcio."
+        }
+      ],
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Quanti anni hai?",
+          "native": "Quantos anos você tem?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "In casa abbiamo un cane, due gatti e nessun pesce.",
+      "question": "Que animal não há na casa?",
+      "answer": "Peixe",
+      "wrong": [
+        {
+          "text": "Gato",
+          "note": "Há dois."
+        },
+        {
+          "text": "Cachorro",
+          "note": "Há um."
+        }
+      ],
+      "why": {
+        "rule": "Artigo indefinido: un (masculino), uno antes de z ou s+consoante, una (feminino).",
+        "example": {
+          "target": "È uno studente.",
+          "native": "É um estudante."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Domani mia figlia compie dieci anni.",
+      "native": "Amanhã minha filha faz dez anos.",
+      "accepted": [
+        "Domani mia figlia compie dieci anni."
+      ],
+      "traps": [
+        {
+          "match": "Domani mia figlia compie due anni",
+          "note": "Dieci é dez."
+        }
+      ],
+      "why": {
+        "rule": "A idade se diz com avere: ho vent'anni.",
+        "example": {
+          "target": "Ho trent'anni.",
+          "native": "Tenho trinta anos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I miei cugini sono alti e biondi.",
+      "native": "Meus primos são altos e loiros.",
+      "accepted": [
+        "I miei cugini sono alti e biondi."
+      ],
+      "traps": [
+        {
+          "match": "I miei cugini sono alti e bianchi",
+          "note": "Biondi é loiros."
+        }
+      ],
+      "why": {
+        "rule": "O adjetivo concorda: alto, alta, alti, alte; os em -e só mudam no plural.",
+        "example": {
+          "target": "Mio nonno è alto.",
+          "native": "Meu avô é alto."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Chi è la signora vicino a tuo padre?",
+      "native": "Quem é a senhora perto do seu pai?",
+      "accepted": [
+        "Chi è la signora vicino a tuo padre?"
+      ],
+      "traps": [
+        {
+          "match": "Chi è la signora vicino a tua padre",
+          "note": "Padre é masculino: tuo."
+        }
+      ],
+      "why": {
+        "rule": "Chi pergunta por pessoas; quanti e quante pedem quantidade.",
+        "example": {
+          "target": "Quanti fratelli hai?",
+          "native": "Quantos irmãos você tem?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Abbiamo una famiglia grande.",
+      "native": "Temos uma família grande.",
+      "why": {
+        "rule": "Avere (ter): io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno.",
+        "example": {
+          "target": "Hai una sorella?",
+          "native": "Você tem uma irmã?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I miei genitori sono in Italia.",
+      "native": "Meus pais estão na Itália.",
+      "why": {
+        "rule": "No plural, o possessivo leva artigo: i miei genitori, le mie sorelle.",
+        "example": {
+          "target": "Le mie sorelle sono alte.",
+          "native": "Minhas irmãs são altas."
+        }
+      }
+    }
+  ]
+}

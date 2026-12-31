@@ -1,0 +1,830 @@
+{
+  "id": "it-b1-p4",
+  "lang": "it",
+  "level": "b1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-b1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Commento",
+      "text": "Penso che la nuova biblioteca sia bella, ma mi sembra che apra troppo poco.",
+      "question": "Do que a pessoa reclama?",
+      "answer": "Do horário",
+      "wrong": [
+        {
+          "text": "Da aparência",
+          "note": "Acha bonita."
+        },
+        {
+          "text": "Do preço",
+          "note": "Não se fala."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Penso che sia giusto.",
+          "native": "Acho que é justo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Editoriale",
+      "text": "Non crediamo che basti vietare la plastica: servono anche alternative economiche.",
+      "question": "O que o texto defende?",
+      "answer": "Proibir e oferecer alternativas baratas",
+      "wrong": [
+        {
+          "text": "Liberar o plástico",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Só proibir",
+          "note": "Non basti."
+        }
+      ],
+      "why": {
+        "rule": "Non penso che e non è vero che também pedem congiuntivo.",
+        "example": {
+          "target": "Non credo che basti.",
+          "native": "Não creio que baste."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbale",
+      "text": "Tutti d'accordo sulla data; sul luogo invece restano pareri diversi.",
+      "question": "O que falta decidir?",
+      "answer": "O local",
+      "wrong": [
+        {
+          "text": "A data",
+          "note": "Há acordo."
+        },
+        {
+          "text": "Nada",
+          "note": "Restam opiniões diferentes."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar ou não: sono d'accordo, hai ragione, non sono d'accordo, dipende.",
+        "example": {
+          "target": "Sono d'accordo con te.",
+          "native": "Concordo com você."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Il corso è online, quindi potete seguirlo da casa. Inoltre le lezioni restano registrate.",
+      "question": "Qual é uma vantagem extra?",
+      "answer": "As aulas ficam gravadas",
+      "wrong": [
+        {
+          "text": "É presencial",
+          "note": "È online."
+        },
+        {
+          "text": "É obrigatório assistir ao vivo",
+          "note": "Ficam gravadas."
+        }
+      ],
+      "why": {
+        "rule": "Para opor ideias: però, tuttavia, invece, mentre, d'altra parte.",
+        "example": {
+          "target": "È comodo, però costa.",
+          "native": "É prático, mas custa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Spero che i tuoi ___ bene. (stare)",
+      "native": "Espero que os seus pais estejam bem.",
+      "options": [
+        "stiano",
+        "stanno",
+        "stino"
+      ],
+      "accepted": [
+        "stiano"
+      ],
+      "traps": [
+        {
+          "match": "stanno",
+          "note": "Depois de spero che: stiano."
+        },
+        {
+          "match": "stino",
+          "note": "A forma é stiano."
+        }
+      ],
+      "why": {
+        "rule": "Essere: sia, siamo, siano. Avere: abbia, abbiamo, abbiano.",
+        "example": {
+          "target": "Spero che siate contenti.",
+          "native": "Espero que vocês estejam contentes."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Credo che tu ___ saperlo. (dovere)",
+      "native": "Acho que você deve saber.",
+      "options": [
+        "debba",
+        "devi",
+        "dova"
+      ],
+      "accepted": [
+        "debba"
+      ],
+      "traps": [
+        {
+          "match": "devi",
+          "note": "Depois de credo che: debba."
+        },
+        {
+          "match": "dova",
+          "note": "A forma é debba."
+        }
+      ],
+      "why": {
+        "rule": "Alguns irregulares: vada, faccia, venga, possa, stia, dia.",
+        "example": {
+          "target": "Penso che vada bene.",
+          "native": "Acho que está bom."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Penso che voi ___ troppo. (lavorare)",
+      "native": "Acho que vocês trabalham demais.",
+      "options": [
+        "lavoriate",
+        "lavorate",
+        "lavorino"
+      ],
+      "accepted": [
+        "lavoriate"
+      ],
+      "traps": [
+        {
+          "match": "lavorate",
+          "note": "Congiuntivo de voi: -iate."
+        },
+        {
+          "match": "lavorino",
+          "note": "Com voi: lavoriate."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo presente: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Penso che dorma ancora.",
+          "native": "Acho que ele ainda está dormindo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Per me questo film ___ bellissimo.",
+      "native": "Para mim este filme é lindíssimo.",
+      "options": [
+        "è",
+        "sia",
+        "siano"
+      ],
+      "accepted": [
+        "è"
+      ],
+      "traps": [
+        {
+          "match": "sia",
+          "note": "Per me pede indicativo."
+        },
+        {
+          "match": "siano",
+          "note": "Film aqui é singular."
+        }
+      ],
+      "why": {
+        "rule": "Secondo me, a mio parere e per me pedem o indicativo.",
+        "example": {
+          "target": "Secondo me è giusto.",
+          "native": "Para mim é justo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa para “acho que vou sair”? (mesmo sujeito)",
+      "answer": "Penso di uscire.",
+      "wrong": [
+        {
+          "text": "Penso che io esca di.",
+          "note": "Com o mesmo sujeito: di + infinitivo."
+        },
+        {
+          "text": "Penso uscire.",
+          "note": "Falta di."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Credo che abbiate ragione.",
+          "native": "Acho que vocês têm razão."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O congiuntivo de “avere” com loro é:",
+      "answer": "abbiano",
+      "wrong": [
+        {
+          "text": "hanno",
+          "note": "Isso é indicativo."
+        },
+        {
+          "text": "abbino",
+          "note": "A forma é abbiano."
+        }
+      ],
+      "why": {
+        "rule": "Essere: sia, siamo, siano. Avere: abbia, abbiamo, abbiano.",
+        "example": {
+          "target": "Credo che abbiano due figli.",
+          "native": "Acho que eles têm dois filhos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Inoltre” serve para:",
+      "answer": "acrescentar um argumento",
+      "wrong": [
+        {
+          "text": "contradizer",
+          "note": "Para opor: tuttavia."
+        },
+        {
+          "text": "concluir",
+          "note": "Para concluir: quindi."
+        }
+      ],
+      "why": {
+        "rule": "Para opor ideias: però, tuttavia, invece, mentre, d'altra parte.",
+        "example": {
+          "target": "Io lavoro, mentre lui riposa.",
+          "native": "Eu trabalho, enquanto ele descansa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non è vero che tutti lo sanno fare.",
+      "native": "Não é verdade que todos saibam fazer isso.",
+      "accepted": [
+        "Non è vero che tutti lo sappiano fare",
+        "Non è vero che tutti sappiano farlo"
+      ],
+      "traps": [
+        {
+          "match": "Non è vero che tutti lo sappino fare",
+          "note": "A forma é sappiano."
+        }
+      ],
+      "why": {
+        "rule": "Non penso che e non è vero che também pedem congiuntivo.",
+        "example": {
+          "target": "Non penso che sia facile.",
+          "native": "Não acho que seja fácil."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Penso che lui parla troppo.",
+      "native": "Acho que ele fala demais.",
+      "accepted": [
+        "Penso che {lui |}parli troppo"
+      ],
+      "traps": [
+        {
+          "match": "Penso che lui parla tropo",
+          "note": "Congiuntivo de -are: parli."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Mi sembra che piova.",
+          "native": "Parece-me que está chovendo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Hai ragioni, sono di accordo.",
+      "native": "Você tem razão, concordo.",
+      "accepted": [
+        "Hai ragione, sono d'accordo"
+      ],
+      "traps": [
+        {
+          "match": "Sei ragione, sono d'accordo",
+          "note": "Ter razão: avere ragione."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar ou não: sono d'accordo, hai ragione, non sono d'accordo, dipende.",
+        "example": {
+          "target": "Su questo hai torto.",
+          "native": "Nisso você está errado."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espero que vocês estejam contentes.",
+      "tokens": [
+        "Spero",
+        "che",
+        "siate",
+        "contenti",
+        "siete",
+        "di"
+      ],
+      "accepted": [
+        "Spero che siate contenti"
+      ],
+      "traps": [
+        {
+          "match": "Spero che siete contenti",
+          "note": "Congiuntivo: siate."
+        }
+      ],
+      "why": {
+        "rule": "Essere: sia, siamo, siano. Avere: abbia, abbiamo, abbiano.",
+        "example": {
+          "target": "Mi sembra che sia tardi.",
+          "native": "Parece-me que é tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Acho que ela ainda está dormindo.",
+      "tokens": [
+        "Penso",
+        "che",
+        "dorma",
+        "ancora",
+        "dorme",
+        "già"
+      ],
+      "accepted": [
+        "Penso che dorma ancora"
+      ],
+      "traps": [
+        {
+          "match": "Penso che dorme ancora",
+          "note": "Congiuntivo: dorma."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo presente: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Penso che lui parli bene.",
+          "native": "Acho que ele fala bem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por mim está tudo bem.",
+      "tokens": [
+        "Per",
+        "me",
+        "va",
+        "tutto",
+        "bene",
+        "vada",
+        "a"
+      ],
+      "accepted": [
+        "Per me va tutto bene"
+      ],
+      "traps": [
+        {
+          "match": "Per me vada tutto bene",
+          "note": "Per me pede indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Secondo me, a mio parere e per me pedem o indicativo.",
+        "example": {
+          "target": "A mio parere hanno torto.",
+          "native": "Na minha opinião, eles estão errados."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Acho que o preço é justo.",
+      "accepted": [
+        "{Penso|Credo} che il prezzo sia giusto",
+        "Mi sembra che il prezzo sia giusto"
+      ],
+      "traps": [
+        {
+          "match": "Penso che il prezzo è giusto",
+          "note": "Penso che pede sia."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Penso che sia giusto.",
+          "native": "Acho que é justo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não creio que ele saiba.",
+      "accepted": [
+        "Non credo che {lui |}lo sappia",
+        "Non credo che {lui |}sappia"
+      ],
+      "traps": [
+        {
+          "match": "Non credo che lui lo sa",
+          "note": "Congiuntivo: sappia."
+        }
+      ],
+      "why": {
+        "rule": "Non penso che e non è vero che também pedem congiuntivo.",
+        "example": {
+          "target": "Non credo che basti.",
+          "native": "Não creio que baste."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Entendo o seu ponto de vista.",
+      "accepted": [
+        "Capisco il tuo punto di vista"
+      ],
+      "traps": [
+        {
+          "match": "Capisco il tuo punto di vedere",
+          "note": "A expressão é punto di vista."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar ou não: sono d'accordo, hai ragione, non sono d'accordo, dipende.",
+        "example": {
+          "target": "Dipende dai casi.",
+          "native": "Depende do caso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na loja.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Quale mi consiglia?"
+        }
+      ],
+      "answer": "Secondo me questo modello è il migliore.",
+      "wrong": [
+        {
+          "text": "Secondo me questo modello sia il migliore.",
+          "note": "Secondo me pede indicativo."
+        },
+        {
+          "text": "Penso questo modello essere.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Lo prendo."
+      },
+      "why": {
+        "rule": "Secondo me, a mio parere e per me pedem o indicativo.",
+        "example": {
+          "target": "Per me va bene.",
+          "native": "Por mim está bem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Decidindo mudar.",
+      "lines": [
+        {
+          "who": "Amica",
+          "text": "Perché non vivi in centro?"
+        }
+      ],
+      "answer": "È comodo, ma d'altra parte è carissimo.",
+      "wrong": [
+        {
+          "text": "È comodo, infatti è carissimo di.",
+          "note": "Infatti não opõe."
+        },
+        {
+          "text": "È comodo, inoltre però.",
+          "note": "Conectores soltos."
+        }
+      ],
+      "followUp": {
+        "who": "Amica",
+        "text": "Vero."
+      },
+      "why": {
+        "rule": "Para opor ideias: però, tuttavia, invece, mentre, d'altra parte.",
+        "example": {
+          "target": "D'altra parte, è utile.",
+          "native": "Por outro lado, é útil."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Temo che non venga nessuno.",
+      "accepted": [
+        "{Temo|Receio|Tenho medo} {que |de que }{não venha ninguém|ninguém venha}"
+      ],
+      "traps": [
+        {
+          "match": "Tenho certeza de que virão todos",
+          "note": "Há negação e receio."
+        }
+      ],
+      "why": {
+        "rule": "Alguns irregulares: vada, faccia, venga, possa, stia, dia.",
+        "example": {
+          "target": "Credo che venga domani.",
+          "native": "Acho que ele vem amanhã."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "A nostro parere il servizio è peggiorato.",
+      "accepted": [
+        "{Na nossa opinião|A nosso ver|Para nós}{,|} o {serviço|atendimento} {piorou|ficou pior}"
+      ],
+      "traps": [
+        {
+          "match": "Na nossa opinião o serviço melhorou",
+          "note": "Peggiorato é piorou."
+        }
+      ],
+      "why": {
+        "rule": "Secondo me, a mio parere e per me pedem o indicativo.",
+        "example": {
+          "target": "Secondo me è giusto.",
+          "native": "Para mim é justo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi sembra che la proposta sia interessante, ma prima di decidere vorrei leggere il contratto.",
+      "question": "O que quer fazer antes de decidir?",
+      "answer": "Ler o contrato",
+      "wrong": [
+        {
+          "text": "Falar com o chefe",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Recusar",
+          "note": "Acha interessante."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Credo che abbiate ragione.",
+          "native": "Acho que vocês têm razão."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Credo che domani faccia bel tempo, quindi possiamo organizzare il picnic.",
+      "question": "O que propõe?",
+      "answer": "Um piquenique",
+      "wrong": [
+        {
+          "text": "Ficar em casa",
+          "note": "O tempo será bom."
+        },
+        {
+          "text": "Ir ao cinema",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Alguns irregulares: vada, faccia, venga, possa, stia, dia.",
+        "example": {
+          "target": "Non penso che possa aspettare.",
+          "native": "Não acho que ele possa esperar."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Secondo mio padre la televisione è meglio di internet; secondo me è il contrario.",
+      "question": "O que a pessoa prefere?",
+      "answer": "A internet",
+      "wrong": [
+        {
+          "text": "A televisão",
+          "note": "Essa é a opinião do pai."
+        },
+        {
+          "text": "Nenhuma",
+          "note": "Ela inverte a opinião."
+        }
+      ],
+      "why": {
+        "rule": "Secondo me, a mio parere e per me pedem o indicativo.",
+        "example": {
+          "target": "A mio parere hanno torto.",
+          "native": "Na minha opinião, eles estão errados."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Credo che abbiano già deciso.",
+      "native": "Acho que eles já decidiram.",
+      "accepted": [
+        "Credo che abbiano già deciso."
+      ],
+      "traps": [
+        {
+          "match": "Credo che abbiamo già deciso",
+          "note": "Abbiano é eles."
+        }
+      ],
+      "why": {
+        "rule": "Depois de penso che e credo che vem o congiuntivo.",
+        "example": {
+          "target": "Mi sembra che piova.",
+          "native": "Parece-me que está chovendo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non penso che convenga.",
+      "native": "Não acho que compense.",
+      "accepted": [
+        "Non penso che convenga."
+      ],
+      "traps": [
+        {
+          "match": "Non penso che convinca",
+          "note": "Convenga é compense."
+        }
+      ],
+      "why": {
+        "rule": "Non penso che e non è vero che também pedem congiuntivo.",
+        "example": {
+          "target": "Non è vero che tutti lo sappiano.",
+          "native": "Não é verdade que todos saibam."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Permettimi di dissentire.",
+      "native": "Permita-me discordar.",
+      "accepted": [
+        "Permettimi di dissentire."
+      ],
+      "traps": [
+        {
+          "match": "Permettimi di dimostrare",
+          "note": "Dissentire é discordar."
+        }
+      ],
+      "why": {
+        "rule": "Para concordar ou não: sono d'accordo, hai ragione, non sono d'accordo, dipende.",
+        "example": {
+          "target": "Sono d'accordo con te.",
+          "native": "Concordo com você."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Capisco, però non sono d'accordo.",
+      "native": "Entendo, mas não concordo.",
+      "why": {
+        "rule": "Para concordar ou não: sono d'accordo, hai ragione, non sono d'accordo, dipende.",
+        "example": {
+          "target": "Su questo hai torto.",
+          "native": "Nisso você está errado."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non credo che faccia differenza.",
+      "native": "Não creio que faça diferença.",
+      "why": {
+        "rule": "Alguns irregulares: vada, faccia, venga, possa, stia, dia.",
+        "example": {
+          "target": "Penso che vada bene.",
+          "native": "Acho que está bom."
+        }
+      }
+    }
+  ]
+}

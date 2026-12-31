@@ -1,0 +1,830 @@
+{
+  "id": "it-a1-p6",
+  "lang": "it",
+  "level": "a1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-a1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biglietteria",
+      "text": "Il biglietto dell'autobus vale novanta minuti, anche per la metro.",
+      "question": "Onde vale o bilhete?",
+      "answer": "No ônibus e no metrô",
+      "wrong": [
+        {
+          "text": "Só no ônibus",
+          "note": "Anche per la metro."
+        },
+        {
+          "text": "No trem",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Arriviamo in macchina.",
+          "native": "Chegamos de carro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Invito",
+      "text": "La festa è in via Verdi, l'ultima casa a sinistra, quella gialla.",
+      "question": "Como é a casa?",
+      "answer": "Amarela, à esquerda",
+      "wrong": [
+        {
+          "text": "Amarela, à direita",
+          "note": "A sinistra é à esquerda."
+        },
+        {
+          "text": "Branca, à esquerda",
+          "note": "Gialla é amarela."
+        }
+      ],
+      "why": {
+        "rule": "Direções: a destra, a sinistra, sempre dritto.",
+        "example": {
+          "target": "Vada sempre dritto.",
+          "native": "Siga sempre em frente."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "In stazione i cani possono entrare, le biciclette no.",
+      "question": "O que não pode entrar?",
+      "answer": "Bicicletas",
+      "wrong": [
+        {
+          "text": "Cães",
+          "note": "Possono entrare."
+        },
+        {
+          "text": "Os dois",
+          "note": "Só as bicicletas."
+        }
+      ],
+      "why": {
+        "rule": "Potere e dovere + infinitivo: posso, puoi, può; devo, devi, deve.",
+        "example": {
+          "target": "Può ripetere, per favore?",
+          "native": "Pode repetir, por favor?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Messaggio",
+      "text": "Oggi non vado in ufficio in macchina: è dal meccanico. Prendo il treno.",
+      "question": "Onde está o carro?",
+      "answer": "Na oficina",
+      "wrong": [
+        {
+          "text": "No escritório",
+          "note": "Ela é que vai ao escritório."
+        },
+        {
+          "text": "Na estação",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Vado in centro.",
+          "native": "Vou ao centro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Marta ___ a scuola in bicicletta.",
+      "native": "A Marta vai à escola de bicicleta.",
+      "options": [
+        "va",
+        "vai",
+        "vado"
+      ],
+      "accepted": [
+        "va"
+      ],
+      "traps": [
+        {
+          "match": "vai",
+          "note": "Vai é de tu."
+        },
+        {
+          "match": "vado",
+          "note": "Vado é “eu vou”."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Dove vai?",
+          "native": "Aonde você vai?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Domenica andiamo ___ cinema.",
+      "native": "Domingo vamos ao cinema.",
+      "options": [
+        "al",
+        "in",
+        "alla"
+      ],
+      "accepted": [
+        "al"
+      ],
+      "traps": [
+        {
+          "match": "in",
+          "note": "Com cinema usa-se al."
+        },
+        {
+          "match": "alla",
+          "note": "Cinema é masculino."
+        }
+      ],
+      "why": {
+        "rule": "A com cidades; in com países e muitos lugares: in centro, in banca.",
+        "example": {
+          "target": "Abito a Milano.",
+          "native": "Moro em Milão."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Scenda alla ___ fermata.",
+      "native": "Desça na terceira parada.",
+      "options": [
+        "terza",
+        "terzo",
+        "tre"
+      ],
+      "accepted": [
+        "terza"
+      ],
+      "traps": [
+        {
+          "match": "terzo",
+          "note": "Fermata é feminino."
+        },
+        {
+          "match": "tre",
+          "note": "Aqui pede o ordinal."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primo, secondo, terzo; concordam com o nome.",
+        "example": {
+          "target": "La prima strada.",
+          "native": "A primeira rua."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Signora, ___ la seconda a destra.",
+      "native": "Senhora, pegue a segunda à direita.",
+      "options": [
+        "prenda",
+        "prendi",
+        "prende"
+      ],
+      "accepted": [
+        "prenda"
+      ],
+      "traps": [
+        {
+          "match": "prendi",
+          "note": "Prendi é informal."
+        },
+        {
+          "match": "prende",
+          "note": "Para pedir com Lei: prenda."
+        }
+      ],
+      "why": {
+        "rule": "Com desconhecidos: scusi, vada, giri, prenda, attraversi.",
+        "example": {
+          "target": "Attraversi la piazza.",
+          "native": "Atravesse a praça."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Vado in macchina” quer dizer:",
+      "answer": "vou de carro",
+      "wrong": [
+        {
+          "text": "vou à oficina",
+          "note": "Macchina é o carro."
+        },
+        {
+          "text": "vou de moto",
+          "note": "Seria in moto."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Vado in metro.",
+          "native": "Vou de metrô."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Può ripetere?” é:",
+      "answer": "um pedido formal para repetir",
+      "wrong": [
+        {
+          "text": "um pedido informal a um amigo",
+          "note": "Informal seria puoi."
+        },
+        {
+          "text": "uma pergunta sobre o depois",
+          "note": "Isso seria poi."
+        }
+      ],
+      "why": {
+        "rule": "Potere e dovere + infinitivo: posso, puoi, può; devo, devi, deve.",
+        "example": {
+          "target": "Posso andare a piedi?",
+          "native": "Posso ir a pé?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Vado dal dentista” quer dizer:",
+      "answer": "vou ao dentista",
+      "wrong": [
+        {
+          "text": "venho do dentista",
+          "note": "Com andare, é ir até ele."
+        },
+        {
+          "text": "vou como dentista",
+          "note": "Não é o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Da indica origem, ou ir até uma pessoa: dal medico.",
+        "example": {
+          "target": "Il treno da Roma è in ritardo.",
+          "native": "O trem de Roma está atrasado."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Signore, gira a destra qui, per cortesia.",
+      "native": "(Tratando por Lei) Senhor, vire à direita aqui, por gentileza.",
+      "accepted": [
+        "Signore, giri a destra qui, per cortesia"
+      ],
+      "traps": [
+        {
+          "match": "Signore, girare a destra qui, per cortesia",
+          "note": "Com Lei: giri."
+        }
+      ],
+      "why": {
+        "rule": "Com desconhecidos: scusi, vada, giri, prenda, attraversi.",
+        "example": {
+          "target": "Scusi, dov'è la stazione?",
+          "native": "Com licença, onde fica a estação?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Loro vanno nel Roma.",
+      "native": "Eles vão a Roma.",
+      "accepted": [
+        "Loro vanno a Roma"
+      ],
+      "traps": [
+        {
+          "match": "Loro va a Roma",
+          "note": "Plural: vanno."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Andiamo in treno.",
+          "native": "Vamos de trem."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Torno a casa per piedi.",
+      "native": "Volto para casa a pé.",
+      "accepted": [
+        "Torno a casa a piedi"
+      ],
+      "traps": [
+        {
+          "match": "Torno a casa in piedi",
+          "note": "A pé: a piedi."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Torno a piedi.",
+          "native": "Volto a pé."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Desça na próxima parada.",
+      "tokens": [
+        "Scenda",
+        "alla",
+        "prossima",
+        "fermata",
+        "scendi",
+        "al",
+        "stazione"
+      ],
+      "accepted": [
+        "Scenda alla prossima fermata"
+      ],
+      "traps": [
+        {
+          "match": "Scendi alla prossima fermata",
+          "note": "Com Lei: scenda."
+        }
+      ],
+      "why": {
+        "rule": "Com desconhecidos: scusi, vada, giri, prenda, attraversi.",
+        "example": {
+          "target": "Prenda la seconda a destra.",
+          "native": "Pegue a segunda à direita."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Aonde vocês vão?",
+      "tokens": [
+        "Dove",
+        "andate",
+        "andiamo",
+        "vanno",
+        "da"
+      ],
+      "accepted": [
+        "Dove andate"
+      ],
+      "traps": [
+        {
+          "match": "Dove vanno",
+          "note": "Vocês: andate."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Vado in centro.",
+          "native": "Vou ao centro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "É a primeira vez em Roma.",
+      "tokens": [
+        "È",
+        "la",
+        "prima",
+        "volta",
+        "a",
+        "Roma",
+        "il",
+        "primo",
+        "in"
+      ],
+      "accepted": [
+        "È la prima volta a Roma"
+      ],
+      "traps": [
+        {
+          "match": "È la primo volta a Roma",
+          "note": "Volta é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primo, secondo, terzo; concordam com o nome.",
+        "example": {
+          "target": "Il secondo semaforo.",
+          "native": "O segundo semáforo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vou de metrô.",
+      "accepted": [
+        "{Io |}vado in metro{politana|}"
+      ],
+      "traps": [
+        {
+          "match": "Vado di metro",
+          "note": "Transporte: in."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Arriviamo in macchina.",
+          "native": "Chegamos de carro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Atravesse a praça. (formal)",
+      "accepted": [
+        "Attraversi la piazza"
+      ],
+      "traps": [
+        {
+          "match": "Attraversa la piazza",
+          "note": "Attraversa é a forma de tu."
+        }
+      ],
+      "why": {
+        "rule": "Com desconhecidos: scusi, vada, giri, prenda, attraversi.",
+        "example": {
+          "target": "Scusi, dov'è la stazione?",
+          "native": "Com licença, onde fica a estação?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Moro em Milão.",
+      "accepted": [
+        "{Io |}abito a Milano",
+        "{Io |}vivo a Milano"
+      ],
+      "traps": [
+        {
+          "match": "Abito in Milano",
+          "note": "Cidade: a."
+        }
+      ],
+      "why": {
+        "rule": "A com cidades; in com países e muitos lugares: in centro, in banca.",
+        "example": {
+          "target": "Vivo in Italia.",
+          "native": "Vivo na Itália."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perdidos.",
+      "lines": [
+        {
+          "who": "Amico",
+          "text": "Siamo lontani dall'albergo?"
+        }
+      ],
+      "answer": "No, è qui dietro l'angolo.",
+      "wrong": [
+        {
+          "text": "No, sono qui dietro l'angolo.",
+          "note": "O hotel é um: è."
+        },
+        {
+          "text": "No, l'angolo è albergo.",
+          "note": "Não faz sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Amico",
+        "text": "Meno male!"
+      },
+      "why": {
+        "rule": "Direções: a destra, a sinistra, sempre dritto.",
+        "example": {
+          "target": "Poi a sinistra.",
+          "native": "Depois à esquerda."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Combinando o caminho.",
+      "lines": [
+        {
+          "who": "Collega",
+          "text": "Andiamo in macchina o in treno?"
+        }
+      ],
+      "answer": "In treno: è più veloce.",
+      "wrong": [
+        {
+          "text": "A treno: è più veloce.",
+          "note": "Com transporte: in."
+        },
+        {
+          "text": "Sì, andiamo.",
+          "note": "Era preciso escolher."
+        }
+      ],
+      "followUp": {
+        "who": "Collega",
+        "text": "D'accordo."
+      },
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Vado in metro.",
+          "native": "Vou de metrô."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Prenda l'autobus numero otto davanti alla posta.",
+      "accepted": [
+        "Pegue o ônibus {número |}{oito|8} {em frente ao|na frente do|diante do} correio"
+      ],
+      "traps": [
+        {
+          "match": "Pegue o ônibus número dezoito na frente do correio",
+          "note": "Otto é oito."
+        }
+      ],
+      "why": {
+        "rule": "Com desconhecidos: scusi, vada, giri, prenda, attraversi.",
+        "example": {
+          "target": "Prenda la seconda a destra.",
+          "native": "Pegue a segunda à direita."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non possiamo parcheggiare qui.",
+      "accepted": [
+        "{Nós |}não podemos estacionar aqui"
+      ],
+      "traps": [
+        {
+          "match": "Não podemos passear aqui",
+          "note": "Parcheggiare é estacionar."
+        }
+      ],
+      "why": {
+        "rule": "Potere e dovere + infinitivo: posso, puoi, può; devo, devi, deve.",
+        "example": {
+          "target": "Deve scendere qui.",
+          "native": "O senhor deve descer aqui."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il cinema? È di fronte alla posta, non accanto alla banca.",
+      "question": "Onde fica o cinema?",
+      "answer": "Em frente ao correio",
+      "wrong": [
+        {
+          "text": "Ao lado do banco",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Atrás do correio",
+          "note": "Di fronte é em frente."
+        }
+      ],
+      "why": {
+        "rule": "Direções: a destra, a sinistra, sempre dritto.",
+        "example": {
+          "target": "Giri a destra.",
+          "native": "Vire à direita."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il sabato mia sorella va dalla nonna in treno.",
+      "question": "Aonde a irmã vai?",
+      "answer": "À casa da avó",
+      "wrong": [
+        {
+          "text": "À estação",
+          "note": "O trem é o meio."
+        },
+        {
+          "text": "À escola",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Dove vai?",
+          "native": "Aonde você vai?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "L'aeroporto è lontano: in taxi sono trenta euro, in autobus solo cinque.",
+      "question": "Quanto custa de ônibus?",
+      "answer": "Cinco euros",
+      "wrong": [
+        {
+          "text": "Trinta euros",
+          "note": "Trinta é de táxi."
+        },
+        {
+          "text": "Quinze euros",
+          "note": "Cinque é cinco."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Torno a piedi.",
+          "native": "Volto a pé."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Domani andiamo a Venezia.",
+      "native": "Amanhã vamos a Veneza.",
+      "accepted": [
+        "Domani andiamo a Venezia."
+      ],
+      "traps": [
+        {
+          "match": "Domani andiamo a Verona",
+          "note": "Venezia é Veneza."
+        }
+      ],
+      "why": {
+        "rule": "Andare: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Andiamo in treno.",
+          "native": "Vamos de trem."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il primo treno parte alle cinque.",
+      "native": "O primeiro trem sai às cinco.",
+      "accepted": [
+        "Il primo treno parte alle cinque."
+      ],
+      "traps": [
+        {
+          "match": "Il primo treno parte alle sei",
+          "note": "Cinque é cinco."
+        }
+      ],
+      "why": {
+        "rule": "Ordinais: primo, secondo, terzo; concordam com o nome.",
+        "example": {
+          "target": "La terza fermata.",
+          "native": "A terceira parada."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La metro è chiusa dopo mezzanotte.",
+      "native": "O metrô fecha depois da meia-noite.",
+      "accepted": [
+        "La metro è chiusa dopo mezzanotte."
+      ],
+      "traps": [
+        {
+          "match": "La metro è chiusa dopo mezzogiorno",
+          "note": "Mezzanotte é meia-noite."
+        }
+      ],
+      "why": {
+        "rule": "Meios de transporte: in autobus, in treno, in macchina; mas a piedi.",
+        "example": {
+          "target": "Arriviamo in macchina.",
+          "native": "Chegamos de carro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Vado da un amico.",
+      "native": "Vou à casa de um amigo.",
+      "why": {
+        "rule": "Da indica origem, ou ir até uma pessoa: dal medico.",
+        "example": {
+          "target": "Vado dal medico.",
+          "native": "Vou ao médico."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La posta è in via Roma.",
+      "native": "O correio fica na via Roma.",
+      "why": {
+        "rule": "A com cidades; in com países e muitos lugares: in centro, in banca.",
+        "example": {
+          "target": "Vado in farmacia.",
+          "native": "Vou à farmácia."
+        }
+      }
+    }
+  ]
+}

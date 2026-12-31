@@ -1,0 +1,833 @@
+{
+  "id": "it-a2-p4",
+  "lang": "it",
+  "level": "a2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-a2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Il forno è rotto: la pizza la facciamo in padella.",
+      "question": "Onde vão fazer a pizza?",
+      "answer": "Na frigideira",
+      "wrong": [
+        {
+          "text": "No forno",
+          "note": "Está quebrado."
+        },
+        {
+          "text": "Na pizzaria",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "Il pane? Lo compro io.",
+          "native": "O pão? Eu compro."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "Uova fresche: ne abbiamo poche, massimo sei a persona.",
+      "question": "Quantos ovos se pode levar?",
+      "answer": "No máximo seis",
+      "wrong": [
+        {
+          "text": "Quantos quiser",
+          "note": "Há limite."
+        },
+        {
+          "text": "No máximo três",
+          "note": "Sei é seis."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "C'è del vino? Ne prendo un po'.",
+          "native": "Tem vinho? Vou tomar um pouco."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Il pesce l'ho trovato crudo e il contorno bruciato.",
+      "question": "Qual o problema do acompanhamento?",
+      "answer": "Estava queimado",
+      "wrong": [
+        {
+          "text": "Estava cru",
+          "note": "Cru estava o peixe."
+        },
+        {
+          "text": "Estava apimentado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "No passato prossimo, lo e la viram l' e o particípio concorda com o pronome.",
+        "example": {
+          "target": "I biscotti? Li ho mangiati.",
+          "native": "Os biscoitos? Comi."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Scontrino",
+      "text": "Coperto due euro. La mancia non è compresa.",
+      "question": "O que não está incluído?",
+      "answer": "A gorjeta",
+      "wrong": [
+        {
+          "text": "O couvert",
+          "note": "Coperto está cobrado."
+        },
+        {
+          "text": "O pão",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ecco se junta ao pronome: eccolo, eccola, eccoli, eccole.",
+        "example": {
+          "target": "La tua pizza? Eccola.",
+          "native": "Sua pizza? Aqui está."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I coltelli? ___ prendo io.",
+      "native": "As facas? Eu pego.",
+      "options": [
+        "Li",
+        "Le",
+        "Lo"
+      ],
+      "accepted": [
+        "Li"
+      ],
+      "traps": [
+        {
+          "match": "Le",
+          "note": "Coltelli é masculino em italiano."
+        },
+        {
+          "match": "Lo",
+          "note": "São várias."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "La pasta? La cucino stasera.",
+          "native": "A massa? Faço hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Hai sorelle? Sì, ___ ho una.",
+      "native": "Você tem irmãs? Sim, tenho uma.",
+      "options": [
+        "ne",
+        "la",
+        "le"
+      ],
+      "accepted": [
+        "ne"
+      ],
+      "traps": [
+        {
+          "match": "la",
+          "note": "Com quantidade usa-se ne."
+        },
+        {
+          "match": "le",
+          "note": "Com quantidade usa-se ne."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "Di torte ne faccio tante.",
+          "native": "Bolos, eu faço muitos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Questa zuppa? Non voglio mangiar___.",
+      "native": "Essa sopa? Não quero comer.",
+      "options": [
+        "la",
+        "lo",
+        "le"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "traps": [
+        {
+          "match": "lo",
+          "note": "Zuppa é feminino."
+        },
+        {
+          "match": "le",
+          "note": "É uma só."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio farlo ou lo voglio fare.",
+        "example": {
+          "target": "Voglio provarlo.",
+          "native": "Quero experimentar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il dolce l'ho ___ al bar.",
+      "native": "A sobremesa eu comprei no bar.",
+      "options": [
+        "comprato",
+        "comprata",
+        "comprati"
+      ],
+      "accepted": [
+        "comprato"
+      ],
+      "traps": [
+        {
+          "match": "comprata",
+          "note": "Dolce é masculino."
+        },
+        {
+          "match": "comprati",
+          "note": "É um só."
+        }
+      ],
+      "why": {
+        "rule": "No passato prossimo, lo e la viram l' e o particípio concorda com o pronome.",
+        "example": {
+          "target": "Le mele? Le ho comprate.",
+          "native": "As maçãs? Comprei."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Le uova” se substitui por:",
+      "answer": "le",
+      "wrong": [
+        {
+          "text": "li",
+          "note": "Uova é feminino no plural."
+        },
+        {
+          "text": "la",
+          "note": "É plural."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "I pomodori? Li taglio.",
+          "native": "Os tomates? Eu corto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Eccoli” serve para:",
+      "answer": "várias coisas masculinas",
+      "wrong": [
+        {
+          "text": "uma coisa feminina",
+          "note": "Seria eccola."
+        },
+        {
+          "text": "várias coisas femininas",
+          "note": "Seria eccole."
+        }
+      ],
+      "why": {
+        "rule": "Ecco se junta ao pronome: eccolo, eccola, eccoli, eccole.",
+        "example": {
+          "target": "Dov'è il sale? Eccolo.",
+          "native": "Cadê o sal? Aqui está."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Si aggiungono” vai com:",
+      "answer": "um nome no plural",
+      "wrong": [
+        {
+          "text": "um nome no singular",
+          "note": "Seria si aggiunge."
+        },
+        {
+          "text": "um verbo",
+          "note": "Vai com um nome."
+        }
+      ],
+      "why": {
+        "rule": "Em receitas usa-se si + verbo: si taglia, si tagliano.",
+        "example": {
+          "target": "Si cuoce per dieci minuti.",
+          "native": "Cozinha-se por dez minutos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il formaggio? La metto sopra.",
+      "native": "O queijo? Coloco por cima.",
+      "accepted": [
+        "Il formaggio? Lo metto sopra"
+      ],
+      "traps": [
+        {
+          "match": "Il formaggio? Li metto sopra",
+          "note": "Formaggio: lo."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "Il pane? Lo compro io.",
+          "native": "O pão? Eu compro."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quante mele prendi? Le prendo cinque.",
+      "native": "Quantas maçãs vai levar? Vou levar cinco.",
+      "accepted": [
+        "Quante mele prendi? Ne prendo cinque"
+      ],
+      "traps": [
+        {
+          "match": "Quante mele prendi? Li prendo cinque",
+          "note": "Com número: ne."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "Quante uova vuoi? Ne voglio due.",
+          "native": "Quantos ovos quer? Quero dois."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La cipolla la non mangio.",
+      "native": "Cebola eu não como.",
+      "accepted": [
+        "La cipolla non la mangio"
+      ],
+      "traps": [
+        {
+          "match": "La cipolla non lo mangio",
+          "note": "Ordem: non la."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, non vem antes do pronome.",
+        "example": {
+          "target": "Il pesce non lo mangio.",
+          "native": "Peixe eu não como."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Posso provar essa massa?",
+      "tokens": [
+        "Posso",
+        "assaggiare",
+        "questa",
+        "pasta",
+        "assaggio",
+        "questo"
+      ],
+      "accepted": [
+        "Posso assaggiare questa pasta"
+      ],
+      "traps": [
+        {
+          "match": "Posso assaggio questa pasta",
+          "note": "Depois de posso: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio farlo ou lo voglio fare.",
+        "example": {
+          "target": "Lo posso assaggiare?",
+          "native": "Posso provar?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Um litro de leite, por favor.",
+      "tokens": [
+        "Un",
+        "litro",
+        "di",
+        "latte",
+        "per",
+        "favore",
+        "da",
+        "del"
+      ],
+      "accepted": [
+        "Un litro di latte per favore"
+      ],
+      "traps": [
+        {
+          "match": "Un litro da latte per favore",
+          "note": "Depois da medida: di."
+        }
+      ],
+      "why": {
+        "rule": "Quantidades: un chilo di, un etto di, un litro di, un pacco di.",
+        "example": {
+          "target": "Un chilo di patate.",
+          "native": "Um quilo de batatas."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Mexem-se os ovos com o açúcar.",
+      "tokens": [
+        "Si",
+        "mescolano",
+        "le",
+        "uova",
+        "con",
+        "lo",
+        "zucchero",
+        "mescola",
+        "il"
+      ],
+      "accepted": [
+        "Si mescolano le uova con lo zucchero"
+      ],
+      "traps": [
+        {
+          "match": "Si mescola le uova con lo zucchero",
+          "note": "Plural: mescolano."
+        }
+      ],
+      "why": {
+        "rule": "Em receitas usa-se si + verbo: si taglia, si tagliano.",
+        "example": {
+          "target": "Si taglia la cipolla.",
+          "native": "Corta-se a cebola."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O pão? Eu levo.",
+      "accepted": [
+        "Il pane? Lo porto io",
+        "Il pane? Lo porto"
+      ],
+      "traps": [
+        {
+          "match": "Il pane? La porto io",
+          "note": "Pane é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "La pasta? La cucino stasera.",
+          "native": "A massa? Faço hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quero três. (de limões)",
+      "accepted": [
+        "Ne voglio tre"
+      ],
+      "traps": [
+        {
+          "match": "Li voglio tre",
+          "note": "Com número: ne."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "C'è del vino? Ne prendo un po'.",
+          "native": "Tem vinho? Vou tomar um pouco."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Os garfos? Aqui estão.",
+      "accepted": [
+        "Le forchette? Eccole"
+      ],
+      "traps": [
+        {
+          "match": "Le forchette? Eccoli",
+          "note": "Feminino: eccole."
+        }
+      ],
+      "why": {
+        "rule": "Ecco se junta ao pronome: eccolo, eccola, eccoli, eccole.",
+        "example": {
+          "target": "La tua pizza? Eccola.",
+          "native": "Sua pizza? Aqui está."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Fazendo compras.",
+      "lines": [
+        {
+          "who": "Marito",
+          "text": "L'olio chi lo compra?"
+        }
+      ],
+      "answer": "Lo compro io domani.",
+      "wrong": [
+        {
+          "text": "La compro io domani.",
+          "note": "Olio é masculino."
+        },
+        {
+          "text": "Compro lo io domani.",
+          "note": "O pronome vem antes."
+        }
+      ],
+      "followUp": {
+        "who": "Marito",
+        "text": "Ottimo."
+      },
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "I pomodori? Li taglio.",
+          "native": "Os tomates? Eu corto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No mercado.",
+      "lines": [
+        {
+          "who": "Venditore",
+          "text": "Quante pesche Le do?"
+        }
+      ],
+      "answer": "Me ne dia sei, per favore.",
+      "wrong": [
+        {
+          "text": "Le dia sei, per favore.",
+          "note": "Com número usa-se ne."
+        },
+        {
+          "text": "Sono sei euro, per favore.",
+          "note": "Quem cobra é o vendedor."
+        }
+      ],
+      "followUp": {
+        "who": "Venditore",
+        "text": "Belle mature!"
+      },
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "Di torte ne faccio tante.",
+          "native": "Bolos, eu faço muitos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La verdura la compriamo al mercato.",
+      "accepted": [
+        "{A verdura|A verdura,|Verdura} {nós |}compramos no mercado",
+        "{Nós |}compramos {a |}verdura no mercado"
+      ],
+      "traps": [
+        {
+          "match": "Vendemos a verdura no mercado",
+          "note": "Compriamo é compramos."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "Il pane? Lo compro io.",
+          "native": "O pão? Eu compro."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Di zucchero non ce n'è più.",
+      "accepted": [
+        "{Não tem mais|Não há mais|Acabou o} açúcar"
+      ],
+      "traps": [
+        {
+          "match": "Ainda há muito açúcar",
+          "note": "Non ce n'è più é não há mais."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "Quante uova vuoi? Ne voglio due.",
+          "native": "Quantos ovos quer? Quero dois."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I piatti li lava Ugo, i bicchieri li lavo io.",
+      "question": "Quem lava os copos?",
+      "answer": "Quem fala",
+      "wrong": [
+        {
+          "text": "Ugo",
+          "note": "Ugo lava os pratos."
+        },
+        {
+          "text": "Os dois",
+          "note": "Cada um lava uma coisa."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "La pasta? La cucino stasera.",
+          "native": "A massa? Faço hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le chiavi del ristorante le ho lasciate sul tavolo.",
+      "question": "Onde ficaram as chaves?",
+      "answer": "Na mesa",
+      "wrong": [
+        {
+          "text": "No carro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Na porta",
+          "note": "Sul tavolo é na mesa."
+        }
+      ],
+      "why": {
+        "rule": "No passato prossimo, lo e la viram l' e o particípio concorda com o pronome.",
+        "example": {
+          "target": "La torta? L'ho fatta io.",
+          "native": "O bolo? Eu que fiz."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Per la festa servono dieci litri d'acqua e tre di succo.",
+      "question": "Quantos litros de suco?",
+      "answer": "Três",
+      "wrong": [
+        {
+          "text": "Dez",
+          "note": "Dez é de água."
+        },
+        {
+          "text": "Treze",
+          "note": "Tre é três."
+        }
+      ],
+      "why": {
+        "rule": "Quantidades: un chilo di, un etto di, un litro di, un pacco di.",
+        "example": {
+          "target": "Due etti di prosciutto.",
+          "native": "Duzentos gramas de presunto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La carne la cuocio poco.",
+      "native": "A carne, eu cozinho pouco.",
+      "accepted": [
+        "La carne la cuocio poco."
+      ],
+      "traps": [
+        {
+          "match": "La carne la cuocio dopo",
+          "note": "Poco é pouco."
+        }
+      ],
+      "why": {
+        "rule": "Lo, la, li, le substituem o objeto direto e vêm antes do verbo.",
+        "example": {
+          "target": "I pomodori? Li taglio.",
+          "native": "Os tomates? Eu corto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ne restano solo due.",
+      "native": "Sobram só dois.",
+      "accepted": [
+        "Ne restano solo due."
+      ],
+      "traps": [
+        {
+          "match": "Ne restano solo dodici",
+          "note": "Due é dois."
+        }
+      ],
+      "why": {
+        "rule": "Ne significa “disso” ou “deles” quando se fala de quantidade.",
+        "example": {
+          "target": "C'è del vino? Ne prendo un po'.",
+          "native": "Tem vinho? Vou tomar um pouco."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il forno devi spegnerlo.",
+      "native": "O forno você precisa desligar.",
+      "accepted": [
+        "Il forno devi spegnerlo."
+      ],
+      "traps": [
+        {
+          "match": "Il forno devi accenderlo",
+          "note": "Spegnere é desligar."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o pronome pode ir no fim: voglio farlo ou lo voglio fare.",
+        "example": {
+          "target": "Devi lavarle.",
+          "native": "Você precisa lavá-las."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il piccante non lo mangio.",
+      "native": "Comida apimentada eu não como.",
+      "why": {
+        "rule": "Na negativa, non vem antes do pronome.",
+        "example": {
+          "target": "Non la trovo.",
+          "native": "Não a encontro."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La cena l'ho preparata io.",
+      "native": "O jantar fui eu que fiz.",
+      "why": {
+        "rule": "No passato prossimo, lo e la viram l' e o particípio concorda com o pronome.",
+        "example": {
+          "target": "I biscotti? Li ho mangiati.",
+          "native": "Os biscoitos? Comi."
+        }
+      }
+    }
+  ]
+}

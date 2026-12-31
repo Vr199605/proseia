@@ -1,0 +1,1355 @@
+{
+  "id": "pt-a2-p1",
+  "lang": "pt",
+  "level": "a2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "pt-a2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Post",
+      "text": "Ontem nadei, andei de bicicleta e terminei um livro. Dia perfeito!",
+      "question": {
+        "en": "What did the writer finish?",
+        "es": "¿Qué terminó?"
+      },
+      "answer": {
+        "en": "A book",
+        "es": "Un libro"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A race",
+            "es": "Una carrera"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "A job",
+            "es": "Un trabajo"
+          },
+          "note": {
+            "en": "It says livro.",
+            "es": "Dice livro."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Ontem trabalhei muito.",
+          "native": {
+            "en": "Yesterday I worked a lot.",
+            "es": "Ayer trabajé mucho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Alguém esqueceu um casaco na sala 3. Perguntar na recepção.",
+      "question": {
+        "en": "What was forgotten?",
+        "es": "¿Qué se olvidó?"
+      },
+      "answer": {
+        "en": "A coat",
+        "es": "Un abrigo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A key",
+            "es": "Una llave"
+          },
+          "note": {
+            "en": "It says casaco.",
+            "es": "Dice casaco."
+          }
+        },
+        {
+          "text": {
+            "en": "A bag",
+            "es": "Un bolso"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Eles venderam a casa.",
+          "native": {
+            "en": "They sold the house.",
+            "es": "Vendieron la casa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Mensagem",
+      "text": "Cheguei ao consultório, mas o médico não chegou ainda.",
+      "question": {
+        "en": "Who is there?",
+        "es": "¿Quién está allí?"
+      },
+      "answer": {
+        "en": "Only the writer",
+        "es": "Solo quien escribe"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Only the doctor",
+            "es": "Solo el médico"
+          },
+          "note": {
+            "en": "The doctor hasn't arrived.",
+            "es": "El médico no ha llegado."
+          }
+        },
+        {
+          "text": {
+            "en": "Both",
+            "es": "Los dos"
+          },
+          "note": {
+            "en": "Not yet.",
+            "es": "Todavía no."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs change spelling in the eu form: cheguei, paguei, fiquei, comecei.",
+          "es": "Algunos verbos cambian la ortografía con eu: cheguei, paguei, fiquei, comecei."
+        },
+        "example": {
+          "target": "Cheguei tarde.",
+          "native": {
+            "en": "I arrived late.",
+            "es": "Llegué tarde."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete",
+      "text": "Já dei comida para o gato. Não dê de novo!",
+      "question": {
+        "en": "What should the reader not do?",
+        "es": "¿Qué no debe hacer?"
+      },
+      "answer": {
+        "en": "Feed the cat again",
+        "es": "Dar de comer al gato otra vez"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Let the cat out",
+            "es": "Dejar salir al gato"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "Buy food",
+            "es": "Comprar comida"
+          },
+          "note": {
+            "en": "It is about feeding.",
+            "es": "Es sobre darle de comer."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Você já almoçou?",
+          "native": {
+            "en": "Have you had lunch yet?",
+            "es": "¿Ya has almorzado?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Meus pais ___ em São Paulo por dez anos.",
+      "native": {
+        "en": "My parents lived in São Paulo for ten years.",
+        "es": "Mis padres vivieron en São Paulo diez años."
+      },
+      "options": [
+        "moraram",
+        "moram",
+        "morou"
+      ],
+      "accepted": [
+        "moraram"
+      ],
+      "traps": [
+        {
+          "match": "moram",
+          "note": {
+            "en": "That is the present.",
+            "es": "Es presente."
+          }
+        },
+        {
+          "match": "morou",
+          "note": {
+            "en": "Plural subject.",
+            "es": "Sujeto plural."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Ela estudou ontem.",
+          "native": {
+            "en": "She studied yesterday.",
+            "es": "Ella estudió ayer."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ela ___ o namorado numa festa.",
+      "native": {
+        "en": "She met her boyfriend at a party.",
+        "es": "Conoció a su novio en una fiesta."
+      },
+      "options": [
+        "conheceu",
+        "conheci",
+        "conhece"
+      ],
+      "accepted": [
+        "conheceu"
+      ],
+      "traps": [
+        {
+          "match": "conheci",
+          "note": {
+            "en": "Conheci is for eu.",
+            "es": "Conheci es para eu."
+          }
+        },
+        {
+          "match": "conhece",
+          "note": {
+            "en": "That is the present.",
+            "es": "Es presente."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Comi pão.",
+          "native": {
+            "en": "I ate bread.",
+            "es": "Comí pan."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nós ___ do cinema às onze.",
+      "native": {
+        "en": "We left the cinema at eleven.",
+        "es": "Salimos del cine a las once."
+      },
+      "options": [
+        "saímos",
+        "saíram",
+        "saem"
+      ],
+      "accepted": [
+        "saímos"
+      ],
+      "traps": [
+        {
+          "match": "saíram",
+          "note": {
+            "en": "That is for eles.",
+            "es": "Es para eles."
+          }
+        },
+        {
+          "match": "saem",
+          "note": {
+            "en": "Present, not past.",
+            "es": "Presente, no pasado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ir verbs: eu -i, você -iu, nós -imos, eles -iram.",
+          "es": "Pasado de los verbos en -ir: eu -i, você -iu, nós -imos, eles -iram."
+        },
+        "example": {
+          "target": "O banco abriu.",
+          "native": {
+            "en": "The bank opened.",
+            "es": "El banco abrió."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Eu ___ para o trabalho avisando.",
+      "native": {
+        "en": "I phoned work to let them know.",
+        "es": "Llamé al trabajo para avisar."
+      },
+      "options": [
+        "liguei",
+        "ligei",
+        "ligou"
+      ],
+      "accepted": [
+        "liguei"
+      ],
+      "traps": [
+        {
+          "match": "ligei",
+          "note": {
+            "en": "Write gu before e.",
+            "es": "Ante e se escribe gu."
+          }
+        },
+        {
+          "match": "ligou",
+          "note": {
+            "en": "Ligou is for ele.",
+            "es": "Ligou es para ele."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs change spelling in the eu form: cheguei, paguei, fiquei, comecei.",
+          "es": "Algunos verbos cambian la ortografía con eu: cheguei, paguei, fiquei, comecei."
+        },
+        "example": {
+          "target": "Paguei a conta.",
+          "native": {
+            "en": "I paid the bill.",
+            "es": "Pagué la cuenta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Há duas semanas” means:",
+        "es": "“Há duas semanas” significa:"
+      },
+      "answer": {
+        "en": "two weeks ago",
+        "es": "hace dos semanas"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "in two weeks",
+            "es": "dentro de dos semanas"
+          },
+          "note": {
+            "en": "That is daqui a duas semanas.",
+            "es": "Eso es daqui a duas semanas."
+          }
+        },
+        {
+          "text": {
+            "en": "for two hours",
+            "es": "durante dos horas"
+          },
+          "note": {
+            "en": "Semanas are weeks.",
+            "es": "Semanas son semanas."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ontem, anteontem, semana passada and há dois dias place the action in the past.",
+          "es": "Ontem, anteontem, semana passada y há dois dias sitúan la acción en el pasado."
+        },
+        "example": {
+          "target": "Semana passada viajei.",
+          "native": {
+            "en": "Last week I travelled.",
+            "es": "La semana pasada viajé."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Ainda não” means:",
+        "es": "“Ainda não” significa:"
+      },
+      "answer": {
+        "en": "not yet",
+        "es": "todavía no"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "not any more",
+            "es": "ya no"
+          },
+          "note": {
+            "en": "That is já não.",
+            "es": "Eso es já não."
+          }
+        },
+        {
+          "text": {
+            "en": "still yes",
+            "es": "todavía sí"
+          },
+          "note": {
+            "en": "Não makes it negative.",
+            "es": "Não lo niega."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Ainda não comi.",
+          "native": {
+            "en": "I haven't eaten yet.",
+            "es": "Todavía no he comido."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Você ___ com ela?” (falar, past)",
+        "es": "“Você ___ com ela?” (falar, pasado)"
+      },
+      "answer": "falou",
+      "wrong": [
+        {
+          "text": "falei",
+          "note": {
+            "en": "That is for eu.",
+            "es": "Es para eu."
+          }
+        },
+        {
+          "text": "fala",
+          "note": {
+            "en": "That is the present.",
+            "es": "Es presente."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Eles jantaram fora.",
+          "native": {
+            "en": "They ate out.",
+            "es": "Cenaron fuera."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ela compraram um vestido.",
+      "native": {
+        "en": "She bought a dress.",
+        "es": "Compró un vestido."
+      },
+      "accepted": [
+        "Ela comprou um vestido"
+      ],
+      "traps": [
+        {
+          "match": "Ela comprei um vestido",
+          "note": {
+            "en": "Ela takes comprou.",
+            "es": "Ela lleva comprou."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Ontem trabalhei muito.",
+          "native": {
+            "en": "Yesterday I worked a lot.",
+            "es": "Ayer trabajé mucho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Eles perdeu o trem.",
+      "native": {
+        "en": "They missed the train.",
+        "es": "Perdieron el tren."
+      },
+      "accepted": [
+        "Eles perderam o trem"
+      ],
+      "traps": [
+        {
+          "match": "Eles perdemos o trem",
+          "note": {
+            "en": "Eles takes -eram.",
+            "es": "Eles lleva -eram."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Você bebeu água?",
+          "native": {
+            "en": "Did you drink water?",
+            "es": "¿Bebiste agua?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Já não terminei, faltam duas páginas.",
+      "native": {
+        "en": "I haven't finished yet, two pages left.",
+        "es": "Todavía no he terminado, faltan dos páginas."
+      },
+      "accepted": [
+        "Ainda não terminei, faltam duas páginas"
+      ],
+      "traps": [
+        {
+          "match": "Ainda não terminou, faltam duas páginas",
+          "note": {
+            "en": "“I” is terminei.",
+            "es": "“Yo” es terminei."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Já paguei.",
+          "native": {
+            "en": "I've already paid.",
+            "es": "Ya pagué."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Have you called your mother yet?",
+        "es": "¿Ya has llamado a tu madre?"
+      },
+      "tokens": [
+        "Você",
+        "já",
+        "ligou",
+        "para",
+        "a",
+        "sua",
+        "mãe",
+        "ainda",
+        "liguei",
+        "o"
+      ],
+      "accepted": [
+        "Você já ligou para a sua mãe?"
+      ],
+      "traps": [
+        {
+          "match": "Você já ligou para o sua mãe",
+          "note": {
+            "en": "Mãe is feminine.",
+            "es": "Mãe es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Você já almoçou?",
+          "native": {
+            "en": "Have you had lunch yet?",
+            "es": "¿Ya has almorzado?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "I stayed at a friend's house.",
+        "es": "Me quedé en casa de un amigo."
+      },
+      "tokens": [
+        "Fiquei",
+        "na",
+        "casa",
+        "de",
+        "um",
+        "amigo",
+        "ficou",
+        "no",
+        "uma"
+      ],
+      "accepted": [
+        "Fiquei na casa de um amigo."
+      ],
+      "traps": [
+        {
+          "match": "Ficou na casa de um amigo",
+          "note": {
+            "en": "“I” is fiquei.",
+            "es": "“Yo” es fiquei."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs change spelling in the eu form: cheguei, paguei, fiquei, comecei.",
+          "es": "Algunos verbos cambian la ortografía con eu: cheguei, paguei, fiquei, comecei."
+        },
+        "example": {
+          "target": "Fiquei em casa.",
+          "native": {
+            "en": "I stayed at home.",
+            "es": "Me quedé en casa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Where did they have lunch?",
+        "es": "¿Dónde almorzaron?"
+      },
+      "tokens": [
+        "Onde",
+        "eles",
+        "almoçaram",
+        "quando",
+        "almoçou",
+        "aonde"
+      ],
+      "accepted": [
+        "Onde eles almoçaram?"
+      ],
+      "traps": [
+        {
+          "match": "Onde eles almoçou",
+          "note": {
+            "en": "Eles takes almoçaram.",
+            "es": "Eles lleva almoçaram."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Que horas, onde and com quem ask for details about what happened.",
+          "es": "Que horas, onde y com quem piden detalles sobre lo ocurrido."
+        },
+        "example": {
+          "target": "Onde você almoçou?",
+          "native": {
+            "en": "Where did you have lunch?",
+            "es": "¿Dónde almorzaste?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "We talked a lot.",
+        "es": "Hablamos mucho."
+      },
+      "accepted": [
+        "{Nós |}{conversamos|falamos} muito",
+        "A gente {conversou|falou} muito"
+      ],
+      "traps": [
+        {
+          "match": "A gente conversamos muito",
+          "note": {
+            "en": "A gente takes the singular.",
+            "es": "A gente va en singular."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Ela estudou ontem.",
+          "native": {
+            "en": "She studied yesterday.",
+            "es": "Ella estudió ayer."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "I received your message.",
+        "es": "Recibí tu mensaje."
+      },
+      "accepted": [
+        "{Eu |}recebi {a |}{sua|tua} mensagem"
+      ],
+      "traps": [
+        {
+          "match": "Eu recebeu sua mensagem",
+          "note": {
+            "en": "Eu takes recebi.",
+            "es": "Eu lleva recebi."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Eles venderam a casa.",
+          "native": {
+            "en": "They sold the house.",
+            "es": "Vendieron la casa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "The shop opened yesterday.",
+        "es": "La tienda abrió ayer."
+      },
+      "accepted": [
+        "{A loja abriu ontem|Ontem a loja abriu}"
+      ],
+      "traps": [
+        {
+          "match": "O loja abriu ontem",
+          "note": {
+            "en": "Loja is feminine.",
+            "es": "Loja es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ir verbs: eu -i, você -iu, nós -imos, eles -iram.",
+          "es": "Pasado de los verbos en -ir: eu -i, você -iu, nós -imos, eles -iram."
+        },
+        "example": {
+          "target": "Eles saíram cedo.",
+          "native": {
+            "en": "They left early.",
+            "es": "Salieron temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "At the reception desk.",
+        "es": "En recepción."
+      },
+      "lines": [
+        {
+          "who": "Recepcionista",
+          "text": "O senhor já preencheu a ficha?"
+        }
+      ],
+      "answer": "Ainda não. Pode me emprestar uma caneta?",
+      "wrong": [
+        {
+          "text": "Ainda não preencho ontem.",
+          "note": {
+            "en": "That mixes tenses.",
+            "es": "Mezcla tiempos."
+          }
+        },
+        {
+          "text": "Já não. Caneta sou.",
+          "note": {
+            "en": "That makes no sense.",
+            "es": "No tiene sentido."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Recepcionista",
+        "text": "Claro, aqui está."
+      },
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Ainda não comi.",
+          "native": {
+            "en": "I haven't eaten yet.",
+            "es": "Todavía no he comido."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "A neighbour asks about noise.",
+        "es": "Un vecino pregunta por un ruido."
+      },
+      "lines": [
+        {
+          "who": "Vizinho",
+          "text": "Vocês ouviram o barulho ontem?"
+        }
+      ],
+      "answer": "Ouvimos, sim. Acordamos assustados.",
+      "wrong": [
+        {
+          "text": "Ouviram, sim. Acordaram assustados.",
+          "note": {
+            "en": "Answer about “we”.",
+            "es": "Responde sobre “nosotros”."
+          }
+        },
+        {
+          "text": "Ouço amanhã, sim.",
+          "note": {
+            "en": "He asked about yesterday.",
+            "es": "Preguntó por ayer."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Vizinho",
+        "text": "Foi um gato no telhado!"
+      },
+      "why": {
+        "rule": {
+          "en": "Past of -ir verbs: eu -i, você -iu, nós -imos, eles -iram.",
+          "es": "Pasado de los verbos en -ir: eu -i, você -iu, nós -imos, eles -iram."
+        },
+        "example": {
+          "target": "Dormi bem.",
+          "native": {
+            "en": "I slept well.",
+            "es": "Dormí bien."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Já volto.",
+      "accepted": [
+        {
+          "en": "I'll be right back.",
+          "es": "Ahora vuelvo."
+        },
+        {
+          "en": "Back in a moment.",
+          "es": "Enseguida vuelvo."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "I already came back.",
+            "es": "Ya volví."
+          },
+          "note": {
+            "en": "Já with the present means soon.",
+            "es": "Já con presente es enseguida."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Já paguei.",
+          "native": {
+            "en": "I've already paid.",
+            "es": "Ya pagué."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "A gente se encontrou na rua.",
+      "accepted": [
+        {
+          "en": "We ran into each other in the street.",
+          "es": "Nos encontramos en la calle."
+        },
+        {
+          "en": "We met on the street.",
+          "es": "Nos cruzamos en la calle."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "People met on the street.",
+            "es": "La gente se reunió en la calle."
+          },
+          "note": {
+            "en": "A gente is “we”.",
+            "es": "A gente es “nosotros”."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Eles jantaram fora.",
+          "native": {
+            "en": "They ate out.",
+            "es": "Cenaron fuera."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Não precisa comprar pão, eu já comprei.",
+      "question": {
+        "en": "What should the listener do?",
+        "es": "¿Qué debe hacer quien escucha?"
+      },
+      "answer": {
+        "en": "Not buy bread",
+        "es": "No comprar pan"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Buy bread",
+            "es": "Comprar pan"
+          },
+          "note": {
+            "en": "It is already bought.",
+            "es": "Ya está comprado."
+          }
+        },
+        {
+          "text": {
+            "en": "Make bread",
+            "es": "Hacer pan"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já means “already” or “yet” in questions; ainda não means “not yet”.",
+          "es": "Já significa “ya”; ainda não, “todavía no”."
+        },
+        "example": {
+          "target": "Você já almoçou?",
+          "native": {
+            "en": "Have you had lunch yet?",
+            "es": "¿Ya has almorzado?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "O show acabou à meia-noite e o metrô já tinha fechado. Voltei de táxi.",
+      "question": {
+        "en": "How did the speaker get home?",
+        "es": "¿Cómo volvió?"
+      },
+      "answer": {
+        "en": "By taxi",
+        "es": "En taxi"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "By underground",
+            "es": "En metro"
+          },
+          "note": {
+            "en": "It was closed.",
+            "es": "Estaba cerrado."
+          }
+        },
+        {
+          "text": {
+            "en": "On foot",
+            "es": "A pie"
+          },
+          "note": {
+            "en": "It says táxi.",
+            "es": "Dice táxi."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ir verbs: eu -i, você -iu, nós -imos, eles -iram.",
+          "es": "Pasado de los verbos en -ir: eu -i, você -iu, nós -imos, eles -iram."
+        },
+        "example": {
+          "target": "O banco abriu.",
+          "native": {
+            "en": "The bank opened.",
+            "es": "El banco abrió."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Perdi a chave e o porteiro me ajudou.",
+      "question": {
+        "en": "Who helped?",
+        "es": "¿Quién ayudó?"
+      },
+      "answer": {
+        "en": "The doorman",
+        "es": "El portero"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A neighbour",
+            "es": "Un vecino"
+          },
+          "note": {
+            "en": "It says porteiro.",
+            "es": "Dice porteiro."
+          }
+        },
+        {
+          "text": {
+            "en": "Nobody",
+            "es": "Nadie"
+          },
+          "note": {
+            "en": "Someone did.",
+            "es": "Alguien ayudó."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Comi pão.",
+          "native": {
+            "en": "I ate bread.",
+            "es": "Comí pan."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Meu irmão passou no concurso.",
+      "native": {
+        "en": "My brother passed the public exam.",
+        "es": "Mi hermano aprobó la oposición."
+      },
+      "accepted": [
+        "Meu irmão passou no concurso."
+      ],
+      "traps": [
+        {
+          "match": "Meu irmão passou no curso",
+          "note": {
+            "en": "Concurso is the exam.",
+            "es": "Concurso es la oposición."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ar verbs: eu -ei, você -ou, nós -amos, eles -aram.",
+          "es": "Pasado de los verbos en -ar: eu -ei, você -ou, nós -amos, eles -aram."
+        },
+        "example": {
+          "target": "Ontem trabalhei muito.",
+          "native": {
+            "en": "Yesterday I worked a lot.",
+            "es": "Ayer trabajé mucho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Paguei no cartão.",
+      "native": {
+        "en": "I paid by card.",
+        "es": "Pagué con tarjeta."
+      },
+      "accepted": [
+        "Paguei no cartão."
+      ],
+      "traps": [
+        {
+          "match": "Paguei no carvão",
+          "note": {
+            "en": "Cartão is card.",
+            "es": "Cartão es tarjeta."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs change spelling in the eu form: cheguei, paguei, fiquei, comecei.",
+          "es": "Algunos verbos cambian la ortografía con eu: cheguei, paguei, fiquei, comecei."
+        },
+        "example": {
+          "target": "Cheguei tarde.",
+          "native": {
+            "en": "I arrived late.",
+            "es": "Llegué tarde."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vocês dormiram no hotel?",
+      "native": {
+        "en": "Did you sleep at the hotel?",
+        "es": "¿Durmieron en el hotel?"
+      },
+      "accepted": [
+        "Vocês dormiram no hotel?"
+      ],
+      "traps": [
+        {
+          "match": "Vocês dormirão no hotel",
+          "note": {
+            "en": "-iram is past; -irão is future.",
+            "es": "-iram es pasado; -irão, futuro."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Past of -ir verbs: eu -i, você -iu, nós -imos, eles -iram.",
+          "es": "Pasado de los verbos en -ir: eu -i, você -iu, nós -imos, eles -iram."
+        },
+        "example": {
+          "target": "Eles saíram cedo.",
+          "native": {
+            "en": "They left early.",
+            "es": "Salieron temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Esqueci de novo, desculpa!",
+      "native": {
+        "en": "I forgot again, sorry!",
+        "es": "¡Me olvidé otra vez, perdón!"
+      },
+      "why": {
+        "rule": {
+          "en": "Past of -er verbs: eu -i, você -eu, nós -emos, eles -eram.",
+          "es": "Pasado de los verbos en -er: eu -i, você -eu, nós -emos, eles -eram."
+        },
+        "example": {
+          "target": "Você bebeu água?",
+          "native": {
+            "en": "Did you drink water?",
+            "es": "¿Bebiste agua?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ninguém me ligou ontem.",
+      "native": {
+        "en": "Nobody called me yesterday.",
+        "es": "Ayer no me llamó nadie."
+      },
+      "why": {
+        "rule": {
+          "en": "In speech, object pronouns are me and te; a gente counts as “us”.",
+          "es": "En el habla se usan me y te; a gente equivale a “nosotros”."
+        },
+        "example": {
+          "target": "Eu te esperei.",
+          "native": {
+            "en": "I waited for you.",
+            "es": "Te esperé."
+          }
+        }
+      }
+    }
+  ]
+}

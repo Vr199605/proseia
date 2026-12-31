@@ -1,0 +1,3774 @@
+{
+  "id": "pt-b2-u2",
+  "lang": "pt",
+  "level": "b2",
+  "number": 2,
+  "title": "Reuniões de trabalho",
+  "objective": {
+    "en": "Take part in meetings: propose, interrupt politely and close decisions",
+    "es": "Participar en reuniones: proponer, interrumpir con cortesía y cerrar acuerdos"
+  },
+  "vocabulary": [
+    {
+      "term": "a pauta",
+      "native": {
+        "en": "agenda",
+        "es": "orden del día"
+      },
+      "example": {
+        "target": "O orçamento está na pauta.",
+        "native": {
+          "en": "The budget is on the agenda.",
+          "es": "El presupuesto está en el orden del día."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "a ata",
+      "native": {
+        "en": "minutes",
+        "es": "acta"
+      },
+      "example": {
+        "target": "Quem faz a ata?",
+        "native": {
+          "en": "Who's taking the minutes?",
+          "es": "¿Quién levanta el acta?"
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "a proposta",
+      "native": {
+        "en": "proposal",
+        "es": "propuesta"
+      },
+      "example": {
+        "target": "A proposta foi aprovada.",
+        "native": {
+          "en": "The proposal was approved.",
+          "es": "Aprobaron la propuesta."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "o impasse",
+      "native": {
+        "en": "deadlock",
+        "es": "punto muerto"
+      },
+      "example": {
+        "target": "Chegamos a um impasse.",
+        "native": {
+          "en": "We've reached a deadlock.",
+          "es": "Llegamos a un punto muerto."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "o consenso",
+      "native": {
+        "en": "consensus",
+        "es": "consenso"
+      },
+      "example": {
+        "target": "Não houve consenso.",
+        "native": {
+          "en": "There was no consensus.",
+          "es": "No hubo consenso."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "o prazo apertado",
+      "native": {
+        "en": "tight deadline",
+        "es": "plazo ajustado"
+      },
+      "example": {
+        "target": "Temos um prazo apertado.",
+        "native": {
+          "en": "We have a tight deadline.",
+          "es": "Tenemos un plazo ajustado."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "o cronograma",
+      "native": {
+        "en": "schedule",
+        "es": "cronograma"
+      },
+      "example": {
+        "target": "O cronograma atrasou.",
+        "native": {
+          "en": "The schedule has slipped.",
+          "es": "El cronograma se retrasó."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "a meta",
+      "native": {
+        "en": "target",
+        "es": "objetivo"
+      },
+      "example": {
+        "target": "Batemos a meta.",
+        "native": {
+          "en": "We hit the target.",
+          "es": "Alcanzamos la meta."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "o desempenho",
+      "native": {
+        "en": "performance",
+        "es": "rendimiento"
+      },
+      "example": {
+        "target": "O desempenho melhorou.",
+        "native": {
+          "en": "Performance has improved.",
+          "es": "El rendimiento mejoró."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "o gargalo",
+      "native": {
+        "en": "bottleneck",
+        "es": "cuello de botella"
+      },
+      "example": {
+        "target": "O gargalo é a entrega.",
+        "native": {
+          "en": "Delivery is the bottleneck.",
+          "es": "El cuello de botella es la entrega."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "adiar",
+      "native": {
+        "en": "to postpone",
+        "es": "aplazar"
+      },
+      "example": {
+        "target": "Adiaram a reunião.",
+        "native": {
+          "en": "They postponed the meeting.",
+          "es": "Aplazaron la reunión."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "encaminhar",
+      "native": {
+        "en": "to forward, to set in motion",
+        "es": "derivar, poner en marcha"
+      },
+      "example": {
+        "target": "Vou encaminhar o pedido.",
+        "native": {
+          "en": "I'll pass the request on.",
+          "es": "Voy a tramitar la solicitud."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "alinhar",
+      "native": {
+        "en": "to get on the same page",
+        "es": "ponerse de acuerdo"
+      },
+      "example": {
+        "target": "Precisamos alinhar isso.",
+        "native": {
+          "en": "We need to get aligned on this.",
+          "es": "Tenemos que coordinarlo."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "priorizar",
+      "native": {
+        "en": "to prioritise",
+        "es": "priorizar"
+      },
+      "example": {
+        "target": "Vamos priorizar o cliente.",
+        "native": {
+          "en": "Let's put the client first.",
+          "es": "Demos prioridad al cliente."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "cobrar",
+      "native": {
+        "en": "to chase up",
+        "es": "reclamar, hacer seguimiento"
+      },
+      "example": {
+        "target": "Vou cobrar uma resposta.",
+        "native": {
+          "en": "I'll chase a reply.",
+          "es": "Voy a reclamar una respuesta."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "a equipe",
+      "native": {
+        "en": "team",
+        "es": "equipo"
+      },
+      "example": {
+        "target": "A equipe é enxuta.",
+        "native": {
+          "en": "The team is lean.",
+          "es": "El equipo es reducido."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "o responsável",
+      "native": {
+        "en": "person in charge",
+        "es": "persona responsable"
+      },
+      "example": {
+        "target": "Quem é o responsável?",
+        "native": {
+          "en": "Who's in charge?",
+          "es": "¿Quién es el responsable?"
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "a demanda",
+      "native": {
+        "en": "demand, request",
+        "es": "solicitud, demanda"
+      },
+      "example": {
+        "target": "Chegou uma demanda nova.",
+        "native": {
+          "en": "A new request has come in.",
+          "es": "Llegó un encargo nuevo."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "o retorno",
+      "native": {
+        "en": "feedback, reply",
+        "es": "respuesta, comentarios"
+      },
+      "example": {
+        "target": "Aguardo seu retorno.",
+        "native": {
+          "en": "I await your reply.",
+          "es": "Espero su respuesta."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "a parceria",
+      "native": {
+        "en": "partnership",
+        "es": "colaboración"
+      },
+      "example": {
+        "target": "Fechamos uma parceria.",
+        "native": {
+          "en": "We've agreed a partnership.",
+          "es": "Cerramos una alianza."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "o balanço",
+      "native": {
+        "en": "review, balance sheet",
+        "es": "balance"
+      },
+      "example": {
+        "target": "Vamos fazer um balanço.",
+        "native": {
+          "en": "Let's take stock.",
+          "es": "Hagamos balance."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a verba",
+      "native": {
+        "en": "funding",
+        "es": "fondos"
+      },
+      "example": {
+        "target": "A verba foi cortada.",
+        "native": {
+          "en": "The funding was cut.",
+          "es": "Recortaron los fondos."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a diretoria",
+      "native": {
+        "en": "board",
+        "es": "dirección, junta directiva"
+      },
+      "example": {
+        "target": "A diretoria aprovou.",
+        "native": {
+          "en": "The board approved it.",
+          "es": "La dirección lo aprobó."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "o fornecedor",
+      "native": {
+        "en": "supplier",
+        "es": "proveedor"
+      },
+      "example": {
+        "target": "O fornecedor atrasou.",
+        "native": {
+          "en": "The supplier was late.",
+          "es": "El proveedor se retrasó."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a pendência",
+      "native": {
+        "en": "outstanding item",
+        "es": "asunto pendiente"
+      },
+      "example": {
+        "target": "Restam duas pendências.",
+        "native": {
+          "en": "Two items are outstanding.",
+          "es": "Quedan dos pendientes."
+        }
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "infpessoal",
+      "title": {
+        "en": "The personal infinitive",
+        "es": "El infinitivo personal"
+      },
+      "explanation": [
+        {
+          "en": "A feature Spanish and English do not have.",
+          "es": "Un rasgo que no tienen el español ni el inglés."
+        },
+        {
+          "en": "Regular and irregular verbs keep the infinitive as their base.",
+          "es": "Regulares e irregulares parten del infinitivo."
+        }
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "chegar",
+          "fazer",
+          "ser"
+        ],
+        "rows": [
+          [
+            "eu / você",
+            "chegar",
+            "fazer",
+            "ser"
+          ],
+          [
+            "nós",
+            "chegarmos",
+            "fazermos",
+            "sermos"
+          ],
+          [
+            "vocês / eles",
+            "chegarem",
+            "fazerem",
+            "serem"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "É preciso sermos claros.",
+          "native": {
+            "en": "We need to be clear.",
+            "es": "Hace falta que seamos claros."
+          }
+        },
+        {
+          "target": "Pedi para saírem.",
+          "native": {
+            "en": "I asked them to leave.",
+            "es": "Les pedí que salieran."
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "Do not confuse it with the future subjunctive: “se fizerem” but “para fazerem”.",
+        "es": "No lo confundas con el futuro de subjuntivo: “se fizerem” pero “para fazerem”."
+      }
+    },
+    {
+      "id": "proposta",
+      "title": {
+        "en": "Ways to propose",
+        "es": "Formas de proponer"
+      },
+      "explanation": [
+        {
+          "en": "The structure decides the verb form.",
+          "es": "La estructura decide la forma verbal."
+        },
+        {
+          "en": "“Que tal” is friendly; “proponho que” is formal.",
+          "es": "“Que tal” es cercano; “proponho que” es formal."
+        }
+      ],
+      "table": {
+        "head": [
+          "Estrutura",
+          "Forma do verbo"
+        ],
+        "rows": [
+          [
+            "que tal",
+            "infinitivo"
+          ],
+          [
+            "que tal se",
+            "presente do indicativo"
+          ],
+          [
+            "sugiro que",
+            "presente do subjuntivo"
+          ],
+          [
+            "proponho que",
+            "presente do subjuntivo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Que tal marcarmos outra reunião?",
+          "native": {
+            "en": "How about we arrange another meeting?",
+            "es": "¿Y si fijamos otra reunión?"
+          }
+        },
+        {
+          "target": "Sugiro que vocês revisem os números.",
+          "native": {
+            "en": "I suggest you check the figures.",
+            "es": "Sugiero que revisen las cifras."
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "After “sugiro que” do not use the infinitive: “sugiro que façam”.",
+        "es": "Tras “sugiro que” no uses infinitivo: “sugiro que façam”."
+      }
+    },
+    {
+      "id": "conducao",
+      "title": {
+        "en": "Running a discussion",
+        "es": "Conducir un debate"
+      },
+      "explanation": [
+        {
+          "en": "Each move has its own phrases.",
+          "es": "Cada paso tiene sus fórmulas."
+        },
+        {
+          "en": "They keep a meeting on track.",
+          "es": "Mantienen la reunión encauzada."
+        }
+      ],
+      "table": {
+        "head": [
+          "Momento",
+          "Expressão"
+        ],
+        "rows": [
+          [
+            "abrir",
+            "vamos começar pela pauta"
+          ],
+          [
+            "interromper",
+            "posso fazer um aparte?"
+          ],
+          [
+            "retomar",
+            "voltando ao ponto"
+          ],
+          [
+            "encerrar",
+            "então fica assim"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Vamos começar pela pauta.",
+          "native": {
+            "en": "Let's start with the agenda.",
+            "es": "Empecemos por el orden del día."
+          }
+        },
+        {
+          "target": "Voltando ao ponto, quem assume?",
+          "native": {
+            "en": "Back to the point, who's taking it on?",
+            "es": "Volviendo al punto, ¿quién lo asume?"
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "“Em relação a” needs the article contraction: “em relação ao prazo”.",
+        "es": "“Em relação a” se contrae con el artículo: “em relação ao prazo”."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "A reunião de segunda",
+    "setting": {
+      "en": "A team decides how to save a late project.",
+      "es": "Un equipo decide cómo salvar un proyecto retrasado."
+    },
+    "lines": [
+      {
+        "who": "Helena",
+        "text": "Bom dia. Na pauta, só um item: o atraso do aplicativo.",
+        "native": "Good morning. There's just one item on the agenda: the app delay."
+      },
+      {
+        "who": "Ícaro",
+        "text": "O gargalo são os testes. Somos só dois.",
+        "native": "Testing is the bottleneck. There are only two of us."
+      },
+      {
+        "who": "Helena",
+        "text": "O que vocês sugerem?",
+        "native": "What do you suggest?"
+      },
+      {
+        "who": "Ícaro",
+        "text": "Proponho que a gente adie o lançamento em duas semanas.",
+        "native": "I propose we put the launch back two weeks."
+      },
+      {
+        "who": "Joana",
+        "text": "Posso fazer um aparte? A diretoria não vai gostar.",
+        "native": "May I come in? The board won't like it."
+      },
+      {
+        "who": "Helena",
+        "text": "É melhor avisarmos agora do que falharmos depois.",
+        "native": "It's better that we warn them now than fail later."
+      },
+      {
+        "who": "Joana",
+        "text": "Então sugiro que lancemos uma versão menor na data.",
+        "native": "Then I suggest we release a smaller version on the date."
+      },
+      {
+        "who": "Ícaro",
+        "text": "Boa. Assim dá para testarmos com calma o resto.",
+        "native": "Good. That way we can test the rest properly."
+      },
+      {
+        "who": "Helena",
+        "text": "Então fica assim. Joana cuida da proposta até quarta.",
+        "native": "So that's settled. Joana handles the proposal by Wednesday."
+      },
+      {
+        "who": "Joana",
+        "text": "Pode deixar comigo.",
+        "native": "Leave it with me."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "pt-b2-u2-l1",
+      "kind": "lesson",
+      "title": "Proponho que...",
+      "goal": {
+        "en": "Put forward ideas",
+        "es": "Presentar ideas"
+      },
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "pauta",
+              "b": {
+                "en": "agenda",
+                "es": "orden del día"
+              }
+            },
+            {
+              "a": "ata",
+              "b": {
+                "en": "minutes",
+                "es": "acta"
+              }
+            },
+            {
+              "a": "proposta",
+              "b": {
+                "en": "proposal",
+                "es": "propuesta"
+              }
+            },
+            {
+              "a": "impasse",
+              "b": {
+                "en": "deadlock",
+                "es": "punto muerto"
+              }
+            },
+            {
+              "a": "consenso",
+              "b": {
+                "en": "consensus",
+                "es": "consenso"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Que tal adiar para sexta?",
+              "native": {
+                "en": "How about putting it off to Friday?",
+                "es": "¿Y si lo dejamos para el viernes?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Sugiro que a gente ___ o assunto na próxima semana.",
+          "native": {
+            "en": "I suggest we discuss the matter next week.",
+            "es": "Sugiero que tratemos el tema la próxima semana."
+          },
+          "options": [
+            "discuta",
+            "discute",
+            "discutir"
+          ],
+          "accepted": [
+            "discuta"
+          ],
+          "traps": [
+            {
+              "match": "discute",
+              "note": {
+                "en": "After “sugiro que”, use the subjunctive.",
+                "es": "Tras “sugiro que”, subjuntivo."
+              }
+            },
+            {
+              "match": "discutir",
+              "note": {
+                "en": "“Que” needs a conjugated verb here.",
+                "es": "Aquí “que” pide verbo conjugado."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Sugiro que a gente comece pelo orçamento.",
+              "native": {
+                "en": "I suggest we start with the budget.",
+                "es": "Sugiro que empecemos por el presupuesto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "Which is the most formal proposal?",
+            "es": "¿Cuál es la propuesta más formal?"
+          },
+          "answer": "Proponho que adiemos a votação.",
+          "wrong": [
+            {
+              "text": "Bora deixar pra depois?",
+              "note": {
+                "en": "Very casual.",
+                "es": "Muy coloquial."
+              }
+            },
+            {
+              "text": "Sei lá, deixa quieto.",
+              "note": {
+                "en": "That drops the matter.",
+                "es": "Abandona el asunto."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Proponho que votemos agora.",
+              "native": {
+                "en": "I propose we vote now.",
+                "es": "Propongo que votemos ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "How about we hear the team first?",
+            "es": "¿Y si escuchamos primero al equipo?"
+          },
+          "tokens": [
+            "Que",
+            "tal",
+            "ouvirmos",
+            "a",
+            "equipe",
+            "primeiro",
+            "ouvimos",
+            "de",
+            "qual"
+          ],
+          "accepted": [
+            "Que tal ouvirmos a equipe primeiro?"
+          ],
+          "traps": [
+            {
+              "match": "Que tal de ouvirmos a equipe primeiro",
+              "note": {
+                "en": "No “de” after “que tal”.",
+                "es": "Sin “de” tras “que tal”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Que tal adiar para sexta?",
+              "native": {
+                "en": "How about putting it off to Friday?",
+                "es": "¿Y si lo dejamos para el viernes?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Gente, antes de votar, proponho que a gente escute o financeiro. Se os números fecharem, aprovamos hoje mesmo.",
+          "question": {
+            "en": "What does the speaker want before voting?",
+            "es": "¿Qué quiere antes de votar?"
+          },
+          "answer": {
+            "en": "To hear the finance team",
+            "es": "Escuchar a finanzas"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "To approve at once",
+                "es": "Aprobar ya"
+              },
+              "note": {
+                "en": "Only if the figures add up.",
+                "es": "Solo si cuadran las cifras."
+              }
+            },
+            {
+              "text": {
+                "en": "To cancel the vote",
+                "es": "Anular la votación"
+              },
+              "note": {
+                "en": "It may happen today.",
+                "es": "Puede ser hoy."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Sugiro que a gente comece pelo orçamento.",
+              "native": {
+                "en": "I suggest we start with the budget.",
+                "es": "Sugiro que empecemos por el presupuesto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "I suggest we start with the budget.",
+            "es": "Sugiero que empecemos por el presupuesto."
+          },
+          "accepted": [
+            "{Sugiro|Proponho} que {a gente comece|comecemos|nós comecemos} {pelo orçamento|com o orçamento}"
+          ],
+          "traps": [
+            {
+              "match": "Sugiro que a gente começa pelo orçamento",
+              "note": {
+                "en": "Use “comece”.",
+                "es": "Usa “comece”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Proponho que votemos agora.",
+              "native": {
+                "en": "I propose we vote now.",
+                "es": "Propongo que votemos ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Proponho que façamos uma pausa de dez minutos.",
+          "native": {
+            "en": "I propose a ten-minute break.",
+            "es": "Propongo que hagamos una pausa de diez minutos."
+          },
+          "accepted": [
+            "Proponho que façamos uma pausa de dez minutos."
+          ],
+          "traps": [
+            {
+              "match": "Proponho que façamos uma pausa de dês minutos",
+              "note": {
+                "en": "The number is “dez”.",
+                "es": "El número es “dez”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Que tal adiar para sexta?",
+              "native": {
+                "en": "How about putting it off to Friday?",
+                "es": "¿Y si lo dejamos para el viernes?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Sugiro que vocês mandam a proposta hoje.",
+          "native": {
+            "en": "I suggest you send the proposal today.",
+            "es": "Sugiero que envíen la propuesta hoy."
+          },
+          "accepted": [
+            "Sugiro que vocês mandem a proposta hoje",
+            "Sugiro que vocês mandem hoje a proposta"
+          ],
+          "traps": [
+            {
+              "match": "Sugiro que vocês mandarem a proposta hoje",
+              "note": {
+                "en": "Present subjunctive: mandem.",
+                "es": "Presente de subjuntivo: mandem."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Sugiro que a gente comece pelo orçamento.",
+              "native": {
+                "en": "I suggest we start with the budget.",
+                "es": "Sugiro que empecemos por el presupuesto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "The schedule is slipping.",
+            "es": "El calendario se retrasa."
+          },
+          "lines": [
+            {
+              "who": "Chefe",
+              "text": "Não vamos cumprir a data. Ideias?"
+            }
+          ],
+          "answer": "Que tal dividirmos a entrega em duas etapas?",
+          "wrong": [
+            {
+              "text": "Que tal dividimos entrega ontem.",
+              "note": {
+                "en": "After “que tal” comes the infinitive.",
+                "es": "Tras “que tal” va infinitivo."
+              }
+            },
+            {
+              "text": "Data não cumprir ideias sim.",
+              "note": {
+                "en": "That is jumbled.",
+                "es": "Está desordenado."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Chefe",
+            "text": "Pode funcionar."
+          },
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Proponho que votemos agora.",
+              "native": {
+                "en": "I propose we vote now.",
+                "es": "Propongo que votemos ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "Convocação",
+            "es": "Convocatoria"
+          },
+          "text": "Na reunião de quinta, a diretoria vai propor que o home office passe de um para três dias por semana.",
+          "question": {
+            "en": "What will be proposed?",
+            "es": "¿Qué se va a proponer?"
+          },
+          "answer": {
+            "en": "More days working from home",
+            "es": "Más días de teletrabajo"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Ending home office",
+                "es": "Acabar con el teletrabajo"
+              },
+              "note": {
+                "en": "It increases.",
+                "es": "Aumenta."
+              }
+            },
+            {
+              "text": {
+                "en": "A meeting three times a week",
+                "es": "Reuniones tres veces por semana"
+              },
+              "note": {
+                "en": "Three refers to days at home.",
+                "es": "Tres son los días en casa."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Que tal adiar para sexta?",
+              "native": {
+                "en": "How about putting it off to Friday?",
+                "es": "¿Y si lo dejamos para el viernes?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Sugiro que a gente volte a esse ponto depois.",
+          "native": {
+            "en": "I suggest we come back to this point later.",
+            "es": "Sugiero que volvamos a este punto después."
+          },
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Sugiro que a gente comece pelo orçamento.",
+              "native": {
+                "en": "I suggest we start with the budget.",
+                "es": "Sugiro que empecemos por el presupuesto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Que tal se a gente testar antes de lançar?",
+          "accepted": [
+            {
+              "en": "How about testing before we launch?",
+              "es": "¿Qué tal si probamos antes de lanzar?"
+            },
+            {
+              "en": "What if we test it before launching?",
+              "es": "¿Y si lo probamos antes de lanzarlo?"
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "We tested it before launching.",
+                "es": "Lo probamos antes de lanzarlo."
+              },
+              "note": {
+                "en": "It is a suggestion.",
+                "es": "Es una sugerencia."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Proponho que votemos agora.",
+              "native": {
+                "en": "I propose we vote now.",
+                "es": "Propongo que votemos ahora."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-b2-u2-l2",
+      "kind": "lesson",
+      "title": "Posso fazer um aparte?",
+      "goal": {
+        "en": "Step in without being rude",
+        "es": "Intervenir sin ser brusco"
+      },
+      "icon": "arrows",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l2-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "prazo apertado",
+              "b": {
+                "en": "tight deadline",
+                "es": "plazo ajustado"
+              }
+            },
+            {
+              "a": "cronograma",
+              "b": {
+                "en": "schedule",
+                "es": "cronograma"
+              }
+            },
+            {
+              "a": "meta",
+              "b": {
+                "en": "target",
+                "es": "objetivo"
+              }
+            },
+            {
+              "a": "desempenho",
+              "b": {
+                "en": "performance",
+                "es": "rendimiento"
+              }
+            },
+            {
+              "a": "gargalo",
+              "b": {
+                "en": "bottleneck",
+                "es": "cuello de botella"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Posso fazer um aparte?",
+              "native": {
+                "en": "May I come in here?",
+                "es": "¿Puedo hacer un inciso?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Desculpe, posso só ___ uma coisa?",
+          "native": {
+            "en": "Sorry, may I just add something?",
+            "es": "Perdón, ¿puedo añadir algo?"
+          },
+          "options": [
+            "acrescentar",
+            "acrescento",
+            "que acrescente"
+          ],
+          "accepted": [
+            "acrescentar"
+          ],
+          "traps": [
+            {
+              "match": "acrescento",
+              "note": {
+                "en": "After “posso”, use the infinitive.",
+                "es": "Tras “posso”, infinitivo."
+              }
+            },
+            {
+              "match": "que acrescente",
+              "note": {
+                "en": "“Posso” takes a bare infinitive.",
+                "es": "“Posso” va con infinitivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Deixa eu só complementar.",
+              "native": {
+                "en": "Let me just add something.",
+                "es": "Déjame completar algo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "A colleague keeps talking and you need the floor.",
+            "es": "Un colega no para y necesitas intervenir."
+          },
+          "answer": "Se me permite, gostaria de complementar.",
+          "wrong": [
+            {
+              "text": "Cala a boca um pouco.",
+              "note": {
+                "en": "Extremely rude.",
+                "es": "Muy grosero."
+              }
+            },
+            {
+              "text": "Tanto faz o que você diz.",
+              "note": {
+                "en": "That dismisses them.",
+                "es": "Lo desprecia."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Desculpe cortar, mas temos pouco tempo.",
+              "native": {
+                "en": "Sorry to cut in, but we're short of time.",
+                "es": "Perdón por cortar, pero queda poco tiempo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "Let me just finish my point.",
+            "es": "Déjame terminar mi idea."
+          },
+          "tokens": [
+            "Deixa",
+            "eu",
+            "só",
+            "terminar",
+            "meu",
+            "raciocínio",
+            "para",
+            "terminando",
+            "minha"
+          ],
+          "accepted": [
+            "Deixa eu só terminar meu raciocínio."
+          ],
+          "traps": [
+            {
+              "match": "Deixa eu só terminar minha raciocínio",
+              "note": {
+                "en": "Raciocínio is masculine.",
+                "es": "Raciocínio es masculino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Posso fazer um aparte?",
+              "native": {
+                "en": "May I come in here?",
+                "es": "¿Puedo hacer un inciso?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Desculpa cortar, Renato, mas já passamos do horário. Podemos fechar esse item e deixar o resto para amanhã?",
+          "question": {
+            "en": "Why does the speaker interrupt?",
+            "es": "¿Por qué interrumpe?"
+          },
+          "answer": {
+            "en": "They are over time",
+            "es": "Se han pasado de la hora"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Renato is wrong",
+                "es": "Renato se equivoca"
+              },
+              "note": {
+                "en": "No disagreement is voiced.",
+                "es": "No hay desacuerdo."
+              }
+            },
+            {
+              "text": {
+                "en": "To add a new item",
+                "es": "Para añadir un punto"
+              },
+              "note": {
+                "en": "They want to finish.",
+                "es": "Quiere terminar."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Deixa eu só complementar.",
+              "native": {
+                "en": "Let me just add something.",
+                "es": "Déjame completar algo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "May I come in here?",
+            "es": "¿Puedo hacer un inciso?"
+          },
+          "accepted": [
+            "{Posso|Será que posso|Poderia} fazer um aparte"
+          ],
+          "traps": [
+            {
+              "match": "Posso fazer uma aparte",
+              "note": {
+                "en": "Aparte is masculine here.",
+                "es": "Aparte es masculino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Desculpe cortar, mas temos pouco tempo.",
+              "native": {
+                "en": "Sorry to cut in, but we're short of time.",
+                "es": "Perdón por cortar, pero queda poco tiempo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Só um instante, ainda não terminei.",
+          "native": {
+            "en": "Just a moment, I haven't finished yet.",
+            "es": "Un momento, aún no he terminado."
+          },
+          "accepted": [
+            "Só um instante, ainda não terminei."
+          ],
+          "traps": [
+            {
+              "match": "Só um instante, ainda não determinei",
+              "note": {
+                "en": "Terminar is to finish; determinar, to determine.",
+                "es": "Terminar es acabar; determinar, determinar."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Posso fazer um aparte?",
+              "native": {
+                "en": "May I come in here?",
+                "es": "¿Puedo hacer un inciso?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Deixa eu complementando o que ele disse.",
+          "native": {
+            "en": "Let me add to what he said.",
+            "es": "Déjame completar lo que dijo."
+          },
+          "accepted": [
+            "Deixa eu complementar o que ele disse",
+            "Deixe-me complementar o que ele disse"
+          ],
+          "traps": [
+            {
+              "match": "Deixa eu complementado o que ele disse",
+              "note": {
+                "en": "After “deixa eu”, infinitive.",
+                "es": "Tras “deixa eu”, infinitivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Deixa eu só complementar.",
+              "native": {
+                "en": "Let me just add something.",
+                "es": "Déjame completar algo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Two people talk over each other.",
+            "es": "Dos personas hablan a la vez."
+          },
+          "lines": [
+            {
+              "who": "Vera",
+              "text": "...e por isso o projeto, a meu ver..."
+            }
+          ],
+          "answer": "Desculpe, Vera, só um aparte: o cliente já mudou o pedido.",
+          "wrong": [
+            {
+              "text": "Vera cala projeto cliente mudar.",
+              "note": {
+                "en": "Rude and jumbled.",
+                "es": "Brusco y desordenado."
+              }
+            },
+            {
+              "text": "Pois não, por isso nada a ver.",
+              "note": {
+                "en": "It says nothing.",
+                "es": "No dice nada."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Vera",
+            "text": "Ah, isso muda tudo."
+          },
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Desculpe cortar, mas temos pouco tempo.",
+              "native": {
+                "en": "Sorry to cut in, but we're short of time.",
+                "es": "Perdón por cortar, pero queda poco tiempo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e10",
+          "type": "write",
+          "skill": "writing",
+          "task": {
+            "en": "Write in Portuguese, at least 60 words, what you would say to interrupt a long discussion politely and bring it back on track.",
+            "es": "Escribe en portugués, al menos 60 palabras, cómo interrumpirías con cortesía un debate largo para reconducirlo."
+          },
+          "minWords": 60,
+          "model": "Pessoal, desculpem interromper, mas posso fazer um aparte? A discussão está muito boa, só que já gastamos quase uma hora no primeiro item e ainda faltam três. Sugiro que a gente anote as dúvidas sobre o orçamento e volte a elas na quinta. Assim conseguimos fechar o cronograma hoje, que é o mais urgente. Alguém se opõe? Então vamos seguir.",
+          "checklist": [
+            {
+              "en": "I apologised before interrupting",
+              "es": "Pedí perdón antes de interrumpir"
+            },
+            {
+              "en": "I gave a reason",
+              "es": "Di un motivo"
+            },
+            {
+              "en": "I made a proposal",
+              "es": "Hice una propuesta"
+            },
+            {
+              "en": "I checked that others agree",
+              "es": "Comprobé el acuerdo"
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Deixa eu só complementar.",
+              "native": {
+                "en": "Let me just add something.",
+                "es": "Déjame completar algo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e11",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "Regras da reunião",
+            "es": "Normas de la reunión"
+          },
+          "text": "Quem quiser falar levanta a mão. Apartes devem durar no máximo um minuto.",
+          "question": {
+            "en": "How long may an interjection last?",
+            "es": "¿Cuánto puede durar un inciso?"
+          },
+          "answer": {
+            "en": "Up to one minute",
+            "es": "Hasta un minuto"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "As long as needed",
+                "es": "Lo que haga falta"
+              },
+              "note": {
+                "en": "There is a limit.",
+                "es": "Hay límite."
+              }
+            },
+            {
+              "text": {
+                "en": "At least one minute",
+                "es": "Al menos un minuto"
+              },
+              "note": {
+                "en": "It is a maximum.",
+                "es": "Es un máximo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Desculpe cortar, mas temos pouco tempo.",
+              "native": {
+                "en": "Sorry to cut in, but we're short of time.",
+                "es": "Perdón por cortar, pero queda poco tiempo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l2-e12",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Se me permite, eu queria acrescentar um dado.",
+          "native": {
+            "en": "If I may, I'd like to add a figure.",
+            "es": "Si me permiten, querría añadir un dato."
+          },
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Posso fazer um aparte?",
+              "native": {
+                "en": "May I come in here?",
+                "es": "¿Puedo hacer un inciso?"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-b2-u2-l3",
+      "kind": "lesson",
+      "title": "É importante chegarmos a um acordo",
+      "goal": {
+        "en": "Use the personal infinitive",
+        "es": "Usar el infinitivo personal"
+      },
+      "icon": "key",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l3-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "adiar",
+              "b": {
+                "en": "postpone",
+                "es": "aplazar"
+              }
+            },
+            {
+              "a": "encaminhar",
+              "b": {
+                "en": "set in motion",
+                "es": "poner en marcha"
+              }
+            },
+            {
+              "a": "alinhar",
+              "b": {
+                "en": "get aligned",
+                "es": "alinearse"
+              }
+            },
+            {
+              "a": "priorizar",
+              "b": {
+                "en": "prioritise",
+                "es": "priorizar"
+              }
+            },
+            {
+              "a": "cobrar",
+              "b": {
+                "en": "chase up",
+                "es": "reclamar"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É importante chegarmos cedo.",
+              "native": {
+                "en": "It's important that we arrive early.",
+                "es": "Es importante que lleguemos pronto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "É fundamental nós ___ os mesmos dados.",
+          "native": {
+            "en": "It's essential that we have the same data.",
+            "es": "Es esencial que tengamos los mismos datos."
+          },
+          "options": [
+            "termos",
+            "temos",
+            "tivermos"
+          ],
+          "accepted": [
+            "termos"
+          ],
+          "traps": [
+            {
+              "match": "temos",
+              "note": {
+                "en": "Use the personal infinitive.",
+                "es": "Usa el infinitivo personal."
+              }
+            },
+            {
+              "match": "tivermos",
+              "note": {
+                "en": "That is the future subjunctive.",
+                "es": "Eso es futuro de subjuntivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "Trouxe o gráfico para vocês entenderem.",
+              "native": {
+                "en": "I brought the chart so you can understand.",
+                "es": "Traje el gráfico para que lo entendáis."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“Trouxe isto para vocês verem” means:",
+            "es": "“Trouxe isto para vocês verem” significa:"
+          },
+          "answer": {
+            "en": "I brought this for you to see",
+            "es": "traje esto para que lo vean"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "I brought this because you saw it",
+                "es": "lo traje porque lo vieron"
+              },
+              "note": {
+                "en": "“Para” shows purpose.",
+                "es": "“Para” indica finalidad."
+              }
+            },
+            {
+              "text": {
+                "en": "Bring this to see me",
+                "es": "tráiganlo para verme"
+              },
+              "note": {
+                "en": "The speaker already brought it.",
+                "es": "Ya lo ha traído."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É melhor eles saberem agora.",
+              "native": {
+                "en": "It's better for them to know now.",
+                "es": "Es mejor que lo sepan ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "Read everything before signing, all of you.",
+            "es": "Lean todo antes de firmar."
+          },
+          "tokens": [
+            "Leiam",
+            "tudo",
+            "antes",
+            "de",
+            "assinarem",
+            "assinam",
+            "que",
+            "lê"
+          ],
+          "accepted": [
+            "Leiam tudo antes de assinarem."
+          ],
+          "traps": [
+            {
+              "match": "Leiam tudo antes de assinam",
+              "note": {
+                "en": "After “antes de”, infinitive.",
+                "es": "Tras “antes de”, infinitivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "After antes de, depois de, sem and ao, the personal infinitive shows who does the action.",
+              "es": "Tras antes de, depois de, sem y ao, el infinitivo personal indica quién actúa."
+            },
+            "example": {
+              "target": "Antes de saírem, assinem a lista.",
+              "native": {
+                "en": "Before you leave, sign the list.",
+                "es": "Antes de salir, firmen la lista."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Pessoal, depois de receberem o relatório, mandem as dúvidas até quarta. Sem lerem o anexo, nem adianta perguntar.",
+          "question": {
+            "en": "What must people do before asking?",
+            "es": "¿Qué hay que hacer antes de preguntar?"
+          },
+          "answer": {
+            "en": "Read the attachment",
+            "es": "Leer el anexo"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Wait until Wednesday",
+                "es": "Esperar al miércoles"
+              },
+              "note": {
+                "en": "That is the deadline.",
+                "es": "Ese es el plazo."
+              }
+            },
+            {
+              "text": {
+                "en": "Write the report",
+                "es": "Redactar el informe"
+              },
+              "note": {
+                "en": "They receive it.",
+                "es": "Lo reciben."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "After antes de, depois de, sem and ao, the personal infinitive shows who does the action.",
+              "es": "Tras antes de, depois de, sem y ao, el infinitivo personal indica quién actúa."
+            },
+            "example": {
+              "target": "Saíram sem avisarmos ninguém.",
+              "native": {
+                "en": "They left without our telling anyone.",
+                "es": "Salieron sin que avisáramos a nadie."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "It's better for them to know today.",
+            "es": "Es mejor que lo sepan hoy."
+          },
+          "accepted": [
+            "É melhor {eles|elas} saberem {hoje|disso hoje}"
+          ],
+          "traps": [
+            {
+              "match": "É melhor eles sabem hoje",
+              "note": {
+                "en": "Use “saberem”.",
+                "es": "Usa “saberem”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É importante chegarmos cedo.",
+              "native": {
+                "en": "It's important that we arrive early.",
+                "es": "Es importante que lleguemos pronto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "O ideal seria resolvermos isso ainda hoje.",
+          "native": {
+            "en": "Ideally we'd sort this out today.",
+            "es": "Lo ideal sería que lo resolviéramos hoy mismo."
+          },
+          "accepted": [
+            "O ideal seria resolvermos isso ainda hoje."
+          ],
+          "traps": [
+            {
+              "match": "O ideal seria resolvemos isso ainda hoje",
+              "note": {
+                "en": "It is “resolvermos”.",
+                "es": "Es “resolvermos”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "Trouxe o gráfico para vocês entenderem.",
+              "native": {
+                "en": "I brought the chart so you can understand.",
+                "es": "Traje el gráfico para que lo entendáis."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "É preciso vocês entende o risco.",
+          "native": {
+            "en": "You need to understand the risk.",
+            "es": "Es necesario que entiendan el riesgo."
+          },
+          "accepted": [
+            "É preciso vocês entenderem o risco",
+            "É preciso que vocês entendam o risco"
+          ],
+          "traps": [
+            {
+              "match": "É preciso vocês entendem o risco",
+              "note": {
+                "en": "Personal infinitive: entenderem.",
+                "es": "Infinitivo personal: entenderem."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É melhor eles saberem agora.",
+              "native": {
+                "en": "It's better for them to know now.",
+                "es": "Es mejor que lo sepan ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Preparing for a client visit.",
+            "es": "Preparando la visita de un cliente."
+          },
+          "lines": [
+            {
+              "who": "Rui",
+              "text": "A que horas a gente precisa estar lá?"
+            }
+          ],
+          "answer": "É bom chegarmos meia hora antes, para montarmos tudo.",
+          "wrong": [
+            {
+              "text": "É bom chegamos antes para montamos.",
+              "note": {
+                "en": "Both need the personal infinitive.",
+                "es": "Ambos piden infinitivo personal."
+              }
+            },
+            {
+              "text": "Hora lá estar precisa o sim.",
+              "note": {
+                "en": "That is jumbled.",
+                "es": "Está desordenado."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Rui",
+            "text": "Combinado."
+          },
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É importante chegarmos cedo.",
+              "native": {
+                "en": "It's important that we arrive early.",
+                "es": "Es importante que lleguemos pronto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "Aviso interno",
+            "es": "Aviso interno"
+          },
+          "text": "Ao saírem, os funcionários devem desligar os monitores e fechar as janelas.",
+          "question": {
+            "en": "When should monitors be switched off?",
+            "es": "¿Cuándo se apagan los monitores?"
+          },
+          "answer": {
+            "en": "On leaving",
+            "es": "Al salir"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "On arriving",
+                "es": "Al llegar"
+              },
+              "note": {
+                "en": "“Ao saírem” is on leaving.",
+                "es": "“Ao saírem” es al salir."
+              }
+            },
+            {
+              "text": {
+                "en": "At lunchtime",
+                "es": "A la hora de comer"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "After antes de, depois de, sem and ao, the personal infinitive shows who does the action.",
+              "es": "Tras antes de, depois de, sem y ao, el infinitivo personal indica quién actúa."
+            },
+            "example": {
+              "target": "Depois de lerem, respondam.",
+              "native": {
+                "en": "After reading, please reply.",
+                "es": "Después de leer, respondan."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "É importante estarmos todos de acordo.",
+          "native": {
+            "en": "It's important that we all agree.",
+            "es": "Es importante que todos estemos de acuerdo."
+          },
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "Trouxe o gráfico para vocês entenderem.",
+              "native": {
+                "en": "I brought the chart so you can understand.",
+                "es": "Traje el gráfico para que lo entendáis."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Eles aprovaram o plano sem nos consultarem.",
+          "accepted": [
+            {
+              "en": "They approved the plan without consulting us.",
+              "es": "Aprobaron el plan sin consultarnos."
+            },
+            {
+              "en": "They passed the plan without asking us.",
+              "es": "Sacaron adelante el plan sin preguntarnos."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "They asked us before approving the plan.",
+                "es": "Nos preguntaron antes de aprobar el plan."
+              },
+              "note": {
+                "en": "Sem means without.",
+                "es": "Sem es sin."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "After antes de, depois de, sem and ao, the personal infinitive shows who does the action.",
+              "es": "Tras antes de, depois de, sem y ao, el infinitivo personal indica quién actúa."
+            },
+            "example": {
+              "target": "Antes de saírem, assinem a lista.",
+              "native": {
+                "en": "Before you leave, sign the list.",
+                "es": "Antes de salir, firmen la lista."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-b2-u2-l4",
+      "kind": "lesson",
+      "title": "Quem fica responsável?",
+      "goal": {
+        "en": "Assign tasks and set deadlines",
+        "es": "Repartir tareas y fijar plazos"
+      },
+      "icon": "calendar",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "equipe",
+              "b": {
+                "en": "team",
+                "es": "equipo"
+              }
+            },
+            {
+              "a": "responsável",
+              "b": {
+                "en": "person in charge",
+                "es": "persona responsable"
+              }
+            },
+            {
+              "a": "demanda",
+              "b": {
+                "en": "request",
+                "es": "solicitud"
+              }
+            },
+            {
+              "a": "retorno",
+              "b": {
+                "en": "reply",
+                "es": "respuesta"
+              }
+            },
+            {
+              "a": "parceria",
+              "b": {
+                "en": "partnership",
+                "es": "colaboración"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "Eu fico responsável pelo relatório.",
+              "native": {
+                "en": "I'll be responsible for the report.",
+                "es": "Yo me encargo del informe."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "A Paula ficou responsável ___ contratos.",
+          "native": {
+            "en": "Paula was put in charge of the contracts.",
+            "es": "Paula quedó responsable de los contratos."
+          },
+          "options": [
+            "pelos",
+            "nos",
+            "aos"
+          ],
+          "accepted": [
+            "pelos"
+          ],
+          "traps": [
+            {
+              "match": "nos",
+              "note": {
+                "en": "Say “responsável por”.",
+                "es": "Se dice “responsável por”."
+              }
+            },
+            {
+              "match": "aos",
+              "note": {
+                "en": "Say “responsável por”.",
+                "es": "Se dice “responsável por”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "A Ana cuida dos clientes.",
+              "native": {
+                "en": "Ana looks after the clients.",
+                "es": "Ana se ocupa de los clientes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“Preciso disso até sexta” means:",
+            "es": "“Preciso disso até sexta” significa:"
+          },
+          "answer": {
+            "en": "by Friday at the latest",
+            "es": "a más tardar el viernes"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "only from Friday on",
+                "es": "solo a partir del viernes"
+              },
+              "note": {
+                "en": "That is “a partir de”.",
+                "es": "Eso es “a partir de”."
+              }
+            },
+            {
+              "text": {
+                "en": "even on Friday",
+                "es": "incluso el viernes"
+              },
+              "note": {
+                "en": "Here até marks a limit.",
+                "es": "Aquí até marca un límite."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "Preciso disso até quinta.",
+              "native": {
+                "en": "I need this by Thursday.",
+                "es": "Lo necesito antes del jueves."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "I'll take care of the suppliers.",
+            "es": "Yo me ocupo de los proveedores."
+          },
+          "tokens": [
+            "Eu",
+            "cuido",
+            "dos",
+            "fornecedores",
+            "cuida",
+            "para",
+            "nos"
+          ],
+          "accepted": [
+            "Eu cuido dos fornecedores."
+          ],
+          "traps": [
+            {
+              "match": "Eu cuido os fornecedores",
+              "note": {
+                "en": "Cuidar de.",
+                "es": "Cuidar de."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "A obra ficou a cargo do Davi.",
+              "native": {
+                "en": "The works were put in Davi's hands.",
+                "es": "La obra quedó a cargo de Davi."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Olha, o relatório é para daqui a duas semanas, mas a primeira versão eu quero na segunda que vem.",
+          "question": {
+            "en": "When is the first draft due?",
+            "es": "¿Cuándo se entrega el primer borrador?"
+          },
+          "answer": {
+            "en": "Next Monday",
+            "es": "El lunes que viene"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "In two weeks",
+                "es": "En dos semanas"
+              },
+              "note": {
+                "en": "That is the final report.",
+                "es": "Ese es el informe final."
+              }
+            },
+            {
+              "text": {
+                "en": "On the second",
+                "es": "El día dos"
+              },
+              "note": {
+                "en": "“Segunda” is Monday.",
+                "es": "“Segunda” es lunes."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "A partir de maio, muda tudo.",
+              "native": {
+                "en": "From May, everything changes.",
+                "es": "A partir de mayo cambia todo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "Who will be in charge of the minutes?",
+            "es": "¿Quién se encargará del acta?"
+          },
+          "accepted": [
+            "Quem {vai ficar|fica|ficará} responsável pela ata"
+          ],
+          "traps": [
+            {
+              "match": "Quem vai ficar responsável da ata",
+              "note": {
+                "en": "Say “responsável pela”.",
+                "es": "Se dice “responsável pela”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "Eu fico responsável pelo relatório.",
+              "native": {
+                "en": "I'll be responsible for the report.",
+                "es": "Yo me encargo del informe."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "A partir de agosto, o sistema novo entra no ar.",
+          "native": {
+            "en": "From August, the new system goes live.",
+            "es": "A partir de agosto entra en funcionamiento el sistema nuevo."
+          },
+          "accepted": [
+            "A partir de agosto, o sistema novo entra no ar."
+          ],
+          "traps": [
+            {
+              "match": "A partir de agosto, o sistema novo entra no bar",
+              "note": {
+                "en": "“Entrar no ar” is to go live.",
+                "es": "“Entrar no ar” es entrar en funcionamiento."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "Entregamos dentro de um mês.",
+              "native": {
+                "en": "We'll deliver within a month.",
+                "es": "Entregamos en el plazo de un mes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Entrego o orçamento dentro por três dias.",
+          "native": {
+            "en": "I'll deliver the quote within three days.",
+            "es": "Entrego el presupuesto en tres días."
+          },
+          "accepted": [
+            "Entrego o orçamento dentro de três dias",
+            "Entrego o orçamento em até três dias",
+            "Entrego o orçamento em três dias"
+          ],
+          "traps": [
+            {
+              "match": "Entrego o orçamento dentro em de três dias",
+              "note": {
+                "en": "The expression is “dentro de”.",
+                "es": "La expresión es “dentro de”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "Preciso disso até quinta.",
+              "native": {
+                "en": "I need this by Thursday.",
+                "es": "Lo necesito antes del jueves."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Splitting the work.",
+            "es": "Repartiendo el trabajo."
+          },
+          "lines": [
+            {
+              "who": "Gerente",
+              "text": "Quem pode falar com o fornecedor?"
+            }
+          ],
+          "answer": "Pode deixar comigo. Ligo para ele ainda hoje.",
+          "wrong": [
+            {
+              "text": "Pode deixar para mim ligo ontem.",
+              "note": {
+                "en": "The time does not fit.",
+                "es": "El tiempo no encaja."
+              }
+            },
+            {
+              "text": "Fornecedor falar quem pode o não.",
+              "note": {
+                "en": "That is jumbled.",
+                "es": "Está desordenado."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Gerente",
+            "text": "Ótimo, obrigada."
+          },
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "A Ana cuida dos clientes.",
+              "native": {
+                "en": "Ana looks after the clients.",
+                "es": "Ana se ocupa de los clientes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "E-mail",
+            "es": "Correo"
+          },
+          "text": "Segue a divisão: Ana cuida das inscrições, Beto do espaço, e o café fica a cargo da Lia.",
+          "question": {
+            "en": "Who handles the coffee?",
+            "es": "¿Quién se ocupa del café?"
+          },
+          "answer": {
+            "en": "Lia",
+            "es": "Lia"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Ana",
+                "es": "Ana"
+              },
+              "note": {
+                "en": "Ana has registrations.",
+                "es": "Ana lleva las inscripciones."
+              }
+            },
+            {
+              "text": {
+                "en": "Beto",
+                "es": "Beto"
+              },
+              "note": {
+                "en": "Beto has the venue.",
+                "es": "Beto lleva el local."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "A obra ficou a cargo do Davi.",
+              "native": {
+                "en": "The works were put in Davi's hands.",
+                "es": "La obra quedó a cargo de Davi."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Pode deixar que eu cuido disso.",
+          "native": {
+            "en": "Leave it to me, I'll handle it.",
+            "es": "Déjalo, yo me ocupo."
+          },
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "Eu fico responsável pelo relatório.",
+              "native": {
+                "en": "I'll be responsible for the report.",
+                "es": "Yo me encargo del informe."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "O prazo foi estendido até o fim do mês.",
+          "accepted": [
+            {
+              "en": "The deadline has been extended to the end of the month.",
+              "es": "El plazo se ha ampliado hasta fin de mes."
+            },
+            {
+              "en": "They have given us until month end.",
+              "es": "Nos han dado hasta final de mes."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "The deadline was last month.",
+                "es": "El plazo venció el mes pasado."
+              },
+              "note": {
+                "en": "It was extended.",
+                "es": "Se amplió."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "A partir de maio, muda tudo.",
+              "native": {
+                "en": "From May, everything changes.",
+                "es": "A partir de mayo cambia todo."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-b2-u2-l5",
+      "kind": "lesson",
+      "title": "Então fica assim",
+      "goal": {
+        "en": "Summarise and close",
+        "es": "Resumir y cerrar"
+      },
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "balanço",
+              "b": {
+                "en": "review",
+                "es": "balance"
+              }
+            },
+            {
+              "a": "verba",
+              "b": {
+                "en": "funding",
+                "es": "fondos"
+              }
+            },
+            {
+              "a": "diretoria",
+              "b": {
+                "en": "board",
+                "es": "dirección, junta directiva"
+              }
+            },
+            {
+              "a": "fornecedor",
+              "b": {
+                "en": "supplier",
+                "es": "proveedor"
+              }
+            },
+            {
+              "a": "pendência",
+              "b": {
+                "en": "outstanding item",
+                "es": "asunto pendiente"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Ficou combinado que eu envio a ata.",
+              "native": {
+                "en": "It was agreed that I'll send the minutes.",
+                "es": "Quedamos en que envío el acta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___: a Lia faz a ata e eu falo com o cliente.",
+          "native": {
+            "en": "To recap: Lia takes the minutes and I speak to the client.",
+            "es": "Recapitulando: Lia hace el acta y yo hablo con el cliente."
+          },
+          "options": [
+            "Recapitulando",
+            "Recapitulado",
+            "Recapitulará"
+          ],
+          "accepted": [
+            "Recapitulando"
+          ],
+          "traps": [
+            {
+              "match": "Recapitulado",
+              "note": {
+                "en": "Use the gerund.",
+                "es": "Usa el gerundio."
+              }
+            },
+            {
+              "match": "Recapitulará",
+              "note": {
+                "en": "It introduces a summary now.",
+                "es": "Introduce un resumen ahora."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Recapitulando: são três tarefas.",
+              "native": {
+                "en": "To recap: there are three tasks.",
+                "es": "Recapitulando: son tres tareas."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "Which sentence closes a meeting?",
+            "es": "¿Qué frase cierra una reunión?"
+          },
+          "answer": "Então fica assim: voltamos a falar na segunda.",
+          "wrong": [
+            {
+              "text": "Vamos começar pela pauta.",
+              "note": {
+                "en": "That opens it.",
+                "es": "Eso la abre."
+              }
+            },
+            {
+              "text": "Posso fazer um aparte?",
+              "note": {
+                "en": "That interrupts.",
+                "es": "Eso interrumpe."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Então fica assim: nos vemos segunda.",
+              "native": {
+                "en": "So that's settled: see you Monday.",
+                "es": "Queda así: nos vemos el lunes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "It was agreed that we will meet again.",
+            "es": "Quedamos en volver a reunirnos."
+          },
+          "tokens": [
+            "Ficou",
+            "combinado",
+            "que",
+            "vamos",
+            "nos",
+            "reunir",
+            "de",
+            "novo",
+            "combinamos",
+            "a",
+            "ficando"
+          ],
+          "accepted": [
+            "Ficou combinado que vamos nos reunir de novo."
+          ],
+          "traps": [
+            {
+              "match": "Ficou combinada que vamos nos reunir de novo",
+              "note": {
+                "en": "The fixed form is “ficou combinado”.",
+                "es": "La forma fija es “ficou combinado”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Ficou combinado que eu envio a ata.",
+              "native": {
+                "en": "It was agreed that I'll send the minutes.",
+                "es": "Quedamos en que envío el acta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Retomando: em relação ao prazo, mantemos junho. Quanto à verba, ainda dependemos da diretoria.",
+          "question": {
+            "en": "What is still undecided?",
+            "es": "¿Qué sigue sin decidirse?"
+          },
+          "answer": {
+            "en": "The funding",
+            "es": "Los fondos"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The deadline",
+                "es": "El plazo"
+              },
+              "note": {
+                "en": "June is kept.",
+                "es": "Se mantiene junio."
+              }
+            },
+            {
+              "text": {
+                "en": "Who the board is",
+                "es": "Quién es la dirección"
+              },
+              "note": {
+                "en": "Not the question.",
+                "es": "No es la cuestión."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Organise the discussion with em relação a, quanto a and retomando.",
+              "es": "Se ordena el debate con em relação a, quanto a y retomando."
+            },
+            "example": {
+              "target": "Em relação ao prazo, há um risco.",
+              "native": {
+                "en": "Regarding the deadline, there's a risk.",
+                "es": "Respecto al plazo, hay un riesgo."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "As for costs, we are fine.",
+            "es": "En cuanto a los costes, vamos bien."
+          },
+          "accepted": [
+            "{Quanto aos|Em relação aos|Com relação aos} custos{,|} {estamos bem|estamos tranquilos|está tudo bem}"
+          ],
+          "traps": [
+            {
+              "match": "Em relação os custos, estamos bem",
+              "note": {
+                "en": "“Em relação a” plus “os” gives “aos”.",
+                "es": "“a” más “os” da “aos”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Organise the discussion with em relação a, quanto a and retomando.",
+              "es": "Se ordena el debate con em relação a, quanto a y retomando."
+            },
+            "example": {
+              "target": "Quanto aos custos, estamos bem.",
+              "native": {
+                "en": "As for costs, we're fine.",
+                "es": "En cuanto a los costes, vamos bien."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Alguém tem mais alguma coisa a acrescentar?",
+          "native": {
+            "en": "Does anyone have anything else to add?",
+            "es": "¿Alguien tiene algo más que añadir?"
+          },
+          "accepted": [
+            "Alguém tem mais alguma coisa a acrescentar?"
+          ],
+          "traps": [
+            {
+              "match": "Alguém tem mais alguma coisa há acrescentar",
+              "note": {
+                "en": "Before an infinitive it is “a”.",
+                "es": "Ante infinitivo va “a”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Recapitulando: são três tarefas.",
+              "native": {
+                "en": "To recap: there are three tasks.",
+                "es": "Recapitulando: son tres tareas."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Em relação o que você falou, concordo.",
+          "native": {
+            "en": "Regarding what you said, I agree.",
+            "es": "Respecto a lo que dijiste, estoy de acuerdo."
+          },
+          "accepted": [
+            "Em relação ao que você falou, concordo",
+            "Com relação ao que você falou, concordo",
+            "Quanto ao que você falou, concordo"
+          ],
+          "traps": [
+            {
+              "match": "Em relação à que você falou, concordo",
+              "note": {
+                "en": "It is “ao que”.",
+                "es": "Es “ao que”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Organise the discussion with em relação a, quanto a and retomando.",
+              "es": "Se ordena el debate con em relação a, quanto a y retomando."
+            },
+            "example": {
+              "target": "Retomando o que a Lia disse...",
+              "native": {
+                "en": "Picking up what Lia said...",
+                "es": "Retomando lo que dijo Lia..."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Last five minutes.",
+            "es": "Últimos cinco minutos."
+          },
+          "lines": [
+            {
+              "who": "Sônia",
+              "text": "Antes de sair: o que ficou decidido?"
+            }
+          ],
+          "answer": "Ficou combinado que lançamos em maio e revisamos o preço.",
+          "wrong": [
+            {
+              "text": "Ficou decidir lançar o que maio sim.",
+              "note": {
+                "en": "That is jumbled.",
+                "es": "Está desordenado."
+              }
+            },
+            {
+              "text": "Não sei, eu não estava aqui ontem amanhã.",
+              "note": {
+                "en": "It contradicts itself.",
+                "es": "Se contradice."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Sônia",
+            "text": "Perfeito."
+          },
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Então fica assim: nos vemos segunda.",
+              "native": {
+                "en": "So that's settled: see you Monday.",
+                "es": "Queda así: nos vemos el lunes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "Ata",
+            "es": "Acta"
+          },
+          "text": "Encaminhamentos: orçamento revisado até dia 10; nova reunião no dia 12. Sem consenso sobre o fornecedor.",
+          "question": {
+            "en": "What was not agreed?",
+            "es": "¿En qué no hubo acuerdo?"
+          },
+          "answer": {
+            "en": "The supplier",
+            "es": "El proveedor"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The meeting date",
+                "es": "La fecha de la reunión"
+              },
+              "note": {
+                "en": "It is the 12th.",
+                "es": "Es el día 12."
+              }
+            },
+            {
+              "text": {
+                "en": "The budget deadline",
+                "es": "El plazo del presupuesto"
+              },
+              "note": {
+                "en": "It is the 10th.",
+                "es": "Es el día 10."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Ficou combinado que eu envio a ata.",
+              "native": {
+                "en": "It was agreed that I'll send the minutes.",
+                "es": "Quedamos en que envío el acta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Obrigado a todos, a reunião está encerrada.",
+          "native": {
+            "en": "Thank you all, the meeting is closed.",
+            "es": "Gracias a todos, se levanta la sesión."
+          },
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Recapitulando: são três tarefas.",
+              "native": {
+                "en": "To recap: there are three tasks.",
+                "es": "Recapitulando: son tres tareas."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Voltando ao que interessa, quem assume o projeto?",
+          "accepted": [
+            {
+              "en": "Back to what matters, who's taking on the project?",
+              "es": "Volviendo a lo que importa, ¿quién asume el proyecto?"
+            },
+            {
+              "en": "Getting back to the point, who will lead the project?",
+              "es": "Retomando el tema, ¿quién va a liderar el proyecto?"
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "Who was interested in the project last year?",
+                "es": "¿A quién le interesó el proyecto el año pasado?"
+              },
+              "note": {
+                "en": "Voltando ao que interessa is back to the point.",
+                "es": "Significa volviendo a lo importante."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Organise the discussion with em relação a, quanto a and retomando.",
+              "es": "Se ordena el debate con em relação a, quanto a y retomando."
+            },
+            "example": {
+              "target": "Em relação ao prazo, há um risco.",
+              "native": {
+                "en": "Regarding the deadline, there's a risk.",
+                "es": "Respecto al plazo, hay un riesgo."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-b2-u2-l6",
+      "kind": "review",
+      "title": "Revisão da reunião",
+      "goal": {
+        "en": "From proposal to closing",
+        "es": "De la propuesta al cierre"
+      },
+      "icon": "globe",
+      "exercises": [
+        {
+          "id": "pt-b2-u2-l6-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "aparte",
+              "b": {
+                "en": "interjection",
+                "es": "inciso"
+              }
+            },
+            {
+              "a": "pauta",
+              "b": {
+                "en": "agenda",
+                "es": "orden del día"
+              }
+            },
+            {
+              "a": "meta",
+              "b": {
+                "en": "target",
+                "es": "objetivo"
+              }
+            },
+            {
+              "a": "verba",
+              "b": {
+                "en": "funding",
+                "es": "fondos"
+              }
+            },
+            {
+              "a": "retorno",
+              "b": {
+                "en": "reply",
+                "es": "respuesta"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Então fica assim: nos vemos segunda.",
+              "native": {
+                "en": "So that's settled: see you Monday.",
+                "es": "Queda así: nos vemos el lunes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Antes de ___, vocês precisam assinar a lista.",
+          "native": {
+            "en": "Before you leave, you need to sign the list.",
+            "es": "Antes de irse, tienen que firmar la lista."
+          },
+          "options": [
+            "saírem",
+            "saem",
+            "saiam"
+          ],
+          "accepted": [
+            "saírem"
+          ],
+          "traps": [
+            {
+              "match": "saem",
+              "note": {
+                "en": "After “antes de”, infinitive.",
+                "es": "Tras “antes de”, infinitivo."
+              }
+            },
+            {
+              "match": "saiam",
+              "note": {
+                "en": "That is subjunctive.",
+                "es": "Eso es subjuntivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "After antes de, depois de, sem and ao, the personal infinitive shows who does the action.",
+              "es": "Tras antes de, depois de, sem y ao, el infinitivo personal indica quién actúa."
+            },
+            "example": {
+              "target": "Saíram sem avisarmos ninguém.",
+              "native": {
+                "en": "They left without our telling anyone.",
+                "es": "Salieron sin que avisáramos a nadie."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "Which is correct?",
+            "es": "¿Cuál es correcta?"
+          },
+          "answer": "Proponho que façamos um teste.",
+          "wrong": [
+            {
+              "text": "Proponho que fazemos um teste.",
+              "note": {
+                "en": "Subjunctive: façamos.",
+                "es": "Subjuntivo: façamos."
+              }
+            },
+            {
+              "text": "Proponho de fazer um teste que.",
+              "note": {
+                "en": "Jumbled.",
+                "es": "Desordenado."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Que tal adiar para sexta?",
+              "native": {
+                "en": "How about putting it off to Friday?",
+                "es": "¿Y si lo dejamos para el viernes?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "It's better for us to wait.",
+            "es": "Es mejor que esperemos."
+          },
+          "tokens": [
+            "É",
+            "melhor",
+            "esperarmos",
+            "esperamos",
+            "de",
+            "que"
+          ],
+          "accepted": [
+            "É melhor esperarmos."
+          ],
+          "traps": [
+            {
+              "match": "É melhor de esperarmos",
+              "note": {
+                "en": "No “de” after “é melhor”.",
+                "es": "Sin “de” tras “é melhor”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É melhor eles saberem agora.",
+              "native": {
+                "en": "It's better for them to know now.",
+                "es": "Es mejor que lo sepan ahora."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Eu topo cuidar da divulgação, mas alguém precisa assumir as inscrições, porque as duas coisas eu não dou conta.",
+          "question": {
+            "en": "What does the speaker refuse?",
+            "es": "¿Qué rechaza?"
+          },
+          "answer": {
+            "en": "Doing both tasks",
+            "es": "Hacer las dos tareas"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Doing any task",
+                "es": "Hacer ninguna tarea"
+              },
+              "note": {
+                "en": "They accept publicity.",
+                "es": "Acepta la difusión."
+              }
+            },
+            {
+              "text": {
+                "en": "Handling publicity",
+                "es": "Ocuparse de la difusión"
+              },
+              "note": {
+                "en": "They agree to it.",
+                "es": "Lo acepta."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Assign tasks with ficar responsável por, cuidar de and ficar a cargo de.",
+              "es": "Las tareas se asignan con ficar responsável por, cuidar de y ficar a cargo de."
+            },
+            "example": {
+              "target": "A Ana cuida dos clientes.",
+              "native": {
+                "en": "Ana looks after the clients.",
+                "es": "Ana se ocupa de los clientes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "So that's settled: see you on Monday.",
+            "es": "Queda así: nos vemos el lunes."
+          },
+          "accepted": [
+            "{Então fica assim|Então está combinado|Então fica combinado}{:|,|.} {nos vemos|a gente se vê} {na |}segunda{-feira|}"
+          ],
+          "traps": [
+            {
+              "match": "Então fica assim: nos vemos no segunda",
+              "note": {
+                "en": "Segunda is feminine: “na segunda”.",
+                "es": "Es “na segunda”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Wrap up with ficou combinado que, recapitulando and então fica assim.",
+              "es": "Se cierra con ficou combinado que, recapitulando y então fica assim."
+            },
+            "example": {
+              "target": "Ficou combinado que eu envio a ata.",
+              "native": {
+                "en": "It was agreed that I'll send the minutes.",
+                "es": "Quedamos en que envío el acta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Para evitarmos atrasos, mandem tudo hoje.",
+          "native": {
+            "en": "So that we avoid delays, send everything today.",
+            "es": "Para que evitemos retrasos, envíen todo hoy."
+          },
+          "accepted": [
+            "Para evitarmos atrasos, mandem tudo hoje."
+          ],
+          "traps": [
+            {
+              "match": "Para evitamos atrasos, mandem tudo hoje",
+              "note": {
+                "en": "It is “evitarmos”.",
+                "es": "Es “evitarmos”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "É importante chegarmos cedo.",
+              "native": {
+                "en": "It's important that we arrive early.",
+                "es": "Es importante que lleguemos pronto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Que tal da gente revisar os números?",
+          "native": {
+            "en": "How about we check the figures?",
+            "es": "¿Y si revisamos las cifras?"
+          },
+          "accepted": [
+            "Que tal a gente revisar os números",
+            "Que tal revisarmos os números"
+          ],
+          "traps": [
+            {
+              "match": "Que tal a gente revisa os números",
+              "note": {
+                "en": "After “que tal a gente”, infinitive.",
+                "es": "Tras “que tal a gente”, infinitivo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Propose with que tal plus infinitive, or sugiro que and proponho que plus present subjunctive.",
+              "es": "Se propone con que tal más infinitivo, o sugiro que y proponho que más presente de subjuntivo."
+            },
+            "example": {
+              "target": "Sugiro que a gente comece pelo orçamento.",
+              "native": {
+                "en": "I suggest we start with the budget.",
+                "es": "Sugiro que empecemos por el presupuesto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "The talk has drifted.",
+            "es": "La charla se ha desviado."
+          },
+          "lines": [
+            {
+              "who": "Nando",
+              "text": "E o churrasco da firma, hein?"
+            }
+          ],
+          "answer": "Depois a gente vê. Voltando à pauta: falta aprovar o cronograma.",
+          "wrong": [
+            {
+              "text": "Churrasco voltando pauta sim cronograma o.",
+              "note": {
+                "en": "That is jumbled.",
+                "es": "Está desordenado."
+              }
+            },
+            {
+              "text": "Senão a pauta que churrasco aprovar.",
+              "note": {
+                "en": "Senão does not fit.",
+                "es": "Senão no encaja."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Nando",
+            "text": "Tá certo."
+          },
+          "why": {
+            "rule": {
+              "en": "Organise the discussion with em relação a, quanto a and retomando.",
+              "es": "Se ordena el debate con em relação a, quanto a y retomando."
+            },
+            "example": {
+              "target": "Quanto aos custos, estamos bem.",
+              "native": {
+                "en": "As for costs, we're fine.",
+                "es": "En cuanto a los costes, vamos bien."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": {
+            "en": "Comunicado",
+            "es": "Comunicado"
+          },
+          "text": "Para recebermos o reembolso, é necessário enviarmos os comprovantes até o dia 25.",
+          "question": {
+            "en": "What is needed to be reimbursed?",
+            "es": "¿Qué se necesita para el reembolso?"
+          },
+          "answer": {
+            "en": "Sending the receipts in time",
+            "es": "Enviar los justificantes a tiempo"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Waiting until the 25th",
+                "es": "Esperar al día 25"
+              },
+              "note": {
+                "en": "It is a deadline.",
+                "es": "Es un plazo."
+              }
+            },
+            {
+              "text": {
+                "en": "Asking the board",
+                "es": "Pedirlo a la dirección"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "The personal infinitive takes endings to show the subject: chegarmos, fazerem.",
+              "es": "El infinitivo personal lleva desinencias que marcan el sujeto: chegarmos, fazerem."
+            },
+            "example": {
+              "target": "Trouxe o gráfico para vocês entenderem.",
+              "native": {
+                "en": "I brought the chart so you can understand.",
+                "es": "Traje el gráfico para que lo entendáis."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Até quando você precisa dessa resposta?",
+          "native": {
+            "en": "When do you need this answer by?",
+            "es": "¿Para cuándo necesitas la respuesta?"
+          },
+          "why": {
+            "rule": {
+              "en": "Set deadlines with até, a partir de, dentro de and daqui a.",
+              "es": "Los plazos se marcan con até, a partir de, dentro de y daqui a."
+            },
+            "example": {
+              "target": "Entregamos dentro de um mês.",
+              "native": {
+                "en": "We'll deliver within a month.",
+                "es": "Entregamos en el plazo de un mes."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-b2-u2-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Com todo respeito, discordo desse ponto.",
+          "accepted": [
+            {
+              "en": "With all due respect, I disagree on that point.",
+              "es": "Con todo respeto, no estoy de acuerdo en ese punto."
+            },
+            {
+              "en": "Respectfully, I don't agree with that.",
+              "es": "Respetuosamente, discrepo."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "I completely respect and share that view.",
+                "es": "Respeto y comparto totalmente esa opinión."
+              },
+              "note": {
+                "en": "Discordo means I disagree.",
+                "es": "Discordo es no estoy de acuerdo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Step in politely with posso fazer um aparte, deixa eu complementar or só um instante.",
+              "es": "Se interrumpe con cortesía con posso fazer um aparte, deixa eu complementar o só um instante."
+            },
+            "example": {
+              "target": "Deixa eu só complementar.",
+              "native": {
+                "en": "Let me just add something.",
+                "es": "Déjame completar algo."
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

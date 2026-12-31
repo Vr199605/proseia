@@ -98,3 +98,16 @@ Fase 3P: francês B1 completo (8 unidades, 576 exercícios de lição, 256 quest
 Fase 3Q: francês B2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
 Fase 3R: francês C1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
 Fase 3S: francês C2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3T: italiano A1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+
+Fase 3U: italiano A2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3V: italiano B1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3W: italiano B2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3X: italiano C1 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível).
+Fase 3Y: italiano C2 completo (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível). Curso de italiano A1 ao C2 fechado.
+Fase 3Z: português do Brasil A1 completo, explicado em inglês e espanhol (8 unidades, 576 exercícios de lição, 256 questões de banco e prova de nível). Correção: na lacuna, tocar numa opção que só difere no acento agora conta como erro.
+Fase 4A: português do Brasil A2 completo, explicado em inglês e espanhol (8 unidades, 48 lições, provas por unidade e prova de nível).
+Fase 4B: português do Brasil B1 completo, explicado em inglês e espanhol (8 unidades, 48 lições com escrita livre, provas por unidade e prova de nível).
+Fase 4B: português do Brasil B2 completo, explicado em inglês e espanhol (8 unidades, 48 lições com escrita livre, provas por unidade e prova de nível).
+Fase 4B: português do Brasil C1 completo, 8 unidades com provas, explicações em inglês e espanhol.
+Fase 4B: português do Brasil C2 completo, 8 unidades com provas, explicações em inglês e espanhol.

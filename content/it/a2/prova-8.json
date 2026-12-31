@@ -1,0 +1,833 @@
+{
+  "id": "it-a2-p8",
+  "lang": "it",
+  "level": "a2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "it-a2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "Con la metro si arriva in centro in metà tempo rispetto all'autobus.",
+      "question": "Qual é mais rápido?",
+      "answer": "O metrô",
+      "wrong": [
+        {
+          "text": "O ônibus",
+          "note": "Metà tempo é metade do tempo."
+        },
+        {
+          "text": "Igual",
+          "note": "Há diferença."
+        }
+      ],
+      "why": {
+        "rule": "Más e menos: più ou meno + adjetivo + di + nome.",
+        "example": {
+          "target": "Sono più alto di te.",
+          "native": "Sou mais alto que você."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Il nuovo proprietario è gentile, ma il servizio è peggiorato rispetto a prima.",
+      "question": "O que piorou?",
+      "answer": "O serviço",
+      "wrong": [
+        {
+          "text": "A gentileza",
+          "note": "O dono é gentil."
+        },
+        {
+          "text": "Nada",
+          "note": "Il servizio è peggiorato."
+        }
+      ],
+      "why": {
+        "rule": "Migliore e peggiore qualificam nomes; meglio e peggio, verbos.",
+        "example": {
+          "target": "Questo ufficio è migliore.",
+          "native": "Este escritório é melhor."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Stiamo riparando l'ascensore: usate le scale.",
+      "question": "O que os moradores devem fazer?",
+      "answer": "Usar as escadas",
+      "wrong": [
+        {
+          "text": "Esperar o elevador",
+          "note": "Está em conserto."
+        },
+        {
+          "text": "Ficar em casa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Stanno pulendo la cucina.",
+          "native": "Estão limpando a cozinha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Studentessa tranquilla vorrebbe affittare una stanza vicino all'università.",
+      "question": "O que ela procura?",
+      "answer": "Um quarto",
+      "wrong": [
+        {
+          "text": "Um emprego",
+          "note": "Stanza é quarto."
+        },
+        {
+          "text": "Um carro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com gentileza: vorrei.",
+        "example": {
+          "target": "Vorremmo affittare una stanza.",
+          "native": "Gostaríamos de alugar um quarto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mia sorella è alta ___ me.",
+      "native": "Minha irmã é da minha altura.",
+      "options": [
+        "come",
+        "di",
+        "che"
+      ],
+      "accepted": [
+        "come"
+      ],
+      "traps": [
+        {
+          "match": "di",
+          "note": "Di indica superioridade, com più."
+        },
+        {
+          "match": "che",
+          "note": "Igualdade: come."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: adjetivo + come.",
+        "example": {
+          "target": "Marco è alto come suo padre.",
+          "native": "O Marco é tão alto quanto o pai."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sono i giorni più caldi ___ anno.",
+      "native": "São os dias mais quentes do ano.",
+      "options": [
+        "dell'",
+        "del",
+        "che"
+      ],
+      "accepted": [
+        "dell'"
+      ],
+      "traps": [
+        {
+          "match": "del",
+          "note": "Antes de vogal: dell'."
+        },
+        {
+          "match": "che",
+          "note": "Depois do superlativo: di."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: il/la più… di, ou o sufixo -issimo.",
+        "example": {
+          "target": "È il più bel quartiere della città.",
+          "native": "É o bairro mais bonito da cidade."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I bambini stanno ___.",
+      "native": "As crianças estão dormindo.",
+      "options": [
+        "dormendo",
+        "dormire",
+        "dormiendo"
+      ],
+      "accepted": [
+        "dormendo"
+      ],
+      "traps": [
+        {
+          "match": "dormire",
+          "note": "Precisa do gerúndio."
+        },
+        {
+          "match": "dormiendo",
+          "note": "Verbos em -ire: -endo."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Che cosa stai facendo?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ci ___ avere più tempo libero.",
+      "native": "Gostaríamos de ter mais tempo livre.",
+      "options": [
+        "piacerebbe",
+        "piaceremmo",
+        "piacciamo"
+      ],
+      "accepted": [
+        "piacerebbe"
+      ],
+      "traps": [
+        {
+          "match": "piaceremmo",
+          "note": "A forma concorda com “ter tempo”."
+        },
+        {
+          "match": "piacciamo",
+          "note": "Não expressa desejo."
+        }
+      ],
+      "why": {
+        "rule": "Mi piacerebbe expressa um desejo.",
+        "example": {
+          "target": "Mi piacerebbe vivere in centro.",
+          "native": "Eu gostaria de morar no centro."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Meno di” indica:",
+      "answer": "inferioridade",
+      "wrong": [
+        {
+          "text": "superioridade",
+          "note": "Superioridade é più di."
+        },
+        {
+          "text": "igualdade",
+          "note": "Igualdade é come."
+        }
+      ],
+      "why": {
+        "rule": "Más e menos: più ou meno + adjetivo + di + nome.",
+        "example": {
+          "target": "Milano è più grande di Bologna.",
+          "native": "Milão é maior que Bolonha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “ele está escrevendo”?",
+      "answer": "Sta scrivendo.",
+      "wrong": [
+        {
+          "text": "È scrivendo.",
+          "note": "Usa-se stare."
+        },
+        {
+          "text": "Sta scrivando.",
+          "note": "Verbos em -ere: -endo."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Sto lavorando.",
+          "native": "Estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Potrei usare il bagno?” é:",
+      "answer": "um pedido educado de quem quer usar",
+      "wrong": [
+        {
+          "text": "uma ordem",
+          "note": "O condicional suaviza."
+        },
+        {
+          "text": "um convite para você usar",
+          "note": "Potrei é “eu poderia”."
+        }
+      ],
+      "why": {
+        "rule": "Potrebbe (Lei) e potresti (tu) fazem pedidos corteses.",
+        "example": {
+          "target": "Potresti chiudere la porta?",
+          "native": "Você poderia fechar a porta?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La mia stanza è più piccola che la tua.",
+      "native": "Meu quarto é menor que o seu.",
+      "accepted": [
+        "La mia stanza è più piccola della tua"
+      ],
+      "traps": [
+        {
+          "match": "La mia stanza è più piccola di tua",
+          "note": "Com possessivo: della tua."
+        }
+      ],
+      "why": {
+        "rule": "Más e menos: più ou meno + adjetivo + di + nome.",
+        "example": {
+          "target": "Il treno è meno caro dell'aereo.",
+          "native": "O trem é menos caro que o avião."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sto scrivo una mail.",
+      "native": "Estou escrevendo um e-mail.",
+      "accepted": [
+        "Sto scrivendo una mail",
+        "Sto scrivendo un'e-mail",
+        "Sto scrivendo un'email"
+      ],
+      "traps": [
+        {
+          "match": "Sto scrivere una mail",
+          "note": "Gerúndio: scrivendo."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Stanno pulendo la cucina.",
+          "native": "Estão limpando a cozinha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Potrebbe mi aiutare?",
+      "native": "O senhor poderia me ajudar?",
+      "accepted": [
+        "Mi potrebbe aiutare",
+        "Potrebbe aiutarmi"
+      ],
+      "traps": [
+        {
+          "match": "Potrebbe aiutare mi",
+          "note": "Junta-se: aiutarmi."
+        }
+      ],
+      "why": {
+        "rule": "Potrebbe (Lei) e potresti (tu) fazem pedidos corteses.",
+        "example": {
+          "target": "Mi saprebbe dire dov'è la banca?",
+          "native": "Saberia me dizer onde fica o banco?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Esta rua é tão estreita quanto aquela.",
+      "tokens": [
+        "Questa",
+        "via",
+        "è",
+        "stretta",
+        "come",
+        "quella",
+        "più",
+        "di"
+      ],
+      "accepted": [
+        "Questa via è stretta come quella"
+      ],
+      "traps": [
+        {
+          "match": "Questa via è più stretta di quella",
+          "note": "Igualdade: come."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: adjetivo + come.",
+        "example": {
+          "target": "Non è facile come sembra.",
+          "native": "Não é tão fácil quanto parece."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "O chefe está falando ao telefone.",
+      "tokens": [
+        "Il",
+        "capo",
+        "sta",
+        "parlando",
+        "al",
+        "telefono",
+        "è",
+        "parlare"
+      ],
+      "accepted": [
+        "Il capo sta parlando al telefono"
+      ],
+      "traps": [
+        {
+          "match": "Il capo sta parlare al telefono",
+          "note": "Gerúndio: parlando."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Che cosa stai facendo?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Gostaria de uma informação, por favor.",
+      "tokens": [
+        "Vorrei",
+        "un'informazione",
+        "per",
+        "favore",
+        "voglio",
+        "uno"
+      ],
+      "accepted": [
+        "Vorrei un'informazione per favore"
+      ],
+      "traps": [
+        {
+          "match": "Voglio un'informazione per favore",
+          "note": "Cortês: vorrei."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com gentileza: vorrei.",
+        "example": {
+          "target": "Vorrei vedere l'appartamento.",
+          "native": "Gostaria de ver o apartamento."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Este bairro é melhor.",
+      "accepted": [
+        "Questo quartiere è migliore"
+      ],
+      "traps": [
+        {
+          "match": "Questo quartiere è più migliore",
+          "note": "Migliore já é comparativo."
+        }
+      ],
+      "why": {
+        "rule": "Migliore e peggiore qualificam nomes; meglio e peggio, verbos.",
+        "example": {
+          "target": "Qui lavoro meglio.",
+          "native": "Aqui trabalho melhor."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu escritório é tão pequeno quanto o seu.",
+      "accepted": [
+        "Il mio ufficio è piccolo come il tuo"
+      ],
+      "traps": [
+        {
+          "match": "Il mio ufficio è piccolo di il tuo",
+          "note": "Igualdade: come."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: adjetivo + come.",
+        "example": {
+          "target": "La mia stanza è grande come la tua.",
+          "native": "Meu quarto é tão grande quanto o seu."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O senhor poderia repetir? (Lei)",
+      "accepted": [
+        "{Potrebbe ripetere|Potrebbe ripetere per favore}"
+      ],
+      "traps": [
+        {
+          "match": "Potresti ripetere",
+          "note": "Potresti é para tu."
+        }
+      ],
+      "why": {
+        "rule": "Potrebbe (Lei) e potresti (tu) fazem pedidos corteses.",
+        "example": {
+          "target": "Potrebbe aiutarmi?",
+          "native": "O senhor poderia me ajudar?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No café.",
+      "lines": [
+        {
+          "who": "Barista",
+          "text": "Prego, mi dica."
+        }
+      ],
+      "answer": "Vorrei un cappuccino, per favore.",
+      "wrong": [
+        {
+          "text": "Potrebbe un cappuccino.",
+          "note": "Falta verbo principal e sujeito certo."
+        },
+        {
+          "text": "Mi piacerei un cappuccino.",
+          "note": "Seria mi piacerebbe ou vorrei."
+        }
+      ],
+      "followUp": {
+        "who": "Barista",
+        "text": "Subito."
+      },
+      "why": {
+        "rule": "Para pedir com gentileza: vorrei.",
+        "example": {
+          "target": "Vorremmo affittare una stanza.",
+          "native": "Gostaríamos de alugar um quarto."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Escolhendo transporte.",
+      "lines": [
+        {
+          "who": "Amico",
+          "text": "Prendiamo il taxi o l'autobus?"
+        }
+      ],
+      "answer": "L'autobus: è meno caro del taxi.",
+      "wrong": [
+        {
+          "text": "L'autobus: è meno caro che il taxi.",
+          "note": "Antes de nome: di."
+        },
+        {
+          "text": "L'autobus: è come meno taxi.",
+          "note": "Não forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Amico",
+        "text": "D'accordo."
+      },
+      "why": {
+        "rule": "Más e menos: più ou meno + adjetivo + di + nome.",
+        "example": {
+          "target": "Sono più alto di te.",
+          "native": "Sou mais alto que você."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Vorremmo un tavolo vicino alla finestra.",
+      "accepted": [
+        "{Nós |}{gostaríamos de|queríamos} uma mesa {perto|próxima|junto} {da|à} janela"
+      ],
+      "traps": [
+        {
+          "match": "Gostaríamos de uma mesa perto da porta",
+          "note": "Finestra é janela."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com gentileza: vorrei.",
+        "example": {
+          "target": "Vorrei un'informazione.",
+          "native": "Eu gostaria de uma informação."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sto cercando un appartamento meno caro.",
+      "accepted": [
+        "{Eu |}{estou procurando|procuro} um apartamento {menos caro|mais barato}"
+      ],
+      "traps": [
+        {
+          "match": "Estou procurando um apartamento maior",
+          "note": "Meno caro é menos caro."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Sto lavorando.",
+          "native": "Estou trabalhando."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Abito nel palazzo più alto della via, all'ultimo piano.",
+      "question": "Onde a pessoa mora?",
+      "answer": "No último andar do prédio mais alto",
+      "wrong": [
+        {
+          "text": "No térreo",
+          "note": "Ultimo piano é o último andar."
+        },
+        {
+          "text": "Numa casa baixa",
+          "note": "Palazzo più alto."
+        }
+      ],
+      "why": {
+        "rule": "Superlativo: il/la più… di, ou o sufixo -issimo.",
+        "example": {
+          "target": "Questa casa è carissima.",
+          "native": "Esta casa é caríssima."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Lavorare da casa è comodo, però in ufficio collaboro meglio con gli altri.",
+      "question": "Qual a vantagem do escritório?",
+      "answer": "Colaborar melhor",
+      "wrong": [
+        {
+          "text": "Conforto",
+          "note": "Conforto é de casa."
+        },
+        {
+          "text": "Salário",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Migliore e peggiore qualificam nomes; meglio e peggio, verbos.",
+        "example": {
+          "target": "Oggi va peggio.",
+          "native": "Hoje está pior."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La nuova casa non è grande come la vecchia, ma ha un terrazzo stupendo.",
+      "question": "Como é a casa nova?",
+      "answer": "Menor, com terraço",
+      "wrong": [
+        {
+          "text": "Maior que a antiga",
+          "note": "Non è grande come."
+        },
+        {
+          "text": "Sem área externa",
+          "note": "Tem terraço."
+        }
+      ],
+      "why": {
+        "rule": "Igualdade: adjetivo + come.",
+        "example": {
+          "target": "Marco è alto come suo padre.",
+          "native": "O Marco é tão alto quanto o pai."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il tecnico sta controllando il riscaldamento.",
+      "native": "O técnico está verificando o aquecimento.",
+      "accepted": [
+        "Il tecnico sta controllando il riscaldamento."
+      ],
+      "traps": [
+        {
+          "match": "Il tecnico sta controllando il rifornimento",
+          "note": "Riscaldamento é aquecimento."
+        }
+      ],
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Stanno pulendo la cucina.",
+          "native": "Estão limpando a cozinha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vorrei cambiare il turno di venerdì.",
+      "native": "Gostaria de trocar o turno de sexta.",
+      "accepted": [
+        "Vorrei cambiare il turno di venerdì."
+      ],
+      "traps": [
+        {
+          "match": "Vorrei cambiare il turno di giovedì",
+          "note": "Venerdì é sexta."
+        }
+      ],
+      "why": {
+        "rule": "Para pedir com gentileza: vorrei.",
+        "example": {
+          "target": "Vorrei vedere l'appartamento.",
+          "native": "Gostaria de ver o apartamento."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Questo divano è più comodo del letto.",
+      "native": "Este sofá é mais confortável que a cama.",
+      "accepted": [
+        "Questo divano è più comodo del letto."
+      ],
+      "traps": [
+        {
+          "match": "Questo divano è più comodo del mio",
+          "note": "Letto é cama."
+        }
+      ],
+      "why": {
+        "rule": "Más e menos: più ou meno + adjetivo + di + nome.",
+        "example": {
+          "target": "Milano è più grande di Bologna.",
+          "native": "Milão é maior que Bolonha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Potrebbe parlare più lentamente?",
+      "native": "O senhor poderia falar mais devagar?",
+      "why": {
+        "rule": "Potrebbe (Lei) e potresti (tu) fazem pedidos corteses.",
+        "example": {
+          "target": "Potresti chiudere la porta?",
+          "native": "Você poderia fechar a porta?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Che cosa sta succedendo?",
+      "native": "O que está acontecendo?",
+      "why": {
+        "rule": "Ação em andamento: stare + gerúndio (-ando, -endo).",
+        "example": {
+          "target": "Che cosa stai facendo?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    }
+  ]
+}

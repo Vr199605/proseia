@@ -1,0 +1,1359 @@
+{
+  "id": "pt-a2-p6",
+  "lang": "pt",
+  "level": "a2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "pt-a2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete",
+      "text": "Professora, o Caio não vai à aula porque está com catapora.",
+      "question": {
+        "en": "Why is Caio absent?",
+        "es": "¿Por qué falta Caio?"
+      },
+      "answer": {
+        "en": "He is ill",
+        "es": "Está enfermo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "He is travelling",
+            "es": "Está de viaje"
+          },
+          "note": {
+            "en": "Catapora is chickenpox.",
+            "es": "Catapora es varicela."
+          }
+        },
+        {
+          "text": {
+            "en": "He overslept",
+            "es": "Se quedó dormido"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com febre.",
+          "native": {
+            "en": "I have a fever.",
+            "es": "Tengo fiebre."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Post",
+      "text": "Dormi no sofá e hoje meu pescoço dói tanto que não consigo virar a cabeça.",
+      "question": {
+        "en": "What caused the pain?",
+        "es": "¿Qué causó el dolor?"
+      },
+      "answer": {
+        "en": "Sleeping on the sofa",
+        "es": "Dormir en el sofá"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Exercise",
+            "es": "El ejercicio"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "A fall",
+            "es": "Una caída"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Dói takes one body part, doem takes several.",
+          "es": "Dói va con una parte del cuerpo; doem, con varias."
+        },
+        "example": {
+          "target": "Onde dói?",
+          "native": {
+            "en": "Where does it hurt?",
+            "es": "¿Dónde le duele?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Rótulo",
+      "text": "Agite antes de usar. Tomar de doze em doze horas.",
+      "question": {
+        "en": "How many doses a day?",
+        "es": "¿Cuántas dosis al día?"
+      },
+      "answer": {
+        "en": "Two",
+        "es": "Dos"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Twelve",
+            "es": "Doce"
+          },
+          "note": {
+            "en": "Every twelve hours means two.",
+            "es": "Cada doce horas son dos."
+          }
+        },
+        {
+          "text": {
+            "en": "One",
+            "es": "Una"
+          },
+          "note": {
+            "en": "A day has 24 hours.",
+            "es": "El día tiene 24 horas."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Say how often with vezes por dia, de… em… horas and antes de dormir.",
+          "es": "La frecuencia: vezes por dia, de… em… horas, antes de dormir."
+        },
+        "example": {
+          "target": "Três vezes por dia.",
+          "native": {
+            "en": "Three times a day.",
+            "es": "Tres veces al día."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Quem ainda não tomou a vacina pode ir ao posto até sexta.",
+      "question": {
+        "en": "Who should go?",
+        "es": "¿Quién debe ir?"
+      },
+      "answer": {
+        "en": "People not yet vaccinated",
+        "es": "Quienes aún no se han vacunado"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Everyone again",
+            "es": "Todos otra vez"
+          },
+          "note": {
+            "en": "Only those who haven't.",
+            "es": "Solo quienes no."
+          }
+        },
+        {
+          "text": {
+            "en": "Sick people only",
+            "es": "Solo enfermos"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já asks if something happened; ainda não says not yet.",
+          "es": "Já pregunta si algo ocurrió; ainda não es todavía no."
+        },
+        "example": {
+          "target": "Ainda não tomei.",
+          "native": {
+            "en": "I haven't taken it yet.",
+            "es": "Todavía no la he tomado."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ela está ___ febre alta.",
+      "native": {
+        "en": "She has a high fever.",
+        "es": "Tiene fiebre alta."
+      },
+      "options": [
+        "com",
+        "em",
+        "na"
+      ],
+      "accepted": [
+        "com"
+      ],
+      "traps": [
+        {
+          "match": "em",
+          "note": {
+            "en": "Use com.",
+            "es": "Se usa com."
+          }
+        },
+        {
+          "match": "na",
+          "note": {
+            "en": "Use com.",
+            "es": "Se usa com."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Ela está com tosse.",
+          "native": {
+            "en": "She has a cough.",
+            "es": "Tiene tos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Minhas costas ___ muito.",
+      "native": {
+        "en": "My back hurts a lot.",
+        "es": "Me duele mucho la espalda."
+      },
+      "options": [
+        "doem",
+        "dói",
+        "doendo"
+      ],
+      "accepted": [
+        "doem"
+      ],
+      "traps": [
+        {
+          "match": "dói",
+          "note": {
+            "en": "Costas is plural.",
+            "es": "Costas es plural."
+          }
+        },
+        {
+          "match": "doendo",
+          "note": {
+            "en": "Needs estar.",
+            "es": "Necesita estar."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Dói takes one body part, doem takes several.",
+          "es": "Dói va con una parte del cuerpo; doem, con varias."
+        },
+        "example": {
+          "target": "Minha garganta dói.",
+          "native": {
+            "en": "My throat hurts.",
+            "es": "Me duele la garganta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Você tem ___ tomar o remédio.",
+      "native": {
+        "en": "You have to take the medicine.",
+        "es": "Tienes que tomar la medicina."
+      },
+      "options": [
+        "que",
+        "a",
+        "para"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "traps": [
+        {
+          "match": "a",
+          "note": {
+            "en": "Say tem que.",
+            "es": "Se dice tem que."
+          }
+        },
+        {
+          "match": "para",
+          "note": {
+            "en": "Say tem que.",
+            "es": "Se dice tem que."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem que and precisa give strong advice.",
+          "es": "Tem que y precisa dan un consejo firme."
+        },
+        "example": {
+          "target": "Precisa beber água.",
+          "native": {
+            "en": "You need to drink water.",
+            "es": "Necesitas beber agua."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nós ___ sentimos cansados.",
+      "native": {
+        "en": "We feel tired.",
+        "es": "Nos sentimos cansados."
+      },
+      "options": [
+        "nos",
+        "se",
+        "no"
+      ],
+      "accepted": [
+        "nos"
+      ],
+      "traps": [
+        {
+          "match": "se",
+          "note": {
+            "en": "Nós takes nos.",
+            "es": "Nós lleva nos."
+          }
+        },
+        {
+          "match": "no",
+          "note": {
+            "en": "That is em plus o.",
+            "es": "Es em más o."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs use me, se, nos: sentir-se, machucar-se, cuidar-se.",
+          "es": "Algunos verbos usan me, se, nos: sentir-se, machucar-se, cuidar-se."
+        },
+        "example": {
+          "target": "Eu me sinto melhor.",
+          "native": {
+            "en": "I feel better.",
+            "es": "Me siento mejor."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Which is a gentle suggestion?",
+        "es": "¿Cuál es una sugerencia suave?"
+      },
+      "answer": "Que tal um chá?",
+      "wrong": [
+        {
+          "text": "Tome já!",
+          "note": {
+            "en": "That is an order.",
+            "es": "Es una orden."
+          }
+        },
+        {
+          "text": "Você tem que!",
+          "note": {
+            "en": "That is strong.",
+            "es": "Es firme."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Deveria and é melhor give gentle advice.",
+          "es": "Deveria y é melhor dan un consejo suave."
+        },
+        "example": {
+          "target": "Você deveria dormir mais.",
+          "native": {
+            "en": "You should sleep more.",
+            "es": "Deberías dormir más."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“De seis em seis horas” is:",
+        "es": "“De seis em seis horas” es:"
+      },
+      "answer": {
+        "en": "every six hours",
+        "es": "cada seis horas"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "six times a day",
+            "es": "seis veces al día"
+          },
+          "note": {
+            "en": "That would be every four hours.",
+            "es": "Sería cada cuatro horas."
+          }
+        },
+        {
+          "text": {
+            "en": "at six o'clock",
+            "es": "a las seis"
+          },
+          "note": {
+            "en": "That is às seis.",
+            "es": "Eso es às seis."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Say how often with vezes por dia, de… em… horas and antes de dormir.",
+          "es": "La frecuencia: vezes por dia, de… em… horas, antes de dormir."
+        },
+        "example": {
+          "target": "De oito em oito horas.",
+          "native": {
+            "en": "Every eight hours.",
+            "es": "Cada ocho horas."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Estou com sono” means:",
+        "es": "“Estou com sono” significa:"
+      },
+      "answer": {
+        "en": "I'm sleepy",
+        "es": "tengo sueño"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "I had a dream",
+            "es": "tuve un sueño"
+          },
+          "note": {
+            "en": "That is sonhei.",
+            "es": "Eso es sonhei."
+          }
+        },
+        {
+          "text": {
+            "en": "I'm alone",
+            "es": "estoy solo"
+          },
+          "note": {
+            "en": "That is sozinho.",
+            "es": "Eso es sozinho."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com muito sono.",
+          "native": {
+            "en": "I'm very sleepy.",
+            "es": "Tengo mucho sueño."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Eu estou com dor do dente.",
+      "native": {
+        "en": "I have toothache.",
+        "es": "Me duele una muela."
+      },
+      "accepted": [
+        "Eu estou com dor de dente",
+        "Estou com dor de dente"
+      ],
+      "traps": [
+        {
+          "match": "Eu estou com dor de dentro",
+          "note": {
+            "en": "Dente is tooth.",
+            "es": "Dente es diente."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com febre.",
+          "native": {
+            "en": "I have a fever.",
+            "es": "Tengo fiebre."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Você deveria de descansar.",
+      "native": {
+        "en": "You should rest.",
+        "es": "Deberías descansar."
+      },
+      "accepted": [
+        "Você deveria descansar"
+      ],
+      "traps": [
+        {
+          "match": "Você deveria descansa",
+          "note": {
+            "en": "Use the infinitive.",
+            "es": "Usa el infinitivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Deveria and é melhor give gentle advice.",
+          "es": "Deveria y é melhor dan un consejo suave."
+        },
+        "example": {
+          "target": "É melhor ficar em casa.",
+          "native": {
+            "en": "You'd better stay at home.",
+            "es": "Es mejor quedarse en casa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ainda não tomo o remédio hoje.",
+      "native": {
+        "en": "I haven't taken the medicine yet today.",
+        "es": "Hoy todavía no he tomado la medicina."
+      },
+      "accepted": [
+        "Ainda não tomei o remédio hoje"
+      ],
+      "traps": [
+        {
+          "match": "Ainda não tomou eu o remédio",
+          "note": {
+            "en": "Eu takes tomei.",
+            "es": "Eu lleva tomei."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Já asks if something happened; ainda não says not yet.",
+          "es": "Já pregunta si algo ocurrió; ainda não es todavía no."
+        },
+        "example": {
+          "target": "Ainda estou doente.",
+          "native": {
+            "en": "I'm still ill.",
+            "es": "Sigo enfermo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "My son has a cough.",
+        "es": "Mi hijo tiene tos."
+      },
+      "tokens": [
+        "Meu",
+        "filho",
+        "está",
+        "com",
+        "tosse",
+        "minha",
+        "é",
+        "de"
+      ],
+      "accepted": [
+        "Meu filho está com tosse."
+      ],
+      "traps": [
+        {
+          "match": "Meu filho é com tosse",
+          "note": {
+            "en": "Use está com.",
+            "es": "Se usa está com."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Ela está com tosse.",
+          "native": {
+            "en": "She has a cough.",
+            "es": "Tiene tos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "We have to go to the health centre.",
+        "es": "Tenemos que ir al centro de salud."
+      },
+      "tokens": [
+        "Temos",
+        "que",
+        "ir",
+        "ao",
+        "posto",
+        "de",
+        "saúde",
+        "têm",
+        "na",
+        "vamos-a"
+      ],
+      "accepted": [
+        "Temos que ir ao posto de saúde."
+      ],
+      "traps": [
+        {
+          "match": "Temos que ir na o posto de saúde",
+          "note": {
+            "en": "Say ao posto.",
+            "es": "Se dice ao posto."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem que and precisa give strong advice.",
+          "es": "Tem que y precisa dan un consejo firme."
+        },
+        "example": {
+          "target": "Temos que ir ao médico.",
+          "native": {
+            "en": "We have to go to the doctor.",
+            "es": "Tenemos que ir al médico."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "I booked an appointment for Friday.",
+        "es": "Pedí cita para el viernes."
+      },
+      "tokens": [
+        "Marquei",
+        "uma",
+        "consulta",
+        "para",
+        "sexta",
+        "um",
+        "marcou",
+        "desde"
+      ],
+      "accepted": [
+        "Marquei uma consulta para sexta."
+      ],
+      "traps": [
+        {
+          "match": "Marquei um consulta para sexta",
+          "note": {
+            "en": "Consulta is feminine.",
+            "es": "Consulta es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Say how long with desde and faz… que.",
+          "es": "La duración se dice con desde y faz… que."
+        },
+        "example": {
+          "target": "Faz três dias que estou assim.",
+          "native": {
+            "en": "I've been like this for three days.",
+            "es": "Llevo tres días así."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Does it hurt?",
+        "es": "¿Le duele?"
+      },
+      "accepted": [
+        "{Está doendo|Dói}"
+      ],
+      "traps": [
+        {
+          "match": "Está dor",
+          "note": {
+            "en": "Say dói or está doendo.",
+            "es": "Se dice dói o está doendo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Dói takes one body part, doem takes several.",
+          "es": "Dói va con una parte del cuerpo; doem, con varias."
+        },
+        "example": {
+          "target": "Meus pés doem.",
+          "native": {
+            "en": "My feet hurt.",
+            "es": "Me duelen los pies."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "I have the flu.",
+        "es": "Tengo gripe."
+      },
+      "accepted": [
+        "{Eu |}{estou|tô} {com gripe|gripado|gripada|com uma gripe}",
+        "{Eu |}tenho gripe"
+      ],
+      "traps": [
+        {
+          "match": "Eu sou gripe",
+          "note": {
+            "en": "Use estou com.",
+            "es": "Se usa estou com."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com muito sono.",
+          "native": {
+            "en": "I'm very sleepy.",
+            "es": "Tengo mucho sueño."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "I don't feel well.",
+        "es": "No me siento bien."
+      },
+      "accepted": [
+        "{Eu |}não me sinto bem",
+        "{Eu |}não {estou|tô} me sentindo bem",
+        "{Eu |}não {estou|tô} bem"
+      ],
+      "traps": [
+        {
+          "match": "Eu não sinto bem",
+          "note": {
+            "en": "Add me.",
+            "es": "Falta me."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs use me, se, nos: sentir-se, machucar-se, cuidar-se.",
+          "es": "Algunos verbos usan me, se, nos: sentir-se, machucar-se, cuidar-se."
+        },
+        "example": {
+          "target": "Ele se machucou.",
+          "native": {
+            "en": "He hurt himself.",
+            "es": "Se hizo daño."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Booking by phone.",
+        "es": "Pidiendo cita por teléfono."
+      },
+      "lines": [
+        {
+          "who": "Recepção",
+          "text": "Temos horário quinta às nove. Pode ser?"
+        }
+      ],
+      "answer": "Pode, sim. Levo algum documento?",
+      "wrong": [
+        {
+          "text": "Pode, sim. Levei algum documento ontem?",
+          "note": {
+            "en": "Ask in the present.",
+            "es": "Pregunta en presente."
+          }
+        },
+        {
+          "text": "Quinta não nove pode quem.",
+          "note": {
+            "en": "That is jumbled.",
+            "es": "Está desordenado."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Recepção",
+        "text": "A identidade e o cartão do plano."
+      },
+      "why": {
+        "rule": {
+          "en": "Say how often with vezes por dia, de… em… horas and antes de dormir.",
+          "es": "La frecuencia: vezes por dia, de… em… horas, antes de dormir."
+        },
+        "example": {
+          "target": "Uma vez por semana.",
+          "native": {
+            "en": "Once a week.",
+            "es": "Una vez por semana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "A worried parent.",
+        "es": "Un padre preocupado."
+      },
+      "lines": [
+        {
+          "who": "Pai",
+          "text": "A febre dele não baixa."
+        }
+      ],
+      "answer": "Então vocês têm que ir ao pronto-socorro.",
+      "wrong": [
+        {
+          "text": "Então vocês tem que foram ontem.",
+          "note": {
+            "en": "Use têm que ir.",
+            "es": "Se usa têm que ir."
+          }
+        },
+        {
+          "text": "Que bom que não baixa!",
+          "note": {
+            "en": "That is not appropriate.",
+            "es": "No es apropiado."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Pai",
+        "text": "Vamos agora."
+      },
+      "why": {
+        "rule": {
+          "en": "Tem que and precisa give strong advice.",
+          "es": "Tem que y precisa dan un consejo firme."
+        },
+        "example": {
+          "target": "Você tem que descansar.",
+          "native": {
+            "en": "You have to rest.",
+            "es": "Tienes que descansar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Meu nariz está entupido.",
+      "accepted": [
+        {
+          "en": "My nose is blocked.",
+          "es": "Tengo la nariz tapada."
+        },
+        {
+          "en": "I've got a stuffy nose.",
+          "es": "Tengo la nariz congestionada."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "My nose is running.",
+            "es": "Me gotea la nariz."
+          },
+          "note": {
+            "en": "Entupido is blocked.",
+            "es": "Entupido es tapado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com febre.",
+          "native": {
+            "en": "I have a fever.",
+            "es": "Tengo fiebre."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Cortei o dedo cozinhando.",
+      "accepted": [
+        {
+          "en": "I cut my finger while cooking.",
+          "es": "Me corté el dedo cocinando."
+        },
+        {
+          "en": "I hurt my finger with a cut when I was cooking.",
+          "es": "Me hice un corte en el dedo al cocinar."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "I broke my finger cooking.",
+            "es": "Me rompí el dedo cocinando."
+          },
+          "note": {
+            "en": "Cortei is cut.",
+            "es": "Cortei es corté."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs use me, se, nos: sentir-se, machucar-se, cuidar-se.",
+          "es": "Algunos verbos usan me, se, nos: sentir-se, machucar-se, cuidar-se."
+        },
+        "example": {
+          "target": "Se cuida!",
+          "native": {
+            "en": "Take care!",
+            "es": "¡Cuídate!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Não é nada grave, só um resfriado. Tô com o nariz entupido.",
+      "question": {
+        "en": "How serious is it?",
+        "es": "¿Es grave?"
+      },
+      "answer": {
+        "en": "Not serious",
+        "es": "No es grave"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Very serious",
+            "es": "Muy grave"
+          },
+          "note": {
+            "en": "Nada grave.",
+            "es": "Nada grave."
+          }
+        },
+        {
+          "text": {
+            "en": "Unknown",
+            "es": "No se sabe"
+          },
+          "note": {
+            "en": "It is a cold.",
+            "es": "Es un resfriado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Ela está com tosse.",
+          "native": {
+            "en": "She has a cough.",
+            "es": "Tiene tos."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Meu dente está doendo desde o almoço. Vou marcar o dentista.",
+      "question": {
+        "en": "What will the speaker do?",
+        "es": "¿Qué va a hacer?"
+      },
+      "answer": {
+        "en": "Book the dentist",
+        "es": "Pedir cita al dentista"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Take a tablet",
+            "es": "Tomar una pastilla"
+          },
+          "note": {
+            "en": "Not said.",
+            "es": "No se dice."
+          }
+        },
+        {
+          "text": {
+            "en": "Go to lunch",
+            "es": "Ir a comer"
+          },
+          "note": {
+            "en": "Lunch already happened.",
+            "es": "Ya comió."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Dói takes one body part, doem takes several.",
+          "es": "Dói va con una parte del cuerpo; doem, con varias."
+        },
+        "example": {
+          "target": "Onde dói?",
+          "native": {
+            "en": "Where does it hurt?",
+            "es": "¿Dónde le duele?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Passe a pomada antes de dormir, só uma vez por dia.",
+      "question": {
+        "en": "When should it be applied?",
+        "es": "¿Cuándo se aplica?"
+      },
+      "answer": {
+        "en": "At bedtime",
+        "es": "Antes de dormir"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "In the morning",
+            "es": "Por la mañana"
+          },
+          "note": {
+            "en": "Before sleeping.",
+            "es": "Antes de dormir."
+          }
+        },
+        {
+          "text": {
+            "en": "Every hour",
+            "es": "Cada hora"
+          },
+          "note": {
+            "en": "Once a day only.",
+            "es": "Solo una vez al día."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Say how often with vezes por dia, de… em… horas and antes de dormir.",
+          "es": "La frecuencia: vezes por dia, de… em… horas, antes de dormir."
+        },
+        "example": {
+          "target": "Três vezes por dia.",
+          "native": {
+            "en": "Three times a day.",
+            "es": "Tres veces al día."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Estou com o estômago ruim.",
+      "native": {
+        "en": "I have an upset stomach.",
+        "es": "Tengo el estómago revuelto."
+      },
+      "accepted": [
+        "Estou com o estômago ruim."
+      ],
+      "traps": [
+        {
+          "match": "Estou com o estômago vazio",
+          "note": {
+            "en": "Ruim is bad.",
+            "es": "Ruim es mal."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Estou com names what you feel: febre, dor, gripe, sono.",
+          "es": "Estou com nombra lo que sientes: febre, dor, gripe, sono."
+        },
+        "example": {
+          "target": "Estou com muito sono.",
+          "native": {
+            "en": "I'm very sleepy.",
+            "es": "Tengo mucho sueño."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A gente tem que se cuidar.",
+      "native": {
+        "en": "We have to look after ourselves.",
+        "es": "Hay que cuidarse."
+      },
+      "accepted": [
+        "A gente tem que se cuidar."
+      ],
+      "traps": [
+        {
+          "match": "A gente tem que se curar",
+          "note": {
+            "en": "Cuidar is to take care.",
+            "es": "Cuidar es cuidar."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem que and precisa give strong advice.",
+          "es": "Tem que y precisa dan un consejo firme."
+        },
+        "example": {
+          "target": "Precisa beber água.",
+          "native": {
+            "en": "You need to drink water.",
+            "es": "Necesitas beber agua."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "É melhor não sair hoje.",
+      "native": {
+        "en": "It's better not to go out today.",
+        "es": "Es mejor no salir hoy."
+      },
+      "accepted": [
+        "É melhor não sair hoje."
+      ],
+      "traps": [
+        {
+          "match": "É melhor não subir hoje",
+          "note": {
+            "en": "Sair is go out.",
+            "es": "Sair es salir."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Deveria and é melhor give gentle advice.",
+          "es": "Deveria y é melhor dan un consejo suave."
+        },
+        "example": {
+          "target": "Que tal ir ao médico?",
+          "native": {
+            "en": "How about seeing a doctor?",
+            "es": "¿Qué tal si vas al médico?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Já estou bem melhor, obrigado.",
+      "native": {
+        "en": "I'm much better now, thanks.",
+        "es": "Ya estoy mucho mejor, gracias."
+      },
+      "why": {
+        "rule": {
+          "en": "Já asks if something happened; ainda não says not yet.",
+          "es": "Já pregunta si algo ocurrió; ainda não es todavía no."
+        },
+        "example": {
+          "target": "Já tomou o remédio?",
+          "native": {
+            "en": "Have you taken the medicine?",
+            "es": "¿Ya tomaste la medicina?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ai, minha cabeça está doendo!",
+      "native": {
+        "en": "Ow, my head hurts!",
+        "es": "¡Ay, me duele la cabeza!"
+      },
+      "why": {
+        "rule": {
+          "en": "Dói takes one body part, doem takes several.",
+          "es": "Dói va con una parte del cuerpo; doem, con varias."
+        },
+        "example": {
+          "target": "Minha garganta dói.",
+          "native": {
+            "en": "My throat hurts.",
+            "es": "Me duele la garganta."
+          }
+        }
+      }
+    }
+  ]
+}

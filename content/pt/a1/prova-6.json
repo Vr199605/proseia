@@ -1,0 +1,1344 @@
+{
+  "id": "pt-a1-p6",
+  "lang": "pt",
+  "level": "a1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "pt-a1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perfil",
+      "text": "Eu me chamo Davi. Me levanto às cinco porque sou padeiro.",
+      "question": {
+        "en": "Why does Davi get up early?",
+        "es": "¿Por qué madruga Davi?"
+      },
+      "answer": {
+        "en": "He is a baker",
+        "es": "Es panadero"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "He goes to the gym",
+            "es": "Va al gimnasio"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "He studies",
+            "es": "Estudia"
+          },
+          "note": {
+            "en": "It says padeiro.",
+            "es": "Dice padeiro."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Como você se chama?",
+          "native": {
+            "en": "What's your name?",
+            "es": "¿Cómo te llamas?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recado",
+      "text": "Fiz uma lista: você faz as compras, eu faço a comida.",
+      "question": {
+        "en": "Who cooks?",
+        "es": "¿Quién cocina?"
+      },
+      "answer": {
+        "en": "The writer",
+        "es": "Quien escribe"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The reader",
+            "es": "Quien lee"
+          },
+          "note": {
+            "en": "The reader shops.",
+            "es": "Quien lee hace la compra."
+          }
+        },
+        {
+          "text": {
+            "en": "Both",
+            "es": "Los dos"
+          },
+          "note": {
+            "en": "Only the writer.",
+            "es": "Solo quien escribe."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "O que você faz?",
+          "native": {
+            "en": "What do you do?",
+            "es": "¿Qué haces?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comentário",
+      "text": "Durmo pouco, mas saio de casa feliz.",
+      "question": {
+        "en": "What does this person say?",
+        "es": "¿Qué dice esta persona?"
+      },
+      "answer": {
+        "en": "Sleeps little but leaves happy",
+        "es": "Duerme poco pero sale contenta"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Sleeps a lot",
+            "es": "Duerme mucho"
+          },
+          "note": {
+            "en": "Pouco means little.",
+            "es": "Pouco es poco."
+          }
+        },
+        {
+          "text": {
+            "en": "Never leaves home",
+            "es": "Nunca sale"
+          },
+          "note": {
+            "en": "Saio means I leave.",
+            "es": "Saio es salgo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some common verbs change in eu: saio (sair), durmo (dormir), leio (ler), ponho (pôr).",
+          "es": "Algunos verbos frecuentes cambian con eu: saio, durmo, leio, ponho."
+        },
+        "example": {
+          "target": "Leio à noite.",
+          "native": {
+            "en": "I read at night.",
+            "es": "Leo de noche."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartaz",
+      "text": "Aula de dança toda quarta, das sete às oito.",
+      "question": {
+        "en": "How often is the class?",
+        "es": "¿Con qué frecuencia es la clase?"
+      },
+      "answer": {
+        "en": "Weekly",
+        "es": "Semanal"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Daily",
+            "es": "Diaria"
+          },
+          "note": {
+            "en": "Only Wednesdays.",
+            "es": "Solo los miércoles."
+          }
+        },
+        {
+          "text": {
+            "en": "Monthly",
+            "es": "Mensual"
+          },
+          "note": {
+            "en": "Every Wednesday.",
+            "es": "Todos los miércoles."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Todo dia means every day; toda semana means every week.",
+          "es": "Todo dia significa todos los días; toda semana, todas las semanas."
+        },
+        "example": {
+          "target": "Tomo café todo dia.",
+          "native": {
+            "en": "I drink coffee every day.",
+            "es": "Tomo café todos los días."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vocês ___ levantam tarde?",
+      "native": {
+        "en": "Do you get up late?",
+        "es": "¿Se levantan tarde?"
+      },
+      "options": [
+        "se",
+        "me",
+        "nos"
+      ],
+      "accepted": [
+        "se"
+      ],
+      "traps": [
+        {
+          "match": "me",
+          "note": {
+            "en": "Me is for eu.",
+            "es": "Me es para eu."
+          }
+        },
+        {
+          "match": "nos",
+          "note": {
+            "en": "Nos is for nós.",
+            "es": "Nos es para nós."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Eu me levanto cedo.",
+          "native": {
+            "en": "I get up early.",
+            "es": "Me levanto temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ela ___ a porta.",
+      "native": {
+        "en": "She opens the door.",
+        "es": "Ella abre la puerta."
+      },
+      "options": [
+        "abre",
+        "abro",
+        "abrem"
+      ],
+      "accepted": [
+        "abre"
+      ],
+      "traps": [
+        {
+          "match": "abro",
+          "note": {
+            "en": "Abro is for eu.",
+            "es": "Abro es para eu."
+          }
+        },
+        {
+          "match": "abrem",
+          "note": {
+            "en": "One person: singular.",
+            "es": "Una persona: singular."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Verbs in -ir: eu abro, você abre, nós abrimos, eles abrem.",
+          "es": "Verbos en -ir: eu abro, você abre, nós abrimos, eles abrem."
+        },
+        "example": {
+          "target": "Ele assiste ao jogo.",
+          "native": {
+            "en": "He watches the match.",
+            "es": "Ve el partido."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "O que vocês ___ no domingo?",
+      "native": {
+        "en": "What do you do on Sunday?",
+        "es": "¿Qué hacen el domingo?"
+      },
+      "options": [
+        "fazem",
+        "faz",
+        "fazemos"
+      ],
+      "accepted": [
+        "fazem"
+      ],
+      "traps": [
+        {
+          "match": "faz",
+          "note": {
+            "en": "Vocês is plural.",
+            "es": "Vocês es plural."
+          }
+        },
+        {
+          "match": "fazemos",
+          "note": {
+            "en": "That is for nós.",
+            "es": "Eso es para nós."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "Faço o jantar.",
+          "native": {
+            "en": "I make dinner.",
+            "es": "Hago la cena."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Depois de ___, descanso.",
+      "native": {
+        "en": "After working, I rest.",
+        "es": "Después de trabajar, descanso."
+      },
+      "options": [
+        "trabalhar",
+        "trabalho",
+        "trabalha"
+      ],
+      "accepted": [
+        "trabalhar"
+      ],
+      "traps": [
+        {
+          "match": "trabalho",
+          "note": {
+            "en": "Use the infinitive.",
+            "es": "Infinitivo."
+          }
+        },
+        {
+          "match": "trabalha",
+          "note": {
+            "en": "Use the infinitive.",
+            "es": "Infinitivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Antes de and depois de are followed by the infinitive.",
+          "es": "Antes de y depois de van seguidos de infinitivo."
+        },
+        "example": {
+          "target": "Depois de jantar, leio.",
+          "native": {
+            "en": "After dinner, I read.",
+            "es": "Después de cenar, leo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Eles ___ ao filme.” (assistir)",
+        "es": "“Eles ___ ao filme.” (assistir)"
+      },
+      "answer": "assistem",
+      "wrong": [
+        {
+          "text": "assistam",
+          "note": {
+            "en": "The present is assistem.",
+            "es": "El presente es assistem."
+          }
+        },
+        {
+          "text": "assistimos",
+          "note": {
+            "en": "That is for nós.",
+            "es": "Eso es para nós."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Verbs in -ir: eu abro, você abre, nós abrimos, eles abrem.",
+          "es": "Verbos en -ir: eu abro, você abre, nós abrimos, eles abrem."
+        },
+        "example": {
+          "target": "Nós partimos cedo.",
+          "native": {
+            "en": "We leave early.",
+            "es": "Salimos temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Antes do almoço” means:",
+        "es": "“Antes do almoço” significa:"
+      },
+      "answer": {
+        "en": "before lunch",
+        "es": "antes del almuerzo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "after lunch",
+            "es": "después del almuerzo"
+          },
+          "note": {
+            "en": "After is depois.",
+            "es": "Después es depois."
+          }
+        },
+        {
+          "text": {
+            "en": "during lunch",
+            "es": "durante el almuerzo"
+          },
+          "note": {
+            "en": "That is no almoço.",
+            "es": "Eso es no almoço."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Antes de and depois de are followed by the infinitive.",
+          "es": "Antes de y depois de van seguidos de infinitivo."
+        },
+        "example": {
+          "target": "Antes de dormir.",
+          "native": {
+            "en": "Before sleeping.",
+            "es": "Antes de dormir."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Which word puts an action last?",
+        "es": "¿Qué expresión sitúa algo al final?"
+      },
+      "answer": "por último",
+      "wrong": [
+        {
+          "text": "primeiro",
+          "note": {
+            "en": "That is first.",
+            "es": "Es primero."
+          }
+        },
+        {
+          "text": "antes",
+          "note": {
+            "en": "That is before.",
+            "es": "Es antes."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Primeiro, depois and por último put actions in order.",
+          "es": "Primeiro, depois y por último ordenan las acciones."
+        },
+        "example": {
+          "target": "Primeiro tomo banho.",
+          "native": {
+            "en": "First I take a shower.",
+            "es": "Primero me ducho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Eu dorme bem.",
+      "native": {
+        "en": "I sleep well.",
+        "es": "Duermo bien."
+      },
+      "accepted": [
+        "Eu durmo bem",
+        "Durmo bem"
+      ],
+      "traps": [
+        {
+          "match": "Eu dormo bem",
+          "note": {
+            "en": "The eu form is durmo.",
+            "es": "La forma es durmo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some common verbs change in eu: saio (sair), durmo (dormir), leio (ler), ponho (pôr).",
+          "es": "Algunos verbos frecuentes cambian con eu: saio, durmo, leio, ponho."
+        },
+        "example": {
+          "target": "Saio às oito.",
+          "native": {
+            "en": "I leave at eight.",
+            "es": "Salgo a las ocho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ela fazem o café.",
+      "native": {
+        "en": "She makes the coffee.",
+        "es": "Ella hace el café."
+      },
+      "accepted": [
+        "Ela faz o café"
+      ],
+      "traps": [
+        {
+          "match": "Ela faço o café",
+          "note": {
+            "en": "Ela takes faz.",
+            "es": "Ela lleva faz."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "Ela faz exercício.",
+          "native": {
+            "en": "She exercises.",
+            "es": "Hace ejercicio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nós se vemos amanhã.",
+      "native": {
+        "en": "See you tomorrow.",
+        "es": "Nos vemos mañana."
+      },
+      "accepted": [
+        "Nós nos vemos amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Nós me vemos amanhã",
+          "note": {
+            "en": "Nós takes nos.",
+            "es": "Nós lleva nos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Ela se veste.",
+          "native": {
+            "en": "She gets dressed.",
+            "es": "Ella se viste."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "I leave home at seven.",
+        "es": "Salgo de casa a las siete."
+      },
+      "tokens": [
+        "Eu",
+        "saio",
+        "de",
+        "casa",
+        "às",
+        "sete",
+        "sai",
+        "na",
+        "em"
+      ],
+      "accepted": [
+        "Eu saio de casa às sete."
+      ],
+      "traps": [
+        {
+          "match": "Eu sai de casa às sete",
+          "note": {
+            "en": "Eu takes saio.",
+            "es": "Eu lleva saio."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some common verbs change in eu: saio (sair), durmo (dormir), leio (ler), ponho (pôr).",
+          "es": "Algunos verbos frecuentes cambian con eu: saio, durmo, leio, ponho."
+        },
+        "example": {
+          "target": "Durmo pouco.",
+          "native": {
+            "en": "I sleep little.",
+            "es": "Duermo poco."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "We exercise every day.",
+        "es": "Hacemos ejercicio todos los días."
+      },
+      "tokens": [
+        "Fazemos",
+        "exercício",
+        "todo",
+        "dia",
+        "faz",
+        "toda",
+        "as"
+      ],
+      "accepted": [
+        "Fazemos exercício todo dia."
+      ],
+      "traps": [
+        {
+          "match": "Fazemos exercício toda dia",
+          "note": {
+            "en": "Todo dia.",
+            "es": "Todo dia."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "O que você faz?",
+          "native": {
+            "en": "What do you do?",
+            "es": "¿Qué haces?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "I eat before leaving.",
+        "es": "Como antes de salir."
+      },
+      "tokens": [
+        "Como",
+        "antes",
+        "de",
+        "sair",
+        "saio",
+        "depois",
+        "do"
+      ],
+      "accepted": [
+        "Como antes de sair."
+      ],
+      "traps": [
+        {
+          "match": "Como antes de saio",
+          "note": {
+            "en": "Use the infinitive.",
+            "es": "Infinitivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Antes de and depois de are followed by the infinitive.",
+          "es": "Antes de y depois de van seguidos de infinitivo."
+        },
+        "example": {
+          "target": "Antes de sair, como.",
+          "native": {
+            "en": "Before leaving, I eat.",
+            "es": "Antes de salir, como."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "They open at ten.",
+        "es": "Abren a las diez."
+      },
+      "accepted": [
+        "{Eles |Elas |}abrem às dez"
+      ],
+      "traps": [
+        {
+          "match": "Eles abre às dez",
+          "note": {
+            "en": "Eles takes abrem.",
+            "es": "Eles lleva abrem."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Verbs in -ir: eu abro, você abre, nós abrimos, eles abrem.",
+          "es": "Verbos en -ir: eu abro, você abre, nós abrimos, eles abrem."
+        },
+        "example": {
+          "target": "Eu abro a janela.",
+          "native": {
+            "en": "I open the window.",
+            "es": "Abro la ventana."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "What do you do?",
+        "es": "¿Qué haces?"
+      },
+      "accepted": [
+        "O que {é que |}{você|tu} faz"
+      ],
+      "traps": [
+        {
+          "match": "O que você fazes",
+          "note": {
+            "en": "Você takes faz.",
+            "es": "Você lleva faz."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "Faço o jantar.",
+          "native": {
+            "en": "I make dinner.",
+            "es": "Hago la cena."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "She gets dressed.",
+        "es": "Ella se viste."
+      },
+      "accepted": [
+        "Ela se veste"
+      ],
+      "traps": [
+        {
+          "match": "Ela me veste",
+          "note": {
+            "en": "Ela takes se.",
+            "es": "Ela lleva se."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Como você se chama?",
+          "native": {
+            "en": "What's your name?",
+            "es": "¿Cómo te llamas?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "At the start of a class.",
+        "es": "Al empezar una clase."
+      },
+      "lines": [
+        {
+          "who": "Professora",
+          "text": "Como você se chama?"
+        }
+      ],
+      "answer": "Eu me chamo Bruno.",
+      "wrong": [
+        {
+          "text": "Eu se chamo Bruno.",
+          "note": {
+            "en": "Eu takes me.",
+            "es": "Eu lleva me."
+          }
+        },
+        {
+          "text": "Me chamo bem, obrigado.",
+          "note": {
+            "en": "She asked your name.",
+            "es": "Preguntó tu nombre."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Professora",
+        "text": "Bem-vindo, Bruno."
+      },
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Eu me levanto cedo.",
+          "native": {
+            "en": "I get up early.",
+            "es": "Me levanto temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Calling a shop.",
+        "es": "Llamando a una tienda."
+      },
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Vocês abrem no domingo?"
+        }
+      ],
+      "answer": "Abrimos, sim, das nove ao meio-dia.",
+      "wrong": [
+        {
+          "text": "Abrem, sim, das nove ao meio-dia.",
+          "note": {
+            "en": "Answer for “we”: abrimos.",
+            "es": "Se responde con nosotros: abrimos."
+          }
+        },
+        {
+          "text": "Sim, é domingo.",
+          "note": {
+            "en": "She asked if you open.",
+            "es": "Preguntó si abren."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Ótimo."
+      },
+      "why": {
+        "rule": {
+          "en": "Verbs in -ir: eu abro, você abre, nós abrimos, eles abrem.",
+          "es": "Verbos en -ir: eu abro, você abre, nós abrimos, eles abrem."
+        },
+        "example": {
+          "target": "Ele assiste ao jogo.",
+          "native": {
+            "en": "He watches the match.",
+            "es": "Ve el partido."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ela se deita às onze.",
+      "accepted": [
+        {
+          "en": "She goes to bed at eleven.",
+          "es": "Se acuesta a las once."
+        },
+        {
+          "en": "She lies down at eleven.",
+          "es": "Ella se echa a las once."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "She gets up at eleven.",
+            "es": "Se levanta a las once."
+          },
+          "note": {
+            "en": "Deitar-se is to go to bed.",
+            "es": "Deitar-se es acostarse."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Ela se veste.",
+          "native": {
+            "en": "She gets dressed.",
+            "es": "Ella se viste."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Eu leio todo dia.",
+      "accepted": [
+        {
+          "en": "I read every day.",
+          "es": "Leo todos los días."
+        },
+        {
+          "en": "I read daily.",
+          "es": "Leo a diario."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "I write every day.",
+            "es": "Escribo todos los días."
+          },
+          "note": {
+            "en": "Ler is to read.",
+            "es": "Ler es leer."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some common verbs change in eu: saio (sair), durmo (dormir), leio (ler), ponho (pôr).",
+          "es": "Algunos verbos frecuentes cambian con eu: saio, durmo, leio, ponho."
+        },
+        "example": {
+          "target": "Leio à noite.",
+          "native": {
+            "en": "I read at night.",
+            "es": "Leo de noche."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Meu filho se veste sozinho, mas não escova os dentes!",
+      "question": {
+        "en": "What doesn't the child do?",
+        "es": "¿Qué no hace el niño?"
+      },
+      "answer": {
+        "en": "Brush his teeth",
+        "es": "Cepillarse los dientes"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Get dressed",
+            "es": "Vestirse"
+          },
+          "note": {
+            "en": "He does that alone.",
+            "es": "Eso lo hace solo."
+          }
+        },
+        {
+          "text": {
+            "en": "Get up",
+            "es": "Levantarse"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Como você se chama?",
+          "native": {
+            "en": "What's your name?",
+            "es": "¿Cómo te llamas?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "O banco abre às dez. Agora são nove e meia.",
+      "question": {
+        "en": "How long to wait?",
+        "es": "¿Cuánto hay que esperar?"
+      },
+      "answer": {
+        "en": "Half an hour",
+        "es": "Media hora"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "An hour",
+            "es": "Una hora"
+          },
+          "note": {
+            "en": "It is 9:30.",
+            "es": "Son las 9:30."
+          }
+        },
+        {
+          "text": {
+            "en": "No wait",
+            "es": "Nada"
+          },
+          "note": {
+            "en": "It is still closed.",
+            "es": "Aún está cerrado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Verbs in -ir: eu abro, você abre, nós abrimos, eles abrem.",
+          "es": "Verbos en -ir: eu abro, você abre, nós abrimos, eles abrem."
+        },
+        "example": {
+          "target": "Nós partimos cedo.",
+          "native": {
+            "en": "We leave early.",
+            "es": "Salimos temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Hoje não faço nada: nem louça, nem roupa.",
+      "question": {
+        "en": "What will the speaker do today?",
+        "es": "¿Qué hará hoy?"
+      },
+      "answer": {
+        "en": "No chores",
+        "es": "Ninguna tarea"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Laundry only",
+            "es": "Solo la ropa"
+          },
+          "note": {
+            "en": "Nem means not even.",
+            "es": "Nem significa ni."
+          }
+        },
+        {
+          "text": {
+            "en": "Dishes only",
+            "es": "Solo platos"
+          },
+          "note": {
+            "en": "Neither.",
+            "es": "Ninguna."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "Ela faz exercício.",
+          "native": {
+            "en": "She exercises.",
+            "es": "Hace ejercicio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Saio de casa antes das sete.",
+      "native": {
+        "en": "I leave home before seven.",
+        "es": "Salgo de casa antes de las siete."
+      },
+      "accepted": [
+        "Saio de casa antes das sete."
+      ],
+      "traps": [
+        {
+          "match": "Saio de casa antes das seis",
+          "note": {
+            "en": "Sete is seven.",
+            "es": "Sete es siete."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some common verbs change in eu: saio (sair), durmo (dormir), leio (ler), ponho (pôr).",
+          "es": "Algunos verbos frecuentes cambian con eu: saio, durmo, leio, ponho."
+        },
+        "example": {
+          "target": "Saio às oito.",
+          "native": {
+            "en": "I leave at eight.",
+            "es": "Salgo a las ocho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A que horas você se deita?",
+      "native": {
+        "en": "What time do you go to bed?",
+        "es": "¿A qué hora te acuestas?"
+      },
+      "accepted": [
+        "A que horas você se deita?"
+      ],
+      "traps": [
+        {
+          "match": "A que horas você se deixa",
+          "note": {
+            "en": "Deitar is to lie down.",
+            "es": "Deitar es acostarse."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Eu me levanto cedo.",
+          "native": {
+            "en": "I get up early.",
+            "es": "Me levanto temprano."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Faço academia três vezes por semana.",
+      "native": {
+        "en": "I go to the gym three times a week.",
+        "es": "Voy al gimnasio tres veces por semana."
+      },
+      "accepted": [
+        "Faço academia três vezes por semana."
+      ],
+      "traps": [
+        {
+          "match": "Faço academia três vez por semana",
+          "note": {
+            "en": "Plural: vezes.",
+            "es": "Plural: vezes."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Fazer is irregular: eu faço, você faz, nós fazemos, eles fazem.",
+          "es": "Fazer es irregular: eu faço, você faz, nós fazemos, eles fazem."
+        },
+        "example": {
+          "target": "O que você faz?",
+          "native": {
+            "en": "What do you do?",
+            "es": "¿Qué haces?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Como você se chama?",
+      "native": {
+        "en": "What's your name?",
+        "es": "¿Cómo te llamas?"
+      },
+      "why": {
+        "rule": {
+          "en": "Some verbs take a pronoun: eu me levanto, você se levanta, nós nos levantamos.",
+          "es": "Algunos verbos llevan pronombre: eu me levanto, você se levanta, nós nos levantamos."
+        },
+        "example": {
+          "target": "Ela se veste.",
+          "native": {
+            "en": "She gets dressed.",
+            "es": "Ella se viste."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Depois de trabalhar, eu descanso.",
+      "native": {
+        "en": "After work, I rest.",
+        "es": "Después de trabajar, descanso."
+      },
+      "why": {
+        "rule": {
+          "en": "Antes de and depois de are followed by the infinitive.",
+          "es": "Antes de y depois de van seguidos de infinitivo."
+        },
+        "example": {
+          "target": "Depois de jantar, leio.",
+          "native": {
+            "en": "After dinner, I read.",
+            "es": "Después de cenar, leo."
+          }
+        }
+      }
+    }
+  ]
+}

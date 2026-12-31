@@ -78,7 +78,7 @@ describe.each(variants(readdirSync(root, { recursive: true, encoding: 'utf8' }).
       for (const a of ex.accepted.flatMap(expand)) expect(grade(a).correct, `${ex.id}: ${a}`).toBe(true)
       for (const t of ex.traps) for (const m of expand(t.match)) expect(grade(m).note, `${ex.id}: ${m}`).toBe(t.note)
     }
-  })
+  }, 20_000)
 })
 
 describe('ditado', () => {
@@ -100,5 +100,23 @@ describe('lacuna com elisão', () => {
     const unit = unitSchema.parse(read('fr/a1/unidade-4.json', 'pt'))
     const ex = unit.lessons.flatMap((l) => l.exercises).find((e) => e.type === 'gap' && e.accepted[0] === "s'")!
     expect(summary(ex).text).toBe("Il s'habille à sept heures.")
+  })
+})
+
+// Quem estuda em espanhol não pode receber significado nem resposta só em inglês (aconteceu no B2).
+describe('curso de português: tudo que se lê em outro idioma existe em inglês e espanhol', () => {
+  const both = (v: unknown) => !!v && typeof v === 'object' && !!(v as { en?: string }).en && !!(v as { es?: string }).es
+  const pt = Object.entries(import.meta.glob<string>('/content/pt/*/*.json', { eager: true, query: '?raw', import: 'default' }))
+  it.each(pt)('%s', (path, raw) => {
+    const d = JSON.parse(raw) as { vocabulary?: { term: string; native: unknown }[]; lessons?: { exercises: Record<string, unknown>[] }[]; questions?: Record<string, unknown>[] }
+    const missing: string[] = []
+    for (const v of d.vocabulary ?? []) if (!both(v.native)) missing.push(v.term)
+    for (const e of [...(d.lessons ?? []).flatMap((l) => l.exercises), ...(d.questions ?? [])]) {
+      if (e.native !== undefined && !both(e.native)) missing.push(`${e.id} native`)
+      if (e.type === 'translate' && e.to === 'native' && !(e.accepted as unknown[]).every(both)) missing.push(`${e.id} accepted`)
+      // No A1 há pares de português com português (eu/sou, tô/estou).
+      if (e.type === 'match' && !path.includes('/a1/') && !(e.pairs as { b: unknown }[]).every((p) => both(p.b))) missing.push(`${e.id} pairs`)
+    }
+    expect(missing).toEqual([])
   })
 })

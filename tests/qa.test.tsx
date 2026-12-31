@@ -1,3 +1,4 @@
+import { guardDoubleActions } from '../src/guard'
 /** Um teste por bug encontrado na rodada de QA, mais os cenários que já passavam. */
 import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
@@ -55,6 +56,20 @@ describe('bug 1: toque duplo', () => {
     await new Promise((r) => setTimeout(r, 450))
     fireEvent.click(screen.getByRole('button', { name: 'Continuar' }), { detail: 1, clientX: 182, clientY: 501 })
     expect(screen.queryByRole('heading', { name: 'Por que errei?' })).toBeNull()
+  })
+  it('no banco de palavras, outra palavra tocada logo em seguida no mesmo ponto vale', () => {
+    const off = guardDoubleActions()
+    const hits: string[] = []
+    const [um, dois, fora] = ['um', 'dois', 'fora'].map((w) => {
+      const b = document.body.appendChild(document.createElement('button'))
+      if (w !== 'fora') b.setAttribute('data-word', '')
+      b.addEventListener('click', () => hits.push(w))
+      return b
+    })
+    const at = { detail: 1, clientX: 40, clientY: 40 }
+    fireEvent.click(um!, at); fireEvent.click(um!, at); fireEvent.click(dois!, at); fireEvent.click(fora!, at)
+    expect(hits).toEqual(['um', 'dois'])
+    off(); um!.remove(); dois!.remove(); fora!.remove()
   })
   it('Enter segurado não repete a ação', async () => {
     await answerWrong()

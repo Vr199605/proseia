@@ -1,0 +1,836 @@
+{
+  "id": "it-b1-p1",
+  "lang": "it",
+  "level": "b1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "it-b1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Ieri sera un uomo camminava lungo il fiume quando ha visto un cigno in difficoltà. Ha chiamato subito i vigili del fuoco.",
+      "question": "O que o homem fez?",
+      "answer": "Chamou os bombeiros",
+      "wrong": [
+        {
+          "text": "Entrou no rio",
+          "note": "Ele telefonou."
+        },
+        {
+          "text": "Foi embora",
+          "note": "Chamou ajuda."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto para o cenário, passato prossimo para os fatos.",
+        "example": {
+          "target": "Camminavo e ho visto una volpe.",
+          "native": "Eu caminhava e vi uma raposa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Quando mio nonno è arrivato in Brasile, non aveva mai parlato portoghese e aveva lasciato tutto in Italia.",
+      "question": "O que é verdade sobre o avô?",
+      "answer": "Não falava português ao chegar",
+      "wrong": [
+        {
+          "text": "Já conhecia o Brasil",
+          "note": "O texto não diz isso."
+        },
+        {
+          "text": "Levou tudo consigo",
+          "note": "Aveva lasciato tutto."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Non avevamo visto niente.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Istruzioni",
+      "text": "Prima di accendere la macchina del caffè, controllate l'acqua. Dopo aver usato la macchina, spegnetela.",
+      "question": "O que fazer antes de ligar?",
+      "answer": "Verificar a água",
+      "wrong": [
+        {
+          "text": "Desligar",
+          "note": "Isso é depois."
+        },
+        {
+          "text": "Limpar",
+          "note": "Não se fala nisso."
+        }
+      ],
+      "why": {
+        "rule": "Prima di + infinitivo e dopo aver ou dopo essere + particípio.",
+        "example": {
+          "target": "Prima di uscire, ho chiuso la finestra.",
+          "native": "Antes de sair, fechei a janela."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Diario",
+      "text": "Appena ho aperto la porta, il cane è scappato in giardino e non voleva più rientrare.",
+      "question": "Quando o cachorro fugiu?",
+      "answer": "Assim que a porta abriu",
+      "wrong": [
+        {
+          "text": "De noite",
+          "note": "Não se fala no horário."
+        },
+        {
+          "text": "Antes de abrir",
+          "note": "Foi depois."
+        }
+      ],
+      "why": {
+        "rule": "Appena significa assim que; non appena reforça.",
+        "example": {
+          "target": "L'ho chiamata appena ho potuto.",
+          "native": "Liguei para ela assim que pude."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mentre ___, è arrivato un messaggio.",
+      "native": "Enquanto eu estudava, chegou uma mensagem.",
+      "options": [
+        "studiavo",
+        "studierò",
+        "studiato"
+      ],
+      "accepted": [
+        "studiavo"
+      ],
+      "traps": [
+        {
+          "match": "studierò",
+          "note": "É passado."
+        },
+        {
+          "match": "studiato",
+          "note": "Falta o auxiliar e o tempo certo é imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto para o cenário, passato prossimo para os fatos.",
+        "example": {
+          "target": "La strada era vuota, così ho corso.",
+          "native": "A rua estava vazia, então corri."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le ragazze ___ già uscite.",
+      "native": "As meninas já tinham saído.",
+      "options": [
+        "erano",
+        "avevano",
+        "era"
+      ],
+      "accepted": [
+        "erano"
+      ],
+      "traps": [
+        {
+          "match": "avevano",
+          "note": "Uscire usa essere."
+        },
+        {
+          "match": "era",
+          "note": "Sujeito plural."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato usa o mesmo auxiliar do passato prossimo; com essere há concordância.",
+        "example": {
+          "target": "Avevi dimenticato le chiavi.",
+          "native": "Você tinha esquecido as chaves."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dopo ___ visto il film, ne abbiamo parlato.",
+      "native": "Depois de ver o filme, falamos dele.",
+      "options": [
+        "aver",
+        "essere",
+        "di"
+      ],
+      "accepted": [
+        "aver"
+      ],
+      "traps": [
+        {
+          "match": "essere",
+          "note": "Vedere usa avere."
+        },
+        {
+          "match": "di",
+          "note": "Falta o auxiliar."
+        }
+      ],
+      "why": {
+        "rule": "Prima di + infinitivo e dopo aver ou dopo essere + particípio.",
+        "example": {
+          "target": "Dopo aver cenato, sono andati via.",
+          "native": "Depois de jantar, foram embora."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quelle scarpe? Le ho ___ a Milano.",
+      "native": "Aqueles sapatos? Comprei em Milão.",
+      "options": [
+        "comprate",
+        "comprato",
+        "comprati"
+      ],
+      "accepted": [
+        "comprate"
+      ],
+      "traps": [
+        {
+          "match": "comprato",
+          "note": "Com le: comprate."
+        },
+        {
+          "match": "comprati",
+          "note": "Scarpe é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Com lo, la, li, le antes, o particípio concorda.",
+        "example": {
+          "target": "Le foto le ha fatte mio zio.",
+          "native": "As fotos foram tiradas pelo meu tio."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual forma é o “tinha + particípio” do italiano?",
+      "answer": "trapassato prossimo",
+      "wrong": [
+        {
+          "text": "passato prossimo",
+          "note": "É o “fiz”, não o “tinha feito”."
+        },
+        {
+          "text": "imperfetto",
+          "note": "É o “fazia”."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Avevo già mangiato.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Prima di partire” quer dizer:",
+      "answer": "antes de partir",
+      "wrong": [
+        {
+          "text": "depois de partir",
+          "note": "Depois é dopo essere partito."
+        },
+        {
+          "text": "primeiro partir",
+          "note": "É uma preposição."
+        }
+      ],
+      "why": {
+        "rule": "Prima di + infinitivo e dopo aver ou dopo essere + particípio.",
+        "example": {
+          "target": "Dopo essere tornato, ha dormito.",
+          "native": "Depois de voltar, ele dormiu."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “assim que puder, eu escrevo”?",
+      "answer": "Appena posso, ti scrivo.",
+      "wrong": [
+        {
+          "text": "Prima di posso, ti scrivo.",
+          "note": "Prima di pede infinitivo."
+        },
+        {
+          "text": "Mentre posso, ti scrivo.",
+          "note": "Mentre é “enquanto”."
+        }
+      ],
+      "why": {
+        "rule": "Appena significa assim que; non appena reforça.",
+        "example": {
+          "target": "Non appena l'ho visto, ho capito.",
+          "native": "Assim que o vi, entendi."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non ho mai avuto visto una cosa così.",
+      "native": "Eu nunca tinha visto uma coisa assim.",
+      "accepted": [
+        "Non avevo mai visto una cosa così"
+      ],
+      "traps": [
+        {
+          "match": "Non ero mai visto una cosa così",
+          "note": "Vedere usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Era uscito prima di mezzogiorno.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ci avevamo alzati presto.",
+      "native": "Tínhamos nos levantado cedo.",
+      "accepted": [
+        "Ci eravamo alzati presto"
+      ],
+      "traps": [
+        {
+          "match": "Ci eravamo alzato presto",
+          "note": "Plural: alzati."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato usa o mesmo auxiliar do passato prossimo; com essere há concordância.",
+        "example": {
+          "target": "Lei era già partita.",
+          "native": "Ela já tinha partido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Durante mangiavamo, è suonato il campanello.",
+      "native": "Enquanto comíamos, a campainha tocou.",
+      "accepted": [
+        "Mentre mangiavamo, è suonato il campanello",
+        "Mentre mangiavamo, ha suonato il campanello"
+      ],
+      "traps": [
+        {
+          "match": "Mentre mangiavamo, è suonato la campanello",
+          "note": "Campanello é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Mentre + imperfetto mostra ações simultâneas ou interrompidas.",
+        "example": {
+          "target": "Mentre dormivi, ho riordinato tutto.",
+          "native": "Enquanto você dormia, arrumei tudo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Fazia sol quando saímos.",
+      "tokens": [
+        "C'era",
+        "il",
+        "sole",
+        "quando",
+        "siamo",
+        "usciti",
+        "faceva",
+        "abbiamo"
+      ],
+      "accepted": [
+        "C'era il sole quando siamo usciti"
+      ],
+      "traps": [
+        {
+          "match": "Faceva il sole quando siamo usciti",
+          "note": "Com sol: c'era il sole."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto para o cenário, passato prossimo para os fatos.",
+        "example": {
+          "target": "Era buio quando siamo arrivati.",
+          "native": "Estava escuro quando chegamos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Liguei assim que pude.",
+      "tokens": [
+        "Ho",
+        "chiamato",
+        "appena",
+        "ho",
+        "potuto",
+        "sono",
+        "posso"
+      ],
+      "accepted": [
+        "Ho chiamato appena ho potuto"
+      ],
+      "traps": [
+        {
+          "match": "Sono chiamato appena ho potuto",
+          "note": "Chiamare usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Appena significa assim que; non appena reforça.",
+        "example": {
+          "target": "Appena sono arrivato, ha cominciato a piovere.",
+          "native": "Assim que cheguei, começou a chover."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Antes de dormir, li um pouco.",
+      "tokens": [
+        "Prima",
+        "di",
+        "dormire",
+        "ho",
+        "letto",
+        "un",
+        "po'",
+        "che",
+        "dormito"
+      ],
+      "accepted": [
+        "Prima di dormire ho letto un po'"
+      ],
+      "traps": [
+        {
+          "match": "Prima che dormire ho letto un po'",
+          "note": "Antes de infinitivo: prima di."
+        }
+      ],
+      "why": {
+        "rule": "Prima di + infinitivo e dopo aver ou dopo essere + particípio.",
+        "example": {
+          "target": "Prima di uscire, ho chiuso la finestra.",
+          "native": "Antes de sair, fechei a janela."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "De repente, ele começou a rir.",
+      "accepted": [
+        "All'improvviso {ha cominciato|ha iniziato} a ridere",
+        "All'improvviso è scoppiato a ridere"
+      ],
+      "traps": [
+        {
+          "match": "All'improvviso ha cominciato ridere",
+          "note": "Cominciare pede a."
+        }
+      ],
+      "why": {
+        "rule": "Para ordenar a história: prima, poi, a un certo punto, all'improvviso, alla fine.",
+        "example": {
+          "target": "Prima ho chiamato.",
+          "native": "Primeiro liguei."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele tinha esquecido o meu nome.",
+      "accepted": [
+        "{Lui |}aveva dimenticato il mio nome",
+        "{Lui |}si era dimenticato {il mio|del mio} nome"
+      ],
+      "traps": [
+        {
+          "match": "Era dimenticato il mio nome",
+          "note": "Com objeto direto: aveva."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Non avevamo visto niente.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Enquanto ela falava, eu pensava em outra coisa.",
+      "accepted": [
+        "Mentre {lei |}parlava{,|} {io |}pensavo ad altro",
+        "Mentre {lei |}parlava{,|} {io |}pensavo a un'altra cosa"
+      ],
+      "traps": [
+        {
+          "match": "Durante lei parlava pensavo ad altro",
+          "note": "Antes de verbo: mentre."
+        }
+      ],
+      "why": {
+        "rule": "Mentre + imperfetto mostra ações simultâneas ou interrompidas.",
+        "example": {
+          "target": "Mentre uscivo, è squillato il telefono.",
+          "native": "Quando eu ia saindo, o telefone tocou."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No trabalho.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Perché non ha mandato il documento?"
+        }
+      ],
+      "answer": "Non avevo ancora ricevuto i dati.",
+      "wrong": [
+        {
+          "text": "Non ricevo ancora i dati domani.",
+          "note": "A pergunta é sobre o passado."
+        },
+        {
+          "text": "Non ero ancora ricevuto i dati.",
+          "note": "Ricevere usa avere."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Capisco."
+      },
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Avevo già mangiato.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Depois das férias.",
+      "lines": [
+        {
+          "who": "Zia",
+          "text": "Com'è finita la storia della valigia?"
+        }
+      ],
+      "answer": "Alla fine l'hanno ritrovata a Roma.",
+      "wrong": [
+        {
+          "text": "Prima la perderanno a Roma.",
+          "note": "A pergunta é sobre o fim, no passado."
+        },
+        {
+          "text": "Alla fine è ritrovato la valigia.",
+          "note": "Valigia é feminino e pede avere."
+        }
+      ],
+      "followUp": {
+        "who": "Zia",
+        "text": "Che fortuna!"
+      },
+      "why": {
+        "rule": "Para ordenar a história: prima, poi, a un certo punto, all'improvviso, alla fine.",
+        "example": {
+          "target": "All'improvviso la porta si è aperta.",
+          "native": "De repente a porta se abriu."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si erano conosciuti all'università.",
+      "accepted": [
+        "{Eles |}{tinham se conhecido|se conheceram} na {universidade|faculdade}"
+      ],
+      "traps": [
+        {
+          "match": "Eles vão se conhecer na universidade",
+          "note": "Si erano é passado."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Era uscito prima di mezzogiorno.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Appena ha finito di parlare, tutti hanno applaudito.",
+      "accepted": [
+        "{Assim que|Logo que|Mal} {ele |ela |}{terminou|acabou} de falar{,|} todos {aplaudiram|bateram palmas}"
+      ],
+      "traps": [
+        {
+          "match": "Antes de ele falar, todos aplaudiram",
+          "note": "Appena é “assim que”."
+        }
+      ],
+      "why": {
+        "rule": "Appena significa assim que; non appena reforça.",
+        "example": {
+          "target": "L'ho chiamata appena ho potuto.",
+          "native": "Liguei para ela assim que pude."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non ho risposto perché avevo il telefono in silenzio e stavo lavorando.",
+      "question": "Por que não atendeu?",
+      "answer": "Celular no silencioso",
+      "wrong": [
+        {
+          "text": "Celular sem bateria",
+          "note": "Ouça: in silenzio."
+        },
+        {
+          "text": "Estava dormindo",
+          "note": "Estava trabalhando."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto para o cenário, passato prossimo para os fatos.",
+        "example": {
+          "target": "Camminavo e ho visto una volpe.",
+          "native": "Eu caminhava e vi uma raposa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Siamo arrivati alle nove, ma il museo aveva già chiuso alle otto.",
+      "question": "A que horas o museu fechou?",
+      "answer": "Às oito",
+      "wrong": [
+        {
+          "text": "Às nove",
+          "note": "Às nove chegaram."
+        },
+        {
+          "text": "Às dez",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Non avevamo visto niente.",
+          "native": "Não tínhamos visto nada."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il vaso l'ha rotto il gatto, non io: ero in un'altra stanza.",
+      "question": "Quem quebrou o vaso?",
+      "answer": "O gato",
+      "wrong": [
+        {
+          "text": "A pessoa que fala",
+          "note": "Ela nega."
+        },
+        {
+          "text": "Não se sabe",
+          "note": "A frase diz quem."
+        }
+      ],
+      "why": {
+        "rule": "Com lo, la, li, le antes, o particípio concorda.",
+        "example": {
+          "target": "Questa canzone l'avevo imparata.",
+          "native": "Essa música eu a tinha aprendido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mi avevano detto che era tutto pronto.",
+      "native": "Tinham me dito que estava tudo pronto.",
+      "accepted": [
+        "Mi avevano detto che era tutto pronto."
+      ],
+      "traps": [
+        {
+          "match": "Mi hanno detto che era tutto pronto",
+          "note": "Avevano é “tinham”."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Avevo già mangiato.",
+          "native": "Eu já tinha comido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mentre uscivo, ho incontrato la vicina.",
+      "native": "Quando eu ia saindo, encontrei a vizinha.",
+      "accepted": [
+        "Mentre uscivo, ho incontrato la vicina."
+      ],
+      "traps": [
+        {
+          "match": "Mentre uscivo, ho incontrato il vicino",
+          "note": "Vicina é a vizinha."
+        }
+      ],
+      "why": {
+        "rule": "Mentre + imperfetto mostra ações simultâneas ou interrompidas.",
+        "example": {
+          "target": "Mentre cucinavo, lui leggeva.",
+          "native": "Enquanto eu cozinhava, ele lia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non appena sono entrato, hanno taciuto.",
+      "native": "Assim que entrei, se calaram.",
+      "accepted": [
+        "Non appena sono entrato, hanno taciuto."
+      ],
+      "traps": [
+        {
+          "match": "Non appena sono entrato, hanno ballato",
+          "note": "Taciuto é calaram."
+        }
+      ],
+      "why": {
+        "rule": "Appena significa assim que; non appena reforça.",
+        "example": {
+          "target": "Non appena l'ho visto, ho capito.",
+          "native": "Assim que o vi, entendi."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Me n'ero completamente dimenticato.",
+      "native": "Eu tinha me esquecido completamente disso.",
+      "why": {
+        "rule": "Trapassato prossimo: avevo ou ero + particípio. É o passado antes do passado.",
+        "example": {
+          "target": "Era uscito prima di mezzogiorno.",
+          "native": "Ele tinha saído antes do meio-dia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "E a quel punto, che cosa hai fatto?",
+      "native": "E aí, o que você fez?",
+      "why": {
+        "rule": "Para ordenar a história: prima, poi, a un certo punto, all'improvviso, alla fine.",
+        "example": {
+          "target": "Alla fine è andato tutto bene.",
+          "native": "No fim deu tudo certo."
+        }
+      }
+    }
+  ]
+}

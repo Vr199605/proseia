@@ -1,0 +1,836 @@
+{
+  "id": "it-b2-p6",
+  "lang": "it",
+  "level": "b2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-b2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera al giornale",
+      "text": "Sono convinto che le biblioteche debbano restare aperte la sera: è l'unico momento libero per chi lavora.",
+      "question": "O que o autor defende?",
+      "answer": "Bibliotecas abertas à noite",
+      "wrong": [
+        {
+          "text": "Fechá-las cedo",
+          "note": "É o contrário."
+        },
+        {
+          "text": "Mais livros",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "A mio avviso serve più tempo.",
+          "native": "A meu ver, é preciso mais tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Comunicato",
+      "text": "Poiché le adesioni superano i posti, sarà data precedenza ai residenti.",
+      "question": "Quem tem prioridade?",
+      "answer": "Os moradores",
+      "wrong": [
+        {
+          "text": "Quem chegar primeiro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Os de fora",
+          "note": "Moradores vêm antes."
+        }
+      ],
+      "why": {
+        "rule": "Causa formal: poiché, dato che, in quanto, a causa di.",
+        "example": {
+          "target": "Poiché i costi crescono, serve un piano.",
+          "native": "Como os custos crescem, é preciso um plano."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il fornitore ha alzato i prezzi; di conseguenza cercheremo alternative.",
+      "question": "O que farão?",
+      "answer": "Procurar alternativas",
+      "wrong": [
+        {
+          "text": "Pagar sem discutir",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Fechar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: pertanto, perciò, di conseguenza.",
+        "example": {
+          "target": "Perciò ho rifiutato.",
+          "native": "Por isso recusei."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Il treno diretto è stato soppresso, cosa che ha costretto i pendolari a cambiare due volte.",
+      "question": "Qual foi o efeito?",
+      "answer": "Duas baldeações",
+      "wrong": [
+        {
+          "text": "Viagem mais rápida",
+          "note": "É o contrário."
+        },
+        {
+          "text": "Passagem grátis",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Il che e cosa che retomam toda a frase anterior.",
+        "example": {
+          "target": "I prezzi scendono, il che ci aiuta.",
+          "native": "Os preços caem, o que nos ajuda."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sono convinto che loro ___ ragione. (avere)",
+      "native": "Estou convencido de que eles têm razão.",
+      "options": [
+        "abbiano",
+        "abbia",
+        "avessero"
+      ],
+      "accepted": [
+        "abbiano"
+      ],
+      "traps": [
+        {
+          "match": "abbia",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "avessero",
+          "note": "Principal no presente."
+        }
+      ],
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "Ritengo che sia utile.",
+          "native": "Considero que seja útil."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il server era fermo; di ___ non abbiamo lavorato.",
+      "native": "O servidor estava parado; em consequência, não trabalhamos.",
+      "options": [
+        "conseguenza",
+        "conseguenze",
+        "seguito"
+      ],
+      "accepted": [
+        "conseguenza"
+      ],
+      "traps": [
+        {
+          "match": "conseguenze",
+          "note": "A expressão é no singular."
+        },
+        {
+          "match": "seguito",
+          "note": "Di seguito é a seguir."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: pertanto, perciò, di conseguenza.",
+        "example": {
+          "target": "Di conseguenza i prezzi salgono.",
+          "native": "Em consequência, os preços sobem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Riguardo ___ orari, nulla cambia.",
+      "native": "Quanto aos horários, nada muda.",
+      "options": [
+        "agli",
+        "degli",
+        "ai"
+      ],
+      "accepted": [
+        "agli"
+      ],
+      "traps": [
+        {
+          "match": "degli",
+          "note": "Riguardo a."
+        },
+        {
+          "match": "ai",
+          "note": "Antes de vogal: agli."
+        }
+      ],
+      "why": {
+        "rule": "Temas: per quanto riguarda, in merito a, riguardo a.",
+        "example": {
+          "target": "Le scrivo in merito alla fattura.",
+          "native": "Escrevo a respeito da fatura."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La ___ del bilancio avverrà lunedì. (approvare)",
+      "native": "A aprovação do orçamento será na segunda.",
+      "options": [
+        "approvazione",
+        "approvare",
+        "approvata"
+      ],
+      "accepted": [
+        "approvazione"
+      ],
+      "traps": [
+        {
+          "match": "approvare",
+          "note": "Depois de la vem o nome."
+        },
+        {
+          "match": "approvata",
+          "note": "Falta o nome."
+        }
+      ],
+      "why": {
+        "rule": "O registro formal prefere o nome ao verbo: l'aumento, la riduzione, la scelta.",
+        "example": {
+          "target": "La scelta spetta a voi.",
+          "native": "A escolha cabe a vocês."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual expressão de causa está correta?",
+      "answer": "A causa del traffico.",
+      "wrong": [
+        {
+          "text": "A causa il traffico.",
+          "note": "A causa di."
+        },
+        {
+          "text": "A causa al traffico.",
+          "note": "A causa di."
+        }
+      ],
+      "why": {
+        "rule": "Causa formal: poiché, dato che, in quanto, a causa di.",
+        "example": {
+          "target": "Fu scelta in quanto esperta.",
+          "native": "Foi escolhida por ser especialista."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“In merito a” quer dizer:",
+      "answer": "a respeito de",
+      "wrong": [
+        {
+          "text": "por mérito de",
+          "note": "É expressão fixa."
+        },
+        {
+          "text": "apesar de",
+          "note": "Seria nonostante."
+        }
+      ],
+      "why": {
+        "rule": "Temas: per quanto riguarda, in merito a, riguardo a.",
+        "example": {
+          "target": "Ho dubbi riguardo al metodo.",
+          "native": "Tenho dúvidas quanto ao método."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual conectivo indica oposição?",
+      "answer": "invece",
+      "wrong": [
+        {
+          "text": "inoltre",
+          "note": "Soma."
+        },
+        {
+          "text": "perciò",
+          "note": "Consequência."
+        }
+      ],
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "D'altra parte, costa molto.",
+          "native": "Por outro lado, custa muito."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Secondo a mio avviso, è troppo presto.",
+      "native": "A meu ver, é cedo demais.",
+      "accepted": [
+        "A mio avviso, è troppo presto",
+        "Secondo me, è troppo presto"
+      ],
+      "traps": [
+        {
+          "match": "Secondo mio avviso, è troppo presto",
+          "note": "A mio avviso."
+        }
+      ],
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "Sono convinto che funzionerà.",
+          "native": "Estou convencido de que vai funcionar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Lui parte, mentre di io resto.",
+      "native": "Ele parte, enquanto eu fico.",
+      "accepted": [
+        "Lui parte, mentre io resto"
+      ],
+      "traps": [
+        {
+          "match": "Lui parte, mentre che io resto",
+          "note": "Mentre sem che nem di."
+        }
+      ],
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "Al contrario, è un vantaggio.",
+          "native": "Ao contrário, é uma vantagem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Perciò pioveva, restammo dentro. (causa)",
+      "native": "Como chovia, ficamos dentro.",
+      "accepted": [
+        "Poiché pioveva, restammo dentro",
+        "Siccome pioveva, restammo dentro",
+        "Dato che pioveva, restammo dentro"
+      ],
+      "traps": [
+        {
+          "match": "Quindi pioveva, restammo dentro",
+          "note": "Quindi é consequência."
+        }
+      ],
+      "why": {
+        "rule": "Causa formal: poiché, dato che, in quanto, a causa di.",
+        "example": {
+          "target": "Chiuso a causa dello sciopero.",
+          "native": "Fechado por causa da greve."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não estou totalmente convencido.",
+      "tokens": [
+        "Non",
+        "ne",
+        "sono",
+        "del",
+        "tutto",
+        "convinto",
+        "tutti",
+        "convinti"
+      ],
+      "accepted": [
+        "Non ne sono del tutto convinto"
+      ],
+      "traps": [
+        {
+          "match": "Non ne sono del tutti convinto",
+          "note": "Del tutto é fixo."
+        }
+      ],
+      "why": {
+        "rule": "Discordar com tato: capisco, però; mi permetta di; non del tutto.",
+        "example": {
+          "target": "Mi permetta di aggiungere una cosa.",
+          "native": "Permita-me acrescentar uma coisa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "A respeito da fatura, há um erro.",
+      "tokens": [
+        "In",
+        "merito",
+        "alla",
+        "fattura",
+        "c'è",
+        "un",
+        "errore",
+        "della",
+        "sono"
+      ],
+      "accepted": [
+        "In merito alla fattura c'è un errore"
+      ],
+      "traps": [
+        {
+          "match": "In merito della fattura c'è un errore",
+          "note": "In merito a."
+        }
+      ],
+      "why": {
+        "rule": "Temas: per quanto riguarda, in merito a, riguardo a.",
+        "example": {
+          "target": "Per quanto riguarda i costi, siamo pronti.",
+          "native": "No que diz respeito aos custos, estamos prontos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O crescimento das vendas continua.",
+      "tokens": [
+        "La",
+        "crescita",
+        "delle",
+        "vendite",
+        "continua",
+        "crescere",
+        "dei"
+      ],
+      "accepted": [
+        "La crescita delle vendite continua"
+      ],
+      "traps": [
+        {
+          "match": "Il crescita delle vendite continua",
+          "note": "Crescita é feminino."
+        }
+      ],
+      "why": {
+        "rule": "O registro formal prefere o nome ao verbo: l'aumento, la riduzione, la scelta.",
+        "example": {
+          "target": "L'aumento dei costi preoccupa.",
+          "native": "O aumento dos custos preocupa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A meu ver, a ideia é boa.",
+      "accepted": [
+        "{A mio avviso|A mio parere|Secondo me}{,|} l'idea è buona"
+      ],
+      "traps": [
+        {
+          "match": "A mio avviso, l'idea è bene",
+          "note": "Idea é buona."
+        }
+      ],
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "A mio avviso serve più tempo.",
+          "native": "A meu ver, é preciso mais tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por outro lado, há riscos.",
+      "accepted": [
+        "{D'altra parte|D'altro canto|Dall'altro lato}{,|} ci sono {dei |}rischi"
+      ],
+      "traps": [
+        {
+          "match": "Di altra parte, ci sono rischi",
+          "note": "D'altra parte."
+        }
+      ],
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "Lui approva, mentre io ho dubbi.",
+          "native": "Ele aprova, enquanto eu tenho dúvidas."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Por isso recusamos a oferta.",
+      "accepted": [
+        "{Perciò|Per questo|Pertanto|Quindi} abbiamo rifiutato l'offerta",
+        "{Perciò|Per questo|Pertanto|Quindi} rifiutiamo l'offerta"
+      ],
+      "traps": [
+        {
+          "match": "Perché abbiamo rifiutato l'offerta",
+          "note": "Perché aqui seria causa."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: pertanto, perciò, di conseguenza.",
+        "example": {
+          "target": "Pertanto proponiamo un rinvio.",
+          "native": "Portanto propomos um adiamento."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Debate na faculdade.",
+      "lines": [
+        {
+          "who": "Prof",
+          "text": "Siete d'accordo con l'autore?"
+        }
+      ],
+      "answer": "Solo in parte: la sua tesi mi pare debole sui dati.",
+      "wrong": [
+        {
+          "text": "Solo parte in domani autore io.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "D'accordo di sono con.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Prof",
+        "text": "Argomenti."
+      },
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "Ritengo che sia utile.",
+          "native": "Considero que seja útil."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Problema no escritório.",
+      "lines": [
+        {
+          "who": "Collega",
+          "text": "La stampante è rotta di nuovo."
+        }
+      ],
+      "answer": "Allora, di conseguenza, mandiamo tutto per email.",
+      "wrong": [
+        {
+          "text": "Allora poiché rotta ieri domani.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "Di conseguenza era funziona.",
+          "note": "Contraditório."
+        }
+      ],
+      "followUp": {
+        "who": "Collega",
+        "text": "Giusto."
+      },
+      "why": {
+        "rule": "Consequência: pertanto, perciò, di conseguenza.",
+        "example": {
+          "target": "Perciò ho rifiutato.",
+          "native": "Por isso recusei."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ha rifiutato l'incarico, il che è strano.",
+      "accepted": [
+        "{Ele |Ela |}{recusou|rejeitou} {o encargo|a incumbência|o cargo|a tarefa|a função}{,|} o que é {estranho|esquisito}"
+      ],
+      "traps": [
+        {
+          "match": "Aceitou o encargo, o que é normal",
+          "note": "Rifiutato é recusou."
+        }
+      ],
+      "why": {
+        "rule": "Il che e cosa che retomam toda a frase anterior.",
+        "example": {
+          "target": "Arrivò in ritardo, il che irritò tutti.",
+          "native": "Chegou atrasado, o que irritou todos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Pertanto chiediamo un incontro urgente.",
+      "accepted": [
+        "{Portanto|Por isso|Sendo assim|Assim}{,|} {nós |}{pedimos|solicitamos} {uma reunião|um encontro} urgente"
+      ],
+      "traps": [
+        {
+          "match": "Cancelamos a reunião",
+          "note": "Chiediamo é pedimos."
+        }
+      ],
+      "why": {
+        "rule": "Consequência: pertanto, perciò, di conseguenza.",
+        "example": {
+          "target": "Di conseguenza i prezzi salgono.",
+          "native": "Em consequência, os preços sobem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non abbiamo firmato a causa di una clausola sul rinnovo automatico.",
+      "question": "Por que não assinaram?",
+      "answer": "Por uma cláusula de renovação",
+      "wrong": [
+        {
+          "text": "Pelo preço",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Por falta de caneta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Causa formal: poiché, dato che, in quanto, a causa di.",
+        "example": {
+          "target": "Poiché i costi crescono, serve un piano.",
+          "native": "Como os custos crescem, é preciso um plano."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "In centro gli affitti salgono, in periferia invece restano fermi.",
+      "question": "Onde os aluguéis não mudam?",
+      "answer": "Na periferia",
+      "wrong": [
+        {
+          "text": "No centro",
+          "note": "Lá sobem."
+        },
+        {
+          "text": "Em lugar nenhum",
+          "note": "Na periferia."
+        }
+      ],
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "D'altra parte, costa molto.",
+          "native": "Por outro lado, custa muito."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Riguardo alla data, preferiremmo il venti, non il dodici.",
+      "question": "Que dia preferem?",
+      "answer": "20",
+      "wrong": [
+        {
+          "text": "12",
+          "note": "A frase nega."
+        },
+        {
+          "text": "22",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Temas: per quanto riguarda, in merito a, riguardo a.",
+        "example": {
+          "target": "Le scrivo in merito alla fattura.",
+          "native": "Escrevo a respeito da fatura."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ritengo sia opportuno aspettare.",
+      "native": "Considero que seja oportuno esperar.",
+      "accepted": [
+        "Ritengo sia opportuno aspettare."
+      ],
+      "traps": [
+        {
+          "match": "Ritengo sia opportuno aspettarlo",
+          "note": "Aspettare, sem pronome."
+        }
+      ],
+      "why": {
+        "rule": "Para abrir uma opinião: a mio avviso, ritengo che, sono convinto che.",
+        "example": {
+          "target": "Sono convinto che funzionerà.",
+          "native": "Estou convencido de que vai funcionar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mentre noi risparmiamo, loro spendono.",
+      "native": "Enquanto nós economizamos, eles gastam.",
+      "accepted": [
+        "Mentre noi risparmiamo, loro spendono."
+      ],
+      "traps": [
+        {
+          "match": "Mentre noi risparmiamo, loro spediscono",
+          "note": "Spendono é gastam."
+        }
+      ],
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "Al contrario, è un vantaggio.",
+          "native": "Ao contrário, é uma vantagem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il rinvio è stato deciso ieri sera.",
+      "native": "O adiamento foi decidido ontem à noite.",
+      "accepted": [
+        "Il rinvio è stato deciso ieri sera."
+      ],
+      "traps": [
+        {
+          "match": "Il rinvio è stato deriso ieri sera",
+          "note": "Deciso é decidido."
+        }
+      ],
+      "why": {
+        "rule": "O registro formal prefere o nome ao verbo: l'aumento, la riduzione, la scelta.",
+        "example": {
+          "target": "La riduzione dei tempi è possibile.",
+          "native": "A redução dos prazos é possível."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Dato che ci siamo tutti, possiamo cominciare.",
+      "native": "Já que estamos todos, podemos começar.",
+      "why": {
+        "rule": "Causa formal: poiché, dato che, in quanto, a causa di.",
+        "example": {
+          "target": "Fu scelta in quanto esperta.",
+          "native": "Foi escolhida por ser especialista."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "D'altra parte, non abbiamo scelta.",
+      "native": "Por outro lado, não temos escolha.",
+      "why": {
+        "rule": "Oposição: invece, mentre, al contrario, d'altra parte.",
+        "example": {
+          "target": "Lui approva, mentre io ho dubbi.",
+          "native": "Ele aprova, enquanto eu tenho dúvidas."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "id": "it-b2-p8",
+  "lang": "it",
+  "level": "b2",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "it-b2-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Ce la faremo solo se le città cambieranno il modo di muoversi, dice la ricercatrice.",
+      "question": "Qual é a condição?",
+      "answer": "Mudar o transporte nas cidades",
+      "wrong": [
+        {
+          "text": "Plantar mais",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Esperar",
+          "note": "Pede mudança."
+        }
+      ],
+      "why": {
+        "rule": "Farcela: conseguir.",
+        "example": {
+          "target": "Ce la faccio.",
+          "native": "Eu consigo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Blog",
+      "text": "All'inizio me la prendevo con chiunque sprecasse; ora preferisco spiegare.",
+      "question": "O que mudou?",
+      "answer": "Agora explica em vez de se irritar",
+      "wrong": [
+        {
+          "text": "Agora desperdiça",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Desistiu",
+          "note": "Continua explicando."
+        }
+      ],
+      "why": {
+        "rule": "Prendersela: ficar chateado, ofender-se.",
+        "example": {
+          "target": "Se l'è presa con me.",
+          "native": "Irritou-se comigo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Appello",
+      "text": "Chi ci tiene al parco venga domenica: servono braccia, non soldi.",
+      "question": "O que se pede?",
+      "answer": "Ajuda prática",
+      "wrong": [
+        {
+          "text": "Doações",
+          "note": "Não pedem dinheiro."
+        },
+        {
+          "text": "Silêncio",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Tenerci: fazer questão, importar-se muito.",
+        "example": {
+          "target": "Ci tengo molto.",
+          "native": "Faço muita questão."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Guida",
+      "text": "Per iscriversi ci vuole mezz'ora, ma per ricevere la conferma possono volerci settimane.",
+      "question": "O que demora mais?",
+      "answer": "A confirmação",
+      "wrong": [
+        {
+          "text": "A inscrição",
+          "note": "Leva meia hora."
+        },
+        {
+          "text": "O pagamento",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Metterci: levar tempo (pessoa). Volerci: ser necessário.",
+        "example": {
+          "target": "Ci metto un'ora.",
+          "native": "Levo uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Con la cucina me la ___ abbastanza bene. (cavare)",
+      "native": "Na cozinha eu me viro razoavelmente.",
+      "options": [
+        "cavo",
+        "cava",
+        "cavi"
+      ],
+      "accepted": [
+        "cavo"
+      ],
+      "traps": [
+        {
+          "match": "cava",
+          "note": "Sujeito: io."
+        },
+        {
+          "match": "cavi",
+          "note": "Sujeito: io."
+        }
+      ],
+      "why": {
+        "rule": "Cavarsela: virar-se, sair-se bem.",
+        "example": {
+          "target": "Te la caverai.",
+          "native": "Você vai se virar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I turisti se ne ___ andati a settembre.",
+      "native": "Os turistas foram embora em setembro.",
+      "options": [
+        "sono",
+        "hanno",
+        "è"
+      ],
+      "accepted": [
+        "sono"
+      ],
+      "traps": [
+        {
+          "match": "hanno",
+          "note": "Andarsene usa essere."
+        },
+        {
+          "match": "è",
+          "note": "Sujeito plural."
+        }
+      ],
+      "why": {
+        "rule": "Andarsene: ir embora.",
+        "example": {
+          "target": "Vattene!",
+          "native": "Vá embora!"
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il professore ci ha fatto ___ il progetto. (rifare)",
+      "native": "O professor nos fez refazer o projeto.",
+      "options": [
+        "rifare",
+        "rifatto",
+        "di rifare"
+      ],
+      "accepted": [
+        "rifare"
+      ],
+      "traps": [
+        {
+          "match": "rifatto",
+          "note": "Infinitivo."
+        },
+        {
+          "match": "di rifare",
+          "note": "Sem di."
+        }
+      ],
+      "why": {
+        "rule": "Fare + infinito: mandar ou fazer alguém fazer.",
+        "example": {
+          "target": "Hanno fatto chiudere il centro.",
+          "native": "Mandaram fechar o centro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Per cambiare le abitudini ci ___ tempo. (volere)",
+      "native": "Para mudar hábitos é preciso tempo.",
+      "options": [
+        "vuole",
+        "vogliono",
+        "mette"
+      ],
+      "accepted": [
+        "vuole"
+      ],
+      "traps": [
+        {
+          "match": "vogliono",
+          "note": "Tempo é singular."
+        },
+        {
+          "match": "mette",
+          "note": "Impessoal: volerci."
+        }
+      ],
+      "why": {
+        "rule": "Metterci: levar tempo (pessoa). Volerci: ser necessário.",
+        "example": {
+          "target": "Ci vuole un'ora.",
+          "native": "Leva uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperativo “vá embora” (tu) é:",
+      "answer": "vattene",
+      "wrong": [
+        {
+          "text": "vatti",
+          "note": "Falta ne."
+        },
+        {
+          "text": "andatene",
+          "note": "É para vocês."
+        }
+      ],
+      "why": {
+        "rule": "Andarsene: ir embora.",
+        "example": {
+          "target": "Me ne vado.",
+          "native": "Vou embora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Lascia stare” quer dizer:",
+      "answer": "deixa quieto",
+      "wrong": [
+        {
+          "text": "deixe ficar de pé",
+          "note": "É expressão."
+        },
+        {
+          "text": "vá embora",
+          "note": "Não é andarsene."
+        }
+      ],
+      "why": {
+        "rule": "Lasciare + infinito: deixar.",
+        "example": {
+          "target": "Lascia perdere.",
+          "native": "Deixa pra lá."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Mi sono fatto fare un preventivo” quer dizer:",
+      "answer": "pedi um orçamento",
+      "wrong": [
+        {
+          "text": "fiz o orçamento eu mesmo",
+          "note": "Outra pessoa fez."
+        },
+        {
+          "text": "recusei o orçamento",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Fare + infinito: mandar ou fazer alguém fazer.",
+        "example": {
+          "target": "Faccio riparare la bici.",
+          "native": "Mando consertar a bicicleta."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non ce la faccio di studiare con questo rumore.",
+      "native": "Não consigo estudar com esse barulho.",
+      "accepted": [
+        "Non ce la faccio a studiare con questo rumore"
+      ],
+      "traps": [
+        {
+          "match": "Non ce la faccio per studiare con questo rumore",
+          "note": "Farcela a."
+        }
+      ],
+      "why": {
+        "rule": "Farcela: conseguir.",
+        "example": {
+          "target": "Non ce l'ho fatta.",
+          "native": "Não consegui."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non te la prendi!",
+      "native": "Não se chateie!",
+      "accepted": [
+        "Non te la prendere",
+        "Non prendertela"
+      ],
+      "traps": [
+        {
+          "match": "Non prenditela",
+          "note": "Negativo de tu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Prendersela: ficar chateado, ofender-se.",
+        "example": {
+          "target": "Se la prende per poco.",
+          "native": "Ofende-se por pouco."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nonostante tutto, me la ho cavata.",
+      "native": "Apesar de tudo, me virei.",
+      "accepted": [
+        "Nonostante tutto, me la sono cavata"
+      ],
+      "traps": [
+        {
+          "match": "Nonostante tutto, me la sono cavato",
+          "note": "Concorda: cavata."
+        }
+      ],
+      "why": {
+        "rule": "Cavarsela: virar-se, sair-se bem.",
+        "example": {
+          "target": "Me la cavo.",
+          "native": "Eu me viro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela foi embora sem se despedir.",
+      "tokens": [
+        "Se",
+        "n'è",
+        "andata",
+        "senza",
+        "salutare",
+        "ha",
+        "di"
+      ],
+      "accepted": [
+        "Se n'è andata senza salutare"
+      ],
+      "traps": [
+        {
+          "match": "Se n'ha andata senza salutare",
+          "note": "Essere."
+        }
+      ],
+      "why": {
+        "rule": "Andarsene: ir embora.",
+        "example": {
+          "target": "Vattene!",
+          "native": "Vá embora!"
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Deixe os outros falarem.",
+      "tokens": [
+        "Lascia",
+        "parlare",
+        "gli",
+        "altri",
+        "che",
+        "parlano"
+      ],
+      "accepted": [
+        "Lascia parlare gli altri"
+      ],
+      "traps": [
+        {
+          "match": "Lascia che parlano gli altri",
+          "note": "Infinitivo ou congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Lasciare + infinito: deixar.",
+        "example": {
+          "target": "Lasciami parlare.",
+          "native": "Deixe-me falar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Importamo-nos muito com o ambiente.",
+      "tokens": [
+        "Ci",
+        "teniamo",
+        "molto",
+        "all'ambiente",
+        "di",
+        "ne"
+      ],
+      "accepted": [
+        "Ci teniamo molto all'ambiente"
+      ],
+      "traps": [
+        {
+          "match": "Ci teniamo molto dell'ambiente",
+          "note": "Tenerci a."
+        }
+      ],
+      "why": {
+        "rule": "Tenerci: fazer questão, importar-se muito.",
+        "example": {
+          "target": "Ci tiene all'ambiente.",
+          "native": "Importa-se com o ambiente."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "São necessários muitos anos.",
+      "accepted": [
+        "Ci vogliono {molti|tanti} anni"
+      ],
+      "traps": [
+        {
+          "match": "Ci vuole molti anni",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Metterci: levar tempo (pessoa). Volerci: ser necessário.",
+        "example": {
+          "target": "Ci vogliono soldi.",
+          "native": "É preciso dinheiro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não se chateie comigo.",
+      "accepted": [
+        "Non te la prendere con me",
+        "Non prendertela con me"
+      ],
+      "traps": [
+        {
+          "match": "Non prenditela con me",
+          "note": "Negativo: non prendertela."
+        }
+      ],
+      "why": {
+        "rule": "Prendersela: ficar chateado, ofender-se.",
+        "example": {
+          "target": "Se l'è presa con me.",
+          "native": "Irritou-se comigo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meus pais me deixaram escolher o curso.",
+      "accepted": [
+        "I miei {genitori |}mi hanno lasciato scegliere il corso{ di laurea|}"
+      ],
+      "traps": [
+        {
+          "match": "I miei genitori mi hanno lasciato di scegliere il corso",
+          "note": "Sem di."
+        }
+      ],
+      "why": {
+        "rule": "Lasciare + infinito: deixar.",
+        "example": {
+          "target": "Non lo lascio partire.",
+          "native": "Não o deixo partir."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No fim da festa.",
+      "lines": [
+        {
+          "who": "Luca",
+          "text": "Te ne vai già?"
+        }
+      ],
+      "answer": "Sì, domani mi sveglio presto.",
+      "wrong": [
+        {
+          "text": "Sì, mi vado domani ieri.",
+          "note": "Andarsene: me ne vado."
+        },
+        {
+          "text": "No, se ne vado.",
+          "note": "Para eu: me ne."
+        }
+      ],
+      "followUp": {
+        "who": "Luca",
+        "text": "Peccato."
+      },
+      "why": {
+        "rule": "Andarsene: ir embora.",
+        "example": {
+          "target": "Me ne vado.",
+          "native": "Vou embora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convite.",
+      "lines": [
+        {
+          "who": "Ada",
+          "text": "Vieni alla mia discussione di laurea?"
+        }
+      ],
+      "answer": "Certo, ci tengo moltissimo.",
+      "wrong": [
+        {
+          "text": "Certo, tengo di molto domani.",
+          "note": "Falta ci."
+        },
+        {
+          "text": "Ci tengo di lei io.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Ada",
+        "text": "Mi fa piacere."
+      },
+      "why": {
+        "rule": "Tenerci: fazer questão, importar-se muito.",
+        "example": {
+          "target": "Ci tenevo a dirlo.",
+          "native": "Fazia questão de dizer."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ci tenevo a dirtelo di persona.",
+      "accepted": [
+        "{Eu queria muito|Eu fazia questão de|Fazia questão de|Queria muito} {te dizer isso|dizer isso a você|contar isso pessoalmente|te contar isso}{ pessoalmente|}"
+      ],
+      "traps": [
+        {
+          "match": "Eu tinha dito isso em pessoa",
+          "note": "Ci tenevo é fazia questão."
+        }
+      ],
+      "why": {
+        "rule": "Tenerci: fazer questão, importar-se muito.",
+        "example": {
+          "target": "Ci tengo molto.",
+          "native": "Faço muita questão."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Quanto ci avete messo?",
+      "accepted": [
+        "{Quanto tempo vocês levaram|Quanto vocês demoraram|Quanto tempo vocês demoraram|Quanto tempo levaram|Quanto demoraram}"
+      ],
+      "traps": [
+        {
+          "match": "Quanto vocês pagaram?",
+          "note": "Metterci é levar tempo."
+        }
+      ],
+      "why": {
+        "rule": "Metterci: levar tempo (pessoa). Volerci: ser necessário.",
+        "example": {
+          "target": "Ci metto un'ora.",
+          "native": "Levo uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il comune ha fatto installare pannelli sulle scuole, e con il risparmio ha potuto ridurre la mensa per le famiglie.",
+      "question": "O que a economia permitiu?",
+      "answer": "Baratear a merenda",
+      "wrong": [
+        {
+          "text": "Fechar escolas",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Comprar ônibus",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Fare + infinito: mandar ou fazer alguém fazer.",
+        "example": {
+          "target": "Mi fa ridere.",
+          "native": "Me faz rir."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il padrone di casa non mi lascia tenere il gatto, quindi cercherò un altro alloggio.",
+      "question": "Por que vai se mudar?",
+      "answer": "Não pode ter o gato",
+      "wrong": [
+        {
+          "text": "O aluguel subiu",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O gato fugiu",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Lasciare + infinito: deixar.",
+        "example": {
+          "target": "Lascia perdere.",
+          "native": "Deixa pra lá."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ci tengo a precisare che non siamo contro il turismo, ma contro chi lascia rifiuti.",
+      "question": "Contra quem são?",
+      "answer": "Quem deixa lixo",
+      "wrong": [
+        {
+          "text": "Todos os turistas",
+          "note": "A frase nega."
+        },
+        {
+          "text": "A prefeitura",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Tenerci: fazer questão, importar-se muito.",
+        "example": {
+          "target": "Ci tiene all'ambiente.",
+          "native": "Importa-se com o ambiente."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Fammi sapere se vi serve una mano.",
+      "native": "Me avise se precisarem de ajuda.",
+      "accepted": [
+        "Fammi sapere se vi serve una mano."
+      ],
+      "traps": [
+        {
+          "match": "Fammi sapere se ti serve una mano",
+          "note": "Vi é vocês."
+        }
+      ],
+      "why": {
+        "rule": "Fare + infinito: mandar ou fazer alguém fazer.",
+        "example": {
+          "target": "Hanno fatto chiudere il centro.",
+          "native": "Mandaram fechar o centro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Me ne sarei andato, ma sono rimasto.",
+      "native": "Eu teria ido embora, mas fiquei.",
+      "accepted": [
+        "Me ne sarei andato, ma sono rimasto."
+      ],
+      "traps": [
+        {
+          "match": "Me ne sono andato, ma sono rimasto",
+          "note": "Sarei andato é teria ido."
+        }
+      ],
+      "why": {
+        "rule": "Andarsene: ir embora.",
+        "example": {
+          "target": "Se n'è andata.",
+          "native": "Ela foi embora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non se la sono presa affatto.",
+      "native": "Não ficaram nada chateados.",
+      "accepted": [
+        "Non se la sono presa affatto."
+      ],
+      "traps": [
+        {
+          "match": "Non se la sono presa affetto",
+          "note": "Affatto é de modo algum."
+        }
+      ],
+      "why": {
+        "rule": "Prendersela: ficar chateado, ofender-se.",
+        "example": {
+          "target": "Se la prende per poco.",
+          "native": "Ofende-se por pouco."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ci vuole un po' di pazienza.",
+      "native": "É preciso um pouco de paciência.",
+      "why": {
+        "rule": "Metterci: levar tempo (pessoa). Volerci: ser necessário.",
+        "example": {
+          "target": "Ci vuole un'ora.",
+          "native": "Leva uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Con i bambini se la cava benissimo.",
+      "native": "Com crianças se sai muito bem.",
+      "why": {
+        "rule": "Cavarsela: virar-se, sair-se bem.",
+        "example": {
+          "target": "Se l'è cavata bene.",
+          "native": "Saiu-se bem."
+        }
+      }
+    }
+  ]
+}

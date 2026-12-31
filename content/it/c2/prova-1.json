@@ -1,0 +1,831 @@
+{
+  "id": "it-c2-p1",
+  "lang": "it",
+  "level": "c2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "it-c2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Mi hanno dato del cocciuto; preferisco pensare di essere uno che non si arrende alla prima porta chiusa.",
+      "question": "Como a pessoa se vê?",
+      "answer": "Persistente",
+      "wrong": [
+        {
+          "text": "Teimosa sem razão",
+          "note": "Rejeita o rótulo."
+        },
+        {
+          "text": "Desistente",
+          "note": "Não desiste."
+        }
+      ],
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo parsimonioso",
+          "native": "um homem econômico (elogio)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Lo stabilimento osserverà una pausa produttiva a tempo indeterminato.",
+      "question": "O que provavelmente acontece?",
+      "answer": "A fábrica para sem data de volta",
+      "wrong": [
+        {
+          "text": "Férias de uma semana",
+          "note": "Sem prazo."
+        },
+        {
+          "text": "Aumento de produção",
+          "note": "É pausa."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo suaviza o que é duro.",
+        "example": {
+          "target": "È venuto a mancare.",
+          "native": "Ele faleceu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbale",
+      "text": "Il consigliere non ha mosso obiezioni, limitandosi a chiedere un rinvio.",
+      "question": "O que ele fez?",
+      "answer": "Pediu adiamento",
+      "wrong": [
+        {
+          "text": "Contestou tudo",
+          "note": "Não fez objeções."
+        },
+        {
+          "text": "Prestou queixa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "nutrire dubbi",
+          "native": "ter dúvidas"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Lungi dall'essere una resa, il mio ritiro è una scelta a lungo meditata.",
+      "question": "O que é a saída?",
+      "answer": "Uma decisão pensada",
+      "wrong": [
+        {
+          "text": "Uma rendição",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Um impulso",
+          "note": "Foi meditada."
+        }
+      ],
+      "why": {
+        "rule": "Lungi da, tutt'altro che e men che meno negam com força.",
+        "example": {
+          "target": "È tutt'altro che ovvio.",
+          "native": "Está longe de ser óbvio."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Vuole sempre l'ultima parola: è davvero ___.",
+      "native": "Quer sempre a última palavra: é mesmo cabeça-dura.",
+      "options": [
+        "cocciuto",
+        "schivo",
+        "pavido"
+      ],
+      "accepted": [
+        "cocciuto"
+      ],
+      "traps": [
+        {
+          "match": "schivo",
+          "note": "Schivo é reservado."
+        },
+        {
+          "match": "pavido",
+          "note": "Pavido é medroso."
+        }
+      ],
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo tirchio",
+          "native": "um homem pão-duro (crítica)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il gesto ha ___ molta curiosità.",
+      "native": "O gesto despertou muita curiosidade.",
+      "options": [
+        "destato",
+        "sporto",
+        "nutrito"
+      ],
+      "accepted": [
+        "destato"
+      ],
+      "traps": [
+        {
+          "match": "sporto",
+          "note": "Vai com denuncia."
+        },
+        {
+          "match": "nutrito",
+          "note": "Nutre-se, não se desperta."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "muovere una critica",
+          "native": "fazer uma crítica"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La sua assenza è stata quanto ___ inopportuna.",
+      "native": "A ausência dele foi mais inoportuna do que nunca.",
+      "options": [
+        "mai",
+        "sempre",
+        "molto"
+      ],
+      "accepted": [
+        "mai"
+      ],
+      "traps": [
+        {
+          "match": "sempre",
+          "note": "A expressão é quanto mai."
+        },
+        {
+          "match": "molto",
+          "note": "A expressão é quanto mai."
+        }
+      ],
+      "why": {
+        "rule": "Intensificadores elegantes substituem molto.",
+        "example": {
+          "target": "oltremodo lieto",
+          "native": "extremamente contente"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La faccenda è ___ delicata. (um tanto)",
+      "native": "O assunto é um tanto delicado.",
+      "options": [
+        "alquanto",
+        "alquanta",
+        "alquanti"
+      ],
+      "accepted": [
+        "alquanto"
+      ],
+      "traps": [
+        {
+          "match": "alquanta",
+          "note": "Advérbio invariável."
+        },
+        {
+          "match": "alquanti",
+          "note": "Advérbio invariável."
+        }
+      ],
+      "why": {
+        "rule": "Alquanto, piuttosto, un che di graduam com nuance.",
+        "example": {
+          "target": "Ha un che di teatrale.",
+          "native": "Tem um quê de teatral."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Si è spento serenamente” refere-se a:",
+      "answer": "uma morte tranquila",
+      "wrong": [
+        {
+          "text": "um aparelho desligado",
+          "note": "Aqui é pessoa."
+        },
+        {
+          "text": "um cochilo",
+          "note": "É eufemismo para morrer."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo suaviza o que é duro.",
+        "example": {
+          "target": "È un diversamente puntuale.",
+          "native": "É um pontual à sua maneira."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Quantomeno” equivale a:",
+      "answer": "pelo menos",
+      "wrong": [
+        {
+          "text": "no máximo",
+          "note": "Seria tutt'al più."
+        },
+        {
+          "text": "muito menos",
+          "note": "Seria men che meno."
+        }
+      ],
+      "why": {
+        "rule": "Tutt'al più, se non altro e quantomeno ajustam o alcance.",
+        "example": {
+          "target": "Quantomeno avvisi.",
+          "native": "Ao menos avise."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Quem se ofende por qualquer coisa é:",
+      "answer": "suscettibile",
+      "wrong": [
+        {
+          "text": "sensibile",
+          "note": "Sensível não implica ofender-se."
+        },
+        {
+          "text": "sensato",
+          "note": "É ajuizado."
+        }
+      ],
+      "why": {
+        "rule": "Pares parecidos não são intercambiáveis.",
+        "example": {
+          "target": "la sensibilità",
+          "native": "a sensibilidade"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "È un uomo oculata.",
+      "native": "É um homem criterioso.",
+      "accepted": [
+        "È un uomo oculato"
+      ],
+      "traps": [
+        {
+          "match": "È uno uomo oculato",
+          "note": "Un uomo."
+        }
+      ],
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo parsimonioso",
+          "native": "um homem econômico (elogio)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ha sporgiuto denuncia.",
+      "native": "Prestou queixa.",
+      "accepted": [
+        "Ha sporto denuncia"
+      ],
+      "traps": [
+        {
+          "match": "È sporto denuncia",
+          "note": "Auxiliar avere."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "sporgere denuncia",
+          "native": "prestar queixa"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non mi scuso, meno che men oggi.",
+      "native": "Não me desculpo, muito menos hoje.",
+      "accepted": [
+        "Non mi scuso, men che meno oggi"
+      ],
+      "traps": [
+        {
+          "match": "Non mi scuso, meno che meno mai oggi",
+          "note": "Men che meno."
+        }
+      ],
+      "why": {
+        "rule": "Lungi da, tutt'altro che e men che meno negam com força.",
+        "example": {
+          "target": "Lungi da me giudicare.",
+          "native": "Longe de mim julgar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ninguém levantou objeções.",
+      "tokens": [
+        "Nessuno",
+        "ha",
+        "mosso",
+        "obiezioni",
+        "mosse",
+        "sporto"
+      ],
+      "accepted": [
+        "Nessuno ha mosso obiezioni"
+      ],
+      "traps": [
+        {
+          "match": "Nessuno ha mosse obiezioni",
+          "note": "Particípio: mosso."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "nutrire dubbi",
+          "native": "ter dúvidas"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Isso está longe de ser óbvio.",
+      "tokens": [
+        "Questo",
+        "è",
+        "tutt'altro",
+        "che",
+        "ovvio",
+        "tutto",
+        "lontano"
+      ],
+      "accepted": [
+        "Questo è tutt'altro che ovvio"
+      ],
+      "traps": [
+        {
+          "match": "Questo è tutto altro che ovvio",
+          "note": "Tutt'altro."
+        }
+      ],
+      "why": {
+        "rule": "Lungi da, tutt'altro che e men che meno negam com força.",
+        "example": {
+          "target": "Non mi scuso, men che meno oggi.",
+          "native": "Não me desculpo, muito menos hoje."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Digamos que não é o forte dele.",
+      "tokens": [
+        "Diciamo",
+        "che",
+        "non",
+        "è",
+        "il",
+        "suo",
+        "forte",
+        "sua",
+        "forza"
+      ],
+      "accepted": [
+        "Diciamo che non è il suo forte"
+      ],
+      "traps": [
+        {
+          "match": "Diciamo che non è la sua forte",
+          "note": "Il suo forte."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo suaviza o que é duro.",
+        "example": {
+          "target": "Lo hanno messo in mobilità.",
+          "native": "Foi afastado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O fato desperta suspeitas.",
+      "accepted": [
+        "Il fatto desta {dei |}sospetti"
+      ],
+      "traps": [
+        {
+          "match": "Il fatto detta sospetti",
+          "note": "Desta é desperta."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "muovere una critica",
+          "native": "fazer uma crítica"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É uma prosa empolada.",
+      "accepted": [
+        "È una prosa ampollosa"
+      ],
+      "traps": [
+        {
+          "match": "È una prosa ampolloso",
+          "note": "Feminino."
+        }
+      ],
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo tirchio",
+          "native": "um homem pão-duro (crítica)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ao menos tentou.",
+      "accepted": [
+        "Se non altro{,|} ci ha provato",
+        "Quantomeno ci ha provato"
+      ],
+      "traps": [
+        {
+          "match": "Se non altro, ci è provato",
+          "note": "Provare: ha provato."
+        }
+      ],
+      "why": {
+        "rule": "Tutt'al più, se non altro e quantomeno ajustam o alcance.",
+        "example": {
+          "target": "Tutt'al più rimandiamo.",
+          "native": "Na pior hipótese, adiamos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o vizinho.",
+      "lines": [
+        {
+          "who": "Pia",
+          "text": "Il vicino non saluta mai nessuno."
+        }
+      ],
+      "answer": "Non è scortese: è soltanto schivo.",
+      "wrong": [
+        {
+          "text": "Schivo salutare nessuno domani.",
+          "note": "Sem verbo conjugado."
+        },
+        {
+          "text": "È tirchio di saluto parlare.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Pia",
+        "text": "Sarà."
+      },
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo oculato",
+          "native": "um homem criterioso (elogio)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Dúvida antes de pedir.",
+      "lines": [
+        {
+          "who": "Teo",
+          "text": "E se il capo dice di no?"
+        }
+      ],
+      "answer": "Tutt'al più resta tutto com'è.",
+      "wrong": [
+        {
+          "text": "Più tutto restare domani.",
+          "note": "Falta a expressão."
+        },
+        {
+          "text": "Se non altro di no lui ieri.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Teo",
+        "text": "Allora chiedo."
+      },
+      "why": {
+        "rule": "Tutt'al più, se non altro e quantomeno ajustam o alcance.",
+        "example": {
+          "target": "Se non altro ci ha provato.",
+          "native": "Ao menos tentou."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La sua nomina ha suscitato non poche polemiche.",
+      "accepted": [
+        "{A nomeação dele|A nomeação dela|Sua nomeação|A sua nomeação} {gerou|provocou|suscitou|causou} {não poucas polêmicas|muitas polêmicas|bastante polêmica|muita polêmica}"
+      ],
+      "traps": [
+        {
+          "match": "A nomeação não gerou polêmica",
+          "note": "Non poche é muitas."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "sporgere denuncia",
+          "native": "prestar queixa"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non è esattamente un mostro di simpatia.",
+      "accepted": [
+        "{Não é exatamente|Ele não é exatamente|Ela não é exatamente|Não é propriamente} {um poço de simpatia|um exemplo de simpatia|a simpatia em pessoa|muito simpático|muito simpática}"
+      ],
+      "traps": [
+        {
+          "match": "É um monstro simpático",
+          "note": "É ironia: antipático."
+        }
+      ],
+      "why": {
+        "rule": "O eufemismo suaviza o que é duro.",
+        "example": {
+          "target": "È venuto a mancare.",
+          "native": "Ele faleceu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Prodigo di consigli e avaro di aiuti: così lo descrivono i colleghi.",
+      "question": "O que ele oferece pouco?",
+      "answer": "Ajuda",
+      "wrong": [
+        {
+          "text": "Conselhos",
+          "note": "Dá muitos."
+        },
+        {
+          "text": "Críticas",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Sinônimos diferem pela conotação.",
+        "example": {
+          "target": "un uomo parsimonioso",
+          "native": "um homem econômico (elogio)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il ritardo, per quanto contenuto, ha destato l'irritazione del cliente, che ora muove accuse all'intera squadra.",
+      "question": "Quem é acusado?",
+      "answer": "Toda a equipe",
+      "wrong": [
+        {
+          "text": "Só o responsável",
+          "note": "A equipe inteira."
+        },
+        {
+          "text": "O cliente",
+          "note": "Ele acusa."
+        }
+      ],
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "nutrire dubbi",
+          "native": "ter dúvidas"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non sarà un capolavoro, ma se non altro non annoia.",
+      "question": "O que se reconhece na obra?",
+      "answer": "Não é entediante",
+      "wrong": [
+        {
+          "text": "É uma obra-prima",
+          "note": "Nega isso."
+        },
+        {
+          "text": "É chata",
+          "note": "Não entedia."
+        }
+      ],
+      "why": {
+        "rule": "Tutt'al più, se non altro e quantomeno ajustam o alcance.",
+        "example": {
+          "target": "Quantomeno avvisi.",
+          "native": "Ao menos avise."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Siamo ben lungi dall'aver risolto il problema.",
+      "native": "Estamos muito longe de ter resolvido o problema.",
+      "accepted": [
+        "Siamo ben lungi dall'aver risolto il problema."
+      ],
+      "traps": [
+        {
+          "match": "Siamo ben lieti dall'aver risolto il problema",
+          "note": "Lungi é longe."
+        }
+      ],
+      "why": {
+        "rule": "Lungi da, tutt'altro che e men che meno negam com força.",
+        "example": {
+          "target": "Lungi da me giudicare.",
+          "native": "Longe de mim julgar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Basta col sentimentalismo, servono i fatti.",
+      "native": "Chega de sentimentalismo, são precisos fatos.",
+      "accepted": [
+        "Basta col sentimentalismo, servono i fatti."
+      ],
+      "traps": [
+        {
+          "match": "Basta col sentimentalismo, servono i patti",
+          "note": "Fatti são fatos."
+        }
+      ],
+      "why": {
+        "rule": "Pares parecidos não são intercambiáveis.",
+        "example": {
+          "target": "la suscettibilità",
+          "native": "a suscetibilidade"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La sua prosa è quanto mai incisiva.",
+      "native": "A prosa dele está mais incisiva do que nunca.",
+      "accepted": [
+        "La sua prosa è quanto mai incisiva."
+      ],
+      "traps": [
+        {
+          "match": "La sua prosa è quanto mai incisa",
+          "note": "Incisiva."
+        }
+      ],
+      "why": {
+        "rule": "Intensificadores elegantes substituem molto.",
+        "example": {
+          "target": "quanto mai attuale",
+          "native": "mais atual do que nunca"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non intendo muovere accuse a nessuno.",
+      "native": "Não pretendo acusar ninguém.",
+      "why": {
+        "rule": "Algumas palavras só andam juntas.",
+        "example": {
+          "target": "muovere una critica",
+          "native": "fazer uma crítica"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'è un che di malinconico.",
+      "native": "Há um quê de melancólico.",
+      "why": {
+        "rule": "Alquanto, piuttosto, un che di graduam com nuance.",
+        "example": {
+          "target": "Piuttosto deludente.",
+          "native": "Bastante decepcionante."
+        }
+      }
+    }
+  ]
+}

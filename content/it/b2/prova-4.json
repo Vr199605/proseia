@@ -1,0 +1,833 @@
+{
+  "id": "it-b2-p4",
+  "lang": "it",
+  "level": "b2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-b2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "La cuoca ha raccontato che da bambina odiava le verdure e che ora le coltiva da sola.",
+      "question": "O que faz hoje com as verduras?",
+      "answer": "Cultiva",
+      "wrong": [
+        {
+          "text": "Evita",
+          "note": "Isso era na infância."
+        },
+        {
+          "text": "Vende",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Disse che abitava lì.",
+          "native": "Disse que morava ali."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Il portiere ha riferito che i ladri erano entrati dal cortile.",
+      "question": "Por onde entraram?",
+      "answer": "Pelo pátio",
+      "wrong": [
+        {
+          "text": "Pela porta principal",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Pelo telhado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Passato prossimo vira trapassato prossimo.",
+        "example": {
+          "target": "Mi ha detto che l'aveva visto.",
+          "native": "Disse-me que o tinha visto."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Email",
+      "text": "Il corriere aveva assicurato che il pacco sarebbe arrivato martedì; è giovedì e non c'è.",
+      "question": "O pacote chegou?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, terça",
+          "note": "Ainda não chegou."
+        },
+        {
+          "text": "Sim, quinta",
+          "note": "Não há."
+        }
+      ],
+      "why": {
+        "rule": "Futuro no relato passado vira condizionale passato.",
+        "example": {
+          "target": "Pensavo che ti sarebbe piaciuto.",
+          "native": "Eu achava que você iria gostar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biglietto",
+      "text": "La nonna mi ha scritto di annaffiare le piante e di non dar da mangiare troppo al pesce.",
+      "question": "O que fazer com as plantas?",
+      "answer": "Regar",
+      "wrong": [
+        {
+          "text": "Podar",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Nada",
+          "note": "Pede que regue."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Ci pregò di restare.",
+          "native": "Pediu que ficássemos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "“Lavoro qui.” Disse che lavorava ___.",
+      "native": "Disse que trabalhava lá.",
+      "options": [
+        "lì",
+        "qui",
+        "questo"
+      ],
+      "accepted": [
+        "lì"
+      ],
+      "traps": [
+        {
+          "match": "qui",
+          "note": "No relato de outro lugar: lì."
+        },
+        {
+          "match": "questo",
+          "note": "Falta um lugar."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Ha risposto che non lo sapeva.",
+          "native": "Respondeu que não sabia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "“Sono uscita.” Ha detto che ___ uscita.",
+      "native": "Disse que tinha saído.",
+      "options": [
+        "era",
+        "aveva",
+        "è"
+      ],
+      "accepted": [
+        "era"
+      ],
+      "traps": [
+        {
+          "match": "aveva",
+          "note": "Uscire usa essere."
+        },
+        {
+          "match": "è",
+          "note": "Recua um tempo."
+        }
+      ],
+      "why": {
+        "rule": "Passato prossimo vira trapassato prossimo.",
+        "example": {
+          "target": "Ha detto che aveva finito.",
+          "native": "Disse que tinha terminado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "“Pagherò.” Ha detto che ___ pagato.",
+      "native": "Disse que pagaria.",
+      "options": [
+        "avrebbe",
+        "sarebbe",
+        "avrà"
+      ],
+      "accepted": [
+        "avrebbe"
+      ],
+      "traps": [
+        {
+          "match": "sarebbe",
+          "note": "Pagare usa avere."
+        },
+        {
+          "match": "avrà",
+          "note": "Condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Futuro no relato passado vira condizionale passato.",
+        "example": {
+          "target": "Ha detto che sarebbe venuto.",
+          "native": "Disse que viria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "“Sei libero?” Mi chiese se ___ libero.",
+      "native": "Perguntou se eu estava livre.",
+      "options": [
+        "fossi",
+        "sia",
+        "sarai"
+      ],
+      "accepted": [
+        "fossi"
+      ],
+      "traps": [
+        {
+          "match": "sia",
+          "note": "Passado: fossi."
+        },
+        {
+          "match": "sarai",
+          "note": "Futuro não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não usa se; o verbo pode ir ao congiuntivo.",
+        "example": {
+          "target": "Ha chiesto se era vero.",
+          "native": "Perguntou se era verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ho freddo”, relatado no passado:",
+      "answer": "Disse che aveva freddo.",
+      "wrong": [
+        {
+          "text": "Disse che ho freddo.",
+          "note": "Muda pessoa e tempo."
+        },
+        {
+          "text": "Disse che avrà freddo.",
+          "note": "Futuro não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Ha detto che era stanco.",
+          "native": "Disse que estava cansado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual pedido relatado está correto?",
+      "answer": "Mi ha chiesto di aiutarlo.",
+      "wrong": [
+        {
+          "text": "Mi ha chiesto che aiutarlo.",
+          "note": "Di + infinitivo."
+        },
+        {
+          "text": "Mi ha chiesto di lo aiutare.",
+          "note": "O pronome vai depois do infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Mi ha detto di aspettare.",
+          "native": "Disse-me para esperar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ieri”, no relato distante, vira:",
+      "answer": "il giorno prima",
+      "wrong": [
+        {
+          "text": "il giorno dopo",
+          "note": "Esse é domani."
+        },
+        {
+          "text": "l'altro giorno",
+          "note": "Não marca a véspera."
+        }
+      ],
+      "why": {
+        "rule": "Ieri, oggi e domani viram il giorno prima, quel giorno e il giorno dopo.",
+        "example": {
+          "target": "Disse che partiva quel giorno.",
+          "native": "Disse que partia naquele dia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ha detto che ha già visto quel film l'anno prima.",
+      "native": "Disse que já tinha visto aquele filme no ano anterior.",
+      "accepted": [
+        "Ha detto che aveva già visto quel film l'anno prima"
+      ],
+      "traps": [
+        {
+          "match": "Ha detto che avrebbe già visto quel film l'anno prima",
+          "note": "Trapassato."
+        }
+      ],
+      "why": {
+        "rule": "Passato prossimo vira trapassato prossimo.",
+        "example": {
+          "target": "Ha spiegato che era partito.",
+          "native": "Explicou que tinha partido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vorrebbe sapere che tu arrivi. (pergunta)",
+      "native": "Gostaria de saber se você vem.",
+      "accepted": [
+        "Vorrebbe sapere se arrivi",
+        "Vorrebbe sapere se tu arrivi"
+      ],
+      "traps": [
+        {
+          "match": "Vorrebbe sapere di arrivi",
+          "note": "Pergunta: se."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não usa se; o verbo pode ir ao congiuntivo.",
+        "example": {
+          "target": "Voleva sapere dove abitassi.",
+          "native": "Queria saber onde eu morava."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La maestra disse ai bambini che stare zitti. (ordem)",
+      "native": "A professora disse às crianças que ficassem quietas.",
+      "accepted": [
+        "La maestra disse ai bambini di stare zitti"
+      ],
+      "traps": [
+        {
+          "match": "La maestra disse ai bambini da stare zitti",
+          "note": "Usa di."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Gli ho chiesto di non fumare.",
+          "native": "Pedi que não fumasse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Disse que tinha perdido as chaves.",
+      "tokens": [
+        "Ha",
+        "detto",
+        "che",
+        "aveva",
+        "perso",
+        "le",
+        "chiavi",
+        "era",
+        "hanno"
+      ],
+      "accepted": [
+        "Ha detto che aveva perso le chiavi"
+      ],
+      "traps": [
+        {
+          "match": "Ha detto che era perso le chiavi",
+          "note": "Perdere usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Passato prossimo vira trapassato prossimo.",
+        "example": {
+          "target": "Mi ha detto che l'aveva visto.",
+          "native": "Disse-me que o tinha visto."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu disse que ajudaria.",
+      "tokens": [
+        "Ho",
+        "detto",
+        "che",
+        "avrei",
+        "aiutato",
+        "aiuterei",
+        "sarò"
+      ],
+      "accepted": [
+        "Ho detto che avrei aiutato"
+      ],
+      "traps": [
+        {
+          "match": "Ho detto che aiuterei",
+          "note": "Condizionale passato."
+        }
+      ],
+      "why": {
+        "rule": "Futuro no relato passado vira condizionale passato.",
+        "example": {
+          "target": "Ha promesso che avrebbe chiamato.",
+          "native": "Prometeu que ligaria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pedi que não fizessem barulho.",
+      "tokens": [
+        "Ho",
+        "chiesto",
+        "di",
+        "non",
+        "fare",
+        "rumore",
+        "che",
+        "fate"
+      ],
+      "accepted": [
+        "Ho chiesto di non fare rumore"
+      ],
+      "traps": [
+        {
+          "match": "Ho chiesto che non fare rumore",
+          "note": "Di + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Ci pregò di restare.",
+          "native": "Pediu que ficássemos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Disseram que não sabiam.",
+      "accepted": [
+        "{Hanno detto|Dissero} che non {lo |}sapevano"
+      ],
+      "traps": [
+        {
+          "match": "Hanno detto che non sanno ieri",
+          "note": "Imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Disse che abitava lì.",
+          "native": "Disse que morava ali."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela perguntou se eu queria café.",
+      "accepted": [
+        "{Ha chiesto|Chiese|Mi ha chiesto|Mi chiese} se {volessi|volevo} {un |del |}caffè"
+      ],
+      "traps": [
+        {
+          "match": "Ha chiesto che volevo caffè",
+          "note": "Pergunta: se."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não usa se; o verbo pode ir ao congiuntivo.",
+        "example": {
+          "target": "Mi ha chiesto se avessi tempo.",
+          "native": "Perguntou-me se eu tinha tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Disse que voltaria no dia seguinte.",
+      "accepted": [
+        "{Ha detto|Disse} che sarebbe tornat{o|a} il giorno {dopo|seguente|successivo}"
+      ],
+      "traps": [
+        {
+          "match": "Disse che tornerà domani scorso",
+          "note": "Il giorno dopo."
+        }
+      ],
+      "why": {
+        "rule": "Ieri, oggi e domani viram il giorno prima, quel giorno e il giorno dopo.",
+        "example": {
+          "target": "Disse che l'aveva visto il giorno prima.",
+          "native": "Disse que o tinha visto no dia anterior."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Fofoca leve.",
+      "lines": [
+        {
+          "who": "Lia",
+          "text": "Perché Ugo non è venuto?"
+        }
+      ],
+      "answer": "Ha detto che doveva studiare.",
+      "wrong": [
+        {
+          "text": "Ha detto che devo studiare tu.",
+          "note": "Pessoa errada."
+        },
+        {
+          "text": "Disse di studiare domani scorso.",
+          "note": "Isso é uma ordem sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Lia",
+        "text": "Sarà vero?"
+      },
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Ha risposto che non lo sapeva.",
+          "native": "Respondeu que não sabia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Atraso da obra.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Quando finirete?"
+        }
+      ],
+      "answer": "Il capomastro mi aveva detto che avremmo finito oggi, ma serve un altro giorno.",
+      "wrong": [
+        {
+          "text": "Aveva detto che finiamo ieri domani.",
+          "note": "Tempos contraditórios."
+        },
+        {
+          "text": "Ha detto di finito noi.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Va bene, un giorno."
+      },
+      "why": {
+        "rule": "Futuro no relato passado vira condizionale passato.",
+        "example": {
+          "target": "Pensavo che ti sarebbe piaciuto.",
+          "native": "Eu achava que você iria gostar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Dicono che il museo riaprirà presto.",
+      "accepted": [
+        "{Dizem|Estão dizendo|Falam|Disseram} que o museu {reabrirá|vai reabrir|reabre} {em breve|logo}"
+      ],
+      "traps": [
+        {
+          "match": "O museu fechou de vez",
+          "note": "Riaprirà é reabrirá."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no presente: o tempo não muda.",
+        "example": {
+          "target": "Chiede se sei pronto.",
+          "native": "Pergunta se você está pronto."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ci pregò di restare ancora un po'.",
+      "accepted": [
+        "{Ele |Ela |}{nos pediu|pediu-nos|nos implorou|pediu} {que ficássemos|para ficarmos|para ficar} {mais um pouco|um pouco mais}"
+      ],
+      "traps": [
+        {
+          "match": "Pediu que fôssemos embora",
+          "note": "Restare é ficar."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Mi ha detto di aspettare.",
+          "native": "Disse-me para esperar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mio zio diceva sempre che il mare d'inverno era più bello.",
+      "question": "Quando o mar é mais bonito, segundo o tio?",
+      "answer": "No inverno",
+      "wrong": [
+        {
+          "text": "No verão",
+          "note": "Ele dizia inverno."
+        },
+        {
+          "text": "Sempre igual",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Verbo de dizer no passado: presente vira imperfetto.",
+        "example": {
+          "target": "Ha detto che era stanco.",
+          "native": "Disse que estava cansado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ha ammesso che aveva sbagliato l'indirizzo, non il nome.",
+      "question": "O que errou?",
+      "answer": "O endereço",
+      "wrong": [
+        {
+          "text": "O nome",
+          "note": "A frase nega."
+        },
+        {
+          "text": "O dia",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Passato prossimo vira trapassato prossimo.",
+        "example": {
+          "target": "Ha detto che aveva finito.",
+          "native": "Disse que tinha terminado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi hanno chiesto se potessi lavorare il sabato e ho risposto di sì.",
+      "question": "A resposta foi:",
+      "answer": "Sim",
+      "wrong": [
+        {
+          "text": "Não",
+          "note": "Ho risposto di sì."
+        },
+        {
+          "text": "Talvez",
+          "note": "Foi clara."
+        }
+      ],
+      "why": {
+        "rule": "Pergunta de sim ou não usa se; o verbo pode ir ao congiuntivo.",
+        "example": {
+          "target": "Ha chiesto se era vero.",
+          "native": "Perguntou se era verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sapevo che ce l'avresti fatta.",
+      "native": "Eu sabia que você conseguiria.",
+      "accepted": [
+        "Sapevo che ce l'avresti fatta."
+      ],
+      "traps": [
+        {
+          "match": "Sapevo che ce l'avresti data",
+          "note": "Farcela é conseguir."
+        }
+      ],
+      "why": {
+        "rule": "Futuro no relato passado vira condizionale passato.",
+        "example": {
+          "target": "Ha detto che sarebbe venuto.",
+          "native": "Disse que viria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Digli di non preoccuparsi.",
+      "native": "Diga a ele para não se preocupar.",
+      "accepted": [
+        "Digli di non preoccuparsi."
+      ],
+      "traps": [
+        {
+          "match": "Digli di non preoccuparti",
+          "note": "Si refere-se a ele."
+        }
+      ],
+      "why": {
+        "rule": "Ordem ou pedido vira di + infinitivo.",
+        "example": {
+          "target": "Gli ho chiesto di non fumare.",
+          "native": "Pedi que não fumasse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A quanto pare ha cambiato idea.",
+      "native": "Pelo visto, mudou de ideia.",
+      "accepted": [
+        "A quanto pare ha cambiato idea."
+      ],
+      "traps": [
+        {
+          "match": "Da quanto pare ha cambiato idea",
+          "note": "A expressão é a quanto pare."
+        }
+      ],
+      "why": {
+        "rule": "Pronomes, possessivos e lugares mudam conforme quem relata.",
+        "example": {
+          "target": "Ha detto che quella sera non poteva.",
+          "native": "Disse que naquela noite não podia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mi chiedo se abbia detto la verità.",
+      "native": "Pergunto-me se disse a verdade.",
+      "why": {
+        "rule": "Pergunta de sim ou não usa se; o verbo pode ir ao congiuntivo.",
+        "example": {
+          "target": "Voleva sapere dove abitassi.",
+          "native": "Queria saber onde eu morava."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Il giorno prima mi aveva detto il contrario.",
+      "native": "No dia anterior me tinha dito o contrário.",
+      "why": {
+        "rule": "Ieri, oggi e domani viram il giorno prima, quel giorno e il giorno dopo.",
+        "example": {
+          "target": "Disse che sarebbe tornato il giorno dopo.",
+          "native": "Disse que voltaria no dia seguinte."
+        }
+      }
+    }
+  ]
+}

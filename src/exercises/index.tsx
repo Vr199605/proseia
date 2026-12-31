@@ -41,7 +41,7 @@ function Build({ ex, lang, seed, locked, value, onChange }: P<'build'>) {
       <div role="group" aria-label={t('words')} lang={lang} className="flex flex-wrap gap-2">
         {bank.map(({ word, id }) => {
           const used = placed.includes(id)
-          return <button key={id} type="button" disabled={locked || used} onClick={() => set([...placed, id])} className={`${piece} ${used ? 'border-dashed border-line text-transparent' : 'border-line bg-surface hover:border-ink'}`}>{word}</button>
+          return <button key={id} data-word type="button" disabled={locked || used} onClick={() => set([...placed, id])} className={`${piece} ${used ? 'border-dashed border-line text-transparent' : 'border-line bg-surface hover:border-ink'}`}>{word}</button>
         })}
       </div>
     </>

@@ -1,0 +1,834 @@
+{
+  "id": "it-b1-p7",
+  "lang": "it",
+  "level": "b1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-b1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "Se la porta è chiusa, suoni il campanello due volte.",
+      "question": "O que fazer se estiver fechada?",
+      "answer": "Tocar a campainha duas vezes",
+      "wrong": [
+        {
+          "text": "Ligar",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Esperar fora",
+          "note": "Deve tocar."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se piove, resto in albergo.",
+          "native": "Se chover, fico no hotel."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "L'ascensore non è ancora riparato: si prega di usare le scale.",
+      "question": "O que usar?",
+      "answer": "A escada",
+      "wrong": [
+        {
+          "text": "O elevador",
+          "note": "Ainda não foi consertado."
+        },
+        {
+          "text": "A rampa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Non… né… né e non… ancora negam com duas partes.",
+        "example": {
+          "target": "Non c'è né acqua né luce.",
+          "native": "Não há nem água nem luz."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Vorrei segnalare che il rumore della strada non ci ha permesso di dormire.",
+      "question": "Qual é a queixa?",
+      "answer": "O barulho",
+      "wrong": [
+        {
+          "text": "O preço",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A limpeza",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Avrei bisogno di un rimborso.",
+          "native": "Eu precisaria de um reembolso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Gita",
+      "text": "La gita si farà, a meno che non piova forte.",
+      "question": "Quando não haverá passeio?",
+      "answer": "Se chover forte",
+      "wrong": [
+        {
+          "text": "Se fizer sol",
+          "note": "Aí haverá."
+        },
+        {
+          "text": "Sempre haverá",
+          "note": "Há exceção."
+        }
+      ],
+      "why": {
+        "rule": "A meno che non pede congiuntivo.",
+        "example": {
+          "target": "Partiamo, a meno che non nevichi.",
+          "native": "Saímos, a não ser que neve."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se non ___, ti chiamo un taxi. (potere, tu)",
+      "native": "Se você não puder, chamo um táxi para você.",
+      "options": [
+        "puoi",
+        "potresti",
+        "possa"
+      ],
+      "accepted": [
+        "puoi"
+      ],
+      "traps": [
+        {
+          "match": "potresti",
+          "note": "Depois de se não vai condizionale."
+        },
+        {
+          "match": "possa",
+          "note": "Hipótese real: indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se vuoi, partiamo subito.",
+          "native": "Se você quiser, saímos já."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se ___ presto, ceneremo insieme. (arrivare, voi)",
+      "native": "Se vocês chegarem cedo, jantaremos juntos.",
+      "options": [
+        "arriverete",
+        "arrivereste",
+        "arriveranno"
+      ],
+      "accepted": [
+        "arriverete"
+      ],
+      "traps": [
+        {
+          "match": "arrivereste",
+          "note": "Condizionale errado."
+        },
+        {
+          "match": "arriveranno",
+          "note": "Voi: arriverete."
+        }
+      ],
+      "why": {
+        "rule": "Sobre o futuro, pode-se usar futuro nas duas partes.",
+        "example": {
+          "target": "Se perderemo l'aereo, dormiremo qui.",
+          "native": "Se perdermos o avião, dormiremos aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Usciamo, a meno che tu non ___ stanco.",
+      "native": "Saímos, a não ser que você esteja cansado.",
+      "options": [
+        "sia",
+        "sei",
+        "sarai"
+      ],
+      "accepted": [
+        "sia"
+      ],
+      "traps": [
+        {
+          "match": "sei",
+          "note": "Pede congiuntivo."
+        },
+        {
+          "match": "sarai",
+          "note": "Pede congiuntivo presente."
+        }
+      ],
+      "why": {
+        "rule": "A meno che non pede congiuntivo.",
+        "example": {
+          "target": "Vengo, a meno che non sia tardi.",
+          "native": "Vou, a não ser que esteja tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Questo telefono non funziona ___.",
+      "native": "Este telefone não funciona mais.",
+      "options": [
+        "più",
+        "ancora",
+        "né"
+      ],
+      "accepted": [
+        "più"
+      ],
+      "traps": [
+        {
+          "match": "ancora",
+          "note": "Ancora aqui seria ainda."
+        },
+        {
+          "match": "né",
+          "note": "Né é nem."
+        }
+      ],
+      "why": {
+        "rule": "Non… né… né e non… ancora negam com duas partes.",
+        "example": {
+          "target": "Non è ancora arrivato.",
+          "native": "Ainda não chegou."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "Se posso, ti accompagno.",
+      "wrong": [
+        {
+          "text": "Se potrei, ti accompagno.",
+          "note": "Depois de se: posso."
+        },
+        {
+          "text": "Se possa, ti accompagno.",
+          "note": "Indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se il treno è in ritardo, ti chiamo.",
+          "native": "Se o trem atrasar, te ligo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual pedido é mais cortês?",
+      "answer": "Potrebbe aiutarmi?",
+      "wrong": [
+        {
+          "text": "Aiutami.",
+          "note": "Imperativo informal."
+        },
+        {
+          "text": "Voglio aiuto.",
+          "note": "Brusco."
+        }
+      ],
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Vorrei fare un reclamo.",
+          "native": "Gostaria de fazer uma reclamação."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Fino a venerdì” indica:",
+      "answer": "duração até sexta",
+      "wrong": [
+        {
+          "text": "daqui a sexta dias",
+          "note": "Não faz sentido."
+        },
+        {
+          "text": "desde sexta",
+          "note": "Desde é da."
+        }
+      ],
+      "why": {
+        "rule": "Entro indica prazo; tra ou fra, daqui a quanto tempo.",
+        "example": {
+          "target": "Il treno parte tra dieci minuti.",
+          "native": "O trem parte daqui a dez minutos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se pioverebbe, restiamo qui.",
+      "native": "Se chover, ficamos aqui.",
+      "accepted": [
+        "Se piove, restiamo qui",
+        "Se pioverà, resteremo qui"
+      ],
+      "traps": [
+        {
+          "match": "Se pioverebbe, resteremo qui",
+          "note": "Nada de condizionale depois de se."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se piove, resto in albergo.",
+          "native": "Se chover, fico no hotel."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ho arrivato tardi al binario.",
+      "native": "Cheguei tarde à plataforma.",
+      "accepted": [
+        "Sono arrivato tardi al binario",
+        "Sono arrivata tardi al binario"
+      ],
+      "traps": [
+        {
+          "match": "Ho arrivata tardi al binario",
+          "note": "Arrivare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Para contar o problema: passato prossimo e imperfetto.",
+        "example": {
+          "target": "Quando sono arrivato, l'ufficio era chiuso.",
+          "native": "Quando cheguei, o escritório estava fechado."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se ha domande, mi chiama pure. (Lei, pedido)",
+      "native": "Se tiver perguntas, pode me ligar.",
+      "accepted": [
+        "Se ha domande, mi chiami pure"
+      ],
+      "traps": [
+        {
+          "match": "Se ha domande, chiamami pure",
+          "note": "Com Lei: mi chiami."
+        }
+      ],
+      "why": {
+        "rule": "Para dar instruções: se + presente, depois imperativo.",
+        "example": {
+          "target": "Se perde il biglietto, vada allo sportello.",
+          "native": "Se perder o bilhete, vá ao guichê."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "O trem sai daqui a cinco minutos.",
+      "tokens": [
+        "Il",
+        "treno",
+        "parte",
+        "tra",
+        "cinque",
+        "minuti",
+        "entro",
+        "fino"
+      ],
+      "accepted": [
+        "Il treno parte tra cinque minuti"
+      ],
+      "traps": [
+        {
+          "match": "Il treno parte fino cinque minuti",
+          "note": "Daqui a: tra."
+        }
+      ],
+      "why": {
+        "rule": "Entro indica prazo; tra ou fra, daqui a quanto tempo.",
+        "example": {
+          "target": "Torno fra un'ora.",
+          "native": "Volto daqui a uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou, a não ser que esteja chovendo.",
+      "tokens": [
+        "Vado",
+        "a",
+        "meno",
+        "che",
+        "non",
+        "piova",
+        "piove",
+        "sia"
+      ],
+      "accepted": [
+        "Vado a meno che non piova"
+      ],
+      "traps": [
+        {
+          "match": "Vado a meno che non piove",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "A meno che non pede congiuntivo.",
+        "example": {
+          "target": "Non pago, a meno che non mi spieghino.",
+          "native": "Não pago, a não ser que me expliquem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Gostaria de fazer uma reclamação.",
+      "tokens": [
+        "Vorrei",
+        "fare",
+        "un",
+        "reclamo",
+        "volessi",
+        "faccio"
+      ],
+      "accepted": [
+        "Vorrei fare un reclamo"
+      ],
+      "traps": [
+        {
+          "match": "Volessi fare un reclamo",
+          "note": "Cortês: vorrei."
+        }
+      ],
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Potrebbe controllare, per favore?",
+          "native": "Poderia verificar, por favor?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se fizer tempo bom, iremos a pé.",
+      "accepted": [
+        "Se {farà|fa} bel tempo{,|} {andremo|andiamo} a piedi",
+        "Se {farà|fa} bello{,|} {andremo|andiamo} a piedi"
+      ],
+      "traps": [
+        {
+          "match": "Se farebbe bello, andremo a piedi",
+          "note": "Depois de se não vai condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Sobre o futuro, pode-se usar futuro nas duas partes.",
+        "example": {
+          "target": "Se arriverai presto, ci vedremo.",
+          "native": "Se você chegar cedo, nos veremos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O voo foi cancelado.",
+      "accepted": [
+        "Il volo è stato {cancellato|annullato|soppresso}"
+      ],
+      "traps": [
+        {
+          "match": "Il volo ha stato cancellato",
+          "note": "Usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Para contar o problema: passato prossimo e imperfetto.",
+        "example": {
+          "target": "Ho perso la valigia.",
+          "native": "Perdi a mala."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não temos nem tempo nem dinheiro.",
+      "accepted": [
+        "Non abbiamo né tempo né soldi",
+        "Non abbiamo né tempo né denaro"
+      ],
+      "traps": [
+        {
+          "match": "Non abbiamo né tempo e né il soldi",
+          "note": "Né… né, sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "Non… né… né e non… ancora negam com duas partes.",
+        "example": {
+          "target": "Non funziona più.",
+          "native": "Não funciona mais."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No restaurante.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Mi scusi, questo conto è sbagliato."
+        }
+      ],
+      "answer": "Ha ragione, mi scusi: lo controllo subito.",
+      "wrong": [
+        {
+          "text": "Hai torto, pagalo.",
+          "note": "Grosseiro e informal."
+        },
+        {
+          "text": "Ha ragione, lo controlli Lei domani.",
+          "note": "Quem verifica é o garçom."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Grazie."
+      },
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Avrei bisogno di un rimborso.",
+          "native": "Eu precisaria de um reembolso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ao telefone.",
+      "lines": [
+        {
+          "who": "Turista",
+          "text": "Ho perso il portafoglio, cosa faccio?"
+        }
+      ],
+      "answer": "Se c'era la carta, la blocchi subito.",
+      "wrong": [
+        {
+          "text": "Se c'era la carta, bloccami ieri.",
+          "note": "Imperativo e tempo errados."
+        },
+        {
+          "text": "La carta blocca Lei.",
+          "note": "Sentido invertido."
+        }
+      ],
+      "followUp": {
+        "who": "Turista",
+        "text": "Va bene."
+      },
+      "why": {
+        "rule": "Para dar instruções: se + presente, depois imperativo.",
+        "example": {
+          "target": "Se non ti senti bene, fermati.",
+          "native": "Se não se sentir bem, pare."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se non c'è posto, aspettiamo.",
+      "accepted": [
+        "Se {não houver|não tiver|não há|não tem} {lugar|vaga}{,|} {nós |}{esperamos|vamos esperar}"
+      ],
+      "traps": [
+        {
+          "match": "Se houver lugar, vamos embora",
+          "note": "Non c'è é não há."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se vuoi, partiamo subito.",
+          "native": "Se você quiser, saímos já."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Potrebbe controllare di nuovo?",
+      "accepted": [
+        "{Poderia|Pode|O senhor poderia|A senhora poderia} {verificar|conferir|checar} {de novo|novamente|outra vez}{, por favor|}"
+      ],
+      "traps": [
+        {
+          "match": "Posso verificar de novo?",
+          "note": "Potrebbe se dirige ao outro."
+        }
+      ],
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Vorrei fare un reclamo.",
+          "native": "Gostaria de fazer uma reclamação."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se il museo è chiuso, facciamo una passeggiata fino al porto.",
+      "question": "O que farão se o museu fechar?",
+      "answer": "Passear até o porto",
+      "wrong": [
+        {
+          "text": "Ir à praia",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Voltar ao hotel",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se il treno è in ritardo, ti chiamo.",
+          "native": "Se o trem atrasar, te ligo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non abbiamo ancora le chiavi, ma abbiamo già lasciato le valigie.",
+      "question": "O que falta?",
+      "answer": "As chaves",
+      "wrong": [
+        {
+          "text": "As malas",
+          "note": "Já foram deixadas."
+        },
+        {
+          "text": "A reserva",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Non… né… né e non… ancora negam com duas partes.",
+        "example": {
+          "target": "Non c'è né acqua né luce.",
+          "native": "Não há nem água nem luz."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La camera va liberata entro le dieci, non a mezzogiorno.",
+      "question": "Até que horas sair?",
+      "answer": "Dez",
+      "wrong": [
+        {
+          "text": "Meio-dia",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Duas",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Entro indica prazo; tra ou fra, daqui a quanto tempo.",
+        "example": {
+          "target": "Risponda entro lunedì.",
+          "native": "Responda até segunda."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se preferisci, andiamo in treno.",
+      "native": "Se preferir, vamos de trem.",
+      "accepted": [
+        "Se preferisci, andiamo in treno."
+      ],
+      "traps": [
+        {
+          "match": "Se preferisci, andiamo in trenta",
+          "note": "Treno é trem."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se piove, resto in albergo.",
+          "native": "Se chover, fico no hotel."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se non pioverà, mangeremo fuori.",
+      "native": "Se não chover, comeremos fora.",
+      "accepted": [
+        "Se non pioverà, mangeremo fuori."
+      ],
+      "traps": [
+        {
+          "match": "Se non pioverà, mangeranno fuori",
+          "note": "Mangeremo é nós."
+        }
+      ],
+      "why": {
+        "rule": "Sobre o futuro, pode-se usar futuro nas duas partes.",
+        "example": {
+          "target": "Se avrò tempo, visiterò Lecce.",
+          "native": "Se eu tiver tempo, visitarei Lecce."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'è un errore nella fattura.",
+      "native": "Há um erro na fatura.",
+      "accepted": [
+        "C'è un errore nella fattura."
+      ],
+      "traps": [
+        {
+          "match": "C'è un errore nella frittura",
+          "note": "Fattura é fatura."
+        }
+      ],
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Potrebbe controllare, per favore?",
+          "native": "Poderia verificar, por favor?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Se non lo trovi, chiedi a qualcuno.",
+      "native": "Se não achar, pergunte a alguém.",
+      "why": {
+        "rule": "Hipótese real: se + presente, depois presente.",
+        "example": {
+          "target": "Se vuoi, partiamo subito.",
+          "native": "Se você quiser, saímos já."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Scusi, c'è stato un errore.",
+      "native": "Desculpe, houve um erro.",
+      "why": {
+        "rule": "Para reclamar com cortesia usa-se o condizionale.",
+        "example": {
+          "target": "Avrei bisogno di un rimborso.",
+          "native": "Eu precisaria de um reembolso."
+        }
+      }
+    }
+  ]
+}

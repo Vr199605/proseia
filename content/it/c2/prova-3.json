@@ -1,0 +1,829 @@
+{
+  "id": "it-c2-p3",
+  "lang": "it",
+  "level": "c2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "it-c2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbale",
+      "text": "La proposta non è priva di interesse.",
+      "question": "O que se diz da proposta?",
+      "answer": "Que tem algum interesse",
+      "wrong": [
+        {
+          "text": "Que não interessa",
+          "note": "A dupla negação afirma."
+        },
+        {
+          "text": "Que foi aprovada",
+          "note": "Não se fala."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è male.",
+          "native": "Não é nada mau."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Editoriale",
+      "text": "Il turismo è l'ossigeno della valle, ma troppo ossigeno può anche dare alla testa.",
+      "question": "Qual é a ressalva?",
+      "answer": "O excesso de turismo pode fazer mal",
+      "wrong": [
+        {
+          "text": "Falta oxigênio na montanha",
+          "note": "É metáfora."
+        },
+        {
+          "text": "O turismo é inútil",
+          "note": "É vital."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "il cuore del problema",
+          "native": "o coração do problema"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Un film così avvincente che in sala si sentiva russare.",
+      "question": "Como é o filme?",
+      "answer": "Entediante",
+      "wrong": [
+        {
+          "text": "Emocionante",
+          "note": "Há quem ronque."
+        },
+        {
+          "text": "Barulhento",
+          "note": "O ronco é do público."
+        }
+      ],
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Bella roba!",
+          "native": "Que beleza!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Messaggio",
+      "text": "Scusa il ritardo, c'erano diecimila semafori e tutti rossi, giuro.",
+      "question": "Por que o número?",
+      "answer": "Exagero para se justificar",
+      "wrong": [
+        {
+          "text": "Contagem exata",
+          "note": "É hipérbole."
+        },
+        {
+          "text": "Erro de digitação",
+          "note": "É proposital."
+        }
+      ],
+      "why": {
+        "rule": "A hipérbole exagera para dar força.",
+        "example": {
+          "target": "Ci ho messo un secolo.",
+          "native": "Levei um século."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il compito è tutt'altro che ___. (fácil)",
+      "native": "A tarefa está longe de ser fácil.",
+      "options": [
+        "facile",
+        "facilmente",
+        "facili"
+      ],
+      "accepted": [
+        "facile"
+      ],
+      "traps": [
+        {
+          "match": "facilmente",
+          "note": "Pede adjetivo."
+        },
+        {
+          "match": "facili",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è certo un eroe.",
+          "native": "Ele certamente não é um herói."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Parlare con lui è come parlare al ___.",
+      "native": "Falar com ele é como falar com a parede.",
+      "options": [
+        "muro",
+        "mura",
+        "mulo"
+      ],
+      "accepted": [
+        "muro"
+      ],
+      "traps": [
+        {
+          "match": "mura",
+          "note": "Mura são muralhas."
+        },
+        {
+          "match": "mulo",
+          "note": "Mulo é animal."
+        }
+      ],
+      "why": {
+        "rule": "A comparação explícita usa come.",
+        "example": {
+          "target": "bianco come un lenzuolo",
+          "native": "branco como um lençol"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "E secondo te io ___ saperlo? (deveria)",
+      "native": "E na sua opinião eu deveria saber?",
+      "options": [
+        "dovrei",
+        "dovessi",
+        "devo di"
+      ],
+      "accepted": [
+        "dovrei"
+      ],
+      "traps": [
+        {
+          "match": "dovessi",
+          "note": "Pede o condicional."
+        },
+        {
+          "match": "devo di",
+          "note": "Não se usa di."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica já contém a resposta.",
+        "example": {
+          "target": "E chi non lo sa?",
+          "native": "E quem não sabe?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il concorso è stato il ___ di lancio della sua carriera.",
+      "native": "O concurso foi o trampolim da carreira dele.",
+      "options": [
+        "trampolino",
+        "trampolo",
+        "faro"
+      ],
+      "accepted": [
+        "trampolino"
+      ],
+      "traps": [
+        {
+          "match": "trampolo",
+          "note": "Trampoli são pernas de pau."
+        },
+        {
+          "match": "faro",
+          "note": "Não combina com lancio."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "Sei una roccia.",
+          "native": "Você é uma rocha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é um oximoro?",
+      "answer": "un silenzio assordante",
+      "wrong": [
+        {
+          "text": "bianco come la neve",
+          "note": "É comparação."
+        },
+        {
+          "text": "non è male",
+          "note": "É litote."
+        }
+      ],
+      "why": {
+        "rule": "O oximoro une ideias opostas.",
+        "example": {
+          "target": "una lucida follia",
+          "native": "uma loucura lúcida"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Non di rado” equivale a:",
+      "answer": "com frequência",
+      "wrong": [
+        {
+          "text": "quase nunca",
+          "note": "Di rado seria raramente."
+        },
+        {
+          "text": "nunca",
+          "note": "Há negação dupla de sentido."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non mi dispiacerebbe.",
+          "native": "Não me desagradaria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Essere sull'orlo del baratro” é:",
+      "answer": "estar perto da ruína",
+      "wrong": [
+        {
+          "text": "ter uma boa vista",
+          "note": "É figurado."
+        },
+        {
+          "text": "começar algo promissor",
+          "note": "É perigo."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "un mare di guai",
+          "native": "um mar de problemas"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ci mancava solo questo pioggia.",
+      "native": "Só faltava essa chuva.",
+      "accepted": [
+        "Ci mancava solo questa pioggia"
+      ],
+      "traps": [
+        {
+          "match": "Ci mancavo solo questa pioggia",
+          "note": "O sujeito é la pioggia."
+        }
+      ],
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Complimenti davvero.",
+          "native": "Parabéns mesmo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "È stata una mare di lacrime.",
+      "native": "Foi um mar de lágrimas.",
+      "accepted": [
+        "È stato un mare di lacrime"
+      ],
+      "traps": [
+        {
+          "match": "Ha stato un mare di lacrime",
+          "note": "Essere com essere."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "il cuore del problema",
+          "native": "o coração do problema"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Dorme come una ghiro.",
+      "native": "Dorme profundamente.",
+      "accepted": [
+        "Dorme come un ghiro"
+      ],
+      "traps": [
+        {
+          "match": "Dorme come uno ghiro",
+          "note": "Un ghiro."
+        }
+      ],
+      "why": {
+        "rule": "A comparação explícita usa come.",
+        "example": {
+          "target": "liscio come l'olio",
+          "native": "liso como óleo"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele certamente não é um herói.",
+      "tokens": [
+        "Non",
+        "è",
+        "certo",
+        "un",
+        "eroe",
+        "certamente",
+        "uno"
+      ],
+      "accepted": [
+        "Non è certo un eroe"
+      ],
+      "traps": [
+        {
+          "match": "Non è certo uno eroe",
+          "note": "Un eroe."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è male.",
+          "native": "Não é nada mau."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estamos no coração do problema.",
+      "tokens": [
+        "Siamo",
+        "al",
+        "cuore",
+        "del",
+        "problema",
+        "nel",
+        "cuoio"
+      ],
+      "accepted": [
+        "Siamo al cuore del problema"
+      ],
+      "traps": [
+        {
+          "match": "Siamo al cuore al problema",
+          "note": "Del problema."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "Sei una roccia.",
+          "native": "Você é uma rocha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Chega de sarcasmo, por favor.",
+      "tokens": [
+        "Basta",
+        "col",
+        "sarcasmo",
+        "per",
+        "favore",
+        "di",
+        "dal"
+      ],
+      "accepted": [
+        "Basta col sarcasmo per favore"
+      ],
+      "traps": [
+        {
+          "match": "Basta dal sarcasmo per favore",
+          "note": "Basta con."
+        }
+      ],
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Bella roba!",
+          "native": "Que beleza!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele já não é muito jovem.",
+      "accepted": [
+        "Non è più {giovanissimo|tanto giovane|molto giovane}"
+      ],
+      "traps": [
+        {
+          "match": "Non è già giovanissimo",
+          "note": "Já não: non più."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è certo un eroe.",
+          "native": "Ele certamente não é um herói."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que piada mordaz!",
+      "accepted": [
+        "Che battuta {pungente|sferzante|tagliente}!"
+      ],
+      "traps": [
+        {
+          "match": "Che battuta pungente è di mordere",
+          "note": "Acréscimo sem sentido."
+        }
+      ],
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Ci mancava solo questa.",
+          "native": "Só faltava essa."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estamos num beco sem saída.",
+      "accepted": [
+        "Siamo {in un vicolo cieco|finiti in un vicolo cieco}"
+      ],
+      "traps": [
+        {
+          "match": "Siamo in un vicolo senza occhi",
+          "note": "É vicolo cieco."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "un mare di guai",
+          "native": "um mar de problemas"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Perguntando sobre o chefe.",
+      "lines": [
+        {
+          "who": "Pia",
+          "text": "È simpatico il nuovo capo?"
+        }
+      ],
+      "answer": "Diciamo che non è un campione di affabilità.",
+      "wrong": [
+        {
+          "text": "Capo simpatico campione domani.",
+          "note": "Sem verbo."
+        },
+        {
+          "text": "Non è di niente mai nessuno capo.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Pia",
+        "text": "Ahi."
+      },
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non mi dispiacerebbe.",
+          "native": "Não me desagradaria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre um projeto.",
+      "lines": [
+        {
+          "who": "Gino",
+          "text": "Come va il progetto?"
+        }
+      ],
+      "answer": "Siamo impantanati, per così dire.",
+      "wrong": [
+        {
+          "text": "Progetto pantano domani noi.",
+          "note": "Sem verbo."
+        },
+        {
+          "text": "Va andare di faro zavorra.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Gino",
+        "text": "Serve una svolta."
+      },
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "il cuore del problema",
+          "native": "o coração do problema"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La burocrazia è una zavorra per tutti.",
+      "accepted": [
+        "A burocracia é um {peso morto|fardo|peso} para todos"
+      ],
+      "traps": [
+        {
+          "match": "A burocracia é uma zebra para todos",
+          "note": "Zavorra é lastro."
+        }
+      ],
+      "why": {
+        "rule": "A metáfora transfere sem dizer come.",
+        "example": {
+          "target": "Sei una roccia.",
+          "native": "Você é uma rocha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sono sfinito: ho camminato un'infinità.",
+      "accepted": [
+        "{Estou exausto|Estou esgotado|Estou exausta|Estou morto de cansaço}{:|,|.} {andei uma infinidade|andei um monte|caminhei uma infinidade|caminhei muitíssimo|andei demais}"
+      ],
+      "traps": [
+        {
+          "match": "Estou finito: caminhei no infinito",
+          "note": "Sfinito é exausto."
+        }
+      ],
+      "why": {
+        "rule": "A hipérbole exagera para dar força.",
+        "example": {
+          "target": "Te l'ho detto mille volte.",
+          "native": "Já te disse mil vezes."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Gli ho spiegato la regola tre volte, ma è come parlare al muro.",
+      "question": "O que aconteceu?",
+      "answer": "A pessoa não absorve a explicação",
+      "wrong": [
+        {
+          "text": "Explicou a uma parede",
+          "note": "É figurado."
+        },
+        {
+          "text": "Entendeu de primeira",
+          "note": "Explicou três vezes."
+        }
+      ],
+      "why": {
+        "rule": "A comparação explícita usa come.",
+        "example": {
+          "target": "dormire come un ghiro",
+          "native": "dormir como uma pedra"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "E chi avrebbe mai immaginato che, tra tanti, scegliessero proprio me?",
+      "question": "O que a pessoa exprime?",
+      "answer": "Surpresa",
+      "wrong": [
+        {
+          "text": "Dúvida sobre quem imaginou",
+          "note": "É retórica."
+        },
+        {
+          "text": "Raiva",
+          "note": "Foi escolhida."
+        }
+      ],
+      "why": {
+        "rule": "A pergunta retórica já contém a resposta.",
+        "example": {
+          "target": "Ti pare il modo?",
+          "native": "Isso são modos?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La sua è un'assenza ingombrante: a ogni riunione tutti guardano quella sedia.",
+      "question": "Como é sentida a ausência?",
+      "answer": "Com peso",
+      "wrong": [
+        {
+          "text": "Ninguém nota",
+          "note": "Todos olham."
+        },
+        {
+          "text": "Como alívio",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O oximoro une ideias opostas.",
+        "example": {
+          "target": "un silenzio assordante",
+          "native": "um silêncio ensurdecedor"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Accettò lo sfottò con molto spirito.",
+      "native": "Aceitou a gozação com muito bom humor.",
+      "accepted": [
+        "Accettò lo sfottò con molto spirito."
+      ],
+      "traps": [
+        {
+          "match": "Accettò lo sfratto con molto spirito",
+          "note": "Sfottò é gozação."
+        }
+      ],
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Complimenti davvero.",
+          "native": "Parabéns mesmo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La cosa non mi lascia indifferente.",
+      "native": "A coisa não me deixa indiferente.",
+      "accepted": [
+        "La cosa non mi lascia indifferente."
+      ],
+      "traps": [
+        {
+          "match": "La cosa non mi lascia differente",
+          "note": "Indifferente."
+        }
+      ],
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è male.",
+          "native": "Não é nada mau."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Qui si nasce e qui si resta.",
+      "native": "Aqui se nasce e aqui se fica.",
+      "accepted": [
+        "Qui si nasce e qui si resta."
+      ],
+      "traps": [
+        {
+          "match": "Qui si nasce e qui si arresta",
+          "note": "Resta é fica."
+        }
+      ],
+      "why": {
+        "rule": "A anáfora repete o começo para martelar.",
+        "example": {
+          "target": "Qui si nasce, qui si resta.",
+          "native": "Aqui se nasce, aqui se fica."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ma che bella giornata, eh!",
+      "native": "Mas que belo dia, hein!",
+      "why": {
+        "rule": "A antífrase diz o contrário do que pensa.",
+        "example": {
+          "target": "Bella roba!",
+          "native": "Que beleza!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non è certo un fulmine.",
+      "native": "Não é propriamente um raio.",
+      "why": {
+        "rule": "A litote afirma negando o contrário.",
+        "example": {
+          "target": "Non è certo un eroe.",
+          "native": "Ele certamente não é um herói."
+        }
+      }
+    }
+  ]
+}

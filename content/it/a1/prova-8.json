@@ -1,0 +1,835 @@
+{
+  "id": "it-a1-p8",
+  "lang": "it",
+  "level": "a1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "it-a1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etichetta",
+      "text": "Taglia media. Lavare a mano con acqua fredda.",
+      "question": "Como lavar?",
+      "answer": "À mão, com água fria",
+      "wrong": [
+        {
+          "text": "Na máquina, com água quente",
+          "note": "A mano é à mão."
+        },
+        {
+          "text": "Não lavar",
+          "note": "Lavare é pedido."
+        }
+      ],
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Porto la media.",
+          "native": "Uso o médio."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Oggi non funziona il pagamento con la carta. Solo contanti.",
+      "question": "Como pagar hoje?",
+      "answer": "Em dinheiro",
+      "wrong": [
+        {
+          "text": "Com cartão",
+          "note": "Não funciona."
+        },
+        {
+          "text": "Depois",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Pagar: in contanti, con la carta; há sconto nos saldi.",
+        "example": {
+          "target": "C'è lo sconto?",
+          "native": "Há desconto?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Vuoi imparare a cucire? Corso il sabato, materiale compreso.",
+      "question": "O que já está incluído?",
+      "answer": "O material",
+      "wrong": [
+        {
+          "text": "As roupas",
+          "note": "Compreso é o material."
+        },
+        {
+          "text": "O almoço",
+          "note": "Não é citado."
+        }
+      ],
+      "why": {
+        "rule": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+        "example": {
+          "target": "Vogliamo viaggiare.",
+          "native": "Queremos viajar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Il negozio nuovo è più piccolo di quello vecchio, ma meno caro.",
+      "question": "Como é a loja nova?",
+      "answer": "Menor e mais barata",
+      "wrong": [
+        {
+          "text": "Maior e mais cara",
+          "note": "Più piccolo, meno caro."
+        },
+        {
+          "text": "Menor e mais cara",
+          "note": "Meno caro é menos cara."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: più ... di, meno ... di; troppo é “demais”.",
+        "example": {
+          "target": "Questa è più cara di quella.",
+          "native": "Esta é mais cara que aquela."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ scarpe sono comode.",
+      "native": "Estes sapatos são confortáveis.",
+      "options": [
+        "Queste",
+        "Questi",
+        "Questa"
+      ],
+      "accepted": [
+        "Queste"
+      ],
+      "traps": [
+        {
+          "match": "Questi",
+          "note": "Scarpe é feminino."
+        },
+        {
+          "match": "Questa",
+          "note": "Plural: queste."
+        }
+      ],
+      "why": {
+        "rule": "Questo é “este”; quello é “aquele”. Concordam com o nome.",
+        "example": {
+          "target": "Questo maglione è bello.",
+          "native": "Este suéter é bonito."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Che ___ porta? La media.",
+      "native": "Que tamanho veste? M.",
+      "options": [
+        "taglia",
+        "numero",
+        "colore"
+      ],
+      "accepted": [
+        "taglia"
+      ],
+      "traps": [
+        {
+          "match": "numero",
+          "note": "Numero é para sapatos."
+        },
+        {
+          "match": "colore",
+          "note": "Colore é cor."
+        }
+      ],
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Che numero porta?",
+          "native": "Que número calça?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pago ___ contanti.",
+      "native": "Pago em dinheiro.",
+      "options": [
+        "in",
+        "con",
+        "di"
+      ],
+      "accepted": [
+        "in"
+      ],
+      "traps": [
+        {
+          "match": "con",
+          "note": "A expressão é in contanti."
+        },
+        {
+          "match": "di",
+          "note": "A expressão é in contanti."
+        }
+      ],
+      "why": {
+        "rule": "Pagar: in contanti, con la carta; há sconto nos saldi.",
+        "example": {
+          "target": "Posso pagare con la carta?",
+          "native": "Posso pagar com cartão?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I bambini ___ un gelato.",
+      "native": "As crianças querem um sorvete.",
+      "options": [
+        "vogliono",
+        "vuole",
+        "volete"
+      ],
+      "accepted": [
+        "vogliono"
+      ],
+      "traps": [
+        {
+          "match": "vuole",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "volete",
+          "note": "Volete é de voi."
+        }
+      ],
+      "why": {
+        "rule": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+        "example": {
+          "target": "Voglio comprare una giacca.",
+          "native": "Quero comprar uma jaqueta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Mi sta bene” quer dizer:",
+      "answer": "fica bem em mim",
+      "wrong": [
+        {
+          "text": "estou bem de saúde",
+          "note": "Seria sto bene."
+        },
+        {
+          "text": "está perto de mim",
+          "note": "Não é o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Posso provare? A resposta indica o provador: il camerino.",
+        "example": {
+          "target": "Posso provare questa?",
+          "native": "Posso provar esta?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Spero di venire” é:",
+      "answer": "espero ir",
+      "wrong": [
+        {
+          "text": "espero por você",
+          "note": "Seria ti aspetto."
+        },
+        {
+          "text": "prefiro não ir",
+          "note": "Não é o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Planos: penso di, spero di + infinitivo.",
+        "example": {
+          "target": "Spero di tornare presto.",
+          "native": "Espero voltar logo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O plural de “la maglietta viola” é:",
+      "answer": "le magliette viola",
+      "wrong": [
+        {
+          "text": "le magliette viole",
+          "note": "Viola não muda."
+        },
+        {
+          "text": "i magliette viola",
+          "note": "Feminino: le."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "Le scarpe blu.",
+          "native": "Os sapatos azuis."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Questi gonne sono corte.",
+      "native": "Estas saias são curtas.",
+      "accepted": [
+        "Queste gonne sono corte"
+      ],
+      "traps": [
+        {
+          "match": "Queste gonne sono corti",
+          "note": "Gonna é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Questo é “este”; quello é “aquele”. Concordam com o nome.",
+        "example": {
+          "target": "Quella gonna è cara.",
+          "native": "Aquela saia é cara."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il maglione sono troppo grande.",
+      "native": "O suéter é grande demais.",
+      "accepted": [
+        "Il maglione è troppo grande"
+      ],
+      "traps": [
+        {
+          "match": "La maglione è troppo grande",
+          "note": "Maglione é masculino e singular."
+        }
+      ],
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Che taglia porta?",
+          "native": "Que tamanho o senhor veste?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Io voglio di provare le scarpe.",
+      "native": "Quero provar os sapatos.",
+      "accepted": [
+        "{Io |}voglio provare le scarpe"
+      ],
+      "traps": [
+        {
+          "match": "Io voglio a provare le scarpe",
+          "note": "Volere + infinitivo direto."
+        }
+      ],
+      "why": {
+        "rule": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+        "example": {
+          "target": "Vuoi venire?",
+          "native": "Você quer vir?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "A saia é mais curta que o vestido.",
+      "tokens": [
+        "La",
+        "gonna",
+        "è",
+        "più",
+        "corta",
+        "del",
+        "vestito",
+        "che",
+        "della",
+        "corto"
+      ],
+      "accepted": [
+        "La gonna è più corta del vestito"
+      ],
+      "traps": [
+        {
+          "match": "La gonna è più corto del vestito",
+          "note": "Gonna é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: più ... di, meno ... di; troppo é “demais”.",
+        "example": {
+          "target": "È meno elegante.",
+          "native": "É menos elegante."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há um desconto de dez por cento.",
+      "tokens": [
+        "C'è",
+        "uno",
+        "sconto",
+        "del",
+        "dieci",
+        "per",
+        "cento",
+        "un",
+        "sono",
+        "della"
+      ],
+      "accepted": [
+        "C'è uno sconto del dieci per cento"
+      ],
+      "traps": [
+        {
+          "match": "C'è un sconto del dieci per cento",
+          "note": "Antes de s+consoante: uno."
+        }
+      ],
+      "why": {
+        "rule": "Pagar: in contanti, con la carta; há sconto nos saldi.",
+        "example": {
+          "target": "C'è lo sconto?",
+          "native": "Há desconto?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espero voltar logo.",
+      "tokens": [
+        "Spero",
+        "di",
+        "tornare",
+        "presto",
+        "a",
+        "tardi",
+        "torna"
+      ],
+      "accepted": [
+        "Spero di tornare presto"
+      ],
+      "traps": [
+        {
+          "match": "Spero tornare presto",
+          "note": "Falta di."
+        }
+      ],
+      "why": {
+        "rule": "Planos: penso di, spero di + infinitivo.",
+        "example": {
+          "target": "Pensiamo di studiare.",
+          "native": "Pensamos em estudar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "As camisas brancas são novas.",
+      "accepted": [
+        "Le camicie bianche sono nuove"
+      ],
+      "traps": [
+        {
+          "match": "Le camicie bianchi sono nuovi",
+          "note": "Feminino plural."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "Una camicia bianca.",
+          "native": "Uma camisa branca."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que tamanho o senhor veste?",
+      "accepted": [
+        "Che taglia porta"
+      ],
+      "traps": [
+        {
+          "match": "Che taglia porti",
+          "note": "Com o senhor: porta."
+        }
+      ],
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Porto la media.",
+          "native": "Uso o médio."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Este vestido está apertado demais.",
+      "accepted": [
+        "Questo vestito è troppo stretto"
+      ],
+      "traps": [
+        {
+          "match": "Questo vestito è troppo largo",
+          "note": "Apertado: stretto."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: più ... di, meno ... di; troppo é “demais”.",
+        "example": {
+          "target": "È troppo grande.",
+          "native": "É grande demais."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na sapataria.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Avete queste scarpe in quaranta?"
+        }
+      ],
+      "answer": "Controllo subito. Di che colore?",
+      "wrong": [
+        {
+          "text": "Controllo subito. Di che ora?",
+          "note": "Perguntaria a cor, não a hora."
+        },
+        {
+          "text": "Sono quaranta euro.",
+          "note": "Quaranta aqui é o número."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Nere, per favore."
+      },
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Che numero porta?",
+          "native": "Que número calça?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No trabalho.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Quando pensa di andare in ferie?"
+        }
+      ],
+      "answer": "Penso di andare in agosto.",
+      "wrong": [
+        {
+          "text": "Pensa di andare in agosto.",
+          "note": "Falando de si: penso."
+        },
+        {
+          "text": "Penso andare a agosto.",
+          "note": "Falta di, e mês pede in."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Va bene."
+      },
+      "why": {
+        "rule": "Planos: penso di, spero di + infinitivo.",
+        "example": {
+          "target": "Penso di andare a Roma.",
+          "native": "Penso em ir a Roma."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Quest'anno spero di fare un lungo viaggio.",
+      "accepted": [
+        "Este ano {eu |}espero fazer uma {longa viagem|viagem longa}"
+      ],
+      "traps": [
+        {
+          "match": "No ano que vem espero fazer uma viagem curta",
+          "note": "Quest'anno é este ano."
+        }
+      ],
+      "why": {
+        "rule": "Planos: penso di, spero di + infinitivo.",
+        "example": {
+          "target": "Spero di tornare presto.",
+          "native": "Espero voltar logo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non voglio spendere troppo.",
+      "accepted": [
+        "{Eu |}não quero gastar {muito|demais}"
+      ],
+      "traps": [
+        {
+          "match": "Não quero esperar muito",
+          "note": "Spendere é gastar."
+        }
+      ],
+      "why": {
+        "rule": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+        "example": {
+          "target": "Vogliamo viaggiare.",
+          "native": "Queremos viajar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il quarantuno è stretto, mi dia il quarantadue, per favore.",
+      "question": "Que número a pessoa pede?",
+      "answer": "42",
+      "wrong": [
+        {
+          "text": "41",
+          "note": "Esse está apertado."
+        },
+        {
+          "text": "43",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para roupa: che taglia; para sapato: che numero.",
+        "example": {
+          "target": "Che taglia porta?",
+          "native": "Que tamanho o senhor veste?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "A giugno ho l'esame, a luglio le vacanze.",
+      "question": "Quando são as férias?",
+      "answer": "Em julho",
+      "wrong": [
+        {
+          "text": "Em junho",
+          "note": "Junho é a prova."
+        },
+        {
+          "text": "Em agosto",
+          "note": "Luglio é julho."
+        }
+      ],
+      "why": {
+        "rule": "Planos: penso di, spero di + infinitivo.",
+        "example": {
+          "target": "Pensiamo di studiare.",
+          "native": "Pensamos em estudar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le scarpe marroni costano novanta euro, quelle nere settanta.",
+      "question": "Quais são mais baratas?",
+      "answer": "As pretas",
+      "wrong": [
+        {
+          "text": "As marrons",
+          "note": "Custam mais."
+        },
+        {
+          "text": "Custam igual",
+          "note": "Os preços diferem."
+        }
+      ],
+      "why": {
+        "rule": "Comparação: più ... di, meno ... di; troppo é “demais”.",
+        "example": {
+          "target": "Questa è più cara di quella.",
+          "native": "Esta é mais cara que aquela."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cerco una borsa gialla.",
+      "native": "Procuro uma bolsa amarela.",
+      "accepted": [
+        "Cerco una borsa gialla."
+      ],
+      "traps": [
+        {
+          "match": "Cerco una borsa grigia",
+          "note": "Gialla é amarela."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "I pantaloni neri.",
+          "native": "A calça preta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Questo cappello non mi sta bene.",
+      "native": "Este chapéu não fica bem em mim.",
+      "accepted": [
+        "Questo cappello non mi sta bene."
+      ],
+      "traps": [
+        {
+          "match": "Questo cappello non mi sta più",
+          "note": "Bene é “bem”."
+        }
+      ],
+      "why": {
+        "rule": "Posso provare? A resposta indica o provador: il camerino.",
+        "example": {
+          "target": "Il camerino è là.",
+          "native": "O provador é ali."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vogliamo partire a settembre.",
+      "native": "Queremos partir em setembro.",
+      "accepted": [
+        "Vogliamo partire a settembre."
+      ],
+      "traps": [
+        {
+          "match": "Vogliamo partire a dicembre",
+          "note": "Settembre é setembro."
+        }
+      ],
+      "why": {
+        "rule": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+        "example": {
+          "target": "Voglio comprare una giacca.",
+          "native": "Quero comprar uma jaqueta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'è uno sconto per studenti?",
+      "native": "Há desconto para estudantes?",
+      "why": {
+        "rule": "Pagar: in contanti, con la carta; há sconto nos saldi.",
+        "example": {
+          "target": "Pago in contanti.",
+          "native": "Pago em dinheiro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Questa è più bella di quella.",
+      "native": "Esta é mais bonita que aquela.",
+      "why": {
+        "rule": "Comparação: più ... di, meno ... di; troppo é “demais”.",
+        "example": {
+          "target": "È meno elegante.",
+          "native": "É menos elegante."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "id": "it-a2-p3",
+  "lang": "it",
+  "level": "a2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "it-a2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ricetta",
+      "text": "La nonna faceva questa torta ogni domenica, sempre senza burro.",
+      "question": "Quando ela fazia a torta?",
+      "answer": "Todo domingo",
+      "wrong": [
+        {
+          "text": "Só no Natal",
+          "note": "Ogni domenica."
+        },
+        {
+          "text": "Todo sábado",
+          "note": "Domenica é domingo."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Uscivo spesso.",
+          "native": "Eu saía com frequência."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Smarrito: il cane aveva un collare blu quando è scappato.",
+      "question": "De que cor era a coleira?",
+      "answer": "Azul",
+      "wrong": [
+        {
+          "text": "Vermelha",
+          "note": "Blu é azul."
+        },
+        {
+          "text": "Preta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Idade, tempo, aparência e sentimentos no passado vão no imperfetto.",
+        "example": {
+          "target": "Avevo dieci anni.",
+          "native": "Eu tinha dez anos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Messaggio",
+      "text": "Scusa, non ho risposto: stavo poco bene e dormivo.",
+      "question": "Por que não respondeu?",
+      "answer": "Não estava bem e dormia",
+      "wrong": [
+        {
+          "text": "Estava no trabalho",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Perdeu o telefone",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto descreve o fundo; passato prossimo conta o fato.",
+        "example": {
+          "target": "Dormivo quando hai chiamato.",
+          "native": "Eu dormia quando você ligou."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "L'albergo era pulito, ma le camere erano piccole.",
+      "question": "Qual era o defeito?",
+      "answer": "Quartos pequenos",
+      "wrong": [
+        {
+          "text": "Hotel sujo",
+          "note": "Era pulito."
+        },
+        {
+          "text": "Poucos quartos",
+          "note": "Piccole é pequenos."
+        }
+      ],
+      "why": {
+        "rule": "Essere é irregular: ero, eri, era, eravamo, eravate, erano.",
+        "example": {
+          "target": "Eravamo felici.",
+          "native": "Éramos felizes."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I bambini ___ in cortile.",
+      "native": "As crianças corriam no pátio.",
+      "options": [
+        "correvano",
+        "correva",
+        "corravano"
+      ],
+      "accepted": [
+        "correvano"
+      ],
+      "traps": [
+        {
+          "match": "correva",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "corravano",
+          "note": "Verbo em -ere: -evano."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano.",
+        "example": {
+          "target": "Lei cantava bene.",
+          "native": "Ela cantava bem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ un bambino allegro.",
+      "native": "Você era um menino alegre.",
+      "options": [
+        "eri",
+        "ero",
+        "era"
+      ],
+      "accepted": [
+        "eri"
+      ],
+      "traps": [
+        {
+          "match": "ero",
+          "note": "Ero é “eu era”."
+        },
+        {
+          "match": "era",
+          "note": "Com tu: eri."
+        }
+      ],
+      "why": {
+        "rule": "Essere é irregular: ero, eri, era, eravamo, eravate, erano.",
+        "example": {
+          "target": "Ero timido.",
+          "native": "Eu era tímido."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mio padre ___ il pane in casa.",
+      "native": "Meu pai fazia pão em casa.",
+      "options": [
+        "faceva",
+        "facava",
+        "facevano"
+      ],
+      "accepted": [
+        "faceva"
+      ],
+      "traps": [
+        {
+          "match": "facava",
+          "note": "A forma é faceva."
+        },
+        {
+          "match": "facevano",
+          "note": "Sujeito singular."
+        }
+      ],
+      "why": {
+        "rule": "Fare, bere e dire: facevo, bevevo, dicevo.",
+        "example": {
+          "target": "Bevevo il latte.",
+          "native": "Eu bebia leite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ aspettavo, leggevo una rivista.",
+      "native": "Enquanto esperava, eu lia uma revista.",
+      "options": [
+        "Mentre",
+        "Durante",
+        "Fa"
+      ],
+      "accepted": [
+        "Mentre"
+      ],
+      "traps": [
+        {
+          "match": "Durante",
+          "note": "Antes de verbo usa-se mentre."
+        },
+        {
+          "match": "Fa",
+          "note": "Fa é “atrás”."
+        }
+      ],
+      "why": {
+        "rule": "Mentre introduz uma ação que durava.",
+        "example": {
+          "target": "Mentre studiavo, ascoltavo la radio.",
+          "native": "Enquanto estudava, ouvia rádio."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "A forma de noi de “avere” no imperfetto é:",
+      "answer": "avevamo",
+      "wrong": [
+        {
+          "text": "abbiamo",
+          "note": "Isso é presente."
+        },
+        {
+          "text": "avevano",
+          "note": "Isso é de loro."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano.",
+        "example": {
+          "target": "Da bambino giocavo molto.",
+          "native": "Quando criança eu brincava muito."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperfetto de “bere” é:",
+      "answer": "bevevo",
+      "wrong": [
+        {
+          "text": "berevo",
+          "note": "A raiz é bev-."
+        },
+        {
+          "text": "bevo",
+          "note": "Isso é presente."
+        }
+      ],
+      "why": {
+        "rule": "Fare, bere e dire: facevo, bevevo, dicevo.",
+        "example": {
+          "target": "Diceva sempre di sì.",
+          "native": "Ele sempre dizia que sim."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ogni tanto” quer dizer:",
+      "answer": "de vez em quando",
+      "wrong": [
+        {
+          "text": "o tempo todo",
+          "note": "Seria sempre."
+        },
+        {
+          "text": "há muito tempo",
+          "note": "Seria tanto tempo fa."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Ogni estate andavamo al mare.",
+          "native": "Todo verão íamos à praia."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Noi eramo in vacanza.",
+      "native": "Nós estávamos de férias.",
+      "accepted": [
+        "{Noi |}eravamo in vacanza"
+      ],
+      "traps": [
+        {
+          "match": "Noi erano in vacanza",
+          "note": "Com noi: eravamo."
+        }
+      ],
+      "why": {
+        "rule": "Essere é irregular: ero, eri, era, eravamo, eravate, erano.",
+        "example": {
+          "target": "La casa era grande.",
+          "native": "A casa era grande."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Lei capiscava tutto.",
+      "native": "Ela entendia tudo.",
+      "accepted": [
+        "Lei capiva tutto"
+      ],
+      "traps": [
+        {
+          "match": "Lei capeva tutto",
+          "note": "Verbo em -ire: -iva."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ere e -ire: leggevo, dormivo; finivo, capivo.",
+        "example": {
+          "target": "Leggevo ogni sera.",
+          "native": "Eu lia toda noite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Da ragazzo suono la chitarra ogni sera.",
+      "native": "Quando jovem eu tocava violão toda noite.",
+      "accepted": [
+        "Da ragazzo suonavo la chitarra ogni sera"
+      ],
+      "traps": [
+        {
+          "match": "Da ragazzo suonava la chitarra ogni sera",
+          "note": "Falando de si: suonavo."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Di solito mangiavo dalla nonna.",
+          "native": "Eu costumava comer na casa da vó."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela sempre cantava no banho.",
+      "tokens": [
+        "Cantava",
+        "sempre",
+        "sotto",
+        "la",
+        "doccia",
+        "canta",
+        "cantavo"
+      ],
+      "accepted": [
+        "Cantava sempre sotto la doccia"
+      ],
+      "traps": [
+        {
+          "match": "Cantavo sempre sotto la doccia",
+          "note": "Ela: cantava."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano.",
+        "example": {
+          "target": "Abitavamo a Napoli.",
+          "native": "Morávamos em Nápoles."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "O que você fazia lá?",
+      "tokens": [
+        "Che",
+        "cosa",
+        "facevi",
+        "là",
+        "fai",
+        "facevo"
+      ],
+      "accepted": [
+        "Che cosa facevi là"
+      ],
+      "traps": [
+        {
+          "match": "Che cosa facevo là",
+          "note": "Você: facevi."
+        }
+      ],
+      "why": {
+        "rule": "Fare, bere e dire: facevo, bevevo, dicevo.",
+        "example": {
+          "target": "Bevevo il latte.",
+          "native": "Eu bebia leite."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu lia quando ela entrou.",
+      "tokens": [
+        "Leggevo",
+        "quando",
+        "lei",
+        "è",
+        "entrata",
+        "ha",
+        "entrava"
+      ],
+      "accepted": [
+        "Leggevo quando lei è entrata"
+      ],
+      "traps": [
+        {
+          "match": "Leggevo quando lei ha entrato",
+          "note": "Entrare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto descreve o fundo; passato prossimo conta o fato.",
+        "example": {
+          "target": "Faceva caldo, così siamo usciti.",
+          "native": "Fazia calor, então saímos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Meu avô era muito alegre.",
+      "accepted": [
+        "Mio nonno era molto allegro"
+      ],
+      "traps": [
+        {
+          "match": "Il mio nonno era molto allegra",
+          "note": "Nonno é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Essere é irregular: ero, eri, era, eravamo, eravate, erano.",
+        "example": {
+          "target": "Eravamo felici.",
+          "native": "Éramos felizes."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Íamos à praia todo verão.",
+      "accepted": [
+        "Andavamo al mare ogni estate",
+        "Ogni estate andavamo al mare"
+      ],
+      "traps": [
+        {
+          "match": "Siamo andati al mare ogni estate",
+          "note": "Hábito pede imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Uscivo spesso.",
+          "native": "Eu saía com frequência."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu tinha medo do escuro.",
+      "accepted": [
+        "{Io |}avevo paura del buio"
+      ],
+      "traps": [
+        {
+          "match": "Ero paura del buio",
+          "note": "Medo usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Idade, tempo, aparência e sentimentos no passado vão no imperfetto.",
+        "example": {
+          "target": "Faceva freddo.",
+          "native": "Fazia frio."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na delegacia de achados.",
+      "lines": [
+        {
+          "who": "Impiegato",
+          "text": "Com'era la borsa?"
+        }
+      ],
+      "answer": "Era nera, con una tasca davanti.",
+      "wrong": [
+        {
+          "text": "Aveva nera, con una tasca.",
+          "note": "Cor usa essere."
+        },
+        {
+          "text": "È stata nera domani.",
+          "note": "Não faz sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Impiegato",
+        "text": "Controllo."
+      },
+      "why": {
+        "rule": "Idade, tempo, aparência e sentimentos no passado vão no imperfetto.",
+        "example": {
+          "target": "Aveva i capelli lunghi.",
+          "native": "Tinha cabelo comprido."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Entrevista.",
+      "lines": [
+        {
+          "who": "Giornalista",
+          "text": "Dove lavorava prima?"
+        }
+      ],
+      "answer": "Lavoravo in una scuola.",
+      "wrong": [
+        {
+          "text": "Lavorava in una scuola.",
+          "note": "Falando de si: lavoravo."
+        },
+        {
+          "text": "Lavorerò in una scuola.",
+          "note": "A pergunta é sobre o passado."
+        }
+      ],
+      "followUp": {
+        "who": "Giornalista",
+        "text": "E le piaceva?"
+      },
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Ogni estate andavamo al mare.",
+          "native": "Todo verão íamos à praia."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Da piccolo non mangiavo le verdure.",
+      "accepted": [
+        "{Quando criança|Quando pequeno|Quando eu era criança|Quando era pequeno}{,|} {eu |}não comia {verduras|as verduras|legumes|os legumes}"
+      ],
+      "traps": [
+        {
+          "match": "Quando criança eu comia muitas verduras",
+          "note": "A frase é negativa."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ere e -ire: leggevo, dormivo; finivo, capivo.",
+        "example": {
+          "target": "Dormivamo insieme.",
+          "native": "Dormíamos juntos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "C'erano pochi soldi ma eravamo contenti.",
+      "accepted": [
+        "{Havia|Tinha} pouco dinheiro{,|} mas {éramos|estávamos} {contentes|felizes}"
+      ],
+      "traps": [
+        {
+          "match": "Havia muito dinheiro e éramos felizes",
+          "note": "Pochi soldi é pouco dinheiro."
+        }
+      ],
+      "why": {
+        "rule": "Essere é irregular: ero, eri, era, eravamo, eravate, erano.",
+        "example": {
+          "target": "Ero timido.",
+          "native": "Eu era tímido."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mio padre non aveva la macchina: andava al lavoro in bicicletta.",
+      "question": "Como o pai ia trabalhar?",
+      "answer": "De bicicleta",
+      "wrong": [
+        {
+          "text": "De carro",
+          "note": "Não tinha carro."
+        },
+        {
+          "text": "A pé",
+          "note": "In bicicletta é de bicicleta."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Di solito mangiavo dalla nonna.",
+          "native": "Eu costumava comer na casa da vó."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La maestra era giovane e aveva sempre un vestito giallo.",
+      "question": "O que a professora usava sempre?",
+      "answer": "Um vestido amarelo",
+      "wrong": [
+        {
+          "text": "Óculos",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Um casaco azul",
+          "note": "Giallo é amarelo."
+        }
+      ],
+      "why": {
+        "rule": "Idade, tempo, aparência e sentimentos no passado vão no imperfetto.",
+        "example": {
+          "target": "Avevo dieci anni.",
+          "native": "Eu tinha dez anos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mentre la nonna cucinava, noi apparecchiavamo la tavola.",
+      "question": "O que as crianças faziam?",
+      "answer": "Punham a mesa",
+      "wrong": [
+        {
+          "text": "Cozinhavam",
+          "note": "Quem cozinhava era a avó."
+        },
+        {
+          "text": "Lavavam a louça",
+          "note": "Apparecchiare é pôr a mesa."
+        }
+      ],
+      "why": {
+        "rule": "Mentre introduz uma ação que durava.",
+        "example": {
+          "target": "Lui cucinava mentre io pulivo.",
+          "native": "Ele cozinhava enquanto eu limpava."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Giocavamo a nascondino fino a sera.",
+      "native": "Brincávamos de esconde-esconde até a noite.",
+      "accepted": [
+        "Giocavamo a nascondino fino a sera."
+      ],
+      "traps": [
+        {
+          "match": "Giocavamo a nascondino fino a cena",
+          "note": "Sera é a noite."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano.",
+        "example": {
+          "target": "Lei cantava bene.",
+          "native": "Ela cantava bem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mio zio portava sempre il cappello.",
+      "native": "Meu tio sempre usava chapéu.",
+      "accepted": [
+        "Mio zio portava sempre il cappello."
+      ],
+      "traps": [
+        {
+          "match": "Mio zio portava sempre il cappotto",
+          "note": "Cappello é chapéu."
+        }
+      ],
+      "why": {
+        "rule": "Idade, tempo, aparência e sentimentos no passado vão no imperfetto.",
+        "example": {
+          "target": "Faceva freddo.",
+          "native": "Fazia frio."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Stavo per uscire quando ha cominciato a piovere.",
+      "native": "Eu ia sair quando começou a chover.",
+      "accepted": [
+        "Stavo per uscire quando ha cominciato a piovere."
+      ],
+      "traps": [
+        {
+          "match": "Stavo per uscire quando ha finito di piovere",
+          "note": "Cominciato é começou."
+        }
+      ],
+      "why": {
+        "rule": "Imperfetto descreve o fundo; passato prossimo conta o fato.",
+        "example": {
+          "target": "Ieri ho visto un film.",
+          "native": "Ontem vi um filme."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Andavamo a letto presto.",
+      "native": "Nós íamos para a cama cedo.",
+      "why": {
+        "rule": "O imperfetto indica hábito: sempre, spesso, ogni estate, di solito.",
+        "example": {
+          "target": "Uscivo spesso.",
+          "native": "Eu saía com frequência."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Che lavoro faceva tuo padre?",
+      "native": "Que trabalho seu pai fazia?",
+      "why": {
+        "rule": "Fare, bere e dire: facevo, bevevo, dicevo.",
+        "example": {
+          "target": "Diceva sempre di sì.",
+          "native": "Ele sempre dizia que sim."
+        }
+      }
+    }
+  ]
+}

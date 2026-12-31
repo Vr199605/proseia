@@ -1,0 +1,832 @@
+{
+  "id": "it-c1-p2",
+  "lang": "it",
+  "level": "c1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-c1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "I moduli li ritiriamo noi; le ricevute, conservatele.",
+      "question": "O que o leitor deve fazer?",
+      "answer": "Guardar os recibos",
+      "wrong": [
+        {
+          "text": "Recolher os formulários",
+          "note": "Quem recolhe somos nós."
+        },
+        {
+          "text": "Entregar os recibos",
+          "note": "Deve guardá-los."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "A Marco gli ho scritto.",
+          "native": "Ao Marco eu escrevi."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "È stato un passante a dare l'allarme, non il sistema di sorveglianza.",
+      "question": "Quem deu o alarme?",
+      "answer": "Um transeunte",
+      "wrong": [
+        {
+          "text": "O sistema",
+          "note": "A frase nega."
+        },
+        {
+          "text": "A polícia",
+          "note": "Não se cita."
+        }
+      ],
+      "why": {
+        "rule": "Essere + foco + che destaca um elemento.",
+        "example": {
+          "target": "È con te che parlo.",
+          "native": "É com você que falo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Saggio",
+      "text": "Che la memoria inganni è risaputo; meno noto è quanto spesso lo faccia.",
+      "question": "O que é menos sabido?",
+      "answer": "A frequência com que engana",
+      "wrong": [
+        {
+          "text": "Que ela engana",
+          "note": "Isso é sabido."
+        },
+        {
+          "text": "Que ela é boa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Che + frase no início pede congiuntivo.",
+        "example": {
+          "target": "Che venga è improbabile.",
+          "native": "Que ele venha é improvável."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Blog",
+      "text": "Ci sono città che si visitano e città che si abitano anche in un solo giorno.",
+      "question": "Quantos tipos de cidade se citam?",
+      "answer": "Dois",
+      "wrong": [
+        {
+          "text": "Um",
+          "note": "Há contraste."
+        },
+        {
+          "text": "Três",
+          "note": "São dois."
+        }
+      ],
+      "why": {
+        "rule": "C'è… che apresenta algo novo.",
+        "example": {
+          "target": "C'è qualcosa che non va.",
+          "native": "Há algo errado."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Di proposte simili non ___ voglio più sentire.",
+      "native": "Propostas assim eu não quero mais ouvir.",
+      "options": [
+        "ne",
+        "le",
+        "ci"
+      ],
+      "accepted": [
+        "ne"
+      ],
+      "traps": [
+        {
+          "match": "le",
+          "note": "Com di… o pronome é ne."
+        },
+        {
+          "match": "ci",
+          "note": "Ci não retoma di proposte."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "Il conto lo pago io.",
+          "native": "A conta quem paga sou eu."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Siete stati voi ___ volere questa riunione.",
+      "native": "Foram vocês que quiseram esta reunião.",
+      "options": [
+        "a",
+        "di",
+        "per"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "traps": [
+        {
+          "match": "di",
+          "note": "A construção é essere… a + infinitivo."
+        },
+        {
+          "match": "per",
+          "note": "Não indica finalidade."
+        }
+      ],
+      "why": {
+        "rule": "Sujeito explícito pode vir com essere + a + infinito.",
+        "example": {
+          "target": "È stata lei a chiamare.",
+          "native": "Foi ela que ligou."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Che non ___ nulla è poco credibile. (sapere, lui)",
+      "native": "Que ele não soubesse de nada é pouco crível.",
+      "options": [
+        "sapesse",
+        "sapeva",
+        "saprebbe"
+      ],
+      "accepted": [
+        "sapesse"
+      ],
+      "traps": [
+        {
+          "match": "sapeva",
+          "note": "Anteposta pede congiuntivo."
+        },
+        {
+          "match": "saprebbe",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Che + frase no início pede congiuntivo.",
+        "example": {
+          "target": "Che abbiano torto è chiaro.",
+          "native": "Que estão errados é claro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "C'è gente che non si ___ mai. (accontentare)",
+      "native": "Há gente que nunca se contenta.",
+      "options": [
+        "accontenta",
+        "accontentano",
+        "accontenti"
+      ],
+      "accepted": [
+        "accontenta"
+      ],
+      "traps": [
+        {
+          "match": "accontentano",
+          "note": "Gente é singular."
+        },
+        {
+          "match": "accontenti",
+          "note": "Aqui é indicativo."
+        }
+      ],
+      "why": {
+        "rule": "C'è… che apresenta algo novo.",
+        "example": {
+          "target": "C'è un tizio che ti cerca.",
+          "native": "Tem um sujeito procurando você."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“La pasta la butto io” quer dizer:",
+      "answer": "quem põe a massa na água sou eu",
+      "wrong": [
+        {
+          "text": "vou jogar a massa fora",
+          "note": "Buttare la pasta é pô-la na água."
+        },
+        {
+          "text": "a massa me derruba",
+          "note": "Io é o sujeito."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "Le chiavi le ho prese.",
+          "native": "As chaves, eu peguei."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “são eles que pagam”?",
+      "answer": "Sono loro che pagano.",
+      "wrong": [
+        {
+          "text": "È loro che pagano.",
+          "note": "Concorda no plural."
+        },
+        {
+          "text": "Sono loro che paga.",
+          "note": "Paga é singular."
+        }
+      ],
+      "why": {
+        "rule": "Essere + foco + che destaca um elemento.",
+        "example": {
+          "target": "È lui che decide.",
+          "native": "É ele que decide."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “che… o no”, usa-se:",
+      "answer": "congiuntivo",
+      "wrong": [
+        {
+          "text": "infinito",
+          "note": "Vem conjugado."
+        },
+        {
+          "text": "imperativo",
+          "note": "Não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Che… o no: alternativa com congiuntivo.",
+        "example": {
+          "target": "Che lo si voglia o no, cambierà.",
+          "native": "Queira-se ou não, mudará."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le foto non li ho ancora viste.",
+      "native": "As fotos eu ainda não vi.",
+      "accepted": [
+        "Le foto non le ho ancora viste"
+      ],
+      "traps": [
+        {
+          "match": "Le foto non le ho ancora visto",
+          "note": "Particípio concorda: viste."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "A Marco gli ho scritto.",
+          "native": "Ao Marco eu escrevi."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "È stata loro a cominciare.",
+      "native": "Foram eles que começaram.",
+      "accepted": [
+        "Sono stati loro a cominciare",
+        "Sono state loro a cominciare"
+      ],
+      "traps": [
+        {
+          "match": "Sono stato loro a cominciare",
+          "note": "Plural: stati."
+        }
+      ],
+      "why": {
+        "rule": "Sujeito explícito pode vir com essere + a + infinito.",
+        "example": {
+          "target": "Siamo stati noi a insistere.",
+          "native": "Fomos nós que insistimos."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Che il piano funziona è da dimostrare.",
+      "native": "Que o plano funcione ainda precisa ser provado.",
+      "accepted": [
+        "Che il piano funzioni è da dimostrare"
+      ],
+      "traps": [
+        {
+          "match": "Che il piano funziona sia da dimostrare",
+          "note": "O congiuntivo vai na completiva."
+        }
+      ],
+      "why": {
+        "rule": "Che + frase no início pede congiuntivo.",
+        "example": {
+          "target": "Che sia bravo lo so.",
+          "native": "Que ele é bom, eu sei."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "A responsabilidade, quem assume sou eu.",
+      "tokens": [
+        "La",
+        "responsabilità",
+        "me",
+        "la",
+        "prendo",
+        "io",
+        "lo",
+        "mi"
+      ],
+      "accepted": [
+        "La responsabilità me la prendo io"
+      ],
+      "traps": [
+        {
+          "match": "La responsabilità me lo prendo io",
+          "note": "Feminino: la."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "Il conto lo pago io.",
+          "native": "A conta quem paga sou eu."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "É ontem que devíamos ter decidido.",
+      "tokens": [
+        "È",
+        "ieri",
+        "che",
+        "dovevamo",
+        "decidere",
+        "sono",
+        "quando"
+      ],
+      "accepted": [
+        "È ieri che dovevamo decidere"
+      ],
+      "traps": [
+        {
+          "match": "È ieri quando dovevamo decidere",
+          "note": "Na clivada: che."
+        }
+      ],
+      "why": {
+        "rule": "Essere + foco + che destaca um elemento.",
+        "example": {
+          "target": "È ieri che è successo.",
+          "native": "Foi ontem que aconteceu."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Tem alguma coisa que não me convence.",
+      "tokens": [
+        "C'è",
+        "qualcosa",
+        "che",
+        "non",
+        "mi",
+        "convince",
+        "ha",
+        "sono"
+      ],
+      "accepted": [
+        "C'è qualcosa che non mi convince"
+      ],
+      "traps": [
+        {
+          "match": "Ha qualcosa che non mi convince",
+          "note": "Existência: c'è."
+        }
+      ],
+      "why": {
+        "rule": "C'è… che apresenta algo novo.",
+        "example": {
+          "target": "Ci sono giorni che non esco.",
+          "native": "Há dias em que não saio."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você o viu, o jornal de hoje?",
+      "accepted": [
+        "L'hai visto{,|} il giornale di oggi"
+      ],
+      "traps": [
+        {
+          "match": "L'hai vista, il giornale di oggi",
+          "note": "Masculino: visto."
+        }
+      ],
+      "why": {
+        "rule": "O pronome antecipa o que vem depois.",
+        "example": {
+          "target": "Lo vuoi, un caffè?",
+          "native": "Quer um café?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O que falta é tempo.",
+      "accepted": [
+        "{Quello che|Ciò che} manca è il tempo"
+      ],
+      "traps": [
+        {
+          "match": "Quello che mancano è il tempo",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Quello che… è destaca a informação.",
+        "example": {
+          "target": "Quello che conta è il metodo.",
+          "native": "O que importa é o método."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Cabe a você decidir.",
+      "accepted": [
+        "{Spetta|Sta|Tocca} a te decidere"
+      ],
+      "traps": [
+        {
+          "match": "Spetta a tu decidere",
+          "note": "Depois de preposição: te."
+        }
+      ],
+      "why": {
+        "rule": "Sujeito explícito pode vir com essere + a + infinito.",
+        "example": {
+          "target": "Sono io a pagare.",
+          "native": "Sou eu que pago."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Mudança de regra.",
+      "lines": [
+        {
+          "who": "Ada",
+          "text": "A me questa regola non va giù."
+        }
+      ],
+      "answer": "Che ti piaccia o no, da lunedì si applica.",
+      "wrong": [
+        {
+          "text": "Che piacere tu di no domani.",
+          "note": "Sem verbo conjugado."
+        },
+        {
+          "text": "Ti piace che o regola ieri.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Ada",
+        "text": "Purtroppo."
+      },
+      "why": {
+        "rule": "Che… o no: alternativa com congiuntivo.",
+        "example": {
+          "target": "Che piova o no, esco.",
+          "native": "Chova ou não, saio."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Engano.",
+      "lines": [
+        {
+          "who": "Teo",
+          "text": "Sei tu che hai spostato i file?"
+        }
+      ],
+      "answer": "No, è stato il nuovo sistema.",
+      "wrong": [
+        {
+          "text": "No, sono stato il sistema io.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "No, è io che no.",
+          "note": "Concordância errada."
+        }
+      ],
+      "followUp": {
+        "who": "Teo",
+        "text": "Allora chiamo l'assistenza."
+      },
+      "why": {
+        "rule": "Essere + foco + che destaca um elemento.",
+        "example": {
+          "target": "È con te che parlo.",
+          "native": "É com você que falo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Di tempo ne abbiamo poco.",
+      "accepted": [
+        "{Temos pouco tempo|Tempo nós temos pouco|Tempo, temos pouco|Nós temos pouco tempo}"
+      ],
+      "traps": [
+        {
+          "match": "Temos pouco dele com o tempo",
+          "note": "Ne retoma di tempo."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "Le chiavi le ho prese.",
+          "native": "As chaves, eu peguei."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Che sia onesto non lo metto in dubbio.",
+      "accepted": [
+        "{Que ele é honesto|Que ele seja honesto}{,|} {eu |}não {duvido|coloco em dúvida|ponho em dúvida}"
+      ],
+      "traps": [
+        {
+          "match": "Duvido que ele seja honesto",
+          "note": "Non metto in dubbio é não duvido."
+        }
+      ],
+      "why": {
+        "rule": "Che + frase no início pede congiuntivo.",
+        "example": {
+          "target": "Che venga è improbabile.",
+          "native": "Que ele venha é improvável."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I soldi li abbiamo trovati; il guaio è che i permessi, quelli, non arrivano.",
+      "question": "O que falta?",
+      "answer": "As licenças",
+      "wrong": [
+        {
+          "text": "O dinheiro",
+          "note": "Foi conseguido."
+        },
+        {
+          "text": "Nada",
+          "note": "Há um problema."
+        }
+      ],
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "A Marco gli ho scritto.",
+          "native": "Ao Marco eu escrevi."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ciò che serve non è un'altra commissione, ma qualcuno che si assuma la responsabilità.",
+      "question": "O que se pede?",
+      "answer": "Alguém que assuma",
+      "wrong": [
+        {
+          "text": "Outra comissão",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Mais dinheiro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Quello che… è destaca a informação.",
+        "example": {
+          "target": "Quello che mi manca è il tempo.",
+          "native": "O que me falta é tempo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Che la legge passi o no, il dibattito che ha aperto è destinato a durare.",
+      "question": "O que vai durar?",
+      "answer": "O debate",
+      "wrong": [
+        {
+          "text": "A lei",
+          "note": "Não se sabe se passa."
+        },
+        {
+          "text": "Nada",
+          "note": "Há algo que dura."
+        }
+      ],
+      "why": {
+        "rule": "Che… o no: alternativa com congiuntivo.",
+        "example": {
+          "target": "Che ti piaccia o meno, è così.",
+          "native": "Goste ou não, é assim."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non sarò certo io a fermarti.",
+      "native": "Não serei eu a impedir você.",
+      "accepted": [
+        "Non sarò certo io a fermarti."
+      ],
+      "traps": [
+        {
+          "match": "Non sarò certo io a firmarti",
+          "note": "Fermare é deter."
+        }
+      ],
+      "why": {
+        "rule": "Sujeito explícito pode vir com essere + a + infinito.",
+        "example": {
+          "target": "È stata lei a chiamare.",
+          "native": "Foi ela que ligou."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Quello che proprio non sopporto è l'arroganza.",
+      "native": "O que eu não suporto mesmo é a arrogância.",
+      "accepted": [
+        "Quello che proprio non sopporto è l'arroganza."
+      ],
+      "traps": [
+        {
+          "match": "Quello che proprio non sopporto è l'ignoranza",
+          "note": "Arroganza é arrogância."
+        }
+      ],
+      "why": {
+        "rule": "Quello che… è destaca a informação.",
+        "example": {
+          "target": "Ciò che serve è calma.",
+          "native": "O que se precisa é de calma."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "C'è chi dice che sia tutto inutile.",
+      "native": "Há quem diga que é tudo inútil.",
+      "accepted": [
+        "C'è chi dice che sia tutto inutile."
+      ],
+      "traps": [
+        {
+          "match": "C'è chi dice che sia tutto utile",
+          "note": "Inutile é inútil."
+        }
+      ],
+      "why": {
+        "rule": "C'è… che apresenta algo novo.",
+        "example": {
+          "target": "C'è qualcosa che non va.",
+          "native": "Há algo errado."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La colpa non la do a nessuno.",
+      "native": "Não coloco a culpa em ninguém.",
+      "why": {
+        "rule": "Objeto no início pede o pronome.",
+        "example": {
+          "target": "Il conto lo pago io.",
+          "native": "A conta quem paga sou eu."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sono stati loro a volerlo.",
+      "native": "Foram eles que quiseram.",
+      "why": {
+        "rule": "Essere + foco + che destaca um elemento.",
+        "example": {
+          "target": "È lui che decide.",
+          "native": "É ele que decide."
+        }
+      }
+    }
+  ]
+}

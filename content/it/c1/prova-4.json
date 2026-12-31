@@ -1,0 +1,835 @@
+{
+  "id": "it-c1-p4",
+  "lang": "it",
+  "level": "c1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-c1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "Qualora l'assemblea non raggiunga il numero legale, si riunirà il giorno seguente.",
+      "question": "Quando haverá nova reunião?",
+      "answer": "Se faltar quórum",
+      "wrong": [
+        {
+          "text": "Sempre",
+          "note": "Só numa condição."
+        },
+        {
+          "text": "Nunca",
+          "note": "Há previsão."
+        }
+      ],
+      "why": {
+        "rule": "Qualora + congiuntivo: caso.",
+        "example": {
+          "target": "Qualora servisse, chiami.",
+          "native": "Caso precise, ligue."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il direttore ha modificato gli orari senza che il personale fosse stato consultato.",
+      "question": "Qual é a queixa?",
+      "answer": "Não houve consulta",
+      "wrong": [
+        {
+          "text": "O pessoal pediu a mudança",
+          "note": "Nem foi ouvido."
+        },
+        {
+          "text": "Os horários não mudaram",
+          "note": "Mudaram."
+        }
+      ],
+      "why": {
+        "rule": "Senza che e salvo che regem congiuntivo.",
+        "example": {
+          "target": "È uscito senza che lo vedessi.",
+          "native": "Saiu sem que eu visse."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Circolare",
+      "text": "Si invitano i signori condomini a non lasciare biciclette nell'atrio.",
+      "question": "O que se pede?",
+      "answer": "Não deixar bicicletas no saguão",
+      "wrong": [
+        {
+          "text": "Comprar bicicletas",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Usar o saguão como depósito",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si prega di non fumare.",
+          "native": "Pede-se não fumar."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Modulo",
+      "text": "Barrare la casella corrispondente e allegare copia di un documento in corso di validità.",
+      "question": "Como deve ser o documento?",
+      "answer": "Válido",
+      "wrong": [
+        {
+          "text": "Vencido",
+          "note": "In corso di validità é dentro da validade."
+        },
+        {
+          "text": "Original",
+          "note": "Pede cópia."
+        }
+      ],
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "la somma spettante",
+          "native": "a quantia devida"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non firmi nulla senza che qualcuno Le ___ le clausole. (spiegare)",
+      "native": "Não assine nada sem que alguém lhe explique as cláusulas.",
+      "options": [
+        "spieghi",
+        "spiega",
+        "spiegherà"
+      ],
+      "accepted": [
+        "spieghi"
+      ],
+      "traps": [
+        {
+          "match": "spiega",
+          "note": "Senza che pede congiuntivo."
+        },
+        {
+          "match": "spiegherà",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Senza che e salvo che regem congiuntivo.",
+        "example": {
+          "target": "Salvo che piova.",
+          "native": "Salvo se chover."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tutti i cittadini ___ diritto possono presentare domanda.",
+      "native": "Todos os cidadãos com direito podem requerer.",
+      "options": [
+        "aventi",
+        "avendo",
+        "avuti"
+      ],
+      "accepted": [
+        "aventi"
+      ],
+      "traps": [
+        {
+          "match": "avendo",
+          "note": "Aqui o particípio concorda: aventi."
+        },
+        {
+          "match": "avuti",
+          "note": "Seria passivo."
+        }
+      ],
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "il personale avente diritto",
+          "native": "o pessoal com direito"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le ripeto la data affinché la ___. (segnare, Lei)",
+      "native": "Repito a data para que o senhor a anote.",
+      "options": [
+        "segni",
+        "segna",
+        "segnerà"
+      ],
+      "accepted": [
+        "segni"
+      ],
+      "traps": [
+        {
+          "match": "segna",
+          "note": "Lei no congiuntivo: segni."
+        },
+        {
+          "match": "segnerà",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Affinché + congiuntivo indica finalidade.",
+        "example": {
+          "target": "Scrivo affinché sappiate.",
+          "native": "Escrevo para que saibam."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si ___ di non parcheggiare davanti al cancello.",
+      "native": "Pede-se não estacionar diante do portão.",
+      "options": [
+        "prega",
+        "pregano",
+        "pregate"
+      ],
+      "accepted": [
+        "prega"
+      ],
+      "traps": [
+        {
+          "match": "pregano",
+          "note": "Aqui é impessoal singular."
+        },
+        {
+          "match": "pregate",
+          "note": "Com si vai a terceira pessoa."
+        }
+      ],
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si comunica quanto segue.",
+          "native": "Comunica-se o seguinte."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Qualora” equivale a:",
+      "answer": "nel caso in cui",
+      "wrong": [
+        {
+          "text": "dal momento che",
+          "note": "Indica causa."
+        },
+        {
+          "text": "anche se",
+          "note": "Indica concessão."
+        }
+      ],
+      "why": {
+        "rule": "Qualora + congiuntivo: caso.",
+        "example": {
+          "target": "Qualora fosse assente, avvisi.",
+          "native": "Caso se ausente, avise."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se abre um e-mail formal a uma professora?",
+      "answer": "Gentile professoressa",
+      "wrong": [
+        {
+          "text": "Ciao prof",
+          "note": "Informal."
+        },
+        {
+          "text": "Carissima amica",
+          "note": "Íntimo."
+        }
+      ],
+      "why": {
+        "rule": "A forma de cortesia Lei leva La e Le; o plural formal usa voi.",
+        "example": {
+          "target": "ArrivederLa.",
+          "native": "Até logo (formal)."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Il suddetto contratto” é o contrato:",
+      "answer": "citado acima",
+      "wrong": [
+        {
+          "text": "assinado embaixo",
+          "note": "Suddetto é já mencionado."
+        },
+        {
+          "text": "cancelado",
+          "note": "Não é o sentido."
+        }
+      ],
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "i documenti riguardanti il caso",
+          "native": "os documentos relativos ao caso"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "È partito senza che l'ha detto.",
+      "native": "Partiu sem que ele o dissesse.",
+      "accepted": [
+        "È partito senza dirlo",
+        "È partito senza che lo dicesse"
+      ],
+      "traps": [
+        {
+          "match": "È partito senza che lo diceva",
+          "note": "Congiuntivo ou senza + infinito."
+        }
+      ],
+      "why": {
+        "rule": "Senza che e salvo che regem congiuntivo.",
+        "example": {
+          "target": "Salvo che non sia diversamente stabilito.",
+          "native": "Salvo disposição em contrário."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Si prega a spegnere il telefono.",
+      "native": "Favor desligar o telefone.",
+      "accepted": [
+        "Si prega di spegnere il telefono"
+      ],
+      "traps": [
+        {
+          "match": "Si prega per spegnere il telefono",
+          "note": "Pregare di."
+        }
+      ],
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si allega la ricevuta.",
+          "native": "Segue anexo o recibo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Qualora verreste, avvisateci.",
+      "native": "Caso venham, avisem-nos.",
+      "accepted": [
+        "Qualora veniste, avvisateci",
+        "Qualora veniate, avvisateci"
+      ],
+      "traps": [
+        {
+          "match": "Qualora venite, avvisateci",
+          "note": "Congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Qualora + congiuntivo: caso.",
+        "example": {
+          "target": "Qualora lo ritenga utile…",
+          "native": "Caso o considere útil…"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Salvo se chover, a assembleia será no pátio.",
+      "tokens": [
+        "Salvo",
+        "che",
+        "piova",
+        "l'assemblea",
+        "si",
+        "terrà",
+        "in",
+        "cortile",
+        "pioverà",
+        "salvi"
+      ],
+      "accepted": [
+        "Salvo che piova l'assemblea si terrà in cortile"
+      ],
+      "traps": [
+        {
+          "match": "Salvo che piove l'assemblea si terrà in cortile",
+          "note": "Congiuntivo: piova."
+        }
+      ],
+      "why": {
+        "rule": "Senza che e salvo che regem congiuntivo.",
+        "example": {
+          "target": "È uscito senza che lo vedessi.",
+          "native": "Saiu sem que eu visse."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Envio os documentos relativos ao caso.",
+      "tokens": [
+        "Invio",
+        "i",
+        "documenti",
+        "riguardanti",
+        "il",
+        "caso",
+        "riguardando",
+        "al"
+      ],
+      "accepted": [
+        "Invio i documenti riguardanti il caso"
+      ],
+      "traps": [
+        {
+          "match": "Invio i documenti riguardando il caso",
+          "note": "Concorda: riguardanti."
+        }
+      ],
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "la somma spettante",
+          "native": "a quantia devida"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Apresento-lhe cordiais saudações.",
+      "tokens": [
+        "Le",
+        "porgo",
+        "distinti",
+        "saluti",
+        "La",
+        "porge"
+      ],
+      "accepted": [
+        "Le porgo distinti saluti"
+      ],
+      "traps": [
+        {
+          "match": "La porgo distinti saluti",
+          "note": "A alguém: Le."
+        }
+      ],
+      "why": {
+        "rule": "A forma de cortesia Lei leva La e Le; o plural formal usa voi.",
+        "example": {
+          "target": "La ringrazio.",
+          "native": "Agradeço ao senhor."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Caso não receba resposta, escreverei de novo.",
+      "accepted": [
+        "Qualora non {ricevessi|riceva} {risposta|riscontro}{,|} {scriverò|riscriverò} {di nuovo|nuovamente}",
+        "Qualora non {ricevessi|riceva} {risposta|riscontro}{,|} riscriverò"
+      ],
+      "traps": [
+        {
+          "match": "Qualora non ricevo risposta, scriverò di nuovo",
+          "note": "Congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Qualora + congiuntivo: caso.",
+        "example": {
+          "target": "Qualora servisse, chiami.",
+          "native": "Caso precise, ligue."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Segue anexo o formulário preenchido.",
+      "accepted": [
+        "{Si allega|Allego|In allegato trasmetto} il modulo compilato"
+      ],
+      "traps": [
+        {
+          "match": "Si allegano il modulo compilato",
+          "note": "Singular."
+        }
+      ],
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si prega di non fumare.",
+          "native": "Pede-se não fumar."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Aceitamos, desde que nos avisem antes.",
+      "accepted": [
+        "Accettiamo{,|} purché ci {avvisiate|avvisino|avvertiate|avvertano} {prima|in anticipo}"
+      ],
+      "traps": [
+        {
+          "match": "Accettiamo, purché ci avvisate prima",
+          "note": "Congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a patto che, a condizione che pedem congiuntivo.",
+        "example": {
+          "target": "A condizione che firmino.",
+          "native": "Com a condição de que assinem."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na portaria.",
+      "lines": [
+        {
+          "who": "Utente",
+          "text": "Posso entrare senza appuntamento?"
+        }
+      ],
+      "answer": "Mi dispiace, si riceve solo su appuntamento.",
+      "wrong": [
+        {
+          "text": "Mi dispiace, ricevere si noi solo ieri.",
+          "note": "Ordem e tempo errados."
+        },
+        {
+          "text": "Sì no forse entrare tu.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Utente",
+        "text": "Allora lo prenoto."
+      },
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si comunica quanto segue.",
+          "native": "Comunica-se o seguinte."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Prazo.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Mi concede ancora una settimana?"
+        }
+      ],
+      "answer": "Va bene, purché sia l'ultima volta.",
+      "wrong": [
+        {
+          "text": "Va bene, purché è ultima domani.",
+          "note": "Congiuntivo: sia."
+        },
+        {
+          "text": "A patto di volta essere lei.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Senz'altro."
+      },
+      "why": {
+        "rule": "Purché, a patto che, a condizione che pedem congiuntivo.",
+        "example": {
+          "target": "Accetto, purché sia scritto.",
+          "native": "Aceito, desde que seja por escrito."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Salvo che non sia diversamente stabilito.",
+      "accepted": [
+        "{Salvo disposição em contrário|Salvo estipulação em contrário|A menos que se estabeleça o contrário|Salvo se for estabelecido de outra forma}"
+      ],
+      "traps": [
+        {
+          "match": "Desde que seja estabelecido",
+          "note": "Salvo che introduz exceção."
+        }
+      ],
+      "why": {
+        "rule": "Senza che e salvo che regem congiuntivo.",
+        "example": {
+          "target": "Salvo che piova.",
+          "native": "Salvo se chover."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Affinché non si ripetano simili disguidi, abbiamo cambiato procedura.",
+      "accepted": [
+        "{Para que não se repitam falhas assim|Para que não se repitam falhas como essa|Para que não se repitam enganos assim|Para que tais falhas não se repitam|Para que tais enganos não se repitam}{,|} {mudamos|alteramos} o procedimento"
+      ],
+      "traps": [
+        {
+          "match": "Porque as falhas se repetem, não mudamos",
+          "note": "Affinché é para que."
+        }
+      ],
+      "why": {
+        "rule": "Affinché + congiuntivo indica finalidade.",
+        "example": {
+          "target": "Affinché tutto sia chiaro.",
+          "native": "Para que tudo fique claro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si avvisa la gentile clientela che lo sportello due resterà chiuso per l'intera mattinata.",
+      "question": "Quanto tempo ficará fechado?",
+      "answer": "A manhã toda",
+      "wrong": [
+        {
+          "text": "O dia todo",
+          "note": "Só a manhã."
+        },
+        {
+          "text": "Uma hora",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Si + verbo nas instruções formais.",
+        "example": {
+          "target": "Si allega la ricevuta.",
+          "native": "Segue anexo o recibo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le richieste pervenute oltre la scadenza non saranno prese in considerazione.",
+      "question": "O que acontece com pedidos atrasados?",
+      "answer": "Não são considerados",
+      "wrong": [
+        {
+          "text": "São analisados depois",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Pagam multa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "il personale avente diritto",
+          "native": "o pessoal com direito"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Signor Ferri, La richiamo io non appena il direttore avrà firmato la delega.",
+      "question": "Quando vão ligar de volta?",
+      "answer": "Depois da assinatura",
+      "wrong": [
+        {
+          "text": "Antes da assinatura",
+          "note": "Depois."
+        },
+        {
+          "text": "Nunca",
+          "note": "Vão ligar."
+        }
+      ],
+      "why": {
+        "rule": "A forma de cortesia Lei leva La e Le; o plural formal usa voi.",
+        "example": {
+          "target": "Le scrivo per un reclamo.",
+          "native": "Escrevo-lhe por uma reclamação."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Qualora lo desideri, possiamo fissare un appuntamento.",
+      "native": "Caso deseje, podemos marcar um horário.",
+      "accepted": [
+        "Qualora lo desideri, possiamo fissare un appuntamento."
+      ],
+      "traps": [
+        {
+          "match": "Qualora lo desidero, possiamo fissare un appuntamento",
+          "note": "Lei: desideri."
+        }
+      ],
+      "why": {
+        "rule": "Qualora + congiuntivo: caso.",
+        "example": {
+          "target": "Qualora fosse assente, avvisi.",
+          "native": "Caso se ausente, avise."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non essendo possibile procedere, La preghiamo di ripassare.",
+      "native": "Não sendo possível prosseguir, pedimos que volte.",
+      "accepted": [
+        "Non essendo possibile procedere, La preghiamo di ripassare."
+      ],
+      "traps": [
+        {
+          "match": "Non essendo possibile procedere, La preghiamo di passare",
+          "note": "Ripassare é voltar."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio formal resume causa ou circunstância.",
+        "example": {
+          "target": "Essendo scaduto il termine, procediamo.",
+          "native": "Tendo vencido o prazo, prosseguimos."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sempre che non ci siano altri intoppi.",
+      "native": "Desde que não haja outros contratempos.",
+      "accepted": [
+        "Sempre che non ci siano altri intoppi."
+      ],
+      "traps": [
+        {
+          "match": "Sempre che non ci sono altri intoppi",
+          "note": "Siano."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a patto che, a condizione che pedem congiuntivo.",
+        "example": {
+          "target": "A patto che paghi.",
+          "native": "Contanto que pague."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Affinché non ci siano equivoci.",
+      "native": "Para que não haja equívocos.",
+      "why": {
+        "rule": "Affinché + congiuntivo indica finalidade.",
+        "example": {
+          "target": "Affinché si provveda.",
+          "native": "Para que se providencie."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "In attesa di un cortese riscontro.",
+      "native": "No aguardo de uma gentil resposta.",
+      "why": {
+        "rule": "Particípio presente substitui uma relativa.",
+        "example": {
+          "target": "i documenti riguardanti il caso",
+          "native": "os documentos relativos ao caso"
+        }
+      }
+    }
+  ]
+}

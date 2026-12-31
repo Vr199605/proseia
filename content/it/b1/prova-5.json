@@ -1,0 +1,830 @@
+{
+  "id": "it-b1-p5",
+  "lang": "it",
+  "level": "b1",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "it-b1-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "La direzione chiede che i dipendenti lascino le scrivanie in ordine il venerdì.",
+      "question": "O que se pede?",
+      "answer": "Mesas arrumadas na sexta",
+      "wrong": [
+        {
+          "text": "Trabalhar no sábado",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Sair mais cedo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Voglio che tu venga.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Post",
+      "text": "Siamo orgogliosi che nostra figlia si sia laureata con il massimo dei voti.",
+      "question": "O que aconteceu?",
+      "answer": "A filha se formou",
+      "wrong": [
+        {
+          "text": "A filha casou",
+          "note": "Laureata é formada."
+        },
+        {
+          "text": "A filha vai começar a faculdade",
+          "note": "Já concluiu."
+        }
+      ],
+      "why": {
+        "rule": "Spero che, sono contento che e mi dispiace che pedem congiuntivo.",
+        "example": {
+          "target": "Mi dispiace che non possa venire.",
+          "native": "Sinto muito que ele não possa vir."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Scuola",
+      "text": "È necessario che le famiglie confermino l'iscrizione entro il dieci gennaio.",
+      "question": "O que fazer até dia dez?",
+      "answer": "Confirmar a matrícula",
+      "wrong": [
+        {
+          "text": "Pagar o uniforme",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ir à reunião",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "È importante che arriviate presto.",
+          "native": "É importante que vocês cheguem cedo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Sebbene abbia settant'anni, il signor Riva corre ancora ogni mattina.",
+      "question": "O que surpreende?",
+      "answer": "Correr apesar da idade",
+      "wrong": [
+        {
+          "text": "Ter parado de correr",
+          "note": "Corre ancora."
+        },
+        {
+          "text": "Ter começado hoje",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Benché piova, usciamo.",
+          "native": "Embora chova, saímos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non vogliono che noi ___ tardi. (tornare)",
+      "native": "Eles não querem que voltemos tarde.",
+      "options": [
+        "torniamo",
+        "torneremo",
+        "tornare"
+      ],
+      "accepted": [
+        "torniamo"
+      ],
+      "traps": [
+        {
+          "match": "torneremo",
+          "note": "Depois de vogliono che: torniamo."
+        },
+        {
+          "match": "tornare",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Preferisco che restiate qui.",
+          "native": "Prefiro que vocês fiquem aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "È importante che lui ___ la verità. (sapere)",
+      "native": "É importante que ele saiba a verdade.",
+      "options": [
+        "sappia",
+        "sa",
+        "sapia"
+      ],
+      "accepted": [
+        "sappia"
+      ],
+      "traps": [
+        {
+          "match": "sa",
+          "note": "Congiuntivo: sappia."
+        },
+        {
+          "match": "sapia",
+          "note": "Com dois p: sappia."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "È necessario che paghi oggi.",
+          "native": "É necessário que ele pague hoje."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Credo che i ragazzi ___ già partiti.",
+      "native": "Acho que os meninos já partiram.",
+      "options": [
+        "siano",
+        "abbiano",
+        "sono"
+      ],
+      "accepted": [
+        "siano"
+      ],
+      "traps": [
+        {
+          "match": "abbiano",
+          "note": "Partire usa essere."
+        },
+        {
+          "match": "sono",
+          "note": "Credo che pede siano."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Spero che tu abbia dormito bene.",
+          "native": "Espero que você tenha dormido bem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Parlo piano affinché tu ___. (capire)",
+      "native": "Falo devagar para que você entenda.",
+      "options": [
+        "capisca",
+        "capisci",
+        "capire"
+      ],
+      "accepted": [
+        "capisca"
+      ],
+      "traps": [
+        {
+          "match": "capisci",
+          "note": "Affinché pede capisca."
+        },
+        {
+          "match": "capire",
+          "note": "Precisa conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Ti scrivo affinché tu sappia.",
+          "native": "Escrevo para que você saiba."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Bisogna che tu faccia presto.",
+      "wrong": [
+        {
+          "text": "Bisogna che tu fai presto.",
+          "note": "Congiuntivo: faccia."
+        },
+        {
+          "text": "Bisogna tu fare presto.",
+          "note": "Falta che."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "Bisogna che tu dorma.",
+          "native": "É preciso que você durma."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Estou feliz de estar aqui” é:",
+      "answer": "Sono felice di essere qui.",
+      "wrong": [
+        {
+          "text": "Sono felice che sia qui io.",
+          "note": "Mesmo sujeito: di + infinitivo."
+        },
+        {
+          "text": "Sono felice essere qui.",
+          "note": "Falta di."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito, usa-se o infinitivo: voglio partire, spero di vederti.",
+        "example": {
+          "target": "Voglio partire.",
+          "native": "Quero partir."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Senza che lui lo sappia” quer dizer:",
+      "answer": "sem que ele saiba",
+      "wrong": [
+        {
+          "text": "para que ele saiba",
+          "note": "Para que é affinché."
+        },
+        {
+          "text": "antes que ele saiba",
+          "note": "Antes que é prima che."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Parto prima che faccia buio.",
+          "native": "Parto antes que escureça."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vuoi che io vengo?",
+      "native": "Quer que eu vá?",
+      "accepted": [
+        "Vuoi che {io |}venga"
+      ],
+      "traps": [
+        {
+          "match": "Vuoi che io venisca",
+          "note": "A forma é venga."
+        }
+      ],
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Non vuole che usciamo.",
+          "native": "Ele não quer que saiamos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mi dispiace che non state bene.",
+      "native": "Sinto muito que vocês não estejam bem.",
+      "accepted": [
+        "Mi dispiace che non stiate bene"
+      ],
+      "traps": [
+        {
+          "match": "Mi dispiace che non stiano bene",
+          "note": "Vocês: stiate."
+        }
+      ],
+      "why": {
+        "rule": "Spero che, sono contento che e mi dispiace che pedem congiuntivo.",
+        "example": {
+          "target": "Temo che sia tardi.",
+          "native": "Temo que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Spero che hai passato buone feste.",
+      "native": "Espero que você tenha passado boas festas.",
+      "accepted": [
+        "Spero che {tu |}abbia passato buone feste"
+      ],
+      "traps": [
+        {
+          "match": "Spero che tu sia passato buone feste",
+          "note": "Com objeto direto: avere."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Mi dispiace che sia partito.",
+          "native": "Sinto que ele tenha partido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "É melhor que você não dirija.",
+      "tokens": [
+        "È",
+        "meglio",
+        "che",
+        "tu",
+        "non",
+        "guidi",
+        "guida",
+        "di"
+      ],
+      "accepted": [
+        "È meglio che tu non guidi"
+      ],
+      "traps": [
+        {
+          "match": "È meglio che tu non guida",
+          "note": "Congiuntivo: guidi."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "È importante che arriviate presto.",
+          "native": "É importante que vocês cheguem cedo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Saia antes que chova.",
+      "tokens": [
+        "Esci",
+        "prima",
+        "che",
+        "piova",
+        "piove",
+        "di"
+      ],
+      "accepted": [
+        "Esci prima che piova"
+      ],
+      "traps": [
+        {
+          "match": "Esci prima che piove",
+          "note": "Prima che pede piova."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Benché piova, usciamo.",
+          "native": "Embora chova, saímos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Espero que você sare logo.",
+      "tokens": [
+        "Spero",
+        "che",
+        "tu",
+        "guarisca",
+        "presto",
+        "guarisci",
+        "di"
+      ],
+      "accepted": [
+        "Spero che tu guarisca presto"
+      ],
+      "traps": [
+        {
+          "match": "Spero che tu guarisci presto",
+          "note": "Congiuntivo: guarisca."
+        }
+      ],
+      "why": {
+        "rule": "Para desejar: ti auguro di, in bocca al lupo, auguri.",
+        "example": {
+          "target": "Ti auguro di stare bene.",
+          "native": "Desejo que você fique bem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você quer que eu te ajude?",
+      "accepted": [
+        "Vuoi che {io |}ti {aiuti|dia una mano}"
+      ],
+      "traps": [
+        {
+          "match": "Vuoi che ti aiuto",
+          "note": "Congiuntivo: aiuti."
+        }
+      ],
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Voglio che tu venga.",
+          "native": "Quero que você venha."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que bom que você está aqui!",
+      "accepted": [
+        "Che bello che {tu sia|sia} qui",
+        "Che bello che ci sia {anche |}tu"
+      ],
+      "traps": [
+        {
+          "match": "Che bello che sei stare qui",
+          "note": "Estrutura errada."
+        }
+      ],
+      "why": {
+        "rule": "Spero che, sono contento che e mi dispiace che pedem congiuntivo.",
+        "example": {
+          "target": "Sono contento che siate qui.",
+          "native": "Fico contente que vocês estejam aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Acho que eles já comeram.",
+      "accepted": [
+        "{Penso|Credo} che {loro |}abbiano già mangiato"
+      ],
+      "traps": [
+        {
+          "match": "Penso che hanno già mangiato",
+          "note": "Penso che pede abbiano."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Sono contento che abbiate vinto.",
+          "native": "Fico feliz que vocês tenham vencido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Em viagem.",
+      "lines": [
+        {
+          "who": "Turista",
+          "text": "Per entrare serve qualcosa?"
+        }
+      ],
+      "answer": "Sì, bisogna che abbia il biglietto.",
+      "wrong": [
+        {
+          "text": "Sì, bisogna che ha il biglietto.",
+          "note": "Congiuntivo: abbia."
+        },
+        {
+          "text": "Sì, bisogna di biglietto avere.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Turista",
+        "text": "Eccolo."
+      },
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "È necessario che paghi oggi.",
+          "native": "É necessário que ele pague hoje."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Reencontro.",
+      "lines": [
+        {
+          "who": "Vecchio amico",
+          "text": "Eccomi, sono tornato!"
+        }
+      ],
+      "answer": "Non ci credo! Sono felicissimo che tu sia qui.",
+      "wrong": [
+        {
+          "text": "Sono felicissimo che tu sei qui.",
+          "note": "Congiuntivo: sia."
+        },
+        {
+          "text": "Mi dispiace che tu sia tornato.",
+          "note": "Contradiz a alegria."
+        }
+      ],
+      "followUp": {
+        "who": "Vecchio amico",
+        "text": "Anch'io!"
+      },
+      "why": {
+        "rule": "Spero che, sono contento che e mi dispiace che pedem congiuntivo.",
+        "example": {
+          "target": "Mi dispiace che non possa venire.",
+          "native": "Sinto muito que ele não possa vir."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ti presto la macchina a patto che tu faccia benzina.",
+      "accepted": [
+        "{Eu |}{te |lhe |}empresto o carro{ para você|} {desde que|contanto que|com a condição de que} você {abasteça|coloque gasolina|ponha gasolina}"
+      ],
+      "traps": [
+        {
+          "match": "Empresto o carro porque você abasteceu",
+          "note": "A patto che é condição."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Ti scrivo affinché tu sappia.",
+          "native": "Escrevo para que você saiba."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Preferisco andare a piedi.",
+      "accepted": [
+        "{Eu |}prefiro ir a pé"
+      ],
+      "traps": [
+        {
+          "match": "Prefiro que você vá a pé",
+          "note": "Mesmo sujeito."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito, usa-se o infinitivo: voglio partire, spero di vederti.",
+        "example": {
+          "target": "Spero di vederti.",
+          "native": "Espero te ver."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il medico vuole che cammini mezz'ora al giorno e che beva meno caffè.",
+      "question": "Quanto deve caminhar?",
+      "answer": "Meia hora por dia",
+      "wrong": [
+        {
+          "text": "Uma hora por semana",
+          "note": "Mezz'ora al giorno."
+        },
+        {
+          "text": "Não deve caminhar",
+          "note": "Deve."
+        }
+      ],
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Preferisco che restiate qui.",
+          "native": "Prefiro que vocês fiquem aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "È urgente che mandi i documenti: la scadenza è domani, non venerdì.",
+      "question": "Quando vence o prazo?",
+      "answer": "Amanhã",
+      "wrong": [
+        {
+          "text": "Sexta",
+          "note": "A frase nega sexta."
+        },
+        {
+          "text": "Hoje",
+          "note": "Domani é amanhã."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna che, è necessario che e è importante che pedem congiuntivo.",
+        "example": {
+          "target": "Bisogna che tu dorma.",
+          "native": "É preciso que você durma."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi sembra che abbiano cambiato orario: ora il negozio apre alle dieci.",
+      "question": "O que mudou?",
+      "answer": "O horário de abertura",
+      "wrong": [
+        {
+          "text": "O endereço",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O dono",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Spero che tu abbia dormito bene.",
+          "native": "Espero que você tenha dormido bem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sono sorpreso che ti ricordi di me.",
+      "native": "Estou surpreso que você se lembre de mim.",
+      "accepted": [
+        "Sono sorpreso che ti ricordi di me."
+      ],
+      "traps": [
+        {
+          "match": "Sono sorpreso che ti scordi di me",
+          "note": "Ricordi é lembre."
+        }
+      ],
+      "why": {
+        "rule": "Spero che, sono contento che e mi dispiace che pedem congiuntivo.",
+        "example": {
+          "target": "Temo che sia tardi.",
+          "native": "Temo que seja tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non sembra che siano arrivati.",
+      "native": "Não parece que tenham chegado.",
+      "accepted": [
+        "Non sembra che siano arrivati."
+      ],
+      "traps": [
+        {
+          "match": "Non sembra che siamo arrivati",
+          "note": "Siano é eles."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Mi dispiace che sia partito.",
+          "native": "Sinto que ele tenha partido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Parlane pure, a patto che sia sincero.",
+      "native": "Pode falar, desde que seja sincero.",
+      "accepted": [
+        "Parlane pure, a patto che sia sincero."
+      ],
+      "traps": [
+        {
+          "match": "Parlane pure, a parte che sia sincero",
+          "note": "A patto che é desde que."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene, affinché e prima che pedem congiuntivo.",
+        "example": {
+          "target": "Parto prima che faccia buio.",
+          "native": "Parto antes que escureça."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non voglio che ti preoccupi.",
+      "native": "Não quero que você se preocupe.",
+      "why": {
+        "rule": "Voglio che e preferisco che pedem congiuntivo quando muda o sujeito.",
+        "example": {
+          "target": "Non vuole che usciamo.",
+          "native": "Ele não quer que saiamos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Credo che sia andato tutto bene.",
+      "native": "Acho que correu tudo bem.",
+      "why": {
+        "rule": "Congiuntivo passato: abbia ou sia + particípio, para algo já ocorrido.",
+        "example": {
+          "target": "Sono contento che abbiate vinto.",
+          "native": "Fico feliz que vocês tenham vencido."
+        }
+      }
+    }
+  ]
+}

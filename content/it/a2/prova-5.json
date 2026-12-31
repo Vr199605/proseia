@@ -1,0 +1,830 @@
+{
+  "id": "it-a2-p5",
+  "lang": "it",
+  "level": "a2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "it-a2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biglietto",
+      "text": "Ho mal di denti: vado dal dentista alle quattro.",
+      "question": "Aonde a pessoa vai?",
+      "answer": "Ao dentista",
+      "wrong": [
+        {
+          "text": "À farmácia",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ao médico de cabeça",
+          "note": "A dor é de dente."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Hai mal di pancia?",
+          "native": "Você está com dor de barriga?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sito",
+      "text": "Se la febbre supera i tre giorni, chiamate il medico.",
+      "question": "Quando chamar o médico?",
+      "answer": "Se a febre passar de três dias",
+      "wrong": [
+        {
+          "text": "No primeiro dia",
+          "note": "Só depois de três."
+        },
+        {
+          "text": "Nunca",
+          "note": "Há uma condição."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar com gentileza: dovresti + infinitivo.",
+        "example": {
+          "target": "Dovresti riposare.",
+          "native": "Você deveria descansar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "Non correre in piscina: il pavimento è bagnato.",
+      "question": "Por que não correr?",
+      "answer": "O chão está molhado",
+      "wrong": [
+        {
+          "text": "A água está fria",
+          "note": "Bagnato é molhado."
+        },
+        {
+          "text": "Há muita gente",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo com tu: non + infinitivo.",
+        "example": {
+          "target": "Non ti preoccupare.",
+          "native": "Não se preocupe."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Consiglio",
+      "text": "Prima di dormire è meglio lasciare il telefono in un'altra stanza.",
+      "question": "Onde deixar o telefone?",
+      "answer": "Em outro cômodo",
+      "wrong": [
+        {
+          "text": "Na cama",
+          "note": "Un'altra stanza é outro cômodo."
+        },
+        {
+          "text": "No bolso",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna e è meglio + infinitivo dão regras gerais.",
+        "example": {
+          "target": "Bisogna bere molto.",
+          "native": "É preciso beber muito."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A Paolo fa male ___ piede.",
+      "native": "O pé do Paolo dói.",
+      "options": [
+        "il",
+        "la",
+        "i"
+      ],
+      "accepted": [
+        "il"
+      ],
+      "traps": [
+        {
+          "match": "la",
+          "note": "Piede é masculino."
+        },
+        {
+          "match": "i",
+          "note": "É um só."
+        }
+      ],
+      "why": {
+        "rule": "Mi fa male + uma parte; mi fanno male + várias.",
+        "example": {
+          "target": "Mi fa male la testa.",
+          "native": "Minha cabeça dói."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ qui un momento! (voi)",
+      "native": "Esperem aqui um momento!",
+      "options": [
+        "Aspettate",
+        "Aspetta",
+        "Aspettano"
+      ],
+      "accepted": [
+        "Aspettate"
+      ],
+      "traps": [
+        {
+          "match": "Aspetta",
+          "note": "Aspetta é para uma pessoa."
+        },
+        {
+          "match": "Aspettano",
+          "note": "Aspettano é “eles esperam”."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo tu: -are vira -a; -ere e -ire viram -i.",
+        "example": {
+          "target": "Mangia più frutta.",
+          "native": "Coma mais fruta."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Loro si ___ benissimo.",
+      "native": "Eles se sentem ótimos.",
+      "options": [
+        "sentono",
+        "sentiamo",
+        "sente"
+      ],
+      "accepted": [
+        "sentono"
+      ],
+      "traps": [
+        {
+          "match": "sentiamo",
+          "note": "Com loro: sentono."
+        },
+        {
+          "match": "sente",
+          "note": "Sujeito plural."
+        }
+      ],
+      "why": {
+        "rule": "Como se sente: mi sento, ti senti, si sente + bene, male, stanco.",
+        "example": {
+          "target": "Si sente stanca.",
+          "native": "Ela se sente cansada."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non ___ tardi stasera! (tu)",
+      "native": "Não volte tarde hoje!",
+      "options": [
+        "tornare",
+        "torna",
+        "torni"
+      ],
+      "accepted": [
+        "tornare"
+      ],
+      "traps": [
+        {
+          "match": "torna",
+          "note": "Negativa com tu: infinitivo."
+        },
+        {
+          "match": "torni",
+          "note": "Negativa com tu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo com tu: non + infinitivo.",
+        "example": {
+          "target": "Non fumare.",
+          "native": "Não fume."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual está certa?",
+      "answer": "Mi fanno male gli occhi.",
+      "wrong": [
+        {
+          "text": "Mi fa male gli occhi.",
+          "note": "Plural: fanno."
+        },
+        {
+          "text": "Io ho male gli occhi.",
+          "note": "A construção é mi fanno male."
+        }
+      ],
+      "why": {
+        "rule": "Mi fa male + uma parte; mi fanno male + várias.",
+        "example": {
+          "target": "Mi fanno male i piedi.",
+          "native": "Meus pés doem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O imperativo de voi para “dormire” é:",
+      "answer": "dormite",
+      "wrong": [
+        {
+          "text": "dormete",
+          "note": "Verbos em -ire: -ite."
+        },
+        {
+          "text": "dormono",
+          "note": "Isso é “eles dormem”."
+        }
+      ],
+      "why": {
+        "rule": "Com voi, o imperativo é igual ao presente.",
+        "example": {
+          "target": "Riposate bene.",
+          "native": "Descansem bem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ho il raffreddore” é:",
+      "answer": "estou resfriado",
+      "wrong": [
+        {
+          "text": "estou com frio",
+          "note": "Seria ho freddo."
+        },
+        {
+          "text": "estou com febre",
+          "note": "Seria ho la febbre."
+        }
+      ],
+      "why": {
+        "rule": "Como se sente: mi sento, ti senti, si sente + bene, male, stanco.",
+        "example": {
+          "target": "Mi sento bene.",
+          "native": "Sinto-me bem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Bevi i sciroppo! (tu)",
+      "native": "Beba o xarope!",
+      "accepted": [
+        "Bevi lo sciroppo"
+      ],
+      "traps": [
+        {
+          "match": "Bevi il sciroppo",
+          "note": "Antes de sc: lo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo tu: -are vira -a; -ere e -ire viram -i.",
+        "example": {
+          "target": "Bevi molta acqua.",
+          "native": "Beba muita água."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Bisogna di riposare.",
+      "native": "É preciso descansar.",
+      "accepted": [
+        "Bisogna riposare"
+      ],
+      "traps": [
+        {
+          "match": "Bisogna a riposare",
+          "note": "Bisogna + infinitivo direto."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna e è meglio + infinitivo dão regras gerais.",
+        "example": {
+          "target": "È meglio restare a casa.",
+          "native": "É melhor ficar em casa."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Lui ha mal di denti da ieri e sono nervoso. (lui)",
+      "native": "Ele está com dor de dente desde ontem e está nervoso.",
+      "accepted": [
+        "Lui ha mal di denti da ieri ed è nervoso",
+        "Lui ha mal di denti da ieri e è nervoso"
+      ],
+      "traps": [
+        {
+          "match": "Lui ha mal di denti da ieri ed ha nervoso",
+          "note": "Com adjetivo usa-se essere."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Ha mal di schiena.",
+          "native": "Ele está com dor nas costas."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estamos com dor de barriga.",
+      "tokens": [
+        "Abbiamo",
+        "mal",
+        "di",
+        "pancia",
+        "siamo",
+        "della"
+      ],
+      "accepted": [
+        "Abbiamo mal di pancia"
+      ],
+      "traps": [
+        {
+          "match": "Siamo mal di pancia",
+          "note": "Usa-se avere."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Ho mal di testa.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Suas pernas doem?",
+      "tokens": [
+        "Ti",
+        "fanno",
+        "male",
+        "le",
+        "gambe",
+        "fa",
+        "la",
+        "tu"
+      ],
+      "accepted": [
+        "Ti fanno male le gambe"
+      ],
+      "traps": [
+        {
+          "match": "Ti fa male le gambe",
+          "note": "Plural: fanno."
+        }
+      ],
+      "why": {
+        "rule": "Mi fa male + uma parte; mi fanno male + várias.",
+        "example": {
+          "target": "Ti fa male la gola?",
+          "native": "Sua garganta dói?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Abra a janela, por favor. (tu)",
+      "tokens": [
+        "Apri",
+        "la",
+        "finestra",
+        "per",
+        "favore",
+        "apre",
+        "il"
+      ],
+      "accepted": [
+        "Apri la finestra per favore"
+      ],
+      "traps": [
+        {
+          "match": "Apre la finestra per favore",
+          "note": "Com tu: apri."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo tu: -are vira -a; -ere e -ire viram -i.",
+        "example": {
+          "target": "Dormi di più.",
+          "native": "Durma mais."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não fume. (tu)",
+      "accepted": [
+        "Non fumare"
+      ],
+      "traps": [
+        {
+          "match": "Non fuma",
+          "note": "Negativa com tu: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo com tu: non + infinitivo.",
+        "example": {
+          "target": "Non uscire oggi.",
+          "native": "Não saia hoje."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estou com dor de cabeça.",
+      "accepted": [
+        "{Ho mal di testa|Mi fa male la testa}"
+      ],
+      "traps": [
+        {
+          "match": "Ho male alla di testa",
+          "note": "A expressão é mal di testa."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Hai mal di pancia?",
+          "native": "Você está com dor de barriga?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É preciso beber muita água.",
+      "accepted": [
+        "Bisogna bere molta acqua"
+      ],
+      "traps": [
+        {
+          "match": "Bisogna beve molta acqua",
+          "note": "Depois vem o infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna e è meglio + infinitivo dão regras gerais.",
+        "example": {
+          "target": "Bisogna fare movimento.",
+          "native": "É preciso se movimentar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na farmácia.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Ho una tosse terribile."
+        }
+      ],
+      "answer": "Le consiglio questo sciroppo.",
+      "wrong": [
+        {
+          "text": "Le consiglio questa schiena.",
+          "note": "Schiena são as costas."
+        },
+        {
+          "text": "Mi consigli tu domani.",
+          "note": "Quem aconselha é o farmacêutico."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Quante volte al giorno?"
+      },
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Ha mal di schiena.",
+          "native": "Ele está com dor nas costas."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "A professora e a turma.",
+      "lines": [
+        {
+          "who": "Maestra",
+          "text": "Bambini, lavatevi le mani!"
+        }
+      ],
+      "answer": "Sì, maestra, subito.",
+      "wrong": [
+        {
+          "text": "Sì, maestra, lavati subito.",
+          "note": "Lavati é uma ordem para uma pessoa."
+        },
+        {
+          "text": "No, sono le mani.",
+          "note": "Não faz sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Maestra",
+        "text": "Bravi."
+      },
+      "why": {
+        "rule": "Com voi, o imperativo é igual ao presente.",
+        "example": {
+          "target": "Prendete le medicine.",
+          "native": "Tomem os remédios."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Va' a letto presto stasera.",
+      "accepted": [
+        "Vá {para a cama|dormir|se deitar|deitar} cedo {hoje à noite|hoje|esta noite}"
+      ],
+      "traps": [
+        {
+          "match": "Vá para a cama tarde hoje",
+          "note": "Presto é cedo."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo tu: -are vira -a; -ere e -ire viram -i.",
+        "example": {
+          "target": "Mangia più frutta.",
+          "native": "Coma mais fruta."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Da ieri ho mal di schiena.",
+      "accepted": [
+        "{Desde ontem estou com dor nas costas|Estou com dor nas costas desde ontem|Desde ontem tenho dor nas costas|Tenho dor nas costas desde ontem}"
+      ],
+      "traps": [
+        {
+          "match": "Desde ontem estou com dor de cabeça",
+          "note": "Schiena são as costas."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Ho mal di testa.",
+          "native": "Estou com dor de cabeça."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non prendere freddo: metti la sciarpa.",
+      "question": "O que se deve colocar?",
+      "answer": "Um cachecol",
+      "wrong": [
+        {
+          "text": "Um chapéu",
+          "note": "Sciarpa é cachecol."
+        },
+        {
+          "text": "Luvas",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo negativo com tu: non + infinitivo.",
+        "example": {
+          "target": "Non ti preoccupare.",
+          "native": "Não se preocupe."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mio figlio ha mangiato tre gelati e adesso ha mal di pancia.",
+      "question": "Qual foi a causa provável?",
+      "answer": "Sorvete demais",
+      "wrong": [
+        {
+          "text": "Frio",
+          "note": "Ele tomou três sorvetes."
+        },
+        {
+          "text": "Febre",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Hai mal di pancia?",
+          "native": "Você está com dor de barriga?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "L'appuntamento dal medico è giovedì alle dieci, non martedì.",
+      "question": "Quando é a consulta?",
+      "answer": "Quinta",
+      "wrong": [
+        {
+          "text": "Terça",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Sexta",
+          "note": "Giovedì é quinta."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar com gentileza: dovresti + infinitivo.",
+        "example": {
+          "target": "Dovresti vedere un medico.",
+          "native": "Você deveria ver um médico."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mi fanno male le spalle.",
+      "native": "Meus ombros doem.",
+      "accepted": [
+        "Mi fanno male le spalle."
+      ],
+      "traps": [
+        {
+          "match": "Mi fanno male le spille",
+          "note": "Spalle são ombros."
+        }
+      ],
+      "why": {
+        "rule": "Mi fa male + uma parte; mi fanno male + várias.",
+        "example": {
+          "target": "Mi fa male la testa.",
+          "native": "Minha cabeça dói."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Oggi mi sento in gran forma.",
+      "native": "Hoje me sinto em ótima forma.",
+      "accepted": [
+        "Oggi mi sento in gran forma."
+      ],
+      "traps": [
+        {
+          "match": "Oggi mi sento in gran forno",
+          "note": "Forma é forma."
+        }
+      ],
+      "why": {
+        "rule": "Como se sente: mi sento, ti senti, si sente + bene, male, stanco.",
+        "example": {
+          "target": "Come ti senti?",
+          "native": "Como você se sente?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Venite a trovarmi presto.",
+      "native": "Venham me visitar logo.",
+      "accepted": [
+        "Venite a trovarmi presto."
+      ],
+      "traps": [
+        {
+          "match": "Venite a trovarmi tardi",
+          "note": "Presto é logo."
+        }
+      ],
+      "why": {
+        "rule": "Com voi, o imperativo é igual ao presente.",
+        "example": {
+          "target": "Non correte.",
+          "native": "Não corram."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ho un forte mal di gola.",
+      "native": "Estou com muita dor de garganta.",
+      "why": {
+        "rule": "Ho mal di testa, di gola, di pancia, di denti, di schiena.",
+        "example": {
+          "target": "Ha mal di schiena.",
+          "native": "Ele está com dor nas costas."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "È meglio non uscire.",
+      "native": "É melhor não sair.",
+      "why": {
+        "rule": "Bisogna e è meglio + infinitivo dão regras gerais.",
+        "example": {
+          "target": "Bisogna bere molto.",
+          "native": "É preciso beber muito."
+        }
+      }
+    }
+  ]
+}

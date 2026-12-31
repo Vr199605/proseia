@@ -1,0 +1,1351 @@
+{
+  "id": "pt-b1-p8",
+  "lang": "pt",
+  "level": "b1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "pt-b1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Painel",
+      "text": "Voo 310 para Belém: atrasado. Novo horário: 15h40.",
+      "question": {
+        "en": "What is the news?",
+        "es": "¿Qué indica?"
+      },
+      "answer": {
+        "en": "Delayed until 15:40",
+        "es": "Retrasado a las 15:40"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Cancelled",
+            "es": "Cancelado"
+          },
+          "note": {
+            "en": "It has a new time.",
+            "es": "Hay nueva hora."
+          }
+        },
+        {
+          "text": {
+            "en": "Boarding now",
+            "es": "Embarcando"
+          },
+          "note": {
+            "en": "It is delayed.",
+            "es": "Va con retraso."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Explain a problem with o voo atrasou, perdi a conexão or minha mala não chegou.",
+          "es": "Se explica el problema con o voo atrasou, perdi a conexão o minha mala não chegou."
+        },
+        "example": {
+          "target": "Perdi a conexão.",
+          "native": {
+            "en": "I missed my connection.",
+            "es": "Perdí el enlace."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Post",
+      "text": "O taxista me garantiu que conhecia um atalho. Chegamos duas horas depois.",
+      "question": {
+        "en": "Was the shortcut good?",
+        "es": "¿Fue bueno el atajo?"
+      },
+      "answer": {
+        "en": "No",
+        "es": "No"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Yes",
+            "es": "Sí"
+          },
+          "note": {
+            "en": "Two hours later.",
+            "es": "Dos horas después."
+          }
+        },
+        {
+          "text": {
+            "en": "There was no taxi",
+            "es": "No hubo taxi"
+          },
+          "note": {
+            "en": "There was one.",
+            "es": "Sí lo hubo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "A moça disse que o voo estava atrasado.",
+          "native": {
+            "en": "The woman said the flight was running late.",
+            "es": "La chica dijo que el vuelo venía con retraso."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartão",
+      "text": "Caso algo não esteja do seu agrado, fale com a recepção.",
+      "question": {
+        "en": "Who should you tell?",
+        "es": "¿A quién avisar?"
+      },
+      "answer": {
+        "en": "Reception",
+        "es": "Recepción"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The police",
+            "es": "Policía"
+          },
+          "note": {
+            "en": "It says recepção.",
+            "es": "Dice recepción."
+          }
+        },
+        {
+          "text": {
+            "en": "Nobody",
+            "es": "Nadie"
+          },
+          "note": {
+            "en": "You are invited to speak up.",
+            "es": "Invitan a decirlo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Complain firmly but politely with é que, o problema é que and gostaria de uma solução.",
+          "es": "Reclama con firmeza y cortesía con é que, o problema é que y gostaria de uma solução."
+        },
+        "example": {
+          "target": "O problema é que o chuveiro não esquenta.",
+          "native": {
+            "en": "The problem is the shower won't heat up.",
+            "es": "El problema es que la ducha no calienta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Notícia",
+      "text": "Mais de cem voos foram cancelados por causa da neblina.",
+      "question": {
+        "en": "What caused it?",
+        "es": "¿Qué lo causó?"
+      },
+      "answer": {
+        "en": "Fog",
+        "es": "La niebla"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A strike",
+            "es": "Una huelga"
+          },
+          "note": {
+            "en": "It says neblina.",
+            "es": "Dice niebla."
+          }
+        },
+        {
+          "text": {
+            "en": "Snow",
+            "es": "Nieve"
+          },
+          "note": {
+            "en": "Fog.",
+            "es": "Niebla."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "The passive is ser plus participle, which agrees with the subject.",
+          "es": "La pasiva es ser más participio, que concuerda con el sujeto."
+        },
+        "example": {
+          "target": "O quarto será limpo.",
+          "native": {
+            "en": "The room will be cleaned.",
+            "es": "La habitación será limpiada."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Perdemos o ônibus, ___ isso pegamos um táxi.",
+      "native": {
+        "en": "We missed the bus, so we took a taxi.",
+        "es": "Perdimos el autobús, por eso cogimos un taxi."
+      },
+      "options": [
+        "por",
+        "para",
+        "com"
+      ],
+      "accepted": [
+        "por"
+      ],
+      "traps": [
+        {
+          "match": "para",
+          "note": {
+            "en": "The expression is por isso.",
+            "es": "La expresión es por isso."
+          }
+        },
+        {
+          "match": "com",
+          "note": {
+            "en": "The expression is por isso.",
+            "es": "La expresión es por isso."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Explain a problem with o voo atrasou, perdi a conexão or minha mala não chegou.",
+          "es": "Se explica el problema con o voo atrasou, perdi a conexão o minha mala não chegou."
+        },
+        "example": {
+          "target": "Minha mala não apareceu.",
+          "native": {
+            "en": "My case hasn't turned up.",
+            "es": "Mi maleta no ha aparecido."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ele contou que já ___ estado em Manaus.",
+      "native": {
+        "en": "He said he had been to Manaus before.",
+        "es": "Contó que ya había estado en Manaos."
+      },
+      "options": [
+        "tinha",
+        "tem",
+        "era"
+      ],
+      "accepted": [
+        "tinha"
+      ],
+      "traps": [
+        {
+          "match": "tem",
+          "note": {
+            "en": "After contou use tinha.",
+            "es": "Tras contou va tinha."
+          }
+        },
+        {
+          "match": "era",
+          "note": {
+            "en": "The auxiliary is tinha.",
+            "es": "El auxiliar es tinha."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A past action becomes tinha plus participle, and ia replaces vai.",
+          "es": "Un pasado se convierte en tinha más participio, e ia sustituye a vai."
+        },
+        "example": {
+          "target": "Contou que tinha sido roubado.",
+          "native": {
+            "en": "He said he had been robbed.",
+            "es": "Contó que le habían robado."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A bagagem ___ despachada no balcão.",
+      "native": {
+        "en": "The luggage was checked in at the desk.",
+        "es": "El equipaje se facturó en el mostrador."
+      },
+      "options": [
+        "foi",
+        "foram",
+        "fui"
+      ],
+      "accepted": [
+        "foi"
+      ],
+      "traps": [
+        {
+          "match": "foram",
+          "note": {
+            "en": "Bagagem is singular.",
+            "es": "Bagagem es singular."
+          }
+        },
+        {
+          "match": "fui",
+          "note": {
+            "en": "Fui is for eu.",
+            "es": "Fui es para eu."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "The passive is ser plus participle, which agrees with the subject.",
+          "es": "La pasiva es ser más participio, que concuerda con el sujeto."
+        },
+        "example": {
+          "target": "A mala foi extraviada.",
+          "native": {
+            "en": "The suitcase was lost.",
+            "es": "La maleta fue extraviada."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Pode me dizer quanto ___ a passagem?",
+      "native": {
+        "en": "Can you tell me how much the ticket is?",
+        "es": "¿Puede decirme cuánto cuesta el billete?"
+      },
+      "options": [
+        "custa",
+        "custam",
+        "custar"
+      ],
+      "accepted": [
+        "custa"
+      ],
+      "traps": [
+        {
+          "match": "custam",
+          "note": {
+            "en": "One ticket: singular.",
+            "es": "Un billete: singular."
+          }
+        },
+        {
+          "match": "custar",
+          "note": {
+            "en": "A conjugated verb is needed.",
+            "es": "Hace falta conjugar."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Indirect questions use se for yes or no, or keep the question word.",
+          "es": "La pregunta indirecta usa se para sí o no, o mantiene el interrogativo."
+        },
+        "example": {
+          "target": "Perguntou se eu tinha reserva.",
+          "native": {
+            "en": "He asked if I had a booking.",
+            "es": "Preguntó si tenía reserva."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Vou chegar tarde.” She said...",
+        "es": "“Vou chegar tarde.” Ella dijo..."
+      },
+      "answer": "Ela disse que ia chegar tarde.",
+      "wrong": [
+        {
+          "text": "Ela disse que foi chegar tarde.",
+          "note": {
+            "en": "Vai becomes ia.",
+            "es": "Vai pasa a ia."
+          }
+        },
+        {
+          "text": "Ela disse que vá chegar tarde.",
+          "note": {
+            "en": "Disse que takes the indicative.",
+            "es": "Disse que lleva indicativo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "Ela falou que não sabia.",
+          "native": {
+            "en": "She said she didn't know.",
+            "es": "Dijo que no sabía."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Perrengue” in Brazil is:",
+        "es": "“Perrengue” en Brasil es:"
+      },
+      "answer": {
+        "en": "a hassle, a tough spot",
+        "es": "un apuro"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "a parrot",
+            "es": "un loro"
+          },
+          "note": {
+            "en": "That is periquito or papagaio.",
+            "es": "Sería papagaio."
+          }
+        },
+        {
+          "text": {
+            "en": "a snack",
+            "es": "un aperitivo"
+          },
+          "note": {
+            "en": "That is petisco.",
+            "es": "Sería petisco."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Be left without something with fiquei sem, and ask for help with preciso de.",
+          "es": "Quedarse sin algo se dice fiquei sem, y la ayuda se pide con preciso de."
+        },
+        "example": {
+          "target": "Preciso de um médico.",
+          "native": {
+            "en": "I need a doctor.",
+            "es": "Necesito un médico."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "Which asks for a solution?",
+        "es": "¿Cuál pide una solución?"
+      },
+      "answer": "O que vocês podem fazer?",
+      "wrong": [
+        {
+          "text": "Que horas são?",
+          "note": {
+            "en": "That asks the time.",
+            "es": "Pregunta la hora."
+          }
+        },
+        {
+          "text": "Tudo bem com vocês?",
+          "note": {
+            "en": "That is a greeting.",
+            "es": "Es un saludo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Complain firmly but politely with é que, o problema é que and gostaria de uma solução.",
+          "es": "Reclama con firmeza y cortesía con é que, o problema é que y gostaria de uma solução."
+        },
+        "example": {
+          "target": "Não era isso que estava no anúncio.",
+          "native": {
+            "en": "That isn't what the advert said.",
+            "es": "Eso no es lo que ponía el anuncio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ela disse que tinha chegar cedo.",
+      "native": {
+        "en": "She said she had arrived early.",
+        "es": "Dijo que había llegado pronto."
+      },
+      "accepted": [
+        "Ela disse que tinha chegado cedo",
+        "Ela falou que tinha chegado cedo"
+      ],
+      "traps": [
+        {
+          "match": "Ela disse que tinha chegada cedo",
+          "note": {
+            "en": "With ter the participle doesn't change.",
+            "es": "Con ter no cambia."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A past action becomes tinha plus participle, and ia replaces vai.",
+          "es": "Un pasado se convierte en tinha más participio, e ia sustituye a vai."
+        },
+        "example": {
+          "target": "Disse que tinha perdido o passaporte.",
+          "native": {
+            "en": "He said he had lost his passport.",
+            "es": "Dijo que había perdido el pasaporte."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "A gente ficamos presos no engarrafamento.",
+      "native": {
+        "en": "We got stuck in the jam.",
+        "es": "Nos quedamos atrapados en el atasco."
+      },
+      "accepted": [
+        "A gente ficou preso no engarrafamento",
+        "A gente ficou presa no engarrafamento",
+        "Nós ficamos presos no engarrafamento"
+      ],
+      "traps": [
+        {
+          "match": "A gente ficou preso na engarrafamento",
+          "note": {
+            "en": "Engarrafamento is masculine.",
+            "es": "Engarrafamento es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Be left without something with fiquei sem, and ask for help with preciso de.",
+          "es": "Quedarse sin algo se dice fiquei sem, y la ayuda se pide con preciso de."
+        },
+        "example": {
+          "target": "Fiquei sem bateria.",
+          "native": {
+            "en": "My battery died.",
+            "es": "Me quedé sin batería."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pode me dizer onde que fica é o ponto?",
+      "native": {
+        "en": "Can you tell me where the stop is?",
+        "es": "¿Puede decirme dónde está la parada?"
+      },
+      "accepted": [
+        "Pode me dizer onde fica o ponto",
+        "Pode me dizer onde é o ponto"
+      ],
+      "traps": [
+        {
+          "match": "Pode me dizer onde fica a ponto",
+          "note": {
+            "en": "Ponto is masculine.",
+            "es": "Ponto es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Indirect questions use se for yes or no, or keep the question word.",
+          "es": "La pregunta indirecta usa se para sí o no, o mantiene el interrogativo."
+        },
+        "example": {
+          "target": "Quero saber onde fica o portão.",
+          "native": {
+            "en": "I want to know where the gate is.",
+            "es": "Quiero saber dónde está la puerta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "They asked us not to leave.",
+        "es": "Nos pidieron que no saliéramos."
+      },
+      "tokens": [
+        "Pediram",
+        "para",
+        "a",
+        "gente",
+        "não",
+        "sair",
+        "saímos",
+        "pedimos",
+        "de"
+      ],
+      "accepted": [
+        "Pediram para a gente não sair."
+      ],
+      "traps": [
+        {
+          "match": "Pediram para a gente não saímos",
+          "note": {
+            "en": "Infinitive: sair.",
+            "es": "Infinitivo: sair."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report requests with pediu para plus infinitive, or mandou plus infinitive.",
+          "es": "Las peticiones se cuentan con pediu para más infinitivo, o mandou más infinitivo."
+        },
+        "example": {
+          "target": "O guarda mandou parar.",
+          "native": {
+            "en": "The officer told us to stop.",
+            "es": "El agente mandó parar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "We had a flat tyre on the way.",
+        "es": "Pinchamos por el camino."
+      },
+      "tokens": [
+        "Furou",
+        "um",
+        "pneu",
+        "no",
+        "caminho",
+        "uma",
+        "na",
+        "furar"
+      ],
+      "accepted": [
+        "Furou um pneu no caminho."
+      ],
+      "traps": [
+        {
+          "match": "Furou uma pneu no caminho",
+          "note": {
+            "en": "Pneu is masculine.",
+            "es": "Pneu es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Be left without something with fiquei sem, and ask for help with preciso de.",
+          "es": "Quedarse sin algo se dice fiquei sem, y la ayuda se pide con preciso de."
+        },
+        "example": {
+          "target": "Fiquei sem dinheiro.",
+          "native": {
+            "en": "I ran out of money.",
+            "es": "Me quedé sin dinero."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "He said he didn't speak Portuguese.",
+        "es": "Dijo que no hablaba portugués."
+      },
+      "tokens": [
+        "Ele",
+        "disse",
+        "que",
+        "não",
+        "falava",
+        "português",
+        "fale",
+        "de",
+        "falando"
+      ],
+      "accepted": [
+        "Ele disse que não falava português."
+      ],
+      "traps": [
+        {
+          "match": "Ele disse que não fale português",
+          "note": {
+            "en": "Indicative after disse que.",
+            "es": "Indicativo tras disse que."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "Ele disse que estava cansado.",
+          "native": {
+            "en": "He said he was tired.",
+            "es": "Dijo que estaba cansado."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "He said he had lost his wallet.",
+        "es": "Dijo que había perdido la cartera."
+      },
+      "accepted": [
+        "Ele {disse|falou|contou} que {tinha|havia} perdido a {carteira|carteira dele}"
+      ],
+      "traps": [
+        {
+          "match": "Ele disse que tem perdido a carteira",
+          "note": {
+            "en": "Use tinha.",
+            "es": "Usa tinha."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "A past action becomes tinha plus participle, and ia replaces vai.",
+          "es": "Un pasado se convierte en tinha más participio, e ia sustituye a vai."
+        },
+        "example": {
+          "target": "Avisaram que iam ligar.",
+          "native": {
+            "en": "They said they would ring.",
+            "es": "Avisaron de que iban a llamar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "The hotel was renovated last year.",
+        "es": "El hotel se reformó el año pasado."
+      },
+      "accepted": [
+        "O hotel foi reformado {no ano passado|ano passado}",
+        "{No ano passado|Ano passado}{,|} o hotel foi reformado"
+      ],
+      "traps": [
+        {
+          "match": "O hotel foi reformada ano passado",
+          "note": {
+            "en": "Hotel is masculine.",
+            "es": "Hotel es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "The passive is ser plus participle, which agrees with the subject.",
+          "es": "La pasiva es ser más participio, que concuerda con el sujeto."
+        },
+        "example": {
+          "target": "Os voos foram cancelados.",
+          "native": {
+            "en": "The flights were cancelled.",
+            "es": "Los vuelos fueron cancelados."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "Do you know if there are still tickets?",
+        "es": "¿Sabe si aún quedan billetes?"
+      },
+      "accepted": [
+        "{Você |O senhor |A senhora |}sabe se ainda {tem|há} {passagem|passagens|ingresso|ingressos}"
+      ],
+      "traps": [
+        {
+          "match": "Sabe que ainda tem passagem",
+          "note": {
+            "en": "Use se.",
+            "es": "Usa se."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Indirect questions use se for yes or no, or keep the question word.",
+          "es": "La pregunta indirecta usa se para sí o no, o mantiene el interrogativo."
+        },
+        "example": {
+          "target": "Sabe me dizer a que horas sai?",
+          "native": {
+            "en": "Can you tell me what time it leaves?",
+            "es": "¿Sabe decirme a qué hora sale?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Back at the counter.",
+        "es": "De vuelta al mostrador."
+      },
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "E aí, o que a atendente disse?"
+        }
+      ],
+      "answer": "Disse que não tinha vaga no voo de hoje.",
+      "wrong": [
+        {
+          "text": "Disse de que não haja vaga hoje ontem.",
+          "note": {
+            "en": "Say disse que não tinha.",
+            "es": "Se dice disse que não tinha."
+          }
+        },
+        {
+          "text": "Vaga voo dizer hoje o ela.",
+          "note": {
+            "en": "That is jumbled.",
+            "es": "Está desordenado."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Tom",
+        "text": "E agora?"
+      },
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "A moça disse que o voo estava atrasado.",
+          "native": {
+            "en": "The woman said the flight was running late.",
+            "es": "La chica dijo que el vuelo venía con retraso."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Wrong order at a snack bar.",
+        "es": "Pedido equivocado."
+      },
+      "lines": [
+        {
+          "who": "Garçom",
+          "text": "Tudo certo com o pedido?"
+        }
+      ],
+      "answer": "Na verdade, pedi suco sem açúcar e veio com.",
+      "wrong": [
+        {
+          "text": "Na verdade, pedir suco sem de açúcar vir.",
+          "note": {
+            "en": "Say pedi and veio.",
+            "es": "Di pedi y veio."
+          }
+        },
+        {
+          "text": "Suco açúcar o pedir não que.",
+          "note": {
+            "en": "That is jumbled.",
+            "es": "Está desordenado."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Garçom",
+        "text": "Já troco para o senhor."
+      },
+      "why": {
+        "rule": {
+          "en": "Complain firmly but politely with é que, o problema é que and gostaria de uma solução.",
+          "es": "Reclama con firmeza y cortesía con é que, o problema é que y gostaria de uma solução."
+        },
+        "example": {
+          "target": "O que o senhor pode fazer?",
+          "native": {
+            "en": "What can you do about it?",
+            "es": "¿Qué puede hacer usted?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ninguém sabia dizer o que estava acontecendo.",
+      "accepted": [
+        {
+          "en": "No one could tell what was going on.",
+          "es": "Nadie sabía decir qué pasaba."
+        },
+        {
+          "en": "Not a soul was able to explain the situation.",
+          "es": "Ni una sola persona sabía explicar la situación."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "Everyone explained what was happening.",
+            "es": "Todos explicaron lo que pasaba."
+          },
+          "note": {
+            "en": "Ninguém is nobody.",
+            "es": "Ninguém es nadie."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "Ela falou que não sabia.",
+          "native": {
+            "en": "She said she didn't know.",
+            "es": "Dijo que no sabía."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Pediram que todos aguardassem no saguão.",
+      "accepted": [
+        {
+          "en": "Everyone was asked to wait in the hall.",
+          "es": "Pidieron a todos que esperaran en el vestíbulo."
+        },
+        {
+          "en": "They requested that we all stay in the lobby.",
+          "es": "Solicitaron que permaneciéramos en el hall."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "Everyone asked to go to the hall.",
+            "es": "Todos pidieron ir al vestíbulo."
+          },
+          "note": {
+            "en": "The request was made to everyone.",
+            "es": "La petición era para todos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report requests with pediu para plus infinitive, or mandou plus infinitive.",
+          "es": "Las peticiones se cuentan con pediu para más infinitivo, o mandou más infinitivo."
+        },
+        "example": {
+          "target": "Pediram para não fumar.",
+          "native": {
+            "en": "They asked people not to smoke.",
+            "es": "Pidieron que no se fumara."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Senhores passageiros, por causa do mau tempo, o voo vai pousar em Curitiba. De lá, seguiremos de ônibus.",
+      "question": {
+        "en": "How will the trip continue?",
+        "es": "¿Cómo sigue el viaje?"
+      },
+      "answer": {
+        "en": "By coach from Curitiba",
+        "es": "En autobús desde Curitiba"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "By another plane",
+            "es": "En otro avión"
+          },
+          "note": {
+            "en": "By ônibus.",
+            "es": "En autobús."
+          }
+        },
+        {
+          "text": {
+            "en": "It ends there",
+            "es": "Termina allí"
+          },
+          "note": {
+            "en": "It continues.",
+            "es": "Continúa."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Explain a problem with o voo atrasou, perdi a conexão or minha mala não chegou.",
+          "es": "Se explica el problema con o voo atrasou, perdi a conexão o minha mala não chegou."
+        },
+        "example": {
+          "target": "Meu voo foi cancelado.",
+          "native": {
+            "en": "My flight was cancelled.",
+            "es": "Cancelaron mi vuelo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "O recepcionista falou que o café era servido até as dez, mas cheguei às nove e meia e já não tinha nada.",
+      "question": {
+        "en": "What was the problem?",
+        "es": "¿Cuál fue el problema?"
+      },
+      "answer": {
+        "en": "Breakfast ran out early",
+        "es": "El desayuno se acabó antes"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "They arrived late",
+            "es": "Llegó tarde"
+          },
+          "note": {
+            "en": "Before ten.",
+            "es": "Antes de las diez."
+          }
+        },
+        {
+          "text": {
+            "en": "No reception",
+            "es": "No había recepción"
+          },
+          "note": {
+            "en": "There was a clerk.",
+            "es": "Había recepcionista."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Report statements with disse que and move the present to the imperfect.",
+          "es": "Para contar lo dicho se usa disse que y el presente pasa a imperfecto."
+        },
+        "example": {
+          "target": "Ele disse que estava cansado.",
+          "native": {
+            "en": "He said he was tired.",
+            "es": "Dijo que estaba cansado."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Paguei por vista para o mar e a janela dá para o estacionamento. Quero a diferença de volta.",
+      "question": {
+        "en": "What does the guest want?",
+        "es": "¿Qué quiere?"
+      },
+      "answer": {
+        "en": "A partial refund",
+        "es": "Que le devuelvan la diferencia"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A sea-view photo",
+            "es": "Una foto del mar"
+          },
+          "note": {
+            "en": "They want money back.",
+            "es": "Quiere dinero."
+          }
+        },
+        {
+          "text": {
+            "en": "A parking space",
+            "es": "Plaza de aparcamiento"
+          },
+          "note": {
+            "en": "That is the view.",
+            "es": "Es la vista."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Complain firmly but politely with é que, o problema é que and gostaria de uma solução.",
+          "es": "Reclama con firmeza y cortesía con é que, o problema é que y gostaria de uma solução."
+        },
+        "example": {
+          "target": "O problema é que o chuveiro não esquenta.",
+          "native": {
+            "en": "The problem is the shower won't heat up.",
+            "es": "El problema es que la ducha no calienta."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vocês podem me avisar quando a mala chegar?",
+      "native": {
+        "en": "Can you let me know when the case arrives?",
+        "es": "¿Pueden avisarme cuando llegue la maleta?"
+      },
+      "accepted": [
+        "Vocês podem me avisar quando a mala chegar?"
+      ],
+      "traps": [
+        {
+          "match": "Vocês podem me avisar quando a mala chorar",
+          "note": {
+            "en": "Chegar is to arrive.",
+            "es": "Chegar es llegar."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Explain a problem with o voo atrasou, perdi a conexão or minha mala não chegou.",
+          "es": "Se explica el problema con o voo atrasou, perdi a conexão o minha mala não chegou."
+        },
+        "example": {
+          "target": "Perdi a conexão.",
+          "native": {
+            "en": "I missed my connection.",
+            "es": "Perdí el enlace."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Perguntei quanto tempo ia demorar.",
+      "native": {
+        "en": "I asked how long it would take.",
+        "es": "Pregunté cuánto iba a tardar."
+      },
+      "accepted": [
+        "Perguntei quanto tempo ia demorar."
+      ],
+      "traps": [
+        {
+          "match": "Perguntei quanto tempo ia morar",
+          "note": {
+            "en": "Demorar is to take long; morar, to live.",
+            "es": "Demorar es tardar; morar, vivir."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Indirect questions use se for yes or no, or keep the question word.",
+          "es": "La pregunta indirecta usa se para sí o no, o mantiene el interrogativo."
+        },
+        "example": {
+          "target": "Perguntou se eu tinha reserva.",
+          "native": {
+            "en": "He asked if I had a booking.",
+            "es": "Preguntó si tenía reserva."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "O meu cartão foi recusado.",
+      "native": {
+        "en": "My card was declined.",
+        "es": "Rechazaron mi tarjeta."
+      },
+      "accepted": [
+        "O meu cartão foi recusado."
+      ],
+      "traps": [
+        {
+          "match": "O meu cartão foi reusado",
+          "note": {
+            "en": "Recusado is refused; reusado, reused.",
+            "es": "Recusado es rechazado; reusado, reutilizado."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "The passive is ser plus participle, which agrees with the subject.",
+          "es": "La pasiva es ser más participio, que concuerda con el sujeto."
+        },
+        "example": {
+          "target": "O quarto será limpo.",
+          "native": {
+            "en": "The room will be cleaned.",
+            "es": "La habitación será limpiada."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "O rapaz disse que já tinha resolvido.",
+      "native": {
+        "en": "The young man said he had already sorted it.",
+        "es": "El chico dijo que ya lo había resuelto."
+      },
+      "why": {
+        "rule": {
+          "en": "A past action becomes tinha plus participle, and ia replaces vai.",
+          "es": "Un pasado se convierte en tinha más participio, e ia sustituye a vai."
+        },
+        "example": {
+          "target": "Contou que tinha sido roubado.",
+          "native": {
+            "en": "He said he had been robbed.",
+            "es": "Contó que le habían robado."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-b1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Pode pedir para alguém me ajudar?",
+      "native": {
+        "en": "Could you ask someone to help me?",
+        "es": "¿Puede pedir que alguien me ayude?"
+      },
+      "why": {
+        "rule": {
+          "en": "Report requests with pediu para plus infinitive, or mandou plus infinitive.",
+          "es": "Las peticiones se cuentan con pediu para más infinitivo, o mandou más infinitivo."
+        },
+        "example": {
+          "target": "Ela pediu para eu esperar.",
+          "native": {
+            "en": "She asked me to wait.",
+            "es": "Me pidió que esperara."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "id": "it-a1-p7",
+  "lang": "it",
+  "level": "a1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-a1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Il corso di cucina è bello: mi piacciono le lezioni, ma non mi piace l'orario.",
+      "question": "Qual é a queixa?",
+      "answer": "O horário",
+      "wrong": [
+        {
+          "text": "As aulas",
+          "note": "Delas a pessoa gosta."
+        },
+        {
+          "text": "A comida",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace il calcio.",
+          "native": "Gosto de futebol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Con il vento forte il parco resta chiuso.",
+      "question": "Quando o parque fecha?",
+      "answer": "Quando venta forte",
+      "wrong": [
+        {
+          "text": "Quando chove",
+          "note": "Fala-se de vento."
+        },
+        {
+          "text": "Sempre no inverno",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "Domani piove.",
+          "native": "Amanhã chove."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Volantino",
+      "text": "Scuola di musica: impara a suonare la chitarra. Prima lezione gratis!",
+      "question": "O que é grátis?",
+      "answer": "A primeira aula",
+      "wrong": [
+        {
+          "text": "O violão",
+          "note": "Gratis é a aula."
+        },
+        {
+          "text": "O curso inteiro",
+          "note": "Só a primeira."
+        }
+      ],
+      "why": {
+        "rule": "Giocare a (jogos), suonare (instrumentos): gioco, giochi, gioca.",
+        "example": {
+          "target": "Suoni la chitarra?",
+          "native": "Você toca violão?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Biglietto",
+      "text": "Nonna, ti piacciono i cioccolatini? Sono per te.",
+      "question": "Para quem são?",
+      "answer": "Para a avó",
+      "wrong": [
+        {
+          "text": "Para quem escreveu",
+          "note": "Per te é para você."
+        },
+        {
+          "text": "Para as crianças",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi: a quem agrada.",
+        "example": {
+          "target": "Ti piace il mare?",
+          "native": "Você gosta do mar?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ti ___ nuotare?",
+      "native": "Você gosta de nadar?",
+      "options": [
+        "piace",
+        "piacciono",
+        "piaci"
+      ],
+      "accepted": [
+        "piace"
+      ],
+      "traps": [
+        {
+          "match": "piacciono",
+          "note": "Com verbo: piace."
+        },
+        {
+          "match": "piaci",
+          "note": "Piaci é “você agrada”."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace leggere.",
+          "native": "Gosto de ler."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Io adoro il tè. A me ___ molto.",
+      "native": "Eu adoro chá. Gosto muito.",
+      "options": [
+        "piace",
+        "piaccio",
+        "piacciono"
+      ],
+      "accepted": [
+        "piace"
+      ],
+      "traps": [
+        {
+          "match": "piaccio",
+          "note": "O sujeito é o chá."
+        },
+        {
+          "match": "piacciono",
+          "note": "Tè é singular aqui."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi: a quem agrada.",
+        "example": {
+          "target": "Gli piace cucinare.",
+          "native": "Ele gosta de cozinhar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ inverno fa buio presto.",
+      "native": "No inverno escurece cedo.",
+      "options": [
+        "In",
+        "Al",
+        "Il"
+      ],
+      "accepted": [
+        "In"
+      ],
+      "traps": [
+        {
+          "match": "Al",
+          "note": "Estação: in."
+        },
+        {
+          "match": "Il",
+          "note": "Não serve como preposição."
+        }
+      ],
+      "why": {
+        "rule": "Estações: in primavera, in estate, in autunno, in inverno.",
+        "example": {
+          "target": "L'autunno è bello.",
+          "native": "O outono é bonito."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I ragazzi ___ molto sport.",
+      "native": "Os rapazes fazem muito esporte.",
+      "options": [
+        "fanno",
+        "fa",
+        "fate"
+      ],
+      "accepted": [
+        "fanno"
+      ],
+      "traps": [
+        {
+          "match": "fa",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "fate",
+          "note": "Fate é de voi."
+        }
+      ],
+      "why": {
+        "rule": "Muitas atividades usam fare: fare sport, fare una passeggiata, fare foto.",
+        "example": {
+          "target": "Fa molte foto.",
+          "native": "Ele tira muitas fotos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase sobre línguas está certa?",
+      "answer": "Mi piacciono le lingue.",
+      "wrong": [
+        {
+          "text": "Mi piace le lingue.",
+          "note": "Plural: piacciono."
+        },
+        {
+          "text": "Io piaccio le lingue.",
+          "note": "Estrutura de piacere é outra."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piacciono i film.",
+          "native": "Gosto de filmes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“È nuvoloso” quer dizer:",
+      "answer": "está nublado",
+      "wrong": [
+        {
+          "text": "está nevando",
+          "note": "Seria nevica."
+        },
+        {
+          "text": "está ventando",
+          "note": "Seria c'è vento."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "C'è il sole.",
+          "native": "Faz sol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Onde entra o non?",
+      "answer": "Non ti piace.",
+      "wrong": [
+        {
+          "text": "Ti non piace.",
+          "note": "Non vem antes do pronome."
+        },
+        {
+          "text": "Ti piace non.",
+          "note": "Posição errada."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, non vem antes do pronome: non mi piace.",
+        "example": {
+          "target": "Non ci piace correre.",
+          "native": "Não gostamos de correr."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ti piace le mele?",
+      "native": "Você gosta de maçãs?",
+      "accepted": [
+        "Ti piacciono le mele"
+      ],
+      "traps": [
+        {
+          "match": "Ti piaci le mele",
+          "note": "Plural: piacciono."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace il calcio.",
+          "native": "Gosto de futebol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Oggi fa piove.",
+      "native": "Hoje está chovendo.",
+      "accepted": [
+        "Oggi piove"
+      ],
+      "traps": [
+        {
+          "match": "Oggi è piove",
+          "note": "Piovere já é o verbo."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "Oggi fa caldo.",
+          "native": "Hoje está calor."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mio figlio suona a calcio.",
+      "native": "Meu filho joga futebol.",
+      "accepted": [
+        "Mio figlio gioca a calcio"
+      ],
+      "traps": [
+        {
+          "match": "Mio figlio gioco a calcio",
+          "note": "Com mio figlio: gioca."
+        }
+      ],
+      "why": {
+        "rule": "Giocare a (jogos), suonare (instrumentos): gioco, giochi, gioca.",
+        "example": {
+          "target": "Giochiamo a carte.",
+          "native": "Jogamos cartas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Gostamos de cozinhar.",
+      "tokens": [
+        "Ci",
+        "piace",
+        "cucinare",
+        "noi",
+        "piacciono",
+        "vi"
+      ],
+      "accepted": [
+        "Ci piace cucinare"
+      ],
+      "traps": [
+        {
+          "match": "Ci piacciono cucinare",
+          "note": "Com verbo: piace."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace leggere.",
+          "native": "Gosto de ler."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Como está o tempo hoje?",
+      "tokens": [
+        "Che",
+        "tempo",
+        "fa",
+        "oggi",
+        "ore",
+        "è",
+        "sono"
+      ],
+      "accepted": [
+        "Che tempo fa oggi"
+      ],
+      "traps": [
+        {
+          "match": "Che tempo è oggi",
+          "note": "A pergunta usa fare."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "Domani piove.",
+          "native": "Amanhã chove."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles jogam tênis.",
+      "tokens": [
+        "Giocano",
+        "a",
+        "tennis",
+        "suonano",
+        "il",
+        "di"
+      ],
+      "accepted": [
+        "Giocano a tennis"
+      ],
+      "traps": [
+        {
+          "match": "Suonano a tennis",
+          "note": "Jogar: giocare."
+        }
+      ],
+      "why": {
+        "rule": "Giocare a (jogos), suonare (instrumentos): gioco, giochi, gioca.",
+        "example": {
+          "target": "Gioco a tennis.",
+          "native": "Jogo tênis."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele gosta de ler.",
+      "accepted": [
+        "Gli piace leggere",
+        "A lui piace leggere"
+      ],
+      "traps": [
+        {
+          "match": "Le piace leggere",
+          "note": "Ele: gli."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, gli, le, ci, vi: a quem agrada.",
+        "example": {
+          "target": "Le piace la musica.",
+          "native": "Ela gosta de música."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Está calor.",
+      "accepted": [
+        "Fa caldo"
+      ],
+      "traps": [
+        {
+          "match": "Sono caldo",
+          "note": "Clima: fa."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "C'è il sole.",
+          "native": "Faz sol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não gostamos de esperar.",
+      "accepted": [
+        "Non ci piace aspettare"
+      ],
+      "traps": [
+        {
+          "match": "Non ci piacciono aspettare",
+          "note": "Com verbo: piace."
+        }
+      ],
+      "why": {
+        "rule": "Na negativa, non vem antes do pronome: non mi piace.",
+        "example": {
+          "target": "A me non piace.",
+          "native": "Eu não gosto."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No café.",
+      "lines": [
+        {
+          "who": "Amico",
+          "text": "Non mi piace il caffè amaro."
+        }
+      ],
+      "answer": "Neanche a me: metto lo zucchero.",
+      "wrong": [
+        {
+          "text": "Anche a me: metto lo zucchero.",
+          "note": "Depois de negativa: neanche."
+        },
+        {
+          "text": "Neanche io piace.",
+          "note": "A forma é neanche a me."
+        }
+      ],
+      "followUp": {
+        "who": "Amico",
+        "text": "Ecco qua."
+      },
+      "why": {
+        "rule": "Anche a me concorda com um gosto; neanche a me, com uma negativa.",
+        "example": {
+          "target": "Neanche a me piace.",
+          "native": "Eu também não gosto."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na aula.",
+      "lines": [
+        {
+          "who": "Insegnante",
+          "text": "Vi piace l'italiano?"
+        }
+      ],
+      "answer": "Sì, ci piace tantissimo.",
+      "wrong": [
+        {
+          "text": "Sì, vi piace tantissimo.",
+          "note": "Respondendo por nós: ci."
+        },
+        {
+          "text": "Sì, ci piacciono tantissimo.",
+          "note": "Italiano é singular."
+        }
+      ],
+      "followUp": {
+        "who": "Insegnante",
+        "text": "Che bello!"
+      },
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piacciono i film.",
+          "native": "Gosto de filmes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "A mio nonno piace camminare al parco.",
+      "accepted": [
+        "{Meu|O meu} avô gosta de {caminhar|andar} no parque"
+      ],
+      "traps": [
+        {
+          "match": "Meu avô gosta de correr no parque",
+          "note": "Camminare é caminhar."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace il calcio.",
+          "native": "Gosto de futebol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Oggi è nuvoloso ma non piove.",
+      "accepted": [
+        "Hoje está nublado, mas não {está chovendo|chove}"
+      ],
+      "traps": [
+        {
+          "match": "Hoje está nublado e chovendo",
+          "note": "Non piove: não chove."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "Oggi fa caldo.",
+          "native": "Hoje está calor."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Qui fa freddo: due gradi, e stanotte forse nevica.",
+      "question": "O que pode acontecer à noite?",
+      "answer": "Nevar",
+      "wrong": [
+        {
+          "text": "Chover",
+          "note": "Nevica é nevar."
+        },
+        {
+          "text": "Esquentar",
+          "note": "Fala-se de frio."
+        }
+      ],
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "Domani piove.",
+          "native": "Amanhã chove."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mi piacciono i gatti, ma sono allergico: ho un pesce.",
+      "question": "Que animal a pessoa tem?",
+      "answer": "Um peixe",
+      "wrong": [
+        {
+          "text": "Um gato",
+          "note": "Ela é alérgica."
+        },
+        {
+          "text": "Um cachorro",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piace leggere.",
+          "native": "Gosto de ler."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il lunedì faccio nuoto e il venerdì vado a ballare.",
+      "question": "O que faz na sexta?",
+      "answer": "Vai dançar",
+      "wrong": [
+        {
+          "text": "Nada",
+          "note": "Nuoto é segunda."
+        },
+        {
+          "text": "Joga futebol",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Muitas atividades usam fare: fare sport, fare una passeggiata, fare foto.",
+        "example": {
+          "target": "Faccio sport.",
+          "native": "Faço esporte."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mi piace ascoltare la radio.",
+      "native": "Gosto de ouvir rádio.",
+      "accepted": [
+        "Mi piace ascoltare la radio."
+      ],
+      "traps": [
+        {
+          "match": "Mi piace accendere la radio",
+          "note": "Ascoltare é ouvir."
+        }
+      ],
+      "why": {
+        "rule": "Mi piace + uma coisa ou um verbo; mi piacciono + várias coisas.",
+        "example": {
+          "target": "Mi piacciono i film.",
+          "native": "Gosto de filmes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'estate qui è molto lunga.",
+      "native": "O verão aqui é muito longo.",
+      "accepted": [
+        "L'estate qui è molto lunga."
+      ],
+      "traps": [
+        {
+          "match": "L'estate qui è molto lontana",
+          "note": "Lunga é longa."
+        }
+      ],
+      "why": {
+        "rule": "Estações: in primavera, in estate, in autunno, in inverno.",
+        "example": {
+          "target": "In estate vado al mare.",
+          "native": "No verão vou à praia."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "I miei amici giocano a basket.",
+      "native": "Meus amigos jogam basquete.",
+      "accepted": [
+        "I miei amici giocano a basket."
+      ],
+      "traps": [
+        {
+          "match": "I miei amici giocano a bocce",
+          "note": "Basket é basquete."
+        }
+      ],
+      "why": {
+        "rule": "Giocare a (jogos), suonare (instrumentos): gioco, giochi, gioca.",
+        "example": {
+          "target": "Suoni la chitarra?",
+          "native": "Você toca violão?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Domani forse nevica.",
+      "native": "Amanhã talvez neve.",
+      "why": {
+        "rule": "Clima com fare ou o verbo: fa caldo, fa freddo, piove, nevica.",
+        "example": {
+          "target": "C'è il sole.",
+          "native": "Faz sol."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Facciamo una foto insieme?",
+      "native": "Vamos tirar uma foto juntos?",
+      "why": {
+        "rule": "Muitas atividades usam fare: fare sport, fare una passeggiata, fare foto.",
+        "example": {
+          "target": "Fate una passeggiata?",
+          "native": "Vocês vão dar um passeio?"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "id": "it-b2-p2",
+  "lang": "it",
+  "level": "b2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-b2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il direttore voleva che tutti consegnassero la relazione entro lunedì, ma nessuno lo sapeva.",
+      "question": "O que ninguém sabia?",
+      "answer": "Que deviam entregar até segunda",
+      "wrong": [
+        {
+          "text": "Que o diretor saiu",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Que era feriado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Pensavo che lavorasse qui.",
+          "native": "Eu achava que ele trabalhasse aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Credevo che aveste ricevuto il mio pacco. Solo oggi ho scoperto che è tornato indietro.",
+      "question": "O que aconteceu com o pacote?",
+      "answer": "Voltou",
+      "wrong": [
+        {
+          "text": "Chegou",
+          "note": "Era o que se achava."
+        },
+        {
+          "text": "Sumiu",
+          "note": "Voltou ao remetente."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato: avessi ou fossi + particípio, para algo anterior.",
+        "example": {
+          "target": "Temevo che fossero partiti.",
+          "native": "Eu temia que tivessem partido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Cerchiamo un coinquilino: vorremmo che fosse ordinato e che non fumasse.",
+      "question": "Que colega se procura?",
+      "answer": "Organizado e não fumante",
+      "wrong": [
+        {
+          "text": "Que fume",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Estudante apenas",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Depois de vorrei che, mi piacerebbe che: congiuntivo imperfetto.",
+        "example": {
+          "target": "Preferirei che non lo dicessi.",
+          "native": "Eu preferiria que você não dissesse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "La squadra vinse, sebbene mancassero tre titolari.",
+      "question": "Como venceu?",
+      "answer": "Sem três titulares",
+      "wrong": [
+        {
+          "text": "Com time completo",
+          "note": "Faltavam três."
+        },
+        {
+          "text": "Perdeu",
+          "note": "Venceu."
+        }
+      ],
+      "why": {
+        "rule": "Benché, prima che, senza che, a patto che também concordam no passado.",
+        "example": {
+          "target": "Uscì benché piovesse.",
+          "native": "Saiu embora chovesse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sembrava che il tempo non ___ mai. (passare)",
+      "native": "Parecia que o tempo não passava nunca.",
+      "options": [
+        "passasse",
+        "passi",
+        "passerebbe"
+      ],
+      "accepted": [
+        "passasse"
+      ],
+      "traps": [
+        {
+          "match": "passi",
+          "note": "Passado: passasse."
+        },
+        {
+          "match": "passerebbe",
+          "note": "Congiuntivo depois de sembrava che."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Volevo che tu venissi.",
+          "native": "Eu queria que você viesse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Credevamo che voi ___ a casa. (stare)",
+      "native": "Achávamos que vocês estivessem em casa.",
+      "options": [
+        "steste",
+        "staste",
+        "stiate"
+      ],
+      "accepted": [
+        "steste"
+      ],
+      "traps": [
+        {
+          "match": "staste",
+          "note": "Stare é irregular: steste."
+        },
+        {
+          "match": "stiate",
+          "note": "Passado."
+        }
+      ],
+      "why": {
+        "rule": "Essere, dare e stare: fossi, dessi, stessi.",
+        "example": {
+          "target": "Volevo che mi desse una mano.",
+          "native": "Queria que ele me ajudasse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Temevo che i bambini ___ preso freddo. (avere)",
+      "native": "Eu temia que as crianças tivessem pegado frio.",
+      "options": [
+        "avessero",
+        "fossero",
+        "abbiano"
+      ],
+      "accepted": [
+        "avessero"
+      ],
+      "traps": [
+        {
+          "match": "fossero",
+          "note": "Prendere usa avere."
+        },
+        {
+          "match": "abbiano",
+          "note": "Passado: avessero."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato: avessi ou fossi + particípio, para algo anterior.",
+        "example": {
+          "target": "Non sapevo che fosse stato malato.",
+          "native": "Eu não sabia que ele tinha estado doente."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Cammina come se ___ un re. (essere)",
+      "native": "Anda como se fosse um rei.",
+      "options": [
+        "fosse",
+        "sia",
+        "sarebbe"
+      ],
+      "accepted": [
+        "fosse"
+      ],
+      "traps": [
+        {
+          "match": "sia",
+          "note": "Come se não usa presente."
+        },
+        {
+          "match": "sarebbe",
+          "note": "Condizionale não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Come se pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Parla come se sapesse tutto.",
+          "native": "Fala como se soubesse tudo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “mi piacerebbe che”, usa-se:",
+      "answer": "congiuntivo imperfetto",
+      "wrong": [
+        {
+          "text": "congiuntivo presente",
+          "note": "Com condizionale na principal, vai o imperfetto."
+        },
+        {
+          "text": "futuro",
+          "note": "Não se usa futuro aqui."
+        }
+      ],
+      "why": {
+        "rule": "Depois de vorrei che, mi piacerebbe che: congiuntivo imperfetto.",
+        "example": {
+          "target": "Vorrei che tu restassi.",
+          "native": "Eu queria que você ficasse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual expressão com “come se” está correta?",
+      "answer": "Come se non bastasse.",
+      "wrong": [
+        {
+          "text": "Come se non basta.",
+          "note": "Come se: bastasse."
+        },
+        {
+          "text": "Come se non basterebbe.",
+          "note": "Sem condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Come se pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Mi guardò come se fossi matto.",
+          "native": "Olhou-me como se eu fosse louco."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Magari avessi accettato!” lamenta:",
+      "answer": "algo do passado",
+      "wrong": [
+        {
+          "text": "algo futuro provável",
+          "note": "É trapassato."
+        },
+        {
+          "text": "uma ordem",
+          "note": "É um desejo."
+        }
+      ],
+      "why": {
+        "rule": "Magari + congiuntivo imperfetto exprime um desejo difícil.",
+        "example": {
+          "target": "Magari avessi studiato prima!",
+          "native": "Antes eu tivesse estudado!"
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pensavo che domani piova.",
+      "native": "Eu achava que amanhã fosse chover.",
+      "accepted": [
+        "Pensavo che domani piovesse",
+        "Pensavo che domani sarebbe piovuto"
+      ],
+      "traps": [
+        {
+          "match": "Pensavo che domani pioveva",
+          "note": "Congiuntivo imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "Verbo principal no passado pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Credevo che fosse stato un errore.",
+          "native": "Eu achava que tivesse sido um erro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Speravo che hanno già chiamato.",
+      "native": "Eu esperava que já tivessem ligado.",
+      "accepted": [
+        "Speravo che avessero già chiamato"
+      ],
+      "traps": [
+        {
+          "match": "Speravo che avrebbero già chiamato",
+          "note": "Trapassato: avessero."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato: avessi ou fossi + particípio, para algo anterior.",
+        "example": {
+          "target": "Pensavo che avesse già mangiato.",
+          "native": "Eu achava que ele já tivesse comido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Partirono senza che noi lo sapevamo.",
+      "native": "Partiram sem que nós soubéssemos.",
+      "accepted": [
+        "Partirono senza che noi lo sapessimo",
+        "Partirono senza che lo sapessimo"
+      ],
+      "traps": [
+        {
+          "match": "Partirono senza che noi lo sapremmo",
+          "note": "Congiuntivo: sapessimo."
+        }
+      ],
+      "why": {
+        "rule": "Benché, prima che, senza che, a patto che também concordam no passado.",
+        "example": {
+          "target": "Partì prima che arrivassi.",
+          "native": "Partiu antes que eu chegasse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu queria que ele falasse mais devagar.",
+      "tokens": [
+        "Volevo",
+        "che",
+        "parlasse",
+        "più",
+        "piano",
+        "parli",
+        "parlerà"
+      ],
+      "accepted": [
+        "Volevo che parlasse più piano"
+      ],
+      "traps": [
+        {
+          "match": "Volevo che parli più piano",
+          "note": "Passado: parlasse."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Sembrava che piovesse.",
+          "native": "Parecia que chovia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu achava que fosse tarde.",
+      "tokens": [
+        "Pensavo",
+        "che",
+        "fosse",
+        "tardi",
+        "sia",
+        "sarebbe"
+      ],
+      "accepted": [
+        "Pensavo che fosse tardi"
+      ],
+      "traps": [
+        {
+          "match": "Pensavo che sia tardi",
+          "note": "Passado: fosse."
+        }
+      ],
+      "why": {
+        "rule": "Essere, dare e stare: fossi, dessi, stessi.",
+        "example": {
+          "target": "Speravo che stessi bene.",
+          "native": "Eu esperava que você estivesse bem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quem me dera morar na praia!",
+      "tokens": [
+        "Magari",
+        "abitassi",
+        "al",
+        "mare",
+        "abito",
+        "abiterò"
+      ],
+      "accepted": [
+        "Magari abitassi al mare"
+      ],
+      "traps": [
+        {
+          "match": "Magari abito al mare",
+          "note": "Desejo: abitassi."
+        }
+      ],
+      "why": {
+        "rule": "Magari + congiuntivo imperfetto exprime um desejo difícil.",
+        "example": {
+          "target": "Magari potessi venire!",
+          "native": "Quem me dera poder ir!"
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu não sabia que ele falava italiano.",
+      "accepted": [
+        "Non sapevo che {parlasse|sapesse} {l'|}italiano"
+      ],
+      "traps": [
+        {
+          "match": "Non sapevo che parli italiano",
+          "note": "Passado: parlasse."
+        }
+      ],
+      "why": {
+        "rule": "Verbo principal no passado pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Credo che sia vero.",
+          "native": "Acho que é verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu achava que você já tivesse comido.",
+      "accepted": [
+        "{Credevo|Pensavo} che {tu |}avessi già mangiato"
+      ],
+      "traps": [
+        {
+          "match": "Credevo che hai già mangiato",
+          "note": "Trapassato."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato: avessi ou fossi + particípio, para algo anterior.",
+        "example": {
+          "target": "Temevo che fossero partiti.",
+          "native": "Eu temia que tivessem partido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu gostaria que vocês viessem.",
+      "accepted": [
+        "{Vorrei|Mi piacerebbe} che {voi |}veniste"
+      ],
+      "traps": [
+        {
+          "match": "Vorrei che venite",
+          "note": "Congiuntivo imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "Depois de vorrei che, mi piacerebbe che: congiuntivo imperfetto.",
+        "example": {
+          "target": "Mi piacerebbe che venissero.",
+          "native": "Eu gostaria que viessem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Telefonema.",
+      "lines": [
+        {
+          "who": "Madre",
+          "text": "Perché non mi hai chiamata?"
+        }
+      ],
+      "answer": "Credevo che stessi dormendo.",
+      "wrong": [
+        {
+          "text": "Credo che dormirai ieri.",
+          "note": "Tempo sem sentido."
+        },
+        {
+          "text": "Credevo che dormi adesso tu.",
+          "note": "Falta concordância."
+        }
+      ],
+      "followUp": {
+        "who": "Madre",
+        "text": "Va bene, per questa volta."
+      },
+      "why": {
+        "rule": "Verbo principal no passado pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Credevo che fosse vero.",
+          "native": "Eu achava que fosse verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o vizinho.",
+      "lines": [
+        {
+          "who": "Ugo",
+          "text": "Ti ha chiesto scusa?"
+        }
+      ],
+      "answer": "Macché, si comporta come se la colpa fosse mia.",
+      "wrong": [
+        {
+          "text": "Macché, come se la colpa è domani.",
+          "note": "Forma e tempo errados."
+        },
+        {
+          "text": "Sì, chiede come se scusa.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Ugo",
+        "text": "Che faccia tosta."
+      },
+      "why": {
+        "rule": "Come se pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Fa come se niente fosse successo.",
+          "native": "Age como se nada tivesse acontecido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Volevano che restassimo a cena.",
+      "accepted": [
+        "{Eles |}queriam que {nós |}{ficássemos|ficássemos para|permanecêssemos} {para o |para }jantar"
+      ],
+      "traps": [
+        {
+          "match": "Queremos que fiquem para jantar",
+          "note": "O sujeito é eles."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Pensavo che lavorasse qui.",
+          "native": "Eu achava que ele trabalhasse aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Speravo che fosse uno scherzo.",
+      "accepted": [
+        "{Eu |}{esperava|torcia para|torcia para que} {que |}fosse {uma brincadeira|uma piada}"
+      ],
+      "traps": [
+        {
+          "match": "Era uma brincadeira, com certeza",
+          "note": "Speravo é esperança."
+        }
+      ],
+      "why": {
+        "rule": "Essere, dare e stare: fossi, dessi, stessi.",
+        "example": {
+          "target": "Credevo che fosse facile.",
+          "native": "Eu achava que fosse fácil."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Volevano che pagassi in contanti, ma avevo solo la carta.",
+      "question": "Que pagamento pediam?",
+      "answer": "Em dinheiro",
+      "wrong": [
+        {
+          "text": "Com cartão",
+          "note": "Era o que a pessoa tinha."
+        },
+        {
+          "text": "Por transferência",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Volevo che tu venissi.",
+          "native": "Eu queria que você viesse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pensavo che il negozio aprisse alle nove; apre alle dieci.",
+      "question": "A que horas abre?",
+      "answer": "Às dez",
+      "wrong": [
+        {
+          "text": "Às nove",
+          "note": "Era o que se achava."
+        },
+        {
+          "text": "Não abre",
+          "note": "Abre às dez."
+        }
+      ],
+      "why": {
+        "rule": "Verbo principal no passado pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Credevo che fosse stato un errore.",
+          "native": "Eu achava que tivesse sido um erro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Prima che cominciasse a nevicare, mettemmo le catene.",
+      "question": "Quando puseram as correntes?",
+      "answer": "Antes da neve",
+      "wrong": [
+        {
+          "text": "Depois da neve",
+          "note": "Prima che é antes."
+        },
+        {
+          "text": "Não puseram",
+          "note": "Puseram."
+        }
+      ],
+      "why": {
+        "rule": "Benché, prima che, senza che, a patto che também concordam no passado.",
+        "example": {
+          "target": "Lo fece senza che nessuno glielo chiedesse.",
+          "native": "Fez sem que ninguém pedisse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non pensavo che costasse tanto.",
+      "native": "Eu não achava que custasse tanto.",
+      "accepted": [
+        "Non pensavo che costasse tanto."
+      ],
+      "traps": [
+        {
+          "match": "Non pensavo che contasse tanto",
+          "note": "Costare é custar."
+        }
+      ],
+      "why": {
+        "rule": "Congiuntivo imperfetto: -assi, -essi, -issi, para algo simultâneo a um passado.",
+        "example": {
+          "target": "Sembrava che piovesse.",
+          "native": "Parecia que chovia."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Mi stupì che avessero rifiutato.",
+      "native": "Surpreendeu-me que tivessem recusado.",
+      "accepted": [
+        "Mi stupì che avessero rifiutato."
+      ],
+      "traps": [
+        {
+          "match": "Mi stupì che avessero riposato",
+          "note": "Rifiutato é recusado."
+        }
+      ],
+      "why": {
+        "rule": "Trapassato: avessi ou fossi + particípio, para algo anterior.",
+        "example": {
+          "target": "Non sapevo che fosse stato malato.",
+          "native": "Eu não sabia que ele tinha estado doente."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vorrei che il tempo si fermasse.",
+      "native": "Eu queria que o tempo parasse.",
+      "accepted": [
+        "Vorrei che il tempo si fermasse."
+      ],
+      "traps": [
+        {
+          "match": "Vorrei che il tempio si fermasse",
+          "note": "Tempo, não templo."
+        }
+      ],
+      "why": {
+        "rule": "Depois de vorrei che, mi piacerebbe che: congiuntivo imperfetto.",
+        "example": {
+          "target": "Preferirei che non lo dicessi.",
+          "native": "Eu preferiria que você não dissesse."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Credevo che tu lo sapessi.",
+      "native": "Eu achava que você soubesse.",
+      "why": {
+        "rule": "Verbo principal no passado pede congiuntivo imperfetto ou trapassato.",
+        "example": {
+          "target": "Credo che sia vero.",
+          "native": "Acho que é verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Magari fosse così semplice!",
+      "native": "Quem dera fosse tão simples!",
+      "why": {
+        "rule": "Essere, dare e stare: fossi, dessi, stessi.",
+        "example": {
+          "target": "Volevo che mi desse una mano.",
+          "native": "Queria que ele me ajudasse."
+        }
+      }
+    }
+  ]
+}

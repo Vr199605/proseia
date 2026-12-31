@@ -1,0 +1,830 @@
+{
+  "id": "it-a2-p7",
+  "lang": "it",
+  "level": "a2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-a2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Agenzia",
+      "text": "Vi invieremo i documenti di viaggio entro venerdì.",
+      "question": "Até quando chegam os documentos?",
+      "answer": "Sexta",
+      "wrong": [
+        {
+          "text": "Quinta",
+          "note": "Venerdì é sexta."
+        },
+        {
+          "text": "Sábado",
+          "note": "Entro venerdì."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -are e -ere: tronco com -er- mais -ò, -ai, -à, -emo, -ete, -anno.",
+        "example": {
+          "target": "Prenderemo il treno.",
+          "native": "Vamos pegar o trem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartolina",
+      "text": "Domani vedremo i templi e poi faremo il bagno.",
+      "question": "O que farão depois dos templos?",
+      "answer": "Nadar",
+      "wrong": [
+        {
+          "text": "Dormir",
+          "note": "Fare il bagno é tomar banho de mar."
+        },
+        {
+          "text": "Voltar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Alguns encurtam o tronco: andrò, vedrò, potrò, dovrò.",
+        "example": {
+          "target": "Andrò in Sicilia.",
+          "native": "Vou à Sicília."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Promemoria",
+      "text": "Quando uscirete, lasciate la chiave alla reception.",
+      "question": "O que fazer ao sair?",
+      "answer": "Deixar a chave na recepção",
+      "wrong": [
+        {
+          "text": "Levar a chave",
+          "note": "Lasciate é deixem."
+        },
+        {
+          "text": "Pagar a conta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quando e se, referindo-se ao futuro, usa-se futuro.",
+        "example": {
+          "target": "Quando arriverò, ti chiamerò.",
+          "native": "Quando eu chegar, ligo para você."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Fra dieci anni probabilmente vivrò in campagna con un grande orto.",
+      "question": "Onde a pessoa acha que vai morar?",
+      "answer": "No campo",
+      "wrong": [
+        {
+          "text": "Na cidade",
+          "note": "Campagna é campo."
+        },
+        {
+          "text": "Na praia",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para prever: forse, probabilmente, sicuramente, penso che.",
+        "example": {
+          "target": "Forse andrò in montagna.",
+          "native": "Talvez eu vá para a montanha."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Loro ___ a lavorare alle due.",
+      "native": "Eles vão terminar de trabalhar às duas.",
+      "options": [
+        "finiranno",
+        "finirà",
+        "finiremo"
+      ],
+      "accepted": [
+        "finiranno"
+      ],
+      "traps": [
+        {
+          "match": "finirà",
+          "note": "Plural: finiranno."
+        },
+        {
+          "match": "finiremo",
+          "note": "Com loro: finiranno."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ire mantêm o i: dormirò, partirai, finirà.",
+        "example": {
+          "target": "Finiranno presto.",
+          "native": "Eles vão terminar cedo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Domani i negozi ___ chiusi.",
+      "native": "Amanhã as lojas estarão fechadas.",
+      "options": [
+        "saranno",
+        "sarà",
+        "avranno"
+      ],
+      "accepted": [
+        "saranno"
+      ],
+      "traps": [
+        {
+          "match": "sarà",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "avranno",
+          "note": "Com adjetivo usa-se essere."
+        }
+      ],
+      "why": {
+        "rule": "Essere e avere: sarò, sarai, sarà; avrò, avrai, avrà.",
+        "example": {
+          "target": "Sarò a casa alle otto.",
+          "native": "Estarei em casa às oito."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ rimanere qui. (dovere)",
+      "native": "Você vai ter que ficar aqui.",
+      "options": [
+        "dovrai",
+        "doverai",
+        "dovrà"
+      ],
+      "accepted": [
+        "dovrai"
+      ],
+      "traps": [
+        {
+          "match": "doverai",
+          "note": "Dovere: dovr-."
+        },
+        {
+          "match": "dovrà",
+          "note": "Com tu: dovrai."
+        }
+      ],
+      "why": {
+        "rule": "Alguns encurtam o tronco: andrò, vedrò, potrò, dovrò.",
+        "example": {
+          "target": "Vedremo il mare.",
+          "native": "Vamos ver o mar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Voi ___ il museo domani. (visitare)",
+      "native": "Vocês vão visitar o museu amanhã.",
+      "options": [
+        "visiterete",
+        "visitarete",
+        "visiteremo"
+      ],
+      "accepted": [
+        "visiterete"
+      ],
+      "traps": [
+        {
+          "match": "visitarete",
+          "note": "Em -are: -erete."
+        },
+        {
+          "match": "visiteremo",
+          "note": "Com voi: -erete."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -are e -ere: tronco com -er- mais -ò, -ai, -à, -emo, -ete, -anno.",
+        "example": {
+          "target": "Quando tornerai?",
+          "native": "Quando você vai voltar?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O futuro de “avere” com noi é:",
+      "answer": "avremo",
+      "wrong": [
+        {
+          "text": "averemo",
+          "note": "Encurta: avr-."
+        },
+        {
+          "text": "abbiamo",
+          "note": "É o presente."
+        }
+      ],
+      "why": {
+        "rule": "Essere e avere: sarò, sarai, sarà; avrò, avrai, avrà.",
+        "example": {
+          "target": "Avremo più tempo.",
+          "native": "Teremos mais tempo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “vou beber só água”?",
+      "answer": "Berrò solo acqua.",
+      "wrong": [
+        {
+          "text": "Beverò solo acqua.",
+          "note": "Bere: berr-."
+        },
+        {
+          "text": "Berò solo acqua.",
+          "note": "São dois erres."
+        }
+      ],
+      "why": {
+        "rule": "Venire, volere e rimanere têm rr: verrò, vorrò, rimarrò.",
+        "example": {
+          "target": "Verrò con voi.",
+          "native": "Irei com vocês."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Due giorni fa” quer dizer:",
+      "answer": "há dois dias",
+      "wrong": [
+        {
+          "text": "daqui a dois dias",
+          "note": "Daqui a seria fra due giorni."
+        },
+        {
+          "text": "durante dois dias",
+          "note": "Seria per due giorni."
+        }
+      ],
+      "why": {
+        "rule": "Fra e tra indicam daqui a quanto tempo.",
+        "example": {
+          "target": "Parto fra due giorni.",
+          "native": "Parto daqui a dois dias."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Studiarò italiano tutto l'anno.",
+      "native": "Vou estudar italiano o ano todo.",
+      "accepted": [
+        "Studierò italiano tutto l'anno"
+      ],
+      "traps": [
+        {
+          "match": "Studiaró italiano tutto l'anno",
+          "note": "Em -are o futuro tem er: studierò."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -are e -ere: tronco com -er- mais -ò, -ai, -à, -emo, -ete, -anno.",
+        "example": {
+          "target": "Domani parlerò con lui.",
+          "native": "Amanhã vou falar com ele."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Domani faceremo colazione presto.",
+      "native": "Amanhã vamos tomar café cedo.",
+      "accepted": [
+        "Domani faremo colazione presto"
+      ],
+      "traps": [
+        {
+          "match": "Domani facciamo colazione presti",
+          "note": "Presto é invariável."
+        }
+      ],
+      "why": {
+        "rule": "Alguns encurtam o tronco: andrò, vedrò, potrò, dovrò.",
+        "example": {
+          "target": "Non potrò venire.",
+          "native": "Não vou poder ir."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quando tu essere pronto, partiremo.",
+      "native": "Quando você estiver pronto, vamos partir.",
+      "accepted": [
+        "Quando sarai pronto, partiremo",
+        "Quando tu sarai pronto, partiremo"
+      ],
+      "traps": [
+        {
+          "match": "Quando sei stato pronto, partiremo",
+          "note": "É futuro: sarai."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quando e se, referindo-se ao futuro, usa-se futuro.",
+        "example": {
+          "target": "Se pioverà, resteremo qui.",
+          "native": "Se chover, ficamos aqui."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles vão abrir a loja às nove.",
+      "tokens": [
+        "Apriranno",
+        "il",
+        "negozio",
+        "alle",
+        "nove",
+        "apriremo",
+        "la"
+      ],
+      "accepted": [
+        "Apriranno il negozio alle nove"
+      ],
+      "traps": [
+        {
+          "match": "Apriremo il negozio alle nove",
+          "note": "Eles: -anno."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ire mantêm o i: dormirò, partirai, finirà.",
+        "example": {
+          "target": "Partirò lunedì.",
+          "native": "Vou partir segunda."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você vai vir com a gente?",
+      "tokens": [
+        "Verrai",
+        "con",
+        "noi",
+        "venirai",
+        "nostro"
+      ],
+      "accepted": [
+        "Verrai con noi"
+      ],
+      "traps": [
+        {
+          "match": "Venirai con noi",
+          "note": "Venire: verr-."
+        }
+      ],
+      "why": {
+        "rule": "Venire, volere e rimanere têm rr: verrò, vorrò, rimarrò.",
+        "example": {
+          "target": "Rimarremo tre giorni.",
+          "native": "Vamos ficar três dias."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Daqui a um mês estarei de férias.",
+      "tokens": [
+        "Fra",
+        "un",
+        "mese",
+        "sarò",
+        "in",
+        "ferie",
+        "fa",
+        "starò"
+      ],
+      "accepted": [
+        "Fra un mese sarò in ferie"
+      ],
+      "traps": [
+        {
+          "match": "Un mese fa sarò in ferie",
+          "note": "Daqui a: fra."
+        }
+      ],
+      "why": {
+        "rule": "Fra e tra indicam daqui a quanto tempo.",
+        "example": {
+          "target": "Tra un'ora arriviamo.",
+          "native": "Chegamos daqui a uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eles vão ficar contentes.",
+      "accepted": [
+        "{Saranno contenti|Loro saranno contenti}"
+      ],
+      "traps": [
+        {
+          "match": "Sarà contenti",
+          "note": "Plural: saranno."
+        }
+      ],
+      "why": {
+        "rule": "Essere e avere: sarò, sarai, sarà; avrò, avrai, avrà.",
+        "example": {
+          "target": "Sarò a casa alle otto.",
+          "native": "Estarei em casa às oito."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vou para a Itália no ano que vem.",
+      "accepted": [
+        "{L'anno prossimo andrò in Italia|Andrò in Italia l'anno prossimo}"
+      ],
+      "traps": [
+        {
+          "match": "Andrò a Italia l'anno prossimo",
+          "note": "Com países: in."
+        }
+      ],
+      "why": {
+        "rule": "Alguns encurtam o tronco: andrò, vedrò, potrò, dovrò.",
+        "example": {
+          "target": "Andrò in Sicilia.",
+          "native": "Vou à Sicília."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O filme vai começar daqui a pouco. (usar “film” e “cominciare”)",
+      "accepted": [
+        "Il film comincerà {fra|tra} poco"
+      ],
+      "traps": [
+        {
+          "match": "Il film comincierà fra poco",
+          "note": "O i cai antes de e."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ire mantêm o i: dormirò, partirai, finirà.",
+        "example": {
+          "target": "Dormiremo in albergo.",
+          "native": "Vamos dormir no hotel."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No hotel.",
+      "lines": [
+        {
+          "who": "Receptionist",
+          "text": "Quanto tempo rimarrete?"
+        }
+      ],
+      "answer": "Rimarremo quattro notti.",
+      "wrong": [
+        {
+          "text": "Rimarrete quattro notti.",
+          "note": "Falando de si: -emo."
+        },
+        {
+          "text": "Rimanevamo quattro notti.",
+          "note": "Imperfeito é passado."
+        }
+      ],
+      "followUp": {
+        "who": "Receptionist",
+        "text": "Benissimo."
+      },
+      "why": {
+        "rule": "Venire, volere e rimanere têm rr: verrò, vorrò, rimarrò.",
+        "example": {
+          "target": "Vorrai tornare.",
+          "native": "Você vai querer voltar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Despedida.",
+      "lines": [
+        {
+          "who": "Mamma",
+          "text": "Mi chiamerai?"
+        }
+      ],
+      "answer": "Sì, appena atterrerò.",
+      "wrong": [
+        {
+          "text": "Sì, appena sono atterrato ieri.",
+          "note": "A pergunta é sobre o futuro."
+        },
+        {
+          "text": "Sì, appena chiamerai.",
+          "note": "Quem liga é quem responde."
+        }
+      ],
+      "followUp": {
+        "who": "Mamma",
+        "text": "Buon viaggio!"
+      },
+      "why": {
+        "rule": "Depois de quando e se, referindo-se ao futuro, usa-se futuro.",
+        "example": {
+          "target": "Quando saremo a Roma, mangeremo bene.",
+          "native": "Quando estivermos em Roma, vamos comer bem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ci penserò e ti risponderò domani.",
+      "accepted": [
+        "{Vou pensar|Pensarei} {nisso |sobre isso |}e {te respondo|vou te responder|te responderei|responderei para você|te dou uma resposta} amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Já pensei e te respondi ontem",
+          "note": "Penserò é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -are e -ere: tronco com -er- mais -ò, -ai, -à, -emo, -ete, -anno.",
+        "example": {
+          "target": "Prenderemo il treno.",
+          "native": "Vamos pegar o trem."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Dopodomani tornerò al lavoro.",
+      "accepted": [
+        "Depois de amanhã {vou voltar|voltarei|volto} {ao|para o} trabalho",
+        "{Vou voltar|Voltarei|Volto} {ao|para o} trabalho depois de amanhã"
+      ],
+      "traps": [
+        {
+          "match": "Amanhã volto ao trabalho",
+          "note": "Dopodomani é depois de amanhã."
+        }
+      ],
+      "why": {
+        "rule": "Fra e tra indicam daqui a quanto tempo.",
+        "example": {
+          "target": "Fra un mese sarò in ferie.",
+          "native": "Daqui a um mês estarei de férias."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Berremo un buon caffè e poi vedremo la mostra.",
+      "question": "O que farão primeiro?",
+      "answer": "Tomar café",
+      "wrong": [
+        {
+          "text": "Ver a exposição",
+          "note": "Isso vem depois."
+        },
+        {
+          "text": "Almoçar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Venire, volere e rimanere têm rr: verrò, vorrò, rimarrò.",
+        "example": {
+          "target": "Verrò con voi.",
+          "native": "Irei com vocês."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il museo sarà chiuso lunedì, ma aperto tutti gli altri giorni.",
+      "question": "Quando o museu vai fechar?",
+      "answer": "Segunda",
+      "wrong": [
+        {
+          "text": "Domingo",
+          "note": "Lunedì é segunda."
+        },
+        {
+          "text": "Todos os dias",
+          "note": "Só segunda."
+        }
+      ],
+      "why": {
+        "rule": "Essere e avere: sarò, sarai, sarà; avrò, avrai, avrà.",
+        "example": {
+          "target": "Avremo più tempo.",
+          "native": "Teremos mais tempo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Forse non verrò alla gita: ho troppo da fare.",
+      "question": "Por que talvez não vá?",
+      "answer": "Muita coisa para fazer",
+      "wrong": [
+        {
+          "text": "Está doente",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Não gosta",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para prever: forse, probabilmente, sicuramente, penso che.",
+        "example": {
+          "target": "Sicuramente farà caldo.",
+          "native": "Com certeza vai fazer calor."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Finirò di preparare la valigia stasera.",
+      "native": "Vou terminar de arrumar a mala hoje à noite.",
+      "accepted": [
+        "Finirò di preparare la valigia stasera."
+      ],
+      "traps": [
+        {
+          "match": "Finirò di preparare la valigia domani",
+          "note": "Stasera é hoje à noite."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ire mantêm o i: dormirò, partirai, finirà.",
+        "example": {
+          "target": "Finiranno presto.",
+          "native": "Eles vão terminar cedo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Vi porteremo un regalo dall'Italia.",
+      "native": "Vamos trazer um presente da Itália para vocês.",
+      "accepted": [
+        "Vi porteremo un regalo dall'Italia."
+      ],
+      "traps": [
+        {
+          "match": "Ti porteremo un regalo dall'Italia",
+          "note": "Vi é para vocês."
+        }
+      ],
+      "why": {
+        "rule": "Alguns encurtam o tronco: andrò, vedrò, potrò, dovrò.",
+        "example": {
+          "target": "Vedremo il mare.",
+          "native": "Vamos ver o mar."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se perderemo il treno, prenderemo l'autobus.",
+      "native": "Se perdermos o trem, pegaremos o ônibus.",
+      "accepted": [
+        "Se perderemo il treno, prenderemo l'autobus."
+      ],
+      "traps": [
+        {
+          "match": "Se prenderemo il treno, perderemo l'autobus",
+          "note": "Perdere é perder."
+        }
+      ],
+      "why": {
+        "rule": "Depois de quando e se, referindo-se ao futuro, usa-se futuro.",
+        "example": {
+          "target": "Quando arriverò, ti chiamerò.",
+          "native": "Quando eu chegar, ligo para você."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Chissà che tempo farà.",
+      "native": "Quem sabe que tempo vai fazer.",
+      "why": {
+        "rule": "Para prever: forse, probabilmente, sicuramente, penso che.",
+        "example": {
+          "target": "Probabilmente arriveremo tardi.",
+          "native": "Provavelmente vamos chegar tarde."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non ti dimenticherò.",
+      "native": "Não vou te esquecer.",
+      "why": {
+        "rule": "Verbos em -are e -ere: tronco com -er- mais -ò, -ai, -à, -emo, -ete, -anno.",
+        "example": {
+          "target": "Quando tornerai?",
+          "native": "Quando você vai voltar?"
+        }
+      }
+    }
+  ]
+}

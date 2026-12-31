@@ -1,0 +1,825 @@
+{
+  "id": "it-b1-p2",
+  "lang": "it",
+  "level": "b1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-b1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Negozio",
+      "text": "Il divano è disponibile: ve lo consegniamo giovedì mattina.",
+      "question": "Quando entregam?",
+      "answer": "Quinta de manhã",
+      "wrong": [
+        {
+          "text": "Terça à tarde",
+          "note": "Giovedì é quinta."
+        },
+        {
+          "text": "Hoje",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Me lo presti?",
+          "native": "Você me empresta?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il dottore vuole gli esami: glieli porta mio marito lunedì.",
+      "question": "Quem leva os exames?",
+      "answer": "O marido",
+      "wrong": [
+        {
+          "text": "O médico",
+          "note": "Ele os pede."
+        },
+        {
+          "text": "Quem escreve",
+          "note": "Diz que é o marido."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Glielo dico domani.",
+          "native": "Vou dizer isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartolina",
+      "text": "Matera è splendida. Non ci ero mai venuto e ci tornerò.",
+      "question": "O que é verdade?",
+      "answer": "Foi a primeira visita",
+      "wrong": [
+        {
+          "text": "Já conhecia a cidade",
+          "note": "Non ci ero mai venuto."
+        },
+        {
+          "text": "Não quer voltar",
+          "note": "Ci tornerò."
+        }
+      ],
+      "why": {
+        "rule": "Ci retoma um lugar: ci vado, ci sono stato.",
+        "example": {
+          "target": "Vai a Roma? Sì, ci vado domani.",
+          "native": "Vai a Roma? Sim, vou lá amanhã."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ricetta",
+      "text": "Di uova ne servono quattro, ma se sono piccole usatene cinque.",
+      "question": "Quantos ovos se forem pequenos?",
+      "answer": "Cinco",
+      "wrong": [
+        {
+          "text": "Quatro",
+          "note": "Quatro é o normal."
+        },
+        {
+          "text": "Seis",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ne retoma “de algo” e quantidades.",
+        "example": {
+          "target": "Che ne pensi?",
+          "native": "O que você acha disso?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ai miei genitori ___ racconto stasera. (la storia)",
+      "native": "Conto a história aos meus pais hoje à noite.",
+      "options": [
+        "gliela",
+        "glielo",
+        "le la"
+      ],
+      "accepted": [
+        "gliela"
+      ],
+      "traps": [
+        {
+          "match": "glielo",
+          "note": "Storia é feminino."
+        },
+        {
+          "match": "le la",
+          "note": "Junta-se: gliela."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Gliela porto io.",
+          "native": "Eu levo para ela."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ragazzi, il regalo ___ diamo dopo.",
+      "native": "Pessoal, damos o presente a vocês depois.",
+      "options": [
+        "ve lo",
+        "vi lo",
+        "ce lo"
+      ],
+      "accepted": [
+        "ve lo"
+      ],
+      "traps": [
+        {
+          "match": "vi lo",
+          "note": "Vi vira ve."
+        },
+        {
+          "match": "ce lo",
+          "note": "Ce é “para nós”."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Te la mando stasera.",
+          "native": "Eu a mando para você hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Al mare? Non ___ andiamo da un anno.",
+      "native": "À praia? Não vamos lá há um ano.",
+      "options": [
+        "ci",
+        "ne",
+        "la"
+      ],
+      "accepted": [
+        "ci"
+      ],
+      "traps": [
+        {
+          "match": "ne",
+          "note": "Lugar: ci."
+        },
+        {
+          "match": "la",
+          "note": "La é objeto direto."
+        }
+      ],
+      "why": {
+        "rule": "Ci retoma um lugar: ci vado, ci sono stato.",
+        "example": {
+          "target": "Non ci sono mai stato.",
+          "native": "Nunca estive lá."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le scarpe? Me le sono già ___.",
+      "native": "Os sapatos? Já calcei.",
+      "options": [
+        "messe",
+        "messo",
+        "messi"
+      ],
+      "accepted": [
+        "messe"
+      ],
+      "traps": [
+        {
+          "match": "messo",
+          "note": "Com le: messe."
+        },
+        {
+          "match": "messi",
+          "note": "Scarpe é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Com o par lo, la, li, le, o particípio concorda.",
+        "example": {
+          "target": "Gliele abbiamo mostrate.",
+          "native": "Nós as mostramos a ele."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Dimmelo” quer dizer:",
+      "answer": "me diga",
+      "wrong": [
+        {
+          "text": "eu te digo",
+          "note": "Seria te lo dico."
+        },
+        {
+          "text": "diga a ele",
+          "note": "Seria diglielo."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo, os pronomes grudam no verbo.",
+        "example": {
+          "target": "Dammelo.",
+          "native": "Me dá isso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Me ne vado” significa:",
+      "answer": "vou embora",
+      "wrong": [
+        {
+          "text": "eu vou a pé",
+          "note": "Andarsene é ir embora."
+        },
+        {
+          "text": "vou buscar",
+          "note": "Seria vado a prendere."
+        }
+      ],
+      "why": {
+        "rule": "Ne retoma “de algo” e quantidades.",
+        "example": {
+          "target": "Quanti ne vuoi?",
+          "native": "Quantos você quer?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Gliene parlo” significa:",
+      "answer": "falo disso com ele",
+      "wrong": [
+        {
+          "text": "ele fala comigo",
+          "note": "Parlo é de quem fala."
+        },
+        {
+          "text": "falo de mim",
+          "note": "Gli- é a outra pessoa."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Gliene ho parlato.",
+          "native": "Falei com ele sobre isso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I soldi? Gli li do domani.",
+      "native": "O dinheiro? Dou a ele amanhã.",
+      "accepted": [
+        "I soldi? Glieli do domani"
+      ],
+      "traps": [
+        {
+          "match": "I soldi? Glielo do domani",
+          "note": "Soldi é plural: glieli."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Glielo dico domani.",
+          "native": "Vou dizer isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non ne riesco, è troppo difficile.",
+      "native": "Não consigo, é difícil demais.",
+      "accepted": [
+        "Non ci riesco, è troppo difficile"
+      ],
+      "traps": [
+        {
+          "match": "Non lo riesco, è troppo difficile",
+          "note": "Riuscire a: ci."
+        }
+      ],
+      "why": {
+        "rule": "Pensare a e credere a também são retomados por ci.",
+        "example": {
+          "target": "Non ci credo.",
+          "native": "Não acredito nisso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Di libri li ho letti tre quest'anno.",
+      "native": "Livros, li três este ano.",
+      "accepted": [
+        "Di libri ne ho letti tre quest'anno"
+      ],
+      "traps": [
+        {
+          "match": "Di libri ne ho letto tre quest'anno",
+          "note": "Com ne: letti."
+        }
+      ],
+      "why": {
+        "rule": "Ne retoma “de algo” e quantidades.",
+        "example": {
+          "target": "Ne ho due.",
+          "native": "Tenho dois."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou dizer isso a ela hoje.",
+      "tokens": [
+        "Glielo",
+        "dico",
+        "oggi",
+        "le",
+        "lo"
+      ],
+      "accepted": [
+        "Glielo dico oggi"
+      ],
+      "traps": [
+        {
+          "match": "Le lo dico oggi",
+          "note": "Forma junta: glielo."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Gliela porto io.",
+          "native": "Eu levo para ela."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele a mandou para mim ontem.",
+      "tokens": [
+        "Me",
+        "l'ha",
+        "mandata",
+        "ieri",
+        "mi",
+        "mandato"
+      ],
+      "accepted": [
+        "Me l'ha mandata ieri"
+      ],
+      "traps": [
+        {
+          "match": "Mi l'ha mandata ieri",
+          "note": "Mi vira me."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Ce li hanno regalati.",
+          "native": "Eles os deram de presente para nós."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "A verdade? Digam a verdade para nós.",
+      "tokens": [
+        "Ditecela",
+        "ce",
+        "dite",
+        "la"
+      ],
+      "accepted": [
+        "Ditecela"
+      ],
+      "traps": [
+        {
+          "match": "Ce la dite",
+          "note": "No imperativo o par vai no fim."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo, os pronomes grudam no verbo.",
+        "example": {
+          "target": "Diteglielo.",
+          "native": "Digam isso a ele."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Posso te emprestar, se quiser. (o livro)",
+      "accepted": [
+        "{Te lo posso prestare se vuoi|Posso prestartelo se vuoi|Se vuoi te lo posso prestare|Se vuoi posso prestartelo}"
+      ],
+      "traps": [
+        {
+          "match": "Ti lo posso prestare se vuoi",
+          "note": "Ti vira te."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Me lo presti?",
+          "native": "Você me empresta?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "As chaves? Dê-as para mim. (tu)",
+      "accepted": [
+        "Le chiavi? Dammele"
+      ],
+      "traps": [
+        {
+          "match": "Le chiavi? Damele",
+          "note": "Com da' o m dobra."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo, os pronomes grudam no verbo.",
+        "example": {
+          "target": "Mandamela subito.",
+          "native": "Me mande isso já."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quantos você quer? (de biscoitos)",
+      "accepted": [
+        "Quanti ne vuoi"
+      ],
+      "traps": [
+        {
+          "match": "Quanti vuoi ne",
+          "note": "Ne vem antes do verbo."
+        }
+      ],
+      "why": {
+        "rule": "Ne retoma “de algo” e quantidades.",
+        "example": {
+          "target": "Che ne pensi?",
+          "native": "O que você acha disso?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Aniversário da avó.",
+      "lines": [
+        {
+          "who": "Cugino",
+          "text": "Che cosa regaliamo alla nonna? Una sciarpa?"
+        }
+      ],
+      "answer": "No, gliene hanno già regalate tre.",
+      "wrong": [
+        {
+          "text": "No, ne l'hanno già regalato.",
+          "note": "Falta a quem: gliene."
+        },
+        {
+          "text": "No, me ne hanno regalate tre.",
+          "note": "Me seria “para mim”."
+        }
+      ],
+      "followUp": {
+        "who": "Cugino",
+        "text": "Allora un libro."
+      },
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Gliene ho parlato.",
+          "native": "Falei com ele sobre isso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convite ao museu.",
+      "lines": [
+        {
+          "who": "Collega",
+          "text": "Domani andiamo al museo. Vieni?"
+        }
+      ],
+      "answer": "Ci sono già stato, ma ci torno volentieri.",
+      "wrong": [
+        {
+          "text": "Ne sono già stato, ma ne torno.",
+          "note": "Lugar: ci."
+        },
+        {
+          "text": "Lo sono già stato.",
+          "note": "Lo não indica lugar."
+        }
+      ],
+      "followUp": {
+        "who": "Collega",
+        "text": "Perfetto."
+      },
+      "why": {
+        "rule": "Ci retoma um lugar: ci vado, ci sono stato.",
+        "example": {
+          "target": "Ci torniamo presto.",
+          "native": "Voltamos lá em breve."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il pacco? Spediscimelo a casa.",
+      "accepted": [
+        "O {pacote|embrulho}? {Me envie|Me mande|Envie-o|Mande-o|Me envia|Me manda|Envie|Mande}{ para mim|} {para |a |}casa",
+        "O {pacote|embrulho}? {Envie|Mande|Envia|Manda}{-o|} para {a minha|minha} casa"
+      ],
+      "traps": [
+        {
+          "match": "O pacote? Eu te envio para casa",
+          "note": "É um pedido para você enviar."
+        }
+      ],
+      "why": {
+        "rule": "No imperativo afirmativo, os pronomes grudam no verbo.",
+        "example": {
+          "target": "Dammelo.",
+          "native": "Me dá isso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non ci avevo proprio pensato.",
+      "accepted": [
+        "{Eu |}{realmente |}não tinha {mesmo |}pensado nisso",
+        "{Eu |}nem tinha pensado nisso"
+      ],
+      "traps": [
+        {
+          "match": "Eu já tinha pensado nisso",
+          "note": "Há negação."
+        }
+      ],
+      "why": {
+        "rule": "Pensare a e credere a também são retomados por ci.",
+        "example": {
+          "target": "Ci hai pensato bene?",
+          "native": "Você pensou bem nisso?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il biglietto non serve stamparlo: può mostrarmelo sul telefono.",
+      "question": "Como mostrar o bilhete?",
+      "answer": "No celular",
+      "wrong": [
+        {
+          "text": "Impresso",
+          "note": "Non serve stamparlo."
+        },
+        {
+          "text": "Por e-mail",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Com infinitivo, o par vai no fim ou antes do verbo modal.",
+        "example": {
+          "target": "Posso spiegartelo.",
+          "native": "Posso explicar isso para você."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il conto ce lo dividiamo: tu paghi la pizza, io le bibite.",
+      "question": "Quem paga as bebidas?",
+      "answer": "Quem fala",
+      "wrong": [
+        {
+          "text": "Quem ouve",
+          "note": "Quem ouve paga a pizza."
+        },
+        {
+          "text": "Ninguém",
+          "note": "Vão dividir."
+        }
+      ],
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Te la mando stasera.",
+          "native": "Eu a mando para você hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Di quei panini ne ho già mangiati due, grazie, sono pieno.",
+      "question": "Por que recusa?",
+      "answer": "Está satisfeito",
+      "wrong": [
+        {
+          "text": "Não gosta",
+          "note": "Comeu dois."
+        },
+        {
+          "text": "Está atrasado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Ne retoma “de algo” e quantidades.",
+        "example": {
+          "target": "Quanti ne vuoi?",
+          "native": "Quantos você quer?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Gliele faccio vedere subito.",
+      "native": "Já mostro a ele.",
+      "accepted": [
+        "Gliele faccio vedere subito."
+      ],
+      "traps": [
+        {
+          "match": "Gliele faccio avere subito",
+          "note": "Vedere é ver."
+        }
+      ],
+      "why": {
+        "rule": "Gli e le mais lo, la, li, le, ne formam uma só palavra: glielo, gliela, gliene.",
+        "example": {
+          "target": "Glielo dico domani.",
+          "native": "Vou dizer isso a ele amanhã."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ci conto, eh! Non mi deludere.",
+      "native": "Estou contando com isso, hein! Não me decepcione.",
+      "accepted": [
+        "Ci conto, eh! Non mi deludere."
+      ],
+      "traps": [
+        {
+          "match": "Ci canto, eh! Non mi deludere",
+          "note": "Contare su é contar com."
+        }
+      ],
+      "why": {
+        "rule": "Pensare a e credere a também são retomados por ci.",
+        "example": {
+          "target": "Ci penso io.",
+          "native": "Eu cuido disso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ce l'hanno detto ieri sera.",
+      "native": "Disseram-nos isso ontem à noite.",
+      "accepted": [
+        "Ce l'hanno detto ieri sera."
+      ],
+      "traps": [
+        {
+          "match": "Ce l'hanno dato ieri sera",
+          "note": "Detto é dito."
+        }
+      ],
+      "why": {
+        "rule": "Com o par lo, la, li, le, o particípio concorda.",
+        "example": {
+          "target": "Me l'ha data ieri.",
+          "native": "Ele a deu para mim ontem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ve lo dico sinceramente.",
+      "native": "Digo isso a vocês com sinceridade.",
+      "why": {
+        "rule": "Mi, ti, ci, vi viram me, te, ce, ve antes de lo, la, li, le, ne.",
+        "example": {
+          "target": "Ce li hanno regalati.",
+          "native": "Eles os deram de presente para nós."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Andiamoci insieme.",
+      "native": "Vamos lá juntos.",
+      "why": {
+        "rule": "Ci retoma um lugar: ci vado, ci sono stato.",
+        "example": {
+          "target": "Vai a Roma? Sì, ci vado domani.",
+          "native": "Vai a Roma? Sim, vou lá amanhã."
+        }
+      }
+    }
+  ]
+}

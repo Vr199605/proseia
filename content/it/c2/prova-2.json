@@ -1,0 +1,833 @@
+{
+  "id": "it-c2-p2",
+  "lang": "it",
+  "level": "c2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-c2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Se non avessi incontrato quella maestra, oggi non scriverei.",
+      "question": "O que a pessoa deve à professora?",
+      "answer": "O fato de escrever hoje",
+      "wrong": [
+        {
+          "text": "O fato de ter parado",
+          "note": "Ela escreve."
+        },
+        {
+          "text": "Nada",
+          "note": "A frase atribui a ela."
+        }
+      ],
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se non fosse piovuto, ora saremmo al parco.",
+          "native": "Se não tivesse chovido, agora estaríamos no parque."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "Gli iscritti assenti a tre lezioni decadono dal corso, salvo giustificato motivo.",
+      "question": "Quem perde a vaga?",
+      "answer": "Quem faltar três vezes sem justificativa",
+      "wrong": [
+        {
+          "text": "Quem faltar uma vez",
+          "note": "São três."
+        },
+        {
+          "text": "Todos",
+          "note": "Há condição."
+        }
+      ],
+      "why": {
+        "rule": "Qualora, ove e laddove pedem conjuntivo.",
+        "example": {
+          "target": "Ove possibile, rispondete.",
+          "native": "Quando possível, respondam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Agenzia",
+      "text": "La trattativa si sarebbe arenata nella notte. Nessuna conferma ufficiale.",
+      "question": "Como está a informação?",
+      "answer": "Não confirmada",
+      "wrong": [
+        {
+          "text": "Oficial",
+          "note": "Não há confirmação."
+        },
+        {
+          "text": "Desmentida",
+          "note": "Não há desmentido."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Avrà avuto i suoi motivi.",
+          "native": "Deve ter tido seus motivos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Diario",
+      "text": "Se solo potessi fermare il tempo a questa sera.",
+      "question": "O que a pessoa quer?",
+      "answer": "Que o momento dure",
+      "wrong": [
+        {
+          "text": "Que o tempo passe",
+          "note": "Quer parar."
+        },
+        {
+          "text": "Ir embora",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Magari, se solo e almeno expressam desejo.",
+        "example": {
+          "target": "Se solo lo avessi saputo!",
+          "native": "Se ao menos eu soubesse!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se avessi mangiato prima, adesso non ___ fame.",
+      "native": "Se eu tivesse comido antes, agora não estaria com fome.",
+      "options": [
+        "avrei",
+        "avevo",
+        "avessi"
+      ],
+      "accepted": [
+        "avrei"
+      ],
+      "traps": [
+        {
+          "match": "avevo",
+          "note": "Pede condicional."
+        },
+        {
+          "match": "avessi",
+          "note": "Conjuntivo vai depois do se."
+        }
+      ],
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se avessi studiato, ora saprei.",
+          "native": "Se eu tivesse estudado, agora saberia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Laddove ___ il documento, la pratica si sospende. (mancare)",
+      "native": "Onde faltar o documento, o processo é suspenso.",
+      "options": [
+        "manchi",
+        "manca",
+        "mancherà"
+      ],
+      "accepted": [
+        "manchi"
+      ],
+      "traps": [
+        {
+          "match": "manca",
+          "note": "Laddove condicional pede conjuntivo."
+        },
+        {
+          "match": "mancherà",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Qualora, ove e laddove pedem conjuntivo.",
+        "example": {
+          "target": "Laddove manchi il documento, si sospende.",
+          "native": "Onde faltar o documento, suspende-se."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Magari ___ ancora qui! (ele)",
+      "native": "Quem dera ele ainda estivesse aqui!",
+      "options": [
+        "fosse",
+        "è",
+        "sarebbe"
+      ],
+      "accepted": [
+        "fosse"
+      ],
+      "traps": [
+        {
+          "match": "è",
+          "note": "Desejo irreal pede conjuntivo."
+        },
+        {
+          "match": "sarebbe",
+          "note": "Desejo pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Magari, se solo e almeno expressam desejo.",
+        "example": {
+          "target": "Avessi almeno telefonato!",
+          "native": "Tivesses ao menos telefonado!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Secondo la radio, i ladri ___ entrati dal tetto.",
+      "native": "Segundo o rádio, os ladrões teriam entrado pelo teto.",
+      "options": [
+        "sarebbero",
+        "avrebbero",
+        "fossero"
+      ],
+      "accepted": [
+        "sarebbero"
+      ],
+      "traps": [
+        {
+          "match": "avrebbero",
+          "note": "Entrare usa essere."
+        },
+        {
+          "match": "fossero",
+          "note": "Boato pede condicional."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Saranno state le dieci.",
+          "native": "Deviam ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual é a versão cuidada de “se venivi, vedevi”?",
+      "answer": "Se fossi venuto, avresti visto.",
+      "wrong": [
+        {
+          "text": "Se saresti venuto, avessi visto.",
+          "note": "Modos invertidos."
+        },
+        {
+          "text": "Se verresti, vedevi.",
+          "note": "Condicional depois do se."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, o imperfeito substitui a hipótese passada.",
+        "example": {
+          "target": "Se lo sapevo, non partivo.",
+          "native": "Se eu soubesse, não viajava."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Disse che avrebbe pagato” quer dizer:",
+      "answer": "disse que pagaria",
+      "wrong": [
+        {
+          "text": "disse que já tinha pagado",
+          "note": "Seria aveva pagato."
+        },
+        {
+          "text": "disse que paga",
+          "note": "É futuro no passado."
+        }
+      ],
+      "why": {
+        "rule": "O condicional composto é o futuro no passado.",
+        "example": {
+          "target": "Disse che sarebbe venuto.",
+          "native": "Disse que viria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “come se” vem:",
+      "answer": "conjuntivo imperfeito ou mais-que-perfeito",
+      "wrong": [
+        {
+          "text": "condicional",
+          "note": "Não se usa."
+        },
+        {
+          "text": "indicativo presente",
+          "note": "Fica incorreto."
+        }
+      ],
+      "why": {
+        "rule": "Come se pede imperfeito ou mais-que-perfeito.",
+        "example": {
+          "target": "Mi guardò come se avesse visto un fantasma.",
+          "native": "Olhou-me como se tivesse visto um fantasma."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se fossi stato in te, avessi rifiutato.",
+      "native": "Se eu fosse você, teria recusado.",
+      "accepted": [
+        "Se fossi stato in te, avrei rifiutato"
+      ],
+      "traps": [
+        {
+          "match": "Se sarei stato in te, avrei rifiutato",
+          "note": "Depois do se: conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se fossi più attento, non avrei sbagliato.",
+          "native": "Se eu fosse mais atento, não teria errado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Qualora ci sono problemi, chiamate.",
+      "native": "Caso haja problemas, liguem.",
+      "accepted": [
+        "Qualora ci siano problemi, chiamate",
+        "Qualora ci fossero problemi, chiamate"
+      ],
+      "traps": [
+        {
+          "match": "Qualora ci saranno problemi, chiamate",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Qualora, ove e laddove pedem conjuntivo.",
+        "example": {
+          "target": "Qualora sorgano dubbi, scriveteci.",
+          "native": "Caso surjam dúvidas, escrevam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Secondo voci, si avrebbe sposato.",
+      "native": "Segundo boatos, teria se casado.",
+      "accepted": [
+        "Secondo voci, si sarebbe sposato"
+      ],
+      "traps": [
+        {
+          "match": "Secondo voci, si fosse sposato",
+          "note": "Boato pede condicional."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Secondo la stampa, si sarebbe dimesso.",
+          "native": "Segundo a imprensa, teria se demitido."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não fosse por você, eu desistiria.",
+      "tokens": [
+        "Non",
+        "fosse",
+        "per",
+        "te",
+        "mi",
+        "arrenderei",
+        "sarebbe",
+        "di"
+      ],
+      "accepted": [
+        "Non fosse per te mi arrenderei"
+      ],
+      "traps": [
+        {
+          "match": "Non sarebbe per te mi arrenderei",
+          "note": "Fosse."
+        }
+      ],
+      "why": {
+        "rule": "Na formalidade, o se pode cair com o conjuntivo.",
+        "example": {
+          "target": "Dovesse richiamare, avvisami.",
+          "native": "Caso ligue de novo, avise-me."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quem dera o tempo parasse.",
+      "tokens": [
+        "Magari",
+        "il",
+        "tempo",
+        "si",
+        "fermasse",
+        "fermerebbe",
+        "che"
+      ],
+      "accepted": [
+        "Magari il tempo si fermasse"
+      ],
+      "traps": [
+        {
+          "match": "Magari il tempo si fermerebbe",
+          "note": "Desejo pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Magari, se solo e almeno expressam desejo.",
+        "example": {
+          "target": "Magari fosse vero!",
+          "native": "Quem dera fosse verdade!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Deviam ser umas dez quando ele chegou.",
+      "tokens": [
+        "Saranno",
+        "state",
+        "le",
+        "dieci",
+        "quando",
+        "arrivò",
+        "sarà",
+        "stato"
+      ],
+      "accepted": [
+        "Saranno state le dieci quando arrivò"
+      ],
+      "traps": [
+        {
+          "match": "Sarà state le dieci quando arrivò",
+          "note": "Plural: saranno."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Avrà avuto i suoi motivi.",
+          "native": "Deve ter tido seus motivos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se você me avisasse, eu vinha. (fala informal)",
+      "accepted": [
+        "Se mi avvisavi{,|} {venivo|io venivo}",
+        "Se me lo dicevi{,|} venivo"
+      ],
+      "traps": [
+        {
+          "match": "Se mi avvisavi, verrei venuto",
+          "note": "Forma inexistente."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, o imperfeito substitui a hipótese passada.",
+        "example": {
+          "target": "Potevi avvisare.",
+          "native": "Você podia ter avisado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O suposto autor teria fugido.",
+      "accepted": [
+        "Il presunto autore sarebbe {fuggito|scappato}"
+      ],
+      "traps": [
+        {
+          "match": "Il presunto autore avrebbe fuggito",
+          "note": "Fuggire usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Saranno state le dieci.",
+          "native": "Deviam ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele sorri como se nada tivesse acontecido.",
+      "accepted": [
+        "Sorride come se {nulla|niente} fosse {successo|accaduto}"
+      ],
+      "traps": [
+        {
+          "match": "Sorride come se nulla sarebbe successo",
+          "note": "Conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Come se pede imperfeito ou mais-que-perfeito.",
+        "example": {
+          "target": "Quasi fosse colpa mia.",
+          "native": "Quase como se fosse culpa minha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na secretaria.",
+      "lines": [
+        {
+          "who": "Studente",
+          "text": "E se mi manca un certificato?"
+        }
+      ],
+      "answer": "Qualora manchi, può presentarlo entro un mese.",
+      "wrong": [
+        {
+          "text": "Mancare certificato mese domani io.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Qualora manca, poteva ieri forse.",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "followUp": {
+        "who": "Studente",
+        "text": "Grazie mille."
+      },
+      "why": {
+        "rule": "Qualora, ove e laddove pedem conjuntivo.",
+        "example": {
+          "target": "Ove possibile, rispondete.",
+          "native": "Quando possível, respondam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Entrevista.",
+      "lines": [
+        {
+          "who": "Intervistatore",
+          "text": "Rifarebbe tutto?"
+        }
+      ],
+      "answer": "Sì: se non avessi sbagliato allora, oggi saprei molto meno.",
+      "wrong": [
+        {
+          "text": "Sbagliare sapere meno domani tutto.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Se non avrei sbagliato, sapevo poco.",
+          "note": "Condicional depois do se."
+        }
+      ],
+      "followUp": {
+        "who": "Intervistatore",
+        "text": "Saggio."
+      },
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se non fosse piovuto, ora saremmo al parco.",
+          "native": "Se não tivesse chovido, agora estaríamos no parque."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non fosse per la nebbia, si vedrebbe il mare.",
+      "accepted": [
+        "{Não fosse a neblina|Se não fosse a neblina|Não fosse pela neblina|Se não fosse pela neblina}{,|} {daria para ver o mar|veríamos o mar|ver-se-ia o mar|se veria o mar}"
+      ],
+      "traps": [
+        {
+          "match": "Havia neblina no mar",
+          "note": "É hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Na formalidade, o se pode cair com o conjuntivo.",
+        "example": {
+          "target": "Fossi in te, rifiuterei.",
+          "native": "Se eu fosse você, recusaria."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se lo sapevo, restavo a casa.",
+      "accepted": [
+        "{Se eu soubesse|Se eu tivesse sabido}{,|} {ficava em casa|teria ficado em casa|eu ficava em casa|eu teria ficado em casa|tinha ficado em casa}"
+      ],
+      "traps": [
+        {
+          "match": "Se eu sei, fico em casa",
+          "note": "É passado."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, o imperfeito substitui a hipótese passada.",
+        "example": {
+          "target": "Se me lo dicevi, venivo.",
+          "native": "Se você me dissesse, eu vinha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Fosse per me, saremmo già partiti; è mia sorella che non trova mai le chiavi.",
+      "question": "Quem atrasa?",
+      "answer": "A irmã",
+      "wrong": [
+        {
+          "text": "Quem fala",
+          "note": "Já teria partido."
+        },
+        {
+          "text": "Ninguém",
+          "note": "A irmã atrasa."
+        }
+      ],
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se avessi studiato, ora saprei.",
+          "native": "Se eu tivesse estudado, agora saberia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Avrà dimenticato il telefono: di solito risponde subito.",
+      "question": "O que se faz aqui?",
+      "answer": "Uma suposição",
+      "wrong": [
+        {
+          "text": "Uma certeza",
+          "note": "Futuro de suposição."
+        },
+        {
+          "text": "Um pedido",
+          "note": "Não se pede nada."
+        }
+      ],
+      "why": {
+        "rule": "Condicional e futuro indicam suposição e boato.",
+        "example": {
+          "target": "Secondo la stampa, si sarebbe dimesso.",
+          "native": "Segundo a imprensa, teria se demitido."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ove non sia possibile la consegna, il pacco resterà in deposito per dieci giorni.",
+      "question": "Se não houver entrega, o que acontece?",
+      "answer": "Fica guardado dez dias",
+      "wrong": [
+        {
+          "text": "É devolvido no mesmo dia",
+          "note": "Fica em depósito."
+        },
+        {
+          "text": "É descartado",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Qualora, ove e laddove pedem conjuntivo.",
+        "example": {
+          "target": "Laddove manchi il documento, si sospende.",
+          "native": "Onde faltar o documento, suspende-se."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Potevate almeno lasciare un biglietto.",
+      "native": "Vocês podiam ao menos ter deixado um bilhete.",
+      "accepted": [
+        "Potevate almeno lasciare un biglietto."
+      ],
+      "traps": [
+        {
+          "match": "Potevate almeno lasciare un biglietto aereo",
+          "note": "Só se ouve biglietto."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, o imperfeito substitui a hipótese passada.",
+        "example": {
+          "target": "Se lo sapevo, non partivo.",
+          "native": "Se eu soubesse, não viajava."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se solo mi avessero ascoltato!",
+      "native": "Se ao menos tivessem me escutado!",
+      "accepted": [
+        "Se solo mi avessero ascoltato!"
+      ],
+      "traps": [
+        {
+          "match": "Se solo mi avrebbero ascoltato",
+          "note": "Conjuntivo avessero."
+        }
+      ],
+      "why": {
+        "rule": "Magari, se solo e almeno expressam desejo.",
+        "example": {
+          "target": "Se solo lo avessi saputo!",
+          "native": "Se ao menos eu soubesse!"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Immaginavo che sarebbe finita così.",
+      "native": "Eu imaginava que terminaria assim.",
+      "accepted": [
+        "Immaginavo che sarebbe finita così."
+      ],
+      "traps": [
+        {
+          "match": "Immaginavo che sarebbe ferita così",
+          "note": "Finita é terminada."
+        }
+      ],
+      "why": {
+        "rule": "O condicional composto é o futuro no passado.",
+        "example": {
+          "target": "Sapevo che avresti capito.",
+          "native": "Eu sabia que você entenderia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Fosse per me, partirei subito.",
+      "native": "Se dependesse de mim, partiria já.",
+      "why": {
+        "rule": "Passado irreal pode ter efeito no presente.",
+        "example": {
+          "target": "Se fossi più attento, non avrei sbagliato.",
+          "native": "Se eu fosse mais atento, não teria errado."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Magari andasse sempre così!",
+      "native": "Quem dera fosse sempre assim!",
+      "why": {
+        "rule": "Magari, se solo e almeno expressam desejo.",
+        "example": {
+          "target": "Avessi almeno telefonato!",
+          "native": "Tivesses ao menos telefonado!"
+        }
+      }
+    }
+  ]
+}

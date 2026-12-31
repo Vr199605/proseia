@@ -1,0 +1,3766 @@
+{
+  "id": "pt-a1-u5",
+  "lang": "pt",
+  "level": "a1",
+  "number": 5,
+  "title": "Onde fica?",
+  "objective": {
+    "en": "Ask for directions and move around town",
+    "es": "Pedir indicaciones y moverte por la ciudad"
+  },
+  "vocabulary": [
+    {
+      "term": "a rua",
+      "native": {
+        "en": "street",
+        "es": "calle"
+      },
+      "example": {
+        "target": "Moro nesta rua.",
+        "native": {
+          "en": "I live on this street.",
+          "es": "Vivo en esta calle."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "a praça",
+      "native": {
+        "en": "square",
+        "es": "plaza"
+      },
+      "example": {
+        "target": "A praça é linda.",
+        "native": {
+          "en": "The square is lovely.",
+          "es": "La plaza es preciosa."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "o banco",
+      "native": {
+        "en": "bank",
+        "es": "banco"
+      },
+      "example": {
+        "target": "O banco está fechado.",
+        "native": {
+          "en": "The bank is closed.",
+          "es": "El banco está cerrado."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "a farmácia",
+      "native": {
+        "en": "chemist's",
+        "es": "farmacia"
+      },
+      "example": {
+        "target": "A farmácia fica ali.",
+        "native": {
+          "en": "The chemist's is over there.",
+          "es": "La farmacia está allí."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "o mercado",
+      "native": {
+        "en": "supermarket",
+        "es": "supermercado"
+      },
+      "example": {
+        "target": "Vou ao mercado.",
+        "native": {
+          "en": "I'm going to the supermarket.",
+          "es": "Voy al súper."
+        }
+      },
+      "lesson": 1
+    },
+    {
+      "term": "perto",
+      "native": {
+        "en": "near",
+        "es": "cerca"
+      },
+      "example": {
+        "target": "É perto daqui.",
+        "native": {
+          "en": "It's near here.",
+          "es": "Está cerca de aquí."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "longe",
+      "native": {
+        "en": "far",
+        "es": "lejos"
+      },
+      "example": {
+        "target": "É muito longe?",
+        "native": {
+          "en": "Is it very far?",
+          "es": "¿Está muy lejos?"
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "ao lado de",
+      "native": {
+        "en": "next to",
+        "es": "al lado de"
+      },
+      "example": {
+        "target": "Ao lado do hotel.",
+        "native": {
+          "en": "Next to the hotel.",
+          "es": "Al lado del hotel."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "em frente a",
+      "native": {
+        "en": "opposite",
+        "es": "enfrente de"
+      },
+      "example": {
+        "target": "Em frente à escola.",
+        "native": {
+          "en": "Opposite the school.",
+          "es": "Enfrente de la escuela."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "entre",
+      "native": {
+        "en": "between",
+        "es": "entre"
+      },
+      "example": {
+        "target": "Entre o banco e o bar.",
+        "native": {
+          "en": "Between the bank and the bar.",
+          "es": "Entre el banco y el bar."
+        }
+      },
+      "lesson": 2
+    },
+    {
+      "term": "o ônibus",
+      "native": {
+        "en": "bus",
+        "es": "autobús"
+      },
+      "example": {
+        "target": "O ônibus está cheio.",
+        "native": {
+          "en": "The bus is full.",
+          "es": "El autobús está lleno."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "o metrô",
+      "native": {
+        "en": "underground",
+        "es": "metro"
+      },
+      "example": {
+        "target": "Tem metrô aqui?",
+        "native": {
+          "en": "Is there an underground here?",
+          "es": "¿Hay metro aquí?"
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "o ponto",
+      "native": {
+        "en": "bus stop",
+        "es": "parada"
+      },
+      "example": {
+        "target": "Onde é o ponto?",
+        "native": {
+          "en": "Where is the stop?",
+          "es": "¿Dónde está la parada?"
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "a estação",
+      "native": {
+        "en": "station",
+        "es": "estación"
+      },
+      "example": {
+        "target": "A estação é grande.",
+        "native": {
+          "en": "The station is big.",
+          "es": "La estación es grande."
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "a passagem",
+      "native": {
+        "en": "fare, ticket",
+        "es": "pasaje, billete"
+      },
+      "example": {
+        "target": "Quanto é a passagem?",
+        "native": {
+          "en": "How much is the fare?",
+          "es": "¿Cuánto es el pasaje?"
+        }
+      },
+      "lesson": 3
+    },
+    {
+      "term": "a direita",
+      "native": {
+        "en": "right",
+        "es": "derecha"
+      },
+      "example": {
+        "target": "Vira à direita.",
+        "native": {
+          "en": "Turn right.",
+          "es": "Gira a la derecha."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "a esquerda",
+      "native": {
+        "en": "left",
+        "es": "izquierda"
+      },
+      "example": {
+        "target": "Fica à esquerda.",
+        "native": {
+          "en": "It's on the left.",
+          "es": "Está a la izquierda."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "reto",
+      "native": {
+        "en": "straight on",
+        "es": "recto"
+      },
+      "example": {
+        "target": "Segue reto.",
+        "native": {
+          "en": "Go straight on.",
+          "es": "Sigue recto."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "a esquina",
+      "native": {
+        "en": "corner",
+        "es": "esquina"
+      },
+      "example": {
+        "target": "É na esquina.",
+        "native": {
+          "en": "It's on the corner.",
+          "es": "Está en la esquina."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "o quarteirão",
+      "native": {
+        "en": "block",
+        "es": "manzana"
+      },
+      "example": {
+        "target": "São dois quarteirões.",
+        "native": {
+          "en": "It's two blocks.",
+          "es": "Son dos manzanas."
+        }
+      },
+      "lesson": 4
+    },
+    {
+      "term": "o hotel",
+      "native": {
+        "en": "hotel",
+        "es": "hotel"
+      },
+      "example": {
+        "target": "O hotel é novo.",
+        "native": {
+          "en": "The hotel is new.",
+          "es": "El hotel es nuevo."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a praia",
+      "native": {
+        "en": "beach",
+        "es": "playa"
+      },
+      "example": {
+        "target": "Vamos à praia?",
+        "native": {
+          "en": "Shall we go to the beach?",
+          "es": "¿Vamos a la playa?"
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "o museu",
+      "native": {
+        "en": "museum",
+        "es": "museo"
+      },
+      "example": {
+        "target": "O museu abre às dez.",
+        "native": {
+          "en": "The museum opens at ten.",
+          "es": "El museo abre a las diez."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "a escola",
+      "native": {
+        "en": "school",
+        "es": "escuela"
+      },
+      "example": {
+        "target": "A escola fica perto.",
+        "native": {
+          "en": "The school is near.",
+          "es": "La escuela está cerca."
+        }
+      },
+      "lesson": 5
+    },
+    {
+      "term": "o aeroporto",
+      "native": {
+        "en": "airport",
+        "es": "aeropuerto"
+      },
+      "example": {
+        "target": "Vou para o aeroporto.",
+        "native": {
+          "en": "I'm going to the airport.",
+          "es": "Voy al aeropuerto."
+        }
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "estar",
+      "title": {
+        "en": "The verb estar",
+        "es": "El verbo estar"
+      },
+      "explanation": [
+        {
+          "en": "Use estar for location of people and for how they feel now.",
+          "es": "Usa estar para dónde están las personas y cómo se sienten ahora."
+        },
+        {
+          "en": "In speech it is often shortened: tô, tá.",
+          "es": "En el habla se acorta: tô, tá."
+        }
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Estar"
+        ],
+        "rows": [
+          [
+            "eu",
+            "estou"
+          ],
+          [
+            "você / ele / ela",
+            "está"
+          ],
+          [
+            "nós",
+            "estamos"
+          ],
+          [
+            "vocês / eles / elas",
+            "estão"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Estamos no ponto.",
+          "native": {
+            "en": "We're at the stop.",
+            "es": "Estamos en la parada."
+          }
+        },
+        {
+          "target": "Você está bem?",
+          "native": {
+            "en": "Are you OK?",
+            "es": "¿Estás bien?"
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "Permanent identity takes ser, not estar.",
+        "es": "La identidad usa ser, no estar."
+      }
+    },
+    {
+      "id": "ir",
+      "title": {
+        "en": "The verb ir",
+        "es": "El verbo ir"
+      },
+      "explanation": [
+        {
+          "en": "After ir, use a or para; para suggests staying longer.",
+          "es": "Tras ir se usa a o para; para sugiere quedarse más."
+        },
+        {
+          "en": "A plus a gives à: à praia.",
+          "es": "A más a da à: à praia."
+        }
+      ],
+      "table": {
+        "head": [
+          "Pessoa",
+          "Ir"
+        ],
+        "rows": [
+          [
+            "eu",
+            "vou"
+          ],
+          [
+            "você / ele / ela",
+            "vai"
+          ],
+          [
+            "nós",
+            "vamos"
+          ],
+          [
+            "vocês / eles / elas",
+            "vão"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Você vai de carro?",
+          "native": {
+            "en": "Are you going by car?",
+            "es": "¿Vas en coche?"
+          }
+        },
+        {
+          "target": "Vou para casa.",
+          "native": {
+            "en": "I'm going home.",
+            "es": "Me voy a casa."
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "In speech “no” is common: vou no mercado.",
+        "es": "En el habla es común “vou no mercado”."
+      }
+    },
+    {
+      "id": "lugares",
+      "title": {
+        "en": "Saying where",
+        "es": "Decir dónde"
+      },
+      "explanation": [
+        {
+          "en": "Combine em and de with articles.",
+          "es": "Combina em y de con los artículos."
+        },
+        {
+          "en": "Daqui means “from here”.",
+          "es": "Daqui significa “de aquí”."
+        }
+      ],
+      "table": {
+        "head": [
+          "Base",
+          "o",
+          "a"
+        ],
+        "rows": [
+          [
+            "em",
+            "no",
+            "na"
+          ],
+          [
+            "de",
+            "do",
+            "da"
+          ],
+          [
+            "a",
+            "ao",
+            "à"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "O ponto é em frente ao mercado.",
+          "native": {
+            "en": "The stop is opposite the supermarket.",
+            "es": "La parada está enfrente del súper."
+          }
+        },
+        {
+          "target": "A escola é longe daqui.",
+          "native": {
+            "en": "The school is far from here.",
+            "es": "La escuela está lejos de aquí."
+          }
+        }
+      ],
+      "watchOut": {
+        "en": "Don't say “em o” or “de a”.",
+        "es": "No se dice “em o” ni “de a”."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Perdido no centro",
+    "setting": {
+      "en": "A visitor asks for directions.",
+      "es": "Un visitante pide indicaciones."
+    },
+    "lines": [
+      {
+        "who": "Ana",
+        "text": "Com licença, onde fica o museu?",
+        "native": {
+          "en": "Excuse me, where is the museum?",
+          "es": "Perdone, ¿dónde está el museo?"
+        }
+      },
+      {
+        "who": "Seu Jorge",
+        "text": "O museu? Fica na praça grande.",
+        "native": {
+          "en": "The museum? It's in the big square.",
+          "es": "¿El museo? Está en la plaza grande."
+        }
+      },
+      {
+        "who": "Ana",
+        "text": "É longe daqui?",
+        "native": {
+          "en": "Is it far from here?",
+          "es": "¿Está lejos de aquí?"
+        }
+      },
+      {
+        "who": "Seu Jorge",
+        "text": "Não, é pertinho. Dá pra ir a pé.",
+        "native": {
+          "en": "No, it's very close. You can walk.",
+          "es": "No, está cerquita. Se puede ir andando."
+        }
+      },
+      {
+        "who": "Ana",
+        "text": "Como eu chego lá?",
+        "native": {
+          "en": "How do I get there?",
+          "es": "¿Cómo llego?"
+        }
+      },
+      {
+        "who": "Seu Jorge",
+        "text": "Segue reto e vira na segunda à direita.",
+        "native": {
+          "en": "Go straight and take the second right.",
+          "es": "Sigue recto y gira en la segunda a la derecha."
+        }
+      },
+      {
+        "who": "Ana",
+        "text": "Na segunda à direita?",
+        "native": {
+          "en": "The second on the right?",
+          "es": "¿La segunda a la derecha?"
+        }
+      },
+      {
+        "who": "Seu Jorge",
+        "text": "Isso. O museu é ao lado do banco.",
+        "native": {
+          "en": "That's it. The museum is next to the bank.",
+          "es": "Eso. El museo está al lado del banco."
+        }
+      },
+      {
+        "who": "Ana",
+        "text": "Muito obrigada!",
+        "native": {
+          "en": "Thank you very much!",
+          "es": "¡Muchas gracias!"
+        }
+      },
+      {
+        "who": "Seu Jorge",
+        "text": "De nada. Bom passeio!",
+        "native": {
+          "en": "You're welcome. Enjoy your visit!",
+          "es": "De nada. ¡Buen paseo!"
+        }
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "pt-a1-u5-l1",
+      "kind": "lesson",
+      "title": "Na cidade",
+      "goal": {
+        "en": "Name places",
+        "es": "Nombrar lugares"
+      },
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "a rua",
+              "b": {
+                "en": "the street",
+                "es": "la calle"
+              }
+            },
+            {
+              "a": "a praça",
+              "b": {
+                "en": "the square",
+                "es": "la plaza"
+              }
+            },
+            {
+              "a": "o banco",
+              "b": {
+                "en": "the bank",
+                "es": "el banco"
+              }
+            },
+            {
+              "a": "a farmácia",
+              "b": {
+                "en": "the chemist's",
+                "es": "la farmacia"
+              }
+            },
+            {
+              "a": "o mercado",
+              "b": {
+                "en": "the supermarket",
+                "es": "el supermercado"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Onde fica o museu?",
+              "native": {
+                "en": "Where is the museum?",
+                "es": "¿Dónde está el museo?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Onde ___ a farmácia?",
+          "native": {
+            "en": "Where is the chemist's?",
+            "es": "¿Dónde está la farmacia?"
+          },
+          "options": [
+            "fica",
+            "vai",
+            "ficam"
+          ],
+          "accepted": [
+            "fica"
+          ],
+          "traps": [
+            {
+              "match": "vai",
+              "note": {
+                "en": "Vai means “goes”.",
+                "es": "Vai significa “va”."
+              }
+            },
+            {
+              "match": "ficam",
+              "note": {
+                "en": "One chemist's: singular.",
+                "es": "Una farmacia: singular."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Fica na praça.",
+              "native": {
+                "en": "It's in the square.",
+                "es": "Está en la plaza."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "How do you politely stop a stranger?",
+            "es": "¿Cómo paras a un desconocido con educación?"
+          },
+          "answer": "Com licença",
+          "wrong": [
+            {
+              "text": "Tchau",
+              "note": {
+                "en": "That says goodbye.",
+                "es": "Eso es despedirse."
+              }
+            },
+            {
+              "text": "De nada",
+              "note": {
+                "en": "That answers thanks.",
+                "es": "Eso responde a gracias."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Start with com licença or por favor to stop someone politely.",
+              "es": "Para parar a alguien con educación se empieza con com licença o por favor."
+            },
+            "example": {
+              "target": "Com licença, onde fica o metrô?",
+              "native": {
+                "en": "Excuse me, where is the underground?",
+                "es": "Perdone, ¿dónde está el metro?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "Where is the museum?",
+            "es": "¿Dónde está el museo?"
+          },
+          "tokens": [
+            "Onde",
+            "fica",
+            "o",
+            "museu",
+            "a",
+            "quando",
+            "vai"
+          ],
+          "accepted": [
+            "Onde fica o museu?"
+          ],
+          "traps": [
+            {
+              "match": "Onde fica a museu",
+              "note": {
+                "en": "Museu is masculine.",
+                "es": "Museu es masculino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Fica longe.",
+              "native": {
+                "en": "It's far.",
+                "es": "Queda lejos."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "A farmácia? Fica na praça, ao lado do banco.",
+          "question": {
+            "en": "What is next to the chemist's?",
+            "es": "¿Qué hay al lado de la farmacia?"
+          },
+          "answer": {
+            "en": "The bank",
+            "es": "El banco"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The supermarket",
+                "es": "El súper"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            },
+            {
+              "text": {
+                "en": "The school",
+                "es": "La escuela"
+              },
+              "note": {
+                "en": "The audio says banco.",
+                "es": "Dice banco."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "perto da praia",
+              "native": {
+                "en": "near the beach",
+                "es": "cerca de la playa"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "Where is the square?",
+            "es": "¿Dónde está la plaza?"
+          },
+          "accepted": [
+            "Onde {fica|é|está} a praça"
+          ],
+          "traps": [
+            {
+              "match": "Onde fica o praça",
+              "note": {
+                "en": "Praça is feminine.",
+                "es": "Praça es femenino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Onde fica o museu?",
+              "native": {
+                "en": "Where is the museum?",
+                "es": "¿Dónde está el museo?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Com licença, onde fica o banco?",
+          "native": {
+            "en": "Excuse me, where is the bank?",
+            "es": "Perdone, ¿dónde está el banco?"
+          },
+          "accepted": [
+            "Com licença, onde fica o banco?"
+          ],
+          "traps": [
+            {
+              "match": "Com licença, onde fica o banca",
+              "note": {
+                "en": "Banco ends in -o.",
+                "es": "Banco termina en -o."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Start with com licença or por favor to stop someone politely.",
+              "es": "Para parar a alguien con educación se empieza con com licença o por favor."
+            },
+            "example": {
+              "target": "Sabe onde fica a farmácia?",
+              "native": {
+                "en": "Do you know where the chemist's is?",
+                "es": "¿Sabe dónde está la farmacia?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "O mercado fica em a praça.",
+          "native": {
+            "en": "The supermarket is in the square.",
+            "es": "El súper está en la plaza."
+          },
+          "accepted": [
+            "O mercado fica na praça"
+          ],
+          "traps": [
+            {
+              "match": "O mercado fica no praça",
+              "note": {
+                "en": "Praça is feminine: na.",
+                "es": "Praça es femenino: na."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "ao lado do banco",
+              "native": {
+                "en": "next to the bank",
+                "es": "al lado del banco"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "A tourist asks you the way.",
+            "es": "Un turista te pregunta."
+          },
+          "lines": [
+            {
+              "who": "Turista",
+              "text": "Com licença, sabe onde fica a praça?"
+            }
+          ],
+          "answer": "Sei, sim. Fica ali na esquina.",
+          "wrong": [
+            {
+              "text": "Sei, sim. Fica ali no esquina.",
+              "note": {
+                "en": "Esquina is feminine.",
+                "es": "Esquina es femenino."
+              }
+            },
+            {
+              "text": "Sou a praça.",
+              "note": {
+                "en": "That means “I am the square”.",
+                "es": "Significa “soy la plaza”."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Turista",
+            "text": "Muito obrigado!"
+          },
+          "why": {
+            "rule": {
+              "en": "Start with com licença or por favor to stop someone politely.",
+              "es": "Para parar a alguien con educación se empieza con com licença o por favor."
+            },
+            "example": {
+              "target": "Desculpa, não sou daqui.",
+              "native": {
+                "en": "Sorry, I'm not from here.",
+                "es": "Perdón, no soy de aquí."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Placa",
+          "text": "Banco Central: segunda rua à esquerda.",
+          "question": {
+            "en": "Where is the bank?",
+            "es": "¿Dónde está el banco?"
+          },
+          "answer": {
+            "en": "Second street on the left",
+            "es": "Segunda calle a la izquierda"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Second street on the right",
+                "es": "Segunda calle a la derecha"
+              },
+              "note": {
+                "en": "Esquerda is left.",
+                "es": "Esquerda es izquierda."
+              }
+            },
+            {
+              "text": {
+                "en": "In this street",
+                "es": "En esta calle"
+              },
+              "note": {
+                "en": "You need to go on.",
+                "es": "Hay que seguir."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Fica na praça.",
+              "native": {
+                "en": "It's in the square.",
+                "es": "Está en la plaza."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Com licença, onde fica o mercado?",
+          "native": {
+            "en": "Excuse me, where is the supermarket?",
+            "es": "Perdone, ¿dónde está el supermercado?"
+          },
+          "why": {
+            "rule": {
+              "en": "Start with com licença or por favor to stop someone politely.",
+              "es": "Para parar a alguien con educación se empieza con com licença o por favor."
+            },
+            "example": {
+              "target": "Com licença, onde fica o metrô?",
+              "native": {
+                "en": "Excuse me, where is the underground?",
+                "es": "Perdone, ¿dónde está el metro?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "A escola fica na outra rua.",
+          "accepted": [
+            {
+              "en": "The school is on the other street.",
+              "es": "La escuela está en la otra calle."
+            },
+            {
+              "en": "The school is in the next street over.",
+              "es": "El colegio está en la otra calle."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "The school is on the other square.",
+                "es": "La escuela está en la otra plaza."
+              },
+              "note": {
+                "en": "Rua is street.",
+                "es": "Rua es calle."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Fica longe.",
+              "native": {
+                "en": "It's far.",
+                "es": "Queda lejos."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-a1-u5-l2",
+      "kind": "lesson",
+      "title": "Perto ou longe?",
+      "goal": {
+        "en": "Say where things are",
+        "es": "Decir dónde están"
+      },
+      "icon": "pin",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l2-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "perto",
+              "b": {
+                "en": "near",
+                "es": "cerca"
+              }
+            },
+            {
+              "a": "longe",
+              "b": {
+                "en": "far",
+                "es": "lejos"
+              }
+            },
+            {
+              "a": "ao lado de",
+              "b": {
+                "en": "next to",
+                "es": "al lado de"
+              }
+            },
+            {
+              "a": "em frente a",
+              "b": {
+                "en": "opposite",
+                "es": "enfrente de"
+              }
+            },
+            {
+              "a": "entre",
+              "b": {
+                "en": "between",
+                "es": "entre"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "perto da praia",
+              "native": {
+                "en": "near the beach",
+                "es": "cerca de la playa"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "O hotel fica perto ___ praia.",
+          "native": {
+            "en": "The hotel is near the beach.",
+            "es": "El hotel está cerca de la playa."
+          },
+          "options": [
+            "da",
+            "do",
+            "na"
+          ],
+          "accepted": [
+            "da"
+          ],
+          "traps": [
+            {
+              "match": "do",
+              "note": {
+                "en": "Praia is feminine: da.",
+                "es": "Praia es femenino: da."
+              }
+            },
+            {
+              "match": "na",
+              "note": {
+                "en": "Perto takes de.",
+                "es": "Perto lleva de."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "na praça",
+              "native": {
+                "en": "in the square",
+                "es": "en la plaza"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“Eu ___ no hotel.”",
+            "es": "“Eu ___ no hotel.”"
+          },
+          "answer": "estou",
+          "wrong": [
+            {
+              "text": "sou",
+              "note": {
+                "en": "Location of a person uses estar.",
+                "es": "Dónde está alguien se dice con estar."
+              }
+            },
+            {
+              "text": "está",
+              "note": {
+                "en": "Está is for você, ele, ela.",
+                "es": "Está es para você, ele, ela."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Estou no centro.",
+              "native": {
+                "en": "I'm in the centre.",
+                "es": "Estoy en el centro."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "The bar is opposite the hotel.",
+            "es": "El bar está enfrente del hotel."
+          },
+          "tokens": [
+            "O",
+            "bar",
+            "fica",
+            "em",
+            "frente",
+            "ao",
+            "hotel",
+            "na",
+            "de",
+            "longe"
+          ],
+          "accepted": [
+            "O bar fica em frente ao hotel."
+          ],
+          "traps": [
+            {
+              "match": "O bar fica em frente à hotel",
+              "note": {
+                "en": "Hotel is masculine: ao.",
+                "es": "Hotel es masculino: ao."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "ao lado do banco",
+              "native": {
+                "en": "next to the bank",
+                "es": "al lado del banco"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Oi, já estou na estação. Estou ao lado da banca.",
+          "question": {
+            "en": "Where is the speaker?",
+            "es": "¿Dónde está quien habla?"
+          },
+          "answer": {
+            "en": "At the station, by the newsstand",
+            "es": "En la estación, junto al quiosco"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "At the bank",
+                "es": "En el banco"
+              },
+              "note": {
+                "en": "Banca here is a newsstand, and the place is the station.",
+                "es": "Banca es quiosco y están en la estación."
+              }
+            },
+            {
+              "text": {
+                "en": "At home",
+                "es": "En casa"
+              },
+              "note": {
+                "en": "They say estação.",
+                "es": "Dice estação."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Ela está cansada.",
+              "native": {
+                "en": "She is tired.",
+                "es": "Está cansada."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "It's far from here.",
+            "es": "Está lejos de aquí."
+          },
+          "accepted": [
+            "{É|Fica} longe daqui"
+          ],
+          "traps": [
+            {
+              "match": "É longe de aqui",
+              "note": {
+                "en": "De and aqui join: daqui.",
+                "es": "De y aqui se unen: daqui."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "perto da praia",
+              "native": {
+                "en": "near the beach",
+                "es": "cerca de la playa"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Nós estamos perto do museu.",
+          "native": {
+            "en": "We're near the museum.",
+            "es": "Estamos cerca del museo."
+          },
+          "accepted": [
+            "Nós estamos perto do museu."
+          ],
+          "traps": [
+            {
+              "match": "Nós estamos perto de museu",
+              "note": {
+                "en": "De plus o gives do.",
+                "es": "De más o da do."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Onde vocês estão?",
+              "native": {
+                "en": "Where are you?",
+                "es": "¿Dónde están?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Eu sou no ponto de ônibus.",
+          "native": {
+            "en": "I am at the bus stop.",
+            "es": "Estoy en la parada."
+          },
+          "accepted": [
+            "Eu estou no ponto de ônibus",
+            "Estou no ponto de ônibus"
+          ],
+          "traps": [
+            {
+              "match": "Eu estou na ponto de ônibus",
+              "note": {
+                "en": "Ponto is masculine.",
+                "es": "Ponto es masculino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "Ele é motorista.",
+              "native": {
+                "en": "He is a driver.",
+                "es": "Es conductor."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "A friend calls you.",
+            "es": "Te llama un amigo."
+          },
+          "lines": [
+            {
+              "who": "Guto",
+              "text": "Alô! Onde você está?"
+            }
+          ],
+          "answer": "Estou na praça, perto do bar.",
+          "wrong": [
+            {
+              "text": "Sou na praça, perto do bar.",
+              "note": {
+                "en": "Location uses estar.",
+                "es": "El lugar se dice con estar."
+              }
+            },
+            {
+              "text": "Fico bem, obrigado.",
+              "note": {
+                "en": "He asked where you are.",
+                "es": "Preguntó dónde estás."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Guto",
+            "text": "Já chego!"
+          },
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Estou no centro.",
+              "native": {
+                "en": "I'm in the centre.",
+                "es": "Estoy en el centro."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Anúncio",
+          "text": "Hostel entre a praia e o metrô. Cinco minutos a pé.",
+          "question": {
+            "en": "What is true?",
+            "es": "¿Qué es verdad?"
+          },
+          "answer": {
+            "en": "It is close to both",
+            "es": "Está cerca de ambos"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "It is far from the beach",
+                "es": "Está lejos de la playa"
+              },
+              "note": {
+                "en": "Five minutes on foot.",
+                "es": "Cinco minutos a pie."
+              }
+            },
+            {
+              "text": {
+                "en": "You need a bus",
+                "es": "Hace falta autobús"
+              },
+              "note": {
+                "en": "You can walk.",
+                "es": "Se puede ir andando."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "na praça",
+              "native": {
+                "en": "in the square",
+                "es": "en la plaza"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "É bem perto, ao lado da escola.",
+          "native": {
+            "en": "It's very close, next to the school.",
+            "es": "Está muy cerca, al lado de la escuela."
+          },
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "ao lado do banco",
+              "native": {
+                "en": "next to the bank",
+                "es": "al lado del banco"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "A rua está cheia hoje.",
+          "accepted": [
+            {
+              "en": "The street is busy today.",
+              "es": "Hoy la calle está llena."
+            },
+            {
+              "en": "The street is crowded today.",
+              "es": "La calle está abarrotada hoy."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "The street is empty today.",
+                "es": "La calle está vacía hoy."
+              },
+              "note": {
+                "en": "Cheia means full.",
+                "es": "Cheia es llena."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "Ele está no carro.",
+              "native": {
+                "en": "He is in the car.",
+                "es": "Está en el coche."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-a1-u5-l3",
+      "kind": "lesson",
+      "title": "Vou de metrô",
+      "goal": {
+        "en": "Talk about transport",
+        "es": "Hablar del transporte"
+      },
+      "icon": "bus",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l3-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "o ônibus",
+              "b": {
+                "en": "the bus",
+                "es": "el autobús"
+              }
+            },
+            {
+              "a": "o metrô",
+              "b": {
+                "en": "the underground",
+                "es": "el metro"
+              }
+            },
+            {
+              "a": "o ponto",
+              "b": {
+                "en": "the bus stop",
+                "es": "la parada"
+              }
+            },
+            {
+              "a": "a estação",
+              "b": {
+                "en": "the station",
+                "es": "la estación"
+              }
+            },
+            {
+              "a": "a passagem",
+              "b": {
+                "en": "the fare",
+                "es": "el pasaje"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou de metrô.",
+              "native": {
+                "en": "I go by underground.",
+                "es": "Voy en metro."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Eu ___ de ônibus.",
+          "native": {
+            "en": "I go by bus.",
+            "es": "Voy en autobús."
+          },
+          "options": [
+            "vou",
+            "vai",
+            "vamos"
+          ],
+          "accepted": [
+            "vou"
+          ],
+          "traps": [
+            {
+              "match": "vai",
+              "note": {
+                "en": "Vai is for você, ele, ela.",
+                "es": "Vai es para você, ele, ela."
+              }
+            },
+            {
+              "match": "vamos",
+              "note": {
+                "en": "Vamos is for nós.",
+                "es": "Vamos es para nós."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vou ao banco.",
+              "native": {
+                "en": "I'm going to the bank.",
+                "es": "Voy al banco."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "How do you say “I walk there”?",
+            "es": "¿Cómo se dice “voy a pie”?"
+          },
+          "answer": "Vou a pé.",
+          "wrong": [
+            {
+              "text": "Vou de pé.",
+              "note": {
+                "en": "De pé means standing.",
+                "es": "De pé es de pie, parado."
+              }
+            },
+            {
+              "text": "Vou em pé.",
+              "note": {
+                "en": "Em pé means standing.",
+                "es": "Em pé es estar de pie."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Ela vai de bicicleta.",
+              "native": {
+                "en": "She cycles.",
+                "es": "Va en bicicleta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "We're going to the beach.",
+            "es": "Vamos a la playa."
+          },
+          "tokens": [
+            "Nós",
+            "vamos",
+            "à",
+            "praia",
+            "ao",
+            "vão",
+            "no"
+          ],
+          "accepted": [
+            "Nós vamos à praia."
+          ],
+          "traps": [
+            {
+              "match": "Nós vamos ao praia",
+              "note": {
+                "en": "Praia is feminine: à.",
+                "es": "Praia es femenino: à."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Eles vão para casa.",
+              "native": {
+                "en": "They're going home.",
+                "es": "Se van a casa."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Vou de metrô porque o ônibus está muito cheio.",
+          "question": {
+            "en": "How does the speaker travel?",
+            "es": "¿Cómo viaja?"
+          },
+          "answer": {
+            "en": "By underground",
+            "es": "En metro"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "By bus",
+                "es": "En autobús"
+              },
+              "note": {
+                "en": "The bus is too full.",
+                "es": "El autobús va muy lleno."
+              }
+            },
+            {
+              "text": {
+                "en": "On foot",
+                "es": "A pie"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou a pé.",
+              "native": {
+                "en": "I walk.",
+                "es": "Voy a pie."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "She goes by car.",
+            "es": "Va en coche."
+          },
+          "accepted": [
+            "Ela vai de carro"
+          ],
+          "traps": [
+            {
+              "match": "Ela vai a carro",
+              "note": {
+                "en": "Vehicles take de.",
+                "es": "Los vehículos llevan de."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Ela vai de bicicleta.",
+              "native": {
+                "en": "She cycles.",
+                "es": "Va en bicicleta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Eles vão para o aeroporto.",
+          "native": {
+            "en": "They're going to the airport.",
+            "es": "Van al aeropuerto."
+          },
+          "accepted": [
+            "Eles vão para o aeroporto."
+          ],
+          "traps": [
+            {
+              "match": "Eles vão para o aeroporte",
+              "note": {
+                "en": "Aeroporto ends in -o.",
+                "es": "Aeroporto termina en -o."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vou ao banco.",
+              "native": {
+                "en": "I'm going to the bank.",
+                "es": "Voy al banco."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Você vão de metrô?",
+          "native": {
+            "en": "Are you going by underground?",
+            "es": "¿Vas en metro?"
+          },
+          "accepted": [
+            "Você vai de metrô"
+          ],
+          "traps": [
+            {
+              "match": "Você vamos de metrô",
+              "note": {
+                "en": "Você takes vai.",
+                "es": "Você lleva vai."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vamos à praia.",
+              "native": {
+                "en": "We're going to the beach.",
+                "es": "Vamos a la playa."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "At the bus stop.",
+            "es": "En la parada."
+          },
+          "lines": [
+            {
+              "who": "Passageira",
+              "text": "Este ônibus vai para o centro?"
+            }
+          ],
+          "answer": "Vai, sim. É o 415.",
+          "wrong": [
+            {
+              "text": "Vou, sim. É o 415.",
+              "note": {
+                "en": "The bus goes: vai.",
+                "es": "El autobús va: vai."
+              }
+            },
+            {
+              "text": "Está, sim. É o 415.",
+              "note": {
+                "en": "Answer with ir.",
+                "es": "Se responde con ir."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Passageira",
+            "text": "Obrigada!"
+          },
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou de metrô.",
+              "native": {
+                "en": "I go by underground.",
+                "es": "Voy en metro."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Aviso",
+          "text": "Metrô fechado no domingo. Use o ônibus 20.",
+          "question": {
+            "en": "What should you take on Sunday?",
+            "es": "¿Qué hay que coger el domingo?"
+          },
+          "answer": {
+            "en": "Bus 20",
+            "es": "El autobús 20"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The underground",
+                "es": "El metro"
+              },
+              "note": {
+                "en": "It is closed.",
+                "es": "Está cerrado."
+              }
+            },
+            {
+              "text": {
+                "en": "A taxi",
+                "es": "Un taxi"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou a pé.",
+              "native": {
+                "en": "I walk.",
+                "es": "Voy a pie."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Vou de ônibus para o centro.",
+          "native": {
+            "en": "I take the bus to the centre.",
+            "es": "Voy en autobús al centro."
+          },
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Ela vai de bicicleta.",
+              "native": {
+                "en": "She cycles.",
+                "es": "Va en bicicleta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Como você vai para a escola?",
+          "accepted": [
+            {
+              "en": "How do you get to school?",
+              "es": "¿Cómo vas a la escuela?"
+            },
+            {
+              "en": "How are you going to school?",
+              "es": "¿Cómo te vas a la escuela?"
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "When do you go to school?",
+                "es": "¿Cuándo vas a la escuela?"
+              },
+              "note": {
+                "en": "Como asks how.",
+                "es": "Como pregunta cómo."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Eles vão para casa.",
+              "native": {
+                "en": "They're going home.",
+                "es": "Se van a casa."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-a1-u5-l4",
+      "kind": "lesson",
+      "title": "Vira à direita",
+      "goal": {
+        "en": "Follow directions",
+        "es": "Seguir indicaciones"
+      },
+      "icon": "road",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "à direita",
+              "b": {
+                "en": "on the right",
+                "es": "a la derecha"
+              }
+            },
+            {
+              "a": "à esquerda",
+              "b": {
+                "en": "on the left",
+                "es": "a la izquierda"
+              }
+            },
+            {
+              "a": "reto",
+              "b": {
+                "en": "straight on",
+                "es": "recto"
+              }
+            },
+            {
+              "a": "a esquina",
+              "b": {
+                "en": "the corner",
+                "es": "la esquina"
+              }
+            },
+            {
+              "a": "o quarteirão",
+              "b": {
+                "en": "the block",
+                "es": "la manzana"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Vira à direita.",
+              "native": {
+                "en": "Turn right.",
+                "es": "Gira a la derecha."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "___ reto até a praça.",
+          "native": {
+            "en": "Go straight on to the square.",
+            "es": "Sigue recto hasta la plaza."
+          },
+          "options": [
+            "Segue",
+            "Senta",
+            "Sabe"
+          ],
+          "accepted": [
+            "Segue"
+          ],
+          "traps": [
+            {
+              "match": "Senta",
+              "note": {
+                "en": "Senta means “sit”.",
+                "es": "Senta significa “siéntate”."
+              }
+            },
+            {
+              "match": "Sabe",
+              "note": {
+                "en": "Sabe means “knows”.",
+                "es": "Sabe significa “sabe”."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“Vira à esquerda” means:",
+            "es": "“Vira à esquerda” significa:"
+          },
+          "answer": {
+            "en": "Turn left",
+            "es": "Gira a la izquierda"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Turn right",
+                "es": "Gira a la derecha"
+              },
+              "note": {
+                "en": "Right is direita.",
+                "es": "Derecha es direita."
+              }
+            },
+            {
+              "text": {
+                "en": "Go straight",
+                "es": "Sigue recto"
+              },
+              "note": {
+                "en": "That is segue reto.",
+                "es": "Eso es segue reto."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Vira à direita.",
+              "native": {
+                "en": "Turn right.",
+                "es": "Gira a la derecha."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "Turn right at the corner.",
+            "es": "Gira a la derecha en la esquina."
+          },
+          "tokens": [
+            "Vira",
+            "à",
+            "direita",
+            "na",
+            "esquina",
+            "no",
+            "esquerda",
+            "reto"
+          ],
+          "accepted": [
+            "Vira à direita na esquina."
+          ],
+          "traps": [
+            {
+              "match": "Vira à direita no esquina",
+              "note": {
+                "en": "Esquina is feminine.",
+                "es": "Esquina es femenino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Segue reto.",
+              "native": {
+                "en": "Go straight on.",
+                "es": "Sigue recto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Segue reto dois quarteirões e vira à esquerda. O museu é ali.",
+          "question": {
+            "en": "What do you do after two blocks?",
+            "es": "¿Qué haces tras dos manzanas?"
+          },
+          "answer": {
+            "en": "Turn left",
+            "es": "Girar a la izquierda"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "Turn right",
+                "es": "Girar a la derecha"
+              },
+              "note": {
+                "en": "It says esquerda.",
+                "es": "Dice esquerda."
+              }
+            },
+            {
+              "text": {
+                "en": "Take a bus",
+                "es": "Coger un autobús"
+              },
+              "note": {
+                "en": "You walk.",
+                "es": "Se va andando."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "Go straight on.",
+            "es": "Sigue recto."
+          },
+          "accepted": [
+            "{Segue|Siga|Vai} {reto|em frente}"
+          ],
+          "traps": [
+            {
+              "match": "Segue direito",
+              "note": {
+                "en": "Direito is not “straight on” here.",
+                "es": "Para “recto” se usa reto."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Vira à direita.",
+              "native": {
+                "en": "Turn right.",
+                "es": "Gira a la derecha."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "É a terceira rua à direita.",
+          "native": {
+            "en": "It's the third street on the right.",
+            "es": "Es la tercera calle a la derecha."
+          },
+          "accepted": [
+            "É a terceira rua à direita."
+          ],
+          "traps": [
+            {
+              "match": "É a terceira rua à direito",
+              "note": {
+                "en": "Direita: feminine.",
+                "es": "Direita: femenino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Segue reto.",
+              "native": {
+                "en": "Go straight on.",
+                "es": "Sigue recto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Vira na direito.",
+          "native": {
+            "en": "Turn right.",
+            "es": "Gira a la derecha."
+          },
+          "accepted": [
+            "Vira à direita"
+          ],
+          "traps": [
+            {
+              "match": "Vira à esquerda",
+              "note": {
+                "en": "Esquerda is left.",
+                "es": "Esquerda es izquierda."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Asking in the street.",
+            "es": "Preguntando en la calle."
+          },
+          "lines": [
+            {
+              "who": "Rapaz",
+              "text": "Onde fica o metrô, por favor?"
+            }
+          ],
+          "answer": "Segue reto e vira à direita.",
+          "wrong": [
+            {
+              "text": "Segue reto e vira o direita.",
+              "note": {
+                "en": "Say à direita.",
+                "es": "Se dice à direita."
+              }
+            },
+            {
+              "text": "De metrô, sim.",
+              "note": {
+                "en": "He asked where it is.",
+                "es": "Preguntó dónde está."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Rapaz",
+            "text": "Valeu!"
+          },
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensagem",
+          "text": "Desce no ponto da praça. Minha casa é a azul, ao lado da padaria.",
+          "question": {
+            "en": "What colour is the house?",
+            "es": "¿De qué color es la casa?"
+          },
+          "answer": {
+            "en": "Blue",
+            "es": "Azul"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "White",
+                "es": "Blanca"
+              },
+              "note": {
+                "en": "It says azul.",
+                "es": "Dice azul."
+              }
+            },
+            {
+              "text": {
+                "en": "Green",
+                "es": "Verde"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Vira à direita.",
+              "native": {
+                "en": "Turn right.",
+                "es": "Gira a la derecha."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Vira à esquerda na próxima esquina.",
+          "native": {
+            "en": "Turn left at the next corner.",
+            "es": "Gira a la izquierda en la próxima esquina."
+          },
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Segue reto.",
+              "native": {
+                "en": "Go straight on.",
+                "es": "Sigue recto."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Pega a primeira rua à direita.",
+          "accepted": [
+            {
+              "en": "Take the first street on the right.",
+              "es": "Coge la primera calle a la derecha."
+            },
+            {
+              "en": "Take the first right.",
+              "es": "Toma la primera a la derecha."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "Take the first street on the left.",
+                "es": "Coge la primera calle a la izquierda."
+              },
+              "note": {
+                "en": "Direita is right.",
+                "es": "Direita es derecha."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-a1-u5-l5",
+      "kind": "lesson",
+      "title": "Um passeio",
+      "goal": {
+        "en": "Plan a trip across town",
+        "es": "Planear un paseo por la ciudad"
+      },
+      "icon": "camera",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "o hotel",
+              "b": {
+                "en": "the hotel",
+                "es": "el hotel"
+              }
+            },
+            {
+              "a": "a praia",
+              "b": {
+                "en": "the beach",
+                "es": "la playa"
+              }
+            },
+            {
+              "a": "o museu",
+              "b": {
+                "en": "the museum",
+                "es": "el museo"
+              }
+            },
+            {
+              "a": "a escola",
+              "b": {
+                "en": "the school",
+                "es": "la escuela"
+              }
+            },
+            {
+              "a": "o aeroporto",
+              "b": {
+                "en": "the airport",
+                "es": "el aeropuerto"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "A rua está cheia.",
+              "native": {
+                "en": "The street is busy.",
+                "es": "La calle está llena."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Vocês ___ no hotel?",
+          "native": {
+            "en": "Are you at the hotel?",
+            "es": "¿Están en el hotel?"
+          },
+          "options": [
+            "estão",
+            "está",
+            "são"
+          ],
+          "accepted": [
+            "estão"
+          ],
+          "traps": [
+            {
+              "match": "está",
+              "note": {
+                "en": "Vocês is plural.",
+                "es": "Vocês es plural."
+              }
+            },
+            {
+              "match": "são",
+              "note": {
+                "en": "Location uses estar.",
+                "es": "El lugar usa estar."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Ela está cansada.",
+              "native": {
+                "en": "She is tired.",
+                "es": "Está cansada."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“Ele ___ motorista.”",
+            "es": "“Ele ___ motorista.”"
+          },
+          "answer": "é",
+          "wrong": [
+            {
+              "text": "está",
+              "note": {
+                "en": "A job uses ser.",
+                "es": "La profesión usa ser."
+              }
+            },
+            {
+              "text": "fica",
+              "note": {
+                "en": "Fica is for places.",
+                "es": "Fica es para lugares."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "Ele é motorista.",
+              "native": {
+                "en": "He is a driver.",
+                "es": "Es conductor."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "I walk to the museum.",
+            "es": "Voy andando al museo."
+          },
+          "tokens": [
+            "Vou",
+            "a",
+            "pé",
+            "ao",
+            "museu",
+            "de",
+            "à",
+            "vai"
+          ],
+          "accepted": [
+            "Vou a pé ao museu."
+          ],
+          "traps": [
+            {
+              "match": "Vou a pé à museu",
+              "note": {
+                "en": "Museu is masculine: ao.",
+                "es": "Museu es masculino: ao."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou de metrô.",
+              "native": {
+                "en": "I go by underground.",
+                "es": "Voy en metro."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "O museu é lindo, mas hoje está fechado.",
+          "question": {
+            "en": "What is the problem?",
+            "es": "¿Cuál es el problema?"
+          },
+          "answer": {
+            "en": "It is closed today",
+            "es": "Hoy está cerrado"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "It is ugly",
+                "es": "Es feo"
+              },
+              "note": {
+                "en": "It is lindo.",
+                "es": "Es precioso."
+              }
+            },
+            {
+              "text": {
+                "en": "It is far",
+                "es": "Está lejos"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "Ele está no carro.",
+              "native": {
+                "en": "He is in the car.",
+                "es": "Está en el coche."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "Shall we go to the beach?",
+            "es": "¿Vamos a la playa?"
+          },
+          "accepted": [
+            "Vamos {à|na|para a|pra} praia"
+          ],
+          "traps": [
+            {
+              "match": "Vamos ao praia",
+              "note": {
+                "en": "Praia is feminine.",
+                "es": "Praia es femenino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vou ao banco.",
+              "native": {
+                "en": "I'm going to the bank.",
+                "es": "Voy al banco."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "O aeroporto é longe do centro.",
+          "native": {
+            "en": "The airport is far from the centre.",
+            "es": "El aeropuerto está lejos del centro."
+          },
+          "accepted": [
+            "O aeroporto é longe do centro."
+          ],
+          "traps": [
+            {
+              "match": "O aeroporto é longe no centro",
+              "note": {
+                "en": "Longe takes de.",
+                "es": "Longe lleva de."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "A rua está cheia.",
+              "native": {
+                "en": "The street is busy.",
+                "es": "La calle está llena."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "O museu fica ao lado da o banco.",
+          "native": {
+            "en": "The museum is next to the bank.",
+            "es": "El museo está al lado del banco."
+          },
+          "accepted": [
+            "O museu fica ao lado do banco"
+          ],
+          "traps": [
+            {
+              "match": "O museu fica ao lado da banco",
+              "note": {
+                "en": "Banco is masculine: do.",
+                "es": "Banco es masculino: do."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "perto da praia",
+              "native": {
+                "en": "near the beach",
+                "es": "cerca de la playa"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Planning Saturday.",
+            "es": "Planeando el sábado."
+          },
+          "lines": [
+            {
+              "who": "Duda",
+              "text": "Vamos ao museu no sábado?"
+            }
+          ],
+          "answer": "Vamos! A gente vai de metrô.",
+          "wrong": [
+            {
+              "text": "Vamos! A gente vamos de metrô.",
+              "note": {
+                "en": "A gente takes vai.",
+                "es": "A gente lleva vai."
+              }
+            },
+            {
+              "text": "Sim, o museu vai de metrô.",
+              "note": {
+                "en": "Museums don't travel.",
+                "es": "El museo no viaja."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Duda",
+            "text": "Fechado."
+          },
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vamos à praia.",
+              "native": {
+                "en": "We're going to the beach.",
+                "es": "Vamos a la playa."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Recado",
+          "text": "Estou no aeroporto. O voo está atrasado. Chego à noite.",
+          "question": {
+            "en": "What is happening?",
+            "es": "¿Qué pasa?"
+          },
+          "answer": {
+            "en": "The flight is delayed",
+            "es": "El vuelo va con retraso"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The flight is early",
+                "es": "El vuelo va adelantado"
+              },
+              "note": {
+                "en": "Atrasado is late.",
+                "es": "Atrasado es con retraso."
+              }
+            },
+            {
+              "text": {
+                "en": "The writer is home",
+                "es": "Está en casa"
+              },
+              "note": {
+                "en": "Still at the airport.",
+                "es": "Sigue en el aeropuerto."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Onde vocês estão?",
+              "native": {
+                "en": "Where are you?",
+                "es": "¿Dónde están?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Vamos a pé para a praia?",
+          "native": {
+            "en": "Shall we walk to the beach?",
+            "es": "¿Vamos andando a la playa?"
+          },
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Eles vão para casa.",
+              "native": {
+                "en": "They're going home.",
+                "es": "Se van a casa."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "A gente está perdido.",
+          "accepted": [
+            {
+              "en": "We're lost.",
+              "es": "Estamos perdidos."
+            },
+            {
+              "en": "We are lost.",
+              "es": "Nos hemos perdido."
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "People are lost.",
+                "es": "La gente está perdida."
+              },
+              "note": {
+                "en": "A gente means we.",
+                "es": "A gente significa nosotros."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Estou no centro.",
+              "native": {
+                "en": "I'm in the centre.",
+                "es": "Estoy en el centro."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-a1-u5-l6",
+      "kind": "review",
+      "title": "Do hotel à praia",
+      "goal": {
+        "en": "Put it all together",
+        "es": "Unirlo todo"
+      },
+      "icon": "suitcase",
+      "exercises": [
+        {
+          "id": "pt-a1-u5-l6-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "onde?",
+              "b": {
+                "en": "where?",
+                "es": "¿dónde?"
+              }
+            },
+            {
+              "a": "ali",
+              "b": {
+                "en": "over there",
+                "es": "allí"
+              }
+            },
+            {
+              "a": "daqui",
+              "b": {
+                "en": "from here",
+                "es": "de aquí"
+              }
+            },
+            {
+              "a": "pertinho",
+              "b": {
+                "en": "very close",
+                "es": "cerquita"
+              }
+            },
+            {
+              "a": "lá",
+              "b": {
+                "en": "there",
+                "es": "allá"
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Onde fica o museu?",
+              "native": {
+                "en": "Where is the museum?",
+                "es": "¿Dónde está el museo?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Hoje eu ___ ao museu.",
+          "native": {
+            "en": "Today I'm going to the museum.",
+            "es": "Hoy voy al museo."
+          },
+          "options": [
+            "vou",
+            "vai",
+            "vão"
+          ],
+          "accepted": [
+            "vou"
+          ],
+          "traps": [
+            {
+              "match": "vai",
+              "note": {
+                "en": "Vai is for ele or você.",
+                "es": "Vai es para él o você."
+              }
+            },
+            {
+              "match": "vão",
+              "note": {
+                "en": "Vão is for eles.",
+                "es": "Vão es para eles."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ir means “to go”: eu vou, você vai, nós vamos, eles vão.",
+              "es": "Ir es “ir”: eu vou, você vai, nós vamos, eles vão."
+            },
+            "example": {
+              "target": "Vou ao banco.",
+              "native": {
+                "en": "I'm going to the bank.",
+                "es": "Voy al banco."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": {
+            "en": "“O hotel ___ novo.”",
+            "es": "“O hotel ___ novo.”"
+          },
+          "answer": "é",
+          "wrong": [
+            {
+              "text": "fica",
+              "note": {
+                "en": "Fica says where, not what it is like.",
+                "es": "Fica indica dónde, no cómo es."
+              }
+            },
+            {
+              "text": "vai",
+              "note": {
+                "en": "Vai means goes.",
+                "es": "Vai significa va."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Ser is for what something is; estar is for how or where it is now.",
+              "es": "Ser dice qué es algo; estar, cómo o dónde está ahora."
+            },
+            "example": {
+              "target": "Ele é motorista.",
+              "native": {
+                "en": "He is a driver.",
+                "es": "Es conductor."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": {
+            "en": "Take the underground to the beach.",
+            "es": "Coge el metro hasta la playa."
+          },
+          "tokens": [
+            "Pega",
+            "o",
+            "metrô",
+            "até",
+            "a",
+            "praia",
+            "à",
+            "no",
+            "pé"
+          ],
+          "accepted": [
+            "Pega o metrô até a praia."
+          ],
+          "traps": [
+            {
+              "match": "Pega a metrô até a praia",
+              "note": {
+                "en": "Metrô is masculine.",
+                "es": "Metrô es masculino."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Vira à direita.",
+              "native": {
+                "en": "Turn right.",
+                "es": "Gira a la derecha."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "O hotel fica na rua da praia, em frente ao mercado.",
+          "question": {
+            "en": "What is opposite the hotel?",
+            "es": "¿Qué hay enfrente del hotel?"
+          },
+          "answer": {
+            "en": "The supermarket",
+            "es": "El súper"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "The beach",
+                "es": "La playa"
+              },
+              "note": {
+                "en": "The hotel is on the beach road.",
+                "es": "El hotel está en la calle de la playa."
+              }
+            },
+            {
+              "text": {
+                "en": "The bank",
+                "es": "El banco"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Em joins the article: no, na. De does too: do, da.",
+              "es": "Em se une al artículo: no, na. De también: do, da."
+            },
+            "example": {
+              "target": "na praça",
+              "native": {
+                "en": "in the square",
+                "es": "en la plaza"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": {
+            "en": "Where are you?",
+            "es": "¿Dónde estás?"
+          },
+          "accepted": [
+            "Onde {você está|está você|cê tá|você tá}"
+          ],
+          "traps": [
+            {
+              "match": "Onde é você",
+              "note": {
+                "en": "Location uses estar.",
+                "es": "El lugar usa estar."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Ela está cansada.",
+              "native": {
+                "en": "She is tired.",
+                "es": "Está cansada."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Segue reto até o banco.",
+          "native": {
+            "en": "Go straight on to the bank.",
+            "es": "Sigue recto hasta el banco."
+          },
+          "accepted": [
+            "Segue reto até o banco."
+          ],
+          "traps": [
+            {
+              "match": "Segue reto até o banca",
+              "note": {
+                "en": "Banco ends in -o.",
+                "es": "Banco termina en -o."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Friendly directions use the everyday command: vira, segue, pega.",
+              "es": "Las indicaciones cercanas usan el imperativo coloquial: vira, segue, pega."
+            },
+            "example": {
+              "target": "Pega o ônibus.",
+              "native": {
+                "en": "Take the bus.",
+                "es": "Coge el autobús."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Vamos em pé para o museu.",
+          "native": {
+            "en": "We're walking to the museum.",
+            "es": "Vamos andando al museo."
+          },
+          "accepted": [
+            "Vamos a pé para o museu",
+            "Vamos a pé ao museu"
+          ],
+          "traps": [
+            {
+              "match": "Vamos de pé para o museu",
+              "note": {
+                "en": "A pé means on foot.",
+                "es": "A pé es a pie."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Vou a pé.",
+              "native": {
+                "en": "I walk.",
+                "es": "Voy a pie."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": {
+            "en": "Lost near the station.",
+            "es": "Perdido cerca de la estación."
+          },
+          "lines": [
+            {
+              "who": "Visitante",
+              "text": "Desculpa, onde fica o ponto de ônibus?"
+            }
+          ],
+          "answer": "Fica ali, em frente à estação.",
+          "wrong": [
+            {
+              "text": "Fica ali, em frente o estação.",
+              "note": {
+                "en": "Say em frente à estação.",
+                "es": "Se dice em frente à estação."
+              }
+            },
+            {
+              "text": "De nada, fica.",
+              "note": {
+                "en": "He asked where it is.",
+                "es": "Preguntó dónde está."
+              }
+            }
+          ],
+          "followUp": {
+            "who": "Visitante",
+            "text": "Obrigado!"
+          },
+          "why": {
+            "rule": {
+              "en": "Start with com licença or por favor to stop someone politely.",
+              "es": "Para parar a alguien con educación se empieza con com licença o por favor."
+            },
+            "example": {
+              "target": "Sabe onde fica a farmácia?",
+              "native": {
+                "en": "Do you know where the chemist's is?",
+                "es": "¿Sabe dónde está la farmacia?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Mensagem",
+          "text": "Já estamos no hotel. A praia é pertinho!",
+          "question": {
+            "en": "Where are they now?",
+            "es": "¿Dónde están ahora?"
+          },
+          "answer": {
+            "en": "At the hotel",
+            "es": "En el hotel"
+          },
+          "wrong": [
+            {
+              "text": {
+                "en": "At the beach",
+                "es": "En la playa"
+              },
+              "note": {
+                "en": "The beach is only nearby.",
+                "es": "La playa solo está cerca."
+              }
+            },
+            {
+              "text": {
+                "en": "At the airport",
+                "es": "En el aeropuerto"
+              },
+              "note": {
+                "en": "Not mentioned.",
+                "es": "No se menciona."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Estar is for where someone is and for passing states: eu estou, você está, nós estamos, eles estão.",
+              "es": "Estar indica dónde está alguien y los estados pasajeros: eu estou, você está, nós estamos, eles estão."
+            },
+            "example": {
+              "target": "Onde vocês estão?",
+              "native": {
+                "en": "Where are you?",
+                "es": "¿Dónde están?"
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Dá pra ir a pé?",
+          "native": {
+            "en": "Can we walk there?",
+            "es": "¿Se puede ir andando?"
+          },
+          "why": {
+            "rule": {
+              "en": "Say de ônibus, de metrô, de carro, but a pé.",
+              "es": "Se dice de ônibus, de metrô, de carro, pero a pé."
+            },
+            "example": {
+              "target": "Ela vai de bicicleta.",
+              "native": {
+                "en": "She cycles.",
+                "es": "Va en bicicleta."
+              }
+            }
+          }
+        },
+        {
+          "id": "pt-a1-u5-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Fica muito longe daqui?",
+          "accepted": [
+            {
+              "en": "Is it very far from here?",
+              "es": "¿Está muy lejos de aquí?"
+            },
+            {
+              "en": "Is it really far from here?",
+              "es": "¿Queda muy lejos de aquí?"
+            }
+          ],
+          "traps": [
+            {
+              "match": {
+                "en": "Is it very close to here?",
+                "es": "¿Está muy cerca de aquí?"
+              },
+              "note": {
+                "en": "Longe is far.",
+                "es": "Longe es lejos."
+              }
+            }
+          ],
+          "why": {
+            "rule": {
+              "en": "Fica says where a place is.",
+              "es": "Fica indica dónde se encuentra un lugar."
+            },
+            "example": {
+              "target": "Fica na praça.",
+              "native": {
+                "en": "It's in the square.",
+                "es": "Está en la plaza."
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

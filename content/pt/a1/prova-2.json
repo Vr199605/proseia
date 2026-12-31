@@ -1,0 +1,1340 @@
+{
+  "id": "pt-a1-p2",
+  "lang": "pt",
+  "level": "a1",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "pt-a1-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recado",
+      "text": "A chave está na mesa da cozinha. Beijos, Rosa.",
+      "question": {
+        "en": "Where is the key?",
+        "es": "¿Dónde está la llave?"
+      },
+      "answer": {
+        "en": "On the kitchen table",
+        "es": "En la mesa de la cocina"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "In the bedroom",
+            "es": "En el cuarto"
+          },
+          "note": {
+            "en": "It says kitchen.",
+            "es": "Dice cocina."
+          }
+        },
+        {
+          "text": {
+            "en": "With Rosa",
+            "es": "Con Rosa"
+          },
+          "note": {
+            "en": "She left it.",
+            "es": "La dejó."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nouns are masculine or feminine. Words in -o are usually masculine and words in -a feminine: o sofá and o dia are exceptions.",
+          "es": "Los sustantivos son masculinos o femeninos. Los terminados en -o suelen ser masculinos y en -a femeninos: o sofá y o dia son excepciones."
+        },
+        "example": {
+          "target": "a sala",
+          "native": {
+            "en": "the living room",
+            "es": "la sala"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartaz",
+      "text": "Hostel Sol: quartos com duas ou quatro camas. Tem cozinha para todos.",
+      "question": {
+        "en": "What can guests use together?",
+        "es": "¿Qué comparten los huéspedes?"
+      },
+      "answer": {
+        "en": "The kitchen",
+        "es": "La cocina"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A car",
+            "es": "Un coche"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        },
+        {
+          "text": {
+            "en": "The beds",
+            "es": "Las camas"
+          },
+          "note": {
+            "en": "Each has their own.",
+            "es": "Cada uno la suya."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem also means “there is” or “there are” in everyday Brazilian speech.",
+          "es": "Tem también significa “hay” en el habla diaria de Brasil."
+        },
+        "example": {
+          "target": "Não tem sofá.",
+          "native": {
+            "en": "There is no sofa.",
+            "es": "No hay sofá."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "E-mail",
+      "text": "Oi! Tenho um gato. O apartamento aceita animais?",
+      "question": {
+        "en": "What does the writer want to know?",
+        "es": "¿Qué quiere saber?"
+      },
+      "answer": {
+        "en": "If pets are allowed",
+        "es": "Si se admiten animales"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The price",
+            "es": "El precio"
+          },
+          "note": {
+            "en": "No price is asked.",
+            "es": "No pregunta precio."
+          }
+        },
+        {
+          "text": {
+            "en": "If there is a cat",
+            "es": "Si hay un gato"
+          },
+          "note": {
+            "en": "The writer has the cat.",
+            "es": "El gato es suyo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Eu tenho um gato.",
+          "native": {
+            "en": "I have a cat.",
+            "es": "Tengo un gato."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Etiqueta",
+      "text": "Essa caixa tem copos. Cuidado!",
+      "question": {
+        "en": "Why be careful?",
+        "es": "¿Por qué cuidado?"
+      },
+      "answer": {
+        "en": "There are glasses",
+        "es": "Hay vasos"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "It is heavy with books",
+            "es": "Pesa por los libros"
+          },
+          "note": {
+            "en": "Copos are glasses.",
+            "es": "Copos son vasos."
+          }
+        },
+        {
+          "text": {
+            "en": "It is empty",
+            "es": "Está vacía"
+          },
+          "note": {
+            "en": "It has glasses.",
+            "es": "Tiene vasos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Esse is “this/that” near the listener; esta/este near you is formal. In speech Brazilians use esse for both.",
+          "es": "Esse señala lo cercano al oyente; este lo cercano a ti. En el habla se usa esse para ambos."
+        },
+        "example": {
+          "target": "O que é isso?",
+          "native": {
+            "en": "What is that?",
+            "es": "¿Qué es eso?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nós ___ uma casa amarela.",
+      "native": {
+        "en": "We have a yellow house.",
+        "es": "Tenemos una casa amarilla."
+      },
+      "options": [
+        "temos",
+        "tem",
+        "têm"
+      ],
+      "accepted": [
+        "temos"
+      ],
+      "traps": [
+        {
+          "match": "tem",
+          "note": {
+            "en": "Nós takes temos.",
+            "es": "Nós lleva temos."
+          }
+        },
+        {
+          "match": "têm",
+          "note": {
+            "en": "Têm is for eles.",
+            "es": "Têm es para eles."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Você tem tempo?",
+          "native": {
+            "en": "Do you have time?",
+            "es": "¿Tienes tiempo?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Onde estão ___ livros?",
+      "native": {
+        "en": "Where are the books?",
+        "es": "¿Dónde están los libros?"
+      },
+      "options": [
+        "os",
+        "as",
+        "o"
+      ],
+      "accepted": [
+        "os"
+      ],
+      "traps": [
+        {
+          "match": "as",
+          "note": {
+            "en": "Livro is masculine.",
+            "es": "Livro es masculino."
+          }
+        },
+        {
+          "match": "o",
+          "note": {
+            "en": "Plural: os.",
+            "es": "Plural: os."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "O, a, os and as mean “the”. Um and uma mean “a”.",
+          "es": "O, a, os y as son “el, la, los, las”. Um y uma son “un, una”."
+        },
+        "example": {
+          "target": "uma mesa",
+          "native": {
+            "en": "a table",
+            "es": "una mesa"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A janela é ___. (pequeno)",
+      "native": {
+        "en": "The window is small.",
+        "es": "La ventana es pequeña."
+      },
+      "options": [
+        "pequena",
+        "pequeno",
+        "pequenas"
+      ],
+      "accepted": [
+        "pequena"
+      ],
+      "traps": [
+        {
+          "match": "pequeno",
+          "note": {
+            "en": "Janela is feminine.",
+            "es": "Janela es femenino."
+          }
+        },
+        {
+          "match": "pequenas",
+          "note": {
+            "en": "Singular here.",
+            "es": "Aquí es singular."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nouns are masculine or feminine. Words in -o are usually masculine and words in -a feminine: o sofá and o dia are exceptions.",
+          "es": "Los sustantivos son masculinos o femeninos. Los terminados en -o suelen ser masculinos y en -a femeninos: o sofá y o dia son excepciones."
+        },
+        "example": {
+          "target": "o sofá",
+          "native": {
+            "en": "the sofa",
+            "es": "el sofá"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ é meu armário. (near the listener)",
+      "native": {
+        "en": "That is my wardrobe.",
+        "es": "Ese es mi armario."
+      },
+      "options": [
+        "Esse",
+        "Essa",
+        "Isso de"
+      ],
+      "accepted": [
+        "Esse"
+      ],
+      "traps": [
+        {
+          "match": "Essa",
+          "note": {
+            "en": "Armário is masculine.",
+            "es": "Armário es masculino."
+          }
+        },
+        {
+          "match": "Isso de",
+          "note": {
+            "en": "With a noun use esse.",
+            "es": "Con sustantivo se usa esse."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Esse is “this/that” near the listener; esta/este near you is formal. In speech Brazilians use esse for both.",
+          "es": "Esse señala lo cercano al oyente; este lo cercano a ti. En el habla se usa esse para ambos."
+        },
+        "example": {
+          "target": "Esse é meu quarto.",
+          "native": {
+            "en": "This is my room.",
+            "es": "Este es mi cuarto."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Umas” is:",
+        "es": "“Umas” es:"
+      },
+      "answer": {
+        "en": "feminine plural",
+        "es": "femenino plural"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "masculine singular",
+            "es": "masculino singular"
+          },
+          "note": {
+            "en": "That is um.",
+            "es": "Eso es um."
+          }
+        },
+        {
+          "text": {
+            "en": "a verb",
+            "es": "un verbo"
+          },
+          "note": {
+            "en": "It is an article.",
+            "es": "Es un artículo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "O, a, os and as mean “the”. Um and uma mean “a”.",
+          "es": "O, a, os y as son “el, la, los, las”. Um y uma son “un, una”."
+        },
+        "example": {
+          "target": "um armário",
+          "native": {
+            "en": "a wardrobe",
+            "es": "un armario"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "How do you say your age?",
+        "es": "¿Cómo se dice la edad?"
+      },
+      "answer": "Tenho trinta anos.",
+      "wrong": [
+        {
+          "text": "Sou trinta anos.",
+          "note": {
+            "en": "Use ter for age.",
+            "es": "La edad usa ter."
+          }
+        },
+        {
+          "text": "Estou trinta anos.",
+          "note": {
+            "en": "Use ter for age.",
+            "es": "La edad usa ter."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Nós temos duas camas.",
+          "native": {
+            "en": "We have two beds.",
+            "es": "Tenemos dos camas."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "The plural of “o hotel” is:",
+        "es": "El plural de “o hotel” es:"
+      },
+      "answer": "os hotéis",
+      "wrong": [
+        {
+          "text": "os hotels",
+          "note": {
+            "en": "-l changes to -is.",
+            "es": "-l cambia a -is."
+          }
+        },
+        {
+          "text": "as hotéis",
+          "note": {
+            "en": "Hotel is masculine.",
+            "es": "Hotel es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Add -s for the plural. Words in -m change to -ns, and in -l usually to -is.",
+          "es": "Se añade -s al plural. Las palabras en -m cambian a -ns y en -l suelen pasar a -is."
+        },
+        "example": {
+          "target": "as casas",
+          "native": {
+            "en": "the houses",
+            "es": "las casas"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "É um banheiro aqui.",
+      "native": {
+        "en": "There is a bathroom here.",
+        "es": "Hay un baño aquí."
+      },
+      "accepted": [
+        "Tem um banheiro aqui"
+      ],
+      "traps": [
+        {
+          "match": "Tem uma banheiro aqui",
+          "note": {
+            "en": "Banheiro is masculine.",
+            "es": "Banheiro es masculino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem also means “there is” or “there are” in everyday Brazilian speech.",
+          "es": "Tem también significa “hay” en el habla diaria de Brasil."
+        },
+        "example": {
+          "target": "Tem café?",
+          "native": {
+            "en": "Is there coffee?",
+            "es": "¿Hay café?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "As flores são amarela.",
+      "native": {
+        "en": "The flowers are yellow.",
+        "es": "Las flores son amarillas."
+      },
+      "accepted": [
+        "As flores são amarelas"
+      ],
+      "traps": [
+        {
+          "match": "Os flores são amarelas",
+          "note": {
+            "en": "Flor is feminine.",
+            "es": "Flor es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Add -s for the plural. Words in -m change to -ns, and in -l usually to -is.",
+          "es": "Se añade -s al plural. Las palabras en -m cambian a -ns y en -l suelen pasar a -is."
+        },
+        "example": {
+          "target": "os jardins",
+          "native": {
+            "en": "the gardens",
+            "es": "los jardines"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Meu casa fica aqui.",
+      "native": {
+        "en": "My house is here.",
+        "es": "Mi casa está aquí."
+      },
+      "accepted": [
+        "Minha casa fica aqui",
+        "A minha casa fica aqui"
+      ],
+      "traps": [
+        {
+          "match": "Minha casa ficam aqui",
+          "note": {
+            "en": "Singular: fica.",
+            "es": "Singular: fica."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Meu and minha agree with the thing owned, not with the owner.",
+          "es": "Meu y minha concuerdan con la cosa poseída, no con el dueño."
+        },
+        "example": {
+          "target": "meu quarto",
+          "native": {
+            "en": "my bedroom",
+            "es": "mi cuarto"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "The keys are on the table.",
+        "es": "Las llaves están en la mesa."
+      },
+      "tokens": [
+        "As",
+        "chaves",
+        "estão",
+        "na",
+        "mesa",
+        "Os",
+        "no",
+        "está"
+      ],
+      "accepted": [
+        "As chaves estão na mesa."
+      ],
+      "traps": [
+        {
+          "match": "Os chaves estão na mesa",
+          "note": {
+            "en": "Chave is feminine.",
+            "es": "Chave es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "O, a, os and as mean “the”. Um and uma mean “a”.",
+          "es": "O, a, os y as son “el, la, los, las”. Um y uma son “un, una”."
+        },
+        "example": {
+          "target": "uma mesa",
+          "native": {
+            "en": "a table",
+            "es": "una mesa"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Do you have a pen?",
+        "es": "¿Tienes un bolígrafo?"
+      },
+      "tokens": [
+        "Você",
+        "tem",
+        "uma",
+        "caneta",
+        "um",
+        "tenho",
+        "é"
+      ],
+      "accepted": [
+        "Você tem uma caneta?"
+      ],
+      "traps": [
+        {
+          "match": "Você tem um caneta?",
+          "note": {
+            "en": "Caneta is feminine.",
+            "es": "Caneta es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Eu tenho um gato.",
+          "native": {
+            "en": "I have a cat.",
+            "es": "Tengo un gato."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "The book is on the chair.",
+        "es": "El libro está en la silla."
+      },
+      "tokens": [
+        "O",
+        "livro",
+        "está",
+        "na",
+        "cadeira",
+        "A",
+        "no",
+        "é"
+      ],
+      "accepted": [
+        "O livro está na cadeira."
+      ],
+      "traps": [
+        {
+          "match": "O livro está no cadeira",
+          "note": {
+            "en": "Cadeira is feminine: na.",
+            "es": "Cadeira es femenino: na."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nouns are masculine or feminine. Words in -o are usually masculine and words in -a feminine: o sofá and o dia are exceptions.",
+          "es": "Los sustantivos son masculinos o femeninos. Los terminados en -o suelen ser masculinos y en -a femeninos: o sofá y o dia son excepciones."
+        },
+        "example": {
+          "target": "o quarto",
+          "native": {
+            "en": "the bedroom",
+            "es": "el cuarto"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "two beds",
+        "es": "dos camas"
+      },
+      "accepted": [
+        "duas camas"
+      ],
+      "traps": [
+        {
+          "match": "dois camas",
+          "note": {
+            "en": "Cama is feminine.",
+            "es": "Cama es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Um and dois have feminine forms: uma and duas.",
+          "es": "Um y dois tienen femenino: uma y duas."
+        },
+        "example": {
+          "target": "duas janelas",
+          "native": {
+            "en": "two windows",
+            "es": "dos ventanas"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "What is this?",
+        "es": "¿Qué es esto?"
+      },
+      "accepted": [
+        "O que é {isso|isto}?"
+      ],
+      "traps": [
+        {
+          "match": "O que é esse?",
+          "note": {
+            "en": "Use isso for an unnamed thing.",
+            "es": "Para algo sin nombrar, isso."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Esse is “this/that” near the listener; esta/este near you is formal. In speech Brazilians use esse for both.",
+          "es": "Esse señala lo cercano al oyente; este lo cercano a ti. En el habla se usa esse para ambos."
+        },
+        "example": {
+          "target": "Essa casa é linda.",
+          "native": {
+            "en": "That house is beautiful.",
+            "es": "Esa casa es linda."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "a new fridge",
+        "es": "una nevera nueva"
+      },
+      "accepted": [
+        "uma geladeira nova"
+      ],
+      "traps": [
+        {
+          "match": "um geladeira novo",
+          "note": {
+            "en": "Geladeira is feminine.",
+            "es": "Geladeira es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "O, a, os and as mean “the”. Um and uma mean “a”.",
+          "es": "O, a, os y as son “el, la, los, las”. Um y uma son “un, una”."
+        },
+        "example": {
+          "target": "um armário",
+          "native": {
+            "en": "a wardrobe",
+            "es": "un armario"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "At a guesthouse.",
+        "es": "En una pensión."
+      },
+      "lines": [
+        {
+          "who": "Hóspede",
+          "text": "Tem internet no quarto?"
+        }
+      ],
+      "answer": "Tem, a senha está na porta.",
+      "wrong": [
+        {
+          "text": "É, a senha está na porta.",
+          "note": {
+            "en": "Answer with tem.",
+            "es": "Se responde con tem."
+          }
+        },
+        {
+          "text": "Têm, a senha está na porta.",
+          "note": {
+            "en": "“There is” has no accent.",
+            "es": "“Hay” no lleva acento."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Hóspede",
+        "text": "Ótimo."
+      },
+      "why": {
+        "rule": {
+          "en": "Tem also means “there is” or “there are” in everyday Brazilian speech.",
+          "es": "Tem también significa “hay” en el habla diaria de Brasil."
+        },
+        "example": {
+          "target": "Tem um banheiro aqui.",
+          "native": {
+            "en": "There is a bathroom here.",
+            "es": "Hay un baño aquí."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Looking for your phone.",
+        "es": "Buscando tu móvil."
+      },
+      "lines": [
+        {
+          "who": "Amiga",
+          "text": "Cadê o seu celular?"
+        }
+      ],
+      "answer": "Está aqui na minha bolsa.",
+      "wrong": [
+        {
+          "text": "Está aqui no meu bolsa.",
+          "note": {
+            "en": "Bolsa is feminine.",
+            "es": "Bolsa es femenino."
+          }
+        },
+        {
+          "text": "É um celular bom.",
+          "note": {
+            "en": "She asked where it is.",
+            "es": "Preguntó dónde está."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Amiga",
+        "text": "Ah, bom."
+      },
+      "why": {
+        "rule": {
+          "en": "Esse is “this/that” near the listener; esta/este near you is formal. In speech Brazilians use esse for both.",
+          "es": "Esse señala lo cercano al oyente; este lo cercano a ti. En el habla se usa esse para ambos."
+        },
+        "example": {
+          "target": "O que é isso?",
+          "native": {
+            "en": "What is that?",
+            "es": "¿Qué es eso?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "A sala é pequena, mas bonita.",
+      "accepted": [
+        {
+          "en": "The living room is small but pretty.",
+          "es": "La sala es pequeña pero bonita."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "The living room is big but pretty.",
+            "es": "La sala es grande pero bonita."
+          },
+          "note": {
+            "en": "Pequena is small.",
+            "es": "Pequena es pequeña."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nouns are masculine or feminine. Words in -o are usually masculine and words in -a feminine: o sofá and o dia are exceptions.",
+          "es": "Los sustantivos son masculinos o femeninos. Los terminados en -o suelen ser masculinos y en -a femeninos: o sofá y o dia son excepciones."
+        },
+        "example": {
+          "target": "o sofá",
+          "native": {
+            "en": "the sofa",
+            "es": "el sofá"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Meus pais têm uma casa na praia.",
+      "accepted": [
+        {
+          "en": "My parents have a house at the beach.",
+          "es": "Mis padres tienen una casa en la playa."
+        },
+        {
+          "en": "My parents have a beach house.",
+          "es": "Mis padres tienen una casa en la playa, junto al mar."
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "My country has a house at the beach.",
+            "es": "Mi país tiene una casa en la playa."
+          },
+          "note": {
+            "en": "Pais is parents.",
+            "es": "Pais es padres."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Você tem tempo?",
+          "native": {
+            "en": "Do you have time?",
+            "es": "¿Tienes tiempo?"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Aqui não tem elevador, e o apartamento é no quarto andar.",
+      "question": {
+        "en": "What is the difficulty?",
+        "es": "¿Cuál es la dificultad?"
+      },
+      "answer": {
+        "en": "No lift to the fourth floor",
+        "es": "No hay ascensor hasta el cuarto piso"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "No bedroom",
+            "es": "No hay cuarto"
+          },
+          "note": {
+            "en": "Quarto andar means fourth floor.",
+            "es": "Quarto andar es cuarto piso."
+          }
+        },
+        {
+          "text": {
+            "en": "It is on the ground floor",
+            "es": "Está en la planta baja"
+          },
+          "note": {
+            "en": "It is on the fourth.",
+            "es": "Está en el cuarto."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Tem also means “there is” or “there are” in everyday Brazilian speech.",
+          "es": "Tem también significa “hay” en el habla diaria de Brasil."
+        },
+        "example": {
+          "target": "Não tem sofá.",
+          "native": {
+            "en": "There is no sofa.",
+            "es": "No hay sofá."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Essa não é a minha mala. A minha é azul.",
+      "question": {
+        "en": "What colour is the speaker's suitcase?",
+        "es": "¿De qué color es su maleta?"
+      },
+      "answer": {
+        "en": "Blue",
+        "es": "Azul"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "This one",
+            "es": "Esta"
+          },
+          "note": {
+            "en": "The speaker says it isn't this one.",
+            "es": "Dice que no es esta."
+          }
+        },
+        {
+          "text": {
+            "en": "Black",
+            "es": "Negra"
+          },
+          "note": {
+            "en": "It is azul.",
+            "es": "Es azul."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Meu and minha agree with the thing owned, not with the owner.",
+          "es": "Meu y minha concuerdan con la cosa poseída, no con el dueño."
+        },
+        "example": {
+          "target": "minha cama",
+          "native": {
+            "en": "my bed",
+            "es": "mi cama"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "São dois quartos e duas salas.",
+      "question": {
+        "en": "How many living rooms?",
+        "es": "¿Cuántas salas?"
+      },
+      "answer": {
+        "en": "Two",
+        "es": "Dos"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "One",
+            "es": "Una"
+          },
+          "note": {
+            "en": "Duas is two.",
+            "es": "Duas es dos."
+          }
+        },
+        {
+          "text": {
+            "en": "Four",
+            "es": "Cuatro"
+          },
+          "note": {
+            "en": "Two of each.",
+            "es": "Dos de cada."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Um and dois have feminine forms: uma and duas.",
+          "es": "Um y dois tienen femenino: uma y duas."
+        },
+        "example": {
+          "target": "dois banheiros",
+          "native": {
+            "en": "two bathrooms",
+            "es": "dos baños"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "A cozinha é nova e bonita.",
+      "native": {
+        "en": "The kitchen is new and pretty.",
+        "es": "La cocina es nueva y bonita."
+      },
+      "accepted": [
+        "A cozinha é nova e bonita."
+      ],
+      "traps": [
+        {
+          "match": "A cozinha é nova e bunita",
+          "note": {
+            "en": "Spelled with o: bonita.",
+            "es": "Se escribe con o: bonita."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Nouns are masculine or feminine. Words in -o are usually masculine and words in -a feminine: o sofá and o dia are exceptions.",
+          "es": "Los sustantivos son masculinos o femeninos. Los terminados en -o suelen ser masculinos y en -a femeninos: o sofá y o dia son excepciones."
+        },
+        "example": {
+          "target": "o quarto",
+          "native": {
+            "en": "the bedroom",
+            "es": "el cuarto"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "As portas estão abertas.",
+      "native": {
+        "en": "The doors are open.",
+        "es": "Las puertas están abiertas."
+      },
+      "accepted": [
+        "As portas estão abertas."
+      ],
+      "traps": [
+        {
+          "match": "As porta estão abertas",
+          "note": {
+            "en": "Plural: portas.",
+            "es": "Plural: portas."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Add -s for the plural. Words in -m change to -ns, and in -l usually to -is.",
+          "es": "Se añade -s al plural. Las palabras en -m cambian a -ns y en -l suelen pasar a -is."
+        },
+        "example": {
+          "target": "dois papéis",
+          "native": {
+            "en": "two papers",
+            "es": "dos papeles"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Tem uma farmácia no térreo.",
+      "native": {
+        "en": "There's a chemist's on the ground floor.",
+        "es": "Hay una farmacia en la planta baja."
+      },
+      "accepted": [
+        "Tem uma farmácia no térreo."
+      ],
+      "traps": [
+        {
+          "match": "Tem uma farmácia no terreno",
+          "note": {
+            "en": "Térreo is ground floor.",
+            "es": "Térreo es planta baja."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "O, a, os and as mean “the”. Um and uma mean “a”.",
+          "es": "O, a, os y as son “el, la, los, las”. Um y uma son “un, una”."
+        },
+        "example": {
+          "target": "as chaves",
+          "native": {
+            "en": "the keys",
+            "es": "las llaves"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Os quartos são claros.",
+      "native": {
+        "en": "The bedrooms are bright.",
+        "es": "Los cuartos son luminosos."
+      },
+      "why": {
+        "rule": {
+          "en": "Add -s for the plural. Words in -m change to -ns, and in -l usually to -is.",
+          "es": "Se añade -s al plural. Las palabras en -m cambian a -ns y en -l suelen pasar a -is."
+        },
+        "example": {
+          "target": "as casas",
+          "native": {
+            "en": "the houses",
+            "es": "las casas"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "A gente tem um jardim.",
+      "native": {
+        "en": "We have a garden.",
+        "es": "Tenemos un jardín."
+      },
+      "why": {
+        "rule": {
+          "en": "Ter means “to have”: eu tenho, você tem, nós temos, eles têm.",
+          "es": "Ter es “tener”: eu tenho, você tem, nós temos, eles têm."
+        },
+        "example": {
+          "target": "Nós temos duas camas.",
+          "native": {
+            "en": "We have two beds.",
+            "es": "Tenemos dos camas."
+          }
+        }
+      }
+    }
+  ]
+}

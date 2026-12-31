@@ -206,3 +206,14 @@ describe('subjuntivo espanhol', () => {
     expect(gradeText('quiero que este aquí', ['quiero que esté aquí'], 'es').status).toBe('wrong')
   })
 })
+
+describe('porquês, vêm e forró: a grafia muda o sentido', () => {
+  it.each([
+    ['Quero saber o porque', 'Quero saber o porquê'],
+    ['Saiu sem dizer por que', 'Saiu sem dizer por quê'],
+    ['Saiu sem dizer porque', 'Saiu sem dizer por quê'],
+    ['Ninguém sabe porque foi', 'Ninguém sabe por que foi'],
+    ['Elas vem do sul', 'Elas vêm do sul'],
+    ['Teve forro', 'Teve forró'],
+  ])('%s não vale por %s', (dado, certo) => expect(gradeText(dado, [certo], 'pt').status).toBe('wrong'))
+})

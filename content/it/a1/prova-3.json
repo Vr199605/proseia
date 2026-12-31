@@ -1,0 +1,831 @@
+{
+  "id": "it-a1-p3",
+  "lang": "it",
+  "level": "a1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "it-a1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "In questo appartamento non ci sono animali: c'è solo un pesce finto.",
+      "question": "Há animais de verdade?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, um peixe",
+          "note": "Finto é de mentira."
+        },
+        {
+          "text": "Sim, vários",
+          "note": "Non ci sono."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Ci sono due camere.",
+          "native": "Há dois quartos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regole",
+      "text": "Le biciclette vanno in cortile, dietro il palazzo, non davanti alla porta.",
+      "question": "Onde ficam as bicicletas?",
+      "answer": "Atrás do prédio",
+      "wrong": [
+        {
+          "text": "Na frente da porta",
+          "note": "A frase proíbe."
+        },
+        {
+          "text": "Dentro de casa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para localizar: su (sobre), sotto (embaixo), dietro (atrás), davanti a (na frente de).",
+        "example": {
+          "target": "Il gatto è sotto il letto.",
+          "native": "O gato está embaixo da cama."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Profilo",
+      "text": "Siamo tre studenti e abitiamo insieme vicino all'università.",
+      "question": "Onde moram?",
+      "answer": "Perto da universidade",
+      "wrong": [
+        {
+          "text": "Longe da universidade",
+          "note": "Vicino é perto."
+        },
+        {
+          "text": "Dentro da universidade",
+          "note": "Vicino é perto."
+        }
+      ],
+      "why": {
+        "rule": "Abitare (morar): abito, abiti, abita, abitiamo, abitate, abitano.",
+        "example": {
+          "target": "Abito in centro.",
+          "native": "Moro no centro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Catalogo",
+      "text": "Divano disponibile in rosso, verde o grigio. Il blu è finito.",
+      "question": "Qual cor não há mais?",
+      "answer": "Azul",
+      "wrong": [
+        {
+          "text": "Cinza",
+          "note": "Grigio está disponível."
+        },
+        {
+          "text": "Verde",
+          "note": "Está disponível."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "La porta è bianca.",
+          "native": "A porta é branca."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nel frigo ___ un po' di latte.",
+      "native": "Há um pouco de leite na geladeira.",
+      "options": [
+        "c'è",
+        "ci sono",
+        "è ci"
+      ],
+      "accepted": [
+        "c'è"
+      ],
+      "traps": [
+        {
+          "match": "ci sono",
+          "note": "Latte é singular."
+        },
+        {
+          "match": "è ci",
+          "note": "A forma é c'è."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Non c'è il balcone.",
+          "native": "Não tem varanda."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La banca è accanto ___ posta.",
+      "native": "O banco fica ao lado do correio.",
+      "options": [
+        "alla",
+        "al",
+        "allo"
+      ],
+      "accepted": [
+        "alla"
+      ],
+      "traps": [
+        {
+          "match": "al",
+          "note": "Posta é feminino."
+        },
+        {
+          "match": "allo",
+          "note": "Allo é masculino."
+        }
+      ],
+      "why": {
+        "rule": "A e di se juntam ao artigo: al, alla, del, della.",
+        "example": {
+          "target": "La porta della camera è chiusa.",
+          "native": "A porta do quarto está fechada."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ci sono due ___ in camera.",
+      "native": "Há duas camas no quarto.",
+      "options": [
+        "letti",
+        "letto",
+        "lette"
+      ],
+      "accepted": [
+        "letti"
+      ],
+      "traps": [
+        {
+          "match": "letto",
+          "note": "Plural: letti."
+        },
+        {
+          "match": "lette",
+          "note": "Letto é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Plural: -o vira -i, -a vira -e, -e vira -i.",
+        "example": {
+          "target": "Una sedia, quattro sedie.",
+          "native": "Uma cadeira, quatro cadeiras."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ con i tuoi genitori?",
+      "native": "Você mora com seus pais?",
+      "options": [
+        "abiti",
+        "abita",
+        "abito"
+      ],
+      "accepted": [
+        "abiti"
+      ],
+      "traps": [
+        {
+          "match": "abita",
+          "note": "Com tu: abiti."
+        },
+        {
+          "match": "abito",
+          "note": "Abito é “eu moro”."
+        }
+      ],
+      "why": {
+        "rule": "Abitare (morar): abito, abiti, abita, abitiamo, abitate, abitano.",
+        "example": {
+          "target": "Dove abiti?",
+          "native": "Onde você mora?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Le sedie sono nere” quer dizer:",
+      "answer": "as cadeiras são pretas",
+      "wrong": [
+        {
+          "text": "as cadeiras são novas",
+          "note": "Nere é pretas."
+        },
+        {
+          "text": "as camas são pretas",
+          "note": "Sedie são cadeiras."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "Le sedie sono blu.",
+          "native": "As cadeiras são azuis."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Nel é a junção de:",
+      "answer": "in + il",
+      "wrong": [
+        {
+          "text": "in + la",
+          "note": "Seria nella."
+        },
+        {
+          "text": "di + il",
+          "note": "Seria del."
+        }
+      ],
+      "why": {
+        "rule": "In e su se juntam ao artigo: nel, nella, sul, sulla.",
+        "example": {
+          "target": "Le chiavi sono nella borsa.",
+          "native": "As chaves estão na bolsa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Para perguntar onde fica o banheiro:",
+      "answer": "Dov'è il bagno?",
+      "wrong": [
+        {
+          "text": "Dove sono il bagno?",
+          "note": "Um só: dov'è."
+        },
+        {
+          "text": "C'è il bagno dove?",
+          "note": "Ordem pouco natural."
+        }
+      ],
+      "why": {
+        "rule": "Dov'è pergunta por uma coisa; dove sono, por várias.",
+        "example": {
+          "target": "Dove sono le chiavi?",
+          "native": "Onde estão as chaves?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "C'è due finestre.",
+      "native": "Há duas janelas.",
+      "accepted": [
+        "Ci sono due finestre"
+      ],
+      "traps": [
+        {
+          "match": "Ci sono due finestri",
+          "note": "Finestra é feminino: finestre."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "C'è un divano.",
+          "native": "Há um sofá."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il gatto è sotto del letto.",
+      "native": "O gato está embaixo da cama.",
+      "accepted": [
+        "Il gatto è sotto il letto",
+        "Il gatto è sotto al letto"
+      ],
+      "traps": [
+        {
+          "match": "Il gatto è sotto di letto",
+          "note": "Sotto il letto."
+        }
+      ],
+      "why": {
+        "rule": "Para localizar: su (sobre), sotto (embaixo), dietro (atrás), davanti a (na frente de).",
+        "example": {
+          "target": "La sedia è dietro la porta.",
+          "native": "A cadeira está atrás da porta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le porte sono bianco.",
+      "native": "As portas são brancas.",
+      "accepted": [
+        "Le porte sono bianche"
+      ],
+      "traps": [
+        {
+          "match": "Le porte sono bianchi",
+          "note": "Feminino plural: bianche."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "Il divano è rosso.",
+          "native": "O sofá é vermelho."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há três janelas.",
+      "tokens": [
+        "Ci",
+        "sono",
+        "tre",
+        "finestre",
+        "c'è",
+        "tra",
+        "finestra"
+      ],
+      "accepted": [
+        "Ci sono tre finestre"
+      ],
+      "traps": [
+        {
+          "match": "C'è tre finestre",
+          "note": "Plural: ci sono."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Ci sono due camere.",
+          "native": "Há dois quartos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "A bolsa está atrás da porta.",
+      "tokens": [
+        "La",
+        "borsa",
+        "è",
+        "dietro",
+        "la",
+        "porta",
+        "il",
+        "davanti",
+        "sono"
+      ],
+      "accepted": [
+        "La borsa è dietro la porta"
+      ],
+      "traps": [
+        {
+          "match": "La borsa è davanti la porta",
+          "note": "Atrás: dietro."
+        }
+      ],
+      "why": {
+        "rule": "Para localizar: su (sobre), sotto (embaixo), dietro (atrás), davanti a (na frente de).",
+        "example": {
+          "target": "Il libro è sul tavolo.",
+          "native": "O livro está sobre a mesa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Moramos no centro.",
+      "tokens": [
+        "Abitiamo",
+        "in",
+        "centro",
+        "abitano",
+        "nel",
+        "su"
+      ],
+      "accepted": [
+        "Abitiamo in centro"
+      ],
+      "traps": [
+        {
+          "match": "Abitano in centro",
+          "note": "Nós: abitiamo."
+        }
+      ],
+      "why": {
+        "rule": "Abitare (morar): abito, abiti, abita, abitiamo, abitate, abitano.",
+        "example": {
+          "target": "Abitiamo al terzo piano.",
+          "native": "Moramos no terceiro andar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não há varanda.",
+      "accepted": [
+        "Non c'è {il|un} balcone"
+      ],
+      "traps": [
+        {
+          "match": "Non ci sono il balcone",
+          "note": "Singular: c'è."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Non c'è il balcone.",
+          "native": "Não tem varanda."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Onde estão os livros?",
+      "accepted": [
+        "Dove sono i libri"
+      ],
+      "traps": [
+        {
+          "match": "Dov'è i libri",
+          "note": "Plural: dove sono."
+        }
+      ],
+      "why": {
+        "rule": "Dov'è pergunta por uma coisa; dove sono, por várias.",
+        "example": {
+          "target": "Dov'è la mia borsa?",
+          "native": "Onde está minha bolsa?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O armário é amarelo.",
+      "accepted": [
+        "L'armadio è giallo"
+      ],
+      "traps": [
+        {
+          "match": "L'armadio è gialla",
+          "note": "Armadio é masculino."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "La porta è bianca.",
+          "native": "A porta é branca."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Procurando casa.",
+      "lines": [
+        {
+          "who": "Agente",
+          "text": "La casa ha due bagni."
+        }
+      ],
+      "answer": "Perfetto. E c'è un garage?",
+      "wrong": [
+        {
+          "text": "Perfetto. E ci sono un garage?",
+          "note": "Singular: c'è."
+        },
+        {
+          "text": "Perfetto garage il dove c'è.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Agente",
+        "text": "Purtroppo no."
+      },
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "C'è un divano.",
+          "native": "Há um sofá."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No ônibus.",
+      "lines": [
+        {
+          "who": "Signora",
+          "text": "Lei abita qui?"
+        }
+      ],
+      "answer": "Sì, abito in questa via.",
+      "wrong": [
+        {
+          "text": "Sì, abita in questa via.",
+          "note": "Falando de si: abito."
+        },
+        {
+          "text": "Sì, sono abitare qui.",
+          "note": "Não forma frase."
+        }
+      ],
+      "followUp": {
+        "who": "Signora",
+        "text": "Allora siamo vicini!"
+      },
+      "why": {
+        "rule": "Abitare (morar): abito, abiti, abita, abitiamo, abitate, abitano.",
+        "example": {
+          "target": "Abito in centro.",
+          "native": "Moro no centro."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Mia sorella abita al quarto piano senza ascensore.",
+      "accepted": [
+        "{Minha|A minha} irmã mora no quarto andar sem elevador"
+      ],
+      "traps": [
+        {
+          "match": "Minha irmã mora no quinto andar",
+          "note": "Quarto é “quarto”, o número 4."
+        }
+      ],
+      "why": {
+        "rule": "Abitare (morar): abito, abiti, abita, abitiamo, abitate, abitano.",
+        "example": {
+          "target": "Dove abiti?",
+          "native": "Onde você mora?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La tazza è sul tavolo, vicino al computer.",
+      "accepted": [
+        "A {xícara|caneca} {está|fica} {na|em cima da|sobre a} mesa, perto do computador"
+      ],
+      "traps": [
+        {
+          "match": "A xícara está embaixo da mesa",
+          "note": "Sul: em cima."
+        }
+      ],
+      "why": {
+        "rule": "Para localizar: su (sobre), sotto (embaixo), dietro (atrás), davanti a (na frente de).",
+        "example": {
+          "target": "Il gatto è sotto il letto.",
+          "native": "O gato está embaixo da cama."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "In bagno c'è la doccia ma non c'è la vasca.",
+      "question": "O que o banheiro tem?",
+      "answer": "Chuveiro",
+      "wrong": [
+        {
+          "text": "Banheira",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Os dois",
+          "note": "Só o chuveiro."
+        }
+      ],
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Ci sono due camere.",
+          "native": "Há dois quartos."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dov'è il telecomando? Come sempre, tra i cuscini del divano.",
+      "question": "Onde está o controle remoto?",
+      "answer": "Entre as almofadas do sofá",
+      "wrong": [
+        {
+          "text": "Na mesa",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Embaixo da cama",
+          "note": "Fala-se do sofá."
+        }
+      ],
+      "why": {
+        "rule": "Dov'è pergunta por uma coisa; dove sono, por várias.",
+        "example": {
+          "target": "Dov'è il bagno?",
+          "native": "Onde fica o banheiro?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Per la festa servono dieci sedie, ma ne abbiamo solo cinque.",
+      "question": "Quantas cadeiras faltam?",
+      "answer": "Cinco",
+      "wrong": [
+        {
+          "text": "Dez",
+          "note": "Dez é o total necessário."
+        },
+        {
+          "text": "Nenhuma",
+          "note": "Há só cinco."
+        }
+      ],
+      "why": {
+        "rule": "Plural: -o vira -i, -a vira -e, -e vira -i.",
+        "example": {
+          "target": "La chiave, le chiavi.",
+          "native": "A chave, as chaves."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La mia cucina è bianca e verde.",
+      "native": "Minha cozinha é branca e verde.",
+      "accepted": [
+        "La mia cucina è bianca e verde."
+      ],
+      "traps": [
+        {
+          "match": "La mia cugina è bianca e verde",
+          "note": "Cucina é “cozinha”."
+        }
+      ],
+      "why": {
+        "rule": "As cores concordam; blu, rosa e viola não mudam.",
+        "example": {
+          "target": "Le sedie sono blu.",
+          "native": "As cadeiras são azuis."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il giornale è davanti alla televisione.",
+      "native": "O jornal está na frente da televisão.",
+      "accepted": [
+        "Il giornale è davanti alla televisione."
+      ],
+      "traps": [
+        {
+          "match": "Il giornale è davanti alla stazione",
+          "note": "Televisione é “televisão”."
+        }
+      ],
+      "why": {
+        "rule": "Para localizar: su (sobre), sotto (embaixo), dietro (atrás), davanti a (na frente de).",
+        "example": {
+          "target": "La sedia è dietro la porta.",
+          "native": "A cadeira está atrás da porta."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La camera dei bambini è accanto alla mia.",
+      "native": "O quarto das crianças é ao lado do meu.",
+      "accepted": [
+        "La camera dei bambini è accanto alla mia."
+      ],
+      "traps": [
+        {
+          "match": "La camera dei bambini è davanti alla mia",
+          "note": "Accanto é “ao lado”."
+        }
+      ],
+      "why": {
+        "rule": "A e di se juntam ao artigo: al, alla, del, della.",
+        "example": {
+          "target": "La lampada è vicino al letto.",
+          "native": "A luminária está perto da cama."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "C'è qualcuno in casa?",
+      "native": "Tem alguém em casa?",
+      "why": {
+        "rule": "C'è indica uma coisa; ci sono, várias.",
+        "example": {
+          "target": "Non c'è il balcone.",
+          "native": "Não tem varanda."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La farmacia è vicino al supermercato.",
+      "native": "A farmácia fica perto do supermercado.",
+      "why": {
+        "rule": "A e di se juntam ao artigo: al, alla, del, della.",
+        "example": {
+          "target": "Il bagno è accanto alla cucina.",
+          "native": "O banheiro está ao lado da cozinha."
+        }
+      }
+    }
+  ]
+}

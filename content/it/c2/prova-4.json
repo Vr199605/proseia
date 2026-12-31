@@ -1,0 +1,838 @@
+{
+  "id": "it-c2-p4",
+  "lang": "it",
+  "level": "c2",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-c2-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Decreto",
+      "text": "Il beneficio è esteso, in via transitoria, ai lavoratori autonomi.",
+      "question": "Como é a extensão?",
+      "answer": "Provisória",
+      "wrong": [
+        {
+          "text": "Permanente",
+          "note": "É transitória."
+        },
+        {
+          "text": "Negada",
+          "note": "Foi estendido."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas jurídicas têm equivalentes simples.",
+        "example": {
+          "target": "in ottemperanza a",
+          "native": "em cumprimento a"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbale",
+      "text": "Constatata l'assenza del numero legale, la seduta è rinviata.",
+      "question": "Por que adiaram?",
+      "answer": "Faltou quórum",
+      "wrong": [
+        {
+          "text": "Faltou número de lei",
+          "note": "Numero legale é quórum."
+        },
+        {
+          "text": "Faltou a sala",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O particípio absoluto resume uma oração.",
+        "example": {
+          "target": "Decorsi i termini.",
+          "native": "Decorridos os prazos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "I cani sono ammessi purché al guinzaglio; fanno eccezione i cani guida.",
+      "question": "Qual cão pode ficar solto?",
+      "answer": "O cão-guia",
+      "wrong": [
+        {
+          "text": "Qualquer um",
+          "note": "Precisa de coleira."
+        },
+        {
+          "text": "Nenhum",
+          "note": "Há exceção."
+        }
+      ],
+      "why": {
+        "rule": "Salvo, fatto salvo e a meno che delimitam.",
+        "example": {
+          "target": "Fatti salvi i diritti dei terzi.",
+          "native": "Ressalvados os direitos de terceiros."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "In parole povere: se non paga entro venerdì, l'acqua verrà staccata.",
+      "question": "O que acontece sem pagamento?",
+      "answer": "Corte de água",
+      "wrong": [
+        {
+          "text": "Multa em dobro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Nada",
+          "note": "Há consequência."
+        }
+      ],
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Le scriviamo per avvisarLa.",
+          "native": "Escrevemos para avisá-lo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il ___ chiede di essere ammesso al concorso.",
+      "native": "O abaixo-assinado requer admissão no concurso.",
+      "options": [
+        "sottoscritto",
+        "sottoscrivente di",
+        "suddetto"
+      ],
+      "accepted": [
+        "sottoscritto"
+      ],
+      "traps": [
+        {
+          "match": "sottoscrivente di",
+          "note": "A fórmula é il sottoscritto."
+        },
+        {
+          "match": "suddetto",
+          "note": "Suddetto é o já citado."
+        }
+      ],
+      "why": {
+        "rule": "Il sottoscritto, codesto e suddetto são de formulário.",
+        "example": {
+          "target": "La suddetta somma.",
+          "native": "A referida quantia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ scaduta la carta d'identità, non ha potuto votare.",
+      "native": "Estando vencida a identidade, não pôde votar.",
+      "options": [
+        "Essendo",
+        "Avendo",
+        "Stando"
+      ],
+      "accepted": [
+        "Essendo"
+      ],
+      "traps": [
+        {
+          "match": "Avendo",
+          "note": "Scadere usa essere."
+        },
+        {
+          "match": "Stando",
+          "note": "Não forma o gerúndio composto."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio burocrático se desdobra.",
+        "example": {
+          "target": "Visto che il termine è scaduto.",
+          "native": "Já que o prazo venceu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il non ___ pagato comporta la sospensione.",
+      "native": "O não ter pago acarreta a suspensão.",
+      "options": [
+        "aver",
+        "essere",
+        "ha"
+      ],
+      "accepted": [
+        "aver"
+      ],
+      "traps": [
+        {
+          "match": "essere",
+          "note": "Pagare usa avere."
+        },
+        {
+          "match": "ha",
+          "note": "Pede infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Il, nel e con mais infinitivo formam estilo nominal.",
+        "example": {
+          "target": "Con l'entrare in vigore.",
+          "native": "Com a entrada em vigor."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Per favore, ___ il modulo in stampatello. (Lei)",
+      "native": "Por favor, preencha o formulário em letra de forma.",
+      "options": [
+        "compili",
+        "compila",
+        "compilare"
+      ],
+      "accepted": [
+        "compili"
+      ],
+      "traps": [
+        {
+          "match": "compila",
+          "note": "É a forma com tu."
+        },
+        {
+          "match": "compilare",
+          "note": "Falta conjugar."
+        }
+      ],
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Può fare ricorso.",
+          "native": "Pode recorrer."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Pur avendo ragione, tacque” significa:",
+      "answer": "embora tivesse razão, calou",
+      "wrong": [
+        {
+          "text": "como tinha razão, calou",
+          "note": "Pur é concessivo."
+        },
+        {
+          "text": "para ter razão, calou",
+          "note": "Não é finalidade."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio burocrático se desdobra.",
+        "example": {
+          "target": "Pur avendo pagato.",
+          "native": "Mesmo tendo pago."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Con l'entrare in vigore della norma” é:",
+      "answer": "com a entrada em vigor da norma",
+      "wrong": [
+        {
+          "text": "entrando no vigor físico",
+          "note": "É fórmula jurídica."
+        },
+        {
+          "text": "antes da norma",
+          "note": "É quando ela vigora."
+        }
+      ],
+      "why": {
+        "rule": "Il, nel e con mais infinitivo formam estilo nominal.",
+        "example": {
+          "target": "Nel ringraziarLa, porgiamo saluti.",
+          "native": "Ao agradecer-lhe, saudamos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Il candidato esibirà un documento” num edital indica:",
+      "answer": "uma obrigação",
+      "wrong": [
+        {
+          "text": "uma previsão incerta",
+          "note": "É norma."
+        },
+        {
+          "text": "um pedido opcional",
+          "note": "É dever."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante e futuro dão ordens impessoais.",
+        "example": {
+          "target": "Il richiedente allegherà copia.",
+          "native": "O requerente anexará cópia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sentito le parti, il giudice decide.",
+      "native": "Ouvidas as partes, o juiz decide.",
+      "accepted": [
+        "Sentite le parti, il giudice decide"
+      ],
+      "traps": [
+        {
+          "match": "Sentiti le parti, il giudice decide",
+          "note": "Le parti é feminino."
+        }
+      ],
+      "why": {
+        "rule": "O particípio absoluto resume uma oração.",
+        "example": {
+          "target": "Esaminata la domanda.",
+          "native": "Examinado o pedido."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "In ottemperanza della legge, chiudiamo.",
+      "native": "Em cumprimento à lei, fechamos.",
+      "accepted": [
+        "In ottemperanza alla legge, chiudiamo"
+      ],
+      "traps": [
+        {
+          "match": "In ottemperanza con legge, chiudiamo",
+          "note": "Ottemperanza a."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas jurídicas têm equivalentes simples.",
+        "example": {
+          "target": "in deroga a",
+          "native": "em exceção a"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Deve recare allo sportello.",
+      "native": "Deve ir ao guichê.",
+      "accepted": [
+        "Deve recarsi allo sportello",
+        "Deve andare allo sportello"
+      ],
+      "traps": [
+        {
+          "match": "Deve recarsi nello sportello",
+          "note": "Allo sportello."
+        }
+      ],
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Deve pagare entro lunedì.",
+          "native": "Deve pagar até segunda."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Entra-se mediante apresentação de documento.",
+      "tokens": [
+        "Si",
+        "entra",
+        "previa",
+        "esibizione",
+        "di",
+        "un",
+        "documento",
+        "previo",
+        "mostrare"
+      ],
+      "accepted": [
+        "Si entra previa esibizione di un documento"
+      ],
+      "traps": [
+        {
+          "match": "Si entra previo esibizione di un documento",
+          "note": "Previa concorda com esibizione."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas jurídicas têm equivalentes simples.",
+        "example": {
+          "target": "ai sensi dell'articolo 5",
+          "native": "nos termos do artigo 5"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "O serviço é gratuito desde que se inscreva.",
+      "tokens": [
+        "Il",
+        "servizio",
+        "è",
+        "gratuito",
+        "purché",
+        "si",
+        "iscriva",
+        "perché",
+        "iscrive"
+      ],
+      "accepted": [
+        "Il servizio è gratuito purché si iscriva"
+      ],
+      "traps": [
+        {
+          "match": "Il servizio è gratuito purché si iscrive",
+          "note": "Conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Salvo, fatto salvo e a meno che delimitam.",
+        "example": {
+          "target": "A meno che non si opponga.",
+          "native": "A menos que se oponha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Já que o prazo venceu, arquivamos o processo.",
+      "tokens": [
+        "Visto",
+        "che",
+        "il",
+        "termine",
+        "è",
+        "scaduto",
+        "archiviamo",
+        "la",
+        "pratica",
+        "ha",
+        "poiché"
+      ],
+      "accepted": [
+        "Visto che il termine è scaduto archiviamo la pratica"
+      ],
+      "traps": [
+        {
+          "match": "Visto che il termine ha scaduto archiviamo la pratica",
+          "note": "Scadere usa essere."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio burocrático se desdobra.",
+        "example": {
+          "target": "Essendo scaduto il termine.",
+          "native": "Estando vencido o prazo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não responder é uma falta de respeito.",
+      "accepted": [
+        "{Il non rispondere|Non rispondere} è una mancanza di rispetto"
+      ],
+      "traps": [
+        {
+          "match": "Il non rispondere è un mancanza di rispetto",
+          "note": "Una mancanza."
+        }
+      ],
+      "why": {
+        "rule": "Il, nel e con mais infinitivo formam estilo nominal.",
+        "example": {
+          "target": "Il non aver risposto.",
+          "native": "O não ter respondido."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Assinado o contrato, fomos comemorar.",
+      "accepted": [
+        "Firmato il contratto{,|} siamo andati a festeggiare"
+      ],
+      "traps": [
+        {
+          "match": "Firmata il contratto, siamo andati a festeggiare",
+          "note": "Contratto é masculino."
+        }
+      ],
+      "why": {
+        "rule": "O particípio absoluto resume uma oração.",
+        "example": {
+          "target": "Sentite le parti.",
+          "native": "Ouvidas as partes."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A referida pessoa não compareceu.",
+      "accepted": [
+        "La {suddetta|predetta} persona non si è presentata"
+      ],
+      "traps": [
+        {
+          "match": "La suddetto persona non si è presentata",
+          "note": "Concordância."
+        }
+      ],
+      "why": {
+        "rule": "Il sottoscritto, codesto e suddetto são de formulário.",
+        "example": {
+          "target": "Il sottoscritto chiede.",
+          "native": "O abaixo-assinado requer."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No telefone.",
+      "lines": [
+        {
+          "who": "Utente",
+          "text": "Entro quando devo fare ricorso?"
+        }
+      ],
+      "answer": "Entro sessanta giorni dalla notifica.",
+      "wrong": [
+        {
+          "text": "Ricorso giorni notifica domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Da sessanta entro di notificare.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Utente",
+        "text": "Annoto."
+      },
+      "why": {
+        "rule": "Fórmulas jurídicas têm equivalentes simples.",
+        "example": {
+          "target": "in ottemperanza a",
+          "native": "em cumprimento a"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ajudando a avó.",
+      "lines": [
+        {
+          "who": "Nonna",
+          "text": "Cosa vuole questa lettera?"
+        }
+      ],
+      "answer": "In sostanza, che tu confermi l'indirizzo.",
+      "wrong": [
+        {
+          "text": "Lettera indirizzo confermare domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Sostanza è chimica di lettera.",
+          "note": "Aqui é em resumo."
+        }
+      ],
+      "followUp": {
+        "who": "Nonna",
+        "text": "Tutto qui?"
+      },
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Le scriviamo per avvisarLa.",
+          "native": "Escrevemos para avisá-lo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Fatte salve le festività, lo sportello è aperto ogni giorno.",
+      "accepted": [
+        "{Exceto|Salvo|À exceção dos|Com exceção dos} {os feriados|feriados}{,|} o guichê {está aberto|fica aberto|abre} todos os dias"
+      ],
+      "traps": [
+        {
+          "match": "Feitas as festas, o guichê abre",
+          "note": "Fatto salvo é exceto."
+        }
+      ],
+      "why": {
+        "rule": "Salvo, fatto salvo e a meno che delimitam.",
+        "example": {
+          "target": "Salvo diverso accordo.",
+          "native": "Salvo acordo diverso."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "È vietato l'accesso ai non addetti ai lavori.",
+      "accepted": [
+        "{É proibida a entrada|É proibido o acesso|Entrada proibida|Acesso proibido} {a|para} {pessoas não autorizadas|estranhos ao serviço|quem não trabalha no local|não autorizados}"
+      ],
+      "traps": [
+        {
+          "match": "É vetado o trabalho aos adultos",
+          "note": "Addetti ai lavori: pessoal autorizado."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante e futuro dão ordens impessoais.",
+        "example": {
+          "target": "Si prega di attendere.",
+          "native": "Pede-se para aguardar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La scrivente società comunica che la predetta fattura è stata emessa per errore e va considerata nulla.",
+      "question": "O que fazer com a fatura?",
+      "answer": "Desconsiderar",
+      "wrong": [
+        {
+          "text": "Pagar",
+          "note": "É nula."
+        },
+        {
+          "text": "Reenviar",
+          "note": "Não se pede."
+        }
+      ],
+      "why": {
+        "rule": "Il sottoscritto, codesto e suddetto são de formulário.",
+        "example": {
+          "target": "Codesto ufficio.",
+          "native": "Essa repartição."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si avvisa la gentile clientela che gli sportelli chiuderanno alle dodici per assemblea sindacale.",
+      "question": "Por que fecham ao meio-dia?",
+      "answer": "Assembleia do sindicato",
+      "wrong": [
+        {
+          "text": "Almoço",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Feriado",
+          "note": "É assembleia."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante e futuro dão ordens impessoais.",
+        "example": {
+          "target": "È fatto obbligo di esporre.",
+          "native": "É obrigatório expor."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Lasci perdere il linguaggio dell'ufficio: in pratica le restituiscono i soldi, ma solo se lo chiede lei.",
+      "question": "O que é preciso fazer?",
+      "answer": "Pedir a devolução",
+      "wrong": [
+        {
+          "text": "Esperar, é automático",
+          "note": "Só se pedir."
+        },
+        {
+          "text": "Pagar uma taxa",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Può fare ricorso.",
+          "native": "Pode recorrer."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non avendo ricevuto risposta, abbiamo scritto di nuovo.",
+      "native": "Não tendo recebido resposta, escrevemos de novo.",
+      "accepted": [
+        "Non avendo ricevuto risposta, abbiamo scritto di nuovo."
+      ],
+      "traps": [
+        {
+          "match": "Non avendo ricevuto risposta, abbiamo iscritto di nuovo",
+          "note": "Scritto é escrito."
+        }
+      ],
+      "why": {
+        "rule": "O gerúndio burocrático se desdobra.",
+        "example": {
+          "target": "Visto che il termine è scaduto.",
+          "native": "Já que o prazo venceu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'istanza è stata accolta senza riserve.",
+      "native": "O requerimento foi aceito sem reservas.",
+      "accepted": [
+        "L'istanza è stata accolta senza riserve."
+      ],
+      "traps": [
+        {
+          "match": "L'istanza è stata colta senza riserve",
+          "note": "Accolta é aceita."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas jurídicas têm equivalentes simples.",
+        "example": {
+          "target": "in deroga a",
+          "native": "em exceção a"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il foro competente è indicato all'ultima pagina.",
+      "native": "O foro competente está indicado na última página.",
+      "accepted": [
+        "Il foro competente è indicato all'ultima pagina."
+      ],
+      "traps": [
+        {
+          "match": "Il foro competente è indicato all'ultima pagella",
+          "note": "Pagina é página."
+        }
+      ],
+      "why": {
+        "rule": "Salvo, fatto salvo e a meno che delimitam.",
+        "example": {
+          "target": "Fatti salvi i diritti dei terzi.",
+          "native": "Ressalvados os direitos de terceiros."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "In altre parole, deve pagare.",
+      "native": "Em outras palavras, o senhor tem que pagar.",
+      "why": {
+        "rule": "Escrever claro: verbo ativo e frase curta.",
+        "example": {
+          "target": "Deve pagare entro lunedì.",
+          "native": "Deve pagar até segunda."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Stando così le cose, rinuncio.",
+      "native": "Sendo assim, desisto.",
+      "why": {
+        "rule": "O gerúndio burocrático se desdobra.",
+        "example": {
+          "target": "Pur avendo pagato.",
+          "native": "Mesmo tendo pago."
+        }
+      }
+    }
+  ]
+}

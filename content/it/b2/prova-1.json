@@ -1,0 +1,834 @@
+{
+  "id": "it-b2-p1",
+  "lang": "it",
+  "level": "b2",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "it-b2-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Targa",
+      "text": "Qui nacque il maestro liutaio che costruì violini per mezzo secolo.",
+      "question": "O que ele fazia?",
+      "answer": "Violinos",
+      "wrong": [
+        {
+          "text": "Sinos",
+          "note": "Liutaio faz instrumentos de corda."
+        },
+        {
+          "text": "Móveis",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Passato remoto: fato concluído e distante, comum em livros e biografias.",
+        "example": {
+          "target": "Nacque in un piccolo paese.",
+          "native": "Nasceu num pequeno povoado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Scheda",
+      "text": "Si trasferì a Genova; pochi anni dopo tornò al paese e aprì un forno.",
+      "question": "O que abriu ao voltar?",
+      "answer": "Uma padaria",
+      "wrong": [
+        {
+          "text": "Uma escola",
+          "note": "Forno aqui é padaria."
+        },
+        {
+          "text": "Um porto",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Marcadores de narrativa: allora, in seguito, pochi anni dopo, da quel giorno.",
+        "example": {
+          "target": "Da quel giorno non smise più.",
+          "native": "Desde aquele dia não parou mais."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Memoria",
+      "text": "Continuò a remare finché non vide le luci della costa.",
+      "question": "Até quando remou?",
+      "answer": "Até ver as luzes da costa",
+      "wrong": [
+        {
+          "text": "Até amanhecer",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Não remou",
+          "note": "Remou."
+        }
+      ],
+      "why": {
+        "rule": "Finché non significa até que.",
+        "example": {
+          "target": "Studiò finché non si laureò.",
+          "native": "Estudou até se formar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Nei romanzi il passato remoto è frequente; nelle chiacchiere tra amici del Nord, molto meno.",
+      "question": "Onde o remoto é raro?",
+      "answer": "Nas conversas do Norte",
+      "wrong": [
+        {
+          "text": "Nos romances",
+          "note": "Ali é frequente."
+        },
+        {
+          "text": "Em lugar nenhum",
+          "note": "É raro nas conversas."
+        }
+      ],
+      "why": {
+        "rule": "Na conversa do norte e do centro usa-se mais o passato prossimo.",
+        "example": {
+          "target": "Mio nonno partì nel dopoguerra.",
+          "native": "Meu avô partiu no pós-guerra."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Il treno ___ a mezzanotte. (arrivare)",
+      "native": "O trem chegou à meia-noite.",
+      "options": [
+        "arrivò",
+        "arriverà",
+        "arrivarono"
+      ],
+      "accepted": [
+        "arrivò"
+      ],
+      "traps": [
+        {
+          "match": "arriverà",
+          "note": "Isso é futuro."
+        },
+        {
+          "match": "arrivarono",
+          "note": "Treno é singular."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Venderono la casa.",
+          "native": "Venderam a casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I miei nonni ___ quattro figli. (avere)",
+      "native": "Meus avós tiveram quatro filhos.",
+      "options": [
+        "ebbero",
+        "ebbe",
+        "averono"
+      ],
+      "accepted": [
+        "ebbero"
+      ],
+      "traps": [
+        {
+          "match": "ebbe",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "averono",
+          "note": "Avere é irregular."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Fece il falegname.",
+          "native": "Trabalhou como marceneiro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Io e mia sorella ___ i primi ad arrivare. (essere)",
+      "native": "Eu e minha irmã fomos os primeiros a chegar.",
+      "options": [
+        "fummo",
+        "furono",
+        "fu"
+      ],
+      "accepted": [
+        "fummo"
+      ],
+      "traps": [
+        {
+          "match": "furono",
+          "note": "Noi: fummo."
+        },
+        {
+          "match": "fu",
+          "note": "Sujeito plural."
+        }
+      ],
+      "why": {
+        "rule": "Essere no passato remoto: fui, fosti, fu, fummo, foste, furono.",
+        "example": {
+          "target": "Fu un grande maestro.",
+          "native": "Foi um grande mestre."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Quando la conobbi, ___ vent'anni. (avere, lei)",
+      "native": "Quando a conheci, tinha vinte anos.",
+      "options": [
+        "aveva",
+        "ebbe",
+        "avrà"
+      ],
+      "accepted": [
+        "aveva"
+      ],
+      "traps": [
+        {
+          "match": "ebbe",
+          "note": "Ebbe vent'anni indicaria o momento de completá-los."
+        },
+        {
+          "match": "avrà",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto descreve o cenário; o remoto faz a história avançar.",
+        "example": {
+          "target": "Era povero, ma non si arrese.",
+          "native": "Era pobre, mas não se rendeu."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O passato remoto de “fare” (lui) é:",
+      "answer": "fece",
+      "wrong": [
+        {
+          "text": "facé",
+          "note": "Fare é irregular."
+        },
+        {
+          "text": "feci",
+          "note": "Feci é io."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Ebbe tre figli.",
+          "native": "Teve três filhos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual forma é passato remoto?",
+      "answer": "partì",
+      "wrong": [
+        {
+          "text": "parte",
+          "note": "Isso é presente."
+        },
+        {
+          "text": "partirà",
+          "note": "Futuro."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Lavorò tutta la vita.",
+          "native": "Trabalhou a vida inteira."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Lottò finché poté” quer dizer:",
+      "answer": "lutou enquanto pôde",
+      "wrong": [
+        {
+          "text": "lutou depois que pôde",
+          "note": "Finché é enquanto."
+        },
+        {
+          "text": "não pôde lutar",
+          "note": "Lutou."
+        }
+      ],
+      "why": {
+        "rule": "Finché non significa até que.",
+        "example": {
+          "target": "Aspettarono finché non fece buio.",
+          "native": "Esperaram até escurecer."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le ragazze partì il giorno dopo.",
+      "native": "As moças partiram no dia seguinte.",
+      "accepted": [
+        "Le ragazze partirono il giorno dopo",
+        "Le ragazze sono partite il giorno dopo"
+      ],
+      "traps": [
+        {
+          "match": "Le ragazze partiranno il giorno dopo",
+          "note": "Passado: partirono."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Partirono all'alba.",
+          "native": "Partiram de madrugada."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mio zio vivette sempre in campagna e nascé lì.",
+      "native": "Meu tio sempre viveu no campo e nasceu ali.",
+      "accepted": [
+        "Mio zio visse sempre in campagna e nacque lì",
+        "Mio zio è sempre vissuto in campagna ed è nato lì"
+      ],
+      "traps": [
+        {
+          "match": "Mio zio visse sempre in campagna e nascì lì",
+          "note": "Nascere: nacque."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Visse a lungo a Trieste.",
+          "native": "Viveu muito tempo em Trieste."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Quello fuono giorni felici.",
+      "native": "Aqueles foram dias felizes.",
+      "accepted": [
+        "Quelli furono giorni felici",
+        "Quelli sono stati giorni felici"
+      ],
+      "traps": [
+        {
+          "match": "Quello furono giorni felici",
+          "note": "Plural: quelli."
+        }
+      ],
+      "why": {
+        "rule": "Essere no passato remoto: fui, fosti, fu, fummo, foste, furono.",
+        "example": {
+          "target": "Furono anni difficili.",
+          "native": "Foram anos difíceis."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Teve uma grande ideia.",
+      "tokens": [
+        "Ebbe",
+        "una",
+        "grande",
+        "idea",
+        "avé",
+        "avrà"
+      ],
+      "accepted": [
+        "Ebbe una grande idea"
+      ],
+      "traps": [
+        {
+          "match": "Avé una grande idea",
+          "note": "Irregular: ebbe."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Fece il falegname.",
+          "native": "Trabalhou como marceneiro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Trabalhou a vida inteira no porto.",
+      "tokens": [
+        "Lavorò",
+        "tutta",
+        "la",
+        "vita",
+        "al",
+        "porto",
+        "lavora",
+        "nel"
+      ],
+      "accepted": [
+        "Lavorò tutta la vita al porto"
+      ],
+      "traps": [
+        {
+          "match": "Lavora tutta la vita al porto",
+          "note": "Passado: lavorò."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Venderono la casa.",
+          "native": "Venderam a casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Era pobre, mas estudou muito.",
+      "tokens": [
+        "Era",
+        "povero",
+        "ma",
+        "studiò",
+        "molto",
+        "studia",
+        "sarà"
+      ],
+      "accepted": [
+        "Era povero ma studiò molto"
+      ],
+      "traps": [
+        {
+          "match": "Sarà povero ma studiò molto",
+          "note": "Cenário passado: era."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto descreve o cenário; o remoto faz a história avançar.",
+        "example": {
+          "target": "Pioveva quando arrivarono.",
+          "native": "Chovia quando chegaram."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ele nasceu no século passado.",
+      "accepted": [
+        "Nacque nel secolo scorso",
+        "È nato nel secolo scorso"
+      ],
+      "traps": [
+        {
+          "match": "Nascé nel secolo scorso",
+          "note": "Irregular: nacque."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Ebbe tre figli.",
+          "native": "Teve três filhos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Poucos anos depois, voltaram.",
+      "accepted": [
+        "Pochi anni dopo{,|} {tornarono|sono tornati|sono tornate|ritornarono}"
+      ],
+      "traps": [
+        {
+          "match": "Pochi anni prima, tornarono",
+          "note": "Depois: dopo."
+        }
+      ],
+      "why": {
+        "rule": "Marcadores de narrativa: allora, in seguito, pochi anni dopo, da quel giorno.",
+        "example": {
+          "target": "In seguito si trasferì.",
+          "native": "Em seguida se mudou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Esperou até o trem chegar.",
+      "accepted": [
+        "{Aspettò|Ha aspettato} finché non {arrivò|è arrivato} il treno",
+        "{Aspettò|Ha aspettato} finché il treno non {arrivò|è arrivato}"
+      ],
+      "traps": [
+        {
+          "match": "Aspettò fino non arrivò il treno",
+          "note": "Até que: finché non."
+        }
+      ],
+      "why": {
+        "rule": "Finché non significa até que.",
+        "example": {
+          "target": "Lottò finché poté.",
+          "native": "Lutou enquanto pôde."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Guia e turista.",
+      "lines": [
+        {
+          "who": "Turista",
+          "text": "Chi costruì questo ponte?"
+        }
+      ],
+      "answer": "Lo costruirono gli abitanti del paese, dopo l'alluvione.",
+      "wrong": [
+        {
+          "text": "Lo costruirà domani il paese passato.",
+          "note": "Tempo e frase sem sentido."
+        },
+        {
+          "text": "Costruii il ponte chi.",
+          "note": "Pergunta, não resposta."
+        }
+      ],
+      "followUp": {
+        "who": "Turista",
+        "text": "Incredibile."
+      },
+      "why": {
+        "rule": "Passato remoto: fato concluído e distante, comum em livros e biografias.",
+        "example": {
+          "target": "Studiò a Bologna.",
+          "native": "Estudou em Bolonha."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o avô.",
+      "lines": [
+        {
+          "who": "Figlio",
+          "text": "Il nonno fu davvero marinaio?"
+        }
+      ],
+      "answer": "Sì, fu imbarcato per quasi dieci anni.",
+      "wrong": [
+        {
+          "text": "Sì, fui lui marinaio tu.",
+          "note": "Pessoa errada."
+        },
+        {
+          "text": "Sì, sarà marinaio allora.",
+          "note": "Futuro não cabe."
+        }
+      ],
+      "followUp": {
+        "who": "Figlio",
+        "text": "Non lo sapevo."
+      },
+      "why": {
+        "rule": "Essere no passato remoto: fui, fosti, fu, fummo, foste, furono.",
+        "example": {
+          "target": "Fummo i primi.",
+          "native": "Fomos os primeiros."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Arrivarono senza un soldo.",
+      "accepted": [
+        "{Eles |}chegaram sem {um centavo|um tostão|dinheiro|um vintém|nenhum dinheiro}"
+      ],
+      "traps": [
+        {
+          "match": "Chegarão com dinheiro",
+          "note": "Senza é sem."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Lavorò tutta la vita.",
+          "native": "Trabalhou a vida inteira."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Disse che non sarebbe mai tornato.",
+      "accepted": [
+        "{Ele |}disse que {nunca voltaria|não voltaria nunca|jamais voltaria|nunca mais voltaria|não voltaria jamais}"
+      ],
+      "traps": [
+        {
+          "match": "Disse que voltaria logo",
+          "note": "Mai é nunca."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Visse a lungo a Trieste.",
+          "native": "Viveu muito tempo em Trieste."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il medico condotto visitò per quarant'anni le famiglie della valle, spesso a piedi.",
+      "question": "Como visitava muitas vezes?",
+      "answer": "A pé",
+      "wrong": [
+        {
+          "text": "De carro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A cavalo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Passato remoto: fato concluído e distante, comum em livros e biografias.",
+        "example": {
+          "target": "Scrisse molti libri.",
+          "native": "Escreveu muitos livros."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Prima fece il muratore, poi il cuoco e in seguito aprì un albergo.",
+      "question": "O que fez por último?",
+      "answer": "Abriu um hotel",
+      "wrong": [
+        {
+          "text": "Foi pedreiro",
+          "note": "Foi o primeiro."
+        },
+        {
+          "text": "Foi cozinheiro",
+          "note": "Foi o segundo."
+        }
+      ],
+      "why": {
+        "rule": "Marcadores de narrativa: allora, in seguito, pochi anni dopo, da quel giorno.",
+        "example": {
+          "target": "Pochi anni dopo tornò.",
+          "native": "Poucos anos depois voltou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Furono le donne a riaprire la biblioteca.",
+      "question": "Quem reabriu a biblioteca?",
+      "answer": "As mulheres",
+      "wrong": [
+        {
+          "text": "O prefeito",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Os alunos",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Essere no passato remoto: fui, fosti, fu, fummo, foste, furono.",
+        "example": {
+          "target": "Fu un grande maestro.",
+          "native": "Foi um grande mestre."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Cantarono fino all'alba.",
+      "native": "Cantaram até o amanhecer.",
+      "accepted": [
+        "Cantarono fino all'alba."
+      ],
+      "traps": [
+        {
+          "match": "Cantarono fino all'alta",
+          "note": "Alba é amanhecer."
+        }
+      ],
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Partirono all'alba.",
+          "native": "Partiram de madrugada."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non volle mai parlare di quegli anni.",
+      "native": "Nunca quis falar daqueles anos.",
+      "accepted": [
+        "Non volle mai parlare di quegli anni."
+      ],
+      "traps": [
+        {
+          "match": "Non volle mai parlare di quegli anelli",
+          "note": "Anni são anos."
+        }
+      ],
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Fece il falegname.",
+          "native": "Trabalhou como marceneiro."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Faceva un freddo terribile e nessuno uscì.",
+      "native": "Fazia um frio terrível e ninguém saiu.",
+      "accepted": [
+        "Faceva un freddo terribile e nessuno uscì."
+      ],
+      "traps": [
+        {
+          "match": "Faceva un freddo terribile e qualcuno uscì",
+          "note": "Nessuno é ninguém."
+        }
+      ],
+      "why": {
+        "rule": "O imperfetto descreve o cenário; o remoto faz a história avançar.",
+        "example": {
+          "target": "Abitava solo finché non incontrò Ada.",
+          "native": "Morava só até conhecer Ada."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Lasciarono tutto e ricominciarono da capo.",
+      "native": "Deixaram tudo e recomeçaram do zero.",
+      "why": {
+        "rule": "Regulares na 3ª pessoa: -ò, -é e -ì; no plural, -arono, -erono, -irono.",
+        "example": {
+          "target": "Venderono la casa.",
+          "native": "Venderam a casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Scrisse alla famiglia ogni settimana.",
+      "native": "Escreveu à família toda semana.",
+      "why": {
+        "rule": "Muitos verbos são irregulares: nacque, visse, scrisse, fece, ebbe.",
+        "example": {
+          "target": "Ebbe tre figli.",
+          "native": "Teve três filhos."
+        }
+      }
+    }
+  ]
+}

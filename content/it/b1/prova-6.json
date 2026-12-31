@@ -1,0 +1,833 @@
+{
+  "id": "it-b1-p6",
+  "lang": "it",
+  "level": "b1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-b1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bacheca",
+      "text": "La riunione che era prevista oggi si farà giovedì.",
+      "question": "O que aconteceu com a reunião?",
+      "answer": "Foi remarcada",
+      "wrong": [
+        {
+          "text": "Foi cancelada",
+          "note": "Acontecerá quinta."
+        },
+        {
+          "text": "Foi hoje",
+          "note": "Era prevista, não ocorreu."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "Il libro che leggo è lungo.",
+          "native": "O livro que leio é longo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "Chi lavora da casa deve essere raggiungibile dalle nove alle cinque.",
+      "question": "A quem vale a regra?",
+      "answer": "A quem trabalha em casa",
+      "wrong": [
+        {
+          "text": "A todos",
+          "note": "Chi lavora da casa."
+        },
+        {
+          "text": "Aos clientes",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Chi significa quem ou aquele que, com verbo no singular.",
+        "example": {
+          "target": "Ringrazio chi mi ha aiutato.",
+          "native": "Agradeço a quem me ajudou."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Segreteria",
+      "text": "Lasci un messaggio dopo il segnale e dica il suo nome: La richiameremo.",
+      "question": "O que dizer?",
+      "answer": "O nome",
+      "wrong": [
+        {
+          "text": "O endereço",
+          "note": "Não se diz."
+        },
+        {
+          "text": "O salário",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Prenda un appuntamento.",
+          "native": "Marque um horário."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Risposta",
+      "text": "Gentile candidata, La informiamo che la posizione è stata occupata. Cordiali saluti.",
+      "question": "Qual é a resposta?",
+      "answer": "A vaga já foi preenchida",
+      "wrong": [
+        {
+          "text": "Foi contratada",
+          "note": "A vaga foi ocupada, não por ela."
+        },
+        {
+          "text": "Há entrevista marcada",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Cartas formais: Gentile, La contatto, in attesa di, cordiali saluti.",
+        "example": {
+          "target": "Gentile dottoressa Riva,",
+          "native": "Prezada doutora Riva,"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I documenti ___ cerca sono qui.",
+      "native": "Os documentos que o senhor procura estão aqui.",
+      "options": [
+        "che",
+        "cui",
+        "chi"
+      ],
+      "accepted": [
+        "che"
+      ],
+      "traps": [
+        {
+          "match": "cui",
+          "note": "Objeto direto: che."
+        },
+        {
+          "match": "chi",
+          "note": "Há antecedente."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "È un lavoro che mi piace.",
+          "native": "É um trabalho de que gosto."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "L'amico da ___ abito è cuoco.",
+      "native": "O amigo em cuja casa moro é cozinheiro.",
+      "options": [
+        "cui",
+        "che",
+        "chi"
+      ],
+      "accepted": [
+        "cui"
+      ],
+      "traps": [
+        {
+          "match": "che",
+          "note": "Depois de da: cui."
+        },
+        {
+          "match": "chi",
+          "note": "Há antecedente."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição usa-se cui.",
+        "example": {
+          "target": "Il motivo per cui scrivo è semplice.",
+          "native": "O motivo pelo qual escrevo é simples."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Questa è la scrivania ___ lavoro.",
+      "native": "Esta é a mesa onde trabalho.",
+      "options": [
+        "dove",
+        "chi",
+        "quale"
+      ],
+      "accepted": [
+        "dove"
+      ],
+      "traps": [
+        {
+          "match": "chi",
+          "note": "Chi é para pessoas."
+        },
+        {
+          "match": "quale",
+          "note": "Faltaria preposição e artigo."
+        }
+      ],
+      "why": {
+        "rule": "Dove substitui in cui para lugares.",
+        "example": {
+          "target": "L'ufficio dove lavoro è al terzo piano.",
+          "native": "O escritório onde trabalho é no terceiro andar."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Signore, ___ pure il modulo. (prendere)",
+      "native": "Senhor, pegue o formulário.",
+      "options": [
+        "prenda",
+        "prendi",
+        "prende"
+      ],
+      "accepted": [
+        "prenda"
+      ],
+      "traps": [
+        {
+          "match": "prendi",
+          "note": "É com tu."
+        },
+        {
+          "match": "prende",
+          "note": "Imperativo de Lei: -a."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Si accomodi, prego.",
+          "native": "Sente-se, por favor."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "L'uomo che parla è il capo.",
+      "wrong": [
+        {
+          "text": "L'uomo cui parla è il capo.",
+          "note": "Sujeito: che."
+        },
+        {
+          "text": "L'uomo chi parla è il capo.",
+          "note": "Há antecedente."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "La collega che lavora con me è brava.",
+          "native": "A colega que trabalha comigo é competente."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Chi” pede o verbo no:",
+      "answer": "singular",
+      "wrong": [
+        {
+          "text": "plural",
+          "note": "Chi arriva, no singular."
+        },
+        {
+          "text": "infinitivo",
+          "note": "Vem conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Chi significa quem ou aquele que, com verbo no singular.",
+        "example": {
+          "target": "Chi arriva prima apre l'ufficio.",
+          "native": "Quem chega primeiro abre o escritório."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Com Lei, “vá” é:",
+      "answer": "vada",
+      "wrong": [
+        {
+          "text": "va'",
+          "note": "É com tu."
+        },
+        {
+          "text": "andate",
+          "note": "É com voi."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Mi scusi, signora.",
+          "native": "Desculpe-me, senhora."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "L'amica con che viaggio si chiama Bea.",
+      "native": "A amiga com quem viajo se chama Bea.",
+      "accepted": [
+        "L'amica con cui viaggio si chiama Bea",
+        "L'amica con la quale viaggio si chiama Bea"
+      ],
+      "traps": [
+        {
+          "match": "L'amica con chi viaggio si chiama Bea",
+          "note": "Com antecedente: cui."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição usa-se cui.",
+        "example": {
+          "target": "L'azienda in cui lavoro è piccola.",
+          "native": "A empresa em que trabalho é pequena."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "I clienti, il quale aspettano, sono stranieri.",
+      "native": "Os clientes, que estão esperando, são estrangeiros.",
+      "accepted": [
+        "I clienti, i quali aspettano, sono stranieri",
+        "I clienti, che aspettano, sono stranieri"
+      ],
+      "traps": [
+        {
+          "match": "I clienti, le quali aspettano, sono stranieri",
+          "note": "Masculino: i quali."
+        }
+      ],
+      "why": {
+        "rule": "Il quale e la quale concordam e são mais formais.",
+        "example": {
+          "target": "La ditta per la quale lavoro è seria.",
+          "native": "A firma para a qual trabalho é séria."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Dottoressa, mi scusa il ritardo. (pedido)",
+      "native": "Doutora, desculpe-me pelo atraso.",
+      "accepted": [
+        "Dottoressa, mi scusi per il ritardo",
+        "Dottoressa, mi scusi il ritardo"
+      ],
+      "traps": [
+        {
+          "match": "Dottoressa, scusami il ritardo",
+          "note": "Formal: mi scusi."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Prenda un appuntamento.",
+          "native": "Marque um horário."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Quem procura acha.",
+      "tokens": [
+        "Chi",
+        "cerca",
+        "trova",
+        "che",
+        "trovano"
+      ],
+      "accepted": [
+        "Chi cerca trova"
+      ],
+      "traps": [
+        {
+          "match": "Che cerca trova",
+          "note": "Sem antecedente: chi."
+        }
+      ],
+      "why": {
+        "rule": "Chi significa quem ou aquele que, com verbo no singular.",
+        "example": {
+          "target": "Ringrazio chi mi ha aiutato.",
+          "native": "Agradeço a quem me ajudou."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "A pessoa que me ajudou saiu.",
+      "tokens": [
+        "La",
+        "persona",
+        "che",
+        "mi",
+        "ha",
+        "aiutato",
+        "è",
+        "uscita",
+        "cui",
+        "chi"
+      ],
+      "accepted": [
+        "La persona che mi ha aiutato è uscita"
+      ],
+      "traps": [
+        {
+          "match": "La persona cui mi ha aiutato è uscita",
+          "note": "Sujeito: che."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "Il libro che leggo è lungo.",
+          "native": "O livro que leio é longo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Marque um horário pelo site. (Lei)",
+      "tokens": [
+        "Prenda",
+        "un",
+        "appuntamento",
+        "sul",
+        "sito",
+        "prendi",
+        "il"
+      ],
+      "accepted": [
+        "Prenda un appuntamento sul sito"
+      ],
+      "traps": [
+        {
+          "match": "Prendi un appuntamento sul sito",
+          "note": "Com Lei: prenda."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Si accomodi, prego.",
+          "native": "Sente-se, por favor."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O colega que chegou ontem é espanhol.",
+      "accepted": [
+        "Il collega che è arrivato ieri è spagnolo"
+      ],
+      "traps": [
+        {
+          "match": "Il collega che ha arrivato ieri è spagnolo",
+          "note": "Arrivare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "È un lavoro che mi piace.",
+          "native": "É um trabalho de que gosto."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A cidade onde nasci é pequena.",
+      "accepted": [
+        "La città {dove|in cui} sono {nato|nata} è piccola"
+      ],
+      "traps": [
+        {
+          "match": "La città che sono nato è piccola",
+          "note": "Lugar: dove ou in cui."
+        }
+      ],
+      "why": {
+        "rule": "Dove substitui in cui para lugares.",
+        "example": {
+          "target": "È il bar dove ci siamo conosciuti.",
+          "native": "É o bar onde nos conhecemos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Escrevo ao senhor para pedir um orçamento.",
+      "accepted": [
+        "{Le scrivo per chiedere un preventivo|La contatto per chiedere un preventivo}"
+      ],
+      "traps": [
+        {
+          "match": "Ti scrivo per chiedere un preventivo",
+          "note": "Formal: Le."
+        }
+      ],
+      "why": {
+        "rule": "Cartas formais: Gentile, La contatto, in attesa di, cordiali saluti.",
+        "example": {
+          "target": "La contatto per la posizione aperta.",
+          "native": "Entro em contato sobre a vaga aberta."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Pergunta no escritório.",
+      "lines": [
+        {
+          "who": "Collega",
+          "text": "Di che cosa si occupa il progetto di cui parli?"
+        }
+      ],
+      "answer": "Di consulenza per piccole aziende.",
+      "wrong": [
+        {
+          "text": "Di cui consulenza per aziende.",
+          "note": "Cui não começa a resposta."
+        },
+        {
+          "text": "Che consulenza in cui.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Collega",
+        "text": "Interessante."
+      },
+      "why": {
+        "rule": "Depois de preposição usa-se cui.",
+        "example": {
+          "target": "La persona con cui parlo è gentile.",
+          "native": "A pessoa com quem falo é gentil."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Organizando a festa.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Chi porta la torta?"
+        }
+      ],
+      "answer": "Chi ha tempo: oggi, per esempio, io.",
+      "wrong": [
+        {
+          "text": "Che ha tempo, io.",
+          "note": "Sem antecedente: chi."
+        },
+        {
+          "text": "Chi hanno tempo, io.",
+          "note": "Singular: ha."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Perfetto."
+      },
+      "why": {
+        "rule": "Chi significa quem ou aquele que, com verbo no singular.",
+        "example": {
+          "target": "Chi arriva prima apre l'ufficio.",
+          "native": "Quem chega primeiro abre o escritório."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La ragione per cui mi licenzio è personale.",
+      "accepted": [
+        "{O motivo|A razão} {pelo qual|pela qual|por que} {eu |}{peço demissão|estou pedindo demissão|me demito|vou pedir demissão} é pessoal"
+      ],
+      "traps": [
+        {
+          "match": "A razão pela qual me contrataram é pessoal",
+          "note": "Mi licenzio é peço demissão."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição usa-se cui.",
+        "example": {
+          "target": "Il motivo per cui scrivo è semplice.",
+          "native": "O motivo pelo qual escrevo é simples."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Le porgo distinti saluti.",
+      "accepted": [
+        "{Atenciosamente|Cordialmente|Apresento-lhe meus cumprimentos|Subscrevo-me atenciosamente}"
+      ],
+      "traps": [
+        {
+          "match": "Um beijo grande",
+          "note": "É uma fórmula muito formal."
+        }
+      ],
+      "why": {
+        "rule": "Cartas formais: Gentile, La contatto, in attesa di, cordiali saluti.",
+        "example": {
+          "target": "Cordiali saluti.",
+          "native": "Atenciosamente."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La scuola in cui insegno cerca un segretario che sappia l'inglese.",
+      "question": "O que a escola procura?",
+      "answer": "Um secretário que saiba inglês",
+      "wrong": [
+        {
+          "text": "Um professor de inglês",
+          "note": "Segretario é secretário."
+        },
+        {
+          "text": "Um diretor",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Depois de preposição usa-se cui.",
+        "example": {
+          "target": "L'azienda in cui lavoro è piccola.",
+          "native": "A empresa em que trabalho é pequena."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Quello che mi preoccupa non è lo stipendio, è l'orario.",
+      "question": "O que preocupa?",
+      "answer": "O horário",
+      "wrong": [
+        {
+          "text": "O salário",
+          "note": "A frase nega."
+        },
+        {
+          "text": "O chefe",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Quello che e ciò che significam o que.",
+        "example": {
+          "target": "Faccio tutto quello che posso.",
+          "native": "Faço tudo o que posso."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Gentile cliente, la fattura di marzo è disponibile sul sito.",
+      "question": "O que está disponível?",
+      "answer": "A fatura de março",
+      "wrong": [
+        {
+          "text": "O orçamento",
+          "note": "Fattura é fatura."
+        },
+        {
+          "text": "O contrato",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Cartas formais: Gentile, La contatto, in attesa di, cordiali saluti.",
+        "example": {
+          "target": "Gentile dottoressa Riva,",
+          "native": "Prezada doutora Riva,"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La proposta che hai fatto mi convince.",
+      "native": "A proposta que você fez me convence.",
+      "accepted": [
+        "La proposta che hai fatto mi convince."
+      ],
+      "traps": [
+        {
+          "match": "La proposta che hai fatto mi confonde",
+          "note": "Convince é convence."
+        }
+      ],
+      "why": {
+        "rule": "Che substitui pessoa ou coisa, como sujeito ou objeto.",
+        "example": {
+          "target": "La collega che lavora con me è brava.",
+          "native": "A colega que trabalha comigo é competente."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si metta pure comodo.",
+      "native": "Fique à vontade.",
+      "accepted": [
+        "Si metta pure comodo."
+      ],
+      "traps": [
+        {
+          "match": "Si metta pure come no",
+          "note": "Comodo é à vontade."
+        }
+      ],
+      "why": {
+        "rule": "Imperativo formal: -are dá -i; -ere e -ire dão -a.",
+        "example": {
+          "target": "Mi scusi, signora.",
+          "native": "Desculpe-me, senhora."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Fa' solo ciò che ti senti di fare.",
+      "native": "Faça só o que você se sente capaz de fazer.",
+      "accepted": [
+        "Fa' solo ciò che ti senti di fare."
+      ],
+      "traps": [
+        {
+          "match": "Fa' solo ciò che ti senti di dire",
+          "note": "Fare é fazer."
+        }
+      ],
+      "why": {
+        "rule": "Quello che e ciò che significam o que.",
+        "example": {
+          "target": "Dimmi quello che pensi.",
+          "native": "Me diga o que você pensa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Chi è il prossimo? Si accomodi.",
+      "native": "Quem é o próximo? Entre.",
+      "why": {
+        "rule": "Chi significa quem ou aquele que, com verbo no singular.",
+        "example": {
+          "target": "Chi cerca trova.",
+          "native": "Quem procura acha."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "È la stanza dove facciamo le riunioni.",
+      "native": "É a sala onde fazemos as reuniões.",
+      "why": {
+        "rule": "Dove substitui in cui para lugares.",
+        "example": {
+          "target": "La città dove vivo è tranquilla.",
+          "native": "A cidade onde moro é tranquila."
+        }
+      }
+    }
+  ]
+}

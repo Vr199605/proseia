@@ -1,0 +1,832 @@
+{
+  "id": "it-b2-p7",
+  "lang": "it",
+  "level": "b2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-b2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Notizia",
+      "text": "Il quadro rubato sarebbe stato ritrovato in una cantina. La polizia non commenta.",
+      "question": "O achado foi confirmado?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, pela polícia",
+          "note": "Ela não comenta."
+        },
+        {
+          "text": "O quadro não foi roubado",
+          "note": "Foi."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "L'uomo avrebbe confessato.",
+          "native": "O homem teria confessado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Chiacchiere",
+      "text": "Pare che i nuovi vicini suonino in un'orchestra; spiegherebbe le prove del sabato.",
+      "question": "O que se supõe sobre os vizinhos?",
+      "answer": "Que tocam numa orquestra",
+      "wrong": [
+        {
+          "text": "Que dão festas",
+          "note": "São ensaios."
+        },
+        {
+          "text": "Que vão embora",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Pare che, sembra che, si dice che pedem congiuntivo.",
+        "example": {
+          "target": "Sembra che abbiano deciso.",
+          "native": "Parece que decidiram."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Pur essendo lunga, la puntata si segue senza fatica.",
+      "question": "Como é o episódio?",
+      "answer": "Longo, mas fácil de acompanhar",
+      "wrong": [
+        {
+          "text": "Curto e chato",
+          "note": "É longo."
+        },
+        {
+          "text": "Difícil",
+          "note": "Sem esforço."
+        }
+      ],
+      "why": {
+        "rule": "Pur + gerúndio significa embora.",
+        "example": {
+          "target": "Pur essendo tardi, uscì.",
+          "native": "Embora fosse tarde, saiu."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sondaggio",
+      "text": "Stando alle risposte, i giovani leggono meno carta ma più notizie di un tempo.",
+      "question": "O que leem mais?",
+      "answer": "Notícias",
+      "wrong": [
+        {
+          "text": "Jornais impressos",
+          "note": "Menos papel."
+        },
+        {
+          "text": "Romances",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para citar a fonte: secondo, stando a, a detta di.",
+        "example": {
+          "target": "A detta di molti, è inutile.",
+          "native": "Na opinião de muitos, é inútil."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Secondo indiscrezioni, l'attrice ___ già partita.",
+      "native": "Segundo rumores, a atriz já teria partido.",
+      "options": [
+        "sarebbe",
+        "avrebbe",
+        "fosse"
+      ],
+      "accepted": [
+        "sarebbe"
+      ],
+      "traps": [
+        {
+          "match": "avrebbe",
+          "note": "Partire usa essere."
+        },
+        {
+          "match": "fosse",
+          "note": "Principal: condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "Il ministro sarebbe all'estero.",
+          "native": "O ministro estaria no exterior."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non lo vedo: ___ uscito. (essere)",
+      "native": "Não o vejo: deve ter saído.",
+      "options": [
+        "sarà",
+        "avrà",
+        "fosse"
+      ],
+      "accepted": [
+        "sarà"
+      ],
+      "traps": [
+        {
+          "match": "avrà",
+          "note": "Uscire usa essere."
+        },
+        {
+          "match": "fosse",
+          "note": "Suposição: futuro."
+        }
+      ],
+      "why": {
+        "rule": "O futuro exprime suposição.",
+        "example": {
+          "target": "Saranno le dieci.",
+          "native": "Devem ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Nonostante ___ stanca, ha finito l'articolo. (essere)",
+      "native": "Embora estivesse cansada, terminou o artigo.",
+      "options": [
+        "fosse",
+        "era",
+        "sarebbe"
+      ],
+      "accepted": [
+        "fosse"
+      ],
+      "traps": [
+        {
+          "match": "era",
+          "note": "Pede congiuntivo."
+        },
+        {
+          "match": "sarebbe",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Nonostante + nome ou congiuntivo.",
+        "example": {
+          "target": "Malgrado tutto, resto.",
+          "native": "Apesar de tudo, fico."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non è difficile, ___ è facilissimo.",
+      "native": "Não é difícil; pelo contrário, é facílimo.",
+      "options": [
+        "anzi",
+        "tuttavia",
+        "pertanto"
+      ],
+      "accepted": [
+        "anzi"
+      ],
+      "traps": [
+        {
+          "match": "tuttavia",
+          "note": "Tuttavia não corrige assim."
+        },
+        {
+          "match": "pertanto",
+          "note": "Indica consequência."
+        }
+      ],
+      "why": {
+        "rule": "Anzi corrige ou reforça o que se disse.",
+        "example": {
+          "target": "Vengo domani, anzi stasera.",
+          "native": "Vou amanhã, ou melhor, hoje à noite."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Avrà cambiato numero” quer dizer:",
+      "answer": "deve ter mudado de número",
+      "wrong": [
+        {
+          "text": "vai mudar de número",
+          "note": "É futuro composto de suposição."
+        },
+        {
+          "text": "mudaria de número",
+          "note": "Seria cambierebbe."
+        }
+      ],
+      "why": {
+        "rule": "O futuro exprime suposição.",
+        "example": {
+          "target": "Sarà uno scherzo.",
+          "native": "Deve ser uma brincadeira."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “forse”, usa-se:",
+      "answer": "indicativo",
+      "wrong": [
+        {
+          "text": "congiuntivo",
+          "note": "Forse não pede."
+        },
+        {
+          "text": "infinitivo",
+          "note": "Vem conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Pare che, sembra che, si dice che pedem congiuntivo.",
+        "example": {
+          "target": "Pare che chiuda.",
+          "native": "Parece que vai fechar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Como se diz “na opinião dele, é inútil”?",
+      "answer": "Secondo lui è inutile.",
+      "wrong": [
+        {
+          "text": "Secondo di lui è inutile.",
+          "note": "Sem di."
+        },
+        {
+          "text": "Secondo a lui è inutile.",
+          "note": "Sem a."
+        }
+      ],
+      "why": {
+        "rule": "Para citar a fonte: secondo, stando a, a detta di.",
+        "example": {
+          "target": "Secondo l'agenzia, è finita.",
+          "native": "Segundo a agência, acabou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il ladro avesse confessato, ma non è certo.",
+      "native": "O ladrão teria confessado, mas não é certo.",
+      "accepted": [
+        "Il ladro avrebbe confessato, ma non è certo"
+      ],
+      "traps": [
+        {
+          "match": "Il ladro sarebbe confessato, ma non è certo",
+          "note": "Confessare usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "I feriti sarebbero tre.",
+          "native": "Os feridos seriam três."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Pur di essere ricco, vive semplicemente. (embora seja rico)",
+      "native": "Embora seja rico, vive com simplicidade.",
+      "accepted": [
+        "Pur essendo ricco, vive semplicemente",
+        "Benché sia ricco, vive semplicemente"
+      ],
+      "traps": [
+        {
+          "match": "Pur essere ricco, vive semplicemente",
+          "note": "Pur + gerúndio."
+        }
+      ],
+      "why": {
+        "rule": "Pur + gerúndio significa embora.",
+        "example": {
+          "target": "Pur avendo studiato, non passò.",
+          "native": "Apesar de ter estudado, não passou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Malgrado di pioggia, uscimmo.",
+      "native": "Apesar da chuva, saímos.",
+      "accepted": [
+        "Malgrado la pioggia, uscimmo",
+        "Nonostante la pioggia, uscimmo"
+      ],
+      "traps": [
+        {
+          "match": "Malgrado della pioggia, uscimmo",
+          "note": "Sem di."
+        }
+      ],
+      "why": {
+        "rule": "Nonostante + nome ou congiuntivo.",
+        "example": {
+          "target": "Nonostante la pioggia, partimmo.",
+          "native": "Apesar da chuva, partimos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Haveria dois feridos, segundo a rádio.",
+      "tokens": [
+        "I",
+        "feriti",
+        "sarebbero",
+        "due",
+        "secondo",
+        "la",
+        "radio",
+        "avrebbero",
+        "è"
+      ],
+      "accepted": [
+        "I feriti sarebbero due secondo la radio"
+      ],
+      "traps": [
+        {
+          "match": "I feriti avrebbero due secondo la radio",
+          "note": "Essere."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "L'uomo avrebbe confessato.",
+          "native": "O homem teria confessado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Parece que ele tem razão.",
+      "tokens": [
+        "Pare",
+        "che",
+        "abbia",
+        "ragione",
+        "ha",
+        "avrebbe"
+      ],
+      "accepted": [
+        "Pare che abbia ragione"
+      ],
+      "traps": [
+        {
+          "match": "Pare che ha ragione",
+          "note": "Congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Pare che, sembra che, si dice che pedem congiuntivo.",
+        "example": {
+          "target": "Si dice che sia ricchissimo.",
+          "native": "Dizem que é riquíssimo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Por mais que eu leia, não entendo.",
+      "tokens": [
+        "Per",
+        "quanto",
+        "legga",
+        "non",
+        "capisco",
+        "leggo",
+        "quello"
+      ],
+      "accepted": [
+        "Per quanto legga non capisco"
+      ],
+      "traps": [
+        {
+          "match": "Per quanto leggo non capisco",
+          "note": "Congiuntivo: legga."
+        }
+      ],
+      "why": {
+        "rule": "Per quanto + congiuntivo: por mais que.",
+        "example": {
+          "target": "Per quanto ne so, è vero.",
+          "native": "Pelo que sei, é verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Devem ser cinco horas.",
+      "accepted": [
+        "Saranno le cinque"
+      ],
+      "traps": [
+        {
+          "match": "Devono essere le cinque ore",
+          "note": "Sem “ore”."
+        }
+      ],
+      "why": {
+        "rule": "O futuro exprime suposição.",
+        "example": {
+          "target": "Avrà perso il treno.",
+          "native": "Deve ter perdido o trem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Apesar das polêmicas, o debate foi útil.",
+      "accepted": [
+        "{Nonostante|Malgrado} le polemiche{,|} il dibattito è stato utile"
+      ],
+      "traps": [
+        {
+          "match": "Nonostante delle polemiche, il dibattito è stato utile",
+          "note": "Sem di."
+        }
+      ],
+      "why": {
+        "rule": "Nonostante + nome ou congiuntivo.",
+        "example": {
+          "target": "Nonostante sia vero, non convince.",
+          "native": "Embora seja verdade, não convence."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não estou cansado; pelo contrário, estou ótimo.",
+      "accepted": [
+        "Non sono stanco{,|} anzi sto benissimo"
+      ],
+      "traps": [
+        {
+          "match": "Non sono stanco, anzi sono benissimo",
+          "note": "Sto benissimo."
+        }
+      ],
+      "why": {
+        "rule": "Anzi corrige ou reforça o que se disse.",
+        "example": {
+          "target": "Non è brutto, anzi è bello.",
+          "native": "Não é feio, pelo contrário, é bonito."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sem resposta.",
+      "lines": [
+        {
+          "who": "Pia",
+          "text": "Perché il negozio è chiuso di martedì?"
+        }
+      ],
+      "answer": "Boh, saranno in ferie.",
+      "wrong": [
+        {
+          "text": "Boh, fossero in ferie domani.",
+          "note": "Modo errado."
+        },
+        {
+          "text": "Sarà in ferie noi.",
+          "note": "Concordância errada."
+        }
+      ],
+      "followUp": {
+        "who": "Pia",
+        "text": "Ripassiamo."
+      },
+      "why": {
+        "rule": "O futuro exprime suposição.",
+        "example": {
+          "target": "Saranno le dieci.",
+          "native": "Devem ser dez horas."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Debate em casa.",
+      "lines": [
+        {
+          "who": "Padre",
+          "text": "I telefoni rovinano la concentrazione."
+        }
+      ],
+      "answer": "Secondo me dipende da come si usano.",
+      "wrong": [
+        {
+          "text": "Secondo di me dipende come usare loro.",
+          "note": "Construção errada."
+        },
+        {
+          "text": "Secondo io dipendendo.",
+          "note": "Falta verbo e pronome certo."
+        }
+      ],
+      "followUp": {
+        "who": "Padre",
+        "text": "Può darsi."
+      },
+      "why": {
+        "rule": "Para citar a fonte: secondo, stando a, a detta di.",
+        "example": {
+          "target": "Stando ai dati, va meglio.",
+          "native": "Pelos dados, está melhor."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Pur avendo ragione, hai esagerato.",
+      "accepted": [
+        "{Mesmo tendo|Embora tivesse|Embora você tivesse|Embora tenha|Apesar de ter|Apesar de você ter} razão{,|} {você |}{exagerou|passou dos limites}"
+      ],
+      "traps": [
+        {
+          "match": "Você não tem razão e exagerou",
+          "note": "Há razão."
+        }
+      ],
+      "why": {
+        "rule": "Pur + gerúndio significa embora.",
+        "example": {
+          "target": "Pur sapendolo, tacque.",
+          "native": "Mesmo sabendo, calou-se."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "L'incontro si terrebbe a porte chiuse.",
+      "accepted": [
+        "{O encontro|A reunião} {seria|aconteceria|seria realizada|seria realizado|ocorreria} a portas fechadas"
+      ],
+      "traps": [
+        {
+          "match": "O encontro foi aberto ao público",
+          "note": "A porte chiuse é a portas fechadas."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "Il ministro sarebbe all'estero.",
+          "native": "O ministro estaria no exterior."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Per quanto sia un bravo giornalista, stavolta si è fidato della fonte sbagliata.",
+      "question": "Qual foi o erro?",
+      "answer": "Confiou na fonte errada",
+      "wrong": [
+        {
+          "text": "Não é um bom jornalista",
+          "note": "Reconhece que é bom."
+        },
+        {
+          "text": "Atrasou a matéria",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Per quanto + congiuntivo: por mais que.",
+        "example": {
+          "target": "Per quanto ci provi, non capisco.",
+          "native": "Por mais que eu tente, não entendo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il concerto sarebbe spostato al palazzetto; aspettiamo la conferma degli organizzatori.",
+      "question": "O que se aguarda?",
+      "answer": "A confirmação dos organizadores",
+      "wrong": [
+        {
+          "text": "Os ingressos",
+          "note": "Não se diz."
+        },
+        {
+          "text": "A chuva parar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Condizionale de jornal: informação não confirmada.",
+        "example": {
+          "target": "I feriti sarebbero tre.",
+          "native": "Os feridos seriam três."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nonostante il titolo parli di crisi, i numeri dell'articolo sono positivi.",
+      "question": "Há contradição entre o quê?",
+      "answer": "Manchete e números",
+      "wrong": [
+        {
+          "text": "Autor e jornal",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Nenhuma",
+          "note": "Há."
+        }
+      ],
+      "why": {
+        "rule": "Nonostante + nome ou congiuntivo.",
+        "example": {
+          "target": "Malgrado tutto, resto.",
+          "native": "Apesar de tudo, fico."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si dice che il giornale stia per chiudere.",
+      "native": "Dizem que o jornal está para fechar.",
+      "accepted": [
+        "Si dice che il giornale stia per chiudere."
+      ],
+      "traps": [
+        {
+          "match": "Si dice che il giornale stia per chiedere",
+          "note": "Chiudere é fechar."
+        }
+      ],
+      "why": {
+        "rule": "Pare che, sembra che, si dice che pedem congiuntivo.",
+        "example": {
+          "target": "Sembra che abbiano deciso.",
+          "native": "Parece que decidiram."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ha smentito, anzi ha querelato il quotidiano.",
+      "native": "Desmentiu; aliás, processou o jornal.",
+      "accepted": [
+        "Ha smentito, anzi ha querelato il quotidiano."
+      ],
+      "traps": [
+        {
+          "match": "Ha smentito, anzi ha querelato il quotidiano di ieri",
+          "note": "Não há di ieri."
+        }
+      ],
+      "why": {
+        "rule": "Anzi corrige ou reforça o que se disse.",
+        "example": {
+          "target": "È tardi, anzi tardissimo.",
+          "native": "É tarde, aliás, muito tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Chissà dove avrò messo il telecomando.",
+      "native": "Onde será que coloquei o controle?",
+      "accepted": [
+        "Chissà dove avrò messo il telecomando."
+      ],
+      "traps": [
+        {
+          "match": "Chissà dove avrò visto il telecomando",
+          "note": "Messo é colocado."
+        }
+      ],
+      "why": {
+        "rule": "O futuro exprime suposição.",
+        "example": {
+          "target": "Sarà uno scherzo.",
+          "native": "Deve ser uma brincadeira."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sembra che la situazione stia migliorando.",
+      "native": "Parece que a situação está melhorando.",
+      "why": {
+        "rule": "Pare che, sembra che, si dice che pedem congiuntivo.",
+        "example": {
+          "target": "Pare che chiuda.",
+          "native": "Parece que vai fechar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Per quanto mi sforzi, non ci credo.",
+      "native": "Por mais que me esforce, não acredito.",
+      "why": {
+        "rule": "Nonostante + nome ou congiuntivo.",
+        "example": {
+          "target": "Nonostante la pioggia, partimmo.",
+          "native": "Apesar da chuva, partimos."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "id": "it-b2-p5",
+  "lang": "it",
+  "level": "b2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "it-b2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Storia",
+      "text": "Sfogliando un vecchio libro, la bibliotecaria trovò una lettera mai spedita.",
+      "question": "Quando achou a carta?",
+      "answer": "Ao folhear um livro",
+      "wrong": [
+        {
+          "text": "Ao arrumar a mesa",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ao fechar a biblioteca",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio simples: ações ao mesmo tempo, com o mesmo sujeito.",
+        "example": {
+          "target": "Ascolto la radio cucinando.",
+          "native": "Ouço rádio enquanto cozinho."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Non essendo arrivati abbastanza iscritti, il corso è rimandato a marzo.",
+      "question": "Por que o curso foi adiado?",
+      "answer": "Poucos inscritos",
+      "wrong": [
+        {
+          "text": "Professor doente",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Sala ocupada",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio composto: avendo ou essendo + particípio, para ação anterior.",
+        "example": {
+          "target": "Essendo arrivati tardi, restammo fuori.",
+          "native": "Tendo chegado tarde, ficamos de fora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ricetta",
+      "text": "Dopo aver tagliato le cipolle, fatele cuocere piano senza farle bruciare.",
+      "question": "O que evitar?",
+      "answer": "Que as cebolas queimem",
+      "wrong": [
+        {
+          "text": "Cortar as cebolas",
+          "note": "Devem ser cortadas."
+        },
+        {
+          "text": "Cozinhar devagar",
+          "note": "É pedido."
+        }
+      ],
+      "why": {
+        "rule": "Dopo pede infinitivo composto: dopo aver mangiato, dopo essere uscito.",
+        "example": {
+          "target": "Dopo aver mangiato, dormì.",
+          "native": "Depois de comer, dormiu."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Notizia",
+      "text": "Il ragazzo è stato premiato per aver restituito un portafoglio trovato sul tram.",
+      "question": "Por que foi premiado?",
+      "answer": "Devolveu uma carteira",
+      "wrong": [
+        {
+          "text": "Achou um tesouro",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Dirigiu o bonde",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Per + infinitivo composto indica causa.",
+        "example": {
+          "target": "Fu multato per aver parcheggiato male.",
+          "native": "Foi multado por ter estacionado mal."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Si è fatta male ___ dalla bicicletta. (scendere)",
+      "native": "Machucou-se descendo da bicicleta.",
+      "options": [
+        "scendendo",
+        "sceso",
+        "scendente"
+      ],
+      "accepted": [
+        "scendendo"
+      ],
+      "traps": [
+        {
+          "match": "sceso",
+          "note": "Ação simultânea: gerúndio."
+        },
+        {
+          "match": "scendente",
+          "note": "Forma que não se usa assim."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio simples: ações ao mesmo tempo, com o mesmo sujeito.",
+        "example": {
+          "target": "Sbagliando s'impara.",
+          "native": "Errando se aprende."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ le valigie, chiamammo il taxi. (fare)",
+      "native": "Feitas as malas, chamamos o táxi.",
+      "options": [
+        "Fatte",
+        "Fatto",
+        "Facendo"
+      ],
+      "accepted": [
+        "Fatte"
+      ],
+      "traps": [
+        {
+          "match": "Fatto",
+          "note": "Valigie é feminino plural."
+        },
+        {
+          "match": "Facendo",
+          "note": "Ação concluída."
+        }
+      ],
+      "why": {
+        "rule": "Particípio passado absoluto: concorda e indica o que já aconteceu.",
+        "example": {
+          "target": "Arrivati in stazione, ci salutammo.",
+          "native": "Chegados à estação, nos despedimos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dopo ___ arrivati, abbiamo dormito.",
+      "native": "Depois de chegar, dormimos.",
+      "options": [
+        "essere",
+        "avere",
+        "di"
+      ],
+      "accepted": [
+        "essere"
+      ],
+      "traps": [
+        {
+          "match": "avere",
+          "note": "Arrivare usa essere."
+        },
+        {
+          "match": "di",
+          "note": "Não se usa dopo di com verbo."
+        }
+      ],
+      "why": {
+        "rule": "Dopo pede infinitivo composto: dopo aver mangiato, dopo essere uscito.",
+        "example": {
+          "target": "Dopo essere arrivata, mi chiamò.",
+          "native": "Depois de chegar, me ligou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "È uscito senza ___ l'ombrello. (prendere)",
+      "native": "Saiu sem pegar o guarda-chuva.",
+      "options": [
+        "prendere",
+        "prendendo",
+        "preso"
+      ],
+      "accepted": [
+        "prendere"
+      ],
+      "traps": [
+        {
+          "match": "prendendo",
+          "note": "Depois de senza: infinitivo."
+        },
+        {
+          "match": "preso",
+          "note": "Depois de senza: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito: prima di, senza, invece di + infinitivo.",
+        "example": {
+          "target": "Invece di lamentarti, agisci.",
+          "native": "Em vez de reclamar, aja."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sta per piovere” quer dizer:",
+      "answer": "vai chover já",
+      "wrong": [
+        {
+          "text": "está chovendo",
+          "note": "Seria sta piovendo."
+        },
+        {
+          "text": "parou de chover",
+          "note": "Seria ha smesso."
+        }
+      ],
+      "why": {
+        "rule": "Stare + gerúndio é ação em curso; stare per + infinitivo, prestes a.",
+        "example": {
+          "target": "Stavo leggendo.",
+          "native": "Eu estava lendo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual particípio absoluto está correto?",
+      "answer": "Lette le istruzioni, cominciai.",
+      "wrong": [
+        {
+          "text": "Letto le istruzioni, cominciai.",
+          "note": "Istruzioni é feminino plural."
+        },
+        {
+          "text": "Leggendo state le istruzioni, cominciai.",
+          "note": "Construção errada."
+        }
+      ],
+      "why": {
+        "rule": "Particípio passado absoluto: concorda e indica o que já aconteceu.",
+        "example": {
+          "target": "Fatti i conti, conviene.",
+          "native": "Feitas as contas, vale a pena."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Onde fica o pronome com gerúndio?",
+      "answer": "unido ao fim",
+      "wrong": [
+        {
+          "text": "solto antes",
+          "note": "Vai unido: vedendolo."
+        },
+        {
+          "text": "depois, separado",
+          "note": "Forma uma palavra só."
+        }
+      ],
+      "why": {
+        "rule": "Com gerúndio, particípio e infinitivo, o pronome se une ao fim.",
+        "example": {
+          "target": "Alzatosi, se ne andò.",
+          "native": "Tendo se levantado, foi embora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Dopo avere uscito, chiuse il cancello.",
+      "native": "Depois de sair, fechou o portão.",
+      "accepted": [
+        "Dopo essere uscito, chiuse il cancello"
+      ],
+      "traps": [
+        {
+          "match": "Dopo essere uscire, chiuse il cancello",
+          "note": "Essere + particípio."
+        }
+      ],
+      "why": {
+        "rule": "Dopo pede infinitivo composto: dopo aver mangiato, dopo essere uscito.",
+        "example": {
+          "target": "Grazie per avermi aiutato.",
+          "native": "Obrigado por ter me ajudado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Finito la riunione, pranzammo.",
+      "native": "Terminada a reunião, almoçamos.",
+      "accepted": [
+        "Finita la riunione, pranzammo"
+      ],
+      "traps": [
+        {
+          "match": "Finiti la riunione, pranzammo",
+          "note": "Riunione é feminino singular."
+        }
+      ],
+      "why": {
+        "rule": "Particípio passado absoluto: concorda e indica o que já aconteceu.",
+        "example": {
+          "target": "Finita la lezione, andammo via.",
+          "native": "Terminada a aula, fomos embora."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Prima che uscire, spegni il forno.",
+      "native": "Antes de sair, desligue o forno.",
+      "accepted": [
+        "Prima di uscire, spegni il forno"
+      ],
+      "traps": [
+        {
+          "match": "Prima uscire, spegni il forno",
+          "note": "Prima di + infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito: prima di, senza, invece di + infinitivo.",
+        "example": {
+          "target": "Prima di uscire, controlla.",
+          "native": "Antes de sair, verifique."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Passado o susto, rimos muito.",
+      "tokens": [
+        "Passata",
+        "la",
+        "paura",
+        "ridemmo",
+        "molto",
+        "passato",
+        "passando"
+      ],
+      "accepted": [
+        "Passata la paura ridemmo molto"
+      ],
+      "traps": [
+        {
+          "match": "Passato la paura ridemmo molto",
+          "note": "Paura é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Particípio passado absoluto: concorda e indica o que já aconteceu.",
+        "example": {
+          "target": "Arrivati in stazione, ci salutammo.",
+          "native": "Chegados à estação, nos despedimos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Depois de ler, assinei.",
+      "tokens": [
+        "Dopo",
+        "aver",
+        "letto",
+        "ho",
+        "firmato",
+        "leggere",
+        "essere"
+      ],
+      "accepted": [
+        "Dopo aver letto ho firmato"
+      ],
+      "traps": [
+        {
+          "match": "Dopo leggere ho firmato",
+          "note": "Dopo aver letto."
+        }
+      ],
+      "why": {
+        "rule": "Dopo pede infinitivo composto: dopo aver mangiato, dopo essere uscito.",
+        "example": {
+          "target": "Dopo aver mangiato, dormì.",
+          "native": "Depois de comer, dormiu."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estávamos quase chegando.",
+      "tokens": [
+        "Stavamo",
+        "per",
+        "arrivare",
+        "arrivando",
+        "di"
+      ],
+      "accepted": [
+        "Stavamo per arrivare"
+      ],
+      "traps": [
+        {
+          "match": "Stavamo per arrivando",
+          "note": "Depois de per: infinitivo."
+        }
+      ],
+      "why": {
+        "rule": "Stare + gerúndio é ação em curso; stare per + infinitivo, prestes a.",
+        "example": {
+          "target": "Sto per uscire.",
+          "native": "Estou para sair."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Aprende-se errando.",
+      "accepted": [
+        "Sbagliando s'impara",
+        "Sbagliando si impara"
+      ],
+      "traps": [
+        {
+          "match": "Sbagliato si impara",
+          "note": "Gerúndio."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio simples: ações ao mesmo tempo, com o mesmo sujeito.",
+        "example": {
+          "target": "Camminando pensavo a te.",
+          "native": "Caminhando, eu pensava em você."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tendo terminado o trabalho, foi para casa.",
+      "accepted": [
+        "Avendo finito il lavoro{,|} {è andato|andò|è andata} a casa",
+        "Finito il lavoro{,|} {è andato|andò|è andata} a casa"
+      ],
+      "traps": [
+        {
+          "match": "Essendo finito il lavoro, ha andato a casa",
+          "note": "Avendo finito; è andato."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio composto: avendo ou essendo + particípio, para ação anterior.",
+        "example": {
+          "target": "Avendo già pagato, non feci la fila.",
+          "native": "Tendo já pago, não fiquei na fila."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Obrigado por ter me avisado.",
+      "accepted": [
+        "Grazie {per|di} avermi avvisato",
+        "Grazie {per|di} avermi avvertito"
+      ],
+      "traps": [
+        {
+          "match": "Grazie per avere mi avvisato",
+          "note": "Avermi, junto."
+        }
+      ],
+      "why": {
+        "rule": "Per + infinitivo composto indica causa.",
+        "example": {
+          "target": "Si scusò per essere arrivato tardi.",
+          "native": "Desculpou-se por ter chegado tarde."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Dica de estudo.",
+      "lines": [
+        {
+          "who": "Ugo",
+          "text": "Come hai imparato così in fretta?"
+        }
+      ],
+      "answer": "Guardando i film e ripetendo le frasi.",
+      "wrong": [
+        {
+          "text": "Guardato i film domani ripetuto.",
+          "note": "Formas e tempo errados."
+        },
+        {
+          "text": "Guardare io imparo ieri.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Ugo",
+        "text": "Ci provo anch'io."
+      },
+      "why": {
+        "rule": "Gerúndio simples: ações ao mesmo tempo, com o mesmo sujeito.",
+        "example": {
+          "target": "Ascolto la radio cucinando.",
+          "native": "Ouço rádio enquanto cozinho."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na cozinha.",
+      "lines": [
+        {
+          "who": "Figlio",
+          "text": "È pronto?"
+        }
+      ],
+      "answer": "Quasi: sto per scolare la pasta.",
+      "wrong": [
+        {
+          "text": "Quasi: sto per scolando ieri.",
+          "note": "Depois de per: infinitivo."
+        },
+        {
+          "text": "Sono pronto la pasta io.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Figlio",
+        "text": "Apparecchio, allora."
+      },
+      "why": {
+        "rule": "Stare + gerúndio é ação em curso; stare per + infinitivo, prestes a.",
+        "example": {
+          "target": "Stavamo per chiamarti.",
+          "native": "Estávamos para te ligar."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Dopo averlo conosciuto meglio, l'ho apprezzato.",
+      "accepted": [
+        "Depois de {conhecê-lo|conhecer ele|tê-lo conhecido} melhor{,|} {eu |}{passei a apreciá-lo|o apreciei|passei a gostar dele|gostei dele|aprendi a apreciá-lo|passei a admirá-lo}"
+      ],
+      "traps": [
+        {
+          "match": "Antes de conhecê-lo, gostava dele",
+          "note": "Dopo é depois."
+        }
+      ],
+      "why": {
+        "rule": "Com gerúndio, particípio e infinitivo, o pronome se une ao fim.",
+        "example": {
+          "target": "Vedendolo, ho sorriso.",
+          "native": "Ao vê-lo, sorri."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Lo fece senza pensarci due volte.",
+      "accepted": [
+        "{Ele |Ela |}{fez isso|o fez|fez} sem {pensar duas vezes|hesitar|pestanejar}"
+      ],
+      "traps": [
+        {
+          "match": "Pensou muito antes de fazer",
+          "note": "Senza é sem."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito: prima di, senza, invece di + infinitivo.",
+        "example": {
+          "target": "Se ne andò senza salutare.",
+          "native": "Foi embora sem se despedir."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Pagato il conto, ci accorgemmo di aver dimenticato l'ombrello al tavolo.",
+      "question": "O que esqueceram?",
+      "answer": "O guarda-chuva",
+      "wrong": [
+        {
+          "text": "A conta",
+          "note": "Já foi paga."
+        },
+        {
+          "text": "A carteira",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Particípio passado absoluto: concorda e indica o que já aconteceu.",
+        "example": {
+          "target": "Fatti i conti, conviene.",
+          "native": "Feitas as contas, vale a pena."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Invece di prendere l'autobus, oggi è venuta a piedi.",
+      "question": "Como veio?",
+      "answer": "A pé",
+      "wrong": [
+        {
+          "text": "De ônibus",
+          "note": "Invece di indica o que não fez."
+        },
+        {
+          "text": "De táxi",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Com o mesmo sujeito: prima di, senza, invece di + infinitivo.",
+        "example": {
+          "target": "Invece di lamentarti, agisci.",
+          "native": "Em vez de reclamar, aja."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il negozio sta per chiudere: affrettatevi alle casse.",
+      "question": "O que acontece?",
+      "answer": "A loja vai fechar já",
+      "wrong": [
+        {
+          "text": "A loja fechou",
+          "note": "Ainda vai."
+        },
+        {
+          "text": "A loja abre",
+          "note": "É o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Stare + gerúndio é ação em curso; stare per + infinitivo, prestes a.",
+        "example": {
+          "target": "Stavo leggendo.",
+          "native": "Eu estava lendo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sorridendo, mi ha detto di no.",
+      "native": "Sorrindo, disse-me que não.",
+      "accepted": [
+        "Sorridendo, mi ha detto di no."
+      ],
+      "traps": [
+        {
+          "match": "Sorridendo, mi ha detto di noi",
+          "note": "No é não."
+        }
+      ],
+      "why": {
+        "rule": "Gerúndio simples: ações ao mesmo tempo, com o mesmo sujeito.",
+        "example": {
+          "target": "Sbagliando s'impara.",
+          "native": "Errando se aprende."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Dopo aver dormito, si ragiona meglio.",
+      "native": "Depois de dormir, pensa-se melhor.",
+      "accepted": [
+        "Dopo aver dormito, si ragiona meglio."
+      ],
+      "traps": [
+        {
+          "match": "Dopo aver dormito, si regala meglio",
+          "note": "Ragionare é raciocinar."
+        }
+      ],
+      "why": {
+        "rule": "Dopo pede infinitivo composto: dopo aver mangiato, dopo essere uscito.",
+        "example": {
+          "target": "Dopo essere arrivata, mi chiamò.",
+          "native": "Depois de chegar, me ligou."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si arrabbiò per essere stato escluso.",
+      "native": "Zangou-se por ter sido excluído.",
+      "accepted": [
+        "Si arrabbiò per essere stato escluso."
+      ],
+      "traps": [
+        {
+          "match": "Si arrabbiò per essere stato escuso",
+          "note": "Escluso é excluído."
+        }
+      ],
+      "why": {
+        "rule": "Per + infinitivo composto indica causa.",
+        "example": {
+          "target": "La ringraziarono per aver aspettato.",
+          "native": "Agradeceram-lhe por ter esperado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Avendo poco tempo, abbiamo rinunciato.",
+      "native": "Como tínhamos pouco tempo, desistimos.",
+      "why": {
+        "rule": "Gerúndio composto: avendo ou essendo + particípio, para ação anterior.",
+        "example": {
+          "target": "Avendo finito, uscì.",
+          "native": "Tendo terminado, saiu."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Pensaci bene prima di rispondere.",
+      "native": "Pense bem antes de responder.",
+      "why": {
+        "rule": "Com o mesmo sujeito: prima di, senza, invece di + infinitivo.",
+        "example": {
+          "target": "Prima di uscire, controlla.",
+          "native": "Antes de sair, verifique."
+        }
+      }
+    }
+  ]
+}

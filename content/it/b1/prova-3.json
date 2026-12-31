@@ -1,0 +1,825 @@
+{
+  "id": "it-b1-p3",
+  "lang": "it",
+  "level": "b1",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "it-b1-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Forum",
+      "text": "Per dormire meglio, al vostro posto spegnerei il telefono un'ora prima e berrei meno caffè.",
+      "question": "O que se sugere?",
+      "answer": "Desligar o celular antes e beber menos café",
+      "wrong": [
+        {
+          "text": "Tomar remédio",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Dormir de dia",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: al tuo posto, io nei tuoi panni, mais condicional.",
+        "example": {
+          "target": "Faresti meglio a riposare.",
+          "native": "Seria melhor você descansar."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Mi piacerebbe tornare a studiare: farei architettura.",
+      "question": "O que a pessoa estudaria?",
+      "answer": "Arquitetura",
+      "wrong": [
+        {
+          "text": "Medicina",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Nada",
+          "note": "Gostaria de voltar a estudar."
+        }
+      ],
+      "why": {
+        "rule": "Vorrei e mi piacerebbe exprimem desejos.",
+        "example": {
+          "target": "Mi piacerebbe vivere a Napoli.",
+          "native": "Gostaria de morar em Nápoles."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "La cantante annullerebbe il tour per motivi di salute; l'agenzia non commenta.",
+      "question": "O cancelamento está confirmado?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, pela agência",
+          "note": "A agência não comenta."
+        },
+        {
+          "text": "Foi desmentido",
+          "note": "Não houve comentário."
+        }
+      ],
+      "why": {
+        "rule": "O condicional dá uma notícia não confirmada.",
+        "example": {
+          "target": "Il ministro sarebbe a Londra.",
+          "native": "O ministro estaria em Londres."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Saremmo passati a salutarvi, ma il volo è partito in anticipo.",
+      "question": "A visita aconteceu?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Saremmo passati é “teríamos passado”."
+        },
+        {
+          "text": "Vai acontecer amanhã",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Condicional passado: avrei ou sarei + particípio, para o que não aconteceu.",
+        "example": {
+          "target": "Sarei venuto, ma ero malato.",
+          "native": "Eu teria vindo, mas estava doente."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Io non ___ mai a quell'ora. (venire)",
+      "native": "Eu nunca viria a essa hora.",
+      "options": [
+        "verrei",
+        "venirei",
+        "verrò"
+      ],
+      "accepted": [
+        "verrei"
+      ],
+      "traps": [
+        {
+          "match": "venirei",
+          "note": "Irregular: verrei."
+        },
+        {
+          "match": "verrò",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Al posto tuo andrei.",
+          "native": "No seu lugar, eu iria."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ragazzi, ___ abbassare la voce? (potere)",
+      "native": "Pessoal, poderiam falar mais baixo?",
+      "options": [
+        "potreste",
+        "potrete",
+        "potresti"
+      ],
+      "accepted": [
+        "potreste"
+      ],
+      "traps": [
+        {
+          "match": "potrete",
+          "note": "Isso é futuro."
+        },
+        {
+          "match": "potresti",
+          "note": "Com voi: potreste."
+        }
+      ],
+      "why": {
+        "rule": "Dovrei e potrei + infinitivo: dever e possibilidade suavizados.",
+        "example": {
+          "target": "Dovrei studiare di più.",
+          "native": "Eu deveria estudar mais."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Lei ___ andata, ma pioveva.",
+      "native": "Ela teria ido, mas chovia.",
+      "options": [
+        "sarebbe",
+        "avrebbe",
+        "sarà"
+      ],
+      "accepted": [
+        "sarebbe"
+      ],
+      "traps": [
+        {
+          "match": "avrebbe",
+          "note": "Andare usa essere."
+        },
+        {
+          "match": "sarà",
+          "note": "Sarà é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Condicional passado: avrei ou sarei + particípio, para o que não aconteceu.",
+        "example": {
+          "target": "Avrei dovuto chiamare.",
+          "native": "Eu deveria ter ligado."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Secondo il sito, i biglietti ___ finiti. (essere)",
+      "native": "Segundo o site, os ingressos estariam esgotados.",
+      "options": [
+        "sarebbero",
+        "sarebbe",
+        "saremmo"
+      ],
+      "accepted": [
+        "sarebbero"
+      ],
+      "traps": [
+        {
+          "match": "sarebbe",
+          "note": "Plural: sarebbero."
+        },
+        {
+          "match": "saremmo",
+          "note": "Saremmo é “nós”."
+        }
+      ],
+      "why": {
+        "rule": "O condicional dá uma notícia não confirmada.",
+        "example": {
+          "target": "Secondo la stampa, i prezzi salirebbero.",
+          "native": "Segundo a imprensa, os preços subiriam."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual forma é condicional?",
+      "answer": "parleremmo",
+      "wrong": [
+        {
+          "text": "parleremo",
+          "note": "Com um m é futuro."
+        },
+        {
+          "text": "parlavamo",
+          "note": "Isso é imperfeito."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Dormiresti qui?",
+          "native": "Você dormiria aqui?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O condicional de “fare” com tu é:",
+      "answer": "faresti",
+      "wrong": [
+        {
+          "text": "faceresti",
+          "note": "O tronco é far-."
+        },
+        {
+          "text": "farai",
+          "note": "Isso é futuro."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Non avrei tempo.",
+          "native": "Eu não teria tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Mi piacerebbe, ma costa troppo” expressa:",
+      "answer": "desejo com um obstáculo",
+      "wrong": [
+        {
+          "text": "uma compra feita",
+          "note": "Piacerebbe é hipótese."
+        },
+        {
+          "text": "uma recusa por não gostar",
+          "note": "A pessoa gostaria."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar o desejo com a realidade: però, ma, purtroppo, invece.",
+        "example": {
+          "target": "Verrei, però lavoro.",
+          "native": "Eu iria, mas trabalho."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Io anderei a piedi.",
+      "native": "Eu iria a pé.",
+      "accepted": [
+        "Io andrei a piedi"
+      ],
+      "traps": [
+        {
+          "match": "Io andrò a piedi",
+          "note": "“Iria” é condicional."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Sarebbe bello.",
+          "native": "Seria bom."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Noi mangiaremmo volentieri una pizza.",
+      "native": "Nós comeríamos uma pizza com gosto.",
+      "accepted": [
+        "Noi mangeremmo volentieri una pizza"
+      ],
+      "traps": [
+        {
+          "match": "Noi mangieremmo volentieri una pizza",
+          "note": "Mangiare perde o i: mangeremmo."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Prenderebbero il treno.",
+          "native": "Eles pegariam o trem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Mi avrebbe piaciuto venire.",
+      "native": "Eu teria gostado de ir.",
+      "accepted": [
+        "Mi sarebbe piaciuto venire"
+      ],
+      "traps": [
+        {
+          "match": "Mi sarei piaciuto venire",
+          "note": "O sujeito é a ideia: sarebbe."
+        }
+      ],
+      "why": {
+        "rule": "Condicional passado: avrei ou sarei + particípio, para o que não aconteceu.",
+        "example": {
+          "target": "Mi sarebbe piaciuto vederlo.",
+          "native": "Eu teria gostado de vê-lo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles venderiam a casa?",
+      "tokens": [
+        "Venderebbero",
+        "la",
+        "casa",
+        "venderanno",
+        "il"
+      ],
+      "accepted": [
+        "Venderebbero la casa"
+      ],
+      "traps": [
+        {
+          "match": "Venderanno la casa",
+          "note": "“Venderiam” é condicional."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Comprerei una casa al mare.",
+          "native": "Eu compraria uma casa na praia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Seria bom ver vocês.",
+      "tokens": [
+        "Sarebbe",
+        "bello",
+        "vedervi",
+        "sarà",
+        "vi"
+      ],
+      "accepted": [
+        "Sarebbe bello vedervi"
+      ],
+      "traps": [
+        {
+          "match": "Sarà bello vedervi",
+          "note": "“Seria” é sarebbe."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Al posto tuo andrei.",
+          "native": "No seu lugar, eu iria."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu iria, mas tenho que trabalhar.",
+      "tokens": [
+        "Verrei",
+        "ma",
+        "devo",
+        "lavorare",
+        "verrò",
+        "dovrei"
+      ],
+      "accepted": [
+        "Verrei ma devo lavorare"
+      ],
+      "traps": [
+        {
+          "match": "Verrò ma devo lavorare",
+          "note": "Hipótese: verrei."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar o desejo com a realidade: però, ma, purtroppo, invece.",
+        "example": {
+          "target": "Mi piacerebbe, ma costa troppo.",
+          "native": "Eu gostaria, mas é caro demais."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vocês fariam isso?",
+      "accepted": [
+        "Lo fareste"
+      ],
+      "traps": [
+        {
+          "match": "Lo farete",
+          "note": "Futuro: a pergunta é hipotética."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Non avrei tempo.",
+          "native": "Eu não teria tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Eu não moraria ali.",
+      "accepted": [
+        "{Io |}non {abiterei|vivrei} {lì|là}"
+      ],
+      "traps": [
+        {
+          "match": "Non abitarei lì",
+          "note": "Abitare: abiterei."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Dormiresti qui?",
+          "native": "Você dormiria aqui?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Poderíamos jantar fora hoje.",
+      "accepted": [
+        "{Stasera potremmo|Potremmo stasera} cenare fuori",
+        "Potremmo cenare fuori {stasera|oggi}"
+      ],
+      "traps": [
+        {
+          "match": "Potremo cenare fuori stasera",
+          "note": "“Poderíamos”: potremmo."
+        }
+      ],
+      "why": {
+        "rule": "Dovrei e potrei + infinitivo: dever e possibilidade suavizados.",
+        "example": {
+          "target": "Dovresti cambiare lavoro.",
+          "native": "Você deveria mudar de emprego."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No carro.",
+      "lines": [
+        {
+          "who": "Passeggero",
+          "text": "Fa caldissimo qui dentro."
+        }
+      ],
+      "answer": "Potrei aprire il finestrino, se vuoi.",
+      "wrong": [
+        {
+          "text": "Potresti che apro il finestrino.",
+          "note": "Construção inexistente."
+        },
+        {
+          "text": "Aprirò il finestrino ieri.",
+          "note": "Os tempos não combinam."
+        }
+      ],
+      "followUp": {
+        "who": "Passeggero",
+        "text": "Magari!"
+      },
+      "why": {
+        "rule": "Dovrei e potrei + infinitivo: dever e possibilidade suavizados.",
+        "example": {
+          "target": "Potremmo vederci sabato.",
+          "native": "Poderíamos nos ver sábado."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Antes da prova.",
+      "lines": [
+        {
+          "who": "Studente",
+          "text": "Sono agitatissimo per l'esame."
+        }
+      ],
+      "answer": "Io farei una passeggiata e andrei a letto presto.",
+      "wrong": [
+        {
+          "text": "Io farò una passeggiata ieri sera.",
+          "note": "Ieri pede passado."
+        },
+        {
+          "text": "Io faccio una passeggiata tu.",
+          "note": "Não forma conselho."
+        }
+      ],
+      "followUp": {
+        "who": "Studente",
+        "text": "Ci provo."
+      },
+      "why": {
+        "rule": "Para aconselhar: al tuo posto, io nei tuoi panni, mais condicional.",
+        "example": {
+          "target": "Al tuo posto, parlerei con lui.",
+          "native": "No seu lugar, eu falaria com ele."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non lo mangerei nemmeno se mi pagassero.",
+      "accepted": [
+        "{Eu |}não {comeria isso|o comeria|comeria}{ nem| nem mesmo} se me {pagassem|pagassem para isso}"
+      ],
+      "traps": [
+        {
+          "match": "Eu comi porque me pagaram",
+          "note": "É condicional com negação."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Prenderebbero il treno.",
+          "native": "Eles pegariam o trem."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Vorremmo tanto avere un giardino.",
+      "accepted": [
+        "{Nós |}{gostaríamos muito de|queríamos muito|adoraríamos} ter um {jardim|quintal}"
+      ],
+      "traps": [
+        {
+          "match": "Nós vamos ter um jardim",
+          "note": "Vorremmo é desejo."
+        }
+      ],
+      "why": {
+        "rule": "Vorrei e mi piacerebbe exprimem desejos.",
+        "example": {
+          "target": "Vorremmo avere più tempo.",
+          "native": "Gostaríamos de ter mais tempo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Potresti passare dalla farmacia? Chiude alle sette e io esco dall'ufficio alle otto.",
+      "question": "Por que quem fala pede ajuda?",
+      "answer": "Sai depois que a farmácia fecha",
+      "wrong": [
+        {
+          "text": "Está doente na cama",
+          "note": "Está no escritório."
+        },
+        {
+          "text": "Não sabe onde fica",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Dovrei e potrei + infinitivo: dever e possibilidade suavizados.",
+        "example": {
+          "target": "Dovrei studiare di più.",
+          "native": "Eu deveria estudar mais."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Con un orario così, io dormirei in piedi.",
+      "question": "O que a pessoa quer dizer?",
+      "answer": "Ficaria exausta",
+      "wrong": [
+        {
+          "text": "Gosta do horário",
+          "note": "Dormir em pé é cansaço."
+        },
+        {
+          "text": "Já dormiu",
+          "note": "É hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Comprerei una casa al mare.",
+          "native": "Eu compraria uma casa na praia."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il corso mi interesserebbe molto, peccato che sia di martedì, quando faccio il turno di sera.",
+      "question": "Qual é o problema?",
+      "answer": "O dia coincide com o turno",
+      "wrong": [
+        {
+          "text": "O curso é caro",
+          "note": "Não se fala em preço."
+        },
+        {
+          "text": "Não interessa",
+          "note": "Interessa muito."
+        }
+      ],
+      "why": {
+        "rule": "Para contrastar o desejo com a realidade: però, ma, purtroppo, invece.",
+        "example": {
+          "target": "Volevo uscire, invece piove.",
+          "native": "Eu queria sair, mas está chovendo."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Scriveresti due righe per me?",
+      "native": "Você escreveria duas linhas para mim?",
+      "accepted": [
+        "Scriveresti due righe per me?"
+      ],
+      "traps": [
+        {
+          "match": "Scriveresti due righe con me",
+          "note": "Per me é para mim."
+        }
+      ],
+      "why": {
+        "rule": "Condicional: tronco do futuro mais -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+        "example": {
+          "target": "Dormiresti qui?",
+          "native": "Você dormiria aqui?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Verreste anche domani?",
+      "native": "Vocês viriam amanhã também?",
+      "accepted": [
+        "Verreste anche domani?"
+      ],
+      "traps": [
+        {
+          "match": "Vorreste anche domani",
+          "note": "Verreste é viriam."
+        }
+      ],
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Sarebbe bello.",
+          "native": "Seria bom."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Fossi in te, accetterei subito.",
+      "native": "Se eu fosse você, aceitaria na hora.",
+      "accepted": [
+        "Fossi in te, accetterei subito."
+      ],
+      "traps": [
+        {
+          "match": "Fossi in te, aspetterei subito",
+          "note": "Accetterei é aceitaria."
+        }
+      ],
+      "why": {
+        "rule": "Para aconselhar: al tuo posto, io nei tuoi panni, mais condicional.",
+        "example": {
+          "target": "Nei tuoi panni, aspetterei.",
+          "native": "Se eu fosse você, esperaria."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Sarebbe meglio di no.",
+      "native": "Seria melhor não.",
+      "why": {
+        "rule": "Os irregulares do futuro continuam irregulares: sarei, avrei, andrei, farei, verrei.",
+        "example": {
+          "target": "Al posto tuo andrei.",
+          "native": "No seu lugar, eu iria."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Potrebbe ripetere la domanda?",
+      "native": "O senhor poderia repetir a pergunta?",
+      "why": {
+        "rule": "Dovrei e potrei + infinitivo: dever e possibilidade suavizados.",
+        "example": {
+          "target": "Dovresti cambiare lavoro.",
+          "native": "Você deveria mudar de emprego."
+        }
+      }
+    }
+  ]
+}

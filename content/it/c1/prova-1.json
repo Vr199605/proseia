@@ -1,0 +1,830 @@
+{
+  "id": "it-c1-p1",
+  "lang": "it",
+  "level": "c1",
+  "unit": 1,
+  "questions": [
+    {
+      "id": "it-c1-p1-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recensione",
+      "text": "Mica male, il secondo romanzo: peccato che per arrivare al bello servano duecento pagine.",
+      "question": "Qual é a opinião?",
+      "answer": "Boa, com uma ressalva",
+      "wrong": [
+        {
+          "text": "Totalmente negativa",
+          "note": "Começa elogiando."
+        },
+        {
+          "text": "Elogio sem reservas",
+          "note": "Há um porém."
+        }
+      ],
+      "why": {
+        "rule": "Mica reforça a negação em tom coloquial.",
+        "example": {
+          "target": "Non l'hai mica visto?",
+          "native": "Por acaso você não viu?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Altro che festa: l'inaugurazione si è trasformata in un processo pubblico al sindaco.",
+      "question": "Como foi a inauguração?",
+      "answer": "Cheia de críticas",
+      "wrong": [
+        {
+          "text": "Animada como uma festa",
+          "note": "Altro che nega."
+        },
+        {
+          "text": "Cancelada",
+          "note": "Aconteceu."
+        }
+      ],
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Stanco? Altro che!",
+          "native": "Cansado? E como!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Editoriale",
+      "text": "I conti sono in ordine, i tempi rispettati; eppure il cantiere continua a non convincere nessuno.",
+      "question": "O que há de estranho?",
+      "answer": "Tudo certo e ainda há desconfiança",
+      "wrong": [
+        {
+          "text": "As contas estão erradas",
+          "note": "Estão em ordem."
+        },
+        {
+          "text": "A obra atrasou",
+          "note": "Cumpriu prazos."
+        }
+      ],
+      "why": {
+        "rule": "Eppure e comunque marcam um contraste implícito.",
+        "example": {
+          "target": "Ha studiato; eppure ha fallito.",
+          "native": "Estudou; no entanto, fracassou."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Perizia",
+      "text": "Si potrebbe osservare che il campione è alquanto ridotto.",
+      "question": "Qual é a crítica?",
+      "answer": "A amostra é pequena",
+      "wrong": [
+        {
+          "text": "A amostra é ótima",
+          "note": "Ridotto é reduzido."
+        },
+        {
+          "text": "Não há crítica",
+          "note": "Há, atenuada."
+        }
+      ],
+      "why": {
+        "rule": "O condicional suaviza pedidos e críticas.",
+        "example": {
+          "target": "Si potrebbe fare meglio.",
+          "native": "Daria para fazer melhor."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non avrai ___ creduto a quella storia?",
+      "native": "Você não vai me dizer que acreditou nessa história?",
+      "options": [
+        "mica",
+        "niente",
+        "nulla"
+      ],
+      "accepted": [
+        "mica"
+      ],
+      "traps": [
+        {
+          "match": "niente",
+          "note": "O reforço é mica."
+        },
+        {
+          "match": "nulla",
+          "note": "Creduto a quella storia já tem complemento."
+        }
+      ],
+      "why": {
+        "rule": "Mica reforça a negação em tom coloquial.",
+        "example": {
+          "target": "Non è mica facile.",
+          "native": "Não é nada fácil."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non è che io ___ ragione per forza. (avere)",
+      "native": "Não é que eu tenha necessariamente razão.",
+      "options": [
+        "abbia",
+        "ho",
+        "avrò"
+      ],
+      "accepted": [
+        "abbia"
+      ],
+      "traps": [
+        {
+          "match": "ho",
+          "note": "Pede congiuntivo."
+        },
+        {
+          "match": "avrò",
+          "note": "Pede congiuntivo presente."
+        }
+      ],
+      "why": {
+        "rule": "Non è che + congiuntivo atenua uma recusa ou crítica.",
+        "example": {
+          "target": "Non è che abbia torto.",
+          "native": "Não é que esteja errado."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Magari ___ detto la verità subito! (avere, lui)",
+      "native": "Quem dera ele tivesse dito a verdade logo!",
+      "options": [
+        "avesse",
+        "avrebbe",
+        "ha"
+      ],
+      "accepted": [
+        "avesse"
+      ],
+      "traps": [
+        {
+          "match": "avrebbe",
+          "note": "Desejo passado: congiuntivo trapassato."
+        },
+        {
+          "match": "ha",
+          "note": "Aí seria “talvez”."
+        }
+      ],
+      "why": {
+        "rule": "Magari pode ser desejo, talvez ou quem dera.",
+        "example": {
+          "target": "Magari fosse vero!",
+          "native": "Quem dera fosse verdade!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Figurarsi ___ rinuncia alle ferie!",
+      "native": "Até parece que ele vai abrir mão das férias!",
+      "options": [
+        "se",
+        "di",
+        "per"
+      ],
+      "accepted": [
+        "se"
+      ],
+      "traps": [
+        {
+          "match": "di",
+          "note": "A construção é figurarsi se."
+        },
+        {
+          "match": "per",
+          "note": "A construção é figurarsi se."
+        }
+      ],
+      "why": {
+        "rule": "Figurarsi e figurati: imagine só, de jeito nenhum.",
+        "example": {
+          "target": "Figurati!",
+          "native": "Imagina!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “non è che”, usa-se:",
+      "answer": "congiuntivo",
+      "wrong": [
+        {
+          "text": "infinito",
+          "note": "Vem verbo conjugado."
+        },
+        {
+          "text": "imperativo",
+          "note": "Não cabe."
+        }
+      ],
+      "why": {
+        "rule": "Non è che + congiuntivo atenua uma recusa ou crítica.",
+        "example": {
+          "target": "Non è che non mi piaccia.",
+          "native": "Não é que eu não goste."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Magari piove” quer dizer:",
+      "answer": "talvez chova",
+      "wrong": [
+        {
+          "text": "quem dera chovesse",
+          "note": "Precisaria de piovesse."
+        },
+        {
+          "text": "não vai chover",
+          "note": "Não há negação."
+        }
+      ],
+      "why": {
+        "rule": "Magari pode ser desejo, talvez ou quem dera.",
+        "example": {
+          "target": "Magari passo dopo.",
+          "native": "Talvez eu passe depois."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ti sei divertito?” — “Altro che!” quer dizer:",
+      "answer": "e como!",
+      "wrong": [
+        {
+          "text": "nem um pouco",
+          "note": "Aqui confirma com força."
+        },
+        {
+          "text": "outra coisa",
+          "note": "É expressão fixa."
+        }
+      ],
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Tutt'altro.",
+          "native": "Muito pelo contrário."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Vorrei che voi rivedreste il testo.",
+      "native": "Eu gostaria que vocês revisassem o texto.",
+      "accepted": [
+        "Vorrei che rivedeste il testo",
+        "Vorrei che voi rivedeste il testo"
+      ],
+      "traps": [
+        {
+          "match": "Vorrei che rivedete il testo",
+          "note": "Imperfetto do congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "O condicional suaviza pedidos e críticas.",
+        "example": {
+          "target": "Avrei qualche dubbio.",
+          "native": "Eu teria algumas dúvidas."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Figurati di se mi offendo.",
+      "native": "Claro que não me ofendo.",
+      "accepted": [
+        "Figurati se mi offendo"
+      ],
+      "traps": [
+        {
+          "match": "Figurati che mi offendo",
+          "note": "Seria o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Figurarsi e figurati: imagine só, de jeito nenhum.",
+        "example": {
+          "target": "Figurarsi se viene.",
+          "native": "Até parece que ele vem."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Magari potrei venire! (quem dera)",
+      "native": "Quem dera eu pudesse ir!",
+      "accepted": [
+        "Magari potessi venire"
+      ],
+      "traps": [
+        {
+          "match": "Magari possa venire",
+          "note": "Imperfetto: potessi."
+        }
+      ],
+      "why": {
+        "rule": "Magari pode ser desejo, talvez ou quem dera.",
+        "example": {
+          "target": "Magari fosse vero!",
+          "native": "Quem dera fosse verdade!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Estudou muito; no entanto, foi reprovado.",
+      "tokens": [
+        "Ha",
+        "studiato",
+        "tanto",
+        "eppure",
+        "è",
+        "stato",
+        "bocciato",
+        "hanno",
+        "perciò"
+      ],
+      "accepted": [
+        "Ha studiato tanto eppure è stato bocciato"
+      ],
+      "traps": [
+        {
+          "match": "Ha studiato tanto perciò è stato bocciato",
+          "note": "Perciò é consequência."
+        }
+      ],
+      "why": {
+        "rule": "Eppure e comunque marcam um contraste implícito.",
+        "example": {
+          "target": "Eppure è partito.",
+          "native": "E mesmo assim partiu."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eu teria algumas ressalvas.",
+      "tokens": [
+        "Avrei",
+        "qualche",
+        "perplessità",
+        "avrò",
+        "alcune"
+      ],
+      "accepted": [
+        "Avrei qualche perplessità"
+      ],
+      "traps": [
+        {
+          "match": "Avrò qualche perplessità",
+          "note": "Para atenuar: avrei."
+        }
+      ],
+      "why": {
+        "rule": "O condicional suaviza pedidos e críticas.",
+        "example": {
+          "target": "Direi di no.",
+          "native": "Eu diria que não."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Imagina, não foi incômodo nenhum.",
+      "tokens": [
+        "Figurati",
+        "nessun",
+        "disturbo",
+        "figura",
+        "nessuno"
+      ],
+      "accepted": [
+        "Figurati nessun disturbo"
+      ],
+      "traps": [
+        {
+          "match": "Figura nessun disturbo",
+          "note": "A forma é figurati."
+        }
+      ],
+      "why": {
+        "rule": "Figurarsi e figurati: imagine só, de jeito nenhum.",
+        "example": {
+          "target": "Ma figurati se mi offendo.",
+          "native": "Claro que não me ofendo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Nada mau, a sua tirada!",
+      "accepted": [
+        "Mica male la tua battuta"
+      ],
+      "traps": [
+        {
+          "match": "Niente male mica la battuta tua no",
+          "note": "Frase confusa."
+        }
+      ],
+      "why": {
+        "rule": "Mica reforça a negação em tom coloquial.",
+        "example": {
+          "target": "Non l'hai mica visto?",
+          "native": "Por acaso você não viu?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não é que seja tarde.",
+      "accepted": [
+        "Non è che sia tardi"
+      ],
+      "traps": [
+        {
+          "match": "Non è che è tardi",
+          "note": "Congiuntivo: sia."
+        }
+      ],
+      "why": {
+        "rule": "Non è che + congiuntivo atenua uma recusa ou crítica.",
+        "example": {
+          "target": "Non è che abbia torto.",
+          "native": "Não é que esteja errado."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Muito pelo contrário.",
+      "accepted": [
+        "Tutt'altro",
+        "Anzi, tutt'altro"
+      ],
+      "traps": [
+        {
+          "match": "Molto al contrario",
+          "note": "A expressão é tutt'altro."
+        }
+      ],
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Altro che vacanze!",
+          "native": "Que férias que nada!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Segunda de manhã.",
+      "lines": [
+        {
+          "who": "Pia",
+          "text": "Week-end riposante?"
+        }
+      ],
+      "answer": "Altro che! Ho traslocato.",
+      "wrong": [
+        {
+          "text": "Altro di riposo traslocare io.",
+          "note": "Falta conjugação."
+        },
+        {
+          "text": "Tutt'altra che domani.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Pia",
+        "text": "Poveretto."
+      },
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Stanco? Altro che!",
+          "native": "Cansado? E como!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convite.",
+      "lines": [
+        {
+          "who": "Elia",
+          "text": "Vieni anche tu in montagna?"
+        }
+      ],
+      "answer": "Magari! Devo lavorare tutto il fine settimana.",
+      "wrong": [
+        {
+          "text": "Magari vengo mai domani ieri.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "Magari di venire io non.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Elia",
+        "text": "Sarà per un'altra volta."
+      },
+      "why": {
+        "rule": "Magari pode ser desejo, talvez ou quem dera.",
+        "example": {
+          "target": "Magari passo dopo.",
+          "native": "Talvez eu passe depois."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Non mi convince del tutto.",
+      "accepted": [
+        "{Não me convence totalmente|Não me convence de todo|Não estou totalmente convencido|Não estou totalmente convencida|Não me convence por completo}"
+      ],
+      "traps": [
+        {
+          "match": "Não me convence nada",
+          "note": "Del tutto é totalmente."
+        }
+      ],
+      "why": {
+        "rule": "O condicional suaviza pedidos e críticas.",
+        "example": {
+          "target": "Si potrebbe fare meglio.",
+          "native": "Daria para fazer melhor."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "È tutt'altro che permaloso.",
+      "accepted": [
+        "{Ele é|É} {tudo menos|nada} melindroso",
+        "{Ele não é|Não é} {nada |}melindroso"
+      ],
+      "traps": [
+        {
+          "match": "Ele é outro melindroso",
+          "note": "Tutt'altro che é tudo menos."
+        }
+      ],
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Altro che vacanze!",
+          "native": "Que férias que nada!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non è mica un caso se lo invitano sempre: sa dire cose scomode senza offendere.",
+      "question": "Por que o convidam?",
+      "answer": "Diz verdades incômodas com tato",
+      "wrong": [
+        {
+          "text": "É por acaso",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Porque nunca discorda",
+          "note": "Diz coisas incômodas."
+        }
+      ],
+      "why": {
+        "rule": "Mica reforça a negação em tom coloquial.",
+        "example": {
+          "target": "Non è mica facile.",
+          "native": "Não é nada fácil."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Eviterei di rispondere a caldo; fossi in te, aspetterei domattina.",
+      "question": "Qual é o conselho?",
+      "answer": "Esperar para responder",
+      "wrong": [
+        {
+          "text": "Responder já",
+          "note": "Aconselha o contrário."
+        },
+        {
+          "text": "Nunca responder",
+          "note": "Só adiar."
+        }
+      ],
+      "why": {
+        "rule": "O condicional suaviza pedidos e críticas.",
+        "example": {
+          "target": "Avrei qualche dubbio.",
+          "native": "Eu teria algumas dúvidas."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Non posso dire di essere scontento del risultato, anche se qualcosa si poteva fare meglio.",
+      "question": "Como se sente quem fala?",
+      "answer": "Razoavelmente satisfeito",
+      "wrong": [
+        {
+          "text": "Muito frustrado",
+          "note": "Nega estar descontente."
+        },
+        {
+          "text": "Sem opinião",
+          "note": "Há opinião."
+        }
+      ],
+      "why": {
+        "rule": "A lítotes afirma negando o contrário.",
+        "example": {
+          "target": "Non mi dispiacerebbe.",
+          "native": "Até que eu gostaria."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Altro che malinteso, l'ha fatto apposta.",
+      "native": "Que mal-entendido que nada, ele fez de propósito.",
+      "accepted": [
+        "Altro che malinteso, l'ha fatto apposta."
+      ],
+      "traps": [
+        {
+          "match": "Altro che malinteso, l'ha fatto apposto",
+          "note": "Apposta é de propósito."
+        }
+      ],
+      "why": {
+        "rule": "Altro che: muito mais que isso, nada disso.",
+        "example": {
+          "target": "Stanco? Altro che!",
+          "native": "Cansado? E como!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non sarebbe una cattiva idea parlarne subito.",
+      "native": "Não seria má ideia falar disso logo.",
+      "accepted": [
+        "Non sarebbe una cattiva idea parlarne subito."
+      ],
+      "traps": [
+        {
+          "match": "Non sarebbe una cattiva idea parlare subito",
+          "note": "Parlarne é falar disso."
+        }
+      ],
+      "why": {
+        "rule": "A lítotes afirma negando o contrário.",
+        "example": {
+          "target": "Non è da poco.",
+          "native": "Não é pouca coisa."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Figuriamoci se si ricorda di noi.",
+      "native": "Até parece que se lembra de nós.",
+      "accepted": [
+        "Figuriamoci se si ricorda di noi."
+      ],
+      "traps": [
+        {
+          "match": "Figuriamoci se si ricorda di voi",
+          "note": "Noi é nós."
+        }
+      ],
+      "why": {
+        "rule": "Figurarsi e figurati: imagine só, de jeito nenhum.",
+        "example": {
+          "target": "Figurati!",
+          "native": "Imagina!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Non sarai mica geloso?",
+      "native": "Você não está com ciúme, está?",
+      "why": {
+        "rule": "Mica reforça a negação em tom coloquial.",
+        "example": {
+          "target": "Mica male!",
+          "native": "Nada mau!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p1-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Magari avessi più tempo.",
+      "native": "Quem dera eu tivesse mais tempo.",
+      "why": {
+        "rule": "Magari pode ser desejo, talvez ou quem dera.",
+        "example": {
+          "target": "Magari fosse vero!",
+          "native": "Quem dera fosse verdade!"
+        }
+      }
+    }
+  ]
+}

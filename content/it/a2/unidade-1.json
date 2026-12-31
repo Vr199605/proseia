@@ -1,0 +1,2379 @@
+{
+  "id": "it-a2-u1",
+  "lang": "it",
+  "level": "a2",
+  "number": 1,
+  "title": "Che cosa hai fatto?",
+  "objective": "Contar o que você fez, usando o passato prossimo com avere",
+  "vocabulary": [
+    {
+      "term": "ieri",
+      "native": "ontem",
+      "example": {
+        "target": "Ieri ho lavorato.",
+        "native": "Ontem trabalhei."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "stamattina",
+      "native": "hoje de manhã",
+      "example": {
+        "target": "Stamattina ho corso.",
+        "native": "Hoje de manhã corri."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "scorso",
+      "native": "passado",
+      "example": {
+        "target": "L'anno scorso ho studiato.",
+        "native": "Ano passado estudei."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "fa",
+      "native": "atrás",
+      "example": {
+        "target": "Due giorni fa ho chiamato.",
+        "native": "Há dois dias liguei."
+      },
+      "lesson": 1
+    },
+    {
+      "term": "la serata",
+      "native": "a noitada",
+      "example": {
+        "target": "Che bella serata!",
+        "native": "Que noite boa!"
+      },
+      "lesson": 1
+    },
+    {
+      "term": "pulire",
+      "native": "limpar",
+      "example": {
+        "target": "Ho pulito la casa.",
+        "native": "Limpei a casa."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "lavare",
+      "native": "lavar",
+      "example": {
+        "target": "Ho lavato i piatti.",
+        "native": "Lavei a louça."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "cucinare",
+      "native": "cozinhar",
+      "example": {
+        "target": "Ho cucinato la cena.",
+        "native": "Cozinhei o jantar."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "stirare",
+      "native": "passar roupa",
+      "example": {
+        "target": "Ho stirato le camicie.",
+        "native": "Passei as camisas."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "riordinare",
+      "native": "arrumar",
+      "example": {
+        "target": "Ho riordinato la camera.",
+        "native": "Arrumei o quarto."
+      },
+      "lesson": 2
+    },
+    {
+      "term": "fare",
+      "native": "fazer",
+      "example": {
+        "target": "Ho fatto la spesa.",
+        "native": "Fiz as compras."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "vedere",
+      "native": "ver",
+      "example": {
+        "target": "Ho visto Marco.",
+        "native": "Vi o Marco."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "leggere",
+      "native": "ler",
+      "example": {
+        "target": "Ho letto il giornale.",
+        "native": "Li o jornal."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "scrivere",
+      "native": "escrever",
+      "example": {
+        "target": "Ho scritto una mail.",
+        "native": "Escrevi um e-mail."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "prendere",
+      "native": "pegar, tomar",
+      "example": {
+        "target": "Ho preso un caffè.",
+        "native": "Tomei um café."
+      },
+      "lesson": 3
+    },
+    {
+      "term": "la riunione",
+      "native": "a reunião",
+      "example": {
+        "target": "Ho avuto una riunione.",
+        "native": "Tive uma reunião."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "il collega",
+      "native": "o colega",
+      "example": {
+        "target": "Il collega ha chiamato.",
+        "native": "O colega ligou."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "il messaggio",
+      "native": "a mensagem",
+      "example": {
+        "target": "Ho ricevuto il messaggio.",
+        "native": "Recebi a mensagem."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "spedire",
+      "native": "enviar",
+      "example": {
+        "target": "Ho spedito il pacco.",
+        "native": "Enviei o pacote."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "finire",
+      "native": "terminar",
+      "example": {
+        "target": "Ho finito il lavoro.",
+        "native": "Terminei o trabalho."
+      },
+      "lesson": 4
+    },
+    {
+      "term": "dimenticare",
+      "native": "esquecer",
+      "example": {
+        "target": "Ho dimenticato le chiavi.",
+        "native": "Esqueci as chaves."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "perdere",
+      "native": "perder",
+      "example": {
+        "target": "Ho perso il treno.",
+        "native": "Perdi o trem."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "trovare",
+      "native": "encontrar",
+      "example": {
+        "target": "Ho trovato il portafoglio.",
+        "native": "Achei a carteira."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "rompere",
+      "native": "quebrar",
+      "example": {
+        "target": "Ha rotto un bicchiere.",
+        "native": "Ele quebrou um copo."
+      },
+      "lesson": 5
+    },
+    {
+      "term": "capire",
+      "native": "entender",
+      "example": {
+        "target": "Non ho capito.",
+        "native": "Não entendi."
+      },
+      "lesson": 5
+    }
+  ],
+  "grammar": [
+    {
+      "id": "formazione",
+      "title": "Passato prossimo com avere",
+      "explanation": [
+        "Indica uma ação concluída no passado."
+      ],
+      "table": {
+        "head": [
+          "Pronome",
+          "Forma"
+        ],
+        "rows": [
+          [
+            "io",
+            "ho parlato"
+          ],
+          [
+            "tu",
+            "hai parlato"
+          ],
+          [
+            "lui/lei",
+            "ha parlato"
+          ],
+          [
+            "noi",
+            "abbiamo parlato"
+          ],
+          [
+            "voi",
+            "avete parlato"
+          ],
+          [
+            "loro",
+            "hanno parlato"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Ho studiato tanto.",
+          "native": "Estudei muito."
+        },
+        {
+          "target": "Hanno venduto la casa.",
+          "native": "Eles venderam a casa."
+        }
+      ],
+      "watchOut": "Em português costuma virar o pretérito perfeito simples."
+    },
+    {
+      "id": "irregolari",
+      "title": "Particípios irregulares",
+      "explanation": [
+        "Precisam ser memorizados."
+      ],
+      "table": {
+        "head": [
+          "Infinitivo",
+          "Particípio"
+        ],
+        "rows": [
+          [
+            "fare",
+            "fatto"
+          ],
+          [
+            "vedere",
+            "visto"
+          ],
+          [
+            "prendere",
+            "preso"
+          ],
+          [
+            "leggere",
+            "letto"
+          ],
+          [
+            "scrivere",
+            "scritto"
+          ],
+          [
+            "perdere",
+            "perso"
+          ],
+          [
+            "rompere",
+            "rotto"
+          ],
+          [
+            "mettere",
+            "messo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Ho messo il latte in frigo.",
+          "native": "Coloquei o leite na geladeira."
+        },
+        {
+          "target": "Hai letto la notizia?",
+          "native": "Você leu a notícia?"
+        }
+      ],
+      "watchOut": "Não existe “fazuto” nem “vedito”: aprenda a forma junto com o verbo."
+    },
+    {
+      "id": "avverbi",
+      "title": "Já, nunca e ainda",
+      "explanation": [
+        "Entram no meio do tempo composto."
+      ],
+      "table": {
+        "head": [
+          "Advérbio",
+          "Sentido"
+        ],
+        "rows": [
+          [
+            "già",
+            "já"
+          ],
+          [
+            "mai",
+            "nunca"
+          ],
+          [
+            "non ... ancora",
+            "ainda não"
+          ],
+          [
+            "appena",
+            "acabar de"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "target": "Ho appena finito.",
+          "native": "Acabei de terminar."
+        },
+        {
+          "target": "Hai mai mangiato il tartufo?",
+          "native": "Você já comeu trufa alguma vez?"
+        }
+      ],
+      "watchOut": "Em perguntas, mai quer dizer “alguma vez”."
+    }
+  ],
+  "dialogue": {
+    "title": "Com'è andata la domenica?",
+    "setting": "Dois colegas conversam na segunda.",
+    "lines": [
+      {
+        "who": "Elena",
+        "text": "Ciao Dario, che cosa hai fatto domenica?",
+        "native": "Oi, Dario, o que você fez no domingo?"
+      },
+      {
+        "who": "Dario",
+        "text": "Ho pulito casa tutta la mattina.",
+        "native": "Limpei a casa a manhã toda."
+      },
+      {
+        "who": "Elena",
+        "text": "Che noia! E il pomeriggio?",
+        "native": "Que tédio! E à tarde?"
+      },
+      {
+        "who": "Dario",
+        "text": "Ho cucinato per i miei genitori.",
+        "native": "Cozinhei para os meus pais."
+      },
+      {
+        "who": "Elena",
+        "text": "Che cosa hai preparato?",
+        "native": "O que você preparou?"
+      },
+      {
+        "who": "Dario",
+        "text": "Ho fatto le lasagne. Hanno mangiato tutto.",
+        "native": "Fiz lasanha. Comeram tudo."
+      },
+      {
+        "who": "Elena",
+        "text": "Io invece ho visto due film.",
+        "native": "Eu, ao contrário, vi dois filmes."
+      },
+      {
+        "who": "Dario",
+        "text": "Hai già visto il nuovo film di quel regista?",
+        "native": "Você já viu o novo filme daquele diretor?"
+      },
+      {
+        "who": "Elena",
+        "text": "No, non ho ancora visto quello.",
+        "native": "Não, esse ainda não vi."
+      },
+      {
+        "who": "Dario",
+        "text": "Allora andiamo al cinema sabato.",
+        "native": "Então vamos ao cinema no sábado."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "it-a2-u1-l1",
+      "kind": "lesson",
+      "title": "Ieri",
+      "goal": "Contar o dia de ontem",
+      "icon": "clock",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l1-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "ieri",
+              "b": "ontem"
+            },
+            {
+              "a": "stamattina",
+              "b": "hoje de manhã"
+            },
+            {
+              "a": "scorso",
+              "b": "passado"
+            },
+            {
+              "a": "fa",
+              "b": "atrás"
+            },
+            {
+              "a": "la serata",
+              "b": "a noitada"
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "Ieri ho studiato.",
+              "native": "Ontem estudei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Ieri ___ lavorato fino alle otto. (io)",
+          "native": "Ontem trabalhei até as oito.",
+          "options": [
+            "ho",
+            "ha",
+            "sono"
+          ],
+          "accepted": [
+            "ho"
+          ],
+          "traps": [
+            {
+              "match": "ha",
+              "note": "Ha é de lui ou lei."
+            },
+            {
+              "match": "sono",
+              "note": "Lavorare usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Ho mangiato una pizza.",
+              "native": "Comi uma pizza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Como dizer “há três dias”?",
+          "answer": "tre giorni fa",
+          "wrong": [
+            {
+              "text": "fa tre giorni",
+              "note": "Fa vem depois do período."
+            },
+            {
+              "text": "tre giorni dietro",
+              "note": "Dietro é espacial."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "La settimana scorsa ho viaggiato.",
+              "native": "Semana passada viajei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ontem comemos uma pizza.",
+          "tokens": [
+            "Ieri",
+            "abbiamo",
+            "mangiato",
+            "una",
+            "pizza",
+            "siamo",
+            "mangiare"
+          ],
+          "accepted": [
+            "Ieri abbiamo mangiato una pizza"
+          ],
+          "traps": [
+            {
+              "match": "Ieri siamo mangiato una pizza",
+              "note": "Mangiare usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Hai lavorato ieri?",
+              "native": "Você trabalhou ontem?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ieri ho studiato la mattina e ho giocato a calcio la sera.",
+          "question": "O que a pessoa fez à noite?",
+          "answer": "Jogou futebol",
+          "wrong": [
+            {
+              "text": "Estudou",
+              "note": "Estudou de manhã."
+            },
+            {
+              "text": "Cozinhou",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "Ho telefonato un'ora fa.",
+              "native": "Liguei há uma hora."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Falei com a Anna ontem.",
+          "accepted": [
+            "{Ieri ho parlato con Anna|Ho parlato con Anna ieri|Ho parlato ieri con Anna}"
+          ],
+          "traps": [
+            {
+              "match": "Ieri ho parlare con Anna",
+              "note": "Depois de ho vem o particípio: parlato."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ha venduto la macchina.",
+              "native": "Ele vendeu o carro."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "La settimana scorsa abbiamo viaggiato molto.",
+          "native": "Na semana passada viajamos muito.",
+          "accepted": [
+            "La settimana scorsa abbiamo viaggiato molto."
+          ],
+          "traps": [
+            {
+              "match": "La settimana scorsa abbiamo mangiato molto",
+              "note": "Viaggiato é viajamos."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "Ieri ho studiato.",
+              "native": "Ontem estudei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Ho dormuto bene.",
+          "native": "Dormi bem.",
+          "accepted": [
+            "Ho dormito bene"
+          ],
+          "traps": [
+            {
+              "match": "Ho dormato bene",
+              "note": "Verbos em -ire: -ito."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ho parlato con Anna.",
+              "native": "Falei com a Anna."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Segunda no escritório.",
+          "lines": [
+            {
+              "who": "Collega",
+              "text": "Che cosa hai fatto ieri?"
+            }
+          ],
+          "answer": "Ho riposato tutto il giorno.",
+          "wrong": [
+            {
+              "text": "Riposo tutto il giorno.",
+              "note": "A pergunta é sobre o passado."
+            },
+            {
+              "text": "Ha riposato tutto il giorno.",
+              "note": "Falando de si: ho."
+            }
+          ],
+          "followUp": {
+            "who": "Collega",
+            "text": "Beato te!"
+          },
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Quando hai finito?",
+              "native": "Quando você terminou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Diario",
+          "text": "Stamattina ho corso al parco, poi ho fatto colazione e alle nove ho cominciato a lavorare.",
+          "question": "O que veio primeiro?",
+          "answer": "A corrida",
+          "wrong": [
+            {
+              "text": "O café da manhã",
+              "note": "Veio depois da corrida."
+            },
+            {
+              "text": "O trabalho",
+              "note": "Foi o último."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "La settimana scorsa ho viaggiato.",
+              "native": "Semana passada viajei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Ieri sera ho visto un bel film.",
+          "native": "Ontem à noite vi um bom filme.",
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Abbiamo comprato il pane.",
+              "native": "Compramos pão."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l1-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Due mesi fa ho cambiato casa.",
+          "accepted": [
+            "{Há dois meses|Faz dois meses que} {eu |}{mudei de casa|me mudei}",
+            "{Eu |}{mudei de casa|me mudei} {há dois meses|dois meses atrás}"
+          ],
+          "traps": [
+            {
+              "match": "Daqui a dois meses vou mudar de casa",
+              "note": "Fa indica passado."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "Ho telefonato un'ora fa.",
+              "native": "Liguei há uma hora."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u1-l2",
+      "kind": "lesson",
+      "title": "I lavori di casa",
+      "goal": "Falar das tarefas de casa",
+      "icon": "house",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l2-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "pulire",
+              "b": "limpar"
+            },
+            {
+              "a": "lavare",
+              "b": "lavar"
+            },
+            {
+              "a": "cucinare",
+              "b": "cozinhar"
+            },
+            {
+              "a": "stirare",
+              "b": "passar roupa"
+            },
+            {
+              "a": "riordinare",
+              "b": "arrumar"
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ha venduto la macchina.",
+              "native": "Ele vendeu o carro."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Abbiamo ___ tutta la casa.",
+          "native": "Limpamos a casa toda.",
+          "options": [
+            "pulito",
+            "pulire",
+            "puliti"
+          ],
+          "accepted": [
+            "pulito"
+          ],
+          "traps": [
+            {
+              "match": "pulire",
+              "note": "Precisa do particípio."
+            },
+            {
+              "match": "puliti",
+              "note": "Com avere não concorda com o sujeito."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ho dormito bene.",
+              "native": "Dormi bem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual está certa para “ela lavou a louça”?",
+          "answer": "Ha lavato i piatti.",
+          "wrong": [
+            {
+              "text": "Ha lavata i piatti.",
+              "note": "Com avere o particípio não muda aqui."
+            },
+            {
+              "text": "È lavato i piatti.",
+              "note": "Lavare algo usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Com avere o particípio não muda com o sujeito.",
+            "example": {
+              "target": "Lei ha lavorato.",
+              "native": "Ela trabalhou."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Não arrumei o meu quarto.",
+          "tokens": [
+            "Non",
+            "ho",
+            "riordinato",
+            "la",
+            "mia",
+            "camera",
+            "sono",
+            "riordinare"
+          ],
+          "accepted": [
+            "Non ho riordinato la mia camera"
+          ],
+          "traps": [
+            {
+              "match": "Non sono riordinato la mia camera",
+              "note": "Usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non ho capito.",
+              "native": "Não entendi."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ho cucinato, ma non ho lavato i piatti: tocca a te.",
+          "question": "O que falta fazer?",
+          "answer": "Lavar a louça",
+          "wrong": [
+            {
+              "text": "Cozinhar",
+              "note": "Já foi feito."
+            },
+            {
+              "text": "Passar roupa",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non abbiamo cenato.",
+              "native": "Não jantamos."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Você limpou a cozinha?",
+          "accepted": [
+            "{Tu |}hai pulito la cucina"
+          ],
+          "traps": [
+            {
+              "match": "Hai pulito il cugino",
+              "note": "Cozinha é cucina."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ho parlato con Anna.",
+              "native": "Falei com a Anna."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Mia madre ha stirato tutte le camicie.",
+          "native": "Minha mãe passou todas as camisas.",
+          "accepted": [
+            "Mia madre ha stirato tutte le camicie."
+          ],
+          "traps": [
+            {
+              "match": "Mia madre ha tirato tutte le camicie",
+              "note": "Stirare é passar roupa."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ha venduto la macchina.",
+              "native": "Ele vendeu o carro."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Ho non finito di pulire.",
+          "native": "Não terminei de limpar.",
+          "accepted": [
+            "Non ho finito di pulire"
+          ],
+          "traps": [
+            {
+              "match": "Non sono finito di pulire",
+              "note": "Aqui finire usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Lei non ha chiamato.",
+              "native": "Ela não ligou."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Divisão de tarefas.",
+          "lines": [
+            {
+              "who": "Marito",
+              "text": "Chi ha cucinato stasera?"
+            }
+          ],
+          "answer": "Ho cucinato io.",
+          "wrong": [
+            {
+              "text": "Ha cucinato io.",
+              "note": "Com io: ho."
+            },
+            {
+              "text": "Sono cucinato io.",
+              "note": "Cucinare usa avere."
+            }
+          ],
+          "followUp": {
+            "who": "Marito",
+            "text": "Complimenti!"
+          },
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Dove avete mangiato?",
+              "native": "Onde vocês comeram?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Biglietto",
+          "text": "Ho già fatto la spesa e ho lavato il bagno. Non ho ancora preparato la cena.",
+          "question": "O que ainda não foi feito?",
+          "answer": "O jantar",
+          "wrong": [
+            {
+              "text": "As compras",
+              "note": "Já fez."
+            },
+            {
+              "text": "O banheiro",
+              "note": "Já lavou."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Hai già mangiato?",
+              "native": "Você já comeu?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Non ho ancora lavato i piatti.",
+          "native": "Ainda não lavei a louça.",
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Non ho mai visto Venezia.",
+              "native": "Nunca vi Veneza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l2-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "I ragazzi hanno riordinato il soggiorno.",
+          "accepted": [
+            "Os {meninos|rapazes|garotos} arrumaram a sala"
+          ],
+          "traps": [
+            {
+              "match": "Os meninos arrumaram o quarto",
+              "note": "Soggiorno é a sala."
+            }
+          ],
+          "why": {
+            "rule": "Com avere o particípio não muda com o sujeito.",
+            "example": {
+              "target": "Loro hanno giocato.",
+              "native": "Eles jogaram."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u1-l3",
+      "kind": "lesson",
+      "title": "Che cosa hai visto?",
+      "goal": "Usar particípios irregulares",
+      "icon": "camera",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l3-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "fare",
+              "b": "fazer"
+            },
+            {
+              "a": "vedere",
+              "b": "ver"
+            },
+            {
+              "a": "leggere",
+              "b": "ler"
+            },
+            {
+              "a": "scrivere",
+              "b": "escrever"
+            },
+            {
+              "a": "prendere",
+              "b": "pegar, tomar"
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Che cosa hai ___ domenica?",
+          "native": "O que você fez no domingo?",
+          "options": [
+            "fatto",
+            "fato",
+            "fare"
+          ],
+          "accepted": [
+            "fatto"
+          ],
+          "traps": [
+            {
+              "match": "fato",
+              "note": "Particípio de fare tem dois t."
+            },
+            {
+              "match": "fare",
+              "note": "Precisa do particípio."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "O particípio de “scrivere” é:",
+          "answer": "scritto",
+          "wrong": [
+            {
+              "text": "scrivuto",
+              "note": "É irregular."
+            },
+            {
+              "text": "scrivato",
+              "note": "Verbo em -ere irregular."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Li um livro muito bom.",
+          "tokens": [
+            "Ho",
+            "letto",
+            "un",
+            "libro",
+            "molto",
+            "bello",
+            "leggiuto",
+            "buona"
+          ],
+          "accepted": [
+            "Ho letto un libro molto bello"
+          ],
+          "traps": [
+            {
+              "match": "Ho leggiuto un libro molto bello",
+              "note": "O particípio é letto."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ho preso la macchina e ho visto i miei zii a Siena.",
+          "question": "Quem a pessoa visitou?",
+          "answer": "Os tios",
+          "wrong": [
+            {
+              "text": "Os avós",
+              "note": "Zii são tios."
+            },
+            {
+              "text": "Os primos",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Vimos um filme italiano.",
+          "accepted": [
+            "{Noi |}abbiamo visto un film italiano"
+          ],
+          "traps": [
+            {
+              "match": "Abbiamo veduto uno film italiano",
+              "note": "Antes de f usa-se un; o usual é visto."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Hai letto il mio messaggio?",
+          "native": "Você leu minha mensagem?",
+          "accepted": [
+            "Hai letto il mio messaggio?"
+          ],
+          "traps": [
+            {
+              "match": "Hai letto il mio massaggio",
+              "note": "Messaggio é mensagem; massaggio, massagem."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Ho prenduto il caffè.",
+          "native": "Tomei o café.",
+          "accepted": [
+            "Ho preso il caffè"
+          ],
+          "traps": [
+            {
+              "match": "Ho prendito il caffè",
+              "note": "O particípio de prendere é preso."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Depois do fim de semana.",
+          "lines": [
+            {
+              "who": "Amica",
+              "text": "Hai fatto qualcosa di bello?"
+            }
+          ],
+          "answer": "Sì, ho visto una mostra.",
+          "wrong": [
+            {
+              "text": "Sì, ho vedo una mostra.",
+              "note": "Depois de ho vem o particípio."
+            },
+            {
+              "text": "Sì, sono visto una mostra.",
+              "note": "Vedere usa avere."
+            }
+          ],
+          "followUp": {
+            "who": "Amica",
+            "text": "Quale?"
+          },
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Cartolina",
+          "text": "Ciao! Abbiamo fatto tante foto e abbiamo scritto queste righe al bar. A presto!",
+          "question": "Onde escreveram o cartão?",
+          "answer": "No bar",
+          "wrong": [
+            {
+              "text": "No hotel",
+              "note": "Al bar é no bar."
+            },
+            {
+              "text": "No trem",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Che cosa avete fatto?",
+          "native": "O que vocês fizeram?",
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l3-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Ho messo le chiavi nella borsa.",
+          "accepted": [
+            "{Eu |}{coloquei|pus|botei|guardei} as chaves na bolsa"
+          ],
+          "traps": [
+            {
+              "match": "Tirei as chaves da bolsa",
+              "note": "Mettere é colocar."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u1-l4",
+      "kind": "lesson",
+      "title": "In ufficio",
+      "goal": "Falar do dia de trabalho",
+      "icon": "building",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l4-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "la riunione",
+              "b": "a reunião"
+            },
+            {
+              "a": "il collega",
+              "b": "o colega"
+            },
+            {
+              "a": "il messaggio",
+              "b": "a mensagem"
+            },
+            {
+              "a": "spedire",
+              "b": "enviar"
+            },
+            {
+              "a": "finire",
+              "b": "terminar"
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Con chi hai parlato?",
+              "native": "Com quem você falou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Hai ___ finito il rapporto?",
+          "native": "Você já terminou o relatório?",
+          "options": [
+            "già",
+            "fa",
+            "scorso"
+          ],
+          "accepted": [
+            "già"
+          ],
+          "traps": [
+            {
+              "match": "fa",
+              "note": "Fa é “atrás”."
+            },
+            {
+              "match": "scorso",
+              "note": "Scorso é “passado”."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Non ho ancora finito.",
+              "native": "Ainda não terminei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "“Non ho mai visto” quer dizer:",
+          "answer": "nunca vi",
+          "wrong": [
+            {
+              "text": "ainda vou ver",
+              "note": "Mai é nunca."
+            },
+            {
+              "text": "vi mais",
+              "note": "Mai não é “mais”."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Hai già mangiato?",
+              "native": "Você já comeu?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Ainda não enviei o e-mail.",
+          "tokens": [
+            "Non",
+            "ho",
+            "ancora",
+            "spedito",
+            "la",
+            "mail",
+            "già",
+            "sono"
+          ],
+          "accepted": [
+            "Non ho ancora spedito la mail"
+          ],
+          "traps": [
+            {
+              "match": "Non ho già spedito la mail",
+              "note": "Ainda não: non ancora."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Non ho mai visto Venezia.",
+              "native": "Nunca vi Veneza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Alle dieci abbiamo avuto una riunione, e dopo ho chiamato un cliente.",
+          "question": "O que houve depois da reunião?",
+          "answer": "Uma ligação",
+          "wrong": [
+            {
+              "text": "Um almoço",
+              "note": "Não se diz."
+            },
+            {
+              "text": "Outra reunião",
+              "note": "Ele ligou para um cliente."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Quando hai finito?",
+              "native": "Quando você terminou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Quando você terminou?",
+          "accepted": [
+            "Quando hai finito"
+          ],
+          "traps": [
+            {
+              "match": "Quando hai finire",
+              "note": "Precisa do particípio."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Dove avete mangiato?",
+              "native": "Onde vocês comeram?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Con chi avete parlato in riunione?",
+          "native": "Com quem vocês falaram na reunião?",
+          "accepted": [
+            "Con chi avete parlato in riunione?"
+          ],
+          "traps": [
+            {
+              "match": "Con chi avete pranzato in riunione",
+              "note": "Parlato é falaram."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Con chi hai parlato?",
+              "native": "Com quem você falou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Dove avete mangiati?",
+          "native": "Onde vocês comeram?",
+          "accepted": [
+            "Dove avete mangiato"
+          ],
+          "traps": [
+            {
+              "match": "Dove siete mangiato",
+              "note": "Mangiare usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Quando hai finito?",
+              "native": "Quando você terminou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Cobrança do chefe.",
+          "lines": [
+            {
+              "who": "Capo",
+              "text": "Ha già mandato il preventivo?"
+            }
+          ],
+          "answer": "Sì, ho appena mandato tutto.",
+          "wrong": [
+            {
+              "text": "Sì, mando tutto fra un anno.",
+              "note": "Não responde se já mandou."
+            },
+            {
+              "text": "Sì, sono appena mandato.",
+              "note": "Mandare usa avere."
+            }
+          ],
+          "followUp": {
+            "who": "Capo",
+            "text": "Benissimo."
+          },
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Non ho ancora finito.",
+              "native": "Ainda não terminei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Email",
+          "text": "Gentile dottore, non ho ricevuto il documento. Può spedire di nuovo? Grazie.",
+          "question": "Qual é o problema?",
+          "answer": "O documento não chegou",
+          "wrong": [
+            {
+              "text": "O documento está errado",
+              "note": "Non ho ricevuto é não recebi."
+            },
+            {
+              "text": "A reunião mudou",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non ho capito.",
+              "native": "Não entendi."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Scusi, non ho capito bene.",
+          "native": "Desculpe, não entendi bem.",
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non abbiamo cenato.",
+              "native": "Não jantamos."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l4-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Abbiamo appena finito la riunione.",
+          "accepted": [
+            "{Nós |}{acabamos de terminar|acabamos de encerrar} a reunião"
+          ],
+          "traps": [
+            {
+              "match": "Vamos começar a reunião agora",
+              "note": "Appena finito é acabamos de terminar."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Hai già mangiato?",
+              "native": "Você já comeu?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u1-l5",
+      "kind": "lesson",
+      "title": "Che disastro!",
+      "goal": "Contar pequenos imprevistos",
+      "icon": "key",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l5-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "dimenticare",
+              "b": "esquecer"
+            },
+            {
+              "a": "perdere",
+              "b": "perder"
+            },
+            {
+              "a": "trovare",
+              "b": "encontrar"
+            },
+            {
+              "a": "rompere",
+              "b": "quebrar"
+            },
+            {
+              "a": "capire",
+              "b": "entender"
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Ho ___ il treno delle sette.",
+          "native": "Perdi o trem das sete.",
+          "options": [
+            "perso",
+            "perdi",
+            "perdere"
+          ],
+          "accepted": [
+            "perso"
+          ],
+          "traps": [
+            {
+              "match": "perdi",
+              "note": "Perdi não é particípio."
+            },
+            {
+              "match": "perdere",
+              "note": "Precisa do particípio."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Qual particípio está certo?",
+          "answer": "dimenticato",
+          "wrong": [
+            {
+              "text": "dimenticuto",
+              "note": "Verbos em -are: -ato."
+            },
+            {
+              "text": "dimenticito",
+              "note": "Verbos em -are: -ato."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ho dormito bene.",
+              "native": "Dormi bem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "O menino quebrou um copo.",
+          "tokens": [
+            "Il",
+            "bambino",
+            "ha",
+            "rotto",
+            "un",
+            "bicchiere",
+            "è",
+            "rompito"
+          ],
+          "accepted": [
+            "Il bambino ha rotto un bicchiere"
+          ],
+          "traps": [
+            {
+              "match": "Il bambino è rotto un bicchiere",
+              "note": "Quebrar algo usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Ho dimenticato l'ombrello, ma per fortuna non ha piovuto.",
+          "question": "A pessoa se molhou pela chuva?",
+          "answer": "Não, não choveu",
+          "wrong": [
+            {
+              "text": "Sim, choveu muito",
+              "note": "Non ha piovuto."
+            },
+            {
+              "text": "Sim, sem guarda-chuva",
+              "note": "Não choveu."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Lei non ha chiamato.",
+              "native": "Ela não ligou."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Achei a minha carteira.",
+          "accepted": [
+            "{Io |}ho trovato il mio portafoglio",
+            "{Io |}ho ritrovato il mio portafoglio"
+          ],
+          "traps": [
+            {
+              "match": "Ho trovato la mia portafoglio",
+              "note": "Portafoglio é masculino."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Purtroppo non ho trovato le chiavi.",
+          "native": "Infelizmente não achei as chaves.",
+          "accepted": [
+            "Purtroppo non ho trovato le chiavi."
+          ],
+          "traps": [
+            {
+              "match": "Purtroppo non ho portato le chiavi",
+              "note": "Trovato é achei."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non ho capito.",
+              "native": "Não entendi."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Ho perdito la borsa.",
+          "native": "Perdi a bolsa.",
+          "accepted": [
+            "Ho perso la borsa",
+            "Ho perduto la borsa"
+          ],
+          "traps": [
+            {
+              "match": "Sono perso la borsa",
+              "note": "Perder algo usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Ho visto un film.",
+              "native": "Vi um filme."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "Na porta de casa.",
+          "lines": [
+            {
+              "who": "Vicina",
+              "text": "Che cosa hai combinato?"
+            }
+          ],
+          "answer": "Ho dimenticato le chiavi in ufficio.",
+          "wrong": [
+            {
+              "text": "Ho dimenticare le chiavi.",
+              "note": "Precisa do particípio."
+            },
+            {
+              "text": "Ha dimenticato le chiavi io.",
+              "note": "Com io: ho."
+            }
+          ],
+          "followUp": {
+            "who": "Vicina",
+            "text": "Entra, intanto!"
+          },
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Dove avete mangiato?",
+              "native": "Onde vocês comeram?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Annuncio",
+          "text": "Ho perso un gatto nero in via Roma. Ha un collare rosso. Chi ha notizie può chiamare.",
+          "question": "Como é a coleira?",
+          "answer": "Vermelha",
+          "wrong": [
+            {
+              "text": "Preta",
+              "note": "Preto é o gato."
+            },
+            {
+              "text": "Branca",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Abbiamo preso il treno.",
+              "native": "Pegamos o trem."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Oddio, ho rotto il telefono!",
+          "native": "Meu Deus, quebrei o telefone!",
+          "why": {
+            "rule": "Vários particípios são irregulares: fatto, visto, preso, letto, scritto.",
+            "example": {
+              "target": "Che cosa hai fatto?",
+              "native": "O que você fez?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l5-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Non ho sentito la sveglia.",
+          "accepted": [
+            "{Eu |}não {ouvi|escutei} o despertador"
+          ],
+          "traps": [
+            {
+              "match": "Não liguei o despertador",
+              "note": "Sentire aqui é ouvir."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Non abbiamo cenato.",
+              "native": "Não jantamos."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u1-l6",
+      "kind": "review",
+      "title": "Una settimana piena",
+      "goal": "Juntar tudo ao contar a semana",
+      "icon": "calendar",
+      "exercises": [
+        {
+          "id": "it-a2-u1-l6-e01",
+          "type": "match",
+          "skill": "reading",
+          "pairs": [
+            {
+              "a": "ho mangiato",
+              "b": "comi"
+            },
+            {
+              "a": "hai mangiato",
+              "b": "você comeu"
+            },
+            {
+              "a": "ha mangiato",
+              "b": "ele comeu"
+            },
+            {
+              "a": "abbiamo mangiato",
+              "b": "comemos"
+            },
+            {
+              "a": "hanno mangiato",
+              "b": "eles comeram"
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Ho mangiato una pizza.",
+              "native": "Comi uma pizza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e02",
+          "type": "gap",
+          "skill": "grammar",
+          "sentence": "Loro hanno ___ la macchina.",
+          "native": "Eles venderam o carro.",
+          "options": [
+            "venduto",
+            "vendito",
+            "venduti"
+          ],
+          "accepted": [
+            "venduto"
+          ],
+          "traps": [
+            {
+              "match": "vendito",
+              "note": "Verbos em -ere: -uto."
+            },
+            {
+              "match": "venduti",
+              "note": "Com avere não muda."
+            }
+          ],
+          "why": {
+            "rule": "Particípios regulares: -are vira -ato, -ere vira -uto, -ire vira -ito.",
+            "example": {
+              "target": "Ho parlato con Anna.",
+              "native": "Falei com a Anna."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e03",
+          "type": "choice",
+          "skill": "grammar",
+          "question": "Para perguntar “o que vocês fizeram?”:",
+          "answer": "Che cosa avete fatto?",
+          "wrong": [
+            {
+              "text": "Che cosa siete fatto?",
+              "note": "Fare usa avere."
+            },
+            {
+              "text": "Che cosa avete fare?",
+              "note": "Precisa do particípio."
+            }
+          ],
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Con chi hai parlato?",
+              "native": "Com quem você falou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e04",
+          "type": "build",
+          "skill": "writing",
+          "native": "Semana passada trabalhei muito.",
+          "tokens": [
+            "La",
+            "settimana",
+            "scorsa",
+            "ho",
+            "lavorato",
+            "molto",
+            "sono",
+            "lavorare"
+          ],
+          "accepted": [
+            "La settimana scorsa ho lavorato molto"
+          ],
+          "traps": [
+            {
+              "match": "La settimana scorsa sono lavorato molto",
+              "note": "Lavorare usa avere."
+            }
+          ],
+          "why": {
+            "rule": "Marcadores do passado: ieri, stamattina, la settimana scorsa, due giorni fa.",
+            "example": {
+              "target": "Ieri ho studiato.",
+              "native": "Ontem estudei."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e05",
+          "type": "listen",
+          "skill": "listening",
+          "audio": "Questa settimana ho già corso due volte, ma non ho ancora nuotato.",
+          "question": "O que falta fazer?",
+          "answer": "Nadar",
+          "wrong": [
+            {
+              "text": "Correr",
+              "note": "Já correu duas vezes."
+            },
+            {
+              "text": "Estudar",
+              "note": "Não se diz."
+            }
+          ],
+          "why": {
+            "rule": "Già, mai, ancora e sempre ficam entre avere e o particípio.",
+            "example": {
+              "target": "Non ho mai visto Venezia.",
+              "native": "Nunca vi Veneza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e06",
+          "type": "translate",
+          "skill": "writing",
+          "to": "target",
+          "source": "Eles não jantaram.",
+          "accepted": [
+            "{Loro |}non hanno cenato"
+          ],
+          "traps": [
+            {
+              "match": "Non hanno cenati",
+              "note": "Com avere o particípio não muda."
+            }
+          ],
+          "why": {
+            "rule": "Na negativa, non vem antes de avere.",
+            "example": {
+              "target": "Lei non ha chiamato.",
+              "native": "Ela não ligou."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e07",
+          "type": "dictation",
+          "skill": "listening",
+          "audio": "Avete comprato i biglietti?",
+          "native": "Vocês compraram os ingressos?",
+          "accepted": [
+            "Avete comprato i biglietti?"
+          ],
+          "traps": [
+            {
+              "match": "Avete comprato i bicchieri",
+              "note": "Biglietti são ingressos."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Hai lavorato ieri?",
+              "native": "Você trabalhou ontem?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e08",
+          "type": "fix",
+          "skill": "grammar",
+          "wrongSentence": "Noi siamo studiato tutta la notte.",
+          "native": "Estudamos a noite toda.",
+          "accepted": [
+            "{Noi |}abbiamo studiato tutta la notte"
+          ],
+          "traps": [
+            {
+              "match": "Noi abbiamo studiati tutta la notte",
+              "note": "Com avere não muda."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Abbiamo comprato il pane.",
+              "native": "Compramos pão."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e09",
+          "type": "dialogue",
+          "skill": "reading",
+          "situation": "No telefone.",
+          "lines": [
+            {
+              "who": "Mamma",
+              "text": "Hai mangiato?"
+            }
+          ],
+          "answer": "Sì, mamma, ho già cenato.",
+          "wrong": [
+            {
+              "text": "Sì, mamma, sono già cenato.",
+              "note": "Cenare usa avere."
+            },
+            {
+              "text": "Sì, mamma, mangia già.",
+              "note": "Não responde no passado."
+            }
+          ],
+          "followUp": {
+            "who": "Mamma",
+            "text": "Brava."
+          },
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Quando hai finito?",
+              "native": "Quando você terminou?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e10",
+          "type": "reading",
+          "skill": "reading",
+          "title": "Blog",
+          "text": "Che settimana! Lunedì ho dato un esame, mercoledì ho traslocato e sabato ho festeggiato.",
+          "question": "O que aconteceu na quarta?",
+          "answer": "Uma mudança",
+          "wrong": [
+            {
+              "text": "Uma prova",
+              "note": "A prova foi na segunda."
+            },
+            {
+              "text": "Uma festa",
+              "note": "A festa foi no sábado."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Ho mangiato una pizza.",
+              "native": "Comi uma pizza."
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e11",
+          "type": "speak",
+          "skill": "speaking",
+          "text": "Con chi hai pranzato oggi?",
+          "native": "Com quem você almoçou hoje?",
+          "why": {
+            "rule": "Perguntas no passado: che cosa, quando, dove, con chi.",
+            "example": {
+              "target": "Dove avete mangiato?",
+              "native": "Onde vocês comeram?"
+            }
+          }
+        },
+        {
+          "id": "it-a2-u1-l6-e12",
+          "type": "translate",
+          "skill": "reading",
+          "to": "native",
+          "source": "Ho lavorato tanto e ho guadagnato poco.",
+          "accepted": [
+            "{Eu |}trabalhei {muito|tanto} e ganhei pouco"
+          ],
+          "traps": [
+            {
+              "match": "Trabalhei pouco e ganhei muito",
+              "note": "Poco se refere a ganhar."
+            }
+          ],
+          "why": {
+            "rule": "Passato prossimo: presente de avere + particípio.",
+            "example": {
+              "target": "Hai lavorato ieri?",
+              "native": "Você trabalhou ontem?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

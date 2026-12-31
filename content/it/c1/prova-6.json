@@ -1,0 +1,831 @@
+{
+  "id": "it-c1-p6",
+  "lang": "it",
+  "level": "c1",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-c1-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "I biglietti ce li ha Franco; se non ve li porta, ve li mando per mail.",
+      "question": "Quem está com os ingressos?",
+      "answer": "Franco",
+      "wrong": [
+        {
+          "text": "Quem escreveu",
+          "note": "É Franco."
+        },
+        {
+          "text": "Vocês",
+          "note": "Ainda não."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Me lo dai?",
+          "native": "Você me dá?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Commento",
+      "text": "Ho comprato la roba in offerta: una fregatura, cioè, si è rotta al secondo giorno.",
+      "question": "O que houve?",
+      "answer": "Quebrou logo",
+      "wrong": [
+        {
+          "text": "Nunca chegou",
+          "note": "Foi comprada e usada."
+        },
+        {
+          "text": "Era ótima",
+          "note": "Era uma furada."
+        }
+      ],
+      "why": {
+        "rule": "Cioè, insomma, tipo reformulam na fala.",
+        "example": {
+          "target": "Era tipo un bar.",
+          "native": "Era tipo um bar."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartolina",
+      "text": "Raggiungici, che qui si sta benissimo.",
+      "question": "Qual é o convite?",
+      "answer": "Ir até lá",
+      "wrong": [
+        {
+          "text": "Voltar para casa",
+          "note": "Pedem que vá."
+        },
+        {
+          "text": "Telefonar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, che liga frases com vários valores.",
+        "example": {
+          "target": "Aspetta che arrivo.",
+          "native": "Espere que já vou."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Sondaggio in famiglia",
+      "text": "Il film mi è piaciuto parecchio; a mio fratello mica tanto.",
+      "question": "Quem gostou mais?",
+      "answer": "Quem fala",
+      "wrong": [
+        {
+          "text": "O irmão",
+          "note": "Mica tanto é pouco."
+        },
+        {
+          "text": "Os dois igualmente",
+          "note": "Há diferença."
+        }
+      ],
+      "why": {
+        "rule": "Mica tanto, un sacco e parecchio medem na fala.",
+        "example": {
+          "target": "Un sacco di gente.",
+          "native": "Um monte de gente."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se i ragazzi vogliono i soldi, ___ do io.",
+      "native": "Se os meninos querem o dinheiro, eu dou a eles.",
+      "options": [
+        "glieli",
+        "glielo",
+        "li gli"
+      ],
+      "accepted": [
+        "glieli"
+      ],
+      "traps": [
+        {
+          "match": "glielo",
+          "note": "Soldi é plural."
+        },
+        {
+          "match": "li gli",
+          "note": "Forma-se glieli."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Gliel'ho detto.",
+          "native": "Eu disse a ele."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La macchina? Ce l'___ mio fratello.",
+      "native": "O carro? Está com meu irmão.",
+      "options": [
+        "ha",
+        "è",
+        "hanno"
+      ],
+      "accepted": [
+        "ha"
+      ],
+      "traps": [
+        {
+          "match": "è",
+          "note": "Averci usa avere."
+        },
+        {
+          "match": "hanno",
+          "note": "Sujeito singular."
+        }
+      ],
+      "why": {
+        "rule": "Averci na fala: ce l'ho, c'hai.",
+        "example": {
+          "target": "Ce le abbiamo.",
+          "native": "Temos (elas)."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ho aspettato ___ tempo.",
+      "native": "Esperei bastante tempo.",
+      "options": [
+        "parecchio",
+        "parecchia",
+        "parecchi"
+      ],
+      "accepted": [
+        "parecchio"
+      ],
+      "traps": [
+        {
+          "match": "parecchia",
+          "note": "Tempo é masculino."
+        },
+        {
+          "match": "parecchi",
+          "note": "Tempo é singular."
+        }
+      ],
+      "why": {
+        "rule": "Mica tanto, un sacco e parecchio medem na fala.",
+        "example": {
+          "target": "Parecchio caro.",
+          "native": "Bem caro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Aspettami, ___ arrivo subito.",
+      "native": "Me espere, que já chego.",
+      "options": [
+        "che",
+        "di",
+        "a"
+      ],
+      "accepted": [
+        "che"
+      ],
+      "traps": [
+        {
+          "match": "di",
+          "note": "Na fala usa-se che."
+        },
+        {
+          "match": "a",
+          "note": "Na fala usa-se che."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, che liga frases com vários valores.",
+        "example": {
+          "target": "Sbrigati, che è tardi.",
+          "native": "Ande logo, que é tarde."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Glielo presto” pode significar:",
+      "answer": "empresto isso a ele ou a ela",
+      "wrong": [
+        {
+          "text": "ele me empresta isso",
+          "note": "O sujeito é eu."
+        },
+        {
+          "text": "empresto você",
+          "note": "Lo é uma coisa."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Te ne pentirai.",
+          "native": "Você vai se arrepender."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ma dai!” diante de uma novidade expressa:",
+      "answer": "surpresa",
+      "wrong": [
+        {
+          "text": "ordem de entregar algo",
+          "note": "É interjeição."
+        },
+        {
+          "text": "despedida",
+          "note": "Não é o caso."
+        }
+      ],
+      "why": {
+        "rule": "Dai e su animam, insistem ou duvidam.",
+        "example": {
+          "target": "Su, coraggio!",
+          "native": "Vamos, coragem!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Vabbè” indica:",
+      "answer": "aceitação resignada",
+      "wrong": [
+        {
+          "text": "grande entusiasmo",
+          "note": "É o contrário."
+        },
+        {
+          "text": "pergunta de preço",
+          "note": "Não se relaciona."
+        }
+      ],
+      "why": {
+        "rule": "Vabbè, ecco, appunto fecham turnos.",
+        "example": {
+          "target": "Appunto, è quello che dico.",
+          "native": "Justamente, é o que digo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il passaggio? Non ci l'ho.",
+      "native": "A carona? Não tenho como dar.",
+      "accepted": [
+        "Non ce l'ho",
+        "Il passaggio? Non ce l'ho"
+      ],
+      "traps": [
+        {
+          "match": "Non c'è l'ho",
+          "note": "Ce l'ho, sem acento."
+        }
+      ],
+      "why": {
+        "rule": "Averci na fala: ce l'ho, c'hai.",
+        "example": {
+          "target": "Ce l'hai una penna?",
+          "native": "Você tem uma caneta?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sbrigate, dai! (a um amigo)",
+      "native": "Ande logo, vai!",
+      "accepted": [
+        "Sbrigati, dai"
+      ],
+      "traps": [
+        {
+          "match": "Sbriga, dai",
+          "note": "Reflexivo: sbrigati."
+        }
+      ],
+      "why": {
+        "rule": "Dai e su animam, insistem ou duvidam.",
+        "example": {
+          "target": "Ma dai!",
+          "native": "Não acredito!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ne te parlo domani.",
+      "native": "Falo com você sobre isso amanhã.",
+      "accepted": [
+        "Te ne parlo domani"
+      ],
+      "traps": [
+        {
+          "match": "Ti ne parlo domani",
+          "note": "Te ne."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Me lo dai?",
+          "native": "Você me dá?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Eles vão nos mandar isso amanhã.",
+      "tokens": [
+        "Ce",
+        "lo",
+        "mandano",
+        "domani",
+        "ci",
+        "noi"
+      ],
+      "accepted": [
+        "Ce lo mandano domani"
+      ],
+      "traps": [
+        {
+          "match": "Ci lo mandano domani",
+          "note": "Ci + lo = ce lo."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Gliel'ho detto.",
+          "native": "Eu disse a ele."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você me dá uma carona até o centro?",
+      "tokens": [
+        "Mi",
+        "dai",
+        "un",
+        "passaggio",
+        "in",
+        "centro",
+        "me",
+        "passata"
+      ],
+      "accepted": [
+        "Mi dai un passaggio in centro"
+      ],
+      "traps": [
+        {
+          "match": "Me dai un passaggio in centro",
+          "note": "Mi antes do verbo sozinho."
+        }
+      ],
+      "why": {
+        "rule": "Averci na fala: ce l'ho, c'hai.",
+        "example": {
+          "target": "Non ce l'ho.",
+          "native": "Não tenho."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não gostei muito.",
+      "tokens": [
+        "Non",
+        "mi",
+        "è",
+        "piaciuto",
+        "mica",
+        "tanto",
+        "ha",
+        "molto"
+      ],
+      "accepted": [
+        "Non mi è piaciuto mica tanto"
+      ],
+      "traps": [
+        {
+          "match": "Non mi ha piaciuto mica tanto",
+          "note": "Piacere usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Mica tanto, un sacco e parecchio medem na fala.",
+        "example": {
+          "target": "Un sacco di gente.",
+          "native": "Um monte de gente."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Você vai se arrepender.",
+      "accepted": [
+        "Te ne pentirai"
+      ],
+      "traps": [
+        {
+          "match": "Ti ne pentirai",
+          "note": "Te ne."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Me lo dai?",
+          "native": "Você me dá?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Sei lá, não sei mesmo.",
+      "accepted": [
+        "Boh{,|} non {lo so proprio|ne ho idea|so proprio|saprei proprio}"
+      ],
+      "traps": [
+        {
+          "match": "Sei là non so",
+          "note": "Boh."
+        }
+      ],
+      "why": {
+        "rule": "Boh, mah, beh marcam dúvida ou transição.",
+        "example": {
+          "target": "Beh, allora vado.",
+          "native": "Bom, então vou."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Tem um monte de coisas para fazer.",
+      "accepted": [
+        "{C'è un sacco di|Ci sono un sacco di} {roba|cose} da fare"
+      ],
+      "traps": [
+        {
+          "match": "C'è un sacco di cosa da fare",
+          "note": "Cose no plural ou roba."
+        }
+      ],
+      "why": {
+        "rule": "Mica tanto, un sacco e parecchio medem na fala.",
+        "example": {
+          "target": "Parecchio caro.",
+          "native": "Bem caro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Convite de última hora.",
+      "lines": [
+        {
+          "who": "Luca",
+          "text": "Stasera non esco, sono stanco."
+        }
+      ],
+      "answer": "Dai, solo un'oretta!",
+      "wrong": [
+        {
+          "text": "Dai uscire ora domani ieri.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "Sei stanco io no esco tu.",
+          "note": "Confuso."
+        }
+      ],
+      "followUp": {
+        "who": "Luca",
+        "text": "E va bene."
+      },
+      "why": {
+        "rule": "Dai e su animam, insistem ou duvidam.",
+        "example": {
+          "target": "Dai, vieni!",
+          "native": "Vai, vem!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Explicação.",
+      "lines": [
+        {
+          "who": "Zio",
+          "text": "Lavori da casa?"
+        }
+      ],
+      "answer": "Sì, cioè, tre giorni su cinque.",
+      "wrong": [
+        {
+          "text": "Sì cioè lavorare casa loro.",
+          "note": "Falta conjugação."
+        },
+        {
+          "text": "Boh dai vabbè tre.",
+          "note": "Sem frase."
+        }
+      ],
+      "followUp": {
+        "who": "Zio",
+        "text": "Mica male."
+      },
+      "why": {
+        "rule": "Cioè, insomma, tipo reformulam na fala.",
+        "example": {
+          "target": "Vengo domani, cioè lunedì.",
+          "native": "Vou amanhã, quer dizer, segunda."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Ce ne hanno dette di tutti i colori.",
+      "accepted": [
+        "{Disseram poucas e boas para nós|Nos disseram poucas e boas|Falaram de tudo para nós|Eles nos disseram poucas e boas|Disseram-nos poucas e boas}"
+      ],
+      "traps": [
+        {
+          "match": "Disseram as cores para nós",
+          "note": "Expressão: ouvir poucas e boas."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Gliel'ho detto.",
+          "native": "Eu disse a ele."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Su, raccontaci tutto.",
+      "accepted": [
+        "{Vai|Anda|Vamos|Vai lá}{,|} {conta tudo pra gente|conta tudo para nós|conte-nos tudo|nos conta tudo|conta pra gente tudo|nos conte tudo}"
+      ],
+      "traps": [
+        {
+          "match": "Contaremos tudo a vocês",
+          "note": "Raccontaci é conte-nos."
+        }
+      ],
+      "why": {
+        "rule": "Dai e su animam, insistem ou duvidam.",
+        "example": {
+          "target": "Su, coraggio!",
+          "native": "Vamos, coragem!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Chiudi la finestra, che entra un freddo cane, e poi siediti che ti devo parlare.",
+      "question": "Por que fechar a janela?",
+      "answer": "Está entrando muito frio",
+      "wrong": [
+        {
+          "text": "Há um cachorro",
+          "note": "Freddo cane é muito frio."
+        },
+        {
+          "text": "Para dormir",
+          "note": "Querem conversar."
+        }
+      ],
+      "why": {
+        "rule": "Na fala, che liga frases com vários valores.",
+        "example": {
+          "target": "Vieni, che ti spiego.",
+          "native": "Venha, que eu explico."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il professore arriva o no? Boh. C'è chi dice che sia malato, chi che abbia perso il treno.",
+      "question": "Quem fala sabe o motivo?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, doença",
+          "note": "São boatos."
+        },
+        {
+          "text": "Sim, o trem",
+          "note": "São boatos."
+        }
+      ],
+      "why": {
+        "rule": "Boh, mah, beh marcam dúvida ou transição.",
+        "example": {
+          "target": "Boh, non so.",
+          "native": "Sei lá."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Di tempo ce n'è poco, di soldi non ce ne sono proprio: tocca arrangiarsi.",
+      "question": "O que falta por completo?",
+      "answer": "Dinheiro",
+      "wrong": [
+        {
+          "text": "Tempo",
+          "note": "Há pouco."
+        },
+        {
+          "text": "Nada",
+          "note": "Falta dinheiro."
+        }
+      ],
+      "why": {
+        "rule": "Averci na fala: ce l'ho, c'hai.",
+        "example": {
+          "target": "Ce le abbiamo.",
+          "native": "Temos (elas)."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ce l'avete con me, per caso?",
+      "native": "Vocês estão com raiva de mim, por acaso?",
+      "accepted": [
+        "Ce l'avete con me, per caso?"
+      ],
+      "traps": [
+        {
+          "match": "Ce l'avete con noi, per caso",
+          "note": "Me é mim."
+        }
+      ],
+      "why": {
+        "rule": "Averci na fala: ce l'ho, c'hai.",
+        "example": {
+          "target": "Ce l'hai una penna?",
+          "native": "Você tem uma caneta?"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Gliene ho dette quattro.",
+      "native": "Falei umas verdades a ele.",
+      "accepted": [
+        "Gliene ho dette quattro."
+      ],
+      "traps": [
+        {
+          "match": "Gliene ho date quattro",
+          "note": "Dette é ditas; date seria bater."
+        }
+      ],
+      "why": {
+        "rule": "Verbo com dois pronomes: me lo, te ne, glielo.",
+        "example": {
+          "target": "Te ne pentirai.",
+          "native": "Você vai se arrepender."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Su, che ce la fai!",
+      "native": "Vai, que você consegue!",
+      "accepted": [
+        "Su, che ce la fai!"
+      ],
+      "traps": [
+        {
+          "match": "Su, che ce la fa",
+          "note": "Fai: você."
+        }
+      ],
+      "why": {
+        "rule": "Dai e su animam, insistem ou duvidam.",
+        "example": {
+          "target": "Ma dai!",
+          "native": "Não acredito!"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mah, non ne sono tanto sicuro.",
+      "native": "Hum, não tenho tanta certeza.",
+      "why": {
+        "rule": "Boh, mah, beh marcam dúvida ou transição.",
+        "example": {
+          "target": "Mah, sarà.",
+          "native": "Hum, pode ser."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mi piace un sacco.",
+      "native": "Gosto um monte.",
+      "why": {
+        "rule": "Mica tanto, un sacco e parecchio medem na fala.",
+        "example": {
+          "target": "Mica tanto.",
+          "native": "Não muito."
+        }
+      }
+    }
+  ]
+}

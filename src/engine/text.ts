@@ -19,7 +19,7 @@ const PRETERITE_PAIRS: string[][] = 'habl compr trabaj estudi tom visit cocin vi
 /** Palavras em que o acento muda o sentido. Trocar uma pela outra é erro, não descuido. */
 const MEANING_PAIRS: Record<Lang, string[][]> = {
   en: [],
-  pt: [['e', 'é'], ['esta', 'está'], ['a', 'à', 'á'], ['as', 'às'], ['avo', 'avó', 'avô'], ['pais', 'país'], ['por', 'pôr'], ['da', 'dá'], ['de', 'dê'], ['so', 'só'], ['nos', 'nós'], ['secretaria', 'secretária'], ['sabia', 'sábia', 'sabiá'], ['coco', 'cocô'], ['pode', 'pôde'], ['tem', 'têm']],
+  pt: [['e', 'é'], ['esta', 'está'], ['a', 'à', 'á'], ['as', 'às'], ['avo', 'avó', 'avô'], ['pais', 'país'], ['por', 'pôr'], ['da', 'dá'], ['de', 'dê'], ['so', 'só'], ['nos', 'nós'], ['secretaria', 'secretária'], ['sabia', 'sábia', 'sabiá'], ['coco', 'cocô'], ['pode', 'pôde'], ['tem', 'têm'], ['que', 'quê'], ['porque', 'porquê'], ['vem', 'vêm'], ['forro', 'forró']],
   // Que, como, donde e afins ficam de fora: sem o acento, a pergunta continua clara.
   es: [['el', 'él'], ['tu', 'tú'], ['mi', 'mí'], ['si', 'sí'], ['se', 'sé'], ['te', 'té'], ['de', 'dé'], ['mas', 'más'], ['esta', 'está', 'ésta'], ['ano', 'año'], ['anos', 'años'], ['papa', 'papá'], ['hablo', 'habló'], ['este', 'esté'], ['estes', 'estés'], ...PRETERITE_PAIRS],
   it: [['e', 'è'], ['da', 'dà'], ['la', 'là'], ['li', 'lì'], ['si', 'sì'], ['ne', 'né'], ['te', 'tè'], ['se', 'sé'], ['pero', 'però'], ['papa', 'papà'], ['meta', 'metà'], ['parlo', 'parlò']],

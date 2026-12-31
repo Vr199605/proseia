@@ -1,0 +1,831 @@
+{
+  "id": "it-a2-p2",
+  "lang": "it",
+  "level": "a2",
+  "unit": 2,
+  "questions": [
+    {
+      "id": "it-a2-p2-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Il volo per Catania non è ancora partito: c'è troppo vento.",
+      "question": "O avião decolou?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "Non è ancora partito."
+        },
+        {
+          "text": "Foi cancelado",
+          "note": "Só está atrasado."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Sono andato a Roma.",
+          "native": "Fui a Roma."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Ragazzi, mi sono sentita male e sono tornata a casa. Scusate!",
+      "question": "Por que ela saiu?",
+      "answer": "Passou mal",
+      "wrong": [
+        {
+          "text": "Entediou-se",
+          "note": "Sentita male é passou mal."
+        },
+        {
+          "text": "Recebeu uma ligação",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Os reflexivos usam essere: mi sono alzato.",
+        "example": {
+          "target": "Si è sposata.",
+          "native": "Ela se casou."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "È nato Tommaso! Mamma e bambino stanno bene.",
+      "question": "Qual é a notícia?",
+      "answer": "Um nascimento",
+      "wrong": [
+        {
+          "text": "Um casamento",
+          "note": "Nato é nascido."
+        },
+        {
+          "text": "Uma formatura",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Nascere, morire, diventare e succedere também usam essere.",
+        "example": {
+          "target": "È diventata medica.",
+          "native": "Ela virou médica."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Blog",
+      "text": "Abbiamo salito trecento scalini e siamo arrivati in cima stanchissimi.",
+      "question": "Como chegaram ao topo?",
+      "answer": "Muito cansados",
+      "wrong": [
+        {
+          "text": "De elevador",
+          "note": "Subiram degraus."
+        },
+        {
+          "text": "Descansados",
+          "note": "Stanchissimi."
+        }
+      ],
+      "why": {
+        "rule": "Com objeto direto usa-se avere; sem ele, verbos de movimento usam essere.",
+        "example": {
+          "target": "Ho visitato Pisa.",
+          "native": "Visitei Pisa."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Noi ___ partiti da Roma.",
+      "native": "Nós partimos de Roma.",
+      "options": [
+        "siamo",
+        "abbiamo",
+        "sono"
+      ],
+      "accepted": [
+        "siamo"
+      ],
+      "traps": [
+        {
+          "match": "abbiamo",
+          "note": "Partire usa essere."
+        },
+        {
+          "match": "sono",
+          "note": "Com noi: siamo."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Luca è arrivato tardi.",
+          "native": "O Luca chegou tarde."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le mie amiche sono ___ ieri.",
+      "native": "Minhas amigas vieram ontem.",
+      "options": [
+        "venute",
+        "venuti",
+        "venuto"
+      ],
+      "accepted": [
+        "venute"
+      ],
+      "traps": [
+        {
+          "match": "venuti",
+          "note": "Feminino plural: -e."
+        },
+        {
+          "match": "venuto",
+          "note": "Sujeito plural."
+        }
+      ],
+      "why": {
+        "rule": "Com essere o particípio concorda: -o, -a, -i, -e.",
+        "example": {
+          "target": "I ragazzi sono tornati.",
+          "native": "Os rapazes voltaram."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ti ___ svegliato tardi?",
+      "native": "Você acordou tarde?",
+      "options": [
+        "sei",
+        "hai",
+        "è"
+      ],
+      "accepted": [
+        "sei"
+      ],
+      "traps": [
+        {
+          "match": "hai",
+          "note": "Reflexivos usam essere."
+        },
+        {
+          "match": "è",
+          "note": "Com ti: sei."
+        }
+      ],
+      "why": {
+        "rule": "Os reflexivos usam essere: mi sono alzato.",
+        "example": {
+          "target": "Mi sono alzata presto.",
+          "native": "Levantei cedo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Che cosa è ___?",
+      "native": "O que aconteceu?",
+      "options": [
+        "successo",
+        "succeduto",
+        "succede"
+      ],
+      "accepted": [
+        "successo"
+      ],
+      "traps": [
+        {
+          "match": "succeduto",
+          "note": "Aqui o particípio é successo."
+        },
+        {
+          "match": "succede",
+          "note": "Precisa do particípio."
+        }
+      ],
+      "why": {
+        "rule": "Nascere, morire, diventare e succedere também usam essere.",
+        "example": {
+          "target": "Sono nato a maggio.",
+          "native": "Nasci em maio."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual usa “avere”?",
+      "answer": "cambiare casa",
+      "wrong": [
+        {
+          "text": "arrivare a casa",
+          "note": "Movimento sem objeto: essere."
+        },
+        {
+          "text": "restare a casa",
+          "note": "Restare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Com objeto direto usa-se avere; sem ele, verbos de movimento usam essere.",
+        "example": {
+          "target": "Ho passato un mese al mare.",
+          "native": "Passei um mês na praia."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O particípio de “rimanere” é:",
+      "answer": "rimasto",
+      "wrong": [
+        {
+          "text": "rimanuto",
+          "note": "É irregular."
+        },
+        {
+          "text": "rimanito",
+          "note": "É irregular."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares com essere: venuto, rimasto, nato, stato.",
+        "example": {
+          "target": "Sono rimasta a letto.",
+          "native": "Fiquei na cama."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na negativa, a ordem certa é:",
+      "answer": "non mi sono alzato",
+      "wrong": [
+        {
+          "text": "mi non sono alzato",
+          "note": "Non vem antes do pronome."
+        },
+        {
+          "text": "mi sono non alzato",
+          "note": "Non vem antes do pronome."
+        }
+      ],
+      "why": {
+        "rule": "Os reflexivos usam essere: mi sono alzato.",
+        "example": {
+          "target": "Ci siamo divertiti.",
+          "native": "Nós nos divertimos."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Luca ha tornato ieri.",
+      "native": "O Luca voltou ontem.",
+      "accepted": [
+        "Luca è tornato ieri"
+      ],
+      "traps": [
+        {
+          "match": "Luca è tornata ieri",
+          "note": "Luca: masculino."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Siamo partiti alle sei.",
+          "native": "Partimos às seis."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Le foto mi è piaciuto.",
+      "native": "Gostei das fotos.",
+      "accepted": [
+        "Le foto mi sono piaciute"
+      ],
+      "traps": [
+        {
+          "match": "Le foto mi sono piaciuti",
+          "note": "Foto é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Piacere usa essere e concorda com a coisa.",
+        "example": {
+          "target": "Il film mi è piaciuto.",
+          "native": "Gostei do filme."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sono venito in autobus.",
+      "native": "Vim de ônibus.",
+      "accepted": [
+        "Sono {venuto|venuta} in autobus"
+      ],
+      "traps": [
+        {
+          "match": "Ho venuto in autobus",
+          "note": "Venire usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares com essere: venuto, rimasto, nato, stato.",
+        "example": {
+          "target": "Siamo scesi a Firenze.",
+          "native": "Descemos em Florença."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "As meninas voltaram para casa.",
+      "tokens": [
+        "Le",
+        "bambine",
+        "sono",
+        "tornate",
+        "a",
+        "casa",
+        "hanno",
+        "tornati"
+      ],
+      "accepted": [
+        "Le bambine sono tornate a casa"
+      ],
+      "traps": [
+        {
+          "match": "Le bambine hanno tornato a casa",
+          "note": "Tornare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Com essere o particípio concorda: -o, -a, -i, -e.",
+        "example": {
+          "target": "Le ragazze sono arrivate.",
+          "native": "As moças chegaram."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Você esteve em Nápoles?",
+      "tokens": [
+        "Sei",
+        "stato",
+        "a",
+        "Napoli",
+        "hai",
+        "in"
+      ],
+      "accepted": [
+        "Sei stato a Napoli"
+      ],
+      "traps": [
+        {
+          "match": "Hai stato a Napoli",
+          "note": "Stare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Essere, stare e restare no passado: sono stato, sono restato.",
+        "example": {
+          "target": "Sei stata a casa?",
+          "native": "Você ficou em casa?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Passei o verão no lago.",
+      "tokens": [
+        "Ho",
+        "passato",
+        "l'estate",
+        "al",
+        "lago",
+        "sono",
+        "passata"
+      ],
+      "accepted": [
+        "Ho passato l'estate al lago"
+      ],
+      "traps": [
+        {
+          "match": "Sono passato l'estate al lago",
+          "note": "Com objeto direto: avere."
+        }
+      ],
+      "why": {
+        "rule": "Com objeto direto usa-se avere; sem ele, verbos de movimento usam essere.",
+        "example": {
+          "target": "Sono passato da Marta.",
+          "native": "Passei na casa da Marta."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Chegamos ontem à noite.",
+      "accepted": [
+        "Siamo {arrivati|arrivate} ieri sera",
+        "Ieri sera siamo {arrivati|arrivate}"
+      ],
+      "traps": [
+        {
+          "match": "Abbiamo arrivato ieri sera",
+          "note": "Arrivare usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Sono andato a Roma.",
+          "native": "Fui a Roma."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Ela nasceu em março.",
+      "accepted": [
+        "{Lei |}è nata {a|in} marzo"
+      ],
+      "traps": [
+        {
+          "match": "Lei è nato a marzo",
+          "note": "Feminino: nata."
+        }
+      ],
+      "why": {
+        "rule": "Nascere, morire, diventare e succedere também usam essere.",
+        "example": {
+          "target": "È diventata medica.",
+          "native": "Ela virou médica."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não gostei do filme.",
+      "accepted": [
+        "Il film non mi è piaciuto",
+        "Non mi è piaciuto il film"
+      ],
+      "traps": [
+        {
+          "match": "Non ho piaciuto il film",
+          "note": "Piacere usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Piacere usa essere e concorda com a coisa.",
+        "example": {
+          "target": "La città mi è piaciuta.",
+          "native": "Gostei da cidade."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No trabalho.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Come mai è arrivato in ritardo?"
+        }
+      ],
+      "answer": "Mi scusi, l'autobus non è passato.",
+      "wrong": [
+        {
+          "text": "Mi scusi, l'autobus non ha passato.",
+          "note": "Sem objeto, passare usa essere aqui."
+        },
+        {
+          "text": "Mi scusi, sono in ritardo domani.",
+          "note": "Não faz sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Va bene."
+      },
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Luca è arrivato tardi.",
+          "native": "O Luca chegou tarde."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Ligação.",
+      "lines": [
+        {
+          "who": "Nonno",
+          "text": "Dove siete stati ieri?"
+        }
+      ],
+      "answer": "Siamo stati allo zoo.",
+      "wrong": [
+        {
+          "text": "Abbiamo stati allo zoo.",
+          "note": "Stare usa essere."
+        },
+        {
+          "text": "Siete stati allo zoo.",
+          "note": "Respondendo por nós: siamo."
+        }
+      ],
+      "followUp": {
+        "who": "Nonno",
+        "text": "E gli animali?"
+      },
+      "why": {
+        "rule": "Essere, stare e restare no passado: sono stato, sono restato.",
+        "example": {
+          "target": "Siamo restati due giorni.",
+          "native": "Ficamos dois dias."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Sono salito sul treno senza biglietto.",
+      "accepted": [
+        "{Eu |}{subi|entrei} no trem sem {passagem|bilhete}"
+      ],
+      "traps": [
+        {
+          "match": "Desci do trem sem passagem",
+          "note": "Salito é subi."
+        }
+      ],
+      "why": {
+        "rule": "Com objeto direto usa-se avere; sem ele, verbos de movimento usam essere.",
+        "example": {
+          "target": "Ho visitato Pisa.",
+          "native": "Visitei Pisa."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si sono arrabbiati con il cameriere.",
+      "accepted": [
+        "{Eles |}{se irritaram|ficaram bravos|se zangaram} com o garçom"
+      ],
+      "traps": [
+        {
+          "match": "Eles agradeceram ao garçom",
+          "note": "Arrabbiarsi é irritar-se."
+        }
+      ],
+      "why": {
+        "rule": "Os reflexivos usam essere: mi sono alzato.",
+        "example": {
+          "target": "Si è sposata.",
+          "native": "Ela se casou."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Sono venuti tutti, tranne Carlo: è rimasto a studiare.",
+      "question": "Quem faltou?",
+      "answer": "Carlo",
+      "wrong": [
+        {
+          "text": "Ninguém",
+          "note": "Tranne é exceto."
+        },
+        {
+          "text": "Todos",
+          "note": "Tutti vieram."
+        }
+      ],
+      "why": {
+        "rule": "Irregulares com essere: venuto, rimasto, nato, stato.",
+        "example": {
+          "target": "È venuto con noi.",
+          "native": "Ele veio com a gente."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Le valigie sono arrivate, ma gli zaini sono rimasti a Londra.",
+      "question": "O que ficou em Londres?",
+      "answer": "As mochilas",
+      "wrong": [
+        {
+          "text": "As malas",
+          "note": "Elas chegaram."
+        },
+        {
+          "text": "Tudo",
+          "note": "As malas chegaram."
+        }
+      ],
+      "why": {
+        "rule": "Com essere o particípio concorda: -o, -a, -i, -e.",
+        "example": {
+          "target": "Anna è uscita.",
+          "native": "A Anna saiu."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dopo la laurea, Elisa è diventata insegnante.",
+      "question": "O que Elisa é agora?",
+      "answer": "Professora",
+      "wrong": [
+        {
+          "text": "Médica",
+          "note": "Insegnante é professora."
+        },
+        {
+          "text": "Estudante",
+          "note": "Já se formou."
+        }
+      ],
+      "why": {
+        "rule": "Nascere, morire, diventare e succedere também usam essere.",
+        "example": {
+          "target": "Che cosa è successo?",
+          "native": "O que aconteceu?"
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Siamo stati benissimo in Toscana.",
+      "native": "Passamos muito bem na Toscana.",
+      "accepted": [
+        "Siamo stati benissimo in Toscana."
+      ],
+      "traps": [
+        {
+          "match": "Siamo stati benissimo in Sicilia",
+          "note": "Toscana é Toscana."
+        }
+      ],
+      "why": {
+        "rule": "Essere, stare e restare no passado: sono stato, sono restato.",
+        "example": {
+          "target": "Sono stato in Sicilia.",
+          "native": "Estive na Sicília."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "È partita senza salutare.",
+      "native": "Ela partiu sem se despedir.",
+      "accepted": [
+        "È partita senza salutare."
+      ],
+      "traps": [
+        {
+          "match": "È partita senza pagare",
+          "note": "Salutare é cumprimentar."
+        }
+      ],
+      "why": {
+        "rule": "Verbos de movimento usam essere: andare, venire, arrivare, partire, tornare.",
+        "example": {
+          "target": "Siamo partiti alle sei.",
+          "native": "Partimos às seis."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non mi sono piaciuti i prezzi.",
+      "native": "Não gostei dos preços.",
+      "accepted": [
+        "Non mi sono piaciuti i prezzi."
+      ],
+      "traps": [
+        {
+          "match": "Non mi sono piaciuti i pranzi",
+          "note": "Prezzi são preços."
+        }
+      ],
+      "why": {
+        "rule": "Piacere usa essere e concorda com a coisa.",
+        "example": {
+          "target": "Mi sono piaciuti i musei.",
+          "native": "Gostei dos museus."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ci siamo divertiti un mondo.",
+      "native": "Nós nos divertimos muito.",
+      "why": {
+        "rule": "Os reflexivos usam essere: mi sono alzato.",
+        "example": {
+          "target": "Mi sono alzata presto.",
+          "native": "Levantei cedo."
+        }
+      }
+    },
+    {
+      "id": "it-a2-p2-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Dove sei stato?",
+      "native": "Onde você esteve?",
+      "why": {
+        "rule": "Essere, stare e restare no passado: sono stato, sono restato.",
+        "example": {
+          "target": "Sei stata a casa?",
+          "native": "Você ficou em casa?"
+        }
+      }
+    }
+  ]
+}

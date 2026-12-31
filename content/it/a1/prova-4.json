@@ -1,0 +1,829 @@
+{
+  "id": "it-a1-p4",
+  "lang": "it",
+  "level": "a1",
+  "unit": 4,
+  "questions": [
+    {
+      "id": "it-a1-p4-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cartello",
+      "text": "Il bar apre alle sei e mezza per chi si alza presto.",
+      "question": "A que horas abre?",
+      "answer": "Às seis e meia",
+      "wrong": [
+        {
+          "text": "Às sete e meia",
+          "note": "Sei é seis."
+        },
+        {
+          "text": "Às cinco e meia",
+          "note": "Sei é seis."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "Che ore sono?",
+          "native": "Que horas são?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Invito",
+      "text": "La festa comincia alle nove di sera, non di mattina!",
+      "question": "Quando é a festa?",
+      "answer": "Às 21h",
+      "wrong": [
+        {
+          "text": "Às 9h",
+          "note": "A frase nega a manhã."
+        },
+        {
+          "text": "Ao meio-dia",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Para o horário de algo usa-se a: a che ora, alle otto, a mezzogiorno.",
+        "example": {
+          "target": "Lavoro alle nove.",
+          "native": "Trabalho às nove."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il nostro gatto si sveglia alle cinque e sveglia anche noi.",
+      "question": "Qual é o problema?",
+      "answer": "O gato acorda todos cedo",
+      "wrong": [
+        {
+          "text": "O gato dorme demais",
+          "note": "Ele acorda às cinco."
+        },
+        {
+          "text": "Ninguém acorda",
+          "note": "Ele acorda todos."
+        }
+      ],
+      "why": {
+        "rule": "Verbos reflexivos levam mi, ti, si, ci, vi, si: mi alzo.",
+        "example": {
+          "target": "Mi alzo alle sette.",
+          "native": "Levanto às sete."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Il mercoledì il museo è gratis per gli studenti.",
+      "question": "Quando o estudante não paga?",
+      "answer": "Às quartas",
+      "wrong": [
+        {
+          "text": "Às terças",
+          "note": "Mercoledì é quarta."
+        },
+        {
+          "text": "Todos os dias",
+          "note": "Só mercoledì."
+        }
+      ],
+      "why": {
+        "rule": "Com os dias, il indica hábito: il lunedì é toda segunda.",
+        "example": {
+          "target": "Il lunedì studio.",
+          "native": "Às segundas eu estudo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I bambini ___ vestono da soli.",
+      "native": "As crianças se vestem sozinhas.",
+      "options": [
+        "si",
+        "ci",
+        "vi"
+      ],
+      "accepted": [
+        "si"
+      ],
+      "traps": [
+        {
+          "match": "ci",
+          "note": "Ci é de noi."
+        },
+        {
+          "match": "vi",
+          "note": "Vi é de voi."
+        }
+      ],
+      "why": {
+        "rule": "Verbos reflexivos levam mi, ti, si, ci, vi, si: mi alzo.",
+        "example": {
+          "target": "Ti svegli presto?",
+          "native": "Você acorda cedo?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I miei genitori ___ la spesa il sabato.",
+      "native": "Meus pais fazem compras no sábado.",
+      "options": [
+        "fanno",
+        "fa",
+        "fate"
+      ],
+      "accepted": [
+        "fanno"
+      ],
+      "traps": [
+        {
+          "match": "fa",
+          "note": "Sujeito plural."
+        },
+        {
+          "match": "fate",
+          "note": "Fate é de voi."
+        }
+      ],
+      "why": {
+        "rule": "Fare é irregular: faccio, fai, fa, facciamo, fate, fanno.",
+        "example": {
+          "target": "Faccio colazione.",
+          "native": "Tomo café da manhã."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "È ___ una.",
+      "native": "É uma hora.",
+      "options": [
+        "l'",
+        "la",
+        "le"
+      ],
+      "accepted": [
+        "l'"
+      ],
+      "traps": [
+        {
+          "match": "la",
+          "note": "Antes de vogal: l'."
+        },
+        {
+          "match": "le",
+          "note": "Le é plural."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "Sono le nove.",
+          "native": "São nove horas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Tu ___ in palestra il lunedì?",
+      "native": "Você vai à academia às segundas?",
+      "options": [
+        "vai",
+        "va",
+        "vado"
+      ],
+      "accepted": [
+        "vai"
+      ],
+      "traps": [
+        {
+          "match": "va",
+          "note": "Com tu: vai."
+        },
+        {
+          "match": "vado",
+          "note": "Vado é “eu vou”."
+        }
+      ],
+      "why": {
+        "rule": "Andare é irregular: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Andiamo a casa.",
+          "native": "Vamos para casa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Ci vediamo domani” quer dizer:",
+      "answer": "a gente se vê amanhã",
+      "wrong": [
+        {
+          "text": "eles nos viram ontem",
+          "note": "Domani é amanhã."
+        },
+        {
+          "text": "nós vemos o amanhã",
+          "note": "É despedida."
+        }
+      ],
+      "why": {
+        "rule": "Verbos reflexivos levam mi, ti, si, ci, vi, si: mi alzo.",
+        "example": {
+          "target": "Si lava i denti.",
+          "native": "Ele escova os dentes."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sono le sette meno dieci” é:",
+      "answer": "6h50",
+      "wrong": [
+        {
+          "text": "7h10",
+          "note": "Meno é menos."
+        },
+        {
+          "text": "17h",
+          "note": "Não é isso."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "È l'una.",
+          "native": "É uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "O verbo “capire” na primeira pessoa é:",
+      "answer": "capisco",
+      "wrong": [
+        {
+          "text": "capo",
+          "note": "Capire ganha -isc-."
+        },
+        {
+          "text": "capisce",
+          "note": "Isso é de lui ou lei."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ere e -ire: prendo, prendi, prende; dormo, dormi, dorme.",
+        "example": {
+          "target": "Il bambino dorme.",
+          "native": "O menino dorme."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Che cosa fa tu stasera?",
+      "native": "O que você vai fazer hoje à noite?",
+      "accepted": [
+        "Che cosa fai {tu |}stasera"
+      ],
+      "traps": [
+        {
+          "match": "Che cosa faccio tu stasera",
+          "note": "Com tu: fai."
+        }
+      ],
+      "why": {
+        "rule": "Fare é irregular: faccio, fai, fa, facciamo, fate, fanno.",
+        "example": {
+          "target": "Facciamo una pausa.",
+          "native": "Fazemos uma pausa."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il treno parte a le sette.",
+      "native": "O trem sai às sete.",
+      "accepted": [
+        "Il treno parte alle sette"
+      ],
+      "traps": [
+        {
+          "match": "Il treno parte al sette",
+          "note": "Sette horas: alle."
+        }
+      ],
+      "why": {
+        "rule": "Para o horário de algo usa-se a: a che ora, alle otto, a mezzogiorno.",
+        "example": {
+          "target": "Mangio a mezzogiorno.",
+          "native": "Como ao meio-dia."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Io si lavo i denti.",
+      "native": "Eu escovo os dentes.",
+      "accepted": [
+        "{Io |}mi lavo i denti"
+      ],
+      "traps": [
+        {
+          "match": "Io ti lavo i denti",
+          "note": "Com io: mi."
+        }
+      ],
+      "why": {
+        "rule": "Verbos reflexivos levam mi, ti, si, ci, vi, si: mi alzo.",
+        "example": {
+          "target": "Mi alzo alle sette.",
+          "native": "Levanto às sete."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "São oito e meia.",
+      "tokens": [
+        "Sono",
+        "le",
+        "otto",
+        "e",
+        "mezza",
+        "è",
+        "mezzo",
+        "la"
+      ],
+      "accepted": [
+        "Sono le otto e mezza"
+      ],
+      "traps": [
+        {
+          "match": "È le otto e mezza",
+          "note": "Plural: sono."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "Che ore sono?",
+          "native": "Que horas são?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou ao trabalho de ônibus.",
+      "tokens": [
+        "Vado",
+        "al",
+        "lavoro",
+        "in",
+        "autobus",
+        "va",
+        "con",
+        "il"
+      ],
+      "accepted": [
+        "Vado al lavoro in autobus"
+      ],
+      "traps": [
+        {
+          "match": "Va al lavoro in autobus",
+          "note": "Eu: vado."
+        }
+      ],
+      "why": {
+        "rule": "Andare é irregular: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "I bambini vanno a scuola.",
+          "native": "As crianças vão à escola."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "No sábado eu saio.",
+      "tokens": [
+        "Sabato",
+        "esco",
+        "esce",
+        "il",
+        "la"
+      ],
+      "accepted": [
+        "Sabato esco"
+      ],
+      "traps": [
+        {
+          "match": "Sabato esce",
+          "note": "Eu: esco."
+        }
+      ],
+      "why": {
+        "rule": "Com os dias, il indica hábito: il lunedì é toda segunda.",
+        "example": {
+          "target": "Sabato lavoro.",
+          "native": "No sábado vou trabalhar."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que horas são?",
+      "accepted": [
+        "{Che ore sono|Che ora è}"
+      ],
+      "traps": [
+        {
+          "match": "Che ore è",
+          "note": "Ore pede sono."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "Sono le nove.",
+          "native": "São nove horas."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O menino dorme.",
+      "accepted": [
+        "Il bambino dorme"
+      ],
+      "traps": [
+        {
+          "match": "Il bambino dormi",
+          "note": "Com il bambino: dorme."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -ere e -ire: prendo, prendi, prende; dormo, dormi, dorme.",
+        "example": {
+          "target": "Prendo un caffè.",
+          "native": "Tomo um café."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vamos para casa.",
+      "accepted": [
+        "Andiamo a casa"
+      ],
+      "traps": [
+        {
+          "match": "Andiamo per casa",
+          "note": "Para casa: a casa."
+        }
+      ],
+      "why": {
+        "rule": "Andare é irregular: vado, vai, va, andiamo, andate, vanno.",
+        "example": {
+          "target": "Vado al lavoro.",
+          "native": "Vou ao trabalho."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Na estação.",
+      "lines": [
+        {
+          "who": "Passeggero",
+          "text": "Mi scusi, sa che ore sono?"
+        }
+      ],
+      "answer": "Sono le quattro e un quarto.",
+      "wrong": [
+        {
+          "text": "È le quattro e un quarto.",
+          "note": "Plural: sono."
+        },
+        {
+          "text": "Alle quattro e un quarto.",
+          "note": "Isso diz o horário de algo."
+        }
+      ],
+      "followUp": {
+        "who": "Passeggero",
+        "text": "Grazie, sono in tempo."
+      },
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "È l'una.",
+          "native": "É uma hora."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Planejando a semana.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Domani è festa, lo sa?"
+        }
+      ],
+      "answer": "Sì, domani non lavoro.",
+      "wrong": [
+        {
+          "text": "Sì, domani non lavora.",
+          "note": "Falando de si: lavoro."
+        },
+        {
+          "text": "Sì, lavoro non domani sono.",
+          "note": "Ordem errada."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Allora a venerdì."
+      },
+      "why": {
+        "rule": "Com os dias, il indica hábito: il lunedì é toda segunda.",
+        "example": {
+          "target": "La domenica dormo.",
+          "native": "Aos domingos eu durmo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La domenica facciamo colazione tutti insieme.",
+      "accepted": [
+        "{Aos domingos|No domingo|Todo domingo} {nós |}tomamos {o |}café da manhã {todos juntos|juntos}"
+      ],
+      "traps": [
+        {
+          "match": "Aos domingos almoçamos juntos",
+          "note": "Colazione é café da manhã."
+        }
+      ],
+      "why": {
+        "rule": "Fare é irregular: faccio, fai, fa, facciamo, fate, fanno.",
+        "example": {
+          "target": "Faccio colazione.",
+          "native": "Tomo café da manhã."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Il negozio chiude a mezzogiorno il sabato.",
+      "accepted": [
+        "A loja fecha ao meio-dia {aos sábados|no sábado}"
+      ],
+      "traps": [
+        {
+          "match": "A loja fecha à meia-noite",
+          "note": "Mezzogiorno é meio-dia."
+        }
+      ],
+      "why": {
+        "rule": "Para o horário de algo usa-se a: a che ora, alle otto, a mezzogiorno.",
+        "example": {
+          "target": "A che ora esci?",
+          "native": "A que horas você sai?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Mia sorella lavora la notte e studia il pomeriggio.",
+      "question": "Quando ela estuda?",
+      "answer": "À tarde",
+      "wrong": [
+        {
+          "text": "De noite",
+          "note": "De noite ela trabalha."
+        },
+        {
+          "text": "De manhã",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Verbos em -are: parlo, parli, parla, parliamo, parlate, parlano.",
+        "example": {
+          "target": "Lavoro in un negozio.",
+          "native": "Trabalho em uma loja."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il film comincia alle otto e finisce alle dieci.",
+      "question": "Quanto tempo dura?",
+      "answer": "Duas horas",
+      "wrong": [
+        {
+          "text": "Oito horas",
+          "note": "Oito é o início."
+        },
+        {
+          "text": "Dez horas",
+          "note": "Dez é o fim."
+        }
+      ],
+      "why": {
+        "rule": "Para o horário de algo usa-se a: a che ora, alle otto, a mezzogiorno.",
+        "example": {
+          "target": "Lavoro alle nove.",
+          "native": "Trabalho às nove."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Faccio ginnastica ogni mattina, tranne la domenica.",
+      "question": "Em que dia a pessoa não se exercita?",
+      "answer": "Domingo",
+      "wrong": [
+        {
+          "text": "Sábado",
+          "note": "Tranne la domenica."
+        },
+        {
+          "text": "Segunda",
+          "note": "Tranne la domenica."
+        }
+      ],
+      "why": {
+        "rule": "Fare é irregular: faccio, fai, fa, facciamo, fate, fanno.",
+        "example": {
+          "target": "Che cosa fai?",
+          "native": "O que você faz?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ci alziamo presto anche in vacanza.",
+      "native": "Levantamos cedo até nas férias.",
+      "accepted": [
+        "Ci alziamo presto anche in vacanza."
+      ],
+      "traps": [
+        {
+          "match": "Ci alziamo presto anche in ufficio",
+          "note": "Vacanza é “férias”."
+        }
+      ],
+      "why": {
+        "rule": "Verbos reflexivos levam mi, ti, si, ci, vi, si: mi alzo.",
+        "example": {
+          "target": "Ti svegli presto?",
+          "native": "Você acorda cedo?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sono le undici e venti.",
+      "native": "São onze e vinte.",
+      "accepted": [
+        "Sono le undici e venti."
+      ],
+      "traps": [
+        {
+          "match": "Sono le dodici e venti",
+          "note": "Undici é onze."
+        }
+      ],
+      "why": {
+        "rule": "Horas: è l'una; sono le due, sono le tre.",
+        "example": {
+          "target": "Che ore sono?",
+          "native": "Que horas são?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Venerdì sera andiamo al cinema.",
+      "native": "Sexta à noite vamos ao cinema.",
+      "accepted": [
+        "Venerdì sera andiamo al cinema."
+      ],
+      "traps": [
+        {
+          "match": "Venerdì sera andiamo al cinese",
+          "note": "Cinema é “cinema”."
+        }
+      ],
+      "why": {
+        "rule": "Com os dias, il indica hábito: il lunedì é toda segunda.",
+        "example": {
+          "target": "Il lunedì studio.",
+          "native": "Às segundas eu estudo."
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Lavoro dalle nove alle sei.",
+      "native": "Trabalho das nove às seis.",
+      "why": {
+        "rule": "Verbos em -are: parlo, parli, parla, parliamo, parlate, parlano.",
+        "example": {
+          "target": "Studi italiano?",
+          "native": "Você estuda italiano?"
+        }
+      }
+    },
+    {
+      "id": "it-a1-p4-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Di notte dormo poco.",
+      "native": "De noite durmo pouco.",
+      "why": {
+        "rule": "Verbos em -ere e -ire: prendo, prendi, prende; dormo, dormi, dorme.",
+        "example": {
+          "target": "Leggi il giornale?",
+          "native": "Você lê o jornal?"
+        }
+      }
+    }
+  ]
+}

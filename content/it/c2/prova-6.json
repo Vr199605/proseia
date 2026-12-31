@@ -1,0 +1,831 @@
+{
+  "id": "it-c2-p6",
+  "lang": "it",
+  "level": "c2",
+  "unit": 6,
+  "questions": [
+    {
+      "id": "it-c2-p6-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca antica",
+      "text": "In quell'anno il fiume ruppe gli argini e molti lasciarono le case.",
+      "question": "O que fez o rio?",
+      "answer": "Transbordou",
+      "wrong": [
+        {
+          "text": "Secou",
+          "note": "Rompeu os diques."
+        },
+        {
+          "text": "Congelou",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "O passado remoto narra fatos distantes do presente.",
+        "example": {
+          "target": "Disse soltanto addio.",
+          "native": "Disse apenas adeus."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Fiaba",
+      "text": "Non appena il re ebbe parlato, le porte si spalancarono.",
+      "question": "Quando as portas se abriram?",
+      "answer": "Depois que o rei falou",
+      "wrong": [
+        {
+          "text": "Antes de o rei falar",
+          "note": "Ebbe parlato é anterior."
+        },
+        {
+          "text": "Nunca",
+          "note": "Abriram-se."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato remoto segue dopo che ou appena.",
+        "example": {
+          "target": "Appena ebbe finito, uscì.",
+          "native": "Mal terminou, saiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Racconto",
+      "text": "Lunga fu l'attesa, breve l'incontro.",
+      "question": "Como foi o encontro?",
+      "answer": "Curto",
+      "wrong": [
+        {
+          "text": "Longo",
+          "note": "Longa foi a espera."
+        },
+        {
+          "text": "Não houve",
+          "note": "Houve encontro."
+        }
+      ],
+      "why": {
+        "rule": "A inversão põe o verbo ou o adjetivo na frente.",
+        "example": {
+          "target": "Grande fu la sorpresa.",
+          "native": "Grande foi a surpresa."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Cercasi apprendista volenteroso per bottega di falegname.",
+      "question": "Quem se procura?",
+      "answer": "Um aprendiz",
+      "wrong": [
+        {
+          "text": "Um mestre carpinteiro",
+          "note": "É um aprendiz."
+        },
+        {
+          "text": "Um móvel",
+          "note": "É uma pessoa."
+        }
+      ],
+      "why": {
+        "rule": "A ênclise literária junta o pronome ao verbo.",
+        "example": {
+          "target": "Affittasi camera.",
+          "native": "Aluga-se quarto."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Io non ___ mai il suo nome. (sapere, passado remoto)",
+      "native": "Eu nunca soube o nome dele.",
+      "options": [
+        "seppi",
+        "sapei",
+        "seppe"
+      ],
+      "accepted": [
+        "seppi"
+      ],
+      "traps": [
+        {
+          "match": "sapei",
+          "note": "A forma é seppi."
+        },
+        {
+          "match": "seppe",
+          "note": "É terceira pessoa."
+        }
+      ],
+      "why": {
+        "rule": "Muitos irregulares mudam só na 1ª e 3ª pessoas.",
+        "example": {
+          "target": "Volle restare.",
+          "native": "Quis ficar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Dopo che ___ usciti, la casa tacque.",
+      "native": "Depois que saíram, a casa se calou.",
+      "options": [
+        "furono",
+        "ebbero",
+        "sarebbero"
+      ],
+      "accepted": [
+        "furono"
+      ],
+      "traps": [
+        {
+          "match": "ebbero",
+          "note": "Uscire usa essere."
+        },
+        {
+          "match": "sarebbero",
+          "note": "Pede o remoto do auxiliar."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato remoto segue dopo che ou appena.",
+        "example": {
+          "target": "Dopo che fu partito, piovve.",
+          "native": "Depois que ele partiu, choveu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "___ insisti tanto, accetto.",
+      "native": "Já que você insiste tanto, aceito.",
+      "options": [
+        "Giacché",
+        "Benché",
+        "Affinché"
+      ],
+      "accepted": [
+        "Giacché"
+      ],
+      "traps": [
+        {
+          "match": "Benché",
+          "note": "É concessivo."
+        },
+        {
+          "match": "Affinché",
+          "note": "É final e pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Ove, ché, donde e giacché soam literários.",
+        "example": {
+          "target": "Giacché insisti, resto.",
+          "native": "Já que insistes, fico."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Essi ___ il cammino all'alba. (riprendere)",
+      "native": "Eles retomaram o caminho ao amanhecer.",
+      "options": [
+        "ripresero",
+        "riprenderono",
+        "riprese"
+      ],
+      "accepted": [
+        "ripresero"
+      ],
+      "traps": [
+        {
+          "match": "riprenderono",
+          "note": "A forma é ripresero."
+        },
+        {
+          "match": "riprese",
+          "note": "É singular."
+        }
+      ],
+      "why": {
+        "rule": "O passado remoto narra fatos distantes do presente.",
+        "example": {
+          "target": "Nacque in un paese di mare.",
+          "native": "Nasceu numa cidade à beira-mar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Donde” significa:",
+      "answer": "de onde",
+      "wrong": [
+        {
+          "text": "para quando",
+          "note": "É lugar de origem."
+        },
+        {
+          "text": "dono",
+          "note": "É advérbio."
+        }
+      ],
+      "why": {
+        "rule": "Ove, ché, donde e giacché soam literários.",
+        "example": {
+          "target": "Vai, ché è tardi.",
+          "native": "Vá, que é tarde."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Onde “egli” é mais natural?",
+      "answer": "num texto literário ou formal",
+      "wrong": [
+        {
+          "text": "numa mensagem a um amigo",
+          "note": "Na fala usa-se lui."
+        },
+        {
+          "text": "num grito de estádio",
+          "note": "É da escrita."
+        }
+      ],
+      "why": {
+        "rule": "Egli, ella, essi são pronomes da escrita.",
+        "example": {
+          "target": "Ella sorrise.",
+          "native": "Ela sorriu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Parvemi un sogno” quer dizer:",
+      "answer": "pareceu-me um sonho",
+      "wrong": [
+        {
+          "text": "pareça um sonho para ti",
+          "note": "Parve é passado."
+        },
+        {
+          "text": "prefiro sonhar",
+          "note": "É parecer."
+        }
+      ],
+      "why": {
+        "rule": "A ênclise literária junta o pronome ao verbo.",
+        "example": {
+          "target": "Vedutolo, fuggì.",
+          "native": "Tendo-o visto, fugiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Io facei del mio meglio.",
+      "native": "Fiz o melhor que pude.",
+      "accepted": [
+        "Io feci del mio meglio",
+        "Feci del mio meglio"
+      ],
+      "traps": [
+        {
+          "match": "Io fece del mio meglio",
+          "note": "Primeira pessoa: feci."
+        }
+      ],
+      "why": {
+        "rule": "Muitos irregulares mudam só na 1ª e 3ª pessoas.",
+        "example": {
+          "target": "Seppero tutto.",
+          "native": "Souberam de tudo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Appena ebbe arrivato, mangiò.",
+      "native": "Mal chegou, comeu.",
+      "accepted": [
+        "Appena fu arrivato, mangiò",
+        "Appena arrivato, mangiò"
+      ],
+      "traps": [
+        {
+          "match": "Appena è arrivato, mangiò",
+          "note": "Mantenha o remoto."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato remoto segue dopo che ou appena.",
+        "example": {
+          "target": "Quando ebbero cenato, parlarono.",
+          "native": "Depois de jantarem, conversaram."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Grandi fu la gioia.",
+      "native": "Grande foi a alegria.",
+      "accepted": [
+        "Grande fu la gioia"
+      ],
+      "traps": [
+        {
+          "match": "Grande furono la gioia",
+          "note": "Sujeito singular."
+        }
+      ],
+      "why": {
+        "rule": "A inversão põe o verbo ou o adjetivo na frente.",
+        "example": {
+          "target": "Tacevano i campi.",
+          "native": "Calavam-se os campos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Nunca mais nos vimos depois daquele verão.",
+      "tokens": [
+        "Non",
+        "ci",
+        "rivedemmo",
+        "più",
+        "dopo",
+        "quell'estate",
+        "vedettero",
+        "quello"
+      ],
+      "accepted": [
+        "Non ci rivedemmo più dopo quell'estate"
+      ],
+      "traps": [
+        {
+          "match": "Non ci rivedemmo più dopo quello estate",
+          "note": "Quell'estate."
+        }
+      ],
+      "why": {
+        "rule": "O passado remoto narra fatos distantes do presente.",
+        "example": {
+          "target": "Partirono all'alba.",
+          "native": "Partiram ao amanhecer."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ela sorriu e calou-se.",
+      "tokens": [
+        "Ella",
+        "sorrise",
+        "e",
+        "tacque",
+        "egli",
+        "tacé"
+      ],
+      "accepted": [
+        "Ella sorrise e tacque"
+      ],
+      "traps": [
+        {
+          "match": "Ella sorrise e tacé",
+          "note": "Tacque."
+        }
+      ],
+      "why": {
+        "rule": "Egli, ella, essi são pronomes da escrita.",
+        "example": {
+          "target": "Essi non risposero.",
+          "native": "Eles não responderam."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele quis ficar sozinho.",
+      "tokens": [
+        "Volle",
+        "rimanere",
+        "da",
+        "solo",
+        "volette",
+        "di"
+      ],
+      "accepted": [
+        "Volle rimanere da solo"
+      ],
+      "traps": [
+        {
+          "match": "Volette rimanere da solo",
+          "note": "Volle."
+        }
+      ],
+      "why": {
+        "rule": "Muitos irregulares mudam só na 1ª e 3ª pessoas.",
+        "example": {
+          "target": "Ebbi paura.",
+          "native": "Tive medo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Grande foi o silêncio.",
+      "accepted": [
+        "Grande fu il silenzio"
+      ],
+      "traps": [
+        {
+          "match": "Grande fu lo silenzio",
+          "note": "Il silenzio."
+        }
+      ],
+      "why": {
+        "rule": "A inversão põe o verbo ou o adjetivo na frente.",
+        "example": {
+          "target": "Scendeva lenta la sera.",
+          "native": "Descia lenta a noite."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Que livrão!",
+      "accepted": [
+        "Che {librone|libro enorme|grosso libro}{!|}"
+      ],
+      "traps": [
+        {
+          "match": "Che libraccio!",
+          "note": "Seria um livro ruim."
+        }
+      ],
+      "why": {
+        "rule": "Alterados dão tom: -ino, -etto, -accio, -one.",
+        "example": {
+          "target": "una casetta",
+          "native": "uma casinha"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "De onde você vem? (literário)",
+      "accepted": [
+        "Donde vieni{|?}",
+        "Donde vieni tu{|?}"
+      ],
+      "traps": [
+        {
+          "match": "Donde da vieni?",
+          "note": "Donde já contém o de."
+        }
+      ],
+      "why": {
+        "rule": "Ove, ché, donde e giacché soam literários.",
+        "example": {
+          "target": "Donde venite?",
+          "native": "De onde vindes?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre as férias.",
+      "lines": [
+        {
+          "who": "Vera",
+          "text": "Com'era l'albergo?"
+        }
+      ],
+      "answer": "Un alberghetto semplice, ma accogliente.",
+      "wrong": [
+        {
+          "text": "Albergo piccolo dormire domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Alberghetto è albero con letto sì.",
+          "note": "É hotel pequeno."
+        }
+      ],
+      "followUp": {
+        "who": "Vera",
+        "text": "Che bello."
+      },
+      "why": {
+        "rule": "Alterados dão tom: -ino, -etto, -accio, -one.",
+        "example": {
+          "target": "un tempaccio",
+          "native": "um tempo horrível"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Revisão de texto.",
+      "lines": [
+        {
+          "who": "Autore",
+          "text": "“Alta splendeva la luna”: troppo?"
+        }
+      ],
+      "answer": "Un po' solenne, ma nel tuo racconto funziona.",
+      "wrong": [
+        {
+          "text": "Luna alta solenne domani lei.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Funzionare di splendere troppo io no.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Autore",
+        "text": "Lo tengo."
+      },
+      "why": {
+        "rule": "A inversão põe o verbo ou o adjetivo na frente.",
+        "example": {
+          "target": "Grande fu la sorpresa.",
+          "native": "Grande foi a surpresa."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Scoprirono la verità troppo tardi.",
+      "accepted": [
+        "{Descobriram a verdade|Eles descobriram a verdade|Elas descobriram a verdade} tarde demais"
+      ],
+      "traps": [
+        {
+          "match": "Cobriram a verdade muito cedo",
+          "note": "Scoprire é descobrir."
+        }
+      ],
+      "why": {
+        "rule": "O passado remoto narra fatos distantes do presente.",
+        "example": {
+          "target": "Disse soltanto addio.",
+          "native": "Disse apenas adeus."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Appena ebbe chiuso gli occhi, si addormentò.",
+      "accepted": [
+        "{Mal fechou os olhos|Assim que fechou os olhos|Logo que fechou os olhos}{,|} {adormeceu|dormiu|pegou no sono}"
+      ],
+      "traps": [
+        {
+          "match": "Apenas fechou um olho e acordou",
+          "note": "Si addormentò é adormeceu."
+        }
+      ],
+      "why": {
+        "rule": "O trapassato remoto segue dopo che ou appena.",
+        "example": {
+          "target": "Appena ebbe finito, uscì.",
+          "native": "Mal terminou, saiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Ebbero una sola figlia, che chiamarono Speranza, giacché di altro non ne avevano.",
+      "question": "Por que esse nome?",
+      "answer": "Porque era o que lhes restava",
+      "wrong": [
+        {
+          "text": "Era nome da avó",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Por moda",
+          "note": "O motivo é dado."
+        }
+      ],
+      "why": {
+        "rule": "Muitos irregulares mudam só na 1ª e 3ª pessoas.",
+        "example": {
+          "target": "Volle restare.",
+          "native": "Quis ficar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Egli promise di scrivere; ella attese un anno intero, poi smise di aspettare la posta.",
+      "question": "O que aconteceu?",
+      "answer": "As cartas não chegaram",
+      "wrong": [
+        {
+          "text": "Ele escreveu todo mês",
+          "note": "Ela parou de esperar."
+        },
+        {
+          "text": "Ela partiu primeiro",
+          "note": "Ela esperou."
+        }
+      ],
+      "why": {
+        "rule": "Egli, ella, essi são pronomes da escrita.",
+        "example": {
+          "target": "Egli tacque.",
+          "native": "Ele calou-se."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Che tempaccio ieri sera! Ci siamo rifugiati in una trattoriola e abbiamo mangiato un piattone di pasta.",
+      "question": "O que fizeram?",
+      "answer": "Abrigaram-se e comeram bem",
+      "wrong": [
+        {
+          "text": "Passearam ao sol",
+          "note": "Fez mau tempo."
+        },
+        {
+          "text": "Comeram pouco",
+          "note": "Um pratão."
+        }
+      ],
+      "why": {
+        "rule": "Alterados dão tom: -ino, -etto, -accio, -one.",
+        "example": {
+          "target": "un librone",
+          "native": "um livrão"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Ella attese invano sul molo.",
+      "native": "Ela esperou em vão no cais.",
+      "accepted": [
+        "Ella attese invano sul molo."
+      ],
+      "traps": [
+        {
+          "match": "Ella attese invano sul mulo",
+          "note": "Molo é cais."
+        }
+      ],
+      "why": {
+        "rule": "Egli, ella, essi são pronomes da escrita.",
+        "example": {
+          "target": "Ella sorrise.",
+          "native": "Ela sorriu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "L'aere era dolce e sereno.",
+      "native": "O ar era doce e sereno.",
+      "accepted": [
+        "L'aere era dolce e sereno."
+      ],
+      "traps": [
+        {
+          "match": "L'area era dolce e serena",
+          "note": "Aere é ar."
+        }
+      ],
+      "why": {
+        "rule": "Ove, ché, donde e giacché soam literários.",
+        "example": {
+          "target": "Giacché insisti, resto.",
+          "native": "Já que insistes, fico."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Seppero la notizia soltanto a primavera.",
+      "native": "Só souberam da notícia na primavera.",
+      "accepted": [
+        "Seppero la notizia soltanto a primavera."
+      ],
+      "traps": [
+        {
+          "match": "Sapevo la notizia soltanto a primavera",
+          "note": "Seppero é souberam."
+        }
+      ],
+      "why": {
+        "rule": "Muitos irregulares mudam só na 1ª e 3ª pessoas.",
+        "example": {
+          "target": "Seppero tutto.",
+          "native": "Souberam de tudo."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Resta, ché fuori piove.",
+      "native": "Fique, que lá fora chove.",
+      "why": {
+        "rule": "Ove, ché, donde e giacché soam literários.",
+        "example": {
+          "target": "Vai, ché è tardi.",
+          "native": "Vá, que é tarde."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p6-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ed egli tacque.",
+      "native": "E ele se calou.",
+      "why": {
+        "rule": "Egli, ella, essi são pronomes da escrita.",
+        "example": {
+          "target": "Essi non risposero.",
+          "native": "Eles não responderam."
+        }
+      }
+    }
+  ]
+}

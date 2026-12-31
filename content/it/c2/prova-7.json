@@ -1,0 +1,835 @@
+{
+  "id": "it-c2-p7",
+  "lang": "it",
+  "level": "c2",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-c2-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Avrete pure le vostre ragioni, ma avvisare il giorno prima è inaccettabile.",
+      "question": "O que se critica?",
+      "answer": "O aviso em cima da hora",
+      "wrong": [
+        {
+          "text": "Não ter razões",
+          "note": "Admite que podem ter."
+        },
+        {
+          "text": "Não avisar nunca",
+          "note": "Avisaram na véspera."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de refutar desarma.",
+        "example": {
+          "target": "Per quanto ne dica...",
+          "native": "Por mais que diga..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Intervista",
+      "text": "Non che la vittoria mi dispiaccia: è il modo che non mi piace.",
+      "question": "O que incomoda?",
+      "answer": "Como se venceu",
+      "wrong": [
+        {
+          "text": "Ter vencido",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Ter perdido",
+          "note": "Houve vitória."
+        }
+      ],
+      "why": {
+        "rule": "Non è che e non perché pedem conjuntivo.",
+        "example": {
+          "target": "Non è che non mi piaccia.",
+          "native": "Não é que eu não goste."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Dato che il quorum non è stato raggiunto, la votazione è nulla.",
+      "question": "Por que é nula?",
+      "answer": "Faltou quórum",
+      "wrong": [
+        {
+          "text": "Houve fraude",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ninguém votou",
+          "note": "Faltou número mínimo."
+        }
+      ],
+      "why": {
+        "rule": "Premesso che, posto che e dato che enquadram.",
+        "example": {
+          "target": "Premesso che rispetto la scelta.",
+          "native": "Dito que respeito a escolha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Verbale",
+      "text": "Il presidente, ripresa l'obiezione, ha proposto di rinviare il voto di una settimana.",
+      "question": "O que propôs?",
+      "answer": "Adiar a votação",
+      "wrong": [
+        {
+          "text": "Votar logo",
+          "note": "Propõe adiar."
+        },
+        {
+          "text": "Anular a moção",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Retomar a fala alheia mostra escuta.",
+        "example": {
+          "target": "Mi permetta di dissentire.",
+          "native": "Permita-me discordar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Sebbene ___ poco, la cosa funziona. (costare)",
+      "native": "Embora custe pouco, a coisa funciona.",
+      "options": [
+        "costi",
+        "costa",
+        "costerà"
+      ],
+      "accepted": [
+        "costi"
+      ],
+      "traps": [
+        {
+          "match": "costa",
+          "note": "Sebbene pede conjuntivo."
+        },
+        {
+          "match": "costerà",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene e per quanto pedem conjuntivo.",
+        "example": {
+          "target": "Sebbene abbia ragione.",
+          "native": "Embora tenha razão."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Anche se non ___ d'accordo, ti appoggio. (essere, io)",
+      "native": "Mesmo não concordando, eu apoio você.",
+      "options": [
+        "sono",
+        "sia",
+        "essendo"
+      ],
+      "accepted": [
+        "sono"
+      ],
+      "traps": [
+        {
+          "match": "sia",
+          "note": "Anche se pede indicativo."
+        },
+        {
+          "match": "essendo",
+          "note": "Com anche se vai verbo conjugado."
+        }
+      ],
+      "why": {
+        "rule": "Anche se pede indicativo; pur pede gerúndio.",
+        "example": {
+          "target": "Con tutto che piove, esce.",
+          "native": "Apesar de chover, sai."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non perché ___ ragione tu, ma perché conviene. (avere)",
+      "native": "Não porque você tenha razão, mas porque convém.",
+      "options": [
+        "abbia",
+        "hai",
+        "avrai"
+      ],
+      "accepted": [
+        "abbia"
+      ],
+      "traps": [
+        {
+          "match": "hai",
+          "note": "Non perché pede conjuntivo."
+        },
+        {
+          "match": "avrai",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Non è che e non perché pedem conjuntivo.",
+        "example": {
+          "target": "Non perché sia facile.",
+          "native": "Não porque seja fácil."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Mi ___ di dissentire. (Lei, permettere)",
+      "native": "Permita-me discordar.",
+      "options": [
+        "permetta",
+        "permetti",
+        "permette"
+      ],
+      "accepted": [
+        "permetta"
+      ],
+      "traps": [
+        {
+          "match": "permetti",
+          "note": "É a forma com tu."
+        },
+        {
+          "match": "permette",
+          "note": "Imperativo formal: permetta."
+        }
+      ],
+      "why": {
+        "rule": "Retomar a fala alheia mostra escuta.",
+        "example": {
+          "target": "Torno su quanto diceva.",
+          "native": "Volto ao que o senhor dizia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual conector pede indicativo?",
+      "answer": "anche se",
+      "wrong": [
+        {
+          "text": "benché",
+          "note": "Pede conjuntivo."
+        },
+        {
+          "text": "sebbene",
+          "note": "Pede conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene e per quanto pedem conjuntivo.",
+        "example": {
+          "target": "Per quanto si sforzi.",
+          "native": "Por mais que se esforce."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Bensì” aparece normalmente depois de:",
+      "answer": "uma negação",
+      "wrong": [
+        {
+          "text": "uma pergunta",
+          "note": "Não é o contexto."
+        },
+        {
+          "text": "um cumprimento",
+          "note": "Não é o contexto."
+        }
+      ],
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Non un costo, bensì un investimento.",
+          "native": "Não um custo, e sim um investimento."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Sia pure” indica:",
+      "answer": "concessão com reserva",
+      "wrong": [
+        {
+          "text": "entusiasmo total",
+          "note": "Há reserva."
+        },
+        {
+          "text": "recusa absoluta",
+          "note": "Aceita em parte."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de refutar desarma.",
+        "example": {
+          "target": "Sarà anche vero, ma...",
+          "native": "Pode até ser verdade, mas..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Sebbene piove, usciamo.",
+      "native": "Embora chova, saímos.",
+      "accepted": [
+        "Sebbene piova, usciamo"
+      ],
+      "traps": [
+        {
+          "match": "Sebbene pioverà, usciamo",
+          "note": "Conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene e per quanto pedem conjuntivo.",
+        "example": {
+          "target": "Benché sia tardi.",
+          "native": "Embora seja tarde."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non che io ho fretta.",
+      "native": "Não que eu esteja com pressa.",
+      "accepted": [
+        "Non che io abbia fretta"
+      ],
+      "traps": [
+        {
+          "match": "Non che io avrei fretta",
+          "note": "Conjuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Non è che e non perché pedem conjuntivo.",
+        "example": {
+          "target": "Non che io voglia criticare.",
+          "native": "Não que eu queira criticar."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Non un problema, bensì che un'occasione.",
+      "native": "Não um problema, e sim uma oportunidade.",
+      "accepted": [
+        "Non un problema, bensì un'occasione"
+      ],
+      "traps": [
+        {
+          "match": "Non un problema, bensì una occasione di",
+          "note": "Bensì dispensa che."
+        }
+      ],
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Non è calato, anzi è salito.",
+          "native": "Não caiu, pelo contrário, subiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Não um custo, e sim um investimento.",
+      "tokens": [
+        "Non",
+        "un",
+        "costo",
+        "bensì",
+        "un",
+        "investimento",
+        "benché",
+        "di"
+      ],
+      "accepted": [
+        "Non un costo bensì un investimento"
+      ],
+      "traps": [
+        {
+          "match": "Non un costo benché un investimento",
+          "note": "Bensì corrige."
+        }
+      ],
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Semmai il contrario.",
+          "native": "Se tanto, o contrário."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Apesar de chover, ele sai a pé.",
+      "tokens": [
+        "Con",
+        "tutto",
+        "che",
+        "piove",
+        "esce",
+        "a",
+        "piedi",
+        "piova",
+        "in"
+      ],
+      "accepted": [
+        "Con tutto che piove esce a piedi"
+      ],
+      "traps": [
+        {
+          "match": "Con tutto che piove esce in piedi",
+          "note": "A piedi."
+        }
+      ],
+      "why": {
+        "rule": "Anche se pede indicativo; pur pede gerúndio.",
+        "example": {
+          "target": "Anche se è tardi, resto.",
+          "native": "Mesmo sendo tarde, fico."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Pode até ser verdade, mas não basta.",
+      "tokens": [
+        "Sarà",
+        "anche",
+        "vero",
+        "ma",
+        "non",
+        "basta",
+        "sarebbe",
+        "pure"
+      ],
+      "accepted": [
+        "Sarà anche vero ma non basta"
+      ],
+      "traps": [
+        {
+          "match": "Sarà anche vera ma non basta",
+          "note": "Vero, masculino neutro."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de refutar desarma.",
+        "example": {
+          "target": "Ammesso che sia così...",
+          "native": "Admitindo que seja assim..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A questão é outra.",
+      "accepted": [
+        "Il {punto|nodo} è un altro",
+        "La questione è un'altra"
+      ],
+      "traps": [
+        {
+          "match": "Il punto è una altro",
+          "note": "Masculino: un altro."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de refutação elegantes.",
+        "example": {
+          "target": "Questo non toglie che...",
+          "native": "Isso não impede que..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se tanto, é o contrário.",
+      "accepted": [
+        "Semmai è il contrario"
+      ],
+      "traps": [
+        {
+          "match": "Se mai fosse il contrario di no",
+          "note": "Semmai è il contrario."
+        }
+      ],
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Non un costo, bensì un investimento.",
+          "native": "Não um custo, e sim um investimento."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Já que insiste, eu explico.",
+      "accepted": [
+        "{Dato che|Visto che|Giacché} insiste{,|} {glielo spiego|spiego}",
+        "{Dato che|Visto che} insisti{,|} {te lo spiego|spiego}"
+      ],
+      "traps": [
+        {
+          "match": "Dato che insiste, glielo spiegato",
+          "note": "Presente spiego."
+        }
+      ],
+      "why": {
+        "rule": "Premesso che, posto che e dato che enquadram.",
+        "example": {
+          "target": "Posto che i dati siano giusti.",
+          "native": "Supondo que os dados estejam certos."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sobre o trabalho remoto.",
+      "lines": [
+        {
+          "who": "Ugo",
+          "text": "In ufficio si lavora meglio, punto."
+        }
+      ],
+      "answer": "Per certe cose sì, ma non per tutte.",
+      "wrong": [
+        {
+          "text": "Ufficio lavorare tutto domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Punto virgola meglio di sì loro.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Ugo",
+        "text": "Fammi un esempio."
+      },
+      "why": {
+        "rule": "Conceder antes de refutar desarma.",
+        "example": {
+          "target": "Per quanto ne dica...",
+          "native": "Por mais que diga..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Entre amigas.",
+      "lines": [
+        {
+          "who": "Lia",
+          "text": "Lo difendi ancora, dopo quello che ha fatto?"
+        }
+      ],
+      "answer": "Pur non approvandolo, capisco perché l'ha fatto.",
+      "wrong": [
+        {
+          "text": "Difendere approvare capire domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Pur non approvo capire lui ieri.",
+          "note": "Pur + gerúndio."
+        }
+      ],
+      "followUp": {
+        "who": "Lia",
+        "text": "Sei generosa."
+      },
+      "why": {
+        "rule": "Anche se pede indicativo; pur pede gerúndio.",
+        "example": {
+          "target": "Pur sapendolo, tacque.",
+          "native": "Mesmo sabendo, calou."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Questo non toglie che il metodo sia sbagliato.",
+      "accepted": [
+        "{Isso não impede que|Isso não quer dizer que não|Mas nem por isso deixa de ser verdade que|Isso não muda o fato de que} o método {esteja|está|seja} errado"
+      ],
+      "traps": [
+        {
+          "match": "Isso não tira o método do lugar",
+          "note": "Non toglie che é não impede que."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de refutação elegantes.",
+        "example": {
+          "target": "Non mi risulta.",
+          "native": "Não me consta."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "È una forzatura dire che ho ritrattato.",
+      "accepted": [
+        "{É forçar a barra|É uma distorção|É um exagero|É uma forçação} dizer que {me retratei|voltei atrás}"
+      ],
+      "traps": [
+        {
+          "match": "É uma força dizer que tratei",
+          "note": "Ritrattare é retratar-se."
+        }
+      ],
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Non è calato, anzi è salito.",
+          "native": "Não caiu, pelo contrário, subiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Lei obietta che costa troppo, ma non mi risulta che qualcuno abbia fatto i conti.",
+      "question": "O que se aponta?",
+      "answer": "Que ninguém calculou o custo",
+      "wrong": [
+        {
+          "text": "Que o custo é alto, com prova",
+          "note": "Falta a conta."
+        },
+        {
+          "text": "Que é de graça",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Fórmulas de refutação elegantes.",
+        "example": {
+          "target": "Il punto è un altro.",
+          "native": "A questão é outra."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Benché l'assemblea fosse rumorosa, la mozione è passata senza un voto contrario.",
+      "question": "Houve votos contra?",
+      "answer": "Nenhum",
+      "wrong": [
+        {
+          "text": "Muitos",
+          "note": "Sem voto contrário."
+        },
+        {
+          "text": "Não se votou",
+          "note": "Passou."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene e per quanto pedem conjuntivo.",
+        "example": {
+          "target": "Sebbene abbia ragione.",
+          "native": "Embora tenha razão."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Posto che nessuno voglia tagliare i servizi, dove troviamo i soldi?",
+      "question": "Qual é a pergunta real?",
+      "answer": "De onde virá o dinheiro",
+      "wrong": [
+        {
+          "text": "Quem quer cortar",
+          "note": "Parte-se de que ninguém quer."
+        },
+        {
+          "text": "Se há assembleia",
+          "note": "Não se fala."
+        }
+      ],
+      "why": {
+        "rule": "Premesso che, posto che e dato che enquadram.",
+        "example": {
+          "target": "Dato che insiste.",
+          "native": "Já que insiste."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Sarà pure un dettaglio, ma fa la differenza.",
+      "native": "Pode ser um detalhe, mas faz diferença.",
+      "accepted": [
+        "Sarà pure un dettaglio, ma fa la differenza."
+      ],
+      "traps": [
+        {
+          "match": "Sarà pure un dettato, ma fa la differenza",
+          "note": "Dettaglio é detalhe."
+        }
+      ],
+      "why": {
+        "rule": "Conceder antes de refutar desarma.",
+        "example": {
+          "target": "Sarà anche vero, ma...",
+          "native": "Pode até ser verdade, mas..."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Nonostante tutto, resto della mia opinione.",
+      "native": "Apesar de tudo, mantenho minha opinião.",
+      "accepted": [
+        "Nonostante tutto, resto della mia opinione."
+      ],
+      "traps": [
+        {
+          "match": "Nonostante tutto, resto della mia operazione",
+          "note": "Opinione é opinião."
+        }
+      ],
+      "why": {
+        "rule": "Benché, sebbene e per quanto pedem conjuntivo.",
+        "example": {
+          "target": "Per quanto si sforzi.",
+          "native": "Por mais que se esforce."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Pur volendo, non potrei.",
+      "native": "Mesmo querendo, não poderia.",
+      "accepted": [
+        "Pur volendo, non potrei."
+      ],
+      "traps": [
+        {
+          "match": "Pur volando, non potrei",
+          "note": "Volendo é querendo."
+        }
+      ],
+      "why": {
+        "rule": "Anche se pede indicativo; pur pede gerúndio.",
+        "example": {
+          "target": "Con tutto che piove, esce.",
+          "native": "Apesar de chover, sai."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Detto questo, passiamo oltre.",
+      "native": "Dito isso, vamos adiante.",
+      "why": {
+        "rule": "Premesso che, posto che e dato che enquadram.",
+        "example": {
+          "target": "Premesso che rispetto la scelta.",
+          "native": "Dito que respeito a escolha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Anzi, direi di più.",
+      "native": "Aliás, digo mais.",
+      "why": {
+        "rule": "Bensì e anzi corrigem; semmai reorienta.",
+        "example": {
+          "target": "Semmai il contrario.",
+          "native": "Se tanto, o contrário."
+        }
+      }
+    }
+  ]
+}

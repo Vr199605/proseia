@@ -1,0 +1,832 @@
+{
+  "id": "it-b2-p3",
+  "lang": "it",
+  "level": "b2",
+  "unit": 3,
+  "questions": [
+    {
+      "id": "it-b2-p3-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Se cercassi un lavoro flessibile, questo fa per te: orari a scelta e sede a due passi dalla stazione.",
+      "question": "O que o emprego oferece?",
+      "answer": "Horário à escolha",
+      "wrong": [
+        {
+          "text": "Salário alto",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Viagens",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se potessi, cambierei casa.",
+          "native": "Se eu pudesse, mudaria de casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Cronaca",
+      "text": "Se i vicini non avessero dato l'allarme, il fuoco avrebbe distrutto l'intero palazzo.",
+      "question": "O prédio foi destruído?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim, todo",
+          "note": "Os vizinhos avisaram."
+        },
+        {
+          "text": "Metade",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se avessi saputo, sarei venuto.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Regolamento",
+      "text": "Si possono usare le sale, purché si prenoti con due giorni di anticipo.",
+      "question": "Qual a condição?",
+      "answer": "Reservar com dois dias de antecedência",
+      "wrong": [
+        {
+          "text": "Pagar antes",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ser sócio",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Ti presto l'auto, purché tu la riporti.",
+          "native": "Empresto o carro, contanto que o devolva."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Ricordo",
+      "text": "Se mia zia non mi avesse insegnato a cucire, oggi non avrei la mia sartoria.",
+      "question": "Quem ensinou a costurar?",
+      "answer": "A tia",
+      "wrong": [
+        {
+          "text": "A mãe",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Ninguém",
+          "note": "A tia ensinou."
+        }
+      ],
+      "why": {
+        "rule": "Causa no passado, efeito no presente: trapassato e condizionale presente.",
+        "example": {
+          "target": "Se non fossi partito, adesso sarei lì.",
+          "native": "Se eu não tivesse partido, agora estaria lá."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se tu ___ più vicino, ci vedremmo spesso. (abitare)",
+      "native": "Se você morasse mais perto, nos veríamos sempre.",
+      "options": [
+        "abitassi",
+        "abiteresti",
+        "abiti"
+      ],
+      "accepted": [
+        "abitassi"
+      ],
+      "traps": [
+        {
+          "match": "abiteresti",
+          "note": "Depois de se não vai condizionale."
+        },
+        {
+          "match": "abiti",
+          "note": "Hipótese irreal: imperfetto."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se avessi tempo, studierei di più.",
+          "native": "Se eu tivesse tempo, estudaria mais."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Se avessimo prenotato, ___ posto. (trovare)",
+      "native": "Se tivéssemos reservado, teríamos achado lugar.",
+      "options": [
+        "avremmo trovato",
+        "saremmo trovati",
+        "avessimo trovato"
+      ],
+      "accepted": [
+        "avremmo trovato"
+      ],
+      "traps": [
+        {
+          "match": "saremmo trovati",
+          "note": "Trovare usa avere."
+        },
+        {
+          "match": "avessimo trovato",
+          "note": "Na consequência: condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se fossi partito prima, non avrei perso il treno.",
+          "native": "Se tivesse saído antes, não teria perdido o trem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "A condizione che voi ___ puntuali, vi aspetto. (essere)",
+      "native": "Contanto que sejam pontuais, espero vocês.",
+      "options": [
+        "siate",
+        "siete",
+        "sarete"
+      ],
+      "accepted": [
+        "siate"
+      ],
+      "traps": [
+        {
+          "match": "siete",
+          "note": "Pede congiuntivo."
+        },
+        {
+          "match": "sarete",
+          "note": "Pede congiuntivo presente."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Accetto a condizione che mi paghino.",
+          "native": "Aceito desde que me paguem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Al posto vostro, ___ subito. (partire, io)",
+      "native": "No lugar de vocês, eu partiria já.",
+      "options": [
+        "partirei",
+        "partissi",
+        "partirò"
+      ],
+      "accepted": [
+        "partirei"
+      ],
+      "traps": [
+        {
+          "match": "partissi",
+          "note": "Condizionale."
+        },
+        {
+          "match": "partirò",
+          "note": "É hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Al posto tuo e nei tuoi panni introduzem conselho.",
+        "example": {
+          "target": "Al posto tuo, direi la verità.",
+          "native": "No seu lugar, eu diria a verdade."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Depois de “se” hipotético nunca vai:",
+      "answer": "condizionale",
+      "wrong": [
+        {
+          "text": "congiuntivo imperfetto",
+          "note": "É o usual."
+        },
+        {
+          "text": "congiuntivo trapassato",
+          "note": "Também é usado."
+        }
+      ],
+      "why": {
+        "rule": "Depois de se hipotético nunca vai condizionale.",
+        "example": {
+          "target": "Se piovesse, resteremmo.",
+          "native": "Se chovesse, ficaríamos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "Se venissi, mi faresti felice.",
+      "wrong": [
+        {
+          "text": "Se verresti, mi faresti felice.",
+          "note": "Depois de se: venissi."
+        },
+        {
+          "text": "Se venissi, mi facessi felice.",
+          "note": "Consequência: condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se fossi in te, accetterei.",
+          "native": "Se eu fosse você, aceitaria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual forma está certa?",
+      "answer": "saremmo usciti",
+      "wrong": [
+        {
+          "text": "avremmo uscito",
+          "note": "Uscire usa essere."
+        },
+        {
+          "text": "saremmo uscito",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "No condizionale e no congiuntivo compostos, o auxiliar é o mesmo do passato prossimo.",
+        "example": {
+          "target": "Avrei preso un taxi.",
+          "native": "Eu teria pegado um táxi."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se potrei, verrei subito.",
+      "native": "Se eu pudesse, iria já.",
+      "accepted": [
+        "Se potessi, verrei subito"
+      ],
+      "traps": [
+        {
+          "match": "Se possa, verrei subito",
+          "note": "Imperfetto: potessi."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se potessi, cambierei casa.",
+          "native": "Se eu pudesse, mudaria de casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Se avrei letto il contratto, non avrei firmato.",
+      "native": "Se eu tivesse lido o contrato, não teria assinado.",
+      "accepted": [
+        "Se avessi letto il contratto, non avrei firmato"
+      ],
+      "traps": [
+        {
+          "match": "Se avessi letto il contratto, non avessi firmato",
+          "note": "Consequência: avrei firmato."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se mi avessi chiamato, ti avrei aiutato.",
+          "native": "Se tivesse me ligado, eu teria ajudado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Nel caso in cui piove, la festa si rimanda. (caso hipotético)",
+      "native": "Caso chova, a festa é adiada.",
+      "accepted": [
+        "Nel caso in cui piovesse, la festa si rimanda",
+        "Nel caso in cui piova, la festa si rimanda"
+      ],
+      "traps": [
+        {
+          "match": "Nel caso in cui pioverebbe, la festa si rimanda",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Nel caso in cui piovesse, si rimanda.",
+          "native": "Caso chova, adia-se."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se eu fosse mais jovem, faria isso.",
+      "tokens": [
+        "Se",
+        "fossi",
+        "più",
+        "giovane",
+        "lo",
+        "farei",
+        "sarei",
+        "facessi"
+      ],
+      "accepted": [
+        "Se fossi più giovane lo farei"
+      ],
+      "traps": [
+        {
+          "match": "Se sarei più giovane lo farei",
+          "note": "Depois de se: fossi."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se avessi tempo, studierei di più.",
+          "native": "Se eu tivesse tempo, estudaria mais."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Se tivesse aceitado, hoje estaria rico.",
+      "tokens": [
+        "Se",
+        "avessi",
+        "accettato",
+        "oggi",
+        "sarei",
+        "ricco",
+        "avrei",
+        "fossi"
+      ],
+      "accepted": [
+        "Se avessi accettato oggi sarei ricco"
+      ],
+      "traps": [
+        {
+          "match": "Se avrei accettato oggi sarei ricco",
+          "note": "Depois de se: avessi."
+        }
+      ],
+      "why": {
+        "rule": "Causa no passado, efeito no presente: trapassato e condizionale presente.",
+        "example": {
+          "target": "Se avessimo risparmiato, oggi saremmo tranquilli.",
+          "native": "Se tivéssemos poupado, hoje estaríamos tranquilos."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Vou, desde que você vá também.",
+      "tokens": [
+        "Vado",
+        "purché",
+        "venga",
+        "anche",
+        "tu",
+        "vieni",
+        "verresti"
+      ],
+      "accepted": [
+        "Vado purché venga anche tu"
+      ],
+      "traps": [
+        {
+          "match": "Vado purché vieni anche tu",
+          "note": "Purché pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Ti presto l'auto, purché tu la riporti.",
+          "native": "Empresto o carro, contanto que o devolva."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se chovesse, ficaríamos em casa.",
+      "accepted": [
+        "Se piovesse{,|} {resteremmo|staremmo|rimarremmo} a casa"
+      ],
+      "traps": [
+        {
+          "match": "Se pioverebbe, resteremmo a casa",
+          "note": "Depois de se: piovesse."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se fossi in te, accetterei.",
+          "native": "Se eu fosse você, aceitaria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Se você tivesse pedido, eu teria ajudado.",
+      "accepted": [
+        "Se {tu |}{me lo |mi |}avessi chiesto{,|} {ti |}avrei aiutato"
+      ],
+      "traps": [
+        {
+          "match": "Se mi avresti chiesto, ti avrei aiutato",
+          "note": "Depois de se: avessi."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se avessi saputo, sarei venuto.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "No seu lugar, eu não iria.",
+      "accepted": [
+        "{Al posto tuo|Al tuo posto|Nei tuoi panni}{,|} non {ci |}andrei"
+      ],
+      "traps": [
+        {
+          "match": "Al posto tuo, non andassi",
+          "note": "Condizionale: andrei."
+        }
+      ],
+      "why": {
+        "rule": "Al posto tuo e nei tuoi panni introduzem conselho.",
+        "example": {
+          "target": "Nei tuoi panni, non firmerei.",
+          "native": "Na sua pele, eu não assinaria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Sonho de viagem.",
+      "lines": [
+        {
+          "who": "Ugo",
+          "text": "Dove andresti, se avessi un anno libero?"
+        }
+      ],
+      "answer": "Girerei il Sud del mondo in treno.",
+      "wrong": [
+        {
+          "text": "Girassi domani il mondo ieri.",
+          "note": "Tempo e modo errados."
+        },
+        {
+          "text": "Se avrei, treno.",
+          "note": "Condizionale depois de se."
+        }
+      ],
+      "followUp": {
+        "who": "Ugo",
+        "text": "Bel progetto."
+      },
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se potessi, cambierei casa.",
+          "native": "Se eu pudesse, mudaria de casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Depois da prova.",
+      "lines": [
+        {
+          "who": "Lia",
+          "text": "Se avessi ripassato i verbi, com'è andata?"
+        }
+      ],
+      "answer": "Avrei preso un voto più alto, di sicuro.",
+      "wrong": [
+        {
+          "text": "Prendessi domani un voto ieri.",
+          "note": "Sem sentido."
+        },
+        {
+          "text": "Sarei preso un voto.",
+          "note": "Prendere usa avere."
+        }
+      ],
+      "followUp": {
+        "who": "Lia",
+        "text": "La prossima volta."
+      },
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se fossi partito prima, non avrei perso il treno.",
+          "native": "Se tivesse saído antes, não teria perdido o trem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Se sapessi guidare, ti accompagnerei.",
+      "accepted": [
+        "Se {eu |}soubesse dirigir{,|} {eu |}{te acompanharia|te levaria|levaria você|acompanharia você|o acompanharia|a acompanharia}"
+      ],
+      "traps": [
+        {
+          "match": "Se eu sei dirigir, te levo",
+          "note": "Hipótese irreal."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se avessi tempo, studierei di più.",
+          "native": "Se eu tivesse tempo, estudaria mais."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Potete restare, purché non facciate rumore.",
+      "accepted": [
+        "{Vocês |}podem ficar{,|} {desde que|contanto que} não façam barulho"
+      ],
+      "traps": [
+        {
+          "match": "Podem ficar porque não fazem barulho",
+          "note": "Purché é desde que."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Accetto a condizione che mi paghino.",
+          "native": "Aceito desde que me paguem."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Se il negozio chiudesse, venti famiglie resterebbero senza reddito.",
+      "question": "Qual o risco?",
+      "answer": "Famílias sem renda",
+      "wrong": [
+        {
+          "text": "Preços altos",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Mais empregos",
+          "note": "Seria o contrário."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se fossi in te, accetterei.",
+          "native": "Se eu fosse você, aceitaria."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Saremmo venuti anche noi, se qualcuno ci avesse avvertiti.",
+      "question": "Por que não foram?",
+      "answer": "Ninguém avisou",
+      "wrong": [
+        {
+          "text": "Estavam doentes",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Foram",
+          "note": "Teriam ido."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se mi avessi chiamato, ti avrei aiutato.",
+          "native": "Se tivesse me ligado, eu teria ajudado."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Nei vostri panni, chiederei un preventivo scritto prima di cominciare i lavori.",
+      "question": "O que pedir?",
+      "answer": "Orçamento por escrito",
+      "wrong": [
+        {
+          "text": "Começar as obras",
+          "note": "Só depois."
+        },
+        {
+          "text": "Um empréstimo",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Al posto tuo e nei tuoi panni introduzem conselho.",
+        "example": {
+          "target": "Al posto suo, avrei rinunciato.",
+          "native": "No lugar dele, eu teria desistido."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Se lo sapessi, non te lo chiederei.",
+      "native": "Se eu soubesse, não perguntaria a você.",
+      "accepted": [
+        "Se lo sapessi, non te lo chiederei."
+      ],
+      "traps": [
+        {
+          "match": "Se lo sapessi, non te lo chiederò",
+          "note": "Chiederei é condizionale."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se potessi, cambierei casa.",
+          "native": "Se eu pudesse, mudaria de casa."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Non sarebbe successo se avessimo controllato.",
+      "native": "Não teria acontecido se tivéssemos verificado.",
+      "accepted": [
+        "Non sarebbe successo se avessimo controllato."
+      ],
+      "traps": [
+        {
+          "match": "Non sarebbe successo se avessimo contrattato",
+          "note": "Controllare é verificar."
+        }
+      ],
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se avessi saputo, sarei venuto.",
+          "native": "Se eu soubesse, teria vindo."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Va bene tutto, purché si cominci.",
+      "native": "Qualquer coisa serve, desde que se comece.",
+      "accepted": [
+        "Va bene tutto, purché si cominci."
+      ],
+      "traps": [
+        {
+          "match": "Va bene tutto, perché si cominci",
+          "note": "Purché é desde que."
+        }
+      ],
+      "why": {
+        "rule": "Purché, a condizione che, nel caso in cui pedem congiuntivo.",
+        "example": {
+          "target": "Nel caso in cui piovesse, si rimanda.",
+          "native": "Caso chova, adia-se."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Se fosse per me, partiremmo domani.",
+      "native": "Se dependesse de mim, partiríamos amanhã.",
+      "why": {
+        "rule": "Hipótese improvável ou irreal: se + congiuntivo imperfetto, depois condizionale presente.",
+        "example": {
+          "target": "Se avessi tempo, studierei di più.",
+          "native": "Se eu tivesse tempo, estudaria mais."
+        }
+      }
+    },
+    {
+      "id": "it-b2-p3-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Avresti dovuto dirmelo.",
+      "native": "Você deveria ter me dito.",
+      "why": {
+        "rule": "Hipótese sobre o passado: se + congiuntivo trapassato, depois condizionale passato.",
+        "example": {
+          "target": "Se fossi partito prima, non avrei perso il treno.",
+          "native": "Se tivesse saído antes, não teria perdido o trem."
+        }
+      }
+    }
+  ]
+}

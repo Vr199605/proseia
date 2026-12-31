@@ -1,0 +1,829 @@
+{
+  "id": "it-b1-p8",
+  "lang": "it",
+  "level": "b1",
+  "unit": 8,
+  "questions": [
+    {
+      "id": "it-b1-p8-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Lo sportello è stato spostato al secondo piano.",
+      "question": "Onde fica o guichê agora?",
+      "answer": "No segundo andar",
+      "wrong": [
+        {
+          "text": "No térreo",
+          "note": "Foi transferido."
+        },
+        {
+          "text": "Fechado",
+          "note": "Só mudou de lugar."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "I documenti sono stati consegnati.",
+          "native": "Os documentos foram entregues."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Informazione",
+      "text": "La tassa sui rifiuti viene calcolata in base alla grandezza della casa.",
+      "question": "De que depende a taxa?",
+      "answer": "Do tamanho da casa",
+      "wrong": [
+        {
+          "text": "Do salário",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Da idade",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio também forma a passiva nos tempos simples.",
+        "example": {
+          "target": "I certificati vengono rilasciati qui.",
+          "native": "As certidões são emitidas aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Annuncio",
+      "text": "Si affittano stanze a studenti. Non si accettano animali.",
+      "question": "O que não é aceito?",
+      "answer": "Animais",
+      "wrong": [
+        {
+          "text": "Estudantes",
+          "note": "São o público."
+        },
+        {
+          "text": "Casais",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si parlano molte lingue.",
+          "native": "Falam-se muitas línguas."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Scuola",
+      "text": "L'iscrizione va rinnovata ogni anno a gennaio.",
+      "question": "Com que frequência renovar?",
+      "answer": "Todo ano",
+      "wrong": [
+        {
+          "text": "Uma vez só",
+          "note": "Ogni anno."
+        },
+        {
+          "text": "Todo mês",
+          "note": "Janeiro, anualmente."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica obrigação.",
+        "example": {
+          "target": "La domanda va presentata in comune.",
+          "native": "O pedido deve ser apresentado na prefeitura."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "I moduli sono stati ___ ieri. (firmare)",
+      "native": "Os formulários foram assinados ontem.",
+      "options": [
+        "firmati",
+        "firmato",
+        "firmate"
+      ],
+      "accepted": [
+        "firmati"
+      ],
+      "traps": [
+        {
+          "match": "firmato",
+          "note": "Plural: firmati."
+        },
+        {
+          "match": "firmate",
+          "note": "Moduli é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La legge è stata approvata.",
+          "native": "A lei foi aprovada."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "La lista ___ pubblicata domani. (venire)",
+      "native": "A lista será publicada amanhã.",
+      "options": [
+        "verrà",
+        "verranno",
+        "avrà"
+      ],
+      "accepted": [
+        "verrà"
+      ],
+      "traps": [
+        {
+          "match": "verranno",
+          "note": "Lista é singular."
+        },
+        {
+          "match": "avrà",
+          "note": "Passiva não usa avere."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio também forma a passiva nos tempos simples.",
+        "example": {
+          "target": "L'esame verrà fissato presto.",
+          "native": "A prova será marcada em breve."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "In Italia si ___ molto caffè. (bere)",
+      "native": "Na Itália bebe-se muito café.",
+      "options": [
+        "beve",
+        "bevono",
+        "bevete"
+      ],
+      "accepted": [
+        "beve"
+      ],
+      "traps": [
+        {
+          "match": "bevono",
+          "note": "Caffè aqui é singular."
+        },
+        {
+          "match": "bevete",
+          "note": "Com si: terceira pessoa."
+        }
+      ],
+      "why": {
+        "rule": "Si impessoal: terceira pessoa do singular, sem sujeito.",
+        "example": {
+          "target": "Si vive bene qui.",
+          "native": "Vive-se bem aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Le tasse ___ pagate. (andare)",
+      "native": "Os impostos devem ser pagos.",
+      "options": [
+        "vanno",
+        "va",
+        "hanno"
+      ],
+      "accepted": [
+        "vanno"
+      ],
+      "traps": [
+        {
+          "match": "va",
+          "note": "Tasse é plural."
+        },
+        {
+          "match": "hanno",
+          "note": "Obrigação: andare."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica obrigação.",
+        "example": {
+          "target": "Il modulo va compilato.",
+          "native": "O formulário deve ser preenchido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase está certa?",
+      "answer": "Si vendono biciclette.",
+      "wrong": [
+        {
+          "text": "Si vende biciclette.",
+          "note": "Plural: vendono."
+        },
+        {
+          "text": "Si vendono bicicletta.",
+          "note": "Falta plural."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si richiede un documento.",
+          "native": "Exige-se um documento."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Na passiva, “pelo sindaco” é:",
+      "answer": "dal sindaco",
+      "wrong": [
+        {
+          "text": "per il sindaco",
+          "note": "Per seria “para”."
+        },
+        {
+          "text": "con il sindaco",
+          "note": "Con é com."
+        }
+      ],
+      "why": {
+        "rule": "Na passiva, quem faz a ação vem com da.",
+        "example": {
+          "target": "Sono stato aiutato da un volontario.",
+          "native": "Fui ajudado por um voluntário."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Qual frase com “bisogna” está correta?",
+      "answer": "Bisogna fare la fila.",
+      "wrong": [
+        {
+          "text": "Bisogna di fare la fila.",
+          "note": "Sem preposição."
+        },
+        {
+          "text": "Bisogno fare la fila.",
+          "note": "Bisogna é o verbo."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna + infinitivo; bisogna che + congiuntivo.",
+        "example": {
+          "target": "Non bisogna avere fretta.",
+          "native": "Não se deve ter pressa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "La festa è organizzata per il comune. (agente)",
+      "native": "A festa é organizada pela prefeitura.",
+      "accepted": [
+        "La festa è organizzata dal comune"
+      ],
+      "traps": [
+        {
+          "match": "La festa è organizzata del comune",
+          "note": "Agente: dal."
+        }
+      ],
+      "why": {
+        "rule": "Na passiva, quem faz a ação vem com da.",
+        "example": {
+          "target": "Il modulo è firmato dal richiedente.",
+          "native": "O formulário é assinado pelo requerente."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Come si dicono questa parola?",
+      "native": "Como se diz esta palavra?",
+      "accepted": [
+        "Come si dice questa parola"
+      ],
+      "traps": [
+        {
+          "match": "Come si diciamo questa parola",
+          "note": "Terceira do singular."
+        }
+      ],
+      "why": {
+        "rule": "Si impessoal: terceira pessoa do singular, sem sujeito.",
+        "example": {
+          "target": "In ufficio non si fuma.",
+          "native": "No escritório não se fuma."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Bisogna che voi arrivate presto.",
+      "native": "É preciso que vocês cheguem cedo.",
+      "accepted": [
+        "Bisogna che voi arriviate presto"
+      ],
+      "traps": [
+        {
+          "match": "Bisogna che voi arrivino presto",
+          "note": "Voi: arriviate."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna + infinitivo; bisogna che + congiuntivo.",
+        "example": {
+          "target": "Bisogna prenotare.",
+          "native": "É preciso reservar."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "Os documentos serão verificados.",
+      "tokens": [
+        "I",
+        "documenti",
+        "saranno",
+        "controllati",
+        "sarà",
+        "controllato"
+      ],
+      "accepted": [
+        "I documenti saranno controllati"
+      ],
+      "traps": [
+        {
+          "match": "I documenti sarà controllati",
+          "note": "Plural: saranno."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La domanda è controllata dall'ufficio.",
+          "native": "O pedido é verificado pelo setor."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Exige-se um documento.",
+      "tokens": [
+        "Si",
+        "richiede",
+        "un",
+        "documento",
+        "richiedono",
+        "due"
+      ],
+      "accepted": [
+        "Si richiede un documento"
+      ],
+      "traps": [
+        {
+          "match": "Si richiedono un documento",
+          "note": "Singular: richiede."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si richiedono due foto.",
+          "native": "Exigem-se duas fotos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "O formulário deve ser preenchido.",
+      "tokens": [
+        "Il",
+        "modulo",
+        "va",
+        "compilato",
+        "vanno",
+        "compilata"
+      ],
+      "accepted": [
+        "Il modulo va compilato"
+      ],
+      "traps": [
+        {
+          "match": "Il modulo va compilata",
+          "note": "Modulo é masculino."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica obrigação.",
+        "example": {
+          "target": "Le tasse vanno pagate.",
+          "native": "Os impostos devem ser pagos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "O passaporte foi emitido ontem.",
+      "accepted": [
+        "Il passaporto è stato rilasciato ieri",
+        "Il passaporto è stato emesso ieri"
+      ],
+      "traps": [
+        {
+          "match": "Il passaporto ha stato rilasciato ieri",
+          "note": "Passiva usa essere."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "I documenti sono stati consegnati.",
+          "native": "Os documentos foram entregues."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Vendem-se casas.",
+      "accepted": [
+        "{Si vendono case|Vendonsi case}"
+      ],
+      "traps": [
+        {
+          "match": "Si vende case",
+          "note": "Plural: vendono."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si parlano molte lingue.",
+          "native": "Falam-se muitas línguas."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Não é preciso pagar nada.",
+      "accepted": [
+        "Non {bisogna|occorre} pagare {niente|nulla}",
+        "Non c'è bisogno di pagare {niente|nulla}",
+        "Non serve pagare {niente|nulla}"
+      ],
+      "traps": [
+        {
+          "match": "Non bisogna pagare qualcosa",
+          "note": "Nada: niente."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna + infinitivo; bisogna che + congiuntivo.",
+        "example": {
+          "target": "Bisogna che tu firmi.",
+          "native": "É preciso que você assine."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "No consulado.",
+      "lines": [
+        {
+          "who": "Utente",
+          "text": "Il mio certificato è arrivato?"
+        }
+      ],
+      "answer": "Sì, è stato registrato ieri.",
+      "wrong": [
+        {
+          "text": "Sì, ha registrato ieri lui.",
+          "note": "Sentido e forma errados."
+        },
+        {
+          "text": "Sì, è stata registrata il certificato.",
+          "note": "Certificato é masculino."
+        }
+      ],
+      "followUp": {
+        "who": "Utente",
+        "text": "Ottimo."
+      },
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La legge è stata approvata.",
+          "native": "A lei foi aprovada."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Turista.",
+      "lines": [
+        {
+          "who": "Turista",
+          "text": "Scusi, qui si può fotografare?"
+        }
+      ],
+      "answer": "No, nel museo non si fotografa.",
+      "wrong": [
+        {
+          "text": "No, nel museo non si fotografano io.",
+          "note": "Concordância errada."
+        },
+        {
+          "text": "No, si può no.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Turista",
+        "text": "Va bene, grazie."
+      },
+      "why": {
+        "rule": "Si impessoal: terceira pessoa do singular, sem sujeito.",
+        "example": {
+          "target": "Si vive bene qui.",
+          "native": "Vive-se bem aqui."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Si accettano carte di credito.",
+      "accepted": [
+        "{Aceitam-se|Aceitamos} {cartões|cartão} de crédito"
+      ],
+      "traps": [
+        {
+          "match": "Não aceitamos cartões",
+          "note": "Não há negação."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si richiede un documento.",
+          "native": "Exige-se um documento."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "I risultati vengono pubblicati online.",
+      "accepted": [
+        "Os resultados {são publicados|são divulgados|saem|serão publicados} {on-line|online|na internet}"
+      ],
+      "traps": [
+        {
+          "match": "Os resultados vêm de casa",
+          "note": "Venire forma a passiva."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio também forma a passiva nos tempos simples.",
+        "example": {
+          "target": "La tassa viene pagata online.",
+          "native": "A taxa é paga on-line."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Il concerto è stato annullato a causa della pioggia.",
+      "question": "Por que foi cancelado?",
+      "answer": "Pela chuva",
+      "wrong": [
+        {
+          "text": "Pelo calor",
+          "note": "Pioggia é chuva."
+        },
+        {
+          "text": "Por falta de público",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "La domanda è controllata dall'ufficio.",
+          "native": "O pedido é verificado pelo setor."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "In questa città si gira bene in bicicletta, meno in macchina.",
+      "question": "Como se circula bem?",
+      "answer": "De bicicleta",
+      "wrong": [
+        {
+          "text": "De carro",
+          "note": "De carro menos."
+        },
+        {
+          "text": "De trem",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Si impessoal: terceira pessoa do singular, sem sujeito.",
+        "example": {
+          "target": "Come si dice?",
+          "native": "Como se diz?"
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "La ricevuta va conservata: serve per ritirare il documento.",
+      "question": "Para que serve o recibo?",
+      "answer": "Retirar o documento",
+      "wrong": [
+        {
+          "text": "Pagar menos",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Votar",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica obrigação.",
+        "example": {
+          "target": "La domanda va presentata in comune.",
+          "native": "O pedido deve ser apresentado na prefeitura."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "La scuola è stata chiusa per lavori.",
+      "native": "A escola foi fechada para obras.",
+      "accepted": [
+        "La scuola è stata chiusa per lavori."
+      ],
+      "traps": [
+        {
+          "match": "La scuola è stata chiusa per ladri",
+          "note": "Lavori é obras."
+        }
+      ],
+      "why": {
+        "rule": "Voz passiva: essere + particípio, que concorda com o sujeito.",
+        "example": {
+          "target": "I documenti sono stati consegnati.",
+          "native": "Os documentos foram entregues."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si organizzano corsi gratuiti di italiano.",
+      "native": "Organizam-se cursos gratuitos de italiano.",
+      "accepted": [
+        "Si organizzano corsi gratuiti di italiano."
+      ],
+      "traps": [
+        {
+          "match": "Si organizzano corse gratuite di italiano",
+          "note": "Corsi são cursos."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante: o verbo concorda com a coisa.",
+        "example": {
+          "target": "Si richiedono due foto.",
+          "native": "Exigem-se duas fotos."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Bisogna portare i documenti originali.",
+      "native": "É preciso levar os documentos originais.",
+      "accepted": [
+        "Bisogna portare i documenti originali."
+      ],
+      "traps": [
+        {
+          "match": "Bisogna portare i documenti originari",
+          "note": "Originali é originais."
+        }
+      ],
+      "why": {
+        "rule": "Bisogna + infinitivo; bisogna che + congiuntivo.",
+        "example": {
+          "target": "Non bisogna avere fretta.",
+          "native": "Não se deve ter pressa."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "I rifiuti vanno separati.",
+      "native": "O lixo deve ser separado.",
+      "why": {
+        "rule": "Andare + particípio indica obrigação.",
+        "example": {
+          "target": "Il modulo va compilato.",
+          "native": "O formulário deve ser preenchido."
+        }
+      }
+    },
+    {
+      "id": "it-b1-p8-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Come si arriva al comune?",
+      "native": "Como se chega à prefeitura?",
+      "why": {
+        "rule": "Si impessoal: terceira pessoa do singular, sem sujeito.",
+        "example": {
+          "target": "In ufficio non si fuma.",
+          "native": "No escritório não se fuma."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1342 @@
+{
+  "id": "pt-a1-p7",
+  "lang": "pt",
+  "level": "a1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "pt-a1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Enquete",
+      "text": "Do que o brasileiro gosta? Futebol: 60%. Música: 80%.",
+      "question": {
+        "en": "Which is more popular?",
+        "es": "¿Qué gusta más?"
+      },
+      "answer": {
+        "en": "Music",
+        "es": "La música"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Football",
+            "es": "El fútbol"
+          },
+          "note": {
+            "en": "60 is less than 80.",
+            "es": "60 es menos que 80."
+          }
+        },
+        {
+          "text": {
+            "en": "Both equally",
+            "es": "Igual"
+          },
+          "note": {
+            "en": "The numbers differ.",
+            "es": "Las cifras difieren."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Nós gostamos de viajar.",
+          "native": {
+            "en": "We like travelling.",
+            "es": "Nos gusta viajar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Recado",
+      "text": "A vizinha nova é alta, usa óculos e é muito educada.",
+      "question": {
+        "en": "How is the neighbour?",
+        "es": "¿Cómo es la vecina?"
+      },
+      "answer": {
+        "en": "Polite",
+        "es": "Educada"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Short",
+            "es": "Baja"
+          },
+          "note": {
+            "en": "She is alta.",
+            "es": "Es alta."
+          }
+        },
+        {
+          "text": {
+            "en": "Rude",
+            "es": "Maleducada"
+          },
+          "note": {
+            "en": "The opposite.",
+            "es": "Lo contrario."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "um rapaz alegre",
+          "native": {
+            "en": "a cheerful lad",
+            "es": "un chico alegre"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Aviso",
+      "text": "Muito calor esta semana. Beba água!",
+      "question": {
+        "en": "What is advised?",
+        "es": "¿Qué se aconseja?"
+      },
+      "answer": {
+        "en": "Drinking water",
+        "es": "Beber agua"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "Wearing a coat",
+            "es": "Llevar abrigo"
+          },
+          "note": {
+            "en": "It is hot.",
+            "es": "Hace calor."
+          }
+        },
+        {
+          "text": {
+            "en": "Staying up late",
+            "es": "Trasnochar"
+          },
+          "note": {
+            "en": "Not mentioned.",
+            "es": "No se menciona."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Faz frio em julho.",
+          "native": {
+            "en": "It's cold in July.",
+            "es": "Hace frío en julio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bilhete",
+      "text": "Sei que você odeia cebola. Fiz a sopa sem!",
+      "question": {
+        "en": "Why no onion?",
+        "es": "¿Por qué sin cebolla?"
+      },
+      "answer": {
+        "en": "The reader hates it",
+        "es": "Quien lee la odia"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "There was none",
+            "es": "No había"
+          },
+          "note": {
+            "en": "The note says the reader hates it.",
+            "es": "Dice que la odia."
+          }
+        },
+        {
+          "text": {
+            "en": "The writer hates it",
+            "es": "La odia quien escribe"
+          },
+          "note": {
+            "en": "Você odeia.",
+            "es": "Você odeia."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adorar and odiar take no de.",
+          "es": "Adorar y odiar no llevan de."
+        },
+        "example": {
+          "target": "Ele odeia frio.",
+          "native": {
+            "en": "He hates the cold.",
+            "es": "Odia el frío."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ele ___ frio.",
+      "native": {
+        "en": "He hates the cold.",
+        "es": "Odia el frío."
+      },
+      "options": [
+        "odeia",
+        "odeio",
+        "odeiam"
+      ],
+      "accepted": [
+        "odeia"
+      ],
+      "traps": [
+        {
+          "match": "odeio",
+          "note": {
+            "en": "Odeio is for eu.",
+            "es": "Odeio es para eu."
+          }
+        },
+        {
+          "match": "odeiam",
+          "note": {
+            "en": "One person: singular.",
+            "es": "Una persona: singular."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adorar and odiar take no de.",
+          "es": "Adorar y odiar no llevan de."
+        },
+        "example": {
+          "target": "Prefiro praia.",
+          "native": {
+            "en": "I prefer the beach.",
+            "es": "Prefiero la playa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Meus irmãos são ___.",
+      "native": {
+        "en": "My brothers are tall.",
+        "es": "Mis hermanos son altos."
+      },
+      "options": [
+        "altos",
+        "altas",
+        "alto"
+      ],
+      "accepted": [
+        "altos"
+      ],
+      "traps": [
+        {
+          "match": "altas",
+          "note": {
+            "en": "Irmãos is masculine.",
+            "es": "Irmãos es masculino."
+          }
+        },
+        {
+          "match": "alto",
+          "note": {
+            "en": "Plural: altos.",
+            "es": "Plural: altos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "uma moça alegre",
+          "native": {
+            "en": "a cheerful girl",
+            "es": "una chica alegre"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Eu tenho ___ amigas.",
+      "native": {
+        "en": "I have many friends.",
+        "es": "Tengo muchas amigas."
+      },
+      "options": [
+        "muitas",
+        "muito",
+        "muitos"
+      ],
+      "accepted": [
+        "muitas"
+      ],
+      "traps": [
+        {
+          "match": "muito",
+          "note": {
+            "en": "Before a noun it agrees.",
+            "es": "Ante sustantivo concuerda."
+          }
+        },
+        {
+          "match": "muitos",
+          "note": {
+            "en": "Amigas is feminine.",
+            "es": "Amigas es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Muito doesn't change before adjectives or after verbs; before nouns it agrees.",
+          "es": "Muito no cambia ante adjetivos ni tras verbos; ante sustantivos concuerda."
+        },
+        "example": {
+          "target": "Gosto muito.",
+          "native": {
+            "en": "I like it a lot.",
+            "es": "Me gusta mucho."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "No sul, ___ frio no inverno.",
+      "native": {
+        "en": "In the south it's cold in winter.",
+        "es": "En el sur hace frío en invierno."
+      },
+      "options": [
+        "faz",
+        "é",
+        "fazem"
+      ],
+      "accepted": [
+        "faz"
+      ],
+      "traps": [
+        {
+          "match": "é",
+          "note": {
+            "en": "Weather uses faz or está.",
+            "es": "El tiempo usa faz o está."
+          }
+        },
+        {
+          "match": "fazem",
+          "note": {
+            "en": "Weather is singular.",
+            "es": "El tiempo es singular."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está chovendo.",
+          "native": {
+            "en": "It's raining.",
+            "es": "Está lloviendo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Gosto ___ música do Caetano.”",
+        "es": "“Gosto ___ música do Caetano.”"
+      },
+      "answer": "da",
+      "wrong": [
+        {
+          "text": "do",
+          "note": {
+            "en": "Música is feminine.",
+            "es": "Música es femenino."
+          }
+        },
+        {
+          "text": "a",
+          "note": {
+            "en": "Gostar needs de.",
+            "es": "Gostar necesita de."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "De joins the article: do, da, dos, das.",
+          "es": "De se une al artículo: do, da, dos, das."
+        },
+        "example": {
+          "target": "Gosto do mar.",
+          "native": {
+            "en": "I like the sea.",
+            "es": "Me gusta el mar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "The feminine of “um rapaz alegre” is:",
+        "es": "El femenino de “um rapaz alegre” es:"
+      },
+      "answer": "uma moça alegre",
+      "wrong": [
+        {
+          "text": "uma moça alegra",
+          "note": {
+            "en": "Alegre doesn't change.",
+            "es": "Alegre no cambia."
+          }
+        },
+        {
+          "text": "um moça alegre",
+          "note": {
+            "en": "Moça is feminine: uma.",
+            "es": "Moça es femenino: uma."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "meninos altos",
+          "native": {
+            "en": "tall boys",
+            "es": "niños altos"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": {
+        "en": "“Que legal!” shows:",
+        "es": "“Que legal!” expresa:"
+      },
+      "answer": {
+        "en": "enthusiasm",
+        "es": "entusiasmo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "a question about the law",
+            "es": "una duda legal"
+          },
+          "note": {
+            "en": "Legal means cool here.",
+            "es": "Aquí legal es guay."
+          }
+        },
+        {
+          "text": {
+            "en": "anger",
+            "es": "enfado"
+          },
+          "note": {
+            "en": "It is positive.",
+            "es": "Es positivo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "“Que” plus an adjective or noun makes an exclamation.",
+          "es": "“Que” más adjetivo o sustantivo forma una exclamación."
+        },
+        "example": {
+          "target": "Que calor!",
+          "native": {
+            "en": "It's so hot!",
+            "es": "¡Qué calor!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ela gosto de ler.",
+      "native": {
+        "en": "She likes reading.",
+        "es": "Le gusta leer."
+      },
+      "accepted": [
+        "Ela gosta de ler"
+      ],
+      "traps": [
+        {
+          "match": "Ela gosta ler",
+          "note": {
+            "en": "Gostar takes de.",
+            "es": "Gostar lleva de."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Eu gosto de música.",
+          "native": {
+            "en": "I like music.",
+            "es": "Me gusta la música."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Minha amiga é engraçado.",
+      "native": {
+        "en": "My friend is funny.",
+        "es": "Mi amiga es graciosa."
+      },
+      "accepted": [
+        "Minha amiga é engraçada"
+      ],
+      "traps": [
+        {
+          "match": "Meu amiga é engraçada",
+          "note": {
+            "en": "Amiga is feminine: minha.",
+            "es": "Amiga es femenino: minha."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "um rapaz alegre",
+          "native": {
+            "en": "a cheerful lad",
+            "es": "un chico alegre"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Está chove muito.",
+      "native": {
+        "en": "It's raining a lot.",
+        "es": "Está lloviendo mucho."
+      },
+      "accepted": [
+        "Está chovendo muito"
+      ],
+      "traps": [
+        {
+          "match": "Está chovendo muita",
+          "note": {
+            "en": "Muito stays unchanged after a verb.",
+            "es": "Tras verbo muito no cambia."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está calor.",
+          "native": {
+            "en": "It's hot.",
+            "es": "Hace calor."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "Do you like to cook?",
+        "es": "¿Te gusta cocinar?"
+      },
+      "tokens": [
+        "Você",
+        "gosta",
+        "de",
+        "cozinhar",
+        "da",
+        "gostas",
+        "em"
+      ],
+      "accepted": [
+        "Você gosta de cozinhar?"
+      ],
+      "traps": [
+        {
+          "match": "Você gosta cozinhar de",
+          "note": {
+            "en": "De goes before the verb.",
+            "es": "De va antes del verbo."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Ela gosta de dançar.",
+          "native": {
+            "en": "She likes dancing.",
+            "es": "Le gusta bailar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "My sister is short and cheerful.",
+        "es": "Mi hermana es baja y alegre."
+      },
+      "tokens": [
+        "Minha",
+        "irmã",
+        "é",
+        "baixa",
+        "e",
+        "alegre",
+        "meu",
+        "está",
+        "alta"
+      ],
+      "accepted": [
+        "Minha irmã é baixa e alegre."
+      ],
+      "traps": [
+        {
+          "match": "Minha irmã é baixo e alegre",
+          "note": {
+            "en": "Irmã is feminine: baixa.",
+            "es": "Irmã es femenino: baixa."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "uma moça alegre",
+          "native": {
+            "en": "a cheerful girl",
+            "es": "una chica alegre"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": {
+        "en": "It's sunny today.",
+        "es": "Hoy hace sol."
+      },
+      "tokens": [
+        "Hoje",
+        "tem",
+        "sol",
+        "faz",
+        "chuva",
+        "é"
+      ],
+      "accepted": [
+        "Hoje tem sol."
+      ],
+      "traps": [
+        {
+          "match": "Hoje é sol tem",
+          "note": {
+            "en": "Say hoje tem sol.",
+            "es": "Se dice hoje tem sol."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Faz frio em julho.",
+          "native": {
+            "en": "It's cold in July.",
+            "es": "Hace frío en julio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "I like the beach.",
+        "es": "Me gusta la playa."
+      },
+      "accepted": [
+        "{Eu |}gosto {de|da} praia"
+      ],
+      "traps": [
+        {
+          "match": "Me gosta a praia",
+          "note": {
+            "en": "Eu gosto de.",
+            "es": "Eu gosto de."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Nós gostamos de viajar.",
+          "native": {
+            "en": "We like travelling.",
+            "es": "Nos gusta viajar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "a nice girl",
+        "es": "una chica simpática"
+      },
+      "accepted": [
+        "uma {moça|menina|garota} {simpática|legal}"
+      ],
+      "traps": [
+        {
+          "match": "um moça simpática",
+          "note": {
+            "en": "Moça is feminine.",
+            "es": "Moça es femenino."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "meninos altos",
+          "native": {
+            "en": "tall boys",
+            "es": "niños altos"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": {
+        "en": "It's cold.",
+        "es": "Hace frío."
+      },
+      "accepted": [
+        "{Está|Faz|Tá} {|muito }frio"
+      ],
+      "traps": [
+        {
+          "match": "Tem frito",
+          "note": {
+            "en": "Frio is cold.",
+            "es": "Frio es frío."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está chovendo.",
+          "native": {
+            "en": "It's raining.",
+            "es": "Está lloviendo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "A language exchange.",
+        "es": "Un intercambio de idiomas."
+      },
+      "lines": [
+        {
+          "who": "Parceiro",
+          "text": "Você gosta de estudar português?"
+        }
+      ],
+      "answer": "Gosto muito! É divertido.",
+      "wrong": [
+        {
+          "text": "Gosta muito! É divertido.",
+          "note": {
+            "en": "About yourself: gosto.",
+            "es": "Sobre ti: gosto."
+          }
+        },
+        {
+          "text": "Sim, de nada.",
+          "note": {
+            "en": "That answers thanks.",
+            "es": "Responde a gracias."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Parceiro",
+        "text": "Que ótimo."
+      },
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Eu gosto de música.",
+          "native": {
+            "en": "I like music.",
+            "es": "Me gusta la música."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": {
+        "en": "Leaving the office.",
+        "es": "Saliendo de la oficina."
+      },
+      "lines": [
+        {
+          "who": "Colega",
+          "text": "Está chovendo. Você tem guarda-chuva?"
+        }
+      ],
+      "answer": "Não tenho. Vou esperar um pouco.",
+      "wrong": [
+        {
+          "text": "Não estou. Vou esperar um pouco.",
+          "note": {
+            "en": "Answer with ter.",
+            "es": "Se responde con ter."
+          }
+        },
+        {
+          "text": "Tem chuva guarda.",
+          "note": {
+            "en": "That is not a sentence.",
+            "es": "No es una frase."
+          }
+        }
+      ],
+      "followUp": {
+        "who": "Colega",
+        "text": "Pega o meu."
+      },
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está calor.",
+          "native": {
+            "en": "It's hot.",
+            "es": "Hace calor."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Que pena!",
+      "accepted": [
+        {
+          "en": "What a pity!",
+          "es": "¡Qué pena!"
+        },
+        {
+          "en": "That's too bad!",
+          "es": "¡Qué lástima!"
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "How cool!",
+            "es": "¡Qué guay!"
+          },
+          "note": {
+            "en": "Pena is a pity.",
+            "es": "Pena es lástima."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "“Que” plus an adjective or noun makes an exclamation.",
+          "es": "“Que” más adjetivo o sustantivo forma una exclamación."
+        },
+        "example": {
+          "target": "Que dia lindo!",
+          "native": {
+            "en": "What a lovely day!",
+            "es": "¡Qué día tan bonito!"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Qual é o seu filme favorito?",
+      "accepted": [
+        {
+          "en": "What is your favourite film?",
+          "es": "¿Cuál es tu película favorita?"
+        },
+        {
+          "en": "What's your favorite movie?",
+          "es": "¿Cuál es su película favorita?"
+        }
+      ],
+      "traps": [
+        {
+          "match": {
+            "en": "Which film is on today?",
+            "es": "¿Qué película ponen hoy?"
+          },
+          "note": {
+            "en": "Favorito is favourite.",
+            "es": "Favorito es favorito."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adorar and odiar take no de.",
+          "es": "Adorar y odiar no llevan de."
+        },
+        "example": {
+          "target": "Adoro café.",
+          "native": {
+            "en": "I love coffee.",
+            "es": "Me encanta el café."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Eu amo cachorro, mas tenho alergia. Então tenho um peixe.",
+      "question": {
+        "en": "What pet does the speaker have?",
+        "es": "¿Qué mascota tiene?"
+      },
+      "answer": {
+        "en": "A fish",
+        "es": "Un pez"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "A dog",
+            "es": "Un perro"
+          },
+          "note": {
+            "en": "Allergy stops that.",
+            "es": "La alergia lo impide."
+          }
+        },
+        {
+          "text": {
+            "en": "None",
+            "es": "Ninguna"
+          },
+          "note": {
+            "en": "There is a fish.",
+            "es": "Tiene un pez."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adorar and odiar take no de.",
+          "es": "Adorar y odiar no llevan de."
+        },
+        "example": {
+          "target": "Ele odeia frio.",
+          "native": {
+            "en": "He hates the cold.",
+            "es": "Odia el frío."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Leva um casaco, porque à noite faz frio.",
+      "question": {
+        "en": "What should you take?",
+        "es": "¿Qué hay que llevar?"
+      },
+      "answer": {
+        "en": "A coat",
+        "es": "Un abrigo"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "An umbrella",
+            "es": "Un paraguas"
+          },
+          "note": {
+            "en": "Rain is not mentioned.",
+            "es": "No se habla de lluvia."
+          }
+        },
+        {
+          "text": {
+            "en": "Sunscreen",
+            "es": "Protector solar"
+          },
+          "note": {
+            "en": "It's about cold.",
+            "es": "Se habla de frío."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Faz frio em julho.",
+          "native": {
+            "en": "It's cold in July.",
+            "es": "Hace frío en julio."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Minha filha gosta de desenhar, meu filho gosta de jogar bola.",
+      "question": {
+        "en": "Who likes drawing?",
+        "es": "¿A quién le gusta dibujar?"
+      },
+      "answer": {
+        "en": "The daughter",
+        "es": "La hija"
+      },
+      "wrong": [
+        {
+          "text": {
+            "en": "The son",
+            "es": "El hijo"
+          },
+          "note": {
+            "en": "He likes playing ball.",
+            "es": "A él le gusta la pelota."
+          }
+        },
+        {
+          "text": {
+            "en": "Both",
+            "es": "Los dos"
+          },
+          "note": {
+            "en": "Only the daughter.",
+            "es": "Solo la hija."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Ela gosta de dançar.",
+          "native": {
+            "en": "She likes dancing.",
+            "es": "Le gusta bailar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Meu irmão gosta muito de cinema.",
+      "native": {
+        "en": "My brother really likes the cinema.",
+        "es": "A mi hermano le gusta mucho el cine."
+      },
+      "accepted": [
+        "Meu irmão gosta muito de cinema."
+      ],
+      "traps": [
+        {
+          "match": "Meu irmão gosta muito de sinema",
+          "note": {
+            "en": "Cinema is written with c.",
+            "es": "Cinema se escribe con c."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Gostar is followed by de, and it agrees with the person who likes.",
+          "es": "Gostar lleva de y concuerda con quien gusta."
+        },
+        "example": {
+          "target": "Nós gostamos de viajar.",
+          "native": {
+            "en": "We like travelling.",
+            "es": "Nos gusta viajar."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Os vizinhos são muito simpáticos.",
+      "native": {
+        "en": "The neighbours are very nice.",
+        "es": "Los vecinos son muy simpáticos."
+      },
+      "accepted": [
+        "Os vizinhos são muito simpáticos."
+      ],
+      "traps": [
+        {
+          "match": "Os vizinhos são muito simpático",
+          "note": {
+            "en": "Plural: simpáticos.",
+            "es": "Plural: simpáticos."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Adjectives agree with the noun; those ending in -e do not change for gender.",
+          "es": "Los adjetivos concuerdan; los que terminan en -e no cambian de género."
+        },
+        "example": {
+          "target": "um rapaz alegre",
+          "native": {
+            "en": "a cheerful lad",
+            "es": "un chico alegre"
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Hoje o céu está azul.",
+      "native": {
+        "en": "The sky is blue today.",
+        "es": "Hoy el cielo está azul."
+      },
+      "accepted": [
+        "Hoje o céu está azul."
+      ],
+      "traps": [
+        {
+          "match": "Hoje o seu está azul",
+          "note": {
+            "en": "Céu is sky; seu is your.",
+            "es": "Céu es cielo; seu es tu."
+          }
+        }
+      ],
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está chovendo.",
+          "native": {
+            "en": "It's raining.",
+            "es": "Está lloviendo."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Qual é a sua música favorita?",
+      "native": {
+        "en": "What's your favourite song?",
+        "es": "¿Cuál es tu canción favorita?"
+      },
+      "why": {
+        "rule": {
+          "en": "Adorar and odiar take no de.",
+          "es": "Adorar y odiar no llevan de."
+        },
+        "example": {
+          "target": "Prefiro praia.",
+          "native": {
+            "en": "I prefer the beach.",
+            "es": "Prefiero la playa."
+          }
+        }
+      }
+    },
+    {
+      "id": "pt-a1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Parece que vai chover.",
+      "native": {
+        "en": "It looks like rain.",
+        "es": "Parece que va a llover."
+      },
+      "why": {
+        "rule": {
+          "en": "Weather uses está or faz: está calor, faz frio; rain is está chovendo.",
+          "es": "El tiempo usa está o faz: está calor, faz frio; la lluvia: está chovendo."
+        },
+        "example": {
+          "target": "Está calor.",
+          "native": {
+            "en": "It's hot.",
+            "es": "Hace calor."
+          }
+        }
+      }
+    }
+  ]
+}

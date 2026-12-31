@@ -1,0 +1,843 @@
+{
+  "id": "it-c1-p7",
+  "lang": "it",
+  "level": "c1",
+  "unit": 7,
+  "questions": [
+    {
+      "id": "it-c1-p7-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Notizia",
+      "text": "Le immagini della sonda vengono diffuse solo dopo essere state controllate.",
+      "question": "Quando são divulgadas?",
+      "answer": "Depois de verificadas",
+      "wrong": [
+        {
+          "text": "Imediatamente",
+          "note": "Há controle antes."
+        },
+        {
+          "text": "Nunca",
+          "note": "São divulgadas."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "Il campione venne prelevato.",
+          "native": "A amostra foi coletada."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Manuale",
+      "text": "La batteria non va lasciata al sole.",
+      "question": "Qual é a instrução?",
+      "answer": "Não deixar ao sol",
+      "wrong": [
+        {
+          "text": "Carregar ao sol",
+          "note": "É o contrário."
+        },
+        {
+          "text": "Trocar a bateria",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Va detto che è raro.",
+          "native": "Há que dizer que é raro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Bollettino",
+      "text": "Si registrano meno casi rispetto all'anno scorso, ma non si può parlare di malattia debellata.",
+      "question": "A doença foi erradicada?",
+      "answer": "Não",
+      "wrong": [
+        {
+          "text": "Sim",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Aumentou",
+          "note": "Há menos casos."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante concorda com o que sofre a ação.",
+        "example": {
+          "target": "Si sono fatti progressi.",
+          "native": "Fizeram-se progressos."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "In merito ai suoi dati personali, Le confermiamo che non vengono ceduti a terzi.",
+      "question": "O que se garante?",
+      "answer": "Os dados não são repassados",
+      "wrong": [
+        {
+          "text": "São vendidos",
+          "note": "A frase nega."
+        },
+        {
+          "text": "São apagados",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "Per quanto riguarda, quanto a, in merito a introduzem o tema.",
+        "example": {
+          "target": "Quanto ai risultati…",
+          "native": "Quanto aos resultados…"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Domani la sonda ___ lanciata.",
+      "native": "Amanhã a sonda será lançada.",
+      "options": [
+        "verrà",
+        "avrà",
+        "andrà"
+      ],
+      "accepted": [
+        "verrà"
+      ],
+      "traps": [
+        {
+          "match": "avrà",
+          "note": "A passiva usa venire ou essere."
+        },
+        {
+          "match": "andrà",
+          "note": "Andare indicaria dever."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "La legge verrà approvata.",
+          "native": "A lei será aprovada."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Non si ___ ancora le cause. (conoscere)",
+      "native": "Ainda não se conhecem as causas.",
+      "options": [
+        "conoscono",
+        "conosce",
+        "conoscano"
+      ],
+      "accepted": [
+        "conoscono"
+      ],
+      "traps": [
+        {
+          "match": "conosce",
+          "note": "Cause é plural."
+        },
+        {
+          "match": "conoscano",
+          "note": "Indicativo."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante concorda com o que sofre a ação.",
+        "example": {
+          "target": "Si osservano due effetti.",
+          "native": "Observam-se dois efeitos."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Ammesso che i costi ___ sostenibili, il progetto parte. (essere)",
+      "native": "Supondo que os custos sejam sustentáveis, o projeto começa.",
+      "options": [
+        "siano",
+        "sono",
+        "saranno"
+      ],
+      "accepted": [
+        "siano"
+      ],
+      "traps": [
+        {
+          "match": "sono",
+          "note": "Ammesso che pede congiuntivo."
+        },
+        {
+          "match": "saranno",
+          "note": "Pede congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Nel caso in cui e ammesso che pedem congiuntivo.",
+        "example": {
+          "target": "Ammesso e non concesso che sia vero.",
+          "native": "Supondo, sem conceder, que seja verdade."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Per quanto ___ la privacy, restano dei dubbi. (riguardare)",
+      "native": "Quanto à privacidade, restam dúvidas.",
+      "options": [
+        "riguarda",
+        "riguardi",
+        "riguardando"
+      ],
+      "accepted": [
+        "riguarda"
+      ],
+      "traps": [
+        {
+          "match": "riguardi",
+          "note": "Na fórmula usa-se o indicativo."
+        },
+        {
+          "match": "riguardando",
+          "note": "Forma fixa: per quanto riguarda."
+        }
+      ],
+      "why": {
+        "rule": "Per quanto riguarda, quanto a, in merito a introduzem o tema.",
+        "example": {
+          "target": "In merito alla privacy…",
+          "native": "Sobre a privacidade…"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Va sottolineato” equivale a:",
+      "answer": "deve ser sublinhado",
+      "wrong": [
+        {
+          "text": "está sendo sublinhado",
+          "note": "É obrigação."
+        },
+        {
+          "text": "foi sublinhado",
+          "note": "Não é passado."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Il farmaco va conservato al freddo.",
+          "native": "O remédio deve ser conservado no frio."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Nominalização de “scoprire”:",
+      "answer": "la scoperta",
+      "wrong": [
+        {
+          "text": "lo scoprimento di dati raccolti no",
+          "note": "A forma usual é scoperta."
+        },
+        {
+          "text": "la copertura",
+          "note": "É cobertura."
+        }
+      ],
+      "why": {
+        "rule": "A linguagem técnica prefere substantivos a verbos.",
+        "example": {
+          "target": "l'aumento della temperatura",
+          "native": "o aumento da temperatura"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Man mano che” indica:",
+      "answer": "progressão simultânea",
+      "wrong": [
+        {
+          "text": "oposição",
+          "note": "Não contrasta."
+        },
+        {
+          "text": "condição",
+          "note": "Não é hipótese."
+        }
+      ],
+      "why": {
+        "rule": "Più… più e man mano che indicam proporção.",
+        "example": {
+          "target": "Meno dormi, peggio rendi.",
+          "native": "Quanto menos dorme, pior rende."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il modello è venuto addestrato su milioni di testi.",
+      "native": "O modelo foi treinado com milhões de textos.",
+      "accepted": [
+        "Il modello è stato addestrato su milioni di testi"
+      ],
+      "traps": [
+        {
+          "match": "Il modello ha stato addestrato su milioni di testi",
+          "note": "Essere: è stato."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "I dati vengono analizzati.",
+          "native": "Os dados são analisados."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Il risultato va verificare.",
+      "native": "O resultado precisa ser verificado.",
+      "accepted": [
+        "Il risultato va verificato",
+        "Il risultato deve essere verificato"
+      ],
+      "traps": [
+        {
+          "match": "Il risultato deve verificato",
+          "note": "Deve essere."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "I dati vanno verificati.",
+          "native": "Os dados devem ser verificados."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "L'aumento di la temperatura preoccupa.",
+      "native": "O aumento da temperatura preocupa.",
+      "accepted": [
+        "L'aumento della temperatura preoccupa"
+      ],
+      "traps": [
+        {
+          "match": "L'aumento dalla temperatura preoccupa",
+          "note": "Della."
+        }
+      ],
+      "why": {
+        "rule": "A linguagem técnica prefere substantivos a verbos.",
+        "example": {
+          "target": "la diffusione del virus",
+          "native": "a difusão do vírus"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "A sonda envia imagens que são analisadas em terra.",
+      "tokens": [
+        "La",
+        "sonda",
+        "invia",
+        "immagini",
+        "che",
+        "vengono",
+        "analizzate",
+        "a",
+        "terra",
+        "hanno",
+        "analizzati"
+      ],
+      "accepted": [
+        "La sonda invia immagini che vengono analizzate a terra"
+      ],
+      "traps": [
+        {
+          "match": "La sonda invia immagini che vengono analizzati a terra",
+          "note": "Immagini é feminino."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "Il campione venne prelevato.",
+          "native": "A amostra foi coletada."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Caso a rede caia, o sistema continua a funcionar.",
+      "tokens": [
+        "Nel",
+        "caso",
+        "in",
+        "cui",
+        "la",
+        "rete",
+        "cada",
+        "il",
+        "sistema",
+        "continua",
+        "a",
+        "funzionare",
+        "cadrà",
+        "di"
+      ],
+      "accepted": [
+        "Nel caso in cui la rete cada il sistema continua a funzionare"
+      ],
+      "traps": [
+        {
+          "match": "Nel caso in cui la rete cade il sistema continua a funzionare",
+          "note": "Congiuntivo: cada."
+        }
+      ],
+      "why": {
+        "rule": "Nel caso in cui e ammesso che pedem congiuntivo.",
+        "example": {
+          "target": "Nel caso in cui fallisse, riproviamo.",
+          "native": "Caso falhe, tentamos de novo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Há que acrescentar que o tratamento é caro.",
+      "tokens": [
+        "Va",
+        "aggiunto",
+        "che",
+        "la",
+        "cura",
+        "è",
+        "costosa",
+        "ha",
+        "aggiungere"
+      ],
+      "accepted": [
+        "Va aggiunto che la cura è costosa"
+      ],
+      "traps": [
+        {
+          "match": "Va aggiungere che la cura è costosa",
+          "note": "Va aggiunto."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Va detto che è raro.",
+          "native": "Há que dizer que é raro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "As amostras são conservadas a baixa temperatura.",
+      "accepted": [
+        "I campioni {vengono|sono} conservati a bassa temperatura"
+      ],
+      "traps": [
+        {
+          "match": "I campioni vengono conservato a bassa temperatura",
+          "note": "Plural."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "La legge verrà approvata.",
+          "native": "A lei será aprovada."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Supondo que seja verdade, é uma grande descoberta.",
+      "accepted": [
+        "Ammesso che sia vero{,|} è una grande scoperta"
+      ],
+      "traps": [
+        {
+          "match": "Ammesso che è vero, è una grande scoperta",
+          "note": "Congiuntivo."
+        }
+      ],
+      "why": {
+        "rule": "Nel caso in cui e ammesso che pedem congiuntivo.",
+        "example": {
+          "target": "Ammesso che funzioni…",
+          "native": "Supondo que funcione…"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "A atualização deve ser instalada hoje.",
+      "accepted": [
+        "L'aggiornamento {va|deve essere} installato oggi"
+      ],
+      "traps": [
+        {
+          "match": "L'aggiornamento va installata oggi",
+          "note": "Masculino."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Il farmaco va conservato al freddo.",
+          "native": "O remédio deve ser conservado no frio."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Farmácia.",
+      "lines": [
+        {
+          "who": "Cliente",
+          "text": "Come va preso questo farmaco?"
+        }
+      ],
+      "answer": "A stomaco pieno, due volte al giorno.",
+      "wrong": [
+        {
+          "text": "Va prendere stomaco domani.",
+          "note": "Va preso."
+        },
+        {
+          "text": "Sono preso io due.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Cliente",
+        "text": "Grazie."
+      },
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "I dati vanno verificati.",
+          "native": "Os dados devem ser verificados."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Reunião técnica.",
+      "lines": [
+        {
+          "who": "Capo",
+          "text": "Novità sulla falla?"
+        }
+      ],
+      "answer": "Quanto a quella, è stata chiusa stamattina.",
+      "wrong": [
+        {
+          "text": "Quanto quella chiudere domani.",
+          "note": "Falta a preposição e o verbo."
+        },
+        {
+          "text": "Novità è falla io no.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Capo",
+        "text": "Ben fatto."
+      },
+      "why": {
+        "rule": "Per quanto riguarda, quanto a, in merito a introduzem o tema.",
+        "example": {
+          "target": "Per quanto riguarda i costi…",
+          "native": "Quanto aos custos…"
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "La questione va affrontata senza pregiudizi.",
+      "accepted": [
+        "{A questão|O tema} {deve ser|precisa ser|tem que ser|tem de ser} {enfrentad|tratad|abordad}{a|o} sem preconceitos"
+      ],
+      "traps": [
+        {
+          "match": "A questão foi embora sem preconceitos",
+          "note": "Va affrontata é deve ser tratada."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Va detto che è raro.",
+          "native": "Há que dizer que é raro."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Più si va avanti, più emergono dubbi.",
+      "accepted": [
+        "{Quanto mais se avança|Quanto mais avançamos|Quanto mais se vai adiante}{,|} {mais dúvidas surgem|mais surgem dúvidas|mais dúvidas aparecem}"
+      ],
+      "traps": [
+        {
+          "match": "Se avançarmos, as dúvidas somem",
+          "note": "Più… più indica proporção."
+        }
+      ],
+      "why": {
+        "rule": "Più… più e man mano che indicam proporção.",
+        "example": {
+          "target": "Più studio, più capisco.",
+          "native": "Quanto mais estudo, mais entendo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Si è sempre pensato che la specie fosse estinta; invece ne sono stati avvistati tre esemplari.",
+      "question": "O que se descobriu?",
+      "answer": "A espécie ainda existe",
+      "wrong": [
+        {
+          "text": "Ela está extinta",
+          "note": "Foram vistos exemplares."
+        },
+        {
+          "text": "São três espécies",
+          "note": "São três exemplares."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante concorda com o que sofre a ação.",
+        "example": {
+          "target": "Si è scoperta una specie.",
+          "native": "Descobriu-se uma espécie."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Qualunque sia l'esito, la missione ha già raccolto dati preziosi.",
+      "question": "O que já está garantido?",
+      "answer": "Dados valiosos",
+      "wrong": [
+        {
+          "text": "O sucesso total",
+          "note": "O resultado é incerto."
+        },
+        {
+          "text": "Nada",
+          "note": "Há dados."
+        }
+      ],
+      "why": {
+        "rule": "Nel caso in cui e ammesso che pedem congiuntivo.",
+        "example": {
+          "target": "Ammesso e non concesso che sia vero.",
+          "native": "Supondo, sem conceder, que seja verdade."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "I volontari vengono scelti per sorteggio, così da evitare distorsioni.",
+      "question": "Por que sortear?",
+      "answer": "Para evitar vieses",
+      "wrong": [
+        {
+          "text": "Para economizar",
+          "note": "Não se diz."
+        },
+        {
+          "text": "Para escolher os melhores",
+          "note": "Sorteio não seleciona os melhores."
+        }
+      ],
+      "why": {
+        "rule": "Venire + particípio: passiva de processo, em tempos simples.",
+        "example": {
+          "target": "I dati vengono analizzati.",
+          "native": "Os dados são analisados."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Il dispositivo va spento prima del decollo.",
+      "native": "O dispositivo deve ser desligado antes da decolagem.",
+      "accepted": [
+        "Il dispositivo va spento prima del decollo."
+      ],
+      "traps": [
+        {
+          "match": "Il dispositivo va speso prima del decollo",
+          "note": "Spento é desligado."
+        }
+      ],
+      "why": {
+        "rule": "Andare + particípio indica dever.",
+        "example": {
+          "target": "Il farmaco va conservato al freddo.",
+          "native": "O remédio deve ser conservado no frio."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Si sono persi mesi di lavoro.",
+      "native": "Perderam-se meses de trabalho.",
+      "accepted": [
+        "Si sono persi mesi di lavoro."
+      ],
+      "traps": [
+        {
+          "match": "Si sono presi mesi di lavoro",
+          "note": "Persi é perdidos."
+        }
+      ],
+      "why": {
+        "rule": "Si passivante concorda com o que sofre a ação.",
+        "example": {
+          "target": "Si sono fatti progressi.",
+          "native": "Fizeram-se progressos."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Meno rumore c'è, meglio si lavora.",
+      "native": "Quanto menos barulho, melhor se trabalha.",
+      "accepted": [
+        "Meno rumore c'è, meglio si lavora."
+      ],
+      "traps": [
+        {
+          "match": "Meno rumore c'è, meglio si lavoro",
+          "note": "Si lavora."
+        }
+      ],
+      "why": {
+        "rule": "Più… più e man mano che indicam proporção.",
+        "example": {
+          "target": "Man mano che si scalda, si dilata.",
+          "native": "À medida que esquenta, dilata."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Ammesso che sia così, che facciamo?",
+      "native": "Supondo que seja assim, o que fazemos?",
+      "why": {
+        "rule": "Nel caso in cui e ammesso che pedem congiuntivo.",
+        "example": {
+          "target": "Nel caso in cui fallisse, riproviamo.",
+          "native": "Caso falhe, tentamos de novo."
+        }
+      }
+    },
+    {
+      "id": "it-c1-p7-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "La diffusione è stata rapidissima.",
+      "native": "A difusão foi rapidíssima.",
+      "why": {
+        "rule": "A linguagem técnica prefere substantivos a verbos.",
+        "example": {
+          "target": "il rilevamento dei dati",
+          "native": "a coleta dos dados"
+        }
+      }
+    }
+  ]
+}

@@ -41,9 +41,11 @@ export function gradeExercise(ex: Exercise, answer: Answer, lang: Lang, native: 
     case 'build': case 'translate': case 'gap': case 'dictation': case 'fix': {
       const given = answer.kind === 'text' ? answer.text : ''
       const l = ex.type === 'translate' && ex.to === 'native' ? native : lang
-      const r = gradeText(given, ex.accepted, l)
+      let r = gradeText(given, ex.accepted, l)
+      // Na lacuna o aluno toca numa opção pronta: trocar de opção nunca é "faltou acento".
+      if (ex.type === 'gap' && ex.options?.includes(given) && !ex.accepted.some((a) => expand(a).includes(given))) r = { ...r, status: 'wrong' }
       const trap = r.status === 'wrong'
-        ? ex.traps.find((t) => expand(t.match).some((m) => gradeText(given, [m], l).status !== 'wrong'))
+        ? ex.traps.find((t) => expand(t.match).includes(given)) ?? ex.traps.find((t) => expand(t.match).some((m) => gradeText(given, [m], l).status !== 'wrong'))
         : undefined
       return {
         correct: r.status !== 'wrong',

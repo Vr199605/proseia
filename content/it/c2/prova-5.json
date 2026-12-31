@@ -1,0 +1,831 @@
+{
+  "id": "it-c2-p5",
+  "lang": "it",
+  "level": "c2",
+  "unit": 5,
+  "questions": [
+    {
+      "id": "it-c2-p5-q01",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Racconto",
+      "text": "“Che dicesti?” mi chiese il barista di Catania, anche se avevo parlato un secondo prima.",
+      "question": "O que surpreende?",
+      "answer": "Passado remoto para algo recente",
+      "wrong": [
+        {
+          "text": "O uso do futuro",
+          "note": "É passado remoto."
+        },
+        {
+          "text": "O silêncio",
+          "note": "Ele perguntou."
+        }
+      ],
+      "why": {
+        "rule": "No Sul, o passado remoto aparece até para fatos recentes.",
+        "example": {
+          "target": "Ieri andai al mare.",
+          "native": "Ontem fui à praia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q02",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Avviso",
+      "text": "Appendere le grucce vuote a destra, grazie.",
+      "question": "O que vai à direita?",
+      "answer": "Os cabides vazios",
+      "wrong": [
+        {
+          "text": "As muletas",
+          "note": "Gruccia aqui é cabide."
+        },
+        {
+          "text": "Os casacos",
+          "note": "São cabides vazios."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "la gruccia e la stampella",
+          "native": "o cabide"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q03",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Lettera",
+      "text": "Scrivono “treno piuttosto che aereo piuttosto che auto” per dire che va bene tutto: e io non capisco più nulla.",
+      "question": "Do que se queixa?",
+      "answer": "Do uso como “ou”",
+      "wrong": [
+        {
+          "text": "Do preço dos transportes",
+          "note": "Fala de linguagem."
+        },
+        {
+          "text": "Do avião",
+          "note": "É exemplo."
+        }
+      ],
+      "why": {
+        "rule": "Piuttosto che significa em vez de; usar como ou é criticado.",
+        "example": {
+          "target": "Meglio tacere piuttosto che mentire.",
+          "native": "Melhor calar do que mentir."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q04",
+      "type": "reading",
+      "skill": "reading",
+      "title": "Nota",
+      "text": "Il dialetto non è un italiano parlato male: ha una sua grammatica.",
+      "question": "O que se afirma sobre o dialeto?",
+      "answer": "Tem gramática própria",
+      "wrong": [
+        {
+          "text": "É italiano errado",
+          "note": "A frase nega."
+        },
+        {
+          "text": "Não tem regras",
+          "note": "Tem gramática."
+        }
+      ],
+      "why": {
+        "rule": "O falante culto alterna padrão e região conforme a situação.",
+        "example": {
+          "target": "A presto.",
+          "native": "Até breve."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q05",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Italiano padrão: Domani vedo ___.",
+      "native": "Amanhã vejo a Paola.",
+      "options": [
+        "Paola",
+        "la Paola",
+        "una Paola"
+      ],
+      "accepted": [
+        "Paola"
+      ],
+      "traps": [
+        {
+          "match": "la Paola",
+          "note": "É regional."
+        },
+        {
+          "match": "una Paola",
+          "note": "Mudaria o sentido."
+        }
+      ],
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "Chiama il Marco.",
+          "native": "Chama o Marco."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q06",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "(toscano) Noi si ___ partiti presto.",
+      "native": "A gente partiu cedo.",
+      "options": [
+        "è",
+        "siamo",
+        "sono"
+      ],
+      "accepted": [
+        "è"
+      ],
+      "traps": [
+        {
+          "match": "siamo",
+          "note": "Com noi si, o verbo vai na terceira."
+        },
+        {
+          "match": "sono",
+          "note": "Com noi si, singular."
+        }
+      ],
+      "why": {
+        "rule": "Na Toscana, noi si va equivale a noi andiamo.",
+        "example": {
+          "target": "Noi si va.",
+          "native": "A gente vai."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q07",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "Italiano padrão: ___ fame, mangiamo?",
+      "native": "Estou com fome, comemos?",
+      "options": [
+        "Ho",
+        "Tengo",
+        "Sono"
+      ],
+      "accepted": [
+        "Ho"
+      ],
+      "traps": [
+        {
+          "match": "Tengo",
+          "note": "É uso meridional."
+        },
+        {
+          "match": "Sono",
+          "note": "Fame usa avere."
+        }
+      ],
+      "why": {
+        "rule": "No Sul, tenere e stare ampliam os usos de avere e essere.",
+        "example": {
+          "target": "Scendi il cane.",
+          "native": "Desce com o cachorro."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q08",
+      "type": "gap",
+      "skill": "grammar",
+      "sentence": "È una tradizione molto ___ nella valle.",
+      "native": "É uma tradição muito arraigada no vale.",
+      "options": [
+        "radicata",
+        "radicato",
+        "radicale"
+      ],
+      "accepted": [
+        "radicata"
+      ],
+      "traps": [
+        {
+          "match": "radicato",
+          "note": "Feminino."
+        },
+        {
+          "match": "radicale",
+          "note": "Radicale é radical."
+        }
+      ],
+      "why": {
+        "rule": "O falante culto alterna padrão e região conforme a situação.",
+        "example": {
+          "target": "Ci vediamo dopo.",
+          "native": "Até logo. (neutro)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q09",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Devo parti'” equivale a:",
+      "answer": "devo partire",
+      "wrong": [
+        {
+          "text": "devo partito",
+          "note": "Forma errada."
+        },
+        {
+          "text": "devo la parte",
+          "note": "Não se refere a isso."
+        }
+      ],
+      "why": {
+        "rule": "No Centro, o infinitivo perde o final na fala.",
+        "example": {
+          "target": "Devo anda'.",
+          "native": "Tenho que ir."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q10",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "“Noi si mangia tardi” quer dizer:",
+      "answer": "nós comemos tarde",
+      "wrong": [
+        {
+          "text": "alguém nos come tarde",
+          "note": "É forma toscana."
+        },
+        {
+          "text": "comeríamos tarde",
+          "note": "É presente."
+        }
+      ],
+      "why": {
+        "rule": "Na Toscana, noi si va equivale a noi andiamo.",
+        "example": {
+          "target": "Noi si è partiti.",
+          "native": "A gente partiu."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q11",
+      "type": "choice",
+      "skill": "grammar",
+      "question": "Traço típico da fala siciliana:",
+      "answer": "passado remoto para fato recente",
+      "wrong": [
+        {
+          "text": "artigo antes de nome",
+          "note": "É do Norte."
+        },
+        {
+          "text": "noi si va",
+          "note": "É toscano."
+        }
+      ],
+      "why": {
+        "rule": "No Sul, o passado remoto aparece até para fatos recentes.",
+        "example": {
+          "target": "Che facesti?",
+          "native": "O que você fez?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q12",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Gentile Sig. Rossi, ho incontrato la Maria. (registro formal)",
+      "native": "Escrevi formalmente que encontrei Maria.",
+      "accepted": [
+        "Gentile Sig. Rossi, ho incontrato Maria"
+      ],
+      "traps": [
+        {
+          "match": "Gentile Sig. Rossi, ho incontrato una Maria",
+          "note": "Sem artigo."
+        }
+      ],
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "C'è la Anna.",
+          "native": "A Anna está aí."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q13",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ci vediamo settimana prossima.",
+      "native": "Nos vemos semana que vem.",
+      "accepted": [
+        "Ci vediamo la settimana prossima",
+        "Ci vediamo la prossima settimana"
+      ],
+      "traps": [
+        {
+          "match": "Ci vediamo nella settimana prossimo",
+          "note": "Concordância."
+        }
+      ],
+      "why": {
+        "rule": "Piuttosto che significa em vez de; usar como ou é criticado.",
+        "example": {
+          "target": "O mare o monti.",
+          "native": "Ou praia ou montanha."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q14",
+      "type": "fix",
+      "skill": "grammar",
+      "wrongSentence": "Ha marinato a scuola.",
+      "native": "Matou aula.",
+      "accepted": [
+        "Ha marinato la scuola"
+      ],
+      "traps": [
+        {
+          "match": "È marinato la scuola",
+          "note": "Auxiliar avere."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "marinare e bigiare",
+          "native": "matar aula"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q15",
+      "type": "build",
+      "skill": "writing",
+      "native": "No padrão: ligue para a Giulia.",
+      "tokens": [
+        "Chiama",
+        "Giulia",
+        "per",
+        "favore",
+        "la",
+        "al"
+      ],
+      "accepted": [
+        "Chiama Giulia per favore"
+      ],
+      "traps": [
+        {
+          "match": "Chiama a Giulia per favore",
+          "note": "Chiamare sem preposição."
+        }
+      ],
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "Ho visto la Giulia.",
+          "native": "Vi a Giulia."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q16",
+      "type": "build",
+      "skill": "writing",
+      "native": "Ele é tratado como forasteiro.",
+      "tokens": [
+        "Lo",
+        "trattano",
+        "da",
+        "forestiero",
+        "come",
+        "un",
+        "straniero"
+      ],
+      "accepted": [
+        "Lo trattano da forestiero"
+      ],
+      "traps": [
+        {
+          "match": "Lo trattano di forestiero",
+          "note": "Da."
+        }
+      ],
+      "why": {
+        "rule": "No Centro, o infinitivo perde o final na fala.",
+        "example": {
+          "target": "Che stai a fa'?",
+          "native": "O que você está fazendo?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q17",
+      "type": "build",
+      "skill": "writing",
+      "native": "Em Roma pedimos cocomero.",
+      "tokens": [
+        "A",
+        "Roma",
+        "chiediamo",
+        "il",
+        "cocomero",
+        "in",
+        "lo"
+      ],
+      "accepted": [
+        "A Roma chiediamo il cocomero"
+      ],
+      "traps": [
+        {
+          "match": "A Roma chiediamo lo cocomero",
+          "note": "Il cocomero."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "l'anguria e il cocomero",
+          "native": "a melancia"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q18",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Estou nervoso. (italiano padrão)",
+      "accepted": [
+        "Sono nervoso",
+        "Sono nervosa"
+      ],
+      "traps": [
+        {
+          "match": "Sto nervoso",
+          "note": "É uso regional."
+        }
+      ],
+      "why": {
+        "rule": "No Sul, tenere e stare ampliam os usos de avere e essere.",
+        "example": {
+          "target": "Tengo fame.",
+          "native": "Estou com fome."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q19",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "Quer uma fatia de melancia?",
+      "accepted": [
+        "Vuoi una fetta di {anguria|cocomero}{|?}",
+        "Vuole una fetta di {anguria|cocomero}{|?}"
+      ],
+      "traps": [
+        {
+          "match": "Vuoi una fetta di anguilla?",
+          "note": "Anguilla é enguia."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "la gruccia e la stampella",
+          "native": "o cabide"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q20",
+      "type": "translate",
+      "skill": "writing",
+      "to": "target",
+      "source": "É um neologismo horrível.",
+      "accepted": [
+        "È un neologismo {orribile|orrendo|bruttissimo}"
+      ],
+      "traps": [
+        {
+          "match": "È uno neologismo orribile",
+          "note": "Un neologismo."
+        }
+      ],
+      "why": {
+        "rule": "Piuttosto che significa em vez de; usar como ou é criticado.",
+        "example": {
+          "target": "Resto piuttosto che uscire.",
+          "native": "Fico em vez de sair."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q21",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Primeiro dia em Milão.",
+      "lines": [
+        {
+          "who": "Collega",
+          "text": "Conosci già la Laura?"
+        }
+      ],
+      "answer": "Non ancora: me la presenti?",
+      "wrong": [
+        {
+          "text": "Conoscere Laura presentare domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "La Laura è articolo di giornale sì.",
+          "note": "Sem sentido."
+        }
+      ],
+      "followUp": {
+        "who": "Collega",
+        "text": "Vieni."
+      },
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "Chiama il Marco.",
+          "native": "Chama o Marco."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q22",
+      "type": "dialogue",
+      "skill": "reading",
+      "situation": "Em Florença.",
+      "lines": [
+        {
+          "who": "Guido",
+          "text": "Allora, si va?"
+        }
+      ],
+      "answer": "Si va, si va: un momento che prendo la giacca.",
+      "wrong": [
+        {
+          "text": "Andare giacca momento domani.",
+          "note": "Sem frase."
+        },
+        {
+          "text": "Sì va di prendere momento loro.",
+          "note": "Construção errada."
+        }
+      ],
+      "followUp": {
+        "who": "Guido",
+        "text": "Dai."
+      },
+      "why": {
+        "rule": "Na Toscana, noi si va equivale a noi andiamo.",
+        "example": {
+          "target": "Che si mangia?",
+          "native": "O que se come?"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q23",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Tra paesani ci si aiuta.",
+      "accepted": [
+        "{Entre conterrâneos a gente se ajuda|Entre conterrâneos nos ajudamos|Entre conterrâneos, ajuda-se|Conterrâneos se ajudam}"
+      ],
+      "traps": [
+        {
+          "match": "Entre países nos ajudam",
+          "note": "Paesano é conterrâneo."
+        }
+      ],
+      "why": {
+        "rule": "No Centro, o infinitivo perde o final na fala.",
+        "example": {
+          "target": "Vado a magna'.",
+          "native": "Vou comer."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q24",
+      "type": "translate",
+      "skill": "reading",
+      "to": "native",
+      "source": "Quell'usanza si è persa col tempo.",
+      "accepted": [
+        "{Esse costume|Aquele costume} {se perdeu|perdeu-se} com o tempo"
+      ],
+      "traps": [
+        {
+          "match": "Aquela usina se perdeu",
+          "note": "Usanza é costume."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "marinare e bigiare",
+          "native": "matar aula"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q25",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Dice “il Luca” e “la Sara”: scommetto che è cresciuto dalle parti di Milano.",
+      "question": "O que permite supor a origem?",
+      "answer": "O artigo antes dos nomes",
+      "wrong": [
+        {
+          "text": "O passado remoto",
+          "note": "Não aparece."
+        },
+        {
+          "text": "A profissão",
+          "note": "Não se diz."
+        }
+      ],
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "C'è la Anna.",
+          "native": "A Anna está aí."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q26",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Noi si sperava in una giornata di sole, e invece è venuto giù il diluvio.",
+      "question": "O que aconteceu?",
+      "answer": "Choveu muito",
+      "wrong": [
+        {
+          "text": "Fez sol",
+          "note": "Só se esperava."
+        },
+        {
+          "text": "Ninguém esperava nada",
+          "note": "Esperavam sol."
+        }
+      ],
+      "why": {
+        "rule": "Na Toscana, noi si va equivale a noi andiamo.",
+        "example": {
+          "target": "Noi si va.",
+          "native": "A gente vai."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q27",
+      "type": "listen",
+      "skill": "listening",
+      "audio": "Abbassata la saracinesca, il barbiere è andato alla sagra come tutti.",
+      "question": "O que fez o barbeiro?",
+      "answer": "Fechou e foi à festa",
+      "wrong": [
+        {
+          "text": "Abriu a loja",
+          "note": "Abaixou a porta."
+        },
+        {
+          "text": "Ficou em casa",
+          "note": "Foi à festa."
+        }
+      ],
+      "why": {
+        "rule": "O mesmo objeto muda de nome.",
+        "example": {
+          "target": "l'anguria e il cocomero",
+          "native": "a melancia"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q28",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "È rimasto forestiero per vent'anni.",
+      "native": "Continuou forasteiro por vinte anos.",
+      "accepted": [
+        "È rimasto forestiero per vent'anni."
+      ],
+      "traps": [
+        {
+          "match": "È rimasto forestale per vent'anni",
+          "note": "Forestiero é forasteiro."
+        }
+      ],
+      "why": {
+        "rule": "No Centro, o infinitivo perde o final na fala.",
+        "example": {
+          "target": "Devo anda'.",
+          "native": "Tenho que ir."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q29",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "Parlano in dialetto solo tra di loro.",
+      "native": "Só falam em dialeto entre si.",
+      "accepted": [
+        "Parlano in dialetto solo tra di loro."
+      ],
+      "traps": [
+        {
+          "match": "Parlano in dialogo solo tra di loro",
+          "note": "Dialetto é dialeto."
+        }
+      ],
+      "why": {
+        "rule": "No Sul, o passado remoto aparece até para fatos recentes.",
+        "example": {
+          "target": "Arrivai adesso.",
+          "native": "Cheguei agora. (uso siciliano)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q30",
+      "type": "dictation",
+      "skill": "listening",
+      "audio": "È un termine sdoganato di recente.",
+      "native": "É um termo legitimado recentemente.",
+      "accepted": [
+        "È un termine sdoganato di recente."
+      ],
+      "traps": [
+        {
+          "match": "È un termine sdoppiato di recente",
+          "note": "Sdoganato é legitimado."
+        }
+      ],
+      "why": {
+        "rule": "Piuttosto che significa em vez de; usar como ou é criticado.",
+        "example": {
+          "target": "Meglio tacere piuttosto che mentire.",
+          "native": "Melhor calar do que mentir."
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q31",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "ArrivederLa e buon lavoro.",
+      "native": "Até logo e bom trabalho.",
+      "why": {
+        "rule": "O falante culto alterna padrão e região conforme a situação.",
+        "example": {
+          "target": "Se beccamo.",
+          "native": "A gente se esbarra. (romano)"
+        }
+      }
+    },
+    {
+      "id": "it-c2-p5-q32",
+      "type": "speak",
+      "skill": "speaking",
+      "text": "Mi saluti tanto Giulia.",
+      "native": "Mande um grande abraço para a Giulia.",
+      "why": {
+        "rule": "No Norte, é comum o artigo antes do nome próprio.",
+        "example": {
+          "target": "Ho visto la Giulia.",
+          "native": "Vi a Giulia."
+        }
+      }
+    }
+  ]
+}
