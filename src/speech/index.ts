@@ -9,9 +9,29 @@ let version = 0
 let choices: Partial<Record<Lang, string>> = {}
 const cache = new Map<string, SpeechSynthesisVoice | undefined>()
 const listeners = new Set<() => void>()
+/** Passado este tempo sem lista, o aparelho não vai mais informar as vozes. */
+const VOICES_WAIT = 3000
+let gaveUp = false
+let poll: ReturnType<typeof setInterval> | undefined
+function stopPolling() { clearInterval(poll); poll = undefined }
+/** O iPhone não avisa sempre com voiceschanged: perguntamos até a lista chegar. */
+function waitForVoices() {
+  if (poll !== undefined || gaveUp) return
+  const started = Date.now()
+  poll = setInterval(() => {
+    if (!canSpeak()) return stopPolling()
+    if (synth().getVoices().length) return refresh()
+    if (Date.now() - started >= VOICES_WAIT) { stopPolling(); gaveUp = true; version++; listeners.forEach((f) => f()) }
+  }, 250)
+}
+export const voicesLoading = () => canSpeak() && !list.length && !gaveUp
 function refresh() {
   if (!canSpeak()) return
-  list = synth().getVoices()
+  const next = synth().getVoices()
+  // Uma resposta vazia passageira não apaga a lista que já temos.
+  if (!next.length) return
+  stopPolling()
+  list = next
   cache.clear()
   version++
   listeners.forEach((f) => f())
@@ -20,8 +40,8 @@ let watching: unknown
 /** A lista de vozes chega depois do carregamento, no evento voiceschanged. */
 export function voices(): SpeechSynthesisVoice[] {
   if (!canSpeak()) return []
-  if (watching !== synth()) { watching = synth(); synth().addEventListener?.('voiceschanged', refresh); refresh() }
-  else if (!list.length) list = synth().getVoices()
+  if (watching !== synth()) { watching = synth(); list = []; gaveUp = false; stopPolling(); synth().addEventListener?.('voiceschanged', refresh); refresh() }
+  if (!list.length) { refresh(); if (!list.length) waitForVoices() }
   return list
 }
 if (typeof window !== 'undefined') {
@@ -58,49 +78,61 @@ const FILE_RATE = { normal: 1, slow: 0.75 }
 
 /** Só existe uma fala por vez no app. Isto encerra a atual, seja voz do aparelho ou arquivo. */
 let stopCurrent: (() => void) | null = null
+let generation = 0
 export function hush() {
+  generation++
   const stop = stopCurrent
   stopCurrent = null
   stop?.()
   if (canSpeak()) synth().cancel()
 }
 
-function speakText(text: string, lang: Lang, slow: boolean): Promise<void> {
+/** Guarda as falas em andamento: se o navegador as descartar da memória, o aviso de fim não chega. */
+let alive: SpeechSynthesisUtterance[] = []
+/** Teto folgado de duração, para o botão nunca ficar preso em "tocando". */
+export const maxSpeech = (chars: number, rate: number) => 3000 + (chars * 130) / rate
+
+function speakParts(texts: string[], lang: Lang, slow: boolean): Promise<void> {
   if (!canSpeak()) return Promise.reject(new Error('unsupported'))
   return new Promise((resolve, reject) => {
     const voice = voiceFor(lang)
+    const rate = slow ? RATE.slow : RATE.normal
+    // Todos os trechos entram na fila agora, dentro do toque: o iPhone não deixa falar depois.
+    const parts = texts.flatMap((t) => chunks(t))
     let over = false
     let watch: ReturnType<typeof setInterval> | undefined
+    let cap: ReturnType<typeof setTimeout> | undefined
     // Alguns aparelhos aceitam o pedido e nunca começam a falar.
     const timer = setTimeout(() => done(new Error('silent')), 4000)
     function done(error?: Error) {
       if (over) return
       over = true
-      clearTimeout(timer); clearInterval(watch)
-      if (stopCurrent === stop) stopCurrent = null
+      clearTimeout(timer); clearTimeout(cap); clearInterval(watch)
+      if (stopCurrent === stop) { stopCurrent = null; alive = [] }
       if (error) { synth().cancel(); reject(error) } else resolve()
     }
     const stop = () => done()
     stopCurrent = stop
     const started = () => {
       clearTimeout(timer)
+      // O iPhone às vezes não avisa o fim e ainda diz que está falando.
+      cap ??= setTimeout(() => { done(); synth().cancel() }, maxSpeech(parts.join(' ').length, rate))
       // Há navegadores que não avisam o fim. Se a fila esvaziou, acabou.
       let idle = 0
       watch ??= setInterval(() => { idle = synth().speaking === false && synth().pending === false ? idle + 1 : 0; if (idle > 1) done() }, 500)
     }
-    // Todos os trechos entram na fila agora, dentro do toque: o iPhone não deixa falar depois.
-    const parts = chunks(text)
-    parts.forEach((part, i) => {
+    alive = parts.map((part, i) => {
       const u = new SpeechSynthesisUtterance(part)
       u.lang = voice?.lang.replace('_', '-') ?? PREFERRED[lang][0]!
       if (voice) u.voice = voice
-      u.rate = slow ? RATE.slow : RATE.normal
+      u.rate = rate
       u.pitch = 1
       u.onstart = started
       u.onend = () => { if (i === parts.length - 1) done() }
       u.onerror = (e) => done(e.error === 'canceled' || e.error === 'interrupted' ? undefined : new Error(e.error))
-      synth().speak(u)
+      return u
     })
+    alive.forEach((u) => synth().speak(u))
   })
 }
 
@@ -124,14 +156,28 @@ function playFile(url: string, slow: boolean): Promise<void> {
   })
 }
 
+type Line = { text: string; audioUrl?: string }
+const play = (line: Line, lang: Lang, slow: boolean): Promise<void> =>
+  line.audioUrl ? playFile(line.audioUrl, slow).catch(() => speakParts([line.text], lang, slow)) : speakParts([line.text], lang, slow)
+
 /**
  * Toca o arquivo do item, se houver; senão (ou se ele falhar), usa a voz do aparelho.
  * Resolve quando termina ou é interrompido. Rejeita se não der para tocar.
  */
 export function say(text: string, lang: Lang, slow = false, audioUrl?: string): Promise<void> {
   hush()
-  if (!audioUrl) return speakText(text, lang, slow)
-  return playFile(audioUrl, slow).catch(() => speakText(text, lang, slow))
+  return play({ text, audioUrl }, lang, slow)
+}
+
+/** Várias falas em sequência ("Ouvir tudo"). Qualquer hush() encerra a sequência inteira. */
+export async function sayAll(lines: Line[], lang: Lang, slow = false): Promise<void> {
+  hush()
+  if (!lines.some((l) => l.audioUrl)) return speakParts(lines.map((l) => l.text), lang, slow)
+  const mine = generation
+  for (const line of lines) {
+    if (generation !== mine) return
+    await play(line, lang, slow)
+  }
 }
 
 interface Recognition extends EventTarget {
